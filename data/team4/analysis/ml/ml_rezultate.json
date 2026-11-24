@@ -1,0 +1,213 @@
+{
+ "M1": {
+  "algoritm": "PELT, cost L2, penalizare 2·ln(n)·d pe semnal standardizat robust (MAD)",
+  "n_luni": 22,
+  "rupturi": [
+   "2026-07"
+  ],
+  "segmente": [
+   {
+    "de_la": "2025-01",
+    "pana_la": "2026-06",
+    "luni": 18,
+    "media_log_IGI_minus_UA": 0.16890537138494688,
+    "media_log_IGI_minus_total": -3.057198230196408,
+    "interpretare": "IGI ≈ ucraineni"
+   },
+   {
+    "de_la": "2026-07",
+    "pana_la": "2026-10",
+    "luni": 4,
+    "media_log_IGI_minus_UA": 0.46310830765676436,
+    "media_log_IGI_minus_total": -0.22642025839783908,
+    "interpretare": "IGI ≈ total"
+   }
+  ],
+  "ruptura_cunoscuta_iul_2026_detectata": true,
+  "sensibilitate_penalizare": {
+   "6.2": [
+    "2026-07"
+   ],
+   "12.4": [
+    "2026-07"
+   ],
+   "24.7": [
+    "2026-07"
+   ],
+   "49.5": []
+  }
+ },
+ "M2": {
+  "celule_analizate": 1102,
+  "cetatenii": 19,
+  "alerte_ambele_metode": 8,
+  "alerte": [
+   {
+    "cetatenie": "UA",
+    "luna": "2022-03",
+    "valoare": 3605,
+    "z_robust": 193.6,
+    "scor_IF": 0.84
+   },
+   {
+    "cetatenie": "UA",
+    "luna": "2026-08",
+    "valoare": 440,
+    "z_robust": 91.1,
+    "scor_IF": 0.803
+   },
+   {
+    "cetatenie": "UA",
+    "luna": "2022-02",
+    "valoare": 715,
+    "z_robust": 31.0,
+    "scor_IF": 0.798
+   },
+   {
+    "cetatenie": "UA",
+    "luna": "2026-09",
+    "valoare": 305,
+    "z_robust": 14.2,
+    "scor_IF": 0.734
+   },
+   {
+    "cetatenie": "IN",
+    "luna": "2022-07",
+    "valoare": 415,
+    "z_robust": 17.8,
+    "scor_IF": 0.722
+   },
+   {
+    "cetatenie": "IN",
+    "luna": "2022-08",
+    "valoare": 320,
+    "z_robust": 13.2,
+    "scor_IF": 0.684
+   },
+   {
+    "cetatenie": "PK",
+    "luna": "2023-05",
+    "valoare": 210,
+    "z_robust": 27.0,
+    "scor_IF": 0.675
+   },
+   {
+    "cetatenie": "PK",
+    "luna": "2023-09",
+    "valoare": 160,
+    "z_robust": 24.3,
+    "scor_IF": 0.669
+   }
+  ],
+  "acord_IF_vs_MAD_cohen_kappa": 0.6856418383518218
+ },
+ "M3": {
+  "k_ales_silhouette": 3,
+  "silhouette": {
+   "2": 0.45086219116466675,
+   "3": 0.47879372072867316,
+   "4": 0.4439959653489328,
+   "5": 0.3446256465771382,
+   "6": 0.3485747676184587
+  },
+  "variatie_explicata_PCA": [
+   0.5735956326722376,
+   0.30095988287307435
+  ],
+  "clustere": {
+   "0": [
+    "AT",
+    "BG",
+    "CZ",
+    "IT",
+    "LT",
+    "LV",
+    "SE"
+   ],
+   "1": [
+    "BE",
+    "CH",
+    "CY",
+    "DE",
+    "DK",
+    "EL",
+    "ES",
+    "FI",
+    "HR",
+    "HU",
+    "IE",
+    "IS",
+    "LI",
+    "MT",
+    "NL",
+    "NO",
+    "PT",
+    "RO",
+    "SI",
+    "SK"
+   ],
+   "2": [
+    "EE",
+    "FR",
+    "LU",
+    "PL"
+   ]
+  },
+  "RO_cluster": 1,
+  "RO_profil": {
+   "pondere_scaderi": 0.0,
+   "volatilitate_lunara": 0.011529926137940533,
+   "crestere_2023_2026": 1.0639082343301927,
+   "max_drawdown": 0.0,
+   "rata_iesire_lunara": 0.0019650822015374724,
+   "corelatie_dS_acordari": 0.9594699208225088
+  },
+  "mediana_tari": {
+   "pondere_scaderi": 0.06818181818181818,
+   "volatilitate_lunara": 0.01823850274110975,
+   "crestere_2023_2026": 0.5010091948867459,
+   "max_drawdown": 0.06928777274598596,
+   "rata_iesire_lunara": 0.0027344075231263395,
+   "corelatie_dS_acordari": 0.4009297522621822
+  },
+  "co_clusterizare_RO_bootstrap_top": {
+   "HU": 0.67,
+   "IS": 0.6433333333333333,
+   "EL": 0.64,
+   "NO": 0.6333333333333333,
+   "NL": 0.6266666666666667,
+   "CY": 0.6266666666666667,
+   "HR": 0.6266666666666667,
+   "SI": 0.6233333333333333
+  }
+ },
+ "M4": {
+  "rupturi": [
+   "2024-02",
+   "2024-12",
+   "2026-08"
+  ],
+  "segmente": [
+   {
+    "de_la": "2022-01",
+    "pana_la": "2024-01",
+    "media_lunara": 910.2
+   },
+   {
+    "de_la": "2024-02",
+    "pana_la": "2024-11",
+    "media_lunara": 200.5
+   },
+   {
+    "de_la": "2024-12",
+    "pana_la": "2026-07",
+    "media_lunara": 84.75
+   },
+   {
+    "de_la": "2026-08",
+    "pana_la": "2026-10",
+    "media_lunara": 440.0
+   }
+  ]
+ }
+}

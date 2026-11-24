@@ -1,0 +1,21 @@
+{
+ "n": 40,
+ "precizie_valoare": 0.85,
+ "IC95_valoare": [
+  0.709,
+  0.929
+ ],
+ "precizie_an": 0.9333333333333333,
+ "IC95_an": [
+  0.787,
+  0.982
+ ],
+ "n_an": 30,
+ "acuratete_decizie_audit": 0.975,
+ "IC95_decizie": [
+  0.871,
+  0.996
+ ],
+ "recall_totaluri_nationale_in_esantion": "4/6",
+ "nota": "Etichetare de un singur analist (membrul echipei care a construit extractorul); recomandat: al doilea codor + kappa."
+}

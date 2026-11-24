@@ -1,0 +1,37 @@
+stat_id,statistic,egriss_population,channel,channel_type,level,evidence_file,evidence_note
+S1,Cereri de azil (flux),Solicitanți de azil (IRRS),INS_TEMPO,national,0,INS_TEMPO/lista_completa_tabele_TEMPO.json,Niciun tabel TEMPO nu conține azil/refugiați/protecție (căutare automată în denumirile tuturor tabelelor)
+S2,Decizii în primă instanță,Solicitanți de azil / refugiați (IRRS),INS_TEMPO,national,0,INS_TEMPO/lista_completa_tabele_TEMPO.json,idem
+S3,Cereri în curs de soluționare (stoc),Solicitanți de azil (IRRS),INS_TEMPO,national,0,INS_TEMPO/lista_completa_tabele_TEMPO.json,idem
+S4,Beneficiari de protecție internațională (stoc),Refugiați și beneficiari de protecție subsidiară (IRRS),INS_TEMPO,national,0,INS_TEMPO/lista_completa_tabele_TEMPO.json,idem
+S5,Beneficiari de protecție temporară (stoc),Persoane în situații asemănătoare refugiaților (IRRS – TP),INS_TEMPO,national,0,INS_TEMPO/lista_completa_tabele_TEMPO.json,idem
+S6,Persoane apatride (stoc),Apatrizi (IROSS),INS_TEMPO,national,0,INS_TEMPO/lista_completa_tabele_TEMPO.json,idem
+S1,Cereri de azil (flux),Solicitanți de azil (IRRS),IGI_web,national,1,IGI/3_Comunicate/html_original/1-200-de-cereri-de-azil-depuse-in-anul-2025.html,"Comunicat 20.01.2026: 1.200 cereri în 2025; Analiza 2025: 1.199 (PDF/HTML, text)"
+S2,Decizii în primă instanță,Solicitanți de azil / refugiați (IRRS),IGI_web,national,1,IGI/2_Analize_anuale/Evaluare.pdf,"Evaluare 2024: 1.932 cereri soluționate, 242 statut de refugiat, 482 protecție subsidiară (PDF)"
+S3,Cereri în curs de soluționare (stoc),Solicitanți de azil (IRRS),IGI_web,national,0,IGI/2_Analize_anuale/ANALIZA-IGI-PENTRU-ANUL-2025-SITE.pdf,Analiza 2025 menționează cereri în curs fără valoare numerică explicită
+S4,Beneficiari de protecție internațională (stoc),Refugiați și beneficiari de protecție subsidiară (IRRS),IGI_web,national,0,IGI/2_Analize_anuale/ANALIZA-IGI-PENTRU-ANUL-2025-SITE.pdf,Doar beneficiari ai programelor de integrare (1.019) – nu stocul de beneficiari
+S5,Beneficiari de protecție temporară (stoc),Persoane în situații asemănătoare refugiaților (IRRS – TP),IGI_web,national,1,IGI/3_Comunicate/html_original/peste-220-000-de-cetateni-ucraineni-beneficiaza-de-protectie-temporara-in-romania.html,Comunicat 14.09.2026: 223.808 înregistrați de la începutul conflictului (cumulat)
+S6,Persoane apatride (stoc),Apatrizi (IROSS),IGI_web,national,0,,Nicio valoare găsită în analizele 2022–2025 sau comunicate
+S1,Cereri de azil (flux),Solicitanți de azil (IRRS),IGI_opendata,national,2,IGI/5_data_gov_ro_XLSX/,"XLSX lunar, foaia CA – doar cetățeni ucraineni (subpopulație nedocumentată)"
+S2,Decizii în primă instanță,Solicitanți de azil / refugiați (IRRS),IGI_opendata,national,0,IGI/5_data_gov_ro_XLSX/,Nepublicat
+S3,Cereri în curs de soluționare (stoc),Solicitanți de azil (IRRS),IGI_opendata,national,0,IGI/5_data_gov_ro_XLSX/,Nepublicat
+S4,Beneficiari de protecție internațională (stoc),Refugiați și beneficiari de protecție subsidiară (IRRS),IGI_opendata,national,0,IGI/5_data_gov_ro_XLSX/,Nepublicat
+S5,Beneficiari de protecție temporară (stoc),Persoane în situații asemănătoare refugiaților (IRRS – TP),IGI_opendata,national,2,IGI/5_data_gov_ro_XLSX/,"XLSX lunar, foaia PT – permise emise (flux), nu stoc; concept nedocumentat"
+S6,Persoane apatride (stoc),Apatrizi (IROSS),IGI_opendata,national,0,IGI/5_data_gov_ro_XLSX/,Nepublicat
+S1,Cereri de azil (flux),Solicitanți de azil (IRRS),Eurostat,international_channel,3,eurostat_RO/migr_asyappctzm_RO_linear.csv,"SDMX-CSV lunar, cetățenie×sex×vârstă, metadate SIMS RO"
+S2,Decizii în primă instanță,Solicitanți de azil / refugiați (IRRS),Eurostat,international_channel,3,eurostat_RO/migr_asydcfstq_RO_linear.csv,SDMX-CSV trimestrial
+S3,Cereri în curs de soluționare (stoc),Solicitanți de azil (IRRS),Eurostat,international_channel,3,eurostat_RO/migr_asypenctzm_RO_linear.csv,SDMX-CSV lunar
+S4,Beneficiari de protecție internațională (stoc),Refugiați și beneficiari de protecție subsidiară (IRRS),Eurostat,international_channel,3,eurostat_RO/migr_resvalid_RO_toate.csv,"migr_resvalid: permise valabile la 31.12 pentru statut de refugiat (RFG) și protecție subsidiară (SPROT), anual, pe cetățenii"
+S5,Beneficiari de protecție temporară (stoc),Persoane în situații asemănătoare refugiaților (IRRS – TP),Eurostat,international_channel,3,eurostat_RO/migr_asytpsm_RO_linear.csv,SDMX-CSV lunar (stoc la sfârșit de lună)
+S6,Persoane apatride (stoc),Apatrizi (IROSS),Eurostat,international_channel,3,eurostat_RO/migr_pop1ctz_RO_apatrizi.csv,"migr_pop1ctz: populația la 1 ianuarie, cetățenie STLS – date transmise de INS, nepublicate în TEMPO (estimări marcate e)"
+S1,Cereri de azil (flux),Solicitanți de azil (IRRS),UNHCR_RDF,international_channel,3,UNHCR/Refugee_Data_Finder/cereri_azil_ROU_pe_origine_accesat_2026-11-24.csv,API anual
+S2,Decizii în primă instanță,Solicitanți de azil / refugiați (IRRS),UNHCR_RDF,international_channel,3,UNHCR/Refugee_Data_Finder/decizii_azil_ROU_pe_origine_accesat_2026-11-24.csv,API anual
+S3,Cereri în curs de soluționare (stoc),Solicitanți de azil (IRRS),UNHCR_RDF,international_channel,3,UNHCR/Refugee_Data_Finder/populatie_tara_azil_ROU_total_accesat_2026-11-24.csv,asylum_seekers (stoc anual)
+S4,Beneficiari de protecție internațională (stoc),Refugiați și beneficiari de protecție subsidiară (IRRS),UNHCR_RDF,international_channel,3,UNHCR/Refugee_Data_Finder/populatie_tara_azil_ROU_total_accesat_2026-11-24.csv,refugees (include beneficiari TP)
+S5,Beneficiari de protecție temporară (stoc),Persoane în situații asemănătoare refugiaților (IRRS – TP),UNHCR_RDF,international_channel,2,UNHCR/Refugee_Data_Finder/populatie_tara_azil_ROU_total_accesat_2026-11-24.csv,TP inclus în refugees – nu separat
+S6,Persoane apatride (stoc),Apatrizi (IROSS),UNHCR_RDF,international_channel,3,UNHCR/Refugee_Data_Finder/populatie_tara_azil_ROU_total_accesat_2026-11-24.csv,stateless (stoc anual)
+S1,Cereri de azil (flux),Solicitanți de azil (IRRS),INS_census,national,0,INS_TEMPO/recensamant_2021/Tabel-1.18_populatie_dupa_cetatenie.xls,Recensământul nu identifică solicitanții de azil
+S2,Decizii în primă instanță,Solicitanți de azil / refugiați (IRRS),INS_census,national,0,,Nu se aplică
+S3,Cereri în curs de soluționare (stoc),Solicitanți de azil (IRRS),INS_census,national,0,,Nu se aplică
+S4,Beneficiari de protecție internațională (stoc),Refugiați și beneficiari de protecție subsidiară (IRRS),INS_census,national,0,,Recensământul 2021 nu are variabilă de statut de protecție
+S5,Beneficiari de protecție temporară (stoc),Persoane în situații asemănătoare refugiaților (IRRS – TP),INS_census,national,0,,Recensământ 1.12.2021 – anterior protecției temporare
+S6,Persoane apatride (stoc),Apatrizi (IROSS),INS_census,national,2,INS_TEMPO/recensamant_2021/Tabel-1.18_populatie_dupa_cetatenie.xls,"Recensământ 2021, tabel 1.18 XLS: 61 apatrizi (cetățenie autodeclarată), pe sexe și județe, celule mici suprimate (*); concept diferit de IROSS și decenal → parțial"

@@ -1,0 +1,124 @@
+{
+ "A1": {
+  "pe_grup": {
+   "internațional": {
+    "n": 31,
+    "etichetat": 0.7741935483870968,
+    "limba_declarata": 0.7741935483870968,
+    "titlu_metadate": 0.45161290322580644,
+    "strat_text": 1.0,
+    "scor_mediu": 75.0,
+    "MB_per_pagina_median": 0.041204459459459455
+   },
+   "național": {
+    "n": 22,
+    "etichetat": 0.9545454545454546,
+    "limba_declarata": 1.0,
+    "titlu_metadate": 0.18181818181818182,
+    "strat_text": 0.9545454545454546,
+    "scor_mediu": 77.27272727272727,
+    "MB_per_pagina_median": 0.37570561363636357
+   }
+  },
+  "fisher_p_pe_criteriu": {
+   "etichetat": 0.11964158517386969,
+   "limba_declarata": 0.03317127178203524,
+   "titlu_metadate": 0.07590176744289755,
+   "strat_text": 0.4150943396226415
+  },
+  "mann_whitney_scor_p": 0.9760662961231733,
+  "IGI_buletine_etichetate": "14/15"
+ },
+ "A2": {
+  "cautari": 12,
+  "MRR": 0.38492063492063494,
+  "gasit_in_top10": 7,
+  "negasit_in_top50": 5,
+  "detalii": [
+   {
+    "cautare": "azil",
+    "rezultate": 139,
+    "pozitia_primului_set_IGI": 1.0,
+    "seturi_IGI_in_top10": 10,
+    "reciprocal_rank": 1.0
+   },
+   {
+    "cautare": "cereri de azil",
+    "rezultate": 99,
+    "pozitia_primului_set_IGI": 1.0,
+    "seturi_IGI_in_top10": 10,
+    "reciprocal_rank": 1.0
+   },
+   {
+    "cautare": "solicitanti azil",
+    "rezultate": 0,
+    "pozitia_primului_set_IGI": NaN,
+    "seturi_IGI_in_top10": 0,
+    "reciprocal_rank": 0.0
+   },
+   {
+    "cautare": "protectie temporara",
+    "rezultate": 127,
+    "pozitia_primului_set_IGI": 3.0,
+    "seturi_IGI_in_top10": 10,
+    "reciprocal_rank": 0.3333333333333333
+   },
+   {
+    "cautare": "refugiati",
+    "rezultate": 482,
+    "pozitia_primului_set_IGI": NaN,
+    "seturi_IGI_in_top10": 0,
+    "reciprocal_rank": 0.0
+   },
+   {
+    "cautare": "refugiati ucraina",
+    "rezultate": 47,
+    "pozitia_primului_set_IGI": NaN,
+    "seturi_IGI_in_top10": 0,
+    "reciprocal_rank": 0.0
+   },
+   {
+    "cautare": "ucraineni",
+    "rezultate": 6,
+    "pozitia_primului_set_IGI": 1.0,
+    "seturi_IGI_in_top10": 6,
+    "reciprocal_rank": 1.0
+   },
+   {
+    "cautare": "imigrari",
+    "rezultate": 145,
+    "pozitia_primului_set_IGI": 7.0,
+    "seturi_IGI_in_top10": 9,
+    "reciprocal_rank": 0.14285714285714285
+   },
+   {
+    "cautare": "straini",
+    "rezultate": 57,
+    "pozitia_primului_set_IGI": 1.0,
+    "seturi_IGI_in_top10": 2,
+    "reciprocal_rank": 1.0
+   },
+   {
+    "cautare": "protectie internationala",
+    "rezultate": 3,
+    "pozitia_primului_set_IGI": NaN,
+    "seturi_IGI_in_top10": 2,
+    "reciprocal_rank": 0.0
+   },
+   {
+    "cautare": "apatrizi",
+    "rezultate": 1,
+    "pozitia_primului_set_IGI": NaN,
+    "seturi_IGI_in_top10": 0,
+    "reciprocal_rank": 0.0
+   },
+   {
+    "cautare": "statistici azil",
+    "rezultate": 8,
+    "pozitia_primului_set_IGI": 7.0,
+    "seturi_IGI_in_top10": 8,
+    "reciprocal_rank": 0.14285714285714285
+   }
+  ]
+ }
+}

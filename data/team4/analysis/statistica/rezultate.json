@@ -1,0 +1,365 @@
+{
+ "H1": {
+  "n_luni": 22,
+  "potriviri_cu_UA": 20,
+  "potriviri_cu_total": 2,
+  "mcnemar_exact_p": 6.0558319091796875e-05,
+  "mcnemar_b_c": [
+   20,
+   2
+  ],
+  "wilcoxon_W": 239.0,
+  "wilcoxon_p": 2.6226043701171875e-05,
+  "MAE_vs_UA": 6.181818181818182,
+  "MAE_vs_total": 81.77272727272727,
+  "CCC_UA": 0.9869624777590577,
+  "CCC_UA_CI95": [
+   0.29161536543546185,
+   0.9998964078622959
+  ],
+  "CCC_total": 0.7858424135468853,
+  "CCC_total_CI95": [
+   -0.014307025381033142,
+   0.9007907905708563
+  ],
+  "bland_altman": {
+   "vs_ua": {
+    "bias": 5.090909090909091,
+    "loa_low": -32.464153675566735,
+    "loa_high": 42.64597185738492
+   },
+   "vs_total": {
+    "bias": -81.5,
+    "loa_low": -165.2317828943506,
+    "loa_high": 2.2317828943506157
+   }
+  },
+  "luni_care_urmeaza_totalul": [
+   "2026-07",
+   "2026-08"
+  ],
+  "subestimare_2025_pct": 96.87763713080169
+ },
+ "H2": {
+  "RO_tranzitii": 54,
+  "RO_scaderi": 0,
+  "p_scadere_pooled_altele": 0.11990111248454882,
+  "p_scadere_mediana_altele": 0.07272727272727272,
+  "P_zero_scaderi_sub_H0_pooled": 0.001010879732560302,
+  "P_zero_scaderi_sub_H0_mediana": 0.016951349438396986,
+  "tari_fara_nicio_scadere": [
+   "EL",
+   "HU",
+   "RO"
+  ],
+  "RO_raport_stoc_cumul": 0.9279034073467717,
+  "altele_raport_mediana": 0.7423559439294654,
+  "altele_raport_IQR": [
+   0.48645698888346334,
+   0.8877204150183713
+  ],
+  "RO_percentila_raport": 86.66666666666667,
+  "RO_OLS_panta": 1.0206639527298629,
+  "RO_OLS_panta_CI95": [
+   0.9946040408153638,
+   1.046723864644362
+  ],
+  "RO_OLS_intercept": -418.921711605224,
+  "RO_OLS_intercept_CI95": [
+   -568.6296861335753,
+   -269.2137370768727
+  ],
+  "RO_OLS_R2": 0.9916516444463515,
+  "RO_OLS_n": 54,
+  "altele_panta_mediana": 1.0402327517400414,
+  "altele_R2_mediana": 0.8041523899107883
+ },
+ "H3": {
+  "saptamani_asteptate": 97,
+  "saptamani_publicate": 83,
+  "luni_asteptate": 27,
+  "luni_publicate": 27,
+  "acoperire_saptamanal": 0.8556701030927835,
+  "acoperire_saptamanal_CI95": [
+   0.7722059515958346,
+   0.9120364305248829
+  ],
+  "acoperire_lunar_CI95": [
+   0.875444970258133,
+   1.0
+  ],
+  "fisher_regularitate_p": 0.02570925538231791,
+  "n_saptamanal": 83,
+  "n_lunar": 27,
+  "mediana_saptamanal": 24.0,
+  "mediana_lunar": 17.0,
+  "mann_whitney_U": 1211.0,
+  "mann_whitney_p": 0.26584988959617667,
+  "hodges_lehmann_zile": 3.0,
+  "HL_CI95_bootstrap": [
+   -5.0,
+   12.0
+  ],
+  "cliffs_delta": 0.08076751450245426,
+  "pondere_sub30_saptamanal": 0.5783132530120482,
+  "pondere_sub30_lunar": 0.7037037037037037,
+  "CI95_sub30_saptamanal": [
+   0.47092823305023346,
+   0.6787698509817465
+  ],
+  "CI95_sub30_lunar": [
+   0.5151931703585184,
+   0.8414695953022024
+  ],
+  "fisher_OR": 1.7317708333333333,
+  "fisher_p": 0.17585685996755795,
+  "seturi_per_data_publicare_saptamanal": 3.772727272727273,
+  "date_distincte_saptamanal": 22,
+  "kendall_tau_lunar": -0.1784263165584091,
+  "kendall_p_lunar": 0.19543510860306745,
+  "theil_sen_zile_per_luna": -0.6470588235294118,
+  "theil_sen_CI95": [
+   -2.25,
+   0.3333333333333333
+  ]
+ },
+ "H4": {
+  "azil": [
+   {
+    "an": "2022",
+    "IGI": 12369,
+    "sursa_IGI": "IGI Analiza 2023",
+    "Eurostat_suma_lunara": 12360,
+    "UNHCR_RDF": 12524,
+    "dif_IGI_Eurostat": 9,
+    "dif_pct": 0.07,
+    "z_rotunjire": 1.8,
+    "p_doua_cozi": 0.07186063822585158,
+    "limita_max_rotunjire": 30,
+    "dif_IGI_UNHCR_pct": -1.24
+   },
+   {
+    "an": "2023",
+    "IGI": 10157,
+    "sursa_IGI": "IGI Analiza 2023",
+    "Eurostat_suma_lunara": 10100,
+    "UNHCR_RDF": 10312,
+    "dif_IGI_Eurostat": 57,
+    "dif_pct": 0.56,
+    "z_rotunjire": 11.4,
+    "p_doua_cozi": 4.181190843477099e-30,
+    "limita_max_rotunjire": 30,
+    "dif_IGI_UNHCR_pct": -1.5
+   },
+   {
+    "an": "2024",
+    "IGI": 2467,
+    "sursa_IGI": "IGI Evaluare 2024",
+    "Eurostat_suma_lunara": 2400,
+    "UNHCR_RDF": 2664,
+    "dif_IGI_Eurostat": 67,
+    "dif_pct": 2.79,
+    "z_rotunjire": 13.4,
+    "p_doua_cozi": 6.046315471890279e-41,
+    "limita_max_rotunjire": 30,
+    "dif_IGI_UNHCR_pct": -7.39
+   },
+   {
+    "an": "2025",
+    "IGI": 1199,
+    "sursa_IGI": "IGI Analiza 2025",
+    "Eurostat_suma_lunara": 1185,
+    "UNHCR_RDF": 1167,
+    "dif_IGI_Eurostat": 14,
+    "dif_pct": 1.18,
+    "z_rotunjire": 2.8,
+    "p_doua_cozi": 0.005110260660855864,
+    "limita_max_rotunjire": 30,
+    "dif_IGI_UNHCR_pct": 2.74
+   }
+  ],
+  "PT": [
+   {
+    "luna": "2023-12",
+    "IGI": 146020,
+    "sursa": "Analiza 2023",
+    "Eurostat_stoc": 145850,
+    "dif": 170,
+    "dif_pct": 0.12,
+    "peste_rotunjire": true
+   },
+   {
+    "luna": "2024-12",
+    "IGI": 162147,
+    "sursa": "Evaluare 2024",
+    "Eurostat_stoc": 179735,
+    "dif": -17588,
+    "dif_pct": -9.79,
+    "peste_rotunjire": true
+   },
+   {
+    "luna": "2025-12",
+    "IGI": 201890,
+    "sursa": "Analiza 2025",
+    "Eurostat_stoc": 201890,
+    "dif": 0,
+    "dif_pct": 0.0,
+    "peste_rotunjire": false
+   }
+  ],
+  "sd_rotunjire_anual": 5.0
+ },
+ "H5": {
+  "pe_foi": {
+   "PT": {
+    "celule": 54,
+    "nenule": 54,
+    "mici_1_4": 0,
+    "pondere_mici_din_nenule": 0.0,
+    "CI95": [
+     0.0,
+     0.06641358809089641
+    ],
+    "zero": 0
+   },
+   "CA": {
+    "celule": 54,
+    "nenule": 42,
+    "mici_1_4": 34,
+    "pondere_mici_din_nenule": 0.8095238095238095,
+    "CI95": [
+     0.6669922598996131,
+     0.9001799171835226
+    ],
+    "zero": 12
+   }
+  },
+  "total_nenule": 96,
+  "total_mici": 34,
+  "pondere_totala": 0.3541666666666667,
+  "CI95_total": [
+   0.265798403214395,
+   0.45375697657742703
+  ],
+  "binom_p_vs_0": 1.0609474123979803e-110,
+  "fisher_CA_vs_PT_OR": Infinity,
+  "fisher_CA_vs_PT_p": 1.1058173906044898e-18
+ },
+ "H6": {
+  "SNI_2021_atribuite": 0,
+  "SNI_2021_n": 1,
+  "SNI_2026_atribuite": 3,
+  "SNI_2026_n": 15,
+  "p_2021": 0.0,
+  "p_2026": 0.2,
+  "CI_2021": [
+   0.0,
+   0.7934506856227627
+  ],
+  "CI_2026": [
+   0.07047549346981555,
+   0.45185448715169363
+  ],
+  "diferenta": -0.2,
+  "diferenta_CI95_Newcombe": [
+   -0.45185448715169363,
+   0.6039531008131755
+  ],
+  "fisher_OR": 0.0,
+  "fisher_p": 1.0
+ },
+ "H7": {
+  "P_categorie_high_sau_peste": 0.6985,
+  "corelatii": [
+   {
+    "indicator": "D1",
+    "scor": 66.7,
+    "spearman_pondere_vs_scor_dimensiune": 0.22
+   },
+   {
+    "indicator": "D2",
+    "scor": 25.0,
+    "spearman_pondere_vs_scor_dimensiune": -0.486
+   },
+   {
+    "indicator": "D3",
+    "scor": 100.0,
+    "spearman_pondere_vs_scor_dimensiune": 0.715
+   },
+   {
+    "indicator": "D4",
+    "scor": 30.0,
+    "spearman_pondere_vs_scor_dimensiune": -0.388
+   },
+   {
+    "indicator": "D5",
+    "scor": 64.3,
+    "spearman_pondere_vs_scor_dimensiune": 0.188
+   },
+   {
+    "indicator": "D6",
+    "scor": 46.2,
+    "spearman_pondere_vs_scor_dimensiune": -0.123
+   },
+   {
+    "indicator": "D7",
+    "scor": 50.0,
+    "spearman_pondere_vs_scor_dimensiune": -0.065
+   }
+  ],
+  "scor_p05_p95": [
+   41.85705343396049,
+   68.91747225737925
+  ]
+ },
+ "holm": [
+  {
+   "test": "H1 McNemar exact (UA vs total)",
+   "p": 6.0558319091796875e-05,
+   "p_holm": 0.0003027915954589844,
+   "respins_H0_la_0.05": true
+  },
+  {
+   "test": "H1 Wilcoxon |dif|",
+   "p": 2.6226043701171875e-05,
+   "p_holm": 0.00015735626220703125,
+   "respins_H0_la_0.05": true
+  },
+  {
+   "test": "H2a binomial zero scăderi (pooled)",
+   "p": 0.001010879732560302,
+   "p_holm": 0.004043518930241208,
+   "respins_H0_la_0.05": true
+  },
+  {
+   "test": "H3 Mann–Whitney întârziere",
+   "p": 0.26584988959617667,
+   "p_holm": 0.5316997791923533,
+   "respins_H0_la_0.05": false
+  },
+  {
+   "test": "H3 Fisher regularitate (lunar vs săptămânal)",
+   "p": 0.02570925538231791,
+   "p_holm": 0.07712776614695373,
+   "respins_H0_la_0.05": false
+  },
+  {
+   "test": "H4 z rotunjire 2024",
+   "p": 6.046315471890279e-41,
+   "p_holm": 4.232420830323195e-40,
+   "respins_H0_la_0.05": true
+  },
+  {
+   "test": "H5 binomial celule mici > 0",
+   "p": 1.0609474123979803e-110,
+   "p_holm": 8.487579299183843e-110,
+   "respins_H0_la_0.05": true
+  },
+  {
+   "test": "H6 Fisher atribuire",
+   "p": 1.0,
+   "p_holm": 1.0,
+   "respins_H0_la_0.05": false
+  }
+ ]
+}

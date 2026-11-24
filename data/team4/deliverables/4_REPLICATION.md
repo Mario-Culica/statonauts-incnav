@@ -1,0 +1,143 @@
+# Replication documentation: IncNav · Data Dissemination
+
+This guide lets another analyst (a) reproduce every Romania number and (b) apply the indicators to another country. All inputs are public.
+
+## A. Reproduce the Romania pilot
+
+```bash
+bash run_all.sh
+```
+Requires Python ≥ 3.9. The first run creates `analysis/.venv` with the pinned packages in `analysis/requirements.txt`: numpy 2.0.2, scipy 1.13.1, statsmodels 0.14.6, matplotlib 3.9.4, PyMuPDF 1.26.5. Random seeds are fixed (2026).
+
+| Step | Script | Output |
+|---|---|---|
+| 1 | `_evidenta/build_inventar.py` | `_evidenta/inventar_dovezi.csv`: one row per source (URL, access date, HTTP status, format, how it was saved, evidence status) |
+| 2 | `analysis/pipeline.py` | `analysis/out/indicator_scores.csv`, `coherence_checks.csv`, `igi_opendata_releases.csv`, `igi_regularity_24m.csv`, `igi_bulletins_timeline.csv`, `results.json` |
+| 3 | `analysis/statistica.py` | `analysis/statistica/*.csv`, `*.png`, `rezultate.json`, `teste_primare_holm.csv` |
+| 4 | `analysis/build_app.py` | `analysis/app/index.html` (interactive app) |
+
+Raw inputs are already in the folder: Eurostat SDMX-CSV extracts, IGI PDFs and XLSX, the data.gov.ro catalogue (JSON), INS TEMPO metadata, UNHCR API extracts, EGRISS/ODIN/SPI documents. Each item is listed with its source URL in `SURSE.md`. To refresh them, re-run the API calls below. Results will change if the sources have been revised.
+
+### Data access calls used
+
+| Source | Call |
+|---|---|
+| Eurostat (SDMX 2.1) | `https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/MIGR_ASYAPPCTZM/M......RO?format=SDMX-CSV&startPeriod=2022-01` (also MIGR_ASYTPSM, MIGR_ASYPENCTZM with 5 dots, MIGR_ASYDCFSTQ with `Q......RO`). Large extracts are queued: repeat the call after ~1 minute |
+| Eurostat, extra Romania series | `.../data/MIGR_RESVALID/A...PER.TOTAL.RO` (reasons RFG, SPROT), `.../data/MIGR_POP1CTZ/A.STLS+TOTAL+UA.TOTAL.NR.T.RO`, `.../data/MIGR_ASYUNAA/A.TOTAL.T.PER.TOTAL.RO` (all `?format=SDMX-CSV`) |
+| UNHCR demographics | `https://api.unhcr.org/population/v1/demographics/?coa=ROM&yearFrom=2022&yearTo=2026` |
+| Eurostat, all countries (H2) | `.../data/MIGR_ASYTPSM/M.PER.TOTAL.T.TOTAL.?format=SDMX-CSV&startPeriod=2022-03` and the same for MIGR_ASYTPFM |
+| National open-data portal (CKAN) | `https://data.gov.ro/api/3/action/package_search?fq=organization:inspectoratul-general-pentru-imigrari&rows=200` |
+| UNHCR Refugee Data Finder | `https://api.unhcr.org/population/v1/population/?yearFrom=2016&yearTo=2026&coa=ROM` (UNHCR code **ROM**, not the ISO code ROU); also `asylum-applications/`, `asylum-decisions/` with `coo_all=true` |
+| INS Census 2021 | `https://www.recensamantromania.ro/wp-content/uploads/2023/05/Tabel-1.18.xls` (resident population by citizenship; column “Apatrid” = stateless persons) |
+| European data portal (cross-country) | `https://data.europa.eu/api/hub/search/search?q=asylum OR refugee OR refugees OR "temporary protection" OR stateless OR "international protection" OR "displaced"&filter=dataset&limit=100&page=N` (returns the official MQA score per dataset) |
+| World Bank SPI (validity check) | `https://api.worldbank.org/v2/country/AUT;BEL;…/indicator/IQ.SPI.PIL2?format=json&date=2019:2025` (also IQ.SPI.OVRL, PIL1–PIL5), saved in `comparatie_tari/worldbank_SPI_31_tari_accesat_2026-11-24.csv` |
+| INS TEMPO | `http://statistici.insse.ro:8077/tempo-ins/matrix/matrices?lang=ro` (table list) and `.../matrix/<CODE>` (metadata). The web interface works only at `http://statistici.insse.ro:8077/tempo-online/` |
+
+## B. Apply to another country
+
+### Step 1: list the core statistics
+Use the EGRISS list below and mark any that do not apply (for example IDPs in most EU countries).
+
+| ID | Statistic | EGRISS population |
+|---|---|---|
+| S1 | Asylum applications (flow) | Asylum-seekers (IRRS) |
+| S2 | First-instance decisions | Asylum-seekers / refugees (IRRS) |
+| S3 | Pending applications (stock) | Asylum-seekers (IRRS) |
+| S4 | Refugees & international protection beneficiaries (stock) | Refugees (IRRS) |
+| S5 | Temporary protection or similar (stock) | Refugee-like (IRRS) |
+| S6 | Stateless persons (stock) | Stateless (IROSS) |
+| S7 | Internally displaced persons (stock) | IDPs (IRIS), where relevant |
+
+### Step 2: map the national channels
+Up to three:
+- the national statistics office database;
+- the producing ministry or agency website;
+- the national open-data portal.
+
+International re-publishers (Eurostat, UNHCR) are reference sources, not national channels.
+
+### Step 3: code each statistic by channel (codebook)
+
+| Level | Code when… | Example (Romania) |
+|---|---|---|
+| 0 | No public figure found for the last 24 months | INS TEMPO: no table on asylum |
+| 1 | Figure published only in text, PDF, a press release or an image | IGI annual report: decisions 2024 |
+| 2 | Structured (CSV, XLSX, API) but partial: a subpopulation, a different concept (flow instead of stock) or an undocumented scope | IGI XLSX: asylum sheet covers Ukrainians only |
+| 3 | Structured, full population, concept stated | Eurostat SDMX (reference only) |
+
+Rules:
+- Code the **best** channel per statistic.
+- Record the evidence file and a one-line note in `analysis/input/coding_sheet_core_statistics.csv`. A blank template is in `analysis/input/TEMPLATE_coding_sheet.csv`.
+- Two coders work independently, and disagreements are resolved by discussion. Report Cohen's κ.
+
+### Step 4: timeliness (D3)
+Harvest release dates from the portal API (`metadata_created`). Then compute:
+- **delay** = release date − end of reference period;
+- **regularity** = periods published ÷ periods expected in the last 24 months.
+
+Score: 0.5 × delay score + 0.5 × regularity, where the delay score is 1 for ≤30 days, ⅔ for ≤60, ⅓ for ≤90 and 0 above.
+
+### Step 5: disaggregation (D4) and do-no-harm flag
+In the best structured national dataset, five breakdowns are checked (the four from IRRS plus disability, which the Task Outline names):
+
+| Breakdown | Yes (1) | Partial (0.5) | No (0) |
+|---|---|---|---|
+| Sex | M/F (+ unknown) | – | absent |
+| Age | Classes compatible with IRRS/Eurostat (<14, 14–17, 18–34, 35–64, 65+) | other classes | absent |
+| Citizenship / country of origin | full list | top-N only | absent |
+| Sub-national location | NUTS 2/3 or equivalent | some regions or institutions | absent |
+| Disability | Washington Group short set or equivalent | any other disability variable | absent |
+
+**Do-no-harm flag:** raise it if any published non-zero cell is under 5 persons without rounding, suppression or aggregation.
+
+### Step 6: metadata (D5)
+For each release, check seven elements: population covered, concept and unit (flow or stock), reference period, producer, release date, open licence, methodology/notes/contact. Score yes = 1, partial = 0.5, no = 0.
+
+### Step 7: coherence (D6)
+Pick at least 6 national figures and compare each with a reference source for the same period: Eurostat in the EU and EFTA, UNHCR RDF elsewhere.
+
+| Situation | Points |
+|---|---|
+| Same concept, difference ≤2% | 1 |
+| Same concept, difference 2–5% | 0.5 |
+| Matches only under an undocumented definition | 0.25 |
+| Concept conflict, or difference >5% unexplained | 0 |
+
+To separate a real difference from rounding: with monthly values rounded to 5, an annual sum has σ = 5 and a maximum error of ±30.
+
+### Step 8: findability & access (D7)
+Six yes/no checks:
+- the producer's statistics page links to the datasets;
+- the datasets are listed on the national open-data portal;
+- the national statistics office publishes these statistics;
+- a release calendar is announced;
+- the producer's site is reachable on repeated checks;
+- the portal is reachable on repeated checks.
+
+Log the HTTP status and a timestamp for every failed access.
+
+### Step 9: score and stress-test
+- Compute each indicator on 0–100, then the profile and the equal-weight mean.
+- Run the Monte Carlo in `analysis/pipeline.py` §9: Dirichlet weights, thresholds ±5, partial codes ±0.25. Report P(category) rather than a single category whenever the probability is below 0.8.
+
+The interactive app (*Assess a country* section) implements steps 3–9 for manual entry and exports JSON/CSV.
+
+## C. Statistical tests (Romania analysis)
+
+| Hypothesis | Test | Why this test |
+|---|---|---|
+| H1 subpopulation | McNemar exact, Wilcoxon signed-rank, Lin's CCC (bootstrap CI), Bland–Altman | Paired monthly data, n = 22, non-normal |
+| H2 stock vs cumulative | Binomial on monthly decreases, OLS ΔStock ~ grants, cross-country percentile | Tests the cumulative-count signature (intercept = 0, slope = 1) |
+| H3 timeliness | Mann–Whitney U, Hodges–Lehmann with bootstrap CI, Cliff's δ, Fisher exact, Kendall τ, Theil–Sen | Skewed delays, unequal groups |
+| H4 coherence | z-test under a uniform rounding model, plus a deterministic bound | Separates rounding from real differences |
+| H5 small cells | Exact binomial, Wilson CI, Fisher exact | Proportions with small n |
+| H6 data use | rule v2 (`analysis/data_use_rules.py`); validation by Cohen's κ on a hand-coded sample | v1 withdrawn (κ = 0); validate v2 on a fresh sample |
+| H7 sensitivity | Dirichlet Monte Carlo, Spearman ρ | Global sensitivity of the weights |
+
+Holm correction is applied across the 8 confirmatory tests: `analysis/statistica/teste_primare_holm.csv`.
+
+## D. Known limits for replication
+
+- Eurostat revises data, so values may differ from ours after 24.11.2026.
+- Some national websites block automated access (403/502). Log each failure with a timestamp and retry from a browser.
+- Coding levels 1 and 2 involves judgement. Use two coders.
