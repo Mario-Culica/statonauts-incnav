@@ -222,7 +222,7 @@ const sup=$("#suppress");
 function renderGate(A){
  const box=$("#gateBox");
  if(!A.ni){box.innerHTML=`<div class="gate none"><b>Necodificat.</b><span>Canalul internațional trece poarta, pentru că Eurostat rotunjește la multiplu de 5. Pentru canalul național, verifică tabelele publicate și bifează în secțiunea de codare dacă găsești celule mici.</span></div>`;$("#heatWrap").hidden=true;return}
- box.innerHTML=A.gate?`<div class="gate fail"><b>Poarta nu trece.</b><span>Tabelele naționale publicate conțin celule cu mai puțin de ${teamCoding(C)?$("#thr").value:5} persoane, fără protecție. Scorul național e plafonat la 74 („ridicat”), chiar dacă indicatorii ar da mai mult.</span></div>`:`<div class="gate pass"><b>Poarta trece.</b><span>Nu s-au găsit celule mici neprotejate în tabelele naționale.</span></div>`;
+ box.innerHTML=A.gate?`<div class="gate fail"><b>Poarta nu trece.</b><span>Tabelele naționale publicate conțin celule cu mai puțin de ${teamCoding(C)?$("#thr").value:5} persoane, fără protecție. Indicele canalului național e plafonat la 74 („ridicat”), chiar dacă indicatorii ar da mai mult.</span></div>`:`<div class="gate pass"><b>Poarta trece.</b><span>Nu s-au găsit celule mici neprotejate în tabelele naționale.</span></div>`;
  $("#heatWrap").hidden=C!=="RO"; if(C==="RO")renderHeat();
 }
 function renderHeat(){
@@ -236,7 +236,7 @@ function renderHeat(){
 $("#thr").addEventListener("change",renderAll);sup.addEventListener("change",renderHeat);
 
 /* scor */
-const NM=["D1 Disponibilitate","D2 Format și metadate","D3 Actualitate","D4 Dezagregare"];
+const NM=["C1 Disponibilitate","C2 Format și metadate","C3 Actualitate","C4 Dezagregare"];
 const wBox=$("#weights");
 NM.forEach((n,i)=>wBox.insertAdjacentHTML("beforeend",`<div class="w"><label for="w${i}">${n}</label><output id="wo${i}"></output><input type="range" id="w${i}" min="0" max="50" step="5" value="${W[i]}"></div>`));
 NM.forEach((_,i)=>$("#w"+i).addEventListener("input",e=>{W[i]=+e.target.value;renderAll()}));
@@ -248,8 +248,8 @@ function scoreCard(lbl,v,cls,extra){return `<div class="panel" style="display:gr
  <div class="catlbl"><span>foarte scăzut</span><span>scăzut</span><span>ridicat</span><span>foarte ridicat</span></div><p class="src">${extra}</p></div>`}
 function renderScore(A){
  const sw=W.reduce((a,b)=>a+b,0)||1; W.forEach((v,i)=>$("#wo"+i).textContent=Math.round(v/sw*100)+"%");
- $("#scoreBox").innerHTML=scoreCard(`Canal național, ${NAMES[C]}, ${Y}`,A.nat,"nat",A.ni?`D1 ${r0(A.ni.D[0])}, D2 ${r0(A.ni.D[1])}, D3 ${r0(A.ni.D[2])}, D4 ${r0(A.ni.D[3])}. În scor intră D2 ${r0(Math.min(A.ni.D[1],A.ni.D[0]))} și D3 ${r0(Math.min(A.ni.D[2],A.ni.D[0]))}, plafonate la D1${A.gate?". Poarta de protecție nu trece, deci plafonul e 74.":"."}`:"Necodificat.")+
-  scoreCard(`Canal internațional, ${NAMES[C]}, ${Y}`,A.intl,"",`D1 ${r0(A.ii.D[0])}, D2 ${r0(A.ii.D[1])}, D3 ${r0(A.ii.D[2])}, D4 ${r0(A.ii.D[3])}. În scor intră D2 ${r0(Math.min(A.ii.D[1],A.ii.D[0]))} și D3 ${r0(Math.min(A.ii.D[2],A.ii.D[0]))}.`);
+ $("#scoreBox").innerHTML=scoreCard(`Canal național, ${NAMES[C]}, ${Y}`,A.nat,"nat",A.ni?`C1 ${r0(A.ni.D[0])}, C2 ${r0(A.ni.D[1])}, C3 ${r0(A.ni.D[2])}, C4 ${r0(A.ni.D[3])}. În indice intră C2 ${r0(Math.min(A.ni.D[1],A.ni.D[0]))} și C3 ${r0(Math.min(A.ni.D[2],A.ni.D[0]))}, plafonate la C1${A.gate?". Poarta de protecție nu trece, deci plafonul e 74.":"."}`:"Necodificat.")+
+  scoreCard(`Canal internațional, ${NAMES[C]}, ${Y}`,A.intl,"",`C1 ${r0(A.ii.D[0])}, C2 ${r0(A.ii.D[1])}, C3 ${r0(A.ii.D[2])}, C4 ${r0(A.ii.D[3])}. În indice intră C2 ${r0(Math.min(A.ii.D[1],A.ii.D[0]))} și C3 ${r0(Math.min(A.ii.D[2],A.ii.D[0]))}.`);
  const sc=[["De bază",{}],["Medie geometrică",{geo:true}],["Accent pe acces",{w:PRE.user}],["Accent pe dezagregare",{w:PRE.detail}],["Doar tabele (notă ≥ 2)",{strict:true}]];
  const res=sc.map(([l,o])=>{const r=analyse(C,Y,{geo:false,w:PRE.eq,...o});return [l,r.nat,r.intl]});
  $("#sBody").innerHTML=res.map(r=>`<tr><td>${r[0]}</td><td class="num">${r0(r[1])} ${r[1]==null?"":pill(r[1])}</td><td class="num">${r0(r[2])} ${pill(r[2])}</td></tr>`).join("");
@@ -493,8 +493,8 @@ $('#basketSearch').addEventListener('input',filterBasket);
 $('#countrySearch').addEventListener('input',renderCountries);
 $('#countrySort').addEventListener('change',renderCountries);
 $('#countryRows').addEventListener('click',e=>{const button=e.target.closest('[data-country]');if(!button)return;pickEu(button.dataset.country);toast(`Analiza a fost actualizată: ${NAMES[C]}.`)});
-$('#exportCountries').addEventListener('click',()=>downloadCsv(`statonauts-tari-${Y}.csv`,[['tara','an','scor_national','scor_international','D1_international','D2_international','D3_international','D4_international'],...countryResults().map(({c,a})=>[NAMES[c],Y,a.nat??'necodificat',a.intl,...a.ii.D])]));
-$('#exportAnalysis').addEventListener('click',()=>{const a=analyse(C,Y);downloadCsv(`statonauts-${C}-${Y}.csv`,[['tara','an','canal','scor_compus','D1','D2','D3','D4','ponderi','medie','prag_celule_mici','snapshot'],...[['national',a.nat,a.ni],['international',a.intl,a.ii]].map(([channel,score,ind])=>[NAMES[C],Y,channel,score??'necodificat',...(ind?ind.D:['','','','']),W.join('|'),GEO?'geometrica':'aritmetica',$('#thr').value,'2026-11-24'])])});
+$('#exportCountries').addEventListener('click',()=>downloadCsv(`statonauts-tari-${Y}.csv`,[['tara','an','indice_canal_national','indice_canal_international','C1_international','C2_international','C3_international','C4_international'],...countryResults().map(({c,a})=>[NAMES[c],Y,a.nat??'necodificat',a.intl,...a.ii.D])]));
+$('#exportAnalysis').addEventListener('click',()=>{const a=analyse(C,Y);downloadCsv(`statonauts-${C}-${Y}.csv`,[['tara','an','canal','indice_canal','C1','C2','C3','C4','ponderi','medie','prag_celule_mici','snapshot'],...[['national',a.nat,a.ni],['international',a.intl,a.ii]].map(([channel,score,ind])=>[NAMES[C],Y,channel,score??'necodificat',...(ind?ind.D:['','','','']),W.join('|'),GEO?'geometrica':'aritmetica',$('#thr').value,'2026-11-24'])])});
 const themeButton=$('#themeToggle');
 function applyTheme(theme){document.documentElement.dataset.theme=theme;themeButton.textContent=theme==='dark'?'Temă luminoasă':'Temă întunecată';themeButton.setAttribute('aria-label',theme==='dark'?'Activează tema luminoasă':'Activează tema întunecată')}
 applyTheme(store.get('incnav-theme')||'light');themeButton.addEventListener('click',()=>{const theme=document.documentElement.dataset.theme==='dark'?'light':'dark';applyTheme(theme);store.set('incnav-theme',theme)});

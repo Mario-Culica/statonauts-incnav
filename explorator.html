@@ -18,7 +18,7 @@
 <aside class="sidebar" aria-label="Navigare principală">
 <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">s<span>·</span></span><span>statonauts<small>INCNAV · DATA EXPLORER</small></span></a>
 <div class="workspace-label">SPAȚIUL DE ANALIZĂ</div><a class="home-link" href="index.html">Pagina de pornire</a>
-<nav class="side-nav"><a href="#start" class="active">Privire de ansamblu</a><a href="#harta">Explorează România</a><a href="#ue">Compară țările</a><a href="#cos">Statistici și surse</a><a href="#scanner">Scannerul FAIR</a><a href="#d1">Cei patru indicatori</a><a href="#protectie">Protecția datelor</a><a href="#scor">Simulează scorul</a><a href="#codare">Codează o țară</a><a href="#metoda">Metoda exploratorului</a><a href="laborator.html">Laborator Team 4 · D1–D7</a><a href="analiza.html">Analiza completă · teste și grafice</a><a href="surse.html">Biblioteca de dovezi</a></nav>
+<nav class="side-nav"><a href="#start" class="active">Privire de ansamblu</a><a href="#harta">Explorează România</a><a href="#ue">Compară țările</a><a href="#cos">Statistici și surse</a><a href="#scanner">Scannerul FAIR</a><a href="#d1">Cei patru indicatori</a><a href="#protectie">Protecția datelor</a><a href="#scor">Simulează indicele</a><a href="#codare">Codează o țară</a><a href="#metoda">Metoda exploratorului</a><a href="laborator.html">Laborator · scorul D1–D7</a><a href="analiza.html">Analiza completă · teste și grafice</a><a href="surse.html">Biblioteca de dovezi</a></nav>
 <div class="sidebar-bottom"><div class="pilot-label">PILOT ROMÂNIA</div><p>Mai multă vizibilitate.<br>Decizii mai bine informate.</p><a href="metodologie.html">Metodologie</a><br><a href="surse.html">Biblioteca de surse</a><span>UNHCR Datathon 2026</span></div>
 </aside>
 <main class="wrap" id="main-content">
@@ -32,17 +32,17 @@
     <div class="ctl"><label for="selY">Anul de referință</label><select id="selY"><option>2022</option><option>2023</option><option>2024</option><option>2025</option><option selected>2026</option></select></div>
     <p class="ctl-note" id="ctlNote"></p>
   </div>
-  <p class="framework-note">Cadru Statonauts D1–D4 · 13 statistici. Pentru analiza separată cu șapte indicatori și 333 de dovezi, deschide <a href="laborator.html">Laboratorul Team 4</a>.</p><div class="overview-label"><h2>Imaginea de ansamblu</h2><span id="analysisContext">România · 2026</span></div><div class="gap" id="gapBox"></div><div class="panel overview-chart"><div class="chart-heading"><div><h3>Patru perspective asupra datelor</h3><p class="muted">Indicatori individuali, înainte de plafonarea în scorul compus.</p></div><div class="legend"><span><i class="sw" style="background:var(--c0)"></i>Național</span><span><i class="sw" style="background:var(--accent)"></i>Internațional</span></div></div><div id="overviewIndicators" class="overview-indicators"></div></div>
+  <p class="framework-note"><b>Comparația canalelor · C1–C4, 13 statistici.</b> Aici aceleași statistici sunt notate o dată pe canalul național și o dată pe cel internațional (Eurostat, UNHCR), ca să se vadă decalajul dintre ele. Scorul dimensiunii IncNav pentru România este unul singur, <a href="laborator.html">D1–D7 = 54,6</a>; C1–C4 sunt instrumentul de diagnostic din spatele lui D1, D2, D3 și D4.</p><div class="overview-label"><h2>Imaginea de ansamblu</h2><span id="analysisContext">România · 2026</span></div><div class="gap" id="gapBox"></div><div class="panel overview-chart"><div class="chart-heading"><div><h3>Patru perspective asupra datelor</h3><p class="muted">Indicatori individuali, înainte de plafonarea în indicele de canal.</p></div><div class="legend"><span><i class="sw" style="background:var(--c0)"></i>Național</span><span><i class="sw" style="background:var(--accent)"></i>Internațional</span></div></div><div id="overviewIndicators" class="overview-indicators"></div></div>
   <div class="qs" id="qs"></div>
   <nav class="toc" aria-label="Salt la un indicator">
-    <a href="#harta">Harta României</a><a href="#cos">Coșul EGRISS</a><a href="#scanner">Scannerul</a><a href="#d1">Disponibilitate</a><a href="#d2">Format și metadate</a><a href="#d3">Actualitate</a><a href="#d4">Dezagregare</a><a href="#protectie">Protecție</a><a href="#scor">Scor</a><a href="#ue">31 de țări</a><a href="#codare">Codează o țară</a><a href="#metoda">Metodă</a>
+    <a href="#harta">Harta României</a><a href="#cos">Coșul EGRISS</a><a href="#scanner">Scannerul</a><a href="#d1">Disponibilitate</a><a href="#d2">Format și metadate</a><a href="#d3">Actualitate</a><a href="#d4">Dezagregare</a><a href="#protectie">Protecție</a><a href="#scor">Indice</a><a href="#ue">31 de țări</a><a href="#codare">Codează o țară</a><a href="#metoda">Metodă</a>
   </nav>
 </header>
 
 <section id="harta">
   <div class="sec-head">
     <h2>Harta României: ce se poate afla în fiecare județ</h2>
-    <p class="muted">Alege un oraș sau apasă pe un județ ca să-l aduci în prim-plan. Pe hartă apar doar date publicate oficial. Câți beneficiari de protecție temporară trăiesc în fiecare județ nu publică nicio instituție, deși în România sunt 226.710 (Eurostat, septembrie 2026). Golurile de pe hartă sunt chiar constatarea indicatorului D4.</p>
+    <p class="muted">Alege un oraș sau apasă pe un județ ca să-l aduci în prim-plan. Pe hartă apar doar date publicate oficial. Câți beneficiari de protecție temporară trăiesc în fiecare județ nu publică nicio instituție, deși în România sunt 226.710 (Eurostat, septembrie 2026). Golurile de pe hartă sunt chiar constatarea indicatorului C4.</p>
   </div>
   <p class="muted" id="mapOff" hidden>Harta pe județe e disponibilă doar pentru România. Alege România din selectorul de sus.</p>
   <div id="mapOn" style="display:grid;gap:14px">
@@ -64,7 +64,7 @@
   <div class="sec-head">
     <h2>Coșul de statistici de bază</h2>
     <p class="muted">Numitorul tuturor indicatorilor e o listă fixă de 13 statistici. Fiecare corespunde unei statistici de stoc sau de flux din cadrul statistic EGRISS: IRRS pentru refugiați, solicitanți de azil și protecție temporară, IROSS pentru apatrizi. Recomandarea corespunzătoare apare sub numele fiecărei statistici. Așa, fiecare țară e evaluată față de același standard, nu față de ce a ales ea să publice.</p>
-    <p class="muted">EGRISS cere și cum să fie publicate: IROSS (§338) spune că autoritățile naționale ar trebui să publice statisticile online, cu metadate detaliate, la intervale regulate. Când nu există o platformă națională, datele se trimit la UNHCR și la ceilalți actori internaționali (§339). De aici vin D1–D3 și separarea canalului național de cel internațional. IRRS cere ca diseminarea să fie transparentă, la timp și accesibilă, cu protecția confidențialității, de unde vine poarta.</p>
+    <p class="muted">EGRISS cere și cum să fie publicate: IROSS (§338) spune că autoritățile naționale ar trebui să publice statisticile online, cu metadate detaliate, la intervale regulate. Când nu există o platformă națională, datele se trimit la UNHCR și la ceilalți actori internaționali (§339). De aici vin C1–C3 și separarea canalului național de cel internațional. IRRS cere ca diseminarea să fie transparentă, la timp și accesibilă, cu protecția confidențialității, de unde vine poarta.</p>
   </div>
   <div class="panel" style="display:grid;gap:6px">
     <h3>Ce nu intră în coș, și de ce</h3>
@@ -82,7 +82,7 @@
 <section id="scanner">
   <div class="sec-head">
     <h2>Scannerul: de unde vin notele</h2>
-    <p class="muted">Notele din coș nu sunt date „din ochi”. Un script parcurge automat cataloagele publice, caută cuvintele-cheie (azil, refugiat, protecție, apatrid, imigrant, cetățenie, Ucraina) și verifică fiecare sursă găsită după principiile FAIR. Rezultatele alimentează D1 (ce există), D2 (format și metadate) și D3 (cât de des și cât de repede apare). Scriptul se poate rula din nou oricând, de exemplu lunar, și scrie un snapshot datat.</p>
+    <p class="muted">Notele din coș nu sunt date „din ochi”. Un script parcurge automat cataloagele publice, caută cuvintele-cheie (azil, refugiat, protecție, apatrid, imigrant, cetățenie, Ucraina) și verifică fiecare sursă găsită după principiile FAIR. Rezultatele alimentează C1 (ce există), C2 (format și metadate) și C3 (cât de des și cât de repede apare). Scriptul se poate rula din nou oricând, de exemplu lunar, și scrie un snapshot datat.</p>
   </div>
   <div class="tiles4">
     <div class="panel tile"><b>1.939</b><span>matrice INS Tempo scanate. 37 conțin cuvintele-cheie, dar doar 2 privesc populațiile EGRISS, și amândouă numără centre de cazare, nu persoane.</span></div>
@@ -119,19 +119,19 @@
 
 <section id="d1">
   <div class="sec-head">
-    <h2><span class="idx">D1</span>Disponibilitate publică</h2>
+    <h2><span class="idx">C1</span>Disponibilitate publică</h2>
     <p class="muted">Indicatorul propus de UNHCR în Background paper: ponderea statisticilor oficiale despre aceste populații care sunt disponibile online pe portaluri naționale sau în publicații oficiale.</p>
   </div>
-  <code class="formula">D1 = statistici din coș publicate oficial (notă ≥ 1) / 13 × 100</code>
+  <code class="formula">C1 = statistici din coș publicate oficial (notă ≥ 1) / 13 × 100</code>
   <div class="inds" id="d1Box"></div>
 </section>
 
 <section id="d2">
   <div class="sec-head">
-    <h2><span class="idx">D2</span>Format prelucrabil și metadate</h2>
+    <h2><span class="idx">C2</span>Format prelucrabil și metadate</h2>
     <p class="muted">Al doilea indicator UNHCR: ponderea statisticilor publicate în format prelucrabil, cu metadate potrivite. Metadatele au patru verificări: definiția populației, perioada de referință, data publicării și licența sau sursa.</p>
   </div>
-  <code class="formula">D2 = media pe statisticile disponibile a (½ × prelucrabil + ½ × verificări de metadate / 4) × 100</code>
+  <code class="formula">C2 = media pe statisticile disponibile a (½ × prelucrabil + ½ × verificări de metadate / 4) × 100</code>
   <div class="inds" id="d2Box"></div>
   <div class="panel" id="pairsPanel" style="display:grid;gap:10px">
     <h3>Explică metadatele diferențele dintre surse?</h3>
@@ -143,10 +143,10 @@
 
 <section id="d3">
   <div class="sec-head">
-    <h2><span class="idx">D3</span>Actualitate și frecvență</h2>
+    <h2><span class="idx">C3</span>Actualitate și frecvență</h2>
     <p class="muted">Răspunde la întrebarea UNHCR „cât de des sunt actualizate statisticile?”. Fiecare statistică disponibilă primește o notă pentru frecvență (lunar 3, trimestrial 2, anual sau semestrial 1, ocazional 0) și una pentru întârziere (până la 31 de zile 3, până la 92 de zile 2, până la un an 1, peste un an 0). Ca în ODIN (indicatorul ODD 17.18.1), un an contează complet doar dacă are date pentru majoritatea perioadelor: cel puțin 7 din 12 luni sau 3 din 4 trimestre.</p>
   </div>
-  <code class="formula">D3 = media pe statisticile disponibile a (frecvență × acoperire + întârziere) / 6 × 100</code>
+  <code class="formula">C3 = media pe statisticile disponibile a (frecvență × acoperire + întârziere) / 6 × 100</code>
   <div class="inds" id="d3Box"></div>
   <div class="panel chart" id="timelinePanel" style="display:grid;gap:10px">
     <h3>Cât a durat publicarea fiecărui set IGI, din 2014 până azi</h3>
@@ -158,19 +158,19 @@
 
 <section id="d4">
   <div class="sec-head">
-    <h2><span class="idx">D4</span>Dezagregare</h2>
+    <h2><span class="idx">C4</span>Dezagregare</h2>
     <p class="muted">Răspunde la întrebarea UNHCR „cât de detaliat pot fi dezagregate datele?”. Ținta ODD 17.18 cere explicit date dezagregate după statutul migratoriu, vârstă, sex, dizabilitate și localizare geografică. Matricea are 4 populații și 5 dimensiuni, adică 19 celule aplicabile, pentru că cetățenia nu se aplică apatrizilor. Geografia înseamnă primul nivel administrativ, ca în ODIN (în România, județul). În fiecare celulă, stânga e canalul național și dreapta cel internațional.</p>
   </div>
   <div class="legend"><span><i class="sw" style="background:var(--c3s);border:1px solid var(--c3)"></i>publicat</span><span><i class="sw" style="background:var(--sunk);border:1px solid var(--line)"></i>lipsă</span></div>
   <div class="tbl" style="padding:12px"><div class="mx" id="mx"></div></div>
-  <code class="formula">D4 = celule publicate / 19 celule aplicabile × 100</code>
+  <code class="formula">C4 = celule publicate / 19 celule aplicabile × 100</code>
   <div class="inds" id="d4Box"></div>
 </section>
 
 <section id="protectie">
   <div class="sec-head">
     <h2>Protecție: poarta „do no harm”</h2>
-    <p class="muted">IncNav cere ca diseminarea să fie „confidentiality-protected”. Protecția nu se adună la scor, pentru că mai multe date nu compensează un risc de identificare. Funcționează ca o poartă: dacă tabelele publicate conțin celule mici neprotejate, țara nu poate primi categoria „foarte ridicat”, oricât de mult publică.</p>
+    <p class="muted">IncNav cere ca diseminarea să fie „confidentiality-protected”. Protecția nu se adună la indice, pentru că mai multe date nu compensează un risc de identificare. Funcționează ca o poartă: dacă tabelele publicate conțin celule mici neprotejate, țara nu poate primi categoria „foarte ridicat”, oricât de mult publică.</p>
   </div>
   <div id="gateBox"></div>
   <div id="heatWrap" style="display:grid;gap:10px">
@@ -187,8 +187,8 @@
 
 <section id="scor">
   <div class="sec-head">
-    <h2>Scorul și categoria IncNav</h2>
-    <p class="muted">Media celor patru indicatori, apoi poarta de protecție. D2 și D3 se calculează pe statisticile disponibile, cum cere UNHCR, dar în scor nu pot depăși D1. Regula vine din ODIN (fișa ODD 17.18.1): un element nu poate avea scor mai mare decât acoperirea, ca să nu fie umflat de câteva statistici bine publicate. Categoriile IncNav sunt: sub 25 foarte scăzut, 25–49 scăzut, 50–74 ridicat, 75 sau peste foarte ridicat. Aceleași praguri se aplică fiecărui indicator, pentru că toți sunt ponderi dintr-un total (din coș, din celule sau din punctajul maxim), deci 75 înseamnă peste tot „trei sferturi din ce ar trebui”.</p>
+    <h2>Indicele de canal</h2>
+    <p class="muted">Media celor patru indicatori de canal, apoi poarta de protecție. Indicele compară canalele între ele; nu este scorul dimensiunii (acela este D1–D7). C2 și C3 se calculează pe statisticile disponibile, cum cere UNHCR, dar în indice nu pot depăși C1. Regula vine din ODIN (fișa ODD 17.18.1): un element nu poate avea o valoare mai mare decât acoperirea, ca să nu fie umflat de câteva statistici bine publicate. Categoriile IncNav sunt: sub 25 foarte scăzut, 25–49 scăzut, 50–74 ridicat, 75 sau peste foarte ridicat. Aceleași praguri se aplică fiecărui indicator, pentru că toți sunt ponderi dintr-un total (din coș, din celule sau din punctajul maxim), deci 75 înseamnă peste tot „trei sferturi din ce ar trebui”.</p>
   </div>
   <div class="score" id="scoreBox"></div>
   <div class="grid2">
@@ -218,9 +218,9 @@
   </div>
   <div class="panel comparison-panel">
     <div class="chart-heading"><div><h3>Țările, una lângă alta</h3><p class="muted">Selectează o țară pentru a actualiza întreaga analiză. Ponderile curente se aplică tuturor țărilor.</p></div><button class="btn" id="exportCountries">Descarcă tabelul CSV</button></div>
-    <div class="table-tools"><label class="search-field"><span>Caută o țară</span><input type="search" id="countrySearch" placeholder="Numele țării…"></label><label class="ctl"><span>Ordonează după</span><select id="countrySort"><option value="name">Numele țării</option><option value="score">Scor internațional</option><option value="availability">Disponibilitate internațională</option></select></label><span id="countryCount" class="muted" role="status"></span></div>
-    <div class="tbl"><table><thead><tr><th>Țara</th><th>Național</th><th>Internațional</th><th>D1 · Disponibilitate</th><th>D4 · Dezagregare</th></tr></thead><tbody id="countryRows"></tbody></table></div>
-    <p class="src">Lipsa codării naționale este afișată ca „necodificat”. Nu înseamnă scor zero.</p>
+    <div class="table-tools"><label class="search-field"><span>Caută o țară</span><input type="search" id="countrySearch" placeholder="Numele țării…"></label><label class="ctl"><span>Ordonează după</span><select id="countrySort"><option value="name">Numele țării</option><option value="score">Indice internațional</option><option value="availability">Disponibilitate internațională</option></select></label><span id="countryCount" class="muted" role="status"></span></div>
+    <div class="tbl"><table><thead><tr><th>Țara</th><th>Național</th><th>Internațional</th><th>C1 · Disponibilitate</th><th>C4 · Dezagregare</th></tr></thead><tbody id="countryRows"></tbody></table></div>
+    <p class="src">Lipsa codării naționale este afișată ca „necodificat”. Nu înseamnă zero.</p>
   </div>
   <div style="display:grid;gap:14px">
     <div class="toolbar">
@@ -239,7 +239,7 @@
 <section id="codare">
   <div class="sec-head">
     <h2>Codează canalul național al unei țări</h2>
-    <p class="muted">Codezi țara aleasă pe harta de mai sus sau în selectorul de sus. Canalul internațional se calculează automat din Eurostat pentru toate cele 31 de țări. Canalul național se codează o dată pe an, după protocolul de mai jos. România e codată de echipă. Pentru orice altă țară completezi tabelul, iar scorul se recalculează pe loc. Codarea se păstrează în browserul tău și o poți copia ca CSV.</p>
+    <p class="muted">Codezi țara aleasă pe harta de mai sus sau în selectorul de sus. Canalul internațional se calculează automat din Eurostat pentru toate cele 31 de țări. Canalul național se codează o dată pe an, după protocolul de mai jos. România e codată de echipă. Pentru orice altă țară completezi tabelul, iar indicele se recalculează pe loc. Codarea se păstrează în browserul tău și o poți copia ca CSV.</p>
   </div>
   <div class="toolbar">
     <span style="font-weight:700" id="codeTitle"></span>
@@ -278,10 +278,10 @@
     <div class="panel" style="display:grid;gap:10px">
       <h3>Pe ce se sprijină</h3>
       <ul class="clean">
-        <li><b>IncNav:</b> D1 și D2 sunt exact cei doi indicatori ilustrativi din Background paper, cu numărător și numitor explicite. D3 și D4 răspund la celelalte două întrebări din Task Outline.</li>
+        <li><b>IncNav:</b> C1 și C2 corespund celor doi indicatori ilustrativi din Background paper, cu numărător și numitor explicite. C3 și C4 răspund la celelalte două întrebări din Task Outline. În scorul dimensiunii, ei intră în D1, D2 + D5, D3 și D4.</li>
         <li><b>EGRISS:</b> coșul de 13 statistici urmează populațiile și statisticile de bază din IRRS și IROSS.</li>
         <li><b>ODD 17.18.1 (ODIN):</b> preluăm logica acoperire plus deschidere, regula majorității pentru seriile lunare și trimestriale și geografia la primul nivel administrativ.</li>
-        <li><b>Ținta ODD 17.18:</b> cere date dezagregate după statutul migratoriu, care justifică D4.</li>
+        <li><b>Ținta ODD 17.18:</b> cere date dezagregate după statutul migratoriu, care justifică C4.</li>
         <li><b>GSBPM, faza 7 (Disseminate)</b> și <b>SPI, pilonul 2 (servicii de date)</b>: accesibilitate, metadate, actualitate.</li>
         <li><b>Ce adaugă IncNav:</b> separarea canalului național de cel european, poarta de protecție și coșul specific populațiilor strămutate și apatrizilor. ODIN evaluează doar site-ul institutului de statistică și nu are o categorie pentru aceste populații.</li>
       </ul>
@@ -292,7 +292,7 @@
         <li>Codarea națională depinde de codor. O reducem prin protocol și recodare independentă, dar n-o eliminăm.</li>
         <li>Canalul internațional acoperă doar ce publică Eurostat și UNHCR. Integrarea (muncă, educație, protecție socială) lipsește aproape complet de acolo.</li>
         <li>Eurostat revizuiește cifrele lunare, deci rezultatul e valabil pentru data snapshot-ului.</li>
-        <li>Întârzierea Eurostat e măsurată la data snapshot-ului. Pentru anii trecuți, D3 internațional reflectă acoperirea, nu întârzierea istorică.</li>
+        <li>Întârzierea Eurostat e măsurată la data snapshot-ului. Pentru anii trecuți, C3 internațional reflectă acoperirea, nu întârzierea istorică.</li>
         <li>Poarta de protecție vede doar tabelele publicate, nu și riscul din combinarea lor.</li>
       </ul>
     </div>

@@ -5,3 +5,4 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 @media print{.site-header nav,.button,.filter-bar,.pagination,.subnav{display:none}body{background:#fff}.page-section{padding:25px 0}.site-footer{padding:20px 0}.info-card,.chart-card{break-inside:avoid}.simulation-result{position:static}.landing-hero{background:#fff;color:#000}.hero-art{display:none}}
 .evidence-list{grid-template-columns:minmax(0,1fr)}.evidence-card{min-width:0;overflow-wrap:anywhere}.filter-bar>label{min-width:0}
+.gap-line{font-size:14px;line-height:1.7;color:var(--muted);margin:16px 0 0}.gap-line b{color:var(--ink)}
