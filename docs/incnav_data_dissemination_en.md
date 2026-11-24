@@ -4,52 +4,70 @@ Nov 24, 2026 · Team Statonauts
 
 ## 1. Dimension card
 
+Romania scores **54.6/100 (high)** on the Data Dissemination dimension for reference year 2026 (90% sensitivity range 41.5–69.2). This is the single dimension score. **Why it is not higher:** on the same 13 statistics, a channel comparison (indices C1–C4) gives 43 for the national channel and 66 for the international channel (Eurostat, UNHCR), a 24-point gap. The data exist, but reach the public mainly through international channels.
+
 | Field | Content |
 | --- | --- |
-| Indicators | D1 Public availability; D2 Machine-readable format and metadata; D3 Timeliness and frequency; D4 Disaggregation; plus a do-no-harm gate |
-| Questions answered | Can users find the statistics in an accessible, open format (D1, D2)? How often are they updated (D3)? How far can they be disaggregated (D4)? Are they released without identification risk (gate)? |
-| What it measures | Public dissemination of a fixed basket of 13 core statistics on refugees and other beneficiaries of international protection, asylum seekers, beneficiaries of temporary protection, stateless persons and their integration. Measured separately for the national channel (the country’s institutions) and the international channel (Eurostat, UNHCR). It does not measure whether data are collected (Data Production) or used (Data Use). |
-| Anchor and added value | D1 and D2 are the two illustrative indicators in the IncNav background paper. Each basket item maps to an EGRISS stock or flow statistic (IRRS, IROSS). From ODIN (SDG 17.18.1 metadata): the majority rule for monthly series, the first administrative level for geography, and the rule that an openness element cannot exceed coverage. Added value: the channel gap, the protection gate and a basket specific to displaced and stateless populations. |
-| Data sources | Eurostat API (10 tables), UNHCR Population API, data.gov.ro (CKAN), INS Tempo, IGI press releases, ANOFM. Press articles never count as an official source. |
-| Scoring | Each indicator 0–100: very low under 25, low 25–49, high 50–74, very high 75 or more. Composite = mean of the four, with D2 and D3 capped at D1. If the gate fails, the composite is capped at 74. |
-| Computation | D1 = officially published statistics / 13. D2 = mean over available statistics of (½ machine-readable + ½ metadata checks / 4). D3 = mean of (frequency × coverage + lag) / 6. D4 = published cells / 19 (4 populations × 5 dimensions, citizenship not applicable to stateless persons). |
-| Limitations | National coding depends on the coder (independent recoding pending). Eurostat revises monthly figures. Integration statistics are absent from the international channel. The gate sees published tables, not linkage across them. |
-| Romania result (2026) | National 43 (low); international 66 (high); channel gap 24 points. Sensitivity ranges: national 25–44, international 65–67, gap 23–41, with no change of category. Confidence: medium. Every score has a verified public source; inter-coder agreement is still to be reported. |
+| Indicators | D1 Public availability; D2 Open, machine-readable format; D3 Timeliness and regularity; D4 Disaggregation; D5 Metadata and clarity; D6 Coherence across sources; D7 Findability and access; plus a separate do-no-harm flag |
+| Questions answered | Can users find official statistics on displaced and stateless persons (D1, D7), open them in an open format (D2), get them on time (D3) and at the required level of detail (D4), and read them correctly (D5, D6)? Are they released without identification risk (flag)? |
+| What it measures | Dissemination by the national statistical system of the EGRISS core statistics: S1 asylum applications, S2 first-instance decisions, S3 pending cases, S4 beneficiaries of international protection, S5 temporary protection, S6 stateless persons. National channels are INS (TEMPO and census) and IGI (website and data.gov.ro). Eurostat and UNHCR serve as reference sources. It does not measure whether data are collected (Data Production) or used (Data Use). |
+| Anchor and added value | D1 and D2 are the two illustrative indicators in the IncNav background paper. Anchors: ODIN (openness elements, 0–100 scale, majority rule), World Bank SPI pillar 2, GSBPM phase 7, EGRISS IRRS/IROSS, data.europa.eu MQA. Added value: coverage measured on EGRISS populations, a test of whether the published definition matches the published number (D5, D6), the do-no-harm flag, and the channel comparison, which shows where information is lost. |
+| Data sources | data.gov.ro (CKAN, 144 IGI datasets), IGI website (PDFs, releases), INS TEMPO (1,939 tables) and the 2021 Census, Eurostat API, UNHCR Refugee Data Finder, data.europa.eu (31 countries), a corpus of 116 documents. The evidence inventory has 333 records with URL, access date and HTTP status. Press articles never count as an official source. |
+| Scoring | Each indicator 0–100: very low under 25, low 25–49.9, high 50–74.9, very high 75 or more. Dimension score = equal-weight mean of the seven, stress-tested with 20,000 Monte Carlo draws (Dirichlet weights, thresholds ±5, delay thresholds ±15 days, partial codes ±0.25). |
+| Computation | D1 = core statistics with at least one national release / applicable core statistics. D2 = Σ format weights (full 1, partial 0.5) / applicable statistics. D3 = ½ delay score + ½ periods published / expected (last 12/24 months). D4 = sex, standard age classes, citizenship, location, disability (yes 1, partial 0.5) / 5. D5 = population, concept, period, producer, date, licence, method / 7. D6 = coherence points / 13 cross-checks. D7 = producer link, portal listing, NSO coverage, release calendar, stable access (×2) / 6. |
+| Limitations | Partial codes involve judgement (varied in the Monte Carlo). Eurostat revises monthly figures. The flag sees published tables, not linkage across them. The second coding was AI-assisted; a human coder on a fresh sample is still needed. |
+| Romania result (2026) | **54.6 (high)**, 90% range 41.5–69.2, P(high or above) ≈ 0.68. Confidence: medium. D1, D3, D5 and D6 rest on hard evidence; D2 and D4 involve coding judgement. D3 drives the result, yet the timeliness improvement after 2024 is not statistically significant (p = 0.27). |
+
+| Indicator | Score | Category |
+| --- | --- | --- |
+| D1 Public availability | 67 | high |
+| D2 Open format | 25 | low |
+| D3 Timeliness and regularity | 100 | very high |
+| D4 Disaggregation | 30 | low (+ do-no-harm flag) |
+| D5 Metadata and clarity | 64 | high |
+| D6 Coherence across sources | 46 | low |
+| D7 Findability and access | 50 | high |
+| **Dimension** | **54.6** | **high** |
 
 ## 2. Methodological rationale
 
 We operationalise the indicators UNHCR already proposed and make them comparable across countries and years, adding three elements that existing frameworks lack for these populations.
 
-**Why these indicators.** D1 and D2 are the illustrative Data Dissemination indicators in the background paper. D3 and D4 answer the other two questions of the dimension in the task outline: how often statistics are updated and how far they can be disaggregated. All four have an explicit numerator and denominator.
+**Why these indicators.** D1 and D2 are the illustrative Data Dissemination indicators in the background paper. D3 and D4 answer the other two questions of the dimension in the task outline: how often statistics are updated and how far they can be disaggregated. D5, D6 and D7 ask whether a user finds the statistics and reads them correctly: the published definition, coherence with other official sources, findability. All seven have an explicit numerator and denominator. The channel comparison C1–C4 applies the first four questions to both channels, as a diagnostic.
 
-**A common denominator anchored in EGRISS.** A fixed basket of 13 core statistics stops a country from being scored only on what it chose to publish. Each item maps to an EGRISS stock or flow statistic (for example, persons admitted for temporary protection, stock and flow, IRRS). EGRISS also sets the dissemination standard: IROSS §338 asks national authorities to publish official statistics online, with detailed metadata, at regular intervals (D1–D3). IROSS §339 treats sharing with UNHCR as the fallback when no national platform exists, which motivates measuring the two channels separately. The IRRS summary asks for disaggregation by sex and age (D4) and for transparent, timely, accessible and confidential dissemination (the gate).
+**A common denominator anchored in EGRISS.** The D1–D7 score uses the EGRISS core statistics applicable to the country (six for Romania). The channel comparison uses a fixed basket of 13 core statistics, which stops a country from being scored only on what it chose to publish. Each item maps to an EGRISS stock or flow statistic (for example, persons admitted for temporary protection, stock and flow, IRRS). EGRISS also sets the dissemination standard: IROSS §338 asks national authorities to publish official statistics online, with detailed metadata, at regular intervals (D1–D3, D5). IROSS §339 treats sharing with UNHCR as the fallback when no national platform exists, which motivates measuring the two channels separately. The IRRS summary asks for disaggregation by sex and age (D4) and for transparent, timely, accessible and confidential dissemination (the do-no-harm flag).
 
 | Framework | What we take | What we add for displaced and stateless populations |
 | --- | --- | --- |
 | ODIN (SDG 17.18.1) | coverage plus openness; majority rule (7 of 12 months, 3 of 4 quarters); first administrative level; an element cannot exceed coverage | ODIN has no category for refugees, asylum or statelessness and only assesses the NSO website |
 | SPI, pillar 2 (data services) | accessibility, timeliness, metadata | the national versus international channel |
 | GSBPM, phase 7 (Disseminate) | release, metadata | the do-no-harm gate |
-| SDG target 17.18 | disaggregation by migratory status, age, sex, disability, location | the 19-cell D4 matrix |
+| SDG target 17.18 | disaggregation by migratory status, age, sex, disability, location | D4 on five dimensions; the 19-cell C4 matrix |
 
-**Three methodological choices.** (1) The channel gap: what a local user finds on national portals versus what an analyst finds at Eurostat. (2) Protection as a gate, not a score: more data cannot compensate for identification risk. (3) Quality capped at coverage, following ODIN: without the cap, Romania would score 47 instead of 43 by publishing a few statistics well.
+**Three methodological choices.** (1) One dimension score, D1–D7, with the channel gap as its diagnostic: what a local user finds on national portals versus what an analyst finds at Eurostat explains why D1, D2 and D4 are low. (2) Protection as a flag, not a score: more data cannot compensate for identification risk, so small cells are reported separately; in the channel index a failing gate caps the value at 74. (3) In the channel index, quality is capped at coverage, following ODIN: without the cap, Romania’s national channel would be 47 instead of 43.
 
-**Alternatives considered.** Counting published tables (rewards quantity, not coverage); applying ODIN directly (no EGRISS definitions, no small-cell check); a user survey (valid but not reproducible within the datathon); unequal weights (tested in the sensitivity analysis; the gap stays at 23–41 points, so equal weights are kept).
+**Alternatives considered.** Counting published tables (rewards quantity, not coverage); applying ODIN directly (no EGRISS definitions, no small-cell check); a user survey (valid but not reproducible within the datathon); two dimension scores, national and international (rejected: IncNav assesses the national system; the international channel is a benchmark); unequal weights (tested: D1–D7 stays “high” in about two thirds of draws and the channel gap stays at 23–41 points, so equal weights are kept); a geometric mean (49.6, low; reported as sensitivity, together with dropping D3 the only change of category).
 
 ## 3. Romania pilot
 
-The indicators are feasible with public data: all 13 statistics could be coded for Romania and the international channel is computed automatically. Romania sends its data to Eurostat but publishes it in fragments at home. Interactive tool: [Can anyone find out?](https://claude.ai/artifact/4n4a6T5oXF1A7tmbN3R58z) (Romanian interface).
+The indicators are feasible with public data: all 13 statistics could be coded for Romania and the international channel is computed automatically. Romania sends its data to Eurostat but publishes it in fragments at home. Interactive tool: the site in this repository (`index.html`, Romanian interface).
 
-| Indicator | National | International |
+**Channel comparison (C1–C4): where the gaps come from.** The channel indices are not a second dimension score and are not combined with it. C1 feeds D1, C2 feeds D2 and D5, C3 feeds D3, C4 feeds D4.
+
+| Channel index | National | International |
 | --- | --- | --- |
-| D1 Availability | 46 (6 of 13) | 69 (9 of 13) |
-| D2 Format and metadata | 54 (3 of 6 machine-readable); 46 in the composite | 100; 69 in the composite |
-| D3 Timeliness | 58; 46 in the composite | 69 |
-| D4 Disaggregation | 32 (6 of 19 cells) | 58 (11 of 19 cells) |
+| C1 Availability | 46 (6 of 13) | 69 (9 of 13) |
+| C2 Format and metadata | 54 (3 of 6 machine-readable); 46 in the index | 100; 69 in the index |
+| C3 Timeliness | 58; 46 in the index | 69 |
+| C4 Disaggregation | 32 (6 of 19 cells) | 58 (11 of 19 cells) |
 | Gate | fails (5 of 38 non-zero cells under 5 persons in IGI files) | passes (rounded to 5) |
-| Composite | **43, low** | **66, high** |
+| Channel index | **43, low** (25–44) | **66, high** (65–67) |
+
+The channel gap is 24 points and stays within 23–41 in every sensitivity scenario.
 
 **Findings.**
 
+- The dimension score is 54.6 (high): IGI releases are fast and regular once found (D3 = 100), but weak on open format (D2 = 25), disaggregation (D4 = 30), coherence (D6 = 46) and findability (D7 = 50).
 - Only 6 of 13 statistics are officially published nationally, and only 1 as a full machine-readable table with the required detail (temporary protection granted, IGI monthly XLSX); 2 more are machine-readable but measure another concept (the Ukrainian-only asylum sheet, the census). Asylum decisions appear only in the IGI 2024 evaluation (PDF: 724 positive, Eurostat 745) and are absent from the 2025 analysis; the temporary protection stock appears only in the IGI 2025 annual analysis (PDF) and press releases; employment only in an ANOFM PDF; stateless persons only in the 2021 census.
 - The monthly IGI “asylum applications” sheet on data.gov.ro counts, in most months, Ukrainian citizens only, and the file never says so. From January 2025 to June 2026 it shows 1–6 applications a month, matching Eurostat’s Ukrainian applications (0–5) while the Eurostat total is 50–150. In September and October 2026 it shows 303 and 201, against 305 and 200 Ukrainian applications at Eurostat. Read as a total, it undercounts by more than 90%.
 - The same temporary protection number carries two definitions. The IGI 2025 analysis describes 201,890 as permits issued or reissued since the start of the conflict (cumulative); Eurostat publishes exactly 201,890 as the stock on 31 December 2025.
@@ -60,7 +78,7 @@ The indicators are feasible with public data: all 13 statistics could be coded f
 
 * The IGI definition of the temporary protection figure changed between reports: 162,147 for 2024, 9.8% below the Eurostat stock (179,735), but identical to Eurostat for 2025. Neither report defines it.
 * Findability: on data.gov.ro, searching “refugiați” (refugees) returns 482 results and no IGI dataset in the top 50; “apatrizi” (stateless) returns one unrelated result. Only technical terms (“azil”, “protecție temporară”) lead to IGI.
-* On the international channel the 31 countries score within 61–69 (six distinct values), so a comparison with the World Bank SPI is not a meaningful validity test (ρ = 0.45; 0.39 without Iceland). The UNHCR SEIS survey is kept as supplementary evidence for Romania but excluded from the score, so all countries are scored the same way.
+* On the international channel the 31 countries’ channel indices fall within 61–69 (six distinct values), so a comparison with the World Bank SPI is not a meaningful validity test (ρ = 0.45; 0.39 without Iceland). The UNHCR SEIS survey is kept as supplementary evidence for Romania but excluded from the channel index, so all countries are scored the same way.
 
 **Scalability.** The international channel runs automatically for 31 EU and EEA countries and the years 2022–2026. On this channel countries look alike because Eurostat harmonises the data; real differences appear only on the national channel, which is coded once a year with the protocol in section 4. Internally displaced persons (IRIS) do not apply to Romania: UNHCR reports 0 IDPs for every year from 2018 to 2025.
 
@@ -74,7 +92,7 @@ Every result can be rebuilt from public APIs with the scripts and rules below, f
 2. For the national channel, look up each of the 13 statistics on official national portals only. An AI agent (`cod/agent_prompt.md`) may do the first pass; a person checks every score and link.
 3. Code each statistic with the rules below and record the link and access date.
 4. A second team member recodes independently in `cod/fisa_recodare.csv`; `cod/kappa.ps1` reports exact agreement, Cohen’s kappa and quadratic-weighted kappa. The script is tested (identical codings give 1.00; one disagreement in 13 gives 0.76).
-5. Check national tables for non-zero cells under 5 persons (gate).
+5. Check national tables for non-zero cells under 5 persons (do-no-harm flag).
 6. Enter the coding in the tool (“Codează canalul național”) and export it as CSV.
 
 | Item | Values | Rule |
@@ -87,7 +105,7 @@ Every result can be rebuilt from public APIs with the scripts and rules below, f
 | Coverage in year | 0–1 | as in ODIN: 1 if most months or quarters have data, otherwise the share covered |
 | Dimensions | age, sex, citizenship, county, disability | ticked only if published for that statistic |
 
-**Audit corrections made before submission.** The protection stock first used `migr_resvas` (all valid permits) and now uses `migr_resvalid` with reasons refugee status and subsidiary protection. National decisions and education were downgraded to “not published” because the sources found did not contain them. A second check against a parallel evidence archive, verified at source, then restored the temporary protection stock (IGI 2025 analysis), added the 2021 census for stateless persons, scored the IGI asylum sheet 2 because it covers Ukrainians only, confirmed the Maramureș centre at Șomcuta Mare, and restored national asylum decisions (score 1) from the IGI 2024 evaluation. The UNHCR SEIS survey was then removed from Romania’s international score so that all 31 countries are scored on the same sources. City coordinates come from Wikidata. The scanner’s first run matched “azil” inside “străzilor” (streets) and now matches word starts only.
+**Audit corrections made before submission.** The protection stock first used `migr_resvas` (all valid permits) and now uses `migr_resvalid` with reasons refugee status and subsidiary protection. National decisions and education were downgraded to “not published” because the sources found did not contain them. A second check against a parallel evidence archive, verified at source, then restored the temporary protection stock (IGI 2025 analysis), added the 2021 census for stateless persons, scored the IGI asylum sheet 2 because it covers Ukrainians only, confirmed the Maramureș centre at Șomcuta Mare, and restored national asylum decisions (score 1) from the IGI 2024 evaluation. The UNHCR SEIS survey was then removed from Romania’s international channel index so that all 31 countries are scored on the same sources. The channel comparison was then renamed C1–C4 and used as the diagnostic of the single D1–D7 dimension score (54.6). City coordinates come from Wikidata. The scanner’s first run matched “azil” inside “străzilor” (streets) and now matches word starts only.
 
 ## 5. Bonus: extension to other dimensions
 
@@ -97,8 +115,8 @@ The same basket and channel split carry over to the other IncNav dimensions, sta
 | --- | --- | --- | --- |
 | Governance and Standards | SDG 17.18.2: statistics law compliant with the 10 Fundamental Principles; for EU countries, compliance with the European Statistics Code of Practice is treated as equivalent | Check whether the statistics law and the national statistical strategy name displaced and stateless populations, and how many of the 13 statistics have a designated producer | General compliance says nothing about these populations |
 | Data Financing | SDG 17.18.3 (PARIS21): national statistical plan fully funded and under implementation | The basket becomes a checklist: how many statistics are budgeted in the plan or in funded programmes | Budgets are rarely published per statistic |
-| Data Use | national strategies, the SDG Voluntary National Review, Global Compact on Refugees reporting | The AI-assisted protocol searches documents for citations of the 13 statistics and their source, scored 0–3 as in D1 | Citation is not the same as use in decisions |
-| Data Production | SDG indicators to be disaggregated by migrant status, for example 8.8.2; census and household surveys | Apply the D4 matrix to sources instead of publications: which sources can identify protection status. The Tempo scan already shows no INS matrix does | Microdata are not public, so the check uses questionnaires and metadata |
+| Data Use | national strategies, the SDG Voluntary National Review, Global Compact on Refugees reporting | The AI-assisted protocol searches documents for citations of the 13 statistics and their source, scored 0–3 as in C1. First result: in four policy documents only 3 of 24 statistical statements name their source | Citation is not the same as use in decisions |
+| Data Production | SDG indicators to be disaggregated by migrant status, for example 8.8.2; census and household surveys | Apply the C4/D4 matrix to sources instead of publications: which sources can identify protection status. The Tempo scan already shows no INS matrix does | Microdata are not public, so the check uses questionnaires and metadata |
 
 ## Sources
 
