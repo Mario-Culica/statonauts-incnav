@@ -11,7 +11,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Public+Sans:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="explorer-base.css">
 
-<link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="app.css"><link rel="stylesheet" href="modern.css"><link rel="stylesheet" href="assistant.css">
 </head>
 <body>
 <a class="skip-link" href="#start">Sari la conținut</a>
@@ -32,7 +32,7 @@
     <div class="ctl"><label for="selY">Anul de referință</label><select id="selY"><option>2022</option><option>2023</option><option>2024</option><option>2025</option><option selected>2026</option></select></div>
     <p class="ctl-note" id="ctlNote"></p>
   </div>
-  <p class="framework-note"><b>Comparația canalelor · C1–C4, 13 statistici.</b> Aici aceleași statistici sunt notate o dată pe canalul național și o dată pe cel internațional (Eurostat, UNHCR), ca să se vadă decalajul dintre ele. Scorul dimensiunii IncNav pentru România este unul singur, <a href="laborator.html">D1–D7 = 54,6</a>; C1–C4 sunt instrumentul de diagnostic din spatele lui D1, D2, D3 și D4.</p><div class="overview-label"><h2>Imaginea de ansamblu</h2><span id="analysisContext">România · 2026</span></div><div class="gap" id="gapBox"></div><div class="panel overview-chart"><div class="chart-heading"><div><h3>Patru perspective asupra datelor</h3><p class="muted">Indicatori individuali, înainte de plafonarea în indicele de canal.</p></div><div class="legend"><span><i class="sw" style="background:var(--c0)"></i>Național</span><span><i class="sw" style="background:var(--accent)"></i>Internațional</span></div></div><div id="overviewIndicators" class="overview-indicators"></div></div>
+  <p class="framework-note"><b>Comparația canalelor · C1–C4, 13 statistici.</b> Aici aceleași statistici sunt notate o dată pe canalul național și o dată pe cel internațional (Eurostat, UNHCR), ca să se vadă decalajul dintre ele. Scorul dimensiunii IncNav pentru România este unul singur, <a href="laborator.html">D1–D7 = 49,8</a>; C1–C4 sunt instrumentul de diagnostic din spatele lui D1, D2, D3 și D4.</p><div class="overview-label"><h2>Imaginea de ansamblu</h2><span id="analysisContext">România · 2026</span></div><div class="gap" id="gapBox"></div><div class="panel overview-chart"><div class="chart-heading"><div><h3>Patru perspective asupra datelor</h3><p class="muted">Indicatori individuali, înainte de plafonarea în indicele de canal.</p></div><div class="legend"><span><i class="sw" style="background:var(--c0)"></i>Național</span><span><i class="sw" style="background:var(--accent)"></i>Internațional</span></div></div><div id="overviewIndicators" class="overview-indicators"></div></div>
   <div class="qs" id="qs"></div>
   <nav class="toc" aria-label="Salt la un indicator">
     <a href="#harta">Harta României</a><a href="#cos">Coșul EGRISS</a><a href="#scanner">Scannerul</a><a href="#d1">Disponibilitate</a><a href="#d2">Format și metadate</a><a href="#d3">Actualitate</a><a href="#d4">Dezagregare</a><a href="#protectie">Protecție</a><a href="#scor">Indice</a><a href="#ue">31 de țări</a><a href="#codare">Codează o țară</a><a href="#metoda">Metodă</a>
@@ -330,5 +330,5 @@
 
 <script src="explorer.js" defer></script>
 
-</body>
+<script src="reveal.js" defer></script><script src="data/asistent/judete.js" defer></script><script src="assistant.js" defer></script></body>
 </html>

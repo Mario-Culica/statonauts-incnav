@@ -1,4 +1,4 @@
-/* Adapted from the supplied Team 4 app: unchanged scoring rules and interventions. */
+/* Adapted from the supplied app (archive IncNav_Team4_complet.zip). Same rules and interventions, plus one Statonauts correction: D3 is capped at D1 (ODIN rule). */
 function createTeam4Engine(D){
   const STATS = [["S1", "Asylum applications (flow)"], ["S2", "First-instance decisions"], ["S3", "Pending applications (stock)"], ["S4", "Refugees & intl. protection beneficiaries (stock)"], ["S5", "Temporary protection or similar (stock)"], ["S6", "Stateless persons (stock)"], ["S7", "Internally displaced persons (stock)"]];
   const DIMS = [["sex", "Sex"], ["age", "Age, standard classes"], ["cit", "Citizenship / country of origin"], ["loc", "Sub-national location"], ["dis", "Disability (e.g. Washington Group)"]];
@@ -38,7 +38,10 @@ function createTeam4Engine(D){
     const d2 = 100 * app.reduce((a, [k]) => a + ({ 0: 0, 1: 0, 2: .5, 3: 1 })[best(k)], 0) / n;
     const hasStruct = app.some(([k]) => best(k) >= 2);
     const reg = st.exp > 0 ? Math.min(1, st.pub / st.exp) : 0;
-    const d3 = hasStruct ? 100 * (0.5 * lagScore(+st.lag) + 0.5 * reg) : 0;
+    const d3raw = hasStruct ? 100 * (0.5 * lagScore(+st.lag) + 0.5 * reg) : 0;
+    // Statonauts: regula ODIN (fișa ODD 17.18.1) – un element de calitate nu poate depăși acoperirea.
+    // Actualitatea se măsoară doar pe seriile care există, deci e plafonată la disponibilitate (D1).
+    const d3 = Math.min(d3raw, d1);
     const d4 = 100 * DIMS.reduce((a, [k]) => a + TRI[st.dims[k]], 0) / DIMS.length;
     const d5 = 100 * META.reduce((a, [k]) => a + TRI[st.meta[k]], 0) / META.length;
     const pts = st.coh.map(cohPts).filter(v => v != null);
@@ -47,7 +50,7 @@ function createTeam4Engine(D){
     const r1 = x => x == null ? null : Math.round(x * 10) / 10;  // same rounding as analysis/pipeline.py
     const v = { D1: r1(d1), D2: r1(d2), D3: r1(d3), D4: r1(d4), D5: r1(d5), D6: r1(d6), D7: r1(d7) };
     const vals = Object.values(v).filter(x => x != null);
-    return { ind: v, dim: vals.reduce((a, b) => a + b, 0) / vals.length, hasStruct };
+    return { ind: v, dim: vals.reduce((a, b) => a + b, 0) / vals.length, hasStruct, d3raw: r1(d3raw) };
   }
   const E = {score,romania};
   const base = E.romania(), b0 = E.score(base).dim;

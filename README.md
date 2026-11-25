@@ -4,7 +4,7 @@ Echipa **Statonauts**, UNHCR Datathon 2026 „Counted in”, dimensiunea IncNav 
 
 **Întrebarea:** poate cineva să afle, din surse publice, câți refugiați, solicitanți de azil, beneficiari de protecție temporară și apatrizi sunt într-o țară și cum trăiesc?
 
-**Rezultatul pentru România (2026):** scorul dimensiunii Data Dissemination este **54,6/100** (ridicat; interval de sensibilitate 90%: 41,5–69,2), din șapte indicatori D1–D7. **De ce nu e mai mare:** pe aceleași 13 statistici, comparația canalelor (C1–C4) dă **43** pentru canalul național și **66** pentru cel internațional (Eurostat, UNHCR), un **decalaj de 24 de puncte** (23–41 la sensibilitate). Datele există, dar ajung public mai ales prin canale internaționale.
+**Rezultatul pentru România (2026):** scorul dimensiunii Data Dissemination este **49,8/100** (scăzut, la limita cu „ridicat”; interval de sensibilitate 90%: 39,7–58,8), din șapte indicatori D1–D7, cu D3 plafonat la D1 după regula ODIN. **De ce nu e mai mare:** pe aceleași 13 statistici, comparația canalelor (C1–C4) dă **43** pentru canalul național și **66** pentru cel internațional (Eurostat, UNHCR), un **decalaj de 24 de puncte** (23–41 la sensibilitate). Datele există, dar ajung public mai ales prin canale internaționale.
 
 Toate cifrele sunt reale, extrase și verificate la sursă pe 24 noiembrie 2026. Nicio valoare nu e simulată. Unde o sursă nu publică nimic scriem „nepublicat”, nu 0.
 
@@ -42,7 +42,7 @@ Fiecare cifră are sursa exactă în [`cod/registru_surse.md`](cod/registru_surs
 
 ## Indicatorii
 
-**Scorul dimensiunii (D1–D7, publicarea națională):** D1 disponibilitate publică, D2 format deschis, D3 actualitate și regularitate, D4 dezagregare, D5 metadate, D6 coerență între surse, D7 găsibilitate și acces. Scorul este media celor șapte; celulele mici sunt un semnal separat (do no harm). Definițiile sunt în `metodologie.html`.
+**Scorul dimensiunii (D1–D7, publicarea națională):** D1 disponibilitate publică, D2 format deschis, D3 actualitate și regularitate, D4 dezagregare, D5 metadate, D6 coerență între surse, D7 găsibilitate și acces. Scorul este media celor șapte, cu D3 plafonat la D1 (regula ODIN: actualitatea, măsurată doar pe seriile care există, nu poate depăși disponibilitatea); celulele mici sunt un semnal separat (do no harm). Definițiile sunt în `metodologie.html`.
 
 **Comparația canalelor (C1–C4, diagnostic pe 13 statistici, național vs internațional):**
 
@@ -63,7 +63,7 @@ Eurostat (CC BY 4.0), UNHCR Refugee Data Finder (CC BY 4.0), IGI pe data.gov.ro 
 
 ## English summary
 
-Team **Statonauts**, UNHCR Datathon 2026, IncNav Data Dissemination dimension, Romania pilot. Romania scores **54.6/100** on the dimension (D1–D7; 90% sensitivity range 41.5–69.2). A channel comparison on the same 13 statistics (C1–C4) explains why: **43** on the national channel vs **66** on the international channel (Eurostat, UNHCR), a **24-point gap**. Open `index.html` for the interactive tool (Romanian interface), `deck/en/index.html` for the English pitch and `docs/incnav_data_dissemination_en.md` for the dimension card and methodological rationale. All figures are real and were checked at source on 24 November 2026; see `cod/registru_surse.md`.
+Team **Statonauts**, UNHCR Datathon 2026, IncNav Data Dissemination dimension, Romania pilot. Romania scores **49.8/100** on the dimension (D1–D7, low, on the threshold with high; 90% sensitivity range 39.7–58.8; D3 capped at D1 under the ODIN rule). A channel comparison on the same 13 statistics (C1–C4) explains why: **43** on the national channel vs **66** on the international channel (Eurostat, UNHCR), a **24-point gap**. Open `index.html` for the interactive tool (Romanian interface), `deck/en/index.html` for the English pitch and `docs/incnav_data_dissemination_en.md` for the dimension card and methodological rationale. All figures are real and were checked at source on 24 November 2026; see `cod/registru_surse.md`.
 
 ## Versiunea locală extinsă
 
@@ -84,9 +84,9 @@ python3 -m http.server 8765 --bind 127.0.0.1
 
 Deschide http://127.0.0.1:8765/. Nu sunt necesare dependențe suplimentare.
 
-Datele Team 4 importate sunt în `data/team4/`. `data/provenance.json` consemnează cele 86 de fișiere, hashurile SHA-256 și potrivirea cu arhiva furnizată. Figura `N5_topicuri_ro.png` nu este publicată, iar topicul T7 din `nlp_rezultate.json` este redactat: ambele conțineau nume de persoane. Fișierele au fost copiate din pachetul local `UNHCR_Datathon_2026_Eurostat_RO` și comparate cu `IncNav_Team4_complet.zip`.
+Datele importate din arhiva echipei (`IncNav_Team4_complet.zip`) sunt în `data/team4/`. `data/provenance.json` consemnează cele 86 de fișiere, hashurile SHA-256 și potrivirea cu arhiva furnizată. Figura `N5_topicuri_ro.png` nu este publicată, iar topicul T7 din `nlp_rezultate.json` este redactat: ambele conțineau nume de persoane. Fișierele au fost copiate din pachetul local `UNHCR_Datathon_2026_Eurostat_RO` și comparate cu `IncNav_Team4_complet.zip`.
 
-`team4-engine.js` adaptează funcțiile de calcul și intervențiile din aplicația furnizată, păstrând regulile. Verificarea de regresie reproduce 54,6 la bază și 97,1 după toate intervențiile. Indicii de canal C1–C4 nu se combină numeric cu scorul D1–D7; ei explică decalajul.
+`team4-engine.js` adaptează funcțiile de calcul și intervențiile din aplicația furnizată, păstrând regulile. Singura modificare față de aplicația furnizată: D3 e plafonat la D1 (regula ODIN), deci scorul de bază e 49,8 în loc de 54,6; după toate intervențiile rămâne 97,1. Sensibilitatea recalculată cu plafon e în `scripts/sensibilitate_plafon_odin.js`. Indicii de canal C1–C4 nu se combină numeric cu scorul D1–D7; ei explică decalajul.
 
 
 ### Reconstruirea paginii de analiză
@@ -96,4 +96,4 @@ python3 scripts/build_analysis.py
 node --test tests/team4.test.cjs
 ```
 
-Generatorul folosește doar ieșirile Team 4 deja importate. Nu recoltează date și nu pretinde să refacă analizele statistice. Pagina explică diferențele dintre rezultatele originale atunci când două rulări sau rezumate dau valori diferite. Rezultatele H6 retrase și limitele validării asistate de AI sunt marcate explicit.
+Generatorul folosește doar ieșirile Statonauts deja importate. Nu recoltează date și nu pretinde să refacă analizele statistice. Pagina explică diferențele dintre rezultatele originale atunci când două rulări sau rezumate dau valori diferite. Rezultatele H6 retrase și limitele validării asistate de AI sunt marcate explicit.

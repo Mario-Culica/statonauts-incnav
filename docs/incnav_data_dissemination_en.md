@@ -4,7 +4,7 @@ Nov 24, 2026 · Team Statonauts
 
 ## 1. Dimension card
 
-Romania scores **54.6/100 (high)** on the Data Dissemination dimension for reference year 2026 (90% sensitivity range 41.5–69.2). This is the single dimension score. **Why it is not higher:** on the same 13 statistics, a channel comparison (indices C1–C4) gives 43 for the national channel and 66 for the international channel (Eurostat, UNHCR), a 24-point gap. The data exist, but reach the public mainly through international channels.
+Romania scores **49.8/100 (low, on the threshold with high)** on the Data Dissemination dimension for reference year 2026 (90% sensitivity range 39.7–58.8). This is the single dimension score. **Why it is not higher:** on the same 13 statistics, a channel comparison (indices C1–C4) gives 43 for the national channel and 66 for the international channel (Eurostat, UNHCR), a 24-point gap. The data exist, but reach the public mainly through international channels.
 
 | Field | Content |
 | --- | --- |
@@ -13,21 +13,21 @@ Romania scores **54.6/100 (high)** on the Data Dissemination dimension for refer
 | What it measures | Dissemination by the national statistical system of the EGRISS core statistics: S1 asylum applications, S2 first-instance decisions, S3 pending cases, S4 beneficiaries of international protection, S5 temporary protection, S6 stateless persons. National channels are INS (TEMPO and census) and IGI (website and data.gov.ro). Eurostat and UNHCR serve as reference sources. It does not measure whether data are collected (Data Production) or used (Data Use). |
 | Anchor and added value | D1 and D2 are the two illustrative indicators in the IncNav background paper. Anchors: ODIN (openness elements, 0–100 scale, majority rule), World Bank SPI pillar 2, GSBPM phase 7, EGRISS IRRS/IROSS, data.europa.eu MQA. Added value: coverage measured on EGRISS populations, a test of whether the published definition matches the published number (D5, D6), the do-no-harm flag, and the channel comparison, which shows where information is lost. |
 | Data sources | data.gov.ro (CKAN, 144 IGI datasets), IGI website (PDFs, releases), INS TEMPO (1,939 tables) and the 2021 Census, Eurostat API, UNHCR Refugee Data Finder, data.europa.eu (31 countries), a corpus of 116 documents. The evidence inventory has 333 records with URL, access date and HTTP status. Press articles never count as an official source. |
-| Scoring | Each indicator 0–100: very low under 25, low 25–49.9, high 50–74.9, very high 75 or more. Dimension score = equal-weight mean of the seven, stress-tested with 20,000 Monte Carlo draws (Dirichlet weights, thresholds ±5, delay thresholds ±15 days, partial codes ±0.25). |
-| Computation | D1 = core statistics with at least one national release / applicable core statistics. D2 = Σ format weights (full 1, partial 0.5) / applicable statistics. D3 = ½ delay score + ½ periods published / expected (last 12/24 months). D4 = sex, standard age classes, citizenship, location, disability (yes 1, partial 0.5) / 5. D5 = population, concept, period, producer, date, licence, method / 7. D6 = coherence points / 13 cross-checks. D7 = producer link, portal listing, NSO coverage, release calendar, stable access (×2) / 6. |
+| Scoring | Each indicator 0–100: very low under 25, low 25–49.9, high 50–74.9, very high 75 or more. Dimension score = equal-weight mean of the seven, with D3 capped at D1 (ODIN rule: a quality element cannot exceed coverage), stress-tested with 20,000 Monte Carlo draws (Dirichlet weights, thresholds ±5, delay thresholds ±15 days, partial codes ±0.25). |
+| Computation | D1 = core statistics with at least one national release / applicable core statistics. D2 = Σ format weights (full 1, partial 0.5) / applicable statistics. D3 = ½ delay score + ½ periods published / expected (last 12/24 months); in the score, D3 ≤ D1. D4 = sex, standard age classes, citizenship, location, disability (yes 1, partial 0.5) / 5. D5 = population, concept, period, producer, date, licence, method / 7. D6 = coherence points / 13 cross-checks. D7 = producer link, portal listing, NSO coverage, release calendar, stable access (×2) / 6. |
 | Limitations | Partial codes involve judgement (varied in the Monte Carlo). Eurostat revises monthly figures. The flag sees published tables, not linkage across them. The second coding was AI-assisted; a human coder on a fresh sample is still needed. |
-| Romania result (2026) | **54.6 (high)**, 90% range 41.5–69.2, P(high or above) ≈ 0.68. Confidence: medium. D1, D3, D5 and D6 rest on hard evidence; D2 and D4 involve coding judgement. D3 drives the result, yet the timeliness improvement after 2024 is not statistically significant (p = 0.27). |
+| Romania result (2026) | **49.8 (low, on the threshold)**, 90% range 39.7–58.8, P(high or above) ≈ 0.50; without the ODIN cap on D3 it would be 54.6. Confidence: medium. D1, D3, D5 and D6 rest on hard evidence; D2 and D4 involve coding judgement. Without the cap, D3 would drive the result, yet the timeliness improvement after 2024 is not statistically significant (p = 0.27). |
 
 | Indicator | Score | Category |
 | --- | --- | --- |
 | D1 Public availability | 67 | high |
 | D2 Open format | 25 | low |
-| D3 Timeliness and regularity | 100 | very high |
+| D3 Timeliness and regularity | 66.7 (computed 100, capped at D1) | high |
 | D4 Disaggregation | 30 | low (+ do-no-harm flag) |
 | D5 Metadata and clarity | 64 | high |
 | D6 Coherence across sources | 46 | low |
 | D7 Findability and access | 50 | high |
-| **Dimension** | **54.6** | **high** |
+| **Dimension** | **49.8** | **low, on the threshold** |
 
 ## 2. Methodological rationale
 
@@ -44,9 +44,9 @@ We operationalise the indicators UNHCR already proposed and make them comparable
 | GSBPM, phase 7 (Disseminate) | release, metadata | the do-no-harm gate |
 | SDG target 17.18 | disaggregation by migratory status, age, sex, disability, location | D4 on five dimensions; the 19-cell C4 matrix |
 
-**Three methodological choices.** (1) One dimension score, D1–D7, with the channel gap as its diagnostic: what a local user finds on national portals versus what an analyst finds at Eurostat explains why D1, D2 and D4 are low. (2) Protection as a flag, not a score: more data cannot compensate for identification risk, so small cells are reported separately; in the channel index a failing gate caps the value at 74. (3) In the channel index, quality is capped at coverage, following ODIN: without the cap, Romania’s national channel would be 47 instead of 43.
+**Three methodological choices.** (1) One dimension score, D1–D7, with the channel gap as its diagnostic: what a local user finds on national portals versus what an analyst finds at Eurostat explains why D1, D2 and D4 are low. (2) Protection as a flag, not a score: more data cannot compensate for identification risk, so small cells are reported separately; in the channel index a failing gate caps the value at 74. (3) Quality is capped at coverage, following ODIN, in both measures: in the dimension score D3 cannot exceed D1 (without the cap Romania would score 54.6 instead of 49.8), and in the channel index C2 and C3 cannot exceed C1 (47 instead of 43).
 
-**Alternatives considered.** Counting published tables (rewards quantity, not coverage); applying ODIN directly (no EGRISS definitions, no small-cell check); a user survey (valid but not reproducible within the datathon); two dimension scores, national and international (rejected: IncNav assesses the national system; the international channel is a benchmark); unequal weights (tested: D1–D7 stays “high” in about two thirds of draws and the channel gap stays at 23–41 points, so equal weights are kept); a geometric mean (49.6, low; reported as sensitivity, together with dropping D3 the only change of category).
+**Alternatives considered.** Counting published tables (rewards quantity, not coverage); applying ODIN directly (no EGRISS definitions, no small-cell check); a user survey (valid but not reproducible within the datathon); two dimension scores, national and international (rejected: IncNav assesses the national system; the international channel is a benchmark); unequal weights (tested: D1–D7 comes out “high” in about half of the draws, so it sits on the threshold and the channel gap stays at 23–41 points, so equal weights are kept); a geometric mean (46.9, low; reported as sensitivity; with D3 capped, 8 of 13 aggregation variants give “low” and 5 give “high”).
 
 ## 3. Romania pilot
 
@@ -67,7 +67,7 @@ The channel gap is 24 points and stays within 23–41 in every sensitivity scena
 
 **Findings.**
 
-- The dimension score is 54.6 (high): IGI releases are fast and regular once found (D3 = 100), but weak on open format (D2 = 25), disaggregation (D4 = 30), coherence (D6 = 46) and findability (D7 = 50).
+- The dimension score is 49.8 (low, on the threshold): IGI releases are fast and regular once found (D3 computed at 100, capped at D1 = 66.7 because only 4 of 6 statistics are published), but weak on open format (D2 = 25), disaggregation (D4 = 30), coherence (D6 = 46) and findability (D7 = 50).
 - Only 6 of 13 statistics are officially published nationally, and only 1 as a full machine-readable table with the required detail (temporary protection granted, IGI monthly XLSX); 2 more are machine-readable but measure another concept (the Ukrainian-only asylum sheet, the census). Asylum decisions appear only in the IGI 2024 evaluation (PDF: 724 positive, Eurostat 745) and are absent from the 2025 analysis; the temporary protection stock appears only in the IGI 2025 annual analysis (PDF) and press releases; employment only in an ANOFM PDF; stateless persons only in the 2021 census.
 - The monthly IGI “asylum applications” sheet on data.gov.ro counts, in most months, Ukrainian citizens only, and the file never says so. From January 2025 to June 2026 it shows 1–6 applications a month, matching Eurostat’s Ukrainian applications (0–5) while the Eurostat total is 50–150. In September and October 2026 it shows 303 and 201, against 305 and 200 Ukrainian applications at Eurostat. Read as a total, it undercounts by more than 90%.
 - The same temporary protection number carries two definitions. The IGI 2025 analysis describes 201,890 as permits issued or reissued since the start of the conflict (cumulative); Eurostat publishes exactly 201,890 as the stock on 31 December 2025.
@@ -105,7 +105,7 @@ Every result can be rebuilt from public APIs with the scripts and rules below, f
 | Coverage in year | 0–1 | as in ODIN: 1 if most months or quarters have data, otherwise the share covered |
 | Dimensions | age, sex, citizenship, county, disability | ticked only if published for that statistic |
 
-**Audit corrections made before submission.** The protection stock first used `migr_resvas` (all valid permits) and now uses `migr_resvalid` with reasons refugee status and subsidiary protection. National decisions and education were downgraded to “not published” because the sources found did not contain them. A second check against a parallel evidence archive, verified at source, then restored the temporary protection stock (IGI 2025 analysis), added the 2021 census for stateless persons, scored the IGI asylum sheet 2 because it covers Ukrainians only, confirmed the Maramureș centre at Șomcuta Mare, and restored national asylum decisions (score 1) from the IGI 2024 evaluation. The UNHCR SEIS survey was then removed from Romania’s international channel index so that all 31 countries are scored on the same sources. The channel comparison was then renamed C1–C4 and used as the diagnostic of the single D1–D7 dimension score (54.6). City coordinates come from Wikidata. The scanner’s first run matched “azil” inside “străzilor” (streets) and now matches word starts only.
+**Audit corrections made before submission.** The protection stock first used `migr_resvas` (all valid permits) and now uses `migr_resvalid` with reasons refugee status and subsidiary protection. National decisions and education were downgraded to “not published” because the sources found did not contain them. A second check against a parallel evidence archive, verified at source, then restored the temporary protection stock (IGI 2025 analysis), added the 2021 census for stateless persons, scored the IGI asylum sheet 2 because it covers Ukrainians only, confirmed the Maramureș centre at Șomcuta Mare, and restored national asylum decisions (score 1) from the IGI 2024 evaluation. The UNHCR SEIS survey was then removed from Romania’s international channel index so that all 31 countries are scored on the same sources. The channel comparison was then renamed C1–C4 and used as the diagnostic of the single D1–D7 dimension score. Finally, D3 was capped at D1 under the ODIN rule already used in the channel index, so the dimension score is 49.8 (low, on the threshold; 90% range 39.7–58.8) instead of 54.6. City coordinates come from Wikidata. The scanner’s first run matched “azil” inside “străzilor” (streets) and now matches word starts only.
 
 ## 5. Bonus: extension to other dimensions
 

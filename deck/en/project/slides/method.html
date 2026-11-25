@@ -1,13 +1,15 @@
 <section id="method">
-<h2>How it is calculated</h2>
-<table class="rise" style="--i:0;font-size:28px">
-<tr><th style="width:26%">Indicator</th><th style="width:48%">Computation</th><th style="width:26%">Very high when</th></tr>
-<tr><td>D1 Availability</td><td>officially published statistics / 13</td><td>at least 10 of 13</td></tr>
-<tr><td>D2 Format and metadata</td><td>½ machine-readable + ½ metadata (4 checks)</td><td>almost all CSV or API, documented</td></tr>
-<tr><td>D3 Timeliness</td><td>(frequency × coverage + lag) / 6</td><td>monthly, released within 31 days</td></tr>
-<tr><td>D4 Disaggregation</td><td>published cells / 19 (population × dimension)</td><td>at least 15 of 19, including county</td></tr>
-<tr><td>Protection gate</td><td>non-zero cells under 5 persons, unprotected</td><td>if any, the score stops at 74</td></tr>
+<h2>How it is computed</h2>
+<table class="rise" style="--i:0;font-size:29px">
+<tr><th style="width:30%">Indicator</th><th style="width:52%">Computation, on the 6 EGRISS core statistics</th><th style="width:18%">Romania</th></tr>
+<tr><td>D1 Availability</td><td>statistics with a national release / 6</td><td>66.7</td></tr>
+<tr><td>D2 Open format</td><td>fully structured 1, partial 0.5 / 6</td><td>25</td></tr>
+<tr><td>D3 Timeliness</td><td>½ delay + ½ regularity, capped at D1</td><td>66.7 (computed 100)</td></tr>
+<tr><td>D4 Disaggregation</td><td>sex, age, citizenship, county, disability / 5</td><td>30</td></tr>
+<tr><td>D5 Metadata</td><td>7 elements: population, concept, period, producer, date, licence, method</td><td>64.3</td></tr>
+<tr><td>D6 Coherence</td><td>13 cross-checks with Eurostat</td><td>46.2</td></tr>
+<tr><td>D7 Findability</td><td>6 checks: link, portal, NSO, calendar, stable access ×2</td><td>50</td></tr>
 </table>
-<p class="lead rise" style="--i:1">IncNav categories: under 25, 25–49, 50–74, 75+. From ODIN (SDG 17.18.1): a year counts only with most months covered (7 of 12), and in the composite D2 and D3 cannot exceed D1.</p>
-<aside>4:00 to 5:30. Every indicator is a share of a total, so the same thresholds mean “three quarters of what there should be” everywhere. The coverage rules and the first administrative level come from the ODIN methodology in the SDG 17.18.1 metadata provided by the organisers. The gate is non-compensatory: more data cannot offset an identification risk.</aside>
+<p class="lead rise" style="--i:1">The score is the mean of the seven. From ODIN (SDG 17.18.1): a quality element cannot exceed coverage, so D3 ≤ D1. IncNav categories: under 25, 25–49.9, 50–74.9, 75+.</p>
+<aside>4:00 to 5:30. Every indicator is a share of a total, so the same thresholds mean the same thing everywhere. The cap comes from the ODIN methodology in the SDG 17.18.1 metadata provided by the organisers: timeliness is measured only on the series that exist, and without the cap a country that publishes little but fast would get full marks. For Romania D3 would be 100; capped, it is 66.7.</aside>
 </section>

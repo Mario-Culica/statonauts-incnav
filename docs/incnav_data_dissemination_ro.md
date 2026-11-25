@@ -4,7 +4,7 @@ Nov 24, 2026 · Echipa Statonauts
 
 ## 1. Fișa dimensiunii
 
-România obține **54,6/100 (ridicat)** la dimensiunea Data Dissemination, pentru anul de referință 2026. Intervalul de sensibilitate 90% este 41,5–69,2. Acesta este singurul scor al dimensiunii. **De ce nu e mai mare:** pe aceleași 13 statistici, comparația canalelor (indicii C1–C4) dă 43 pentru canalul național și 66 pentru cel internațional (Eurostat, UNHCR), un decalaj de 24 de puncte. Datele există, dar ajung public mai ales prin canale internaționale. Instrumentul interactiv este site-ul din acest repository (`index.html`).
+România obține **49,8/100 (scăzut, la limita cu „ridicat”)** la dimensiunea Data Dissemination, pentru anul de referință 2026. Intervalul de sensibilitate 90% este 39,7–58,8. Acesta este singurul scor al dimensiunii. **De ce nu e mai mare:** pe aceleași 13 statistici, comparația canalelor (indicii C1–C4) dă 43 pentru canalul național și 66 pentru cel internațional (Eurostat, UNHCR), un decalaj de 24 de puncte. Datele există, dar ajung public mai ales prin canale internaționale. Instrumentul interactiv este site-ul din acest repository (`index.html`).
 
 | Câmp | Conținut |
 | --- | --- |
@@ -13,21 +13,21 @@ România obține **54,6/100 (ridicat)** la dimensiunea Data Dissemination, pentr
 | Ce măsoară | Diseminarea de către sistemul statistic național a statisticilor de bază EGRISS: S1 cereri de azil, S2 decizii în primă instanță, S3 cereri în curs, S4 beneficiari de protecție internațională, S5 protecție temporară, S6 apatrizi. Canalele naționale sunt INS (TEMPO și recensământul), IGI (site și data.gov.ro). Eurostat și UNHCR sunt surse de referință pentru verificări. Nu măsoară dacă datele sunt colectate (Data Production) sau folosite (Data Use). |
 | Ancoră și plus | D1 și D2 sunt cei doi indicatori ilustrativi din Background paper-ul IncNav. Ancore: ODIN (elementele de deschidere, scara 0–100, regula majorității), World Bank SPI pilonul 2, GSBPM faza 7, EGRISS IRRS/IROSS, data.europa.eu MQA. Plusul: acoperirea măsurată pe populațiile EGRISS, verificarea că definiția publicată se potrivește cu cifra publicată (D5, D6), semnalul de protecție și comparația canalelor, care arată unde se pierde informația. |
 | Surse | data.gov.ro (CKAN, 144 de seturi IGI), site-ul IGI (PDF, comunicate), INS TEMPO (1.939 de tabele) și Recensământul 2021, Eurostat (API), UNHCR Refugee Data Finder, data.europa.eu (31 de țări), un corpus de 116 documente. Inventarul are 333 de dovezi, fiecare cu URL, dată de acces și stare HTTP. Presa nu contează ca sursă oficială. |
-| Scorare | Fiecare indicator 0–100. Foarte scăzut sub 25, scăzut 25–49,9, ridicat 50–74,9, foarte ridicat de la 75. Scorul dimensiunii este media cu ponderi egale a celor șapte, testată prin 20.000 de simulări Monte Carlo (ponderi Dirichlet, praguri ±5, praguri de întârziere ±15 zile, coduri parțiale ±0,25). |
-| Calcul | D1 = statistici cu cel puțin o publicare națională / statistici aplicabile. D2 = Σ ponderi de format (complet 1, parțial 0,5) / statistici aplicabile. D3 = ½ scor de întârziere + ½ perioade publicate / perioade așteptate (ultimele 12/24 luni). D4 = sex, vârstă pe clase standard, cetățenie, localizare, dizabilitate (da 1, parțial 0,5) / 5. D5 = populație, concept, perioadă, producător, dată, licență, metodă / 7. D6 = puncte de coerență / 13 verificări. D7 = link de la producător, listare pe portal, acoperire INS, calendar de publicare, stabilitate (×2) / 6. |
+| Scorare | Fiecare indicator 0–100. Foarte scăzut sub 25, scăzut 25–49,9, ridicat 50–74,9, foarte ridicat de la 75. Scorul dimensiunii este media cu ponderi egale a celor șapte, cu D3 plafonat la D1 (regula ODIN: un element de calitate nu poate depăși acoperirea), testată prin 20.000 de simulări Monte Carlo (ponderi Dirichlet, praguri ±5, praguri de întârziere ±15 zile, coduri parțiale ±0,25). |
+| Calcul | D1 = statistici cu cel puțin o publicare națională / statistici aplicabile. D2 = Σ ponderi de format (complet 1, parțial 0,5) / statistici aplicabile. D3 = ½ scor de întârziere + ½ perioade publicate / perioade așteptate (ultimele 12/24 luni); în scor, D3 ≤ D1. D4 = sex, vârstă pe clase standard, cetățenie, localizare, dizabilitate (da 1, parțial 0,5) / 5. D5 = populație, concept, perioadă, producător, dată, licență, metodă / 7. D6 = puncte de coerență / 13 verificări. D7 = link de la producător, listare pe portal, acoperire INS, calendar de publicare, stabilitate (×2) / 6. |
 | Limitări | Codarea nivelurilor parțiale implică judecată (variată în Monte Carlo). Eurostat revizuiește cifrele lunare. Semnalul de protecție vede doar tabelele publicate, nu combinarea lor. A doua codare a fost asistată de AI; e nevoie de un codor uman pe un eșantion nou. |
-| Rezultat România | **54,6 (ridicat)**, interval 90% 41,5–69,2, P(ridicat sau peste) ≈ 0,68. Încredere medie: D1, D3, D5 și D6 se sprijină pe dovezi ferme; D2 și D4 implică judecată de codare. D3 conduce rezultatul, deși îmbunătățirea actualității după 2024 nu este semnificativă statistic (p = 0,27). |
+| Rezultat România | **49,8 (scăzut, la limită)**, interval 90% 39,7–58,8, P(ridicat sau peste) ≈ 0,50; fără plafonul ODIN pe D3 ar fi 54,6. Încredere medie: D1, D3, D5 și D6 se sprijină pe dovezi ferme; D2 și D4 implică judecată de codare. Fără plafon, D3 ar conduce rezultatul, deși îmbunătățirea actualității după 2024 nu este semnificativă statistic (p = 0,27). |
 
 | Indicator | Scor | Categorie |
 | --- | --- | --- |
 | D1 Disponibilitate publică | 67 | ridicat |
 | D2 Format deschis | 25 | scăzut |
-| D3 Actualitate și regularitate | 100 | foarte ridicat |
+| D3 Actualitate și regularitate | 66,7 (calculat 100, plafonat la D1) | ridicat |
 | D4 Dezagregare | 30 | scăzut (+ semnal de protecție) |
 | D5 Metadate și claritate | 64 | ridicat |
 | D6 Coerență între surse | 46 | scăzut |
 | D7 Găsibilitate și acces | 50 | ridicat |
-| **Dimensiunea** | **54,6** | **ridicat** |
+| **Dimensiunea** | **49,8** | **scăzut, la limită** |
 
 ### Comparația canalelor (C1–C4): de unde vin lacunele
 
@@ -92,9 +92,9 @@ Porniți de la indicatorii propuși de UNHCR și îi facem măsurabili, compara�
 - Scorul ODIN aplicat direct: e comparabil, dar nu are definiții EGRISS și nici verificarea celulelor mici.
 - Un sondaj printre utilizatori: e foarte valid, dar nu se poate reproduce și nu se poate face în timpul datathonului.
 - Două scoruri ale dimensiunii (național și internațional): am respins varianta, pentru că IncNav evaluează sistemul național. Păstrăm un singur scor, D1–D7, iar canalul internațional rămâne termen de comparație.
-- Pentru indicele de canal, media simplă fără plafon: am respins-o, pentru că o țară care publică puține statistici, dar bine, ar urca. Cu plafonul ODIN, canalul național al României are 43 în loc de 47.
-- Media geometrică în locul celei aritmetice pentru D1–D7: dă 49,6 (scăzut) și o raportăm la sensibilitate; doar ea și eliminarea D3 schimbă categoria.
-- Ponderi diferite între indicatori: le-am testat în analiza de sensibilitate: scorul D1–D7 rămâne „ridicat” în aproximativ două treimi din simulări, iar decalajul de canal rămâne între 23 și 41 de puncte în toate scenariile, așa că am păstrat ponderile egale.
+- Pentru indicele de canal, media simplă fără plafon: am respins-o, pentru că o țară care publică puține statistici, dar bine, ar urca. Cu plafonul ODIN, canalul național al României are 43 în loc de 47. Aceeași regulă se aplică scorului dimensiunii: D3 nu poate depăși D1, deci România are 49,8 în loc de 54,6.
+- Media geometrică în locul celei aritmetice pentru D1–D7: dă 46,9 (scăzut) și o raportăm la sensibilitate; cu D3 plafonat, opt din cele 13 variante de agregare dau „scăzut” și cinci „ridicat”.
+- Ponderi diferite între indicatori: le-am testat în analiza de sensibilitate: scorul D1–D7 iese „ridicat” în aproximativ jumătate din simulări, deci e la limită, iar decalajul de canal rămâne între 23 și 41 de puncte în toate scenariile, așa că am păstrat ponderile egale.
 
 ## 3. Pilotul România
 
@@ -120,7 +120,7 @@ Indicatorul e fezabil cu date publice: toate cele 13 statistici au putut fi coda
 
 **Constatări.**
 
-- Scorul dimensiunii este 54,6 (ridicat): publicarea IGI e rapidă și regulată odată găsită (D3 = 100), dar slabă la format deschis (D2 = 25), dezagregare (D4 = 30), coerență (D6 = 46) și găsibilitate (D7 = 50).
+- Scorul dimensiunii este 49,8 (scăzut, la limită): publicarea IGI e rapidă și regulată odată găsită (D3 calculat = 100, plafonat la D1 = 66,7, pentru că doar 4 din 6 statistici sunt publicate), dar slabă la format deschis (D2 = 25), dezagregare (D4 = 30), coerență (D6 = 46) și găsibilitate (D7 = 50).
 - Decalajul de canal explică o parte din acest profil: 24 de puncte (43 național, 66 internațional), între 23 și 41 în toate scenariile de sensibilitate.
 - Fișierul lunar IGI cu „cererile de azil” numără, în cele mai multe luni, doar cetățenii ucraineni, iar fișierul nu spune asta. În ianuarie 2025–iunie 2026 are 1–6 cereri pe lună, cât raportează Eurostat pentru ucraineni (0–5), în timp ce totalul Eurostat e de 50–150. În septembrie și octombrie 2026 are 303 și 201, față de 305 și 200 cereri ucrainene la Eurostat. Citit ca total, subestimează cererile cu peste 90%.
 - Aceeași cifră de protecție temporară are două definiții. Analiza IGI 2025 descrie 201.890 drept permise emise sau reemise de la începutul conflictului (cumulat), iar Eurostat publică exact 201.890 ca stoc la 31.12.2025.
@@ -228,15 +228,15 @@ Fiecare cifră folosită în instrument, document și prezentare vine dintr-o su
 | Task Outline | cele trei întrebări ale dimensiunii; livrabilele; criteriile de evaluare | structura D1–D7, C1–C4 și a documentului |
 | Background paper IncNav | cei doi indicatori ilustrativi pentru Data Dissemination | D1 și D2 (și C1, C2) |
 | Scoring sheet | ponderile criteriilor (25, 35, 20, 20) și bonusul | prioritățile metodei și secțiunea 5 |
-| Fișa ODD 17.18.1 (ODIN) | regula majorității (7 din 12 luni, 3 din 4 trimestre); primul nivel administrativ; un element nu poate depăși acoperirea | D3, C3, C4, plafonul din indicele de canal |
+| Fișa ODD 17.18.1 (ODIN) | regula majorității (7 din 12 luni, 3 din 4 trimestre); primul nivel administrativ; un element nu poate depăși acoperirea | plafonul D3 ≤ D1 din scorul dimensiunii, C3, C4, plafonul din indicele de canal |
 | Fișa ODD 17.18.2 | conformitatea legii statisticii cu cele 10 Principii; echivalența cu Codul de practici european | bonus Governance |
 | Fișa ODD 17.18.3 | planul statistic național finanțat și în implementare (PARIS21) | bonus Financing |
 | Fișa ODD 8.8.2 | dezagregarea cerută după sex și statut de migrant | bonus Data Use și Production |
 
-**Corecturi făcute la audit.** (1) Stocul de protecție internațională: tabelul migr\_resvas conținea toate permisele, l-am înlocuit cu migr\_resvalid pe motive de protecție. (2) Deciziile de azil și stocul de protecție temporară la nivel național au devenit „nepublicat”, pentru că sursele IGI găsite nu le conțin. (3) Educația a devenit „nepublicat oficial”, pentru că cifra apare doar în presă. (4) Coordonatele orașelor sunt acum din Wikidata; pentru centrul din Maramureș sursa nu dă localitatea, deci nu o afișăm. (5) Indicele de canal folosește plafonul ODIN, așa că România are 23, nu 43, pe canalul național.
+**Corecturi făcute la audit.** (1) Stocul de protecție internațională: tabelul migr\_resvas conținea toate permisele, l-am înlocuit cu migr\_resvalid pe motive de protecție. (2) Deciziile de azil și stocul de protecție temporară la nivel național au devenit „nepublicat”, pentru că sursele IGI găsite nu le conțin. (3) Educația a devenit „nepublicat oficial”, pentru că cifra apare doar în presă. (4) Coordonatele orașelor sunt acum din Wikidata; pentru centrul din Maramureș sursa nu dă localitatea, deci nu o afișăm. (5) Indicele de canal folosește plafonul ODIN: C2 și C3 nu pot depăși C1.
 
 **Corecturi după a doua verificare (arhiva proiectului paralel, verificată la sursă).** (6) Stocul de protecție temporară la nivel național e publicat în Analiza IGI 2025 și în comunicatul din 14.09.2026, deci nota e 1, nu „nepublicat”. (7) Fișierul IGI cu cererile de azil primește nota 2, pentru că acoperă doar ucrainenii; diferențele față de Eurostat sunt astfel explicate, dar nedocumentate. (8) Apatrizii au o statistică națională: Recensământul 2021 (nota 2, pe sexe și județe). (9) Centrul IGI din Maramureș e la Șomcuta Mare, conform Analizei IGI 2025. Indicele canalului național devine 37 (scăzut), iar decalajul de canal 32 de puncte.
 
-**Corecturi după a treia verificare.** (10) Deciziile de azil primesc nota 1 la nivel național, din Evaluarea IGI pentru 2024. (11) Ancheta UNHCR SEIS nu mai intră în indicele internațional al României, pentru că celelalte 30 de țări nu au o sursă codată manual în acel indice; rămâne sursă suplimentară. Rezultat pentru comparația canalelor: național 43 (scăzut), internațional 66 (ridicat), decalaj 24 de puncte, între 23 și 41 în toate scenariile. (12) Comparația canalelor a fost redenumită C1–C4 și folosită ca diagnostic; scorul dimensiunii este D1–D7 = 54,6.
+**Corecturi după a treia verificare.** (10) Deciziile de azil primesc nota 1 la nivel național, din Evaluarea IGI pentru 2024. (11) Ancheta UNHCR SEIS nu mai intră în indicele internațional al României, pentru că celelalte 30 de țări nu au o sursă codată manual în acel indice; rămâne sursă suplimentară. Rezultat pentru comparația canalelor: național 43 (scăzut), internațional 66 (ridicat), decalaj 24 de puncte, între 23 și 41 în toate scenariile. (12) Comparația canalelor a fost redenumită C1–C4 și folosită ca diagnostic; scorul dimensiunii este D1–D7 = 54,6. (13) D3 e plafonat la D1, după regula ODIN folosită și în indicele de canal: actualitatea măsurată doar pe seriile care există nu poate depăși disponibilitatea. Scorul dimensiunii devine 49,8 (scăzut, la limită), cu intervalul 39,7–58,8.
 
 **Scannerul (verificările FAIR).** Scriptul `cod/scanner.ps1` a parcurs pe 24.11.2026 catalogul INS Tempo (1.939 de matrice, 37 de potriviri, 2 despre populațiile EGRISS, ambele despre centre de cazare), cele 144 de seturi IGI de pe data.gov.ro și 10 tabele Eurostat pentru 31 de țări. Licențele sunt verificate pe paginile oficiale: Eurostat CC BY 4.0 ([nota de copyright](https://ec.europa.eu/eurostat/help/copyright-notice)), UNHCR CC BY 4.0 ([metodologie](https://www.unhcr.org/refugee-statistics/methodology/)), seturile IGI CC BY 4.0 (132) sau OGL-ROU-1.0 (12), în câmpul de licență CKAN. Metadatele INS Tempo nu indică nicio licență. Prima rulare a dat un fals pozitiv („azil” în „străzilor”), corectat prin potrivirea doar la început de cuvânt.
