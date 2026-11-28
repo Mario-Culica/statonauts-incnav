@@ -78,26 +78,24 @@ body.notes .frame aside{display:block;position:absolute;left:0;right:0;bottom:0;
 <div class="frame">
 <section id="hook" class="foot">
 <h2>România trimite datele la Eurostat. Acasă le publică fragmentat.</h2>
-<div class="row" style="align-items:flex-end;gap:96px">
-<div class="col rise" style="--i:0;flex:0 0 auto"><p class="big">49,8</p><p class="small">din 100, scorul dimensiunii (D1–D7)<br>„scăzut”, la limita cu „ridicat”</p></div>
-<div class="col rise" style="--i:1;flex:0 0 auto;gap:8px"><p class="mid nat">43</p><p class="small">canal național</p><p class="mid intl" style="margin-top:16px">66</p><p class="small">prin Eurostat și UNHCR</p></div>
-<div class="col rise" style="--i:2"><p style="font-size:34px"><b>De ce: un decalaj de canal de 24 de puncte.</b> Pe aceleași 13 statistici, un primar sau un ONG local care caută pe portalurile naționale vede mult mai puțin decât un analist care deschide Eurostat.</p></div>
+<div class="row" style="align-items:flex-end;gap:110px">
+<div class="col rise" style="--i:0;flex:0 0 auto"><p class="big">49,8</p><p class="small">din 100, scorul dimensiunii Data Dissemination, din 3 indicatori<br>„scăzut”, la limita cu „ridicat”</p></div>
+<div class="col rise" style="--i:1"><p style="font-size:34px"><b>De ce: sistemul e construit pentru Eurostat.</b> În Programul statistic național 2025, obiectivul fișei IGI e „transmiterea la Eurostat”. Pentru publicul din România, fișa prevede doar un comunicat de presă.</p><p class="small" style="margin-top:20px">Același motiv apare în diagnostic: pe aceleași 13 statistici, un primar care caută pe portalurile naționale vede mult mai puțin decât un analist care deschide Eurostat.</p></div>
 </div>
-<p class="src">Date reale extrase pe 24 nov 2026: Eurostat, UNHCR, IGI (data.gov.ro, Analiza IGI 2025, Evaluarea 2024), INS (Tempo, Recensământul 2021), ANOFM, data.europa.eu.</p>
-<aside>0:45–2:00. Rezultatul principal, spus din prima. Un singur scor al dimensiunii: 49,8 din 100, la limita dintre „scăzut” și „ridicat”. Explicația e decalajul de canal: aceleași populații, aceeași țară, 43 pe canalul național și 66 prin Eurostat și UNHCR. Instituțiile au datele, pentru că le trimit la Eurostat, dar nu le publică la fel de bine acasă. Asta e acționabil: nu cere colectare nouă, cere publicare.</aside>
+<p class="src">Date reale, extrase pe 24–26 nov 2026: Eurostat, UNHCR, IGI, INS (Tempo, Recensământul 2021, PSNA 2025, calendarul 2026), ANOFM, MEC.</p>
+<aside>0:45–2:00. Un singur număr: 49,8 din 100, la limita dintre „scăzut” și „ridicat”. Și o singură explicație, cu dovada oficială: Programul statistic național 2025 spune că lucrarea IGI există ca să transmită datele la Eurostat; pentru publicul din România prevede doar comunicate. Deci nu cerem colectare nouă, cerem publicare acasă. Restul cifrelor sunt în anexă și în aplicație.</aside>
 </section>
 </div>
 <div class="frame">
 <section id="ask">
-<h2>Am pornit de la întrebările UNHCR</h2>
-<div class="grid2" style="grid-template-columns:1fr 1fr;gap:20px 40px">
-<div class="card rise" style="--i:0;padding:26px 32px;gap:8px"><p class="k">D1 Disponibilitate · D7 Găsibilitate</p><p>Sunt statisticile publicate de instituțiile naționale, iar un utilizator le găsește pe căile oficiale?</p></div>
-<div class="card rise" style="--i:1;padding:26px 32px;gap:8px"><p class="k">D2 Format deschis · D5 Metadate</p><p>Sunt prelucrabile (CSV, XLSX, API) și spun pe cine acoperă, ce perioadă, cine le produce și sub ce licență?</p></div>
-<div class="card rise" style="--i:2;padding:26px 32px;gap:8px"><p class="k">D3 Actualitate și regularitate</p><p>Cât de repede și cât de regulat apar seriile naționale?</p></div>
-<div class="card rise" style="--i:3;padding:26px 32px;gap:8px"><p class="k">D4 Dezagregare · D6 Coerență</p><p>Se pot împărți pe sex, vârstă, cetățenie, județ și dizabilitate, iar cifrele se potrivesc cu Eurostat?</p></div>
+<h2>Am pornit de la întrebările UNHCR: 3 indicatori</h2>
+<div class="grid2" style="grid-template-columns:1fr 1fr 1fr;gap:20px 32px">
+<div class="card rise" style="--i:0;padding:28px 30px;gap:12px"><p class="k">I1 Disponibilitate și găsire</p><p>Sunt statisticile publicate de instituțiile naționale, iar un utilizator le găsește pe căile oficiale?</p><p class="small">Componente: D1 Disponibilitate · D7 Găsibilitate</p></div>
+<div class="card rise" style="--i:1;padding:28px 30px;gap:12px"><p class="k">I2 Format deschis și documentat</p><p>Sunt prelucrabile (CSV, XLSX, API), spun pe cine acoperă și ce perioadă, iar cifrele se potrivesc cu Eurostat?</p><p class="small">Componente: D2 Format deschis · D5 Metadate · D6 Coerență</p></div>
+<div class="card rise" style="--i:2;padding:28px 30px;gap:12px"><p class="k">I3 Actualitate și detaliu</p><p>Apar repede și regulat, și se pot împărți pe sex, vârstă, cetățenie, județ și dizabilitate?</p><p class="small">Componente: D3 Actualitate · D4 Dezagregare</p></div>
 </div>
-<p class="lead rise" style="--i:4">Plus un semnal de protecție: tabele publicate fără celule mici care pot identifica oameni.</p>
-<aside>2:00–3:00. D1 și D2 sunt exact cei doi indicatori ilustrativi din Background paper. D3 și D4 răspund la celelalte două întrebări din Task Outline: cât de des și cât de detaliat. D5, D6 și D7 răspund la ce rămâne: poate un utilizator să înțeleagă cifra, să o compare cu Eurostat și să o găsească. Fiecare indicator are numărător și numitor explicite. Protecția nu se adună la scor; o raportăm separat.</aside>
+<p class="lead rise" style="--i:3">Plus un semnal de protecție: tabele publicate fără celule mici care pot identifica oameni.</p>
+<aside>2:00–3:00. Trei indicatori, fiecare legat de un text al organizatorilor. I1 și I2 sunt cei doi indicatori ilustrativi din Background paper: statistici disponibile public și în formate accesibile, cu metadate. I3 răspunde la celelalte două întrebări din Task Outline: cât de des și cât de detaliat. Fiecare indicator are 2–3 componente, fiecare cu numărător și numitor explicite. Protecția nu se adună la scor; o raportăm separat.</aside>
 </section>
 </div>
 <div class="frame">
@@ -117,32 +115,35 @@ body.notes .frame aside{display:block;position:absolute;left:0;right:0;bottom:0;
 <div class="frame">
 <section id="method">
 <h2>Cum se calculează</h2>
-<table class="rise" style="--i:0;font-size:29px">
-<tr><th style="width:30%">Indicator</th><th style="width:52%">Calcul, pe cele 6 statistici de bază EGRISS</th><th style="width:18%">România</th></tr>
-<tr><td>D1 Disponibilitate</td><td>statistici cu publicare națională / 6</td><td>66,7</td></tr>
-<tr><td>D2 Format deschis</td><td>complet structurat 1, parțial 0,5 / 6</td><td>25</td></tr>
-<tr><td>D3 Actualitate</td><td>½ întârziere + ½ regularitate, plafonat la D1</td><td>66,7 (calculat 100)</td></tr>
-<tr><td>D4 Dezagregare</td><td>sex, vârstă, cetățenie, județ, dizabilitate / 5</td><td>30</td></tr>
-<tr><td>D5 Metadate</td><td>7 elemente: populație, concept, perioadă, producător, dată, licență, metodă</td><td>64,3</td></tr>
-<tr><td>D6 Coerență</td><td>13 comparații cu Eurostat</td><td>46,2</td></tr>
-<tr><td>D7 Găsibilitate</td><td>6 verificări: link, portal, INS, calendar, acces stabil ×2</td><td>50</td></tr>
+<table class="rise" style="--i:0;font-size:31px">
+<tr><th style="width:32%">Indicator · componentă</th><th style="width:50%">Calcul, pe cele 6 statistici de bază (selecție pe baza IRRS/IROSS)</th><th style="width:18%">România</th></tr>
+<tr style="background:var(--tealsoft)"><td><b>I1 Disponibilitate și găsire</b></td><td>media componentelor D1, D7</td><td><b>58,4</b></td></tr>
+<tr><td style="padding-left:28px">D1 Disponibilitate</td><td>statistici cu publicare națională / 6</td><td>66,7</td></tr>
+<tr><td style="padding-left:28px">D7 Găsibilitate</td><td>6 verificări: link, portal, INS, calendar, acces stabil ×2</td><td>50</td></tr>
+<tr style="background:var(--tealsoft)"><td><b>I2 Format deschis și documentat</b></td><td>media componentelor D2, D5, D6</td><td><b>45,2</b></td></tr>
+<tr><td style="padding-left:28px">D2 Format deschis</td><td>complet structurat 1, parțial 0,5 / 6</td><td>25</td></tr>
+<tr><td style="padding-left:28px">D5 Metadate</td><td>7 elemente: populație, concept, perioadă, producător, dată, licență, metodă</td><td>64,3</td></tr>
+<tr><td style="padding-left:28px">D6 Coerență</td><td>13 comparații cu Eurostat</td><td>46,2</td></tr>
+<tr style="background:var(--tealsoft)"><td><b>I3 Actualitate și detaliu</b></td><td>media componentelor D3, D4</td><td><b>48,4</b></td></tr>
+<tr><td style="padding-left:28px">D3 Actualitate</td><td>½ întârziere + ½ regularitate, plafonat la D1</td><td>66,7 (calculat 100)</td></tr>
+<tr><td style="padding-left:28px">D4 Dezagregare</td><td>sex, vârstă, cetățenie, județ, dizabilitate / 5</td><td>30</td></tr>
 </table>
-<p class="lead rise" style="--i:1">Scorul e media celor șapte. Din ODIN (ODD 17.18.1): un element de calitate nu poate depăși acoperirea, deci D3 ≤ D1. Categorii IncNav: sub 25, 25–49,9, 50–74,9, 75+.</p>
-<aside>4:00–5:30. Fiecare indicator e o pondere dintr-un total, deci aceleași praguri înseamnă peste tot același lucru. Plafonul vine din metodologia ODIN, din fișa ODD 17.18.1 primită de la organizatori: actualitatea se măsoară doar pe seriile care există, iar fără plafon o țară care publică puțin, dar repede, ar lua nota maximă. La România, D3 ar fi 100; plafonat, e 66,7.</aside>
+<p class="lead rise" style="--i:1">Scorul e media celor 7 componente: <b>49,8</b>. Din ODIN (ODD 17.18.1): un element de calitate nu poate depăși acoperirea, deci D3 ≤ D1. Categorii IncNav: sub 25, 25–49,9, 50–74,9, 75+.</p>
+<aside>4:00–5:30. Fiecare componentă e o pondere dintr-un total, deci aceleași praguri înseamnă peste tot același lucru. Scorul e media celor 7 componente, regula fixată înainte de grupare; media celor 3 indicatori ar fi 50,7, dar nu schimbăm regula după ce am văzut rezultatul. Plafonul vine din metodologia ODIN, din fișa ODD 17.18.1 primită de la organizatori: actualitatea se măsoară doar pe seriile care există, iar fără plafon o țară care publică puțin, dar repede, ar lua nota maximă. La România, D3 ar fi 100; plafonat, e 66,7.</aside>
 </section>
 </div>
 <div class="frame">
 <section id="result" class="foot">
-<h2>De unde vin lacunele: aceleași 13 statistici pe cele două canale</h2>
+<h2>Diagnosticul: aceleași 13 statistici pe cele două canale</h2>
 <div class="col" style="gap:30px">
-<div class="barrow rise" style="--i:0"><p><b>C1</b> Disponibilitate</p><div class="col" style="gap:8px"><div class="track"><div class="fill n" style="width:46%"></div></div><div class="track"><div class="fill" style="width:69%"></div></div></div><div class="col" style="gap:0"><p class="val nat">46</p><p class="val intl">69</p></div></div>
-<div class="barrow rise" style="--i:1"><p><b>C2</b> Format și metadate</p><div class="col" style="gap:8px"><div class="track"><div class="fill n" style="width:54%"></div></div><div class="track"><div class="fill" style="width:100%"></div></div></div><div class="col" style="gap:0"><p class="val nat">54</p><p class="val intl">100</p></div></div>
-<div class="barrow rise" style="--i:2"><p><b>C3</b> Actualitate</p><div class="col" style="gap:8px"><div class="track"><div class="fill n" style="width:58%"></div></div><div class="track"><div class="fill" style="width:69%"></div></div></div><div class="col" style="gap:0"><p class="val nat">58</p><p class="val intl">69</p></div></div>
+<div class="barrow rise" style="--i:0"><p><b>C1</b> Disponibilitate</p><div class="col" style="gap:8px"><div class="track"><div class="fill n" style="width:54%"></div></div><div class="track"><div class="fill" style="width:69%"></div></div></div><div class="col" style="gap:0"><p class="val nat">54</p><p class="val intl">69</p></div></div>
+<div class="barrow rise" style="--i:1"><p><b>C2</b> Format și metadate</p><div class="col" style="gap:8px"><div class="track"><div class="fill n" style="width:52%"></div></div><div class="track"><div class="fill" style="width:100%"></div></div></div><div class="col" style="gap:0"><p class="val nat">52</p><p class="val intl">100</p></div></div>
+<div class="barrow rise" style="--i:2"><p><b>C3</b> Actualitate</p><div class="col" style="gap:8px"><div class="track"><div class="fill n" style="width:54%"></div></div><div class="track"><div class="fill" style="width:69%"></div></div></div><div class="col" style="gap:0"><p class="val nat">54</p><p class="val intl">69</p></div></div>
 <div class="barrow rise" style="--i:3"><p><b>C4</b> Dezagregare</p><div class="col" style="gap:8px"><div class="track"><div class="fill n" style="width:32%"></div></div><div class="track"><div class="fill" style="width:58%"></div></div></div><div class="col" style="gap:0"><p class="val nat">32</p><p class="val intl">58</p></div></div>
 </div>
 <div class="row" style="gap:32px;align-items:center"><p class="tag n">roșu: canal național</p><p class="tag">verde: Eurostat și UNHCR</p><p class="small">În indice, C2 și C3 nu pot depăși C1 (regula ODIN).</p></div>
-<p class="src">Național: 6 din 13 statistici publicate oficial, 3 prelucrabile, 6 din 19 celule de dezagregare. Indice de canal: 43 național, 66 internațional. Legătura cu scorul: C1 → D1, C2 → D2 și D5, C3 → D3, C4 → D4.</p>
-<aside>5:30–7:00. Indicii de canal nu sunt un al doilea scor; ei explică de ce D1, D2 și D4 sunt scăzute. Național doar 6 din 13 statistici. Una singură e un tabel complet și la zi: protecția temporară acordată, în Excel lunar IGI. Fișierul cu cererile de azil numără doar ucrainenii, stocul de protecție temporară apare doar în analiza anuală IGI, deciziile doar în evaluarea IGI pentru 2024 (lipsesc din cea pentru 2025), ocuparea doar în PDF-ul ANOFM, iar apatrizii doar în recensământul din 2021. Ca în ODIN, calitatea nu poate urca peste acoperire în scor. Lipsesc complet stocul de persoane cu protecție, cererile în așteptare și minorii neînsoțiți.</aside>
+<p class="src">Național: 7 din 13 statistici publicate oficial, 3 prelucrabile, 6 din 19 celule de dezagregare. Indice de canal: 48 național, 66 internațional. Legătura cu indicatorii: C1 → D1 (I1), C2 → D2 și D5 (I2), C3 → D3 și C4 → D4 (I3).</p>
+<aside>5:30–7:00. Diagnosticul nu e un al doilea scor; are două părți, canalul (aici) și limba (mai târziu), și explică de ce componentele D1, D2 și D4 sunt scăzute. Național doar 7 din 13 statistici. Una singură e un tabel complet și la zi: protecția temporară acordată, în Excel lunar IGI. Fișierul cu cererile de azil numără doar ucrainenii, stocul de protecție temporară apare doar în analiza anuală IGI, deciziile doar în evaluarea IGI pentru 2024 (lipsesc din cea pentru 2025), ocuparea doar în PDF-ul ANOFM, iar apatrizii doar în recensământul din 2021. Ca în ODIN, calitatea nu poate urca peste acoperire în scor. Lipsesc complet stocul de persoane cu protecție, cererile în așteptare și minorii neînsoțiți.</aside>
 </section>
 </div>
 <div class="frame">
@@ -167,11 +168,11 @@ body.notes .frame aside{display:block;position:absolute;left:0;right:0;bottom:0;
 </div>
 <div style="position:absolute;left:1130px;top:300px;width:662px;display:flex;flex-direction:column;gap:28px">
 <p style="font-size:30px">Câți beneficiari de protecție temporară sunt în fiecare județ <b>nu publică nicio instituție</b>.</p>
-<p style="font-size:28px"><span style="color:#0C6A66"><b>Verde</b></span>: singura cifră pe județe, ucrainenii înregistrați la ANOFM, publicată doar pentru 12 județe. Cele mai multe: Constanța 6.259, București 5.578.</p>
+<p style="font-size:28px"><span style="color:#0C6A66"><b>Verde</b></span>: singura cifră pe județe, ucrainenii înregistrați la ANOFM, publicată doar pentru 12 județe. Cele mai multe: Constanța 6.273, București 5.603.</p>
 <p style="font-size:28px"><span style="color:#A8520A"><b>Triunghiuri</b></span>: cele 6 centre IGI de cazare, 1.100 de locuri.</p>
 <p style="font-size:28px">Hașurat: nimic publicat.</p>
 </div>
-<p class="src">Granițe: Eurostat GISCO NUTS 3. ANOFM, cumulat 24.02.2022–31.08.2026. INS Tempo TCF0311 (2024). Eurostat migr_asytpsm, septembrie 2026.</p>
+<p class="src">Granițe: Eurostat GISCO NUTS 3. ANOFM, cumulat 24.02.2022–31.10.2026. INS Tempo TCF0311 (2024). Eurostat migr_asytpsm, septembrie 2026.</p>
 <aside>8:00–8:45. Harta vine din instrument: în aplicație alegi orașul și județul apare în prim-plan, cu tot ce se știe despre el. Aici e toată țara. Un primar din Cluj nu poate afla câți copii cu protecție temporară are în județ. Dacă IGI ar publica totalul pe județe, rotunjit la multiplu de 5, harta s-ar umple fără niciun risc de identificare.</aside>
 </section>
 </div>
@@ -186,7 +187,7 @@ body.notes .frame aside{display:block;position:absolute;left:0;right:0;bottom:0;
 </div>
 <p class="lead rise" style="--i:4">Măsurat automat din metadatele celor 144 de seturi IGI de pe data.gov.ro. Același calcul merge pe orice portal CKAN.</p>
 <p class="src">Sursă: data.gov.ro, organizația Inspectoratul General pentru Imigrări, câmpul metadata_created, comparat cu sfârșitul perioadei din titlul setului.</p>
-<aside>8:00–9:00. Nu am întrebat pe nimeni cât de repede publică: am citit datele de creare ale fiecărui set și le-am comparat cu perioada pe care o acoperă. Așa D3 se poate recalcula pentru orice an și orice țară cu un portal de date deschise. În instrument poți schimba anul și vezi cum se mută scorul.</aside>
+<aside>8:45–9:30. Nu am întrebat pe nimeni cât de repede publică: am citit datele de creare ale fiecărui set și le-am comparat cu perioada pe care o acoperă. Așa D3 se poate recalcula pentru orice an și orice țară cu un portal de date deschise. În instrument poți schimba anul și vezi cum se mută scorul.</aside>
 </section>
 </div>
 <div class="frame">
@@ -210,7 +211,18 @@ body.notes .frame aside{display:block;position:absolute;left:0;right:0;bottom:0;
 <p class="small">Eurostat rotunjește la multiplu de 5, deci trece.</p>
 </div>
 </div>
-<aside>9:00–10:00. Am pus fișierul IGI lângă totalul Eurostat și lângă cererile ucrainenilor la Eurostat: în majoritatea lunilor coincide cu ucrainenii, iar în august 2026 cu totalul. Fișierul nu spune nicăieri ce acoperă. Asta ține de metadate, nu de calitatea datelor. A doua verificare e do no harm: celulele mici pot identifica o persoană. De aceea România nu poate primi „foarte ridicat” pe canalul național până nu rotunjește sau suprimă.</aside>
+<aside>9:30–9:50. Am pus fișierul IGI lângă totalul Eurostat și lângă cererile ucrainenilor la Eurostat: în majoritatea lunilor coincide cu ucrainenii, iar în august 2026 cu totalul. Fișierul nu spune nicăieri ce acoperă. Asta ține de metadate, nu de calitatea datelor. A doua verificare e do no harm: celulele mici pot identifica o persoană. De aceea România nu poate primi „foarte ridicat” pe canalul național până nu rotunjește sau suprimă.</aside>
+</section>
+</div>
+<div class="frame">
+<section id="lang">
+<h2>Poate citi populația statisticile despre ea?</h2>
+<div class="row" style="gap:64px;align-items:center">
+<div class="col rise" style="--i:0;flex:0 0 auto"><p class="big nat">0 / 7</p><p class="small">statistici naționale publicate<br>și în ucraineană sau engleză</p></div>
+<div class="col rise" style="--i:1"><p style="font-size:32px">IncNav cere formate accesibile, inclusiv limba. Am verificat fiecare publicare națională: toate sunt doar în română. Ucraineana apare doar pe pagina de informare a IGI, fără cifre.</p><p style="font-size:32px;margin-top:24px"><b>Și am întors rezultatele.</b> Concluziile noastre sunt în aplicație, într-o pagină în ucraineană și engleză. EGRISS cere ca rezultatele să fie „împărtășite înapoi” populației.</p></div>
+</div>
+<p class="src">Diagnosticul de limbă (C5), verificat pe 26 nov 2026; nu schimbă scorul. Pagina „UA · EN” din aplicație.</p>
+<aside>9:50–10:15. A doua parte a diagnosticului, cerută explicit de IncNav: limba. Și canalul: în ancheta UNHCR SEIS 2025, refugiații preferă Telegram (67%) și WhatsApp (31%); doar 12% aleg site-urile oficiale, adică exact locul unde statul publică cifrele. Zero din șapte. Și un pas pe care EGRISS îl cere la participare: rezultatele se întorc la oameni. Pagina în ucraineană e deja în aplicație; validarea cu o organizație de refugiați e următorul pas, și nu raportăm rezultate până nu le avem.</aside>
 </section>
 </div>
 <div class="frame">
@@ -222,7 +234,20 @@ body.notes .frame aside{display:block;position:absolute;left:0;right:0;bottom:0;
 <div class="card rise" style="--i:2"><p class="k">Constatarea</p><p class="mid">≈</p><p>Pe canalul european țările arată aproape la fel, pentru că Eurostat armonizează datele. Diferențele reale sunt acasă.</p></div>
 </div>
 <p class="lead rise" style="--i:3">Demo: alegi țara și anul, codezi canalul național în pagină și copiezi rezultatul ca CSV.</p>
-<aside>10:00–11:30. Aici deschid instrumentul live: schimb țara în Germania, apoi anul în 2023, și arăt că partea internațională se recalculează singură. Apoi arăt tabelul de codare: un analist din orice țară completează 13 rânduri și obține scorul și decalajul de canal. Agentul AI nu decide nota, ci face prima căutare; fiecare notă e verificată de un om și recodată independent.</aside>
+<aside>10:15–11:00. Aici deschid instrumentul live: schimb țara în Germania, apoi anul în 2023, și arăt că partea internațională se recalculează singură. Apoi arăt tabelul de codare: un analist din orice țară completează 13 rânduri și obține scorul și decalajul de canal. Agentul AI nu decide nota, ci face prima căutare; fiecare notă e verificată de un om și recodată independent.</aside>
+</section>
+</div>
+<div class="frame">
+<section id="ai" class="dark">
+<h2>Evaluare asistată de AI. Decizia rămâne la om.</h2>
+<div class="row" style="gap:40px">
+<div class="col rise" style="--i:0"><h3>Agentul</h3><p class="small">Caută fiecare statistică doar în surse publice și propune nota, cu link. Protocolul e public: cod/agent_prompt.md.</p></div>
+<div class="col rise" style="--i:1"><h3>Scannerul</h3><p class="small">Parcurge automat INS Tempo și data.gov.ro; colectorul ia Eurostat și UNHCR și recalculează canalul internațional pentru 31 de țări.</p></div>
+<div class="col rise" style="--i:2"><h3>Asistentul Statonaut</h3><p class="small">Răspunde în română și engleză, și cu voce, și arată sursa fiecărei cifre. Pentru un primar sau un ONG care nu citește tabele.</p></div>
+<div class="col rise" style="--i:3"><h3>Omul</h3><p class="small">Verifică fiecare notă. Un al doilea codor uman recodează în formularul din aplicație, iar kappa se calculează pe loc.</p></div>
+</div>
+<p class="lead rise" style="--i:4">Demo, 30 de secunde: „Ce date are Timiș?”</p>
+<aside>11:00–11:30. IncNav vorbește explicit despre evaluare asistată de AI. Noi am folosit AI-ul pentru căutare și explicare, nu pentru decizie: fiecare notă are un link și a fost verificată de un om. Demo: deschid asistentul, întreb „Ce date are Timiș?” și arăt că răspunsul vine cu sursa, cu 3 din 5 informații oficiale și cu „nepublicat” acolo unde nu există cifră.</aside>
 </section>
 </div>
 <div class="frame">
@@ -233,17 +258,17 @@ body.notes .frame aside{display:block;position:absolute;left:0;right:0;bottom:0;
 <h3>Test de sensibilitate</h3>
 <table style="font-size:28px">
 <tr><th>Rezultat</th><th style="text-align:right">Interval</th></tr>
-<tr><td><b>Scorul dimensiunii (D1–D7)</b></td><td style="text-align:right"><b>39,7–58,8</b></td></tr>
-<tr><td>Canal național</td><td style="text-align:right">25–44</td></tr>
+<tr><td><b>Scorul dimensiunii (3 indicatori)</b></td><td style="text-align:right"><b>39,7–58,8</b></td></tr>
+<tr><td>Canal național</td><td style="text-align:right">25–50</td></tr>
 <tr><td>Canal internațional</td><td style="text-align:right">65–67</td></tr>
-<tr><td>Decalaj de canal</td><td style="text-align:right">23–41 de puncte</td></tr>
+<tr><td>Diagnostic: decalaj de canal</td><td style="text-align:right">17–41 de puncte</td></tr>
 </table>
-<p class="small">Scorul D1–D7: 20.000 de simulări Monte Carlo (ponderi, praguri, coduri parțiale); iese „ridicat” în circa jumătate din ele, deci e la limită. Indicii de canal: 5 scenarii, categoriile nu se schimbă.</p>
+<p class="small">Scorul: 20.000 de simulări Monte Carlo (ponderi, praguri, coduri parțiale); iese „ridicat” în circa jumătate din ele, deci e la limită. Indicii de canal: 5 scenarii, categoriile nu se schimbă.</p>
 </div>
 <div class="col rise" style="--i:1">
 <h3>Limite</h3>
 <ul style="font-size:28px;line-height:1.4;margin:0;padding-left:32px">
-<li>Codarea națională depinde de codor; urmează recodarea independentă.</li>
+<li>Codarea națională depinde de codor; recodarea umană independentă e pregătită în aplicație și urmează.</li>
 <li>Eurostat revizuiește cifrele lunare: rezultatul e valabil la data extragerii.</li>
 <li>Integrarea lipsește aproape complet din canalul internațional.</li>
 <li>Poarta vede doar tabelele publicate, nu combinarea lor.</li>
@@ -255,16 +280,17 @@ body.notes .frame aside{display:block;position:absolute;left:0;right:0;bottom:0;
 </div>
 <div class="frame">
 <section id="recs" class="accent">
-<h2>Cinci pași care ar urca România fără date noi</h2>
-<ol class="rise" style="--i:0;font-size:34px;line-height:1.45;margin:0;padding-left:44px">
-<li>Publică acasă ce trimite deja la Eurostat: stocul cu protecție, cererile în așteptare, minorii neînsoțiți, apatrizii.</li>
-<li>O singură serie de timp în CSV, nu un fișier Excel nou în fiecare lună.</li>
-<li>Grupele de vârstă aliniate cu Eurostat și o notă cu definițiile.</li>
-<li>Rotunjire la multiplu de 5 pentru celulele mici.</li>
-<li>Date pe județe pentru protecția temporară, unde se iau deciziile locale.</li>
-</ol>
-<p class="lead rise" style="--i:1">Bonus pentru alte dimensiuni: aceeași metodă cu ODD 17.18.2 (Governance), 17.18.3 (Financing) și 8.8.2 (Data Use, Production).</p>
-<aside>12:30–13:45. Primele patru pași nu cer colectare nouă, doar publicare: datele există, pentru că ajung la Eurostat. Al cincilea cere o agregare pe care IGI o are în registre. În document am detaliat cum se adaptează metoda la Governance, Financing, Data Use și Data Production.</aside>
+<h2>Ce poate face statul, cu datele pe care le are deja</h2>
+<table class="rise" style="--i:0;font-size:25px;line-height:1.3;width:100%;border-collapse:collapse;color:var(--light)">
+<tr style="text-align:left;color:var(--pale)"><th style="padding:6px 10px">Propunerea</th><th style="padding:6px 10px">Cine</th><th style="padding:6px 10px">Ce decizie devine posibilă</th></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid rgba(255,255,255,.25)"><b>O linie în Programul statistic național:</b> tabel lunar, cu dată în calendar</td><td style="padding:9px 10px;border-top:1px solid rgba(255,255,255,.25)">IGI, INS</td><td style="padding:9px 10px;border-top:1px solid rgba(255,255,255,.25)">oricine știe când și unde apare cifra</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid rgba(255,255,255,.25)"><b>Publică stocurile</b> trimise deja la Eurostat</td><td style="padding:9px 10px;border-top:1px solid rgba(255,255,255,.25)">IGI</td><td style="padding:9px 10px;border-top:1px solid rgba(255,255,255,.25)">dimensionarea integrării și a soluționării cererilor</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid rgba(255,255,255,.25)"><b>Protecția temporară pe județe</b></td><td style="padding:9px 10px;border-top:1px solid rgba(255,255,255,.25)">IGI</td><td style="padding:9px 10px;border-top:1px solid rgba(255,255,255,.25)">locuri la școală, medici, servicii sociale, acolo unde trăiesc oamenii</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid rgba(255,255,255,.25)"><b>Minorii neînsoțiți, o cifră națională anuală</b></td><td style="padding:9px 10px;border-top:1px solid rgba(255,255,255,.25)">ministerul muncii, din raportările DGASPC</td><td style="padding:9px 10px;border-top:1px solid rgba(255,255,255,.25)">tutori și locuri de plasament pentru copii</td></tr>
+<tr><td style="padding:9px 10px;border-top:1px solid rgba(255,255,255,.25)"><b>Definiții, rotunjire la 5, rezumat în ucraineană</b></td><td style="padding:9px 10px;border-top:1px solid rgba(255,255,255,.25)">IGI, INS</td><td style="padding:9px 10px;border-top:1px solid rgba(255,255,255,.25)">cifre citite corect, persoane protejate, drepturi cerute pe baza datelor</td></tr>
+</table>
+<p class="lead rise" style="--i:1"><b style="color:#fff">49,8 → 88,8</b> doar publicând ce există · <b style="color:#fff">97,1</b> cu agregări din registre · <b style="color:#fff">100</b> cu dizabilitatea. Bonus: aceeași metodă pentru celelalte 5 dimensiuni IncNav.</p>
+<aside>12:30–13:45. Brief-ul cere soluții care ajută statul să-i ajute pe refugiați. Fiecare rând spune cine face și ce decizie devine posibilă. Prima fază, doar publicare, duce scorul de la 49,8 la 88,8 fără să numărăm pe nimeni din nou (100 e un scenariu sub regulile noastre de scor, nu o predicție); cifrele sunt calculate cu motorul aplicației. Pentru copii: unul din cinci beneficiari de protecție temporară e copil, iar rotunjirea, datele pe județe și minorii neînsoțiți îi privesc direct. Detaliile sunt pe pagina „Propuneri” din aplicație.</aside>
 </section>
 </div>
 <div class="frame">
@@ -273,6 +299,30 @@ body.notes .frame aside{display:block;position:absolute;left:0;right:0;bottom:0;
 <p class="lead rise" style="--i:1">Instrumentul, documentația și codul sunt publice și pot fi refolosite pentru orice țară și orice an.</p>
 <p class="small rise" style="--i:2">Statonauts. Mulțumim.</p>
 <aside>13:45–15:00. Închidere și întrebări. Dacă juriul întreabă de validare: recodarea independentă cu kappa Cohen și comparația cu ODIN pentru partea comună. Dacă întreabă de alte țări: canalul internațional rulează deja pentru 31, iar canalul național se codează cu același protocol și același tabel din aplicație.</aside>
+</section>
+</div>
+<div class="frame">
+<section id="demo">
+<h2>Rezervă pentru demo: „Ce date are Timiș?”</h2>
+<div class="row" style="gap:64px;align-items:flex-start">
+<div class="col" style="flex:0 0 760px;background:var(--card);border:2px solid var(--line);border-radius:28px;padding:40px 44px;gap:20px">
+<p style="font-size:44px;font-weight:800;font-family:'Archivo',Arial,sans-serif">Timiș <span class="small" style="font-size:24px;font-weight:400">reședință · Timișoara</span></p>
+<p style="font-size:26px;background:var(--tealsoft);border-radius:14px;padding:10px 18px"><b>3 din 5</b> informații oficiale sunt publicate</p>
+<table style="font-size:21px;width:100%;border-collapse:collapse">
+<tr><td style="padding:8px 0;border-bottom:1px solid var(--line)">Centru IGI</td><td style="text-align:right;border-bottom:1px solid var(--line)"><b>Timișoara, 250 locuri</b></td></tr>
+<tr><td style="padding:8px 0;border-bottom:1px solid var(--line)">Ucraineni la ANOFM</td><td style="text-align:right;border-bottom:1px solid var(--line)"><b>644</b></td></tr>
+<tr><td style="padding:8px 0;border-bottom:1px solid var(--line)">Cereri de permis PT</td><td style="text-align:right;border-bottom:1px solid var(--line);color:var(--red)">nepublicat</td></tr>
+<tr><td style="padding:8px 0;border-bottom:1px solid var(--line)">Permise PT emise</td><td style="text-align:right;border-bottom:1px solid var(--line)"><b>3.113</b> (UNHCR, din date IGI, iun. 2024)</td></tr>
+<tr><td style="padding:8px 0;border-bottom:1px solid var(--line)">Apatrizi, recensământ</td><td style="text-align:right;border-bottom:1px solid var(--line)"><b>10</b></td></tr>
+<tr><td style="padding:8px 0;border-bottom:1px solid var(--line)">Elevi ucraineni</td><td style="text-align:right;border-bottom:1px solid var(--line)">locul 3 (presă, 2023)</td></tr>
+<tr><td style="padding:8px 0;border-bottom:1px solid var(--line)">Contracte de muncă active (Guvern)</td><td style="text-align:right;border-bottom:1px solid var(--line)"><b>300</b> (cumulat până la 30.04.2025)</td></tr>
+<tr><td style="padding:8px 0">Beneficiari PT în județ, de la IGI</td><td style="text-align:right;color:var(--red)">nepublicat</td></tr>
+</table>
+<p class="small" style="font-size:20px">Sursă: Analiza IGI 2025, AIDA RO 2025; ANOFM 2.11.2026; INS, Recensământul 2021, tab. 1.18; Guvernul României, raport integrare apr. 2025; UNHCR, tabloul TPD</p>
+</div>
+<div class="col" style="gap:28px"><p style="font-size:32px">Acesta e răspunsul exact al asistentului, cu aceleași date. Îl arătăm doar dacă demo-ul live nu merge.</p><p style="font-size:32px"><b>Ce vrem să vadă juriul:</b> fiecare cifră are sursa ei, iar unde nu există date asistentul spune „nepublicat”, nu inventează. Cifra din presă nu e numărată ca informație oficială.</p></div>
+</div>
+<aside>Slide de rezervă, după închidere. Folosește-l doar dacă demo-ul live de la slide-ul „Evaluare asistată de AI” nu merge (internet, proiector). Asistentul nu are nevoie de internet pentru răspunsuri, ci doar pentru fonturi; vocea depinde de browser.</aside>
 </section>
 </div>
 </div>

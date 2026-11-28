@@ -305,11 +305,13 @@ IND.append(dict(code="D2", name="Format deschis, prelucrabil automat",
 # D3 – Actualitate și regularitate (pentru seriile naționale structurate)
 med_lag = statistics.median(lag_m[-12:])
 lag_score = 1 if med_lag <= 30 else 2 / 3 if med_lag <= 60 else 1 / 3 if med_lag <= 90 else 0
-d3 = 100 * (0.5 * lag_score + 0.5 * regularity)
+d3_raw = 100 * (0.5 * lag_score + 0.5 * regularity)
+# Plafonul ODIN (fișa ODD 17.18.1): actualitatea nu poate depăși disponibilitatea, deci D3 ≤ D1.
+d3 = min(d3_raw, IND[0]["score"])
 IND.append(dict(code="D3", name="Actualitate și regularitate",
                 question="Cât de repede și cât de regulat sunt publicate seriile naționale structurate?",
-                numerator=f"întârziere mediană {med_lag:g} zile (ultimele 12 luni) → {lag_score:.2f}; regularitate {regularity:.2f}",
-                denominator="50% întârziere + 50% regularitate, ultimele 24 de luni", score=d3))
+                numerator=f"întârziere mediană {med_lag:g} zile (ultimele 12 luni) → {lag_score:.2f}; regularitate {regularity:.2f}; calculat {d3_raw:.1f}, plafonat la D1 = {IND[0]['score']:.1f} (regula ODIN)",
+                denominator="50% întârziere + 50% regularitate, ultimele 24 de luni; D3 ≤ D1", score=d3))
 
 # D4 – Dezagregare (dimensiuni IRRS) în cea mai bună sursă națională structurată
 dims = {"sex": 1, "vârstă (clase standard)": 0.5, "cetățenie / țară de origine": 0, "geografie subnațională": 0, "dizabilitate": 0}
@@ -374,7 +376,7 @@ for k in range(N):
     # D3: prag de întârziere ±15 zile
     shift = rng.uniform(-15, 15)
     ls = 1 if med_lag <= 30 + shift else 2 / 3 if med_lag <= 60 + shift else 1 / 3
-    s[2] = 100 * (0.5 * ls + 0.5 * regularity)
+    s[2] = min(100 * (0.5 * ls + 0.5 * regularity), s[0])  # plafonul ODIN: D3 ≤ D1
     wts = rng.dirichlet(np.ones(len(IND)))
     d = float(np.dot(wts, s))
     thr = rng.uniform(-5, 5)
@@ -385,6 +387,8 @@ for k in range(N):
 dim_scores = np.array(dim_scores)
 R["sensitivity"] = {
     "dimension_mean_equal_weights": round(float(base.mean()), 1),
+    "d3_cap_odin": {"d3_raw": round(d3_raw, 1), "d3_capped": round(d3, 1),
+                    "dimension_without_cap": round(float((base.sum() - base[2] + d3_raw) / len(base)), 1)},
     "p05": round(float(np.percentile(dim_scores, 5)), 1), "p50": round(float(np.percentile(dim_scores, 50)), 1),
     "p95": round(float(np.percentile(dim_scores, 95)), 1),
     "category_share": {c: round(cats[c] / N, 3) for c in ["Very low", "Low", "High", "Very high"]},

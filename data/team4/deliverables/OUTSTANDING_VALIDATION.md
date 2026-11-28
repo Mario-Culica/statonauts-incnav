@@ -1,0 +1,51 @@
+# Outstanding validation and remaining human work
+
+These tasks cannot be completed by software. None of them has been simulated or filled with AI output presented as human work.
+
+## 1. Independent human annotation
+
+| Task | What exists | What is missing | Where |
+|---|---|---|---|
+| Recoding of the national channel (24 cells: 6 core statistics × 4 channels) | blank sheet, instructions, kappa script, browser form | a second human coder, blind to the team’s coding | `recodare/`, `recodare.html` |
+| NLP claim extraction and audit decision (current rules) | 40-case sample coded on an earlier rule version by one analyst and an AI-assisted second pass | a fresh stratified sample on the **current** rules, coded by two humans | protocol below |
+| Data Use rule v2 (statistical claims, source attribution) | v2 rule tuned on the same 24 statements it is evaluated on | a new sample of statements from documents not used for tuning | protocol below |
+
+### Protocol for a fresh NLP annotation (prepared, not run)
+
+1. **Sample.** Rerun `analysis/nlp.py`; draw 60 claims from `nlp/N2_N3_afirmatii_extrase_si_verificate.csv`, stratified by verdict (all 10 comparable claims, 25 “not comparable”, 25 at random), seed 20261128.
+2. **Unit and criteria** (each 0/1, plus a note):
+   - *metric correct*: the sentence reports asylum applications or temporary-protection beneficiaries as coded;
+   - *value correct*: the extracted number is exactly the number in the sentence (thousand separators resolved), regardless of whether it is the right statistic;
+   - *year correct*: the reference year of the number, not the year of the document;
+   - *scope*: national total / subpopulation (citizenship, procedure, centre) / other country / unclear, decided from the text only, never from the size of the number;
+   - *audit decision correct*: given the scope, the verdict (comparable / not comparable; within 2%, 2–5%, > 5%) is the one a careful analyst would give.
+3. **Coders.** Two people who did not write the rules, working independently with the source PDF page open.
+4. **Report.** Per-criterion agreement, Cohen’s κ with bootstrap CI, PABAK, prevalence index; per-class precision, recall and F1 for the verdict; confusion matrix; error taxonomy (OCR/number format, wrong year, scope mistaken, table vs text).
+5. **Do not** use AI-assisted labels as a substitute for either coder.
+
+## 2. Institutional clarification
+
+- **IGI:** why the open-data asylum sheet covers Ukrainian citizens only, and why July–August 2026 follow the total; whether “cumulative” (201,890) is meant as a stock; the 2024 gap with Eurostat (162,147 vs 179,735).
+- **INS:** whether the stateless counts transmitted to Eurostat (297 on 1.1.2022) can be published in TEMPO, and how they relate to the census (61).
+- **IGI / data.gov.ro:** the original release dates of the monthly files (CKAN `metadata_created` is used as a proxy for publication).
+- **Government:** whether the monthly integration report (stopped after April 2025) will resume; why its text and Table 2 differ (6,104 vs 6,112 contracts).
+
+## 3. Documents or data not available offline
+
+- Worldwide World Bank SPI series, to compare the variability of the same SPI variable inside and outside Europe (validity, AUD-30).
+- The original IncNav Task Outline and Background paper are organiser materials and are not redistributed; the mapping in AUDIT_REPORT.md §5 cites them.
+
+## 4. Additional country assessments
+
+The 31-country analysis is an automated **portal screening**, not a full national assessment. A full manual assessment with the same coding sheet is needed for at least two countries with contrasting portal coverage (for example one country with no harvested datasets, such as Finland, and one with many, such as Greece). Not done; no replication by independent evaluators is claimed.
+
+## 5. External expert validation
+
+- Review of the 6-statistic selection and the applicability decisions by an EGRISS or UNHCR statistician.
+- Review of the small-cell threshold (5) and the protection recommendations by a disclosure-control specialist.
+- Review of the 3-indicator grouping (I1–I3) against the IncNav framework by the organisers.
+
+## 6. Not tested
+
+- Python 3.9 compatibility (tested on 3.12.10 only).
+- Linux/macOS execution of the updated `run_all.sh` (the logic is portable but was run on Windows only).

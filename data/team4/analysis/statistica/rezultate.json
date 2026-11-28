@@ -59,19 +59,19 @@
    0.8877204150183713
   ],
   "RO_percentila_raport": 86.66666666666667,
-  "RO_OLS_panta": 1.0206639527298629,
+  "RO_OLS_panta": 1.0206639527298622,
   "RO_OLS_panta_CI95": [
-   0.9946040408153638,
-   1.046723864644362
+   0.9946040408153631,
+   1.0467238646443613
   ],
-  "RO_OLS_intercept": -418.921711605224,
+  "RO_OLS_intercept": -418.9217116052205,
   "RO_OLS_intercept_CI95": [
-   -568.6296861335753,
-   -269.2137370768727
+   -568.6296861335718,
+   -269.21373707686917
   ],
   "RO_OLS_R2": 0.9916516444463515,
   "RO_OLS_n": 54,
-  "altele_panta_mediana": 1.0402327517400414,
+  "altele_panta_mediana": 1.0402327517400412,
   "altele_R2_mediana": 0.8041523899107883
  },
  "H3": {
@@ -147,7 +147,7 @@
     "dif_IGI_Eurostat": 57,
     "dif_pct": 0.56,
     "z_rotunjire": 11.4,
-    "p_doua_cozi": 4.181190843477099e-30,
+    "p_doua_cozi": 4.181190843477097e-30,
     "limita_max_rotunjire": 30,
     "dif_IGI_UNHCR_pct": -1.5
    },
@@ -160,7 +160,7 @@
     "dif_IGI_Eurostat": 67,
     "dif_pct": 2.79,
     "z_rotunjire": 13.4,
-    "p_doua_cozi": 6.046315471890279e-41,
+    "p_doua_cozi": 6.046315471890281e-41,
     "limita_max_rotunjire": 30,
     "dif_IGI_UNHCR_pct": -7.39
    },
@@ -241,7 +241,7 @@
    0.265798403214395,
    0.45375697657742703
   ],
-  "binom_p_vs_0": 1.0609474123979803e-110,
+  "binom_p_vs_0": 1.0609474123979793e-110,
   "fisher_CA_vs_PT_OR": Infinity,
   "fisher_CA_vs_PT_p": 1.1058173906044898e-18
  },
@@ -269,47 +269,47 @@
   "fisher_p": 1.0
  },
  "H7": {
-  "P_categorie_high_sau_peste": 0.6985,
+  "P_categorie_high_sau_peste": 0.506,
   "corelatii": [
    {
     "indicator": "D1",
     "scor": 66.7,
-    "spearman_pondere_vs_scor_dimensiune": 0.22
+    "spearman_pondere_vs_scor_dimensiune": 0.394
    },
    {
     "indicator": "D2",
     "scor": 25.0,
-    "spearman_pondere_vs_scor_dimensiune": -0.486
+    "spearman_pondere_vs_scor_dimensiune": -0.585
    },
    {
     "indicator": "D3",
-    "scor": 100.0,
-    "spearman_pondere_vs_scor_dimensiune": 0.715
+    "scor": 66.7,
+    "spearman_pondere_vs_scor_dimensiune": 0.382
    },
    {
     "indicator": "D4",
     "scor": 30.0,
-    "spearman_pondere_vs_scor_dimensiune": -0.388
+    "spearman_pondere_vs_scor_dimensiune": -0.461
    },
    {
     "indicator": "D5",
     "scor": 64.3,
-    "spearman_pondere_vs_scor_dimensiune": 0.188
+    "spearman_pondere_vs_scor_dimensiune": 0.343
    },
    {
     "indicator": "D6",
     "scor": 46.2,
-    "spearman_pondere_vs_scor_dimensiune": -0.123
+    "spearman_pondere_vs_scor_dimensiune": -0.086
    },
    {
     "indicator": "D7",
     "scor": 50.0,
-    "spearman_pondere_vs_scor_dimensiune": -0.065
+    "spearman_pondere_vs_scor_dimensiune": -0.006
    }
   ],
   "scor_p05_p95": [
-   41.85705343396049,
-   68.91747225737925
+   40.04546904254658,
+   58.677522227164296
   ]
  },
  "holm": [
@@ -345,14 +345,14 @@
   },
   {
    "test": "H4 z rotunjire 2024",
-   "p": 6.046315471890279e-41,
-   "p_holm": 4.232420830323195e-40,
+   "p": 6.046315471890281e-41,
+   "p_holm": 4.232420830323196e-40,
    "respins_H0_la_0.05": true
   },
   {
    "test": "H5 binomial celule mici > 0",
-   "p": 1.0609474123979803e-110,
-   "p_holm": 8.487579299183843e-110,
+   "p": 1.0609474123979793e-110,
+   "p_holm": 8.487579299183834e-110,
    "respins_H0_la_0.05": true
   },
   {

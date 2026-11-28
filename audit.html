@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Audit · Statonauts</title>
+<style>
+body{font:15px/1.5 system-ui,sans-serif;margin:0;background:#f7f9fa;color:#193738}
+main{max-width:960px;margin:0 auto;padding:24px 16px}
+h1{font-size:28px}h2{font-size:19px;margin-top:28px}
+table{border-collapse:collapse;width:100%;font-size:13px;margin:8px 0}th,td{border:1px solid #dce5e6;padding:4px 6px;text-align:left}th{background:#eef4f4}
+.ok{color:#0b6f60;font-weight:700}.ko{color:#b4361b;font-weight:700}pre{background:#fff;border:1px solid #dce5e6;padding:10px;overflow:auto;font-size:12px;max-height:420px}
+.note{color:#5b7074;font-size:13px}
+</style></head><body><main>
+<h1>Audit reproductibil, în browser</h1>
+<p class="note">Pagina recalculează verificările din <code>AUDIT_REPORT.md</code> direct din fișierele proiectului: H1, totalurile de cereri, H2, H4, H5, momentele Dirichlet, variantele D3, valorile Shapley și testele de proprietăți. Generator aleator cu sămânță fixă (20261127). Rezultatele simulate sunt etichetate ca simulări.</p>
+<div id="st">Se calculează…</div>
+<h2>Teste automate</h2><div id="tests"></div>
+<h2>H1 · tabel lunar</h2><div id="h1"></div>
+<h2>D3 · variante de calcul (date observate, reguli alternative)</h2><div id="d3"></div>
+<h2>Intervenții · contribuții Shapley exacte (contrafactual, nu predicție)</h2><div id="sh"></div>
+<h2>Optimizare · frontiera Pareto scor–efort (SCENARIU IPOTETIC)</h2><p class="note">Efortul e o clasificare a echipei (1 publicare, 2 agregare din registre, 3 colectare nouă), nu un cost oficial.</p><div id="par"></div>
+<h2>Benchmark cu erori injectate (VALIDARE SINTETICĂ)</h2><p class="note">Date generate; rezultatele arată comportamentul regulilor, nu performanța pe erori reale.</p><div id="bench"></div>
+<h2>Rezultatul complet (JSON)</h2><pre id="json"></pre>
+<p><a href="data/team4/analysis/audit/audit_results.json">Fișierul salvat audit_results.json</a> · <a href="data/team4/deliverables/AUDIT_REPORT.md">AUDIT_REPORT.md</a></p>
+</main>
+<script src="team4-engine.js"></script>
+<script src="data/team4/analysis/audit/audit.js"></script>
+<script>
+runAudit().then(function(o){
+  document.getElementById('st').textContent='Gata: '+o.teste.trecute+' din '+o.teste.total+' teste trec.';
+  document.getElementById('tests').innerHTML='<table><tr><th>Test</th><th>Rezultat</th><th>Detaliu</th></tr>'+o.teste.lista.map(function(t){return '<tr><td>'+t.test+'</td><td class="'+(t.trecut?'ok':'ko')+'">'+(t.trecut?'trece':'nu trece')+'</td><td>'+t.detaliu+'</td></tr>';}).join('')+'</table>';
+  var h=o.H1.tabel_lunar;document.getElementById('h1').innerHTML='<table><tr><th>Lună</th><th>IGI</th><th>Eurostat total</th><th>Eurostat UA</th><th>Eroare vs total</th><th>Eroare vs UA</th><th>Scop plauzibil</th></tr>'+h.map(function(x){return '<tr><td>'+x.luna+'</td><td>'+x.IGI+'</td><td>'+x.Eurostat_total+'</td><td>'+x.Eurostat_UA+'</td><td>'+x.err_abs_total+' ('+(x.err_rel_total*100).toFixed(1)+'%)</td><td>'+x.err_abs_UA+'</td><td>'+x.scop_plauzibil+'</td></tr>';}).join('')+'</table>';
+  var T=function(h,rows){return '<table><tr>'+h.map(function(x){return '<th>'+x+'</th>';}).join('')+'</tr>'+rows.map(function(r){return '<tr>'+r.map(function(x){return '<td>'+x+'</td>';}).join('')+'</tr>';}).join('')+'</table>';};
+  var f=function(x){return x==null?'–':String(x).replace('.',',');};
+  document.getElementById('d3').innerHTML=T(['Variantă','D3','Scor','Categorie'],o.D3.variante.map(function(v){return [v.v,f(v.D3)+(v.cu_plafon_ODIN!=null?' (plafonat '+f(v.cu_plafon_ODIN)+')':''),f(v.scor!=null?v.scor:v.scor_daca_nu_ar_fi_plafonat),v.categorie];}))+'<p class="note">'+o.D3.concluzie+'</p>';
+  document.getElementById('sh').innerHTML=T(['Cine','Intervenție','Componente','Câștig singură','Shapley'],o.Shapley.interventii.map(function(v){return [v.cine,v.ce,v.componente,f(v.castig_individual),'<b>'+f(v.Shapley)+'</b>'];}))+'<p class="note">Bază '+f(o.Shapley.baza)+' → toate '+f(o.Shapley.toate)+'. Suma Shapley '+f(o.Shapley.suma_Shapley)+' = câștigul combinat. '+o.Shapley.nota+'</p>';
+  document.getElementById('par').innerHTML=T(['Efort ipotetic','Scor','Intervenții (id)','Intervenții cu risc de celule mici'],o.Optimizare.frontiera_Pareto.map(function(p){return [p.efort,f(p.scor),p.interventii.join(', ')||'–',p.risc_celule_mici];}))+'<p class="note">Doar publicare a ce există: '+f(o.Optimizare.doar_publicare.scor)+'. '+o.Optimizare.nota+'</p>';
+  var b=o.Benchmark.scop_H1;document.getElementById('bench').innerHTML=T(['Scenariu (scop H1)','Precizie','Recall','Rata fals pozitive','Luni ambigue'],Object.keys(b).map(function(k){return [k,f(b[k].precizie),f(b[k].recall),f(b[k].rata_fals_pozitive),b[k].luni_ambigue];}))+T(['Discrepanță injectată','Regula |dif| > 24','Regula > 2%'],Object.keys(o.Benchmark.coerenta_H4_D6).map(function(k){var v=o.Benchmark.coerenta_H4_D6[k];return [k.replace('discrepanta_',''),f(v.regula_determinista_peste_24),f(v.regula_relativa_peste_2pct)];}))+T(['Rata lunară de ieșire (stoc real)','P(zero scăderi în 54 de luni)'],Object.keys(o.Benchmark.stoc_vs_cumul_H2).map(function(k){return [k.replace('iesiri_',''),f(o.Benchmark.stoc_vs_cumul_H2[k].P_zero_scaderi)];}))+'<p class="note">'+o.Benchmark.interpretare+'</p>';
+  document.getElementById('json').textContent=JSON.stringify(o,null,1);
+}).catch(function(e){document.getElementById('st').textContent='Eroare: '+e.message;console.error(e);});
+</script>
+</body></html>

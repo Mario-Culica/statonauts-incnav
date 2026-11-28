@@ -1,0 +1,261 @@
+{
+ "out/results.json": {
+  "identice": 1071,
+  "diferite": 37,
+  "lipsa_in_nou": 8,
+  "chei_noi": 3,
+  "exemple_diferente": [
+   {
+    "cheie": "sensitivity.dimension_mean_equal_weights",
+    "vechi": 54.6,
+    "nou": 49.8
+   },
+   {
+    "cheie": "sensitivity.p05",
+    "vechi": 41.5,
+    "nou": 39.7
+   },
+   {
+    "cheie": "sensitivity.p50",
+    "vechi": 54.0,
+    "nou": 50.1
+   },
+   {
+    "cheie": "sensitivity.p95",
+    "vechi": 69.2,
+    "nou": 58.9
+   },
+   {
+    "cheie": "sensitivity.category_share.Low",
+    "vechi": 0.316,
+    "nou": 0.498
+   },
+   {
+    "cheie": "sensitivity.category_share.High",
+    "vechi": 0.667,
+    "nou": 0.501
+   },
+   {
+    "cheie": "sensitivity.category_share.Very high",
+    "vechi": 0.017,
+    "nou": 0.0
+   },
+   {
+    "cheie": "sensitivity.indicator_p05[2]",
+    "vechi": 100.0,
+    "nou": 66.7
+   },
+   {
+    "cheie": "sensitivity.indicator_p95[2]",
+    "vechi": 100.0,
+    "nou": 66.7
+   },
+   {
+    "cheie": "sensitivity.histogram[11]",
+    "vechi": 3,
+    "nou": 8
+   },
+   {
+    "cheie": "sensitivity.histogram[12]",
+    "vechi": 20,
+    "nou": 30
+   },
+   {
+    "cheie": "sensitivity.histogram[13]",
+    "vechi": 49,
+    "nou": 99
+   },
+   {
+    "cheie": "sensitivity.histogram[14]",
+    "vechi": 173,
+    "nou": 340
+   },
+   {
+    "cheie": "sensitivity.histogram[15]",
+    "vechi": 383,
+    "nou": 610
+   },
+   {
+    "cheie": "sensitivity.histogram[16]",
+    "vechi": 647,
+    "nou": 1169
+   },
+   {
+    "cheie": "sensitivity.histogram[17]",
+    "vechi": 1098,
+    "nou": 1841
+   },
+   {
+    "cheie": "sensitivity.histogram[18]",
+    "vechi": 1650,
+    "nou": 2665
+   },
+   {
+    "cheie": "sensitivity.histogram[19]",
+    "vechi": 2113,
+    "nou": 3143
+   },
+   {
+    "cheie": "sensitivity.histogram[20]",
+    "vechi": 2371,
+    "nou": 3279
+   },
+   {
+    "cheie": "sensitivity.histogram[21]",
+    "vechi": 2431,
+    "nou": 2892
+   },
+   {
+    "cheie": "sensitivity.histogram[22]",
+    "vechi": 2310,
+    "nou": 2158
+   },
+   {
+    "cheie": "sensitivity.histogram[23]",
+    "vechi": 1911,
+    "nou": 1194
+   },
+   {
+    "cheie": "sensitivity.histogram[24]",
+    "vechi": 1498,
+    "nou": 488
+   },
+   {
+    "cheie": "sensitivity.histogram[25]",
+    "vechi": 1135,
+    "nou": 79
+   },
+   {
+    "cheie": "sensitivity.histogram[26]",
+    "vechi": 787,
+    "nou": 2
+   }
+  ]
+ },
+ "statistica/rezultate.json": {
+  "identice": 231,
+  "diferite": 12,
+  "lipsa_in_nou": 0,
+  "chei_noi": 0,
+  "exemple_diferente": [
+   {
+    "cheie": "H5.fisher_CA_vs_PT_OR",
+    "vechi": Infinity,
+    "nou": Infinity
+   },
+   {
+    "cheie": "H7.P_categorie_high_sau_peste",
+    "vechi": 0.6985,
+    "nou": 0.506
+   },
+   {
+    "cheie": "H7.corelatii[0].spearman_pondere_vs_scor_dimensiune",
+    "vechi": 0.22,
+    "nou": 0.394
+   },
+   {
+    "cheie": "H7.corelatii[1].spearman_pondere_vs_scor_dimensiune",
+    "vechi": -0.486,
+    "nou": -0.585
+   },
+   {
+    "cheie": "H7.corelatii[2].scor",
+    "vechi": 100.0,
+    "nou": 66.7
+   },
+   {
+    "cheie": "H7.corelatii[2].spearman_pondere_vs_scor_dimensiune",
+    "vechi": 0.715,
+    "nou": 0.382
+   },
+   {
+    "cheie": "H7.corelatii[3].spearman_pondere_vs_scor_dimensiune",
+    "vechi": -0.388,
+    "nou": -0.461
+   },
+   {
+    "cheie": "H7.corelatii[4].spearman_pondere_vs_scor_dimensiune",
+    "vechi": 0.188,
+    "nou": 0.343
+   },
+   {
+    "cheie": "H7.corelatii[5].spearman_pondere_vs_scor_dimensiune",
+    "vechi": -0.123,
+    "nou": -0.086
+   },
+   {
+    "cheie": "H7.corelatii[6].spearman_pondere_vs_scor_dimensiune",
+    "vechi": -0.065,
+    "nou": -0.006
+   },
+   {
+    "cheie": "H7.scor_p05_p95[0]",
+    "vechi": 41.85705343396049,
+    "nou": 40.04546904254658
+   },
+   {
+    "cheie": "H7.scor_p05_p95[1]",
+    "vechi": 68.91747225737925,
+    "nou": 58.677522227164296
+   }
+  ]
+ },
+ "eda/eda_rezultate.json": {
+  "identice": 156,
+  "diferite": 0,
+  "lipsa_in_nou": 0,
+  "chei_noi": 0,
+  "exemple_diferente": []
+ },
+ "ml/ml_rezultate.json": {
+  "identice": 138,
+  "diferite": 0,
+  "lipsa_in_nou": 0,
+  "chei_noi": 0,
+  "exemple_diferente": []
+ },
+ "nlp/nlp_rezultate.json": {
+  "identice": 381,
+  "diferite": 3,
+  "lipsa_in_nou": 0,
+  "chei_noi": 8,
+  "exemple_diferente": [
+   {
+    "cheie": "N5.ro.topicuri.T7[0]",
+    "vechi": "[redactat: nume de persoane din lista de autori a unui document]",
+    "nou": "maria"
+   },
+   {
+    "cheie": "N5.en.reconstructie_err",
+    "vechi": 43.84548867193794,
+    "nou": 43.8459424858857
+   },
+   {
+    "cheie": "N5.en.mix_pe_grup.UNHCR · primite echipă.T2",
+    "vechi": 0.708,
+    "nou": 0.707
+   }
+  ]
+ },
+ "tari/tari_rezultate.json": {
+  "identice": 59,
+  "diferite": 0,
+  "lipsa_in_nou": 0,
+  "chei_noi": 0,
+  "exemple_diferente": []
+ },
+ "validitate/validitate_rezultate.json": {
+  "identice": 60,
+  "diferite": 0,
+  "lipsa_in_nou": 0,
+  "chei_noi": 0,
+  "exemple_diferente": []
+ },
+ "accesibilitate/accesibilitate_rezultate.json": {
+  "identice": 84,
+  "diferite": 0,
+  "lipsa_in_nou": 0,
+  "chei_noi": 0,
+  "exemple_diferente": []
+ }
+}

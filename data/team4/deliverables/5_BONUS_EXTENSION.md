@@ -1,11 +1,19 @@
-# Bonus: methodological extension to other IncNav dimensions
+# Bonus: methodological extension to other IncNav dimensions · Statonauts (Team 4)
 
 Our method has three parts:
 1. an **evidence inventory** (one row per source, with URL, date, HTTP status and format);
 2. **rule-based coding** with the evidence attached;
 3. **statistical testing** of the claims the codes support.
 
-None of these is specific to dissemination. Below is how each transfers, what we already tested, and which data sources we mapped.
+None of these is specific to dissemination. Below is how each transfers, what we already tested, and which data sources we mapped. Our pilot dimension is **Data Dissemination**; this file covers the other five dimensions as an optional bonus:
+
+| Dimension | Status | Section |
+|---|---|---|
+| Data Use | piloted on Romania (H6) | 1 |
+| Meaningful Participation | readout with evidence | 2 |
+| Data Production | readout with an illustrative pilot (P1, P2) | 3 |
+| Governance and Standards | readout with evidence | 4 |
+| Data Financing | readout (feasibility) | 5 |
 
 ## 1. Data Use (piloted)
 
@@ -71,6 +79,52 @@ The corrected rule (`analysis/data_use_rules.py`) matches the hand coding on tha
 - Code each national source on whether it has a variable for protection status: the census, the labour force survey, EU-SILC and administrative registers (IGI, ANOFM, Ministry of Education).
 - The table-name search we ran on INS TEMPO (1,939 tables, 0 matches for asylum, refugee, protection or statelessness) is a direct, reproducible test.
 - The statistical test of H1 (an undocumented subpopulation) also applies to production. It shows the administrative source *can* separate Ukrainian applicants. That is a production capacity the dissemination does not reveal.
+
+**Proposed indicators:**
+- **P1, identifiability rate:** relevant sources that can identify the population directly or conditionally, divided by relevant sources;
+- **P2, direct identification rate:** sources that identify it by legal status, not by citizenship or country of birth, divided by relevant sources.
+
+**Illustrative Romania pilot (5 sources):**
+
+| Source | Identification | P1 | P2 |
+|---|---|---|---|
+| IGI registers | direct (legal status) | yes | yes |
+| 2021 Census | conditional (citizenship, country of birth) | yes | no |
+| ANOFM | indirect (citizenship) | no | no |
+| Ministry of Education | indirect (citizenship) | no | no |
+| INS Tempo | none | no | no |
+
+P1 = 2 of 5 = 40%; P2 = 1 of 5 = 20%. The list must still be completed with INS surveys (labour force survey, EU-SILC) once their questionnaires are checked; we did not include what we did not verify.
+
+**Data collected but not released (evidence for Production and Dissemination together):**
+- INS counts temporary protection holders in the resident population but does not publish how many (methodological note, 1.01.2025).
+- DGASPC Sector 1 reports monthly on refugee children from Ukraine in special protection and on Ukrainians with a disability certificate; nationally both remain unpublished (2025 activity report, p. 32–33).
+
+## 4. Governance and Standards (readout)
+
+**Question:** do the legal and planning frameworks assign responsibility for statistics on displaced and stateless persons, including national dissemination?
+
+**Sources:** SDG 17.18.2 (statistics law compliant with the Fundamental Principles); the Annual National Statistical Programme, approved each year by Government Decision; the statistics law (Law 226/2009); the European framework (Regulation (EC) 862/2007).
+
+**How the method transfers:** for each of the 13 basket statistics, code three items from the programme: is a producer named; is a national dissemination format stated (table, open data, calendar); is a release date set. Use the same 0–3 scale.
+
+**Romania evidence already verified:**
+- The 2025 Programme (Official Gazette no. 982 bis/24.10.2025, p. 281) has an IGI entry, “Statistics on migration and international protection”. Its objective is “collecting and transmitting data to EUROSTAT”, and its external beneficiary is Eurostat. For national dissemination it states only a press release.
+- The 2026 INS release calendars contain no item on asylum or protection.
+
+**Limit:** general compliance with 17.18.2 says nothing about these populations; the useful test is entry-level, statistic by statistic.
+
+## 5. Data Financing (readout)
+
+**Question:** are the statistical outputs on displaced and stateless persons funded, and is that funding visible?
+
+**Sources:** SDG 17.18.3 (national statistical plan fully funded and under implementation, PARIS21); the National AMIF Programme 2021–2027 and its annual performance reports; the National Statistical Programme, where a statistical work is listed.
+
+**How the method transfers:** the basket becomes a checklist: for each statistic, is there a funded line (in the statistical programme or in an EU-funded programme) and does the funded document cite a statistical source for its own figures?
+
+**Romania evidence already collected:** the National AMIF Programme 2021–2027 contains 8 statistical claims, none with a source (Data Use test above). Funding for migration and asylum statistics is not visible at the level of individual outputs.
+
+**Limit:** budgets are rarely published per statistic, so this readout is a feasibility check, not a score.
 
 ## Why the approach transfers
 

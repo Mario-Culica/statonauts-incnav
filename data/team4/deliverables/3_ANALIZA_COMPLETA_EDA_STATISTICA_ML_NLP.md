@@ -1,5 +1,7 @@
 # Analiza completă: EDA, statistică, machine learning și NLP
-**UNHCR Datathon 2026 · Echipa 4 · IncNav – Data Dissemination · România**
+**UNHCR Datathon 2026 · Statonauts (echipa 4) · IncNav – Data Dissemination · România**
+
+> **Structura indicatorilor.** Scorul vine din 3 indicatori: I1 Disponibilitate și găsire (D1, D7) 58,4 · I2 Format deschis și documentat (D2, D5, D6) 45,2 · I3 Actualitate și detaliu (D3, D4) 48,4. Analiza de mai jos lucrează pe cele 7 componente D1–D7; scorul de 49,8 e media lor. Diagnosticul (canal C1–C4, limbă C5) nu intră în scor.
 
 Date accesate pe 24.11.2026. Totul se reconstruiește cu o singură comandă:
 ```bash
@@ -20,14 +22,14 @@ Mediul de lucru: Python 3.9 cu numpy, pandas, scipy, statsmodels, scikit-learn, 
 
 1. **Cererile de azil au scăzut cu 90%**, de la 12.360 (2022) la 1.185 (2025). Algoritmul PELT identifică trei regimuri: ~910/lună până în ian. 2024, ~200/lună în 2024, ~85/lună din dec. 2024. Din aug. 2026 urmează un al patrulea regim, ~440/lună, cu un vârf de cereri ale ucrainenilor.
 2. **Compoziția s-a schimbat radical** (χ² = 12.054, df = 40, V Cramér = 0,33). Bangladesh, Nepal și India dominau în 2023. În 2026, cererile ucrainenilor au dus concentrarea (HHI) de la 0,15 la 0,40.
-3. **Rata de recunoaștere brută s-a dublat** (de la ~20% la ~50%), dar **în interiorul cetățeniilor nu există trend**: GLM quasi-binomial pe toate cele 19 cetățenii cu ≥100 de decizii dă OR = 1,00 pe an (IC 0,97–1,04, p = 0,89). Creșterea e un efect de compoziție. *Corecție: varianta inițială (top-10, binomial simplu, OR = 1,12) era un artefact, pentru că Sudan și Sri Lanka au același volum (330), dar rate de 67% și 0%.*
+3. **Rata de recunoaștere brută s-a dublat** (de la ~20% la ~50%), dar **în interiorul cetățeniilor nu există trend**: GLM quasi-binomial pe toate cele 19 cetățenii cu ≥100 de decizii dă OR = 1,00 pe an (IC 0,97–1,04, p = 0,89). Creșterea vine **în principal** din compoziție: descompunerea Kitagawa 2022→2025 (audit 28.11.2026) atribuie 0,23 din cele 0,29 puncte (78%) schimbării de compoziție și 0,07 (IC 95% 0,04–0,09) creșterii ratelor în interiorul cetățeniilor. Un coeficient anual nesemnificativ în GLM nu înseamnă că toată schimbarea e compoziție. *Corecție: varianta inițială (top-10, binomial simplu, OR = 1,12) era un artefact, pentru că Sudan și Sri Lanka au același volum (330), dar rate de 67% și 0%.*
 4. **Cererile în curs cresc relativ la flux.** Stocul de cereri în curs reprezenta 0,8 luni de cereri noi în 2022 și 2,6 luni în 2026 (Kendall τ = 0,66, p = 7·10⁻¹²).
 5. **Tabelele publicate nu se adună.** Toate valorile Eurostat sunt multipli de 5. Suma pe cetățenii diferă de total în 95% dintre luni, cu până la 35 de persoane. Pe sex diferă în 22% dintre celule, pe vârstă în 40%. Utilizatorul nu primește nicio notă despre asta.
-6. **Fișierul open data al IGI măsoară subpopulația ucraineană, fără să spună** (McNemar p = 6·10⁻⁵). Detectorul automat de rupturi găsește singur schimbarea de acoperire din iulie 2026, iar rezultatul e stabil pentru penalizări de 0,5–2× (dispare la 4×).
+6. **Fișierul open data al IGI măsoară subpopulația ucraineană, fără să spună** (McNemar exact, unilateral p = 6·10⁻⁵, bilateral 1,2·10⁻⁴). Excepția e **temporară**: în iulie și august 2026 foaia urmează totalul, apoi revine la ucraineni în septembrie și octombrie. Detectorul PELT găsește ruptura din iulie 2026 (stabil pentru penalizări de 0,5–2×), dar cu o singură ruptură descrie episodul ca permanent; un model cu fereastră temporară îl descrie exact (audit 28.11.2026, `audit_v2_rezultate.json` A1).
 7. **Protecția temporară: aceeași cifră, două definiții.** IGI numește 201.890 un cumul, Eurostat publică aceeași cifră ca stoc. La 14.09.2026, IGI raportează 220.881 de ucraineni înregistrați cumulat, iar stocul Eurostat de la sfârșitul lui septembrie e 223.745. Clusterizarea pe 31 de țări arată că România nu e un caz izolat: e grupată cu Grecia și Ungaria.
 8. **Celule mici neprotejate.** În foaia de azil a IGI, 81% dintre celulele nenule au 1–4 persoane (IC [67%, 90%]).
 9. **Nimeni nu citează datele deschise.** În 116 documente (3.654 de pagini, 1,3 milioane de cuvinte), data.gov.ro apare de 0 ori. INS apare în 8 documente, Eurostat în 11. Documentele IGI nu citează Eurostat deloc. Corecție: INS publică totuși apatrizii în recensământul din 2021 (61 de persoane, față de 316 la UNHCR; vezi secțiunea E-R).
-10. **Totalurile naționale principale sunt coerente între documente.** Auditul NLP (precizie validată manual: 85% la extragere, 97,5% la decizie) găsește că toate cifrele comparabile se încadrează în ±5% față de Eurostat. Problema e alta: **49 din 103 cifre extrase se referă la sub-populații sau altă țară** (procedură accelerată, un singur centru, doar ucrainenii), fără un total de referință alături.
+10. **Totalurile naționale principale sunt coerente între documente.** Auditul NLP găsește că toate cele 10 cifre comparabile se încadrează în ±5% față de Eurostat. Validarea (85% la extragere, 97,5% la decizie) a fost făcută pe un eșantion codat cu o versiune anterioară a regulilor și de un al doilea codor asistat de AI; pentru regulile actuale, validarea umană e în așteptare. Problema e alta: **49 din 103 cifre extrase se referă la sub-populații sau altă țară** (procedură accelerată, un singur centru, doar ucrainenii), fără un total de referință alături.
 
 ---
 
@@ -108,7 +110,7 @@ Doar 680 din 27.745 (2,5%) sunt cereri ulterioare. Fișierele naționale IGI nu 
   - pe sex, în 22% dintre celulele nenule (abatere maximă 5);
   - pe grupe de vârstă, în 40% (maximă 10);
   - pe cetățenii, în **95% dintre luni** (maximă 35).
-- Pentru utilizator asta înseamnă că o sumă făcută de el nu va da totalul publicat. Metadatele nu avertizează despre asta. Propunem ca D5 să includă elementul „notă despre neaditivitate”.
+- Pentru utilizator asta înseamnă că o sumă făcută de el nu va da totalul publicat. Metadatele Eurostat (ESMS) spun că „Data are rounded to the nearest 5”, dar nu spun consecința: părțile pot să nu dea totalul. Propunem ca D5 să includă elementul „notă despre neaditivitate”.
 
 ![E9](../analysis/eda/E9_aditivitate.png)
 
@@ -129,14 +131,14 @@ Detaliile sunt în `deliverables/3b_ANALIZA_STATISTICA_RO.md`. Corecția Holm s-
 
 | | Ipoteza | Rezultat |
 |---|---|---|
-| H1 | Fișierul IGI conține doar ucraineni | ✅ McNemar p_Holm = 2·10⁻⁴; CCC cu UA 0,99 față de 0,79 cu totalul |
-| H2 | Stocul PT e un cumul | ❌ în forma tare: interceptul OLS ≈ −420/lună; România e la percentila 87 la reținere |
-| H3a | Publicarea lunară e mai rapidă | ❌ Mann–Whitney p = 0,27 |
-| H3b | Publicarea lunară e mai regulată | ~ p = 0,026 (Holm 0,051) |
-| H4 | IGI ≠ Eurostat peste rotunjire (2023–2024) | ✅ z = 11–13, peste limita deterministă de ±30 |
-| H5 | Celule mici neprotejate | ✅ 81% în foaia CA |
+| H1 | Fișierul IGI conține doar ucraineni | ✅ 20/22 luni; McNemar p_Holm = 3·10⁻⁴; excepție temporară iul.–aug. 2026; CCC cu UA 0,99 față de 0,79 cu totalul |
+| H2 | Stocul PT e un cumul | ❌ în forma tare: test comun a = 0, b = 1 respins (p = 1,7·10⁻⁸, robust HAC); diferența netă ≈ 419/lună nu e „ieșiri”; raport stoc/cumul acordări la percentila 87 |
+| H3a | Publicarea lunară e mai rapidă | ~ neconcludent: p = 0,27 (0,13 pe loturi), IC [−8; +18] zile |
+| H3b | Publicarea lunară e mai regulată | ~ p = 0,026, Holm 0,077: nesemnificativ |
+| H4 | IGI ≠ Eurostat peste rotunjire (2023–2024) | ✅ +57 și +67, peste limita deterministă de ±24 (argument aritmetic) |
+| H5 | Celule mici neprotejate | ✅ descriptiv: 81% în foaia CA (semnal de triere) |
 | H6 | Atribuirea surselor a scăzut în SNI | ❌ **Retrasă**: regula număra „Responsabil: MAI prin IGI” ca sursă (κ = 0); cu regula corectată, 3 din 24 de afirmații statistice indică sursa |
-| H7 | Sensibilitatea scorului | D3 domină (ρ = +0,74) |
+| H7 | Sensibilitatea scorului | cu plafonul ODIN: D2 (ρ ≈ −0,55…−0,59) și D4 trag scorul în jos; P(≥ 50) ≈ 0,50 (fără plafon, D3 domina: ρ = +0,72) |
 
 ---
 
@@ -229,7 +231,7 @@ Fiecare ruptură corespunde unui eveniment care ar trebui documentat în comunic
 - **Interpretare:**
   - Cifrele principale sunt coerente.
   - Spațiul informațional e însă **fragmentat**: aproape jumătate dintre cifrele publicate sunt sub-totaluri fără total de referință.
-  - Auditul automat scalează D6 de la 11 verificări manuale la peste 100 de afirmații, pentru orice țară care are documente în PDF.
+  - Auditul automat scalează D6 de la 13 verificări manuale la peste 100 de afirmații, pentru orice țară care are documente în PDF.
 
 ![N3](../analysis/nlp/N3_audit_coerenta.png)
 
@@ -243,7 +245,7 @@ Pentru D7, asta e o dovadă directă: datele structurate există, dar nu sunt le
 
 ![N4](../analysis/nlp/N4_amprenta_citari.png)
 
-### N5. Topic modeling (TF-IDF + NMF, 8 topicuri pe limbă)
+### N5. Topic modeling (TF-IDF + NMF, 8 topicuri calculate pe limbă; în română, unul e retras pentru că e format din nume de persoane, deci 7 raportate)
 - **Documentele în engleză:**
   - procedura de azil și instanțele;
   - servicii pentru refugiați;
@@ -345,9 +347,10 @@ Am rulat 12 căutări pe care le-ar face un utilizator și am notat poziția pri
 
 | D1 | D2 | D3 | D4 | D5 | D6 | D7 | Dimensiune |
 |---|---|---|---|---|---|---|---|
-| 67 | 25 | 100 | 30 | 64 | 46 | 50 | **54,6** |
+| 67 | 25 | 67 (calculat 100, plafonat la D1) | 30 | 64 | 46 | 50 | **49,8** |
 
-- Monte Carlo: P(high sau peste) = 0,68, cu intervalul 90% de [41,5; 69,2].
+- D3 e plafonat la D1, ca în ODIN: actualitatea nu poate depăși disponibilitatea. Fără plafon, scorul ar fi 54,6.
+- Monte Carlo: P(high sau peste) = 0,50, cu intervalul 90% de [39,7; 58,9] (pipeline.py, Python; scriptul JS dă 58,8 cu alt generator aleator). Fără plafon: 0,68 și [41,5; 69,2]. Intervalul e de incertitudine metodologică, nu un interval de încredere statistic.
 - **Date noi (a doua recoltare):**
   - Eurostat **migr_pop1ctz** arată că INS transmite anual numărul de apatrizi (268–319; 297 la 1.1.2022), dar nu îl publică în TEMPO. Avem deci trei cifre oficiale (61 / 297 / 316) și o nouă verificare, C13 (INS vs INS).
   - **migr_resvalid** completează S4: 4.594 de permise valabile pentru refugiați și protecție subsidiară la finalul lui 2025.
@@ -356,7 +359,7 @@ Am rulat 12 căutări pe care le-ar face un utilizator și am notat poziția pri
 - **La reîncercare** (01:22 UTC), site-urile IGI și fed.mai.gov.ro au răspuns cu 200. Erorile 502 au fost intermitente, deci D7 primește 0,5 la acces stabil. Au fost recuperate arhiva evaluărilor și documentele AMIF.
 - **Documentele AMIF:** 46 de afirmații statistice, doar 3 cu sursă.
 - **Comitetul de Monitorizare AMIF:** UNHCR e membru, dar nicio organizație a refugiaților nu e.
-- D3 rămâne indicatorul dominant (ρ = 0,72).
+- Cu D3 plafonat, niciun indicator nu mai domină: ponderea lui D2 mișcă scorul cel mai mult (ρ = −0,55), apoi D4 (ρ = −0,45). Fără plafon, D3 ar domina (ρ = 0,72).
 
 ## Ce schimbă analiza în propunerea IncNav
 

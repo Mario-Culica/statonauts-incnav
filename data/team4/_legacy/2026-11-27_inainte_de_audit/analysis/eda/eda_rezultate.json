@@ -1,0 +1,228 @@
+{
+ "E1": {
+  "total_2022_2026": 27775,
+  "pe_an": {
+   "2022": 12360,
+   "2023": 10100,
+   "2024": 2400,
+   "2025": 1185,
+   "2026": 1730
+  },
+  "top7": {
+   "Ucraina": 5510,
+   "Siria": 4495,
+   "Bangladesh": 4335,
+   "Pakistan": 2140,
+   "India": 1900,
+   "Nepal": 1295,
+   "Afganistan": 865
+  },
+  "maxim_lunar": [
+   "2022-03-01",
+   4315
+  ]
+ },
+ "E2": {
+  "chi2": 12053.547471177073,
+  "df": 40,
+  "p": 0.0,
+  "cramers_V": 0.33410715766930654,
+  "HHI_pe_an": {
+   "2022": 0.17854709755442086,
+   "2023": 0.1480772165573632,
+   "2024": 0.15886450376817207,
+   "2025": 0.14513819796646363,
+   "2026": 0.39891928469782756
+  },
+  "nr_cetatenii_cu_cereri_pe_an": {
+   "2022": 43,
+   "2023": 36,
+   "2024": 29,
+   "2025": 26,
+   "2026": 22
+  }
+ },
+ "E3": {
+  "pondere_femei": {
+   "2022": 0.28184391427416094,
+   "2023": 0.11342248637939574,
+   "2024": 0.20166320166320167,
+   "2025": 0.32217573221757323,
+   "2026": 0.15273775216138327
+  },
+  "trend_femei_z": -12.457754116918322,
+  "trend_femei_p": 1.2689401111627616e-35,
+  "pondere_minori": {
+   "2022": 0.2087378640776699,
+   "2023": 0.09356435643564356,
+   "2024": 0.2125,
+   "2025": 0.29535864978902954,
+   "2026": 0.12427745664739884
+  },
+  "trend_minori_z": -4.718711584852465,
+  "trend_minori_p": 2.37343029906196e-06
+ },
+ "E4": {
+  "pondere_ulterioare": {
+   "2022": 0.022653721682847898,
+   "2023": 0.022277227722772276,
+   "2024": 0.05416666666666667,
+   "2025": 0.029535864978902954,
+   "2026": 0.005780346820809248
+  },
+  "ulterioare_total": 680,
+  "prima_total": 27065
+ },
+ "E5": {
+  "rata_recunoastere_trimestrial": {
+   "2022-Q1": 0.21621621621621623,
+   "2022-Q2": 0.3333333333333333,
+   "2022-Q3": 0.16517857142857142,
+   "2022-Q4": 0.2962962962962963,
+   "2023-Q1": 0.08771929824561403,
+   "2023-Q2": 0.1092436974789916,
+   "2023-Q3": 0.17167381974248927,
+   "2023-Q4": 0.3225806451612903,
+   "2024-Q1": 0.30714285714285716,
+   "2024-Q2": 0.3425925925925926,
+   "2024-Q3": 0.29347826086956524,
+   "2024-Q4": 0.4117647058823529,
+   "2025-Q1": 0.49056603773584906,
+   "2025-Q2": 0.5166666666666667,
+   "2025-Q3": 0.5362318840579711,
+   "2025-Q4": 0.5614035087719298,
+   "2026-Q1": 0.47619047619047616,
+   "2026-Q2": 0.425,
+   "2026-Q3": 0.4722222222222222
+  },
+  "rata_globala": 0.2554385964912281,
+  "pe_cetatenie_top": {
+   "Bangladesh": {
+    "decizii": 3120,
+    "rr": 0.0,
+    "statut_refugiat_din_pozitive": null
+   },
+   "Siria": {
+    "decizii": 2470,
+    "rr": 0.6275303643724697,
+    "statut_refugiat_din_pozitive": 0.3225806451612903
+   },
+   "India": {
+    "decizii": 1165,
+    "rr": 0.004291845493562232,
+    "statut_refugiat_din_pozitive": 1.0
+   },
+   "Pakistan": {
+    "decizii": 1120,
+    "rr": 0.03571428571428571,
+    "statut_refugiat_din_pozitive": 1.0
+   },
+   "Nepal": {
+    "decizii": 940,
+    "rr": 0.0,
+    "statut_refugiat_din_pozitive": null
+   },
+   "Somalia": {
+    "decizii": 620,
+    "rr": 0.7903225806451613,
+    "statut_refugiat_din_pozitive": 0.8571428571428571
+   },
+   "Afganistan": {
+    "decizii": 520,
+    "rr": 0.375,
+    "statut_refugiat_din_pozitive": 0.717948717948718
+   },
+   "Irak": {
+    "decizii": 495,
+    "rr": 0.2727272727272727,
+    "statut_refugiat_din_pozitive": 0.7407407407407407
+   },
+   "Palestina": {
+    "decizii": 415,
+    "rr": 0.9036144578313253,
+    "statut_refugiat_din_pozitive": 0.7333333333333333
+   },
+   "Sudan": {
+    "decizii": 330,
+    "rr": 0.6666666666666666,
+    "statut_refugiat_din_pozitive": 0.045454545454545456
+   },
+   "Sri Lanka": {
+    "decizii": 330,
+    "rr": 0.0,
+    "statut_refugiat_din_pozitive": null
+   },
+   "Ucraina": {
+    "decizii": 310,
+    "rr": 0.6935483870967742,
+    "statut_refugiat_din_pozitive": 0.0
+   }
+  },
+  "chi2_cetatenie": 5837.586927198563,
+  "p_chi2": 0.0,
+  "V_cramer": 0.7221121151532804,
+  "GLM_LR_cetatenie": 7098.185754428374,
+  "GLM_df": 18.0,
+  "GLM_p": 0.0,
+  "GLM_coef_an": 0.00264365264313067,
+  "GLM_an_OR": 1.002647150174186,
+  "GLM_an_p": 0.8895439785259192,
+  "GLM_an_OR_CI95": [
+   0.9659290093251603,
+   1.040761068408913
+  ],
+  "GLM_dispersie": 0.6074039522230776,
+  "GLM_n_cetatenii": 19
+ },
+ "E6": {
+  "cereri_in_curs_ultima": [
+   "2026-09-01",
+   355
+  ],
+  "cereri_in_curs_prima": [
+   "2022-01-01",
+   1280
+  ],
+  "luni_de_flux_in_backlog_prima": 0.8411960132890365,
+  "luni_de_flux_in_backlog_ultima": 2.6055045871559632,
+  "theil_sen_panta_pe_luna": 0.0440870685636786,
+  "kendall_tau": 0.6561085972850679,
+  "kendall_p": 6.63812343489048e-12
+ },
+ "E7": {
+  "femei_pct_ultima": 0.4957655154161704,
+  "minori_pct_ultima": 0.24451943010894975,
+  "barbati_18_64_pct_ultima": null,
+  "ua_pct_ultima": 0.9869216179259848,
+  "femei_pct_prima": 0.6280788177339901,
+  "minori_pct_prima": 0.3522167487684729
+ },
+ "E8": {
+  "forta_sezonalitate": 0.1402053425951575,
+  "forta_trend": 0.7134898964702698,
+  "kruskal_H": 7.850146113384,
+  "kruskal_p": 0.7266613550531462
+ },
+ "E9": {
+  "valori_multiplu_5": 1.0,
+  "celule_zero_pct": 0.987320925398951,
+  "sex_neaditiv_pct": 0.22185792349726777,
+  "sex_gap_max": 5,
+  "varsta_neaditiv_pct": 0.39562841530054643,
+  "varsta_gap_max": 10,
+  "cetatenii_luni_neaditive_pct": 0.9482758620689655,
+  "cetatenii_gap_max_lunar": 35,
+  "rotunjire_total_2025_dif_IGI": "vezi H4"
+ },
+ "E10": {
+  "IGI_14_sep_2026_total_cumulat": 223808,
+  "IGI_14_sep_2026_UA_cumulat": 220881,
+  "Eurostat_stoc_total_aug_2026": 222825,
+  "Eurostat_stoc_total_sep_2026": 226710,
+  "Eurostat_stoc_UA_aug_2026": 219900,
+  "Eurostat_stoc_UA_sep_2026": 223745,
+  "IGI_dec_2025_emise_cumulat": 201890,
+  "Eurostat_stoc_dec_2025": 201890,
+  "nota": "Un stoc la final de lună nu poate depăși cumulul înregistrărilor de la începutul conflictului dacă ambele măsoară același univers."
+ }
+}

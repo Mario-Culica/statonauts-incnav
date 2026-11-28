@@ -1,61 +1,41 @@
-# Methodological rationale: IncNav · Data Dissemination (Team 4)
+# Methodological rationale · IncNav Data Dissemination · Statonauts (Team 4)
 
-## Why these indicators
+**Why these indicators fit the dimension.** We propose 3 indicators, each tied to an organisers' text:
+- **I1 Availability and findability** (components D1, D7): the first illustrative indicator of the IncNav Background paper, official statistics publicly available, and the Task Outline question “can users find the statistics”.
+- **I2 Open, documented format** (D2, D5, D6): the second illustrative indicator, accessible, machine-readable formats with metadata, and the Task Outline question “in an open format”.
+- **I3 Timeliness and detail** (D3, D4): the Task Outline questions “how often are they updated” and “how far can they be disaggregated”.
 
-The Task Outline asks three questions for this dimension:
-1. Can users find the statistics in an open format?
-2. How often are they updated?
-3. How far can they be disaggregated?
+The components inside I1 and I2 go beyond the minimum because the Romania pilot showed it is not enough. A file can be open, monthly and listed on the national portal and still mislead. The IGI asylum file silently covers only Ukrainian citizens (20 of 22 months; McNemar p_Holm = 0.0002). So I2 also checks whether the population, concept and method are stated (D5) and whether the figure can be reconciled with a reference using only published information (D6). I1 also checks whether the producer links to its data and whether the routes are stable (D7).
 
-We answer each with a measurable indicator: **D1–D2** for findability and openness, **D3** for update frequency and delay, **D4** for disaggregation.
+We first built 7 separate measures; on the mentor's advice we grouped them into 3 indicators so the result is easier to read. Nothing was dropped and no value changed.
 
-The Romania pilot showed that this is not enough. Statistics can be found, opened and up to date and still lead a user to a wrong number. The national open-data file on asylum applications is the case in point. It is structured, published monthly under an open licence, and listed on the national portal. Yet it silently covers only Ukrainian citizens: 20 of 22 months match that subpopulation (McNemar exact p_Holm = 0.0002), and read as a total it undercounts 2025 by 97%.
+**How it builds on existing frameworks and standards.**
+- **ODIN:** openness elements, the 0–100 scale and its rule that timeliness cannot exceed availability, which we apply as D3 ≤ D1.
+- **World Bank SPI pillar 2 and GSBPM phase 7:** release practices and dissemination outcomes.
+- **EGRISS IRRS/IROSS:** the population groups and the breakdowns behind D4. Citizenship is never treated as status.
+- **What we add for displaced and stateless persons:** coverage measured on EGRISS groups, a test of whether the definition matches the number, and a do-no-harm flag for cells under 5.
 
-Dissemination for displaced populations is therefore also about whether the published number can be **read correctly**. That is why we added:
-- **D5 Metadata & clarity**: is the population, concept and method stated?
-- **D6 Coherence**: can the figure be reconciled with a reference source using only published information?
-- **D7 Findability & access**: does the producer link to its data, and are the routes stable?
+**Boundaries with other dimensions.**
+- *Data Production* asks whether people are identified in sources. We ask whether what is produced is released, readable and reachable.
+- *Governance* covers mandates.
+- *Data Use* starts once a user has the number.
+- *Meaningful Participation* is a separate dimension. We touch it only through the language part of the diagnostic (C5) and by sharing results back in Ukrainian.
 
-## How the set builds on existing frameworks
+**Alternatives considered and rejected.**
+1. **Portal dataset counts.** Volume is not coverage: Romania has 424 displacement-related datasets on data.europa.eu, yet only 12% reach “good” metadata quality.
+2. **Population estimation** (capture–recapture, small-area estimation). It needs microdata, so it belongs to Data Production.
+3. **Ukrainian citizenship as a proxy for protection status.** It contradicts EGRISS, and the IGI file shows the harm when the proxy is undocumented.
+4. **Expert rating of portals.** We use rule-based coding with evidence attached to each code instead. Judgement remains only in a few partial codes, which the Monte Carlo varies by ±0.25.
 
-| Framework | What we reuse | What IncNav adds |
-|---|---|---|
-| **ODIN** | Openness elements (machine-readable, licence, metadata, download options) and coverage elements; the 0–100 scale | Coverage defined by EGRISS population groups instead of generic sectors; a test of whether the published definition matches the figure (D5, D6) |
-| **World Bank SPI, pillar 2 (data services)** | Release practices: calendars, data portals, timeliness | Applied to the producer of displacement statistics, which is often a ministry or agency rather than the national statistics office |
-| **GSBPM v5.1, phase 7 (Disseminate)** | Sub-processes 7.1–7.5: update output systems, produce and release products, promote, manage user support | One indicator per sub-process outcome. GSBPM describes the process; we measure its result for one population |
-| **EGRISS IRRS / IROSS** | Population categories (asylum-seekers, refugees, temporary protection, stateless persons) and recommended breakdowns | The core-statistics list (S1–S7) and the dimensions behind D4. Disability is added because the Task Outline names it explicitly |
-| **data.europa.eu Metadata Quality Assessment (MQA)** | An official, automated metadata-quality score for every dataset on European national portals | A cross-country, zero-cost proxy for D5, used in our 31-country scalability test |
-| **Statistical Disclosure Control** | Threshold rule (cells under 5) | A do-no-harm flag next to D4, so more breakdowns are never scored as better when they expose small groups |
+**Scoring choices.** Each component is a proportion on 0–100, as in ODIN; each indicator is the mean of its components (I1 58.4, I2 45.2, I3 48.4). The score is the equal-weight mean of the 7 components, the rule fixed before grouping and used in every sensitivity run. The mean of the 3 indicators would be 50.7, which would cross into “high”; we keep the original rule rather than change it after seeing the result.
+- **Categories:** the four IncNav categories use fixed cut-offs (25/50/75). We do not claim they are equally hard to reach, so we test them: thresholds ±5, random Dirichlet weights, delay thresholds ±15 days, 20,000 draws.
+- **Result:** the profile of the 3 indicators and 7 components is stable, but the overall category is not. Romania sits on the low/high boundary at 49.8 (90% interval 39.7–58.8). That is why we report the profile with the score.
+- **Partial credit:** 0.5, used only where the evidence shows partial coverage.
+- **D6 tolerance:** 2% for “coherent” and 5% for a “minor gap”, wider than the rounding error.
 
-## Boundaries with other IncNav dimensions
-
-- **Data Production** asks whether displaced persons are *identified* in sources. We start from whatever is produced and ask whether it is *released, readable and reachable*. If a statistic exists but is never released, it is a gap here. If it is never collected, it is a gap in Production.
-- **Governance** covers laws and mandates. The fact that INS has no legal mandate for these statistics belongs to Governance. D7 only records the observable consequence: INS publishes none.
-- **Data Use** begins once a user has the number. Our D6 tests whether the number is coherent. Whether anyone uses it is Data Use (see the bonus extension).
-
-## Evidence of validity
-
-- **Content validity.** Each indicator maps to one Task Outline question or one GSBPM 7 sub-process, and the core list follows EGRISS.
-- **Criterion check (Romania).** The indicators flagged problems that we then confirmed independently: the Ukrainian-only sheet (H1, plus IGI's own report), the coherence gaps (H4), and the low metadata quality (confirmed by the official MQA score).
-- **Discriminant check (30 countries).** Our score is unrelated to the World Bank SPI data-services pillar (ρ = −0.07, CI −0.42 to 0.32), and SPI barely varies across Europe. So IncNav captures something general capacity indices do not.
-- **What is not yet shown.** Convergent validity against an external measure of dissemination for displaced populations; none exists yet.
-
-## Alternatives we considered and rejected
-
-1. **A single composite score.** Rejected as the headline result. The Monte Carlo puts Romania near the low/high boundary (P(high or above) = 0.68, 90% interval 41.5–69.2). The score is driven by one indicator, D3 (Spearman ρ = 0.72), and that indicator's improvement is not statistically supported (Mann–Whitney p = 0.27). A profile of seven indicators is more honest and easier to act on.
-2. **Counting datasets on the portal.** Rejected because volume is not coverage. Romania has the second-largest number of displacement datasets among 31 European countries (424 on data.europa.eu), yet 38% are operational (transit centres, payments), its statistics office publishes none, and only 12% reach the “good” metadata-quality level. Across countries, volume and coverage are correlated (Spearman ρ = 0.83), but volume alone hides these gaps.
-3. **Population estimation methods** (capture–recapture, small-area estimation). These need microdata or overlapping registers. They belong to Data Production and cannot be done with public evidence alone.
-4. **Using Ukrainian citizenship as a proxy for protection status.** Rejected, because it contradicts EGRISS concepts. Our H1 result shows the harm this proxy causes when it is left undocumented.
-5. **Expert rating of portals.** Rejected for D1, D2 and D5–D7 in favour of rule-based coding, with the evidence attached to each code. Judgement remains only in a few partial codes, and the Monte Carlo varies each of them by ±0.25.
-
-## Scoring choices
-
-- **Scale and categories.** Each indicator is a proportion on 0–100, following ODIN. The four IncNav categories use fixed quartile cut-offs (25/50/75). These carry no claim that the categories are equally hard to reach, so we test them: thresholds moved by ±5 and weights drawn at random do not change the profile, only the overall category.
-- **Partial credit.** A partial code (0.5) is used only where the evidence shows the condition is met for part of the population or with a non-standard classification, never as a default.
-- **D6 tolerance.** 2% for coherent and 5% for a minor gap. These are wider than the rounding error, which our H4 test bounds at ±30 cases a year for asylum applications.
-
-## What we do not claim
-
+**What we do not claim.**
 - This is not an official assessment of Romania.
-- We do not claim the temporary-protection series is wrong. We show that the official definitions of the same figure contradict each other, and that a 9.8% gap in 2024 is unexplained.
-- Double-coding is part of the method, and it matters. Second coding of the Data Use sample showed that the automated attribution rule counted “Responsabil: MAI prin IGI” as a source (κ = 0), so the earlier Data Use result (56% → 8%) was withdrawn.
+- We do not say the temporary-protection series is wrong, only that its two official definitions contradict each other.
+- Convergent validity is not shown: no external measure of dissemination for these populations exists. Our score is unrelated to SPI (ρ = −0.07), which suggests it captures something general capacity indices do not.
+
+*Full detail: `2b_METHODOLOGICAL_RATIONALE_EXTENDED.md`.*

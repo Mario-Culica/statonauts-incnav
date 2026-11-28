@@ -1,0 +1,25 @@
+{
+ "accessed": "2026-11-28",
+ "note": "Valori extrase din rapoarte UNHCR publice. PDF-urile nu sunt redistribuite; se descarcă de la URL-urile de mai jos și se verifică cu amprenta SHA-256.",
+ "transitioning_from_TP": {
+  "title": "Transitioning from temporary protection: Projected stay, legal pathways, and policy options for refugees from Ukraine",
+  "publisher": "UNHCR Regional Bureau for Europe", "published": "2026-05-01",
+  "url_details": "https://data.unhcr.org/en/documents/details/122291", "url_pdf": "https://data.unhcr.org/en/documents/download/122291",
+  "sha256": "6e74057a41822e6b5fdcae3bab29ce7ebd82b4ee0915548082794bc9eaa0897c", "page": 4,
+  "method": "agent-based model; scenarios are not predictive; TP in the EU assumed to end in March 2027 in the victory and fragile-peace scenarios; horizon end-2026 to December 2029",
+  "Romania": {"refugees_at_start_of_simulation": 183516, "stayers_fragile_peace_with_concessions": 80504, "share_stayers_pct": 44},
+  "TOTAL": {"refugees_at_start_of_simulation": 4384658, "stayers_fragile_peace_with_concessions": 2442496, "share_stayers_pct": 56}
+ },
+ "lives_on_hold_7": {
+  "title": "Lives on hold #7: Intentions and perspectives of refugees from Ukraine",
+  "publisher": "UNHCR Regional Bureau for Europe and UNHCR Ukraine", "published": "2026-07-13",
+  "url_details": "https://data.unhcr.org/en/documents/details/123284", "url_pdf": "https://data.unhcr.org/en/documents/download/123284",
+  "sha256": "46425a1ede3c62a2aad433179c81447964ac2156b2c2c2b5e97e6fab2dead7d6", "page": 21,
+  "chart": "Refugees' return intentions in selected host countries (those with 100+ surveys)",
+  "Romania_pct": {"likely_to_return_if_war_ends": 46, "likely_to_return_only_if_occupation_also_ends": 29, "undecided_in_any_scenario": 9, "unlikely_to_return_in_any_scenario": 17},
+  "Republic_of_Moldova_pct": {"likely_to_return_if_war_ends": 46, "likely_to_return_only_if_occupation_also_ends": 35, "undecided_in_any_scenario": 10, "unlikely_to_return_in_any_scenario": 9},
+  "Poland_pct": {"likely_to_return_if_war_ends": 36, "likely_to_return_only_if_occupation_also_ends": 35, "undecided_in_any_scenario": 9, "unlikely_to_return_in_any_scenario": 20},
+  "weighting_note": "page 28: post-stratification raking; host-country targets taken from 'UNHCR estimates of refugees recorded in Europe by end-2025' (the same 'recorded' series audited in A11/A12)",
+  "reading_of_chart": "values read from the chart labels in page order (Moldova, Romania, Bulgaria, Poland, Slovakia, Czech Republic, Germany, Netherlands, United Kingdom); rows sum to 100 ± 1; Moldova matches the text (46% and 81%)"
+ }
+}

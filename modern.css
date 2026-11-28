@@ -160,3 +160,8 @@ html{scroll-padding-top:96px}
 .analysis-card,[id]{scroll-margin-top:96px}
 .report-sidebar{top:92px!important;max-height:calc(100vh - 112px)!important}
 .simulation-result{top:96px!important;border-radius:var(--st-radius)!important;box-shadow:var(--st-shadow)}
+
+/* secțiunile noi din metodologie: rezultat mare și chenar de concluzie */
+.metric-big,.info-card p.metric-big,.rc-out p.metric-big{font-family:'Archivo','Public Sans',Arial,sans-serif;font-size:2rem;font-weight:800;line-height:1.1;margin:.6rem 0 0;color:#B4361B}
+.method-callout{margin-top:1.4rem;padding:1.1rem 1.3rem;border-left:4px solid var(--accent,#0C6A66);background:color-mix(in srgb,var(--accent,#0C6A66) 8%,var(--surface,#fff));border-radius:var(--st-radius,12px);line-height:1.55}
+.ua-page .lead-ua{font-size:1.15rem;line-height:1.6;max-width:60ch}

@@ -231,6 +231,15 @@ for lang, stop in (("ro", RO_STOP), ("en", "english")):
     W = nmf.transform(X)
     terms = np.array(vec.get_feature_names_out())
     tops = {f"T{i + 1}": terms[np.argsort(c)[::-1][:9]].tolist() for i, c in enumerate(nmf.components_)}
+    # do no harm (audit 28.11.2026): un topic format din nume de persoane (lista de autori a unui document) se redactează
+    # automat, înainte de salvare și de grafic. Lista conține doar amprente SHA-256, nu numele în clar.
+    _hp = "analysis/input/redactare_termeni_sha256.txt"
+    if os.path.exists(_hp):
+        import hashlib
+        _H = set(open(_hp, encoding="utf-8").read().split())
+        for _t, _w in tops.items():
+            if sum(hashlib.sha256(x.lower().encode()).hexdigest() in _H for x in _w) >= 3:
+                tops[_t] = ["[redactat: nume de persoane din lista de autori a unui document]"]
     mix = pd.DataFrame(W, columns=list(tops)).assign(grup=sub.grup.values).groupby("grup").mean()
     mix = mix.div(mix.sum(axis=1), axis=0)
     topics_out[lang] = {"pagini": int(X.shape[0]), "vocabular": int(X.shape[1]), "topicuri": tops, "reconstructie_err": float(nmf.reconstruction_err_),

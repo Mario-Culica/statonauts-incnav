@@ -1,0 +1,250 @@
+333 rânduri
+Indicatori:
+  D1 Disponibilitate publică                 66.7  High
+  D2 Format deschis, prelucrabil automat     25.0  Low
+  D3 Actualitate și regularitate             66.7  High
+  D4 Dezagregare                             30.0  Low
+  D5 Metadate și claritate                   64.3  High
+  D6 Coerență între surse                    46.2  Low
+  D7 Găsibilitate și acces                   50.0  High
+Dimensiune (medie, ponderi egale): 49.8 | 90% interval: 39.7 – 58.9 | {'Very low': 0.0, 'Low': 0.498, 'High': 0.501, 'Very high': 0.0}
+Stoc PT Eurostat RO: scăderi lunare = {'months': 55, 'decreases': 0, 'first': '2022-03', 'last': '2026-09'}
+Celule mici IGI: {'total': 108, '10+': 59, 'zero': 12, '1-4': 34, '5-9': 3}
+TEMPO: 1939 tabele, potriviri: []
+Data use: {'SNI 2026–2030': {'sentences': 681, 'fdp_mentions': 243, 'stat_sentences': 15, 'attributed': 3, 'eurostat': 0, 'ins': 2}, 'SNI 2021–2024': {'sentences': 509, 'fdp_mentions': 182, 'stat_sentences': 1, 'attributed': 0, 'eurostat': 0, 'ins': 0}, 'PN AMIF 2021–2027 (v2.0)': {'sentences': 578, 'fdp_mentions': 116, 'stat_sentences': 8, 'attributed': 0, 'eurostat': 0, 'ins': 0}, 'AMIF – raport performanță 2024': {'sentences': 237, 'fdp_mentions': 21, 'stat_sentences': 0, 'attributed': 0, 'eurostat': 0, 'ins': 0}}
+H1 {"n_luni": 22, "potriviri_cu_UA": 20, "potriviri_cu_total": 2, "mcnemar_exact_p": 6.0558319091796875e-05, "mcnemar_b_c": [20, 2], "wilcoxon_W": 239.0, "wilcoxon_p": 2.6226043701171875e-05, "MAE_vs_UA": 6.181818181818182, "MAE_vs_total": 81.77272727272727, "CCC_UA": 0.9869624777590577, "CCC_UA_CI95": [0.29161536543546185, 0.9998964078622959], "CCC_total": 0.7858424135468853, "CCC_total_CI95": [-0.014307025381033142, 0.9007907905708563], "bland_altman": {"vs_ua": {"bias": 5.090909090909091, "loa_low": -32.464153675566735, "loa_high": 42.64597185738492}, "vs_total": {"bias": -81.5, "loa_low": -165.2317828943506, "loa_high": 2.2317828943506157}}, "luni_care_urmeaza_totalul": ["2026-07", "2026-08"], "subestimare_2025_pct": 96.87763713080169}
+H2 {"RO_tranzitii": 54, "RO_scaderi": 0, "p_scadere_pooled_altele": 0.11990111248454882, "p_scadere_mediana_altele": 0.07272727272727272, "P_zero_scaderi_sub_H0_pooled": 0.001010879732560302, "P_zero_scaderi_sub_H0_mediana": 0.016951349438396986, "tari_fara_nicio_scadere": ["EL", "HU", "RO"], "RO_raport_stoc_cumul": 0.9279034073467717, "altele_raport_mediana": 0.7423559439294654, "altele_raport_IQR": [0.48645698888346334, 0.8877204150183713], "RO_percentila_raport": 86.66666666666667, "RO_OLS_panta": 1.0206639527298622, "RO_OLS_panta_CI95": [0.9946040408153631, 1.0467238646443613], "RO_OLS_intercept": -418.9217116052205, "RO_OLS_intercept_CI95": [-568.6296861335718, -269.21373707686917], "RO_OLS_R2": 0.9916516444463515, "RO_OLS_n": 54, "altele_panta_mediana": 1.0402327517400412, "altele_R2_mediana": 0.8041523899107883}
+H3 {"saptamani_asteptate": 97, "saptamani_publicate": 83, "luni_asteptate": 27, "luni_publicate": 27, "acoperire_saptamanal": 0.8556701030927835, "acoperire_saptamanal_CI95": [0.7722059515958346, 0.9120364305248829], "acoperire_lunar_CI95": [0.875444970258133, 1.0], "fisher_regularitate_p": 0.02570925538231791, "n_saptamanal": 83, "n_lunar": 27, "mediana_saptamanal": 24.0, "mediana_lunar": 17.0, "mann_whitney_U": 1211.0, "mann_whitney_p": 0.26584988959617667, "hodges_lehmann_zile": 3.0, "HL_CI95_bootstrap": [-5.0, 12.0], "cliffs_delta": 0.08076751450245426, "pondere_sub30_saptamanal": 0.5783132530120482, "pondere_sub30_lunar": 0.7037037037037037, "CI95_sub30_saptamanal": [0.47092823305023346, 0.6787698509817465], "CI95_sub30_lunar": [0.5151931703585184, 0.8414695953022024], "fisher_OR": 1.7317708333333333, "fisher_p": 0.17585685996755795, "seturi_per_data_publicare_saptamanal": 3.7727272727
+H4 {"azil": [{"an": "2022", "IGI": 12369, "sursa_IGI": "IGI Analiza 2023", "Eurostat_suma_lunara": 12360, "UNHCR_RDF": 12524, "dif_IGI_Eurostat": 9, "dif_pct": 0.07, "z_rotunjire": 1.8, "p_doua_cozi": 0.07186063822585158, "limita_max_rotunjire": 30, "dif_IGI_UNHCR_pct": -1.24}, {"an": "2023", "IGI": 10157, "sursa_IGI": "IGI Analiza 2023", "Eurostat_suma_lunara": 10100, "UNHCR_RDF": 10312, "dif_IGI_Eurostat": 57, "dif_pct": 0.56, "z_rotunjire": 11.4, "p_doua_cozi": 4.181190843477097e-30, "limita_max_rotunjire": 30, "dif_IGI_UNHCR_pct": -1.5}, {"an": "2024", "IGI": 2467, "sursa_IGI": "IGI Evaluare 2024", "Eurostat_suma_lunara": 2400, "UNHCR_RDF": 2664, "dif_IGI_Eurostat": 67, "dif_pct": 2.79, "z_rotunjire": 13.4, "p_doua_cozi": 6.046315471890281e-41, "limita_max_rotunjire": 30, "dif_IGI_UNHCR_pct": -7.39}, {"an": "2025", "IGI": 1199, "sursa_IGI": "IGI Analiza 2025", "Eurostat_suma_lunara": 11
+H5 {"pe_foi": {"PT": {"celule": 54, "nenule": 54, "mici_1_4": 0, "pondere_mici_din_nenule": 0.0, "CI95": [0.0, 0.06641358809089641], "zero": 0}, "CA": {"celule": 54, "nenule": 42, "mici_1_4": 34, "pondere_mici_din_nenule": 0.8095238095238095, "CI95": [0.6669922598996131, 0.9001799171835226], "zero": 12}}, "total_nenule": 96, "total_mici": 34, "pondere_totala": 0.3541666666666667, "CI95_total": [0.265798403214395, 0.45375697657742703], "binom_p_vs_0": 1.0609474123979793e-110, "fisher_CA_vs_PT_OR": Infinity, "fisher_CA_vs_PT_p": 1.1058173906044898e-18}
+H6 {"SNI_2021_atribuite": 0, "SNI_2021_n": 1, "SNI_2026_atribuite": 3, "SNI_2026_n": 15, "p_2021": 0.0, "p_2026": 0.2, "CI_2021": [0.0, 0.7934506856227627], "CI_2026": [0.07047549346981555, 0.45185448715169363], "diferenta": -0.2, "diferenta_CI95_Newcombe": [-0.45185448715169363, 0.6039531008131755], "fisher_OR": 0.0, "fisher_p": 1.0}
+H7 {"P_categorie_high_sau_peste": 0.506, "corelatii": [{"indicator": "D1", "scor": 66.7, "spearman_pondere_vs_scor_dimensiune": 0.394}, {"indicator": "D2", "scor": 25.0, "spearman_pondere_vs_scor_dimensiune": -0.585}, {"indicator": "D3", "scor": 66.7, "spearman_pondere_vs_scor_dimensiune": 0.382}, {"indicator": "D4", "scor": 30.0, "spearman_pondere_vs_scor_dimensiune": -0.461}, {"indicator": "D5", "scor": 64.3, "spearman_pondere_vs_scor_dimensiune": 0.343}, {"indicator": "D6", "scor": 46.2, "spearman_pondere_vs_scor_dimensiune": -0.086}, {"indicator": "D7", "scor": 50.0, "spearman_pondere_vs_scor_dimensiune": -0.006}], "scor_p05_p95": [40.04546904254658, 58.677522227164296]}
+
+Holm:
+  H1 McNemar exact (UA vs total)         p=6.06e-05  p_holm=3.03e-04  RESPINS
+  H1 Wilcoxon |dif|                      p=2.62e-05  p_holm=1.57e-04  RESPINS
+  H2a binomial zero scăderi (pooled)     p=1.01e-03  p_holm=4.04e-03  RESPINS
+  H3 Mann–Whitney întârziere             p=2.66e-01  p_holm=5.32e-01  nu
+  H3 Fisher regularitate (lunar vs săptămânal) p=2.57e-02  p_holm=7.71e-02  nu
+  H4 z rotunjire 2024                    p=6.05e-41  p_holm=4.23e-40  RESPINS
+  H5 binomial celule mici > 0            p=1.06e-110  p_holm=8.49e-110  RESPINS
+  H6 Fisher atribuire                    p=1.00e+00  p_holm=1.00e+00  nu
+E1 {"total_2022_2026": 27775, "pe_an": {"2022": 12360, "2023": 10100, "2024": 2400, "2025": 1185, "2026": 1730}, "top7": {"Ucraina": 5510, "Siria": 4495, "Bangladesh": 4335, "Pakistan": 2140, "India": 1900, "Nepal": 1295, "Afganistan": 865}, "maxim_lunar": ["2022-03-01", 4315]}
+E2 {"chi2": 12053.547471177073, "df": 40, "p": 0.0, "cramers_V": 0.33410715766930654, "HHI_pe_an": {"2022": 0.17854709755442086, "2023": 0.1480772165573632, "2024": 0.15886450376817207, "2025": 0.14513819796646363, "2026": 0.39891928469782756}, "nr_cetatenii_cu_cereri_pe_an": {"2022": 43, "2023": 36, "2024": 29, "2025": 26, "2026": 22}}
+E3 {"pondere_femei": {"2022": 0.28184391427416094, "2023": 0.11342248637939574, "2024": 0.20166320166320167, "2025": 0.32217573221757323, "2026": 0.15273775216138327}, "trend_femei_z": -12.457754116918322, "trend_femei_p": 1.2689401111627616e-35, "pondere_minori": {"2022": 0.2087378640776699, "2023": 0.09356435643564356, "2024": 0.2125, "2025": 0.29535864978902954, "2026": 0.12427745664739884}, "trend_minori_z": -4.718711584852465, "trend_minori_p": 2.3734302990619604e-06}
+E4 {"pondere_ulterioare": {"2022": 0.022653721682847898, "2023": 0.022277227722772276, "2024": 0.05416666666666667, "2025": 0.029535864978902954, "2026": 0.005780346820809248}, "ulterioare_total": 680, "prima_total": 27065}
+E5 {"rata_recunoastere_trimestrial": {"2022-Q1": 0.21621621621621623, "2022-Q2": 0.3333333333333333, "2022-Q3": 0.16517857142857142, "2022-Q4": 0.2962962962962963, "2023-Q1": 0.08771929824561403, "2023-Q2": 0.1092436974789916, "2023-Q3": 0.17167381974248927, "2023-Q4": 0.3225806451612903, "2024-Q1": 0.30714285714285716, "2024-Q2": 0.3425925925925926, "2024-Q3": 0.29347826086956524, "2024-Q4": 0.4117647058823529, "2025-Q1": 0.49056603773584906, "2025-Q2": 0.5166666666666667, "2025-Q3": 0.5362318840579711, "2025-Q4": 0.5614035087719298, "2026-Q1": 0.47619047619047616, "2026-Q2": 0.425, "2026-Q3": 0.4722222222222222}, "rata_globala": 0.2554385964912281, "pe_cetatenie_top": {"Bangladesh": {"decizii
+E6 {"cereri_in_curs_ultima": ["2026-09-01", 355], "cereri_in_curs_prima": ["2022-01-01", 1280], "luni_de_flux_in_backlog_prima": 0.8411960132890365, "luni_de_flux_in_backlog_ultima": 2.6055045871559632, "theil_sen_panta_pe_luna": 0.0440870685636786, "kendall_tau": 0.6561085972850679, "kendall_p": 6.6381234348904806e-12}
+E7 {"femei_pct_ultima": 0.4957655154161704, "minori_pct_ultima": 0.24451943010894975, "barbati_18_64_pct_ultima": null, "ua_pct_ultima": 0.9869216179259848, "femei_pct_prima": 0.6280788177339901, "minori_pct_prima": 0.3522167487684729}
+E8 {"forta_sezonalitate": 0.1402053425951585, "forta_trend": 0.7134898964702701, "kruskal_H": 7.850146113384, "kruskal_p": 0.7266613550531462}
+E9 {"valori_multiplu_5": 1.0, "celule_zero_pct": 0.987320925398951, "sex_neaditiv_pct": 0.22185792349726777, "sex_gap_max": 5, "varsta_neaditiv_pct": 0.39562841530054643, "varsta_gap_max": 10, "cetatenii_luni_neaditive_pct": 0.9482758620689655, "cetatenii_gap_max_lunar": 35, "rotunjire_total_2025_dif_IGI": "vezi H4"}
+E10 {"IGI_14_sep_2026_total_cumulat": 223808, "IGI_14_sep_2026_UA_cumulat": 220881, "Eurostat_stoc_total_aug_2026": 222825, "Eurostat_stoc_total_sep_2026": 226710, "Eurostat_stoc_UA_aug_2026": 219900, "Eurostat_stoc_UA_sep_2026": 223745, "IGI_dec_2025_emise_cumulat": 201890, "Eurostat_stoc_dec_2025": 201890, "nota": "Un stoc la final de lună nu poate depăși cumulul înregistrărilor de la începutul conflictului dacă ambele măsoară același univers."}
+M1 {"algoritm": "PELT, cost L2, penalizare 2·ln(n)·d pe semnal standardizat robust (MAD)", "n_luni": 22, "rupturi": ["2026-07"], "segmente": [{"de_la": "2025-01", "pana_la": "2026-06", "luni": 18, "media_log_IGI_minus_UA": 0.16890537138494688, "media_log_IGI_minus_total": -3.057198230196408, "interpretare": "IGI ≈ ucraineni"}, {"de_la": "2026-07", "pana_la": "2026-10", "luni": 4, "media_log_IGI_minus_UA": 0.46310830765676436, "media_log_IGI_minus_total": -0.22642025839783908, "interpretare": "IGI ≈ total"}], "ruptura_cunoscuta_iul_2026_detectata": true, "sensibilitate_penalizare": {"6.2": ["2026-07"], "12.4": ["2026-07"], "24.7": ["2026-07"], "49.5": []}}
+M2 {"celule_analizate": 1102, "cetatenii": 19, "alerte_ambele_metode": 8, "alerte": [{"cetatenie": "UA", "luna": "2022-03", "valoare": 3605, "z_robust": 193.6, "scor_IF": 0.84}, {"cetatenie": "UA", "luna": "2026-08", "valoare": 440, "z_robust": 91.1, "scor_IF": 0.803}, {"cetatenie": "UA", "luna": "2022-02", "valoare": 715, "z_robust": 31.0, "scor_IF": 0.798}, {"cetatenie": "UA", "luna": "2026-09", "valoare": 305, "z_robust": 14.2, "scor_IF": 0.734}, {"cetatenie": "IN", "luna": "2022-07", "valoare": 415, "z_robust": 17.8, "scor_IF": 0.722}, {"cetatenie": "IN", "luna": "2022-08", "valoare": 320, "z_robust": 13.2, "scor_IF": 0.684}, {"cetatenie": "PK", "luna": "2023-05", "valoare": 210, "z_robust": 27.0, "scor_IF": 0.675}, {"cetatenie": "PK", "luna": "2023-09", "valoare": 160, "z_robust": 24.3, "scor_IF": 0.669}], "acord_IF_vs_MAD_cohen_kappa": 0.6856418383518218}
+M3 {"k_ales_silhouette": 3, "silhouette": {"2": 0.45086219116466675, "3": 0.4787937207286731, "4": 0.44399596534893276, "5": 0.3446256465771383, "6": 0.3485747676184588}, "variatie_explicata_PCA": [0.5735956326722376, 0.30095988287307424], "clustere": {"0": ["AT", "BG", "CZ", "IT", "LT", "LV", "SE"], "1": ["BE", "CH", "CY", "DE", "DK", "EL", "ES", "FI", "HR", "HU", "IE", "IS", "LI", "MT", "NL", "NO", "PT", "RO", "SI", "SK"], "2": ["EE", "FR", "LU", "PL"]}, "RO_cluster": 1, "RO_profil": {"pondere_scaderi": 0.0, "volatilitate_lunara": 0.011529926137940533, "crestere_2023_2026": 1.0639082343301927, "max_drawdown": 0.0, "rata_iesire_lunara": 0.0019650822015374724, "corelatie_dS_acordari": 0.959469920822509}, "mediana_tari": {"pondere_scaderi": 0.06818181818181818, "volatilitate_lunara": 0.01823850274110975, "crestere_2023_2026": 0.5010091948867459, "max_drawdown": 0.06928777274598596, "rata_iesire_lunara": 0.0027344075231263395, "corelatie_dS_acordari": 0.4009297522621821}, "co_clusterizare_RO_bootstrap_top": {"HU": 0.67, "IS": 0.6433333333333333, "EL": 0.64, "NO": 0.6333333333333333, "NL":
+M4 {"rupturi": ["2024-02", "2024-12", "2026-08"], "segmente": [{"de_la": "2022-01", "pana_la": "2024-01", "media_lunara": 910.2}, {"de_la": "2024-02", "pana_la": "2024-11", "media_lunara": 200.5}, {"de_la": "2024-12", "pana_la": "2026-07", "media_lunara": 84.75}, {"de_la": "2026-08", "pana_la": "2026-10", "media_lunara": 440.0}]}
+N1 {"documente": 116, "pagini": 3654, "cuvinte": 1302370, "pe_limba": {"en": 83, "ro": 33}, "pe_grup": {"AIDA (ECRE)": {"n": 8, "pagini": 950}, "ANOFM / Educație": {"n": 2, "pagini": 178}, "Evaluări & sondaje": {"n": 8, "pagini": 426}, "IGI · analize anuale": {"n": 4, "pagini": 74}, "IGI · buletine": {"n": 15, "pagini": 728}, "IGI · comunicate": {"n": 5, "pagini": 7}, "Strategii naționale": {"n": 4, "pagini": 119}, "UE (EUAA, CE)": {"n": 3, "pagini": 269}, "UNHCR · RRP/SEIS": {"n": 3, "pagini": 176}, "UNHCR · grupuri de lucru": {"n": 56, "pagini": 692}, "UNHCR · primite echipă": {"n": 3, "pagini": 5}, "UNHCR · rapoarte": {"n": 5, "pagini": 30}}}
+N2 {"afirmatii_extrase": 103, "pe_metric": {"cereri_azil": 85, "beneficiari_PT": 18}, "cu_an_identificat": 77, "marcate_partial_sau_cumul": 15}
+N3 {"comparabile": 10, "verdicte": {"coerent (≤2%)": 6, "diferență minoră (2–5%)": 2, "coerent (în intervalul stocului din an)": 2}, "pe_grup": {"AIDA (ECRE)": 1.0, "IGI · analize anuale": 0.5, "IGI · buletine": 1.0, "IGI · comunicate": 1.0, "Strategii naționale": 0.0}, "exemple_diferente_mari": []}
+N4 {"mentiuni_per_10k_cuvinte": {"AIDA (ECRE)": {"Eurostat": 0.72, "INS (stat. națională)": 0.0, "IGI": 59.82, "UNHCR": 12.66, "IOM / OIM": 5.07, "EUAA / EASO": 3.43, "data.gov.ro": 0.0}, "ANOFM / Educație": {"Eurostat": 1.72, "INS (stat. națională)": 11.59, "IGI": 0.14, "UNHCR": 0.0, "IOM / OIM": 0.29, "EUAA / EASO": 0.0, "data.gov.ro": 0.0}, "Evaluări & sondaje": {"Eurostat": 0.08, "INS (stat. națională)": 0.0, "IGI": 0.0, "UNHCR": 6.52, "IOM / OIM": 0.31, "EUAA / EASO": 0.47, "data.gov.ro": 0.0}, "IGI · analize anuale": {"Eurostat": 0.0, "INS (stat. națională)": 0.0, "IGI": 56.29, "UNHCR": 1.34, "IOM / OIM": 0.0, "EUAA / EASO": 1.34, "data.gov.ro": 0.0}, "IGI · buletine": {"Eurostat": 0.0, "INS (stat. națională)": 0.17, "IGI": 25.15, "UNHCR": 4.62, "IOM / OIM": 0.51, "EUAA / EASO": 2.91, "data.gov.ro": 0.0}, "IGI · comunicate": {"Eurostat": 0.0, "INS (stat. națională)": 0.0, "IGI": 84.32, "UNHCR": 0.0, "IOM / OIM": 0.0, "EUAA / EASO": 0.0, "data.gov.ro": 0.0}, "Strategii naționale": {"Eurostat": 0.0, "INS (stat. națională)": 0.51, "IGI": 47.31, "UNHCR": 2.88, "IOM / OIM": 1.36, "EUAA / EASO": 2.37, "data.gov.ro": 0.0}, "UE (EUAA, CE)": {"Eurostat": 1.11, "INS (stat. națională)": 0.
+N5 {"ro": {"pagini": 1051, "vocabular": 5267, "topicuri": {"T1": ["imigrări", "general", "inspectoratului", "inspectoratul", "poliție", "afacerilor", "interne", "migrației", "activitatea"], "T2": ["învățământul", "școlar", "rural", "urban", "rata", "total", "indicatorului", "cuprindere", "primar"], "T3": ["image", "responsabil", "surse", "finanțare", "termen", "buget", "externe", "fondurilor", "stat"], "T4": ["cereri", "ședere", "străini", "înregistrate", "angajare", "teritoriul", "muncă", "străinilor", "emise"], "T5": ["azil", "cazare", "proceduri", "copiii", "solicitanților", "regional", "centrul", "rădăuți", "solicitanții"], "T6": ["respondenții", "ucraina", "respondenți", "gazdă", "țara", "vârsta", "dintre", "figura", "peste"], "T7": ["[redactat: nume de persoane din lista de autori a unui document]"], "T8": ["didactice", "învățământ", "școlare", "educație", "preuniversitar", "educației", "școlar", "învățământul", "formare"]}, "reconstructie_err": 30.417113380431616, "mix_pe_grup": {"ANOFM / Educație": {"T1": 0.006, "T2": 0.464, "T3": 0.015, "T4": 0.016, "T5": 0.012, "T6": 0.024, "T7": 0.003, "T8": 0.46}, "Evaluări & sondaje": {"T1": 0.008, "T2": 0.015, "T3": 0.052, "T4": 0.03, "T
+{"T1": {"seturi_brute": 4166, "seturi_FDP_dupa_filtru_titlu": 1278, "tari_EU_EFTA_cu_cel_putin_un_set": 23, "tari_fara_niciun_set": ["CZ", "EE", "FI", "HU", "MT", "PT", "IS", "NO"], "tari_unde_institutul_de_statistica_publica": ["CY", "DK", "DE", "IE", "IT", "LU", "NL", "SE", "LI", "CH"], "RO": {"seturi": 424, "acoperire_statistici_baza": 0.4, "pondere_machine_readable": 1.0, "MQA_median_pct": 11.79245283018868, "zile_de_la_ultima_actualizare": 10.0, "actualitate_scor": 100.0, "pondere_operational": 0.38443396226415094, "institutul_de_statistica_publica": false, "editori": 2, "pondere_de_la_institutul_de_statistica": 0.0}, "mediana_tari_cu_date": {"seturi": 7.0, "acoperire_statistici_baza": 0.2, "pondere_machine_readable": 0.8, "MQA_median_pct": 91.66666666666666, "zile_de_la_ultima_actualizare": 78.0, "actualitate_scor": 50.0, "pondere_operational": 0.0, "institutul_de_statistica_publica": 0.0, "editori": 3.0, "pondere_de_la_institutul_de_statistica": 0.0}, "RO_tip_editor": {"situații de urgență": 301, "autoritate de migrație/interne": 123}, "RO_rang_volum": 2, "RO_rang_acoperire": 6, "corelatie_volum_acoperire_spearman": [0.8265950567600089, 1.1678156016425596e-06]}, "T3": {"RO": {"ultima_luna_cereri": "2026-10", "ultima_luna_PT": "2026-09", "decalaj_luni_cereri": 1, "decalaj_luni_PT": 2, "completitudine_cereri_2022": 1.0}, "distributie_decalaj_cereri": {"1": 17, "2": 7, "3": 6, "4": 1}, "distributie_decalaj_PT": {"1": 13, "2": 17, "5": 1}}}
+{"A1": {"pe_grup": {"internațional": {"n": 31, "etichetat": 0.7741935483870968, "limba_declarata": 0.7741935483870968, "titlu_metadate": 0.45161290322580644, "strat_text": 1.0, "scor_mediu": 75.0, "MB_per_pagina_median": 0.041204459459459455}, "național": {"n": 22, "etichetat": 0.9545454545454546, "limba_declarata": 1.0, "titlu_metadate": 0.18181818181818182, "strat_text": 0.9545454545454546, "scor_mediu": 77.27272727272727, "MB_per_pagina_median": 0.37570561363636357}}, "fisher_p_pe_criteriu": {"etichetat": 0.11964158517386969, "limba_declarata": 0.03317127178203524, "titlu_metadate": 0.07590176744289755, "strat_text": 0.4150943396226415}, "mann_whitney_scor_p": 0.9760662961231733, "IGI_buletine_etichetate": "14/15"}, "A2": {"cautari": 12, "MRR": 0.38492063492063494, "gasit_in_top10": 7, "negasit_in_top50": 5, "detalii": [{"cautare": "azil", "rezultate": 139, "pozitia_primului_set_IGI": 1.0, "seturi_IGI_in_top10": 10, "reciprocal_rank": 1.0}, {"cautare": "cereri de azil", "rezultate": 99, "pozitia_primului_set_IGI": 1.0, "seturi_IGI_in_top10": 10, "reciprocal_rank": 1.0}, {"cautare": "solicitanti azil", "rezultate": 0, "pozitia_primului_set_IGI": NaN, "seturi_IGI_in_top10": 0, "reciprocal_rank": 0.0}, {"cautare": "protectie temporara", "rezultate": 127, "pozitia_primului_set_IGI": 3.0, "seturi_IGI_in_top10": 10, "reciprocal_rank": 0.3333333333333333}, {"cautare": "refugiati", "rezultate": 482, "pozitia_primului_set_IGI": NaN, "seturi_IGI_in_top10": 0, "reciprocal_rank": 0.0}, {"cautare": "refugiati ucraina", "rezultate": 47, "pozitia_primului_set_IGI": NaN, "seturi_IGI_in_top10": 0, "reciprocal_rank": 0.0}, {"cautare": "ucraineni", "rezultate": 6, "pozitia_primului_set_IGI": 1.0, "seturi_IGI_in_top10": 6, "reciprocal_rank": 1.0}, {"cautare": "imigrari", "rezultate": 145, "pozitia_primului_set_IGI": 7.0, "seturi_IGI_in_top10": 9, "reciprocal_rank": 0.14285714285714285}, {"cautare": "straini", "rezultate": 57, "pozitia_primului_set_IGI": 1.0, "seturi_IGI_in_top10": 2, "reciprocal_rank": 1.0}, {"cautare": "protectie internationala", "rezultate": 3, "pozitia_primului_set_IGI": NaN, "seturi_IGI_in_top10": 2, "reciprocal_rank": 0.0}, {"cautare": "apatrizi", "rezultate": 1, "pozitia_primului_set_IGI": NaN, "seturi_IGI_in_top10": 0, "reciprocal_rank": 0.0}, {"cautare": "statistici azil", "rezultate": 8, "pozitia_primului_set_IGI": 7.0, "seturi_IGI_in_top10": 8, "reciprocal_rank": 0.14285714285714285}]}}
+{
+ "an_SPI": 2024,
+ "n_tari": 30,
+ "corelatii_compozit": {
+  "IQ.SPI.PIL2": {
+   "eticheta": "SPI pilonul 2 – servicii de date (convergent)",
+   "rho": -0.0694023756508108,
+   "p": 0.7155444356647038,
+   "CI95_bootstrap": [
+    -0.42441156333923447,
+    0.3234600745631837
+   ]
+  },
+  "IQ.SPI.OVRL": {
+   "eticheta": "SPI general",
+   "rho": 0.3054602941265459,
+   "p": 0.10069657343425714,
+   "CI95_bootstrap": [
+    -0.07254685276438735,
+    0.6334295340662977
+   ]
+  },
+  "IQ.SPI.PIL3": {
+   "eticheta": "SPI pilonul 3 – produse de date",
+   "rho": 0.23184204198517458,
+   "p": 0.21765999824912546,
+   "CI95_bootstrap": [
+    -0.14180076142374182,
+    0.5656007172627978
+   ]
+  },
+  "IQ.SPI.PIL4": {
+   "eticheta": "SPI pilonul 4 – surse de date (discriminant)",
+   "rho": 0.1543538862896945,
+   "p": 0.415412861196534,
+   "CI95_bootstrap": [
+    -0.21562584652971548,
+    0.4576646107055756
+   ]
+  },
+  "IQ.SPI.PIL1": {
+   "eticheta": "SPI pilonul 1 – utilizarea datelor",
+   "rho": 0.1318160446175209,
+   "p": 0.4874646188877614,
+   "CI95_bootstrap": [
+    -0.1487915372157486,
+    0.3953996198149367
+   ]
+  }
+ },
+ "componente_vs_PIL2": {
+  "D1_acoperire": {
+   "rho": -0.08512997660218155,
+   "p": 0.6546752349822356,
+   "CI95": [
+    -0.43842991421816624,
+    0.2998477121800329
+   ]
+  },
+  "D2_format": {
+   "rho": -0.02882938100521033,
+   "p": 0.8797970000023874,
+   "CI95": [
+    -0.3832038476224782,
+    0.33531799144203484
+   ]
+  },
+  "D3_actualitate": {
+   "rho": -0.1849867049122032,
+   "p": 0.32775711108404726,
+   "CI95": [
+    -0.5081118590790502,
+    0.18534837766650128
+   ]
+  },
+  "D5_MQA": {
+   "rho": -0.14727124255024876,
+   "p": 0.4373880703450591,
+   "CI95": [
+    -0.5279255092072168,
+    0.24850630217505457
+   ]
+  }
+ },
+ "NSO_publica_vs_SPI": {
+  "n_da": 9,
+  "n_nu": 21,
+  "median_SPI_da": 88.7125,
+  "median_SPI_nu": 88.3695833333334,
+  "MW_p_unilateral": 0.3093057746160599
+ },
+ "regresie_compozit_pe_PIL2": {
+  "panta": 0.43710027817415265,
+  "intercept": -2.560498138141453
+ },
+ "RO": {
+  "compozit": 62.948113207547166,
+  "SPI_OVRL": 91.045,
+  "SPI_PIL2": 94.7,
+  "rezidual": 24.115215002596365,
+  "rang_SPI_OVRL": 7,
+  "rang_compozit": 7
+ },
+ "tari_SPI_peste_90_si_compozit_sub_25": [
+  "FI",
+  "PT",
+  "SI",
+  "NO"
+ ]
+}
+{
+ "coder2": "AI-assisted independent second pass (Claude, Anthropic), not a second human coder. Coder 2 checked four figures whose value lay outside the stored text window against the source PDF page.",
+ "N6_extraction": {
+  "value_correct": {
+   "n": 40,
+   "agreement": 0.875,
+   "kappa": 0.254,
+   "kappa_CI95_bootstrap": [
+    0.0,
+    0.655
+   ]
+  },
+  "year_correct": {
+   "n": 30,
+   "agreement": 1.0,
+   "kappa": 1.0,
+   "kappa_CI95_bootstrap": [
+    1.0,
+    1.0
+   ]
+  },
+  "audit_decision_correct": {
+   "n": 40,
+   "agreement": 0.975,
+   "kappa": 0.655,
+   "kappa_CI95_bootstrap": [
+    0.0,
+    1.0
+   ]
+  },
+  "coder2_precision": {
+   "value": 0.975,
+   "year": 0.933,
+   "audit_decision": 0.95
+  },
+  "disagreements": [
+   14,
+   18,
+   20,
+   23,
+   35,
+   39
+  ],
+  "reading": "Year and audit decision agree well. 'Value correct' was read differently: coder 1 also judged whether the number measures the stated metric (e.g. decisions vs applications); coder 2 judged whether the number was read correctly, and verified two values coder 1 could not see in the truncated window. A future codebook should separate 'number read correctly' from 'right metric'."
+ },
+ "H6_data_use": {
+  "rule_v1_attributed_vs_coder2": {
+   "n": 50,
+   "agreement": 0.72,
+   "kappa": 0.0,
+   "kappa_CI95_bootstrap": [
+    0.0,
+    0.0
+   ]
+  },
+  "rule_v1_false_positives": 14,
+  "coder2_statistical_statements": 4,
+  "rule_v2_statistical_vs_coder2": {
+   "n": 50,
+   "agreement": 1.0,
+   "kappa": 1.0,
+   "kappa_CI95_bootstrap": [
+    1.0,
+    1.0
+   ]
+  },
+  "rule_v2_attributed_vs_coder2": {
+   "n": 50,
+   "agreement": 1.0,
+   "kappa": 1.0,
+   "kappa_CI95_bootstrap": null
+  },
+  "reading": "v1 counted any number near an FDP term and any 'IGI' as a source; all 14 v1 attributions were 'Responsabil: MAI prin IGI' action-plan fields, and only 4 of 50 sentences were statistical statements. v2 (analysis/data_use_rules.py) matches coder 2 on this sample. It was tuned on the same sample, so a fresh sample is needed for an unbiased estimate."
+ }
+}
+N1 {"documente": 116, "pagini": 3654, "cuvinte": 1302370, "pe_limba": {"en": 83, "ro": 33}, "pe_grup": {"AIDA (ECRE)": {"n": 8, "pagini": 950}, "ANOFM / Educație": {"n": 2, "pagini": 178}, "Evaluări & sondaje": {"n": 8, "pagini": 426}, "IGI · analize anuale": {"n": 4, "pagini": 74}, "IGI · buletine": {"n": 15, "pagini": 728}, "IGI · comunicate": {"n": 5, "pagini": 7}, "Strategii naționale": {"n": 4, "pagini": 119}, "UE (EUAA, CE)": {"n": 3, "pagini": 269}, "UNHCR · RRP/SEIS": {"n": 3, "pagini": 176}, "UNHCR · grupuri de lucru": {"n": 56, "pagini": 692}, "UNHCR · primite echipă": {"n": 3, "pagini": 5}, "UNHCR · rapoarte": {"n": 5, "pagini": 30}}}
+N2 {"afirmatii_extrase": 103, "pe_metric": {"cereri_azil": 85, "beneficiari_PT": 18}, "cu_an_identificat": 77, "marcate_partial_sau_cumul": 15}
+N3 {"comparabile": 10, "verdicte": {"coerent (≤2%)": 6, "diferență minoră (2–5%)": 2, "coerent (în intervalul stocului din an)": 2}, "pe_grup": {"AIDA (ECRE)": 1.0, "IGI · analize anuale": 0.5, "IGI · buletine": 1.0, "IGI · comunicate": 1.0, "Strategii naționale": 0.0}, "exemple_diferente_mari": []}
+N4 {"mentiuni_per_10k_cuvinte": {"AIDA (ECRE)": {"Eurostat": 0.72, "INS (stat. națională)": 0.0, "IGI": 59.82, "UNHCR": 12.66, "IOM / OIM": 5.07, "EUAA / EASO": 3.43, "data.gov.ro": 0.0}, "ANOFM / Educație": {"Eurostat": 1.72, "INS (stat. națională)": 11.59, "IGI": 0.14, "UNHCR": 0.0, "IOM / OIM": 0.29, "EUAA / EASO": 0.0, "data.gov.ro": 0.0}, "Evaluări & sondaje": {"Eurostat": 0.08, "INS (stat. națională)": 0.0, "IGI": 0.0, "UNHCR": 6.52, "IOM / OIM": 0.31, "EUAA / EASO": 0.47, "data.gov.ro": 0.0}, "IGI · analize anuale": {"Eurostat": 0.0, "INS (stat. națională)": 0.0, "IGI": 56.29, "UNHCR": 1.34, "IOM / OIM": 0.0, "EUAA / EASO": 1.34, "data.gov.ro": 0.0}, "IGI · buletine": {"Eurostat": 0.0, "INS (stat. națională)": 0.17, "IGI": 25.15, "UNHCR": 4.62, "IOM / OIM": 0.51, "EUAA / EASO": 2.91, "data.gov.ro": 0.0}, "IGI · comunicate": {"Eurostat": 0.0, "INS (stat. națională)": 0.0, "IGI": 84.32, "UNHCR": 0.0, "IOM / OIM": 0.0, "EUAA / EASO": 0.0, "data.gov.ro": 0.0}, "Strategii naționale": {"Eurostat": 0.0, "INS (stat. națională)": 0.51, "IGI": 47.31, "UNHCR": 2.88, "IOM / OIM": 1.36, "EUAA / EASO": 2.37, "data.gov.ro": 0.0}, "UE (EUAA, CE)": {"Eurostat": 1.11, "INS (stat. națională)": 0.
+N5 {"ro": {"pagini": 1051, "vocabular": 5267, "topicuri": {"T1": ["imigrări", "general", "inspectoratului", "inspectoratul", "poliție", "afacerilor", "interne", "migrației", "activitatea"], "T2": ["învățământul", "școlar", "rural", "urban", "rata", "total", "indicatorului", "cuprindere", "primar"], "T3": ["image", "responsabil", "surse", "finanțare", "termen", "buget", "externe", "fondurilor", "stat"], "T4": ["cereri", "ședere", "străini", "înregistrate", "angajare", "teritoriul", "muncă", "străinilor", "emise"], "T5": ["azil", "cazare", "proceduri", "copiii", "solicitanților", "regional", "centrul", "rădăuți", "solicitanții"], "T6": ["respondenții", "ucraina", "respondenți", "gazdă", "țara", "vârsta", "dintre", "figura", "peste"], "T7": ["[redactat: nume de persoane din lista de autori a unui document]"], "T8": ["didactice", "învățământ", "școlare", "educație", "preuniversitar", "educației", "școlar", "învățământul", "formare"]}, "reconstructie_err": 30.417113380431616, "mix_pe_grup": {"ANOFM / Educație": {"T1": 0.006, "T2": 0.464, "T3": 0.015, "T4": 0.016, "T5": 0.012, "T6": 0.024, "T7": 0.003, "T8": 0.46}, "Evaluări & sondaje": {"T1": 0.008, "T2": 0.015, "T3": 0.052, "T4": 0.03, "T
+scris analysis/audit/audit_v2_rezultate.json | erori: niciuna
+analysis/app/index.html 240 KB
+C:\Users\alpha\.venvs\statonauts\Lib\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+written and executed: C:\Users\alpha\stw\notebooks\IncNav_Dissemination_Romania.ipynb
+Done. Results: analysis/out/, analysis/statistica/, analysis/eda/, analysis/ml/, analysis/nlp/, analysis/tari/, analysis/accesibilitate/, analysis/validitate/, analysis/audit/, analysis/app/index.html, notebooks/
+Website pages: python ../../scripts/build_analysis.py (from the repository root) regenerates analiza.html; bash ../../scripts/run_audit.sh runs the browser audit (needs the local server).
+exit=0

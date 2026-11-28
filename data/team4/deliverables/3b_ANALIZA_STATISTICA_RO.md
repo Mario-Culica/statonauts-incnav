@@ -1,5 +1,7 @@
 # Analiza statistică: diseminarea statisticilor despre persoanele strămutate în România
 
+> **Structura indicatorilor.** Scorul vine din 3 indicatori: I1 Disponibilitate și găsire (D1, D7), I2 Format deschis și documentat (D2, D5, D6), I3 Actualitate și detaliu (D3, D4). Testele de mai jos lucrează pe cele 7 componente D1–D7.
+
 Date accesate pe 24.11.2026. Codul este în `analysis/statistica.py`, iar rezultatele complete (CSV, PNG, JSON) în `analysis/statistica/`.
 Pentru reproducere:
 ```bash
@@ -15,14 +17,16 @@ Rulează în mediul virtual al proiectului, cu numpy 2.0, scipy 1.13, statsmodel
 
 | | Ipoteza | Test principal | Rezultat | Concluzie |
 |---|---|---|---|---|
-| H1 | Fișierul open data IGI (foaia CA) acoperă doar cetățenii ucraineni, fără să o spună | McNemar exact; Wilcoxon semnat | p_Holm = 2,4·10⁻⁴; 20 din 22 de luni se potrivesc cu UA | **Confirmată** |
-| H2 | Seria Eurostat a României pentru protecția temporară e un cumul, nu un stoc | binomial pe scăderi; OLS Δstoc ~ acordări; comparație cu 30 de țări | Interceptul OLS e semnificativ negativ (~420 ieșiri/lună) | **Respinsă în forma tare**; uzura e neobișnuit de mică |
-| H3a | Publicarea lunară e mai rapidă decât cea săptămânală | Mann–Whitney | p = 0,27; δ Cliff = 0,08 | **Nesusținută** |
-| H3b | Publicarea lunară e mai regulată | Fisher exact | p = 0,026; p_Holm = 0,051 | **Indicativă**, la limită |
-| H4 | Totalurile anuale IGI diferă de Eurostat peste eroarea de rotunjire | test z pe modelul de rotunjire | 2023 și 2024 depășesc chiar limita maximă posibilă (±30) | **Confirmată** pentru 2023–2024 |
-| H5 | Fișierele IGI publică celule mici (1–4 persoane) neprotejate | binomial; Wilson; Fisher | 81% dintre celulele nenule din foaia CA | **Confirmată** |
+| H1 | Fișierul open data IGI (foaia CA) acoperă doar cetățenii ucraineni, fără să o spună | McNemar exact; Wilcoxon semnat | 20 din 22 de luni se potrivesc cu UA; McNemar unilateral p = 6,1·10⁻⁵ (bilateral 1,2·10⁻⁴), p_Holm = 3,0·10⁻⁴ | **Confirmată**, cu o excepție temporară (iul.–aug. 2026) |
+| H2 | Seria Eurostat a României pentru protecția temporară e un cumul, nu un stoc | binomial și beta-binomial pe scăderi; OLS Δstoc ~ acordări, test comun a = 0, b = 1, erori HAC | Cumulul pur e respins (F = 25,8, p = 1,7·10⁻⁸; robust la HAC); diferența netă medie ~419/lună nu e „ieșiri” | **Respinsă în forma tare**; „zero scăderi” devine exploratoriu (beta-binomial P = 0,13) |
+| H3a | Publicarea lunară e mai rapidă decât cea săptămânală | Mann–Whitney; bootstrap pe loturi | p = 0,27 pe fișiere (0,13 pe loturi); IC al diferenței [−8; +18] zile | **Neconcludentă** (nu dovedește nici egalitate) |
+| H3b | Publicarea lunară e mai regulată | Fisher exact | p = 0,026; p_Holm = 0,077 | **Nesemnificativă după Holm** |
+| H4 | Totalurile anuale IGI diferă de Eurostat peste eroarea de rotunjire | limită deterministă de rotunjire | 2023 (+57) și 2024 (+67) depășesc limita maximă posibilă (±24 pe valori întregi) | **Confirmată** pentru 2023–2024 (argument determinist) |
+| H5 | Fișierele IGI publică celule mici (1–4 persoane) neprotejate | Wilson; Fisher | 81% dintre celulele nenule din foaia CA | **Confirmată descriptiv** (semnal de triere, nu risc demonstrat) |
 | H6 | (Data Use) Atribuirea surselor a scăzut de la SNI 2021–2024 la SNI 2026–2030 | Fisher exact; IC Newcombe | regula v1 invalidată la dubla codare (κ = 0); regula v2: 0/1 → 3/15 | **Retrasă**ă |
-| H7 | Ce indicator determină categoria dimensiunii | Monte Carlo Dirichlet; ρ Spearman | D3 (ρ = +0,72) și D2 (ρ = −0,47) | Rezultatul e sensibil la D3 |
+| H7 | Ce componentă determină categoria dimensiunii | Monte Carlo Dirichlet; ρ Spearman; momente analitice | cu plafonul ODIN: D2 (ρ = −0,59) și D4 (ρ = −0,46); P(scor ≥ 50) = 0,51 | Categoria e la limită; ponderile explică ~95% din variație |
+
+> **Actualizat la auditul din 28.11.2026.** Toate cifrele de mai jos au fost reproduse cu Python 3.12 pe instantaneul din 24.11.2026 (`analysis/audit/reproducere_comparatie.json`). Corecturile față de versiunea anterioară sunt în `deliverables/AUDIT_REPORT.md`; versiunea anterioară e păstrată în `_legacy/2026-11-27_inainte_de_audit/deliverables/`. Testele H1–H6 au fost formulate după o primă inspecție a datelor, deci sunt **post-hoc**; corecția Holm nu elimină acest bias.
 
 ---
 
@@ -35,13 +39,14 @@ Rulează în mediul virtual al proiectului, cu numpy 2.0, scipy 1.13, statsmodel
 **Date:** 22 de luni (ian. 2025 – oct. 2026), comparate cu Eurostat `migr_asyappctzm` (citizen = TOTAL și UA).
 
 **Metodă:**
-- Eurostat rotunjește valorile la multipli de 5, deci valoarea reală se află în [v − 2,5; v + 2,5]. O lună „se potrivește” cu o sursă dacă |IGI − Eurostat| ≤ 2,5.
+- Eurostat rotunjește valorile la multipli de 5 (scris explicit în metadatele ESMS: „Data are rounded to the nearest 5”). Valorile reale sunt întregi, deci valoarea reală se află în [v − 2; v + 2]. O lună „se potrivește” cu o sursă dacă |IGI − Eurostat| ≤ 2.
 - **McNemar exact** pe perechile discordante: lunile care se potrivesc doar cu UA, față de cele care se potrivesc doar cu totalul.
 - **Wilcoxon semnat** pe |IGI − total| față de |IGI − UA|.
 - **Acord:** coeficientul de concordanță Lin (CCC), cu IC bootstrap (10.000 de eșantioane), și analiza **Bland–Altman**.
 
 **Rezultate:**
-- **Potriviri:** cu UA 20 din 22 de luni, cu totalul 2 din 22. McNemar exact: b = 20, c = 2, p = 6,1·10⁻⁵ (p_Holm = 2,4·10⁻⁴).
+- **Potriviri:** cu UA 20 din 22 de luni, cu totalul 2 din 22. McNemar exact: b = 20, c = 2. Valoarea p = 6,1·10⁻⁵ e **unilaterală** (direcția „mai aproape de UA” a fost aleasă după inspecția datelor); bilateral, p = 1,2·10⁻⁴. p_Holm (familia de 8 teste) = 3,0·10⁻⁴.
+- **Dependență temporală:** cele 22 de luni nu sunt independente. Un bootstrap circular pe blocuri de 3 și 6 luni dă pentru ponderea lunilor compatibile cu UA un IC 95% de [0,73; 1,00] (`audit_results.json`).
 - **Wilcoxon:** W = 239, p = 2,6·10⁻⁵.
 - **Eroarea absolută medie:** 6,2 cereri față de UA, 81,8 cereri față de total.
 - **Bland–Altman:**
@@ -52,7 +57,7 @@ Rulează în mediul virtual al proiectului, cu numpy 2.0, scipy 1.13, statsmodel
 
 **Interpretare:**
 - Ipoteza nulă se respinge: foaia CA e **subpopulația ucraineană**, iar asta nu e menționat nici în fișier, nici în titlul setului, nici în descrierea de pe portal.
-- În plus, **acoperirea se schimbă** în iulie–august 2026 fără nicio notă.
+- În plus, **acoperirea se schimbă temporar** în iulie–august 2026 fără nicio notă, apoi revine la ucraineni în septembrie și octombrie. Nu e o schimbare permanentă: un model cu fereastră temporară descrie seria exact, iar o singură ruptură PELT o descrie greșit (`audit_v2_rezultate.json`, A1). Citit drept total, fișierul subestimează octombrie 2026 cu 44%.
 - Un utilizator care folosește fișierul drept total ar subestima cererile de azil din 2025 cu **96,9%**.
 
 ![H1](../analysis/statistica/H1_subpopulatie.png)
@@ -88,11 +93,15 @@ Rulează în mediul virtual al proiectului, cu numpy 2.0, scipy 1.13, statsmodel
   - b = 1,02, cu IC 95% [0,99; 1,05], și R² = 0,99.
   - Interceptul a = −419, cu IC 95% [−569; −269], deci **semnificativ diferit de 0**.
 
+- **Test comun (audit 28.11.2026):** ipoteza de cumul pur (a = 0 și b = 1 simultan) e respinsă: F(2, 52) = 25,8, p = 1,7·10⁻⁸; cu erori HAC Newey–West (lag 1, 3, 6) p < 10⁻¹². Reziduurile nu au autocorelație (Durbin–Watson 1,85; Ljung–Box p = 0,97) și nici heteroscedasticitate (Breusch–Pagan p = 0,69). Rezultatul rămâne fără primele 3 luni de criză și fără observațiile influente (Cook).
+- **Eterogenitate între țări:** testul binomial pe scăderi (p = 0,001) presupune că toate țările au aceeași probabilitate de scădere. Un model beta-binomial, care permite țărilor să difere, dă P(0 scăderi în 54 de luni) = 0,13. „Zero scăderi” nu e, deci, un eveniment rar.
+
 **Interpretare:**
-- Seria **nu e un cumul pur**. Interceptul negativ arată aproximativ 420 de ieșiri pe lună, iar seria nu scade doar pentru că acordările lunare le depășesc mereu pe acestea.
-- Ipoteza „cumul” se respinge, iar ipoteza nulă de comportament ca un stoc **nu** se poate respinge pentru rata de reținere.
+- Identitatea stoc–flux: S_t = S_{t−1} + G_t − E_t + A_t (acordări, ieșiri, ajustări). Din date agregate se identifică doar G_t − ΔS_t = E_t − A_t, nu ieșirile separat.
+- Seria **nu e un cumul pur**. Din regresie, G_t − ΔS_t ≈ 419 − 0,02·G_t: o diferență netă medie de aproximativ 419 pe lună, care poate fi ieșiri, revizuiri sau ajustări administrative. **Nu** sunt „419 ieșiri pe lună”.
+- Ipoteza „cumul” se respinge, iar ipoteza nulă de comportament ca un stoc **nu** se poate respinge.
 - Ce rămâne valabil:
-  1. **Uzura** e mică: 93% dintre beneficiari rămân în stoc, peste 87% dintre țări.
+  1. **Raportul stoc / cumul acordări** e mare: 0,93, peste 87% dintre țări (nu îl numim „rată de retenție”, pentru că nu urmărim persoane).
   2. Cele două cifre oficiale **se contrazic ca formulare**. IGI numește 201.890 un cumul, Eurostat îl publică drept stoc. Iar în 2024 IGI raportează 162.147, față de 179.735 la Eurostat, o diferență de −9,8% (vezi H4).
 - Corecție față de concluzia noastră anterioară: problema e de **metadate și coerență**, adică ce înseamnă fiecare cifră. Nu putem afirma că seria e greșit calculată.
 
@@ -109,20 +118,20 @@ Rulează în mediul virtual al proiectului, cu numpy 2.0, scipy 1.13, statsmodel
 **Rezultate:**
 - **Viteza (H3a):**
   - Mediana întârzierii: 24 de zile la fișierele săptămânale, 17 la cele lunare.
-  - Mann–Whitney unilateral: U = 1211, **p = 0,27**.
+  - Mann–Whitney unilateral: U = 1211, **p = 0,27**. Pe loturi (cele 83 de fișiere săptămânale au fost urcate în 22 de date), p = 0,13; bootstrap pe date de publicare: diferența medianelor săptămânal − lunar = 7 zile, IC 95% [−8; +18]. Testul pe fișiere tratează loturile ca observații independente (pseudoreplicare).
   - Estimatorul Hodges–Lehmann al diferenței: 3 zile, cu IC bootstrap [−5; +12]. δ Cliff = 0,08, un efect neglijabil.
   - Proporția publicată în ≤30 de zile: 58% săptămânal, față de 70% lunar. Fisher p = 0,18.
   - Seria lunară nu are trend: Kendall τ = −0,18, p = 0,20; panta Theil–Sen −0,65 zile/lună, cu IC [−2,3; +0,3].
 - **Regularitatea (H3b):**
   - Seria săptămânală acoperă 83 din 97 de săptămâni (85,6%, IC [77%; 91%]).
   - Seria lunară acoperă 27 din 27 de luni.
-  - Fisher p = 0,026; după corecția Holm, p = 0,051.
+  - Fisher p = 0,026; după corecția Holm pe familia de 8 teste, p = 0,077 (nesemnificativ la α = 0,05). Versiunea anterioară a raportului dădea 0,051, dintr-o familie mai mică; valoarea corectă e cea din `statistica/teste_primare_holm.csv`.
 - **Încărcări în loturi:** în regimul săptămânal s-au urcat în medie 3,8 seturi la aceeași dată, adică 83 de seturi în doar 22 de date distincte.
 
 **Interpretare:**
-- **Nu avem dovezi că publicarea a devenit mai rapidă.** Afirmația „mai rapid după 2024” trebuie scoasă.
-- Regularitatea s-a îmbunătățit, dar dovada e la limita semnificației.
-- Pentru indicatorul D3, scorul de 100 se sprijină pe o singură serie de 27 de luni. E, deci, cea mai fragilă componentă a scorului (vezi H7).
+- **Nu avem dovezi că publicarea a devenit mai rapidă**, dar nici că viteza e la fel: rezultatul e neconcludent. Afirmația „mai rapid după 2024” trebuie scoasă.
+- Regularitatea pare mai bună, dar diferența nu rămâne semnificativă după Holm.
+- Pentru componenta D3, valoarea calculată de 100 se sprijină pe o singură serie lunară. De aceea intră în scor plafonată la D1 (66,7). Variante de calcul (audit): media pe publicări 97,2; media pe toate cele 6 serii aplicabile 50 (scor 47,5, tot „scăzut”).
 
 ![H3](../analysis/statistica/H3_actualitate.png)
 
@@ -133,11 +142,11 @@ Rulează în mediul virtual al proiectului, cu numpy 2.0, scipy 1.13, statsmodel
 **Întrebarea:** diferă cifrele anuale publicate de IGI de cele Eurostat mai mult decât poate explica rotunjirea?
 
 **Model:**
-- Totalul anual Eurostat e suma a 12 valori lunare rotunjite la multipli de 5. Eroarea fiecărei luni e uniformă pe (−2,5; 2,5).
-- Rezultă o abatere standard de σ = √(12 · 25/12) = 5 cereri și o **limită maximă absolută de ±30**.
-- Testul: z = (IGI − Eurostat)/σ.
+- Totalul anual Eurostat e suma a 12 valori lunare rotunjite la cel mai apropiat multiplu de 5 (regula e scrisă în metadatele Eurostat).
+- **Argument determinist (audit 28.11.2026):** valorile reale sunt întregi, deci eroarea lunară e în {−2, …, 2}, iar eroarea anuală e cel mult **±24**. Aproximarea continuă (±2,5 pe lună) dă ±30 și supraestimează limita.
+- Testul z original (σ = 5) e păstrat ca analiză istorică. Pentru |dif| > 24 evenimentul are probabilitate exact 0 sub modelul de rotunjire, deci p-valorile de ordinul 10⁻³⁰ sau 10⁻⁴¹ nu au sens numeric; concluzia corectă e deterministă.
 
-| An | IGI | Eurostat | UNHCR | IGI − Eurostat | z | Peste limita de ±30? | IGI vs UNHCR |
+| An | IGI | Eurostat | UNHCR | IGI − Eurostat | z (istoric) | Peste limita de ±24? | IGI vs UNHCR |
 |---|---|---|---|---|---|---|---|
 | 2022 | 12.369 | 12.360 | 12.524 | +9 | 1,8 | nu | −1,2% |
 | 2023 | 10.157 | 10.100 | 10.312 | +57 | 11,4 | **da** | −1,5% |
@@ -153,7 +162,7 @@ Pentru protecția temporară:
 | Decembrie 2025 | 201.890 | 201.890 | 0 |
 
 **Interpretare:**
-- **Cererile de azil:** în 2023 și 2024, diferențele depășesc chiar limita maximă posibilă a rotunjirii, deci nu sunt artefacte de rotunjire (p_Holm < 10⁻³⁹ pentru 2024).
+- **Cererile de azil:** în 2023 și 2024, diferențele depășesc limita maximă posibilă a rotunjirii (±24), deci nu sunt artefacte de rotunjire. Asta e o certitudine aritmetică, nu o probabilitate; diferența rămâne mică în termeni relativi (0,6% și 2,8%), deci e detectabilă, dar de relevanță practică limitată.
   - Metadatele Eurostat spun că România nu include persoanele aflate în procedura Dublin. Asta explică semnul pozitiv al diferenței (IGI > Eurostat), dar mărimea nu poate fi verificată din ce s-a publicat.
   - **Trei surse oficiale dau trei cifre diferite** pentru același indicator. Diferența IGI–UNHCR ajunge la −7,4% în 2024.
 - **Protecția temporară:** diferența din 2024 (−17.588 de persoane) e neexplicată de metadatele publicate.
@@ -222,16 +231,19 @@ Pentru protecția temporară:
 
 ## H7. Sensibilitatea scorului dimensiunii
 
-**Metodă:** am generat 20.000 de seturi de ponderi Dirichlet(1,…,1) și am calculat corelația Spearman dintre ponderea fiecărui indicator și scorul dimensiunii.
+**Metodă:** am generat 20.000 de seturi de ponderi Dirichlet(1,…,1) și am calculat corelația Spearman dintre ponderea fiecărei componente și scorul dimensiunii.
 
-**Rezultate:**
-- P(scor ≥ 50, adică „high”) = 0,70. Cifrele sunt actualizate după includerea recensământului, a dizabilității, a verificării C13 și a accesului intermitent.
-- Indicatorul care împinge scorul **în sus** este D3 (ρ = +0,72).
-- Indicatorii care îl trag **în jos** sunt D2 (ρ = −0,47), D4 (−0,37) și D7 (−0,19).
+**Rezultate (cu plafonul ODIN pe D3, regenerate la audit):**
+- P(scor ≥ 50, adică „high”) = 0,51; interval 5–95%: [40,0; 58,7] (statistica.py). Simularea principală din pipeline.py, care variază și pragurile și codurile parțiale, dă [39,7; 58,9] și P = 0,50.
+- **Verificare analitică:** pentru ponderi Dirichlet(1,…,1), media scorului e exact media componentelor (49,84), iar abaterea standard e √(Σ(dᵢ − d̄)²/(K(K+1))) = 5,67; simularea dă 5,69.
+- Componentele care trag scorul **în jos** sunt D2 (ρ = −0,59) și D4 (−0,46); cele care îl împing în sus sunt D1 (+0,39), D3 (+0,38) și D5 (+0,34).
+- Ponderile explică aproximativ 95% din variația scorului; codarea parțială, aproximativ 3%.
+- Pragul contează: P(scor ≥ 47,5) = 0,67, P(scor ≥ 52,5) = 0,34.
 
 **Interpretare:**
-- Categoria finală depinde aproape în întregime de cât cântărește D3, iar D3 este exact indicatorul cu dovezile cele mai slabe (H3).
-- Raportăm deci **profilul** celor 7 indicatori, nu o singură categorie. România e mai probabil „high” (70%), dar cu o încredere moderată în clasificare.
+- Corelațiile Spearman nu sunt contribuții cauzale independente (ponderile Dirichlet au suma 1).
+- Cu plafonul, D3 nu mai domină. Categoria rămâne la limită, deci raportăm **profilul** (3 indicatori, 7 componente), nu doar categoria. Intervalul e de incertitudine metodologică, nu un interval de încredere statistic.
+- **Istoric:** fără plafon, aceeași simulare dădea P = 0,70, ρ(D3) = +0,72 și [41,9; 68,9]; în pipeline, 0,68 și [41,5; 69,2]. Cele două cifre vin din simulări diferite (statistica.py doar ponderi; pipeline.py ponderi, praguri și coduri) și nu se compară direct.
 
 ![H7](../analysis/statistica/H7_sensibilitate.png)
 

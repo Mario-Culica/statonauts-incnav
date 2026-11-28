@@ -1,0 +1,1675 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>IncNav Dissemination Lab</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;700&display=swap">
+<style>
+/* Layout: a case file. A sticky left index (the dossier's table of contents) beside one reading column;
+   every section is an Exhibit carrying a rubber-stamp verdict taken from its statistical test. */
+:root{
+  --bg:#eef0ef; --panel:#fbfcfb; --ink:#0f1417; --ink-2:#3d474d; --ink-3:#6b767c; --rule:#d3d9d8; --grid:#e3e8e7;
+  --accent:#1f4fd1; --accent-soft:#dfe7fb; --mark:#0f1417; --audit:#d8402a; --audit-soft:#fbe3de; --ok:#11795a; --ok-soft:#dcf1e8;
+  --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a;
+  --seq1:#cde2fb; --seq2:#86b6ef; --seq3:#3987e5; --seq4:#1c5cab; --seq5:#0d366b;
+  --good:#0ca30c; --warn:#fab219; --serious:#ec835a; --critical:#d03b3b; --neutral:#a9b3b8;
+  --good-ink:#006300; --crit-ink:#a32020;
+  --f-display:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  --f-body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0b0e10; --panel:#12171a; --ink:#eef2f1; --ink-2:#b7c1c4; --ink-3:#86939a; --rule:#242c31; --grid:#1b2226;
+  --accent:#7ea2ff; --accent-soft:#18213b; --mark:#eef2f1; --audit:#ff6a4f; --audit-soft:#3a1712; --ok:#3fd09b; --ok-soft:#0f2e24;
+  --s1:#3987e5; --s2:#d95926; --s3:#199e70;
+  --seq1:#1b3550; --seq2:#184f95; --seq3:#2a78d6; --seq4:#5598e7; --seq5:#9ec5f4;
+  --good-ink:#5fd35f; --crit-ink:#f08a8a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0b0e10; --panel:#12171a; --ink:#eef2f1; --ink-2:#b7c1c4; --ink-3:#86939a; --rule:#242c31; --grid:#1b2226;
+  --accent:#7ea2ff; --accent-soft:#18213b; --mark:#eef2f1; --audit:#ff6a4f; --audit-soft:#3a1712; --ok:#3fd09b; --ok-soft:#0f2e24;
+  --s1:#3987e5; --s2:#d95926; --s3:#199e70;
+  --seq1:#1b3550; --seq2:#184f95; --seq3:#2a78d6; --seq4:#5598e7; --seq5:#9ec5f4;
+  --good-ink:#5fd35f; --crit-ink:#f08a8a; color-scheme:dark}
+
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.6;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1120px;margin:0 auto}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;line-height:1.12;margin:0}
+h1{font-size:clamp(2rem,5vw,3.4rem);font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:800;letter-spacing:-.01em}
+h3{font-size:1.05rem;font-weight:700}
+p{margin:0}
+.eyebrow{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.lead{font-size:1.15rem;color:var(--ink-2);max-width:62ch}
+.prose{max-width:66ch;color:var(--ink-2);display:grid;gap:.8rem}
+.prose strong{color:var(--ink)}
+.mono{font-family:var(--f-mono)}
+.num{font-variant-numeric:tabular-nums}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* header + nav */
+header.hero{padding-block:3.2rem 2rem;display:grid;gap:1.2rem}
+.hero .stamp{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;font-family:var(--f-mono);font-size:.78rem;color:var(--ink-3)}
+nav.index{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--rule);
+  margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px)));padding:.55rem max(16px,env(safe-area-inset-left,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+nav.index ol{list-style:none;margin:0 auto;padding:0;display:flex;gap:.25rem;overflow-x:auto;max-width:1120px;scrollbar-width:thin}
+nav.index a{display:block;white-space:nowrap;font-size:.82rem;text-decoration:none;color:var(--ink-2);padding:.3rem .6rem;border-radius:6px}
+nav.index a:hover{background:var(--accent-soft);color:var(--ink)}
+nav.index a .n{font-family:var(--f-mono);color:var(--ink-3);margin-right:.35rem}
+
+/* tiles */
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:10px;overflow:hidden}
+.tile{background:var(--panel);padding:1.1rem 1.1rem 1rem;display:grid;gap:.35rem;align-content:start}
+.tile .big{font-family:var(--f-display);font-weight:800;font-size:2.3rem;line-height:1;font-variant-numeric:tabular-nums}
+.tile .lbl{font-size:.88rem;color:var(--ink-2)}
+.tile .src{font-family:var(--f-mono);font-size:.7rem;color:var(--ink-3)}
+@media (max-width:820px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* sections */
+section.chapter{padding-block:3.2rem 1rem;display:grid;gap:1.3rem;scroll-margin-top:3.4rem}
+.chapter-head{display:grid;gap:.6rem}
+.exhibit{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:1.2rem 1.2rem 1rem;display:grid;gap:.8rem;min-width:0}
+.exhibit .cap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 1rem;align-items:baseline}
+.exhibit .cap h3{font-size:1rem}
+.exhibit .note{font-size:.82rem;color:var(--ink-3)}
+.exhibit .src{font-family:var(--f-mono);font-size:.7rem;color:var(--ink-3);border-top:1px solid var(--grid);padding-top:.5rem}
+.two{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:1.2rem;align-items:start}
+@media (max-width:900px){.two{grid-template-columns:minmax(0,1fr)}}
+.finding{border-left:3px solid var(--accent);padding:.2rem 0 .2rem 1rem;font-size:.98rem;color:var(--ink);max-width:68ch}
+.finding b{font-family:var(--f-display)}
+.legend{display:flex;flex-wrap:wrap;gap:.4rem 1rem;font-size:.8rem;color:var(--ink-2)}
+.legend span{display:inline-flex;align-items:center;gap:.4rem}
+.sw{outline:1px solid var(--rule)}
+.sw{width:12px;height:12px;border-radius:3px;display:inline-block}
+.sw.line{height:3px;border-radius:2px;width:16px}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{font-family:var(--f-body)}
+svg text:not([font-size]){font-size:11px}
+svg text:not([fill]){fill:var(--ink-2)}
+svg .axis text{font-variant-numeric:tabular-nums}
+svg .axis text:not([font-size]){font-size:10.5px}
+svg .axis text:not([fill]){fill:var(--ink-3)}
+svg .grid line{stroke:var(--grid);stroke-width:1}
+svg .base{stroke:var(--ink-3);stroke-width:1}
+.scroll-x{overflow-x:auto}
+.tip{position:fixed;pointer-events:none;z-index:30;background:var(--ink);color:var(--bg);font-size:.8rem;line-height:1.4;padding:.5rem .65rem;border-radius:6px;max-width:300px;box-shadow:0 4px 14px rgb(0 0 0 / .18)}
+.tip b{font-family:var(--f-display)}
+.pill{display:inline-flex;align-items:center;gap:.3rem;font-size:.74rem;font-weight:600;padding:.1rem .5rem;border-radius:999px;border:1px solid var(--rule);white-space:nowrap}
+.pill i{font-style:normal}
+
+/* tables */
+table{border-collapse:collapse;width:100%;font-size:.86rem}
+th,td{text-align:left;padding:.5rem .6rem;border-bottom:1px solid var(--grid);vertical-align:top}
+th{font-family:var(--f-mono);font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);font-weight:500}
+td.r,th.r{text-align:right;font-variant-numeric:tabular-nums}
+
+/* scorecard + lab */
+.lab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:1.2rem}
+@media (max-width:900px){.lab{grid-template-columns:minmax(0,1fr)}}
+.sliders{display:grid;gap:.55rem}
+.slider{display:grid;grid-template-columns:2.2rem minmax(0,1fr) 7.5rem 2rem;gap:.6rem;align-items:center;font-size:.85rem}
+.slider label{color:var(--ink-2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.slider .code{font-family:var(--f-mono);font-weight:500}
+.slider output{font-family:var(--f-mono);text-align:right}
+input[type=range]{width:100%;accent-color:var(--accent)}
+.verdict{display:grid;gap:.3rem;padding:1rem;border-radius:10px;background:var(--accent-soft)}
+.verdict .score{font-family:var(--f-display);font-weight:800;font-size:3rem;line-height:1;font-variant-numeric:tabular-nums}
+.verdict .cat{font-family:var(--f-display);font-weight:700;font-size:1.2rem}
+.btns{display:flex;flex-wrap:wrap;gap:.5rem}
+button{font:inherit;font-size:.82rem;border:1px solid var(--rule);background:var(--panel);color:var(--ink);padding:.4rem .75rem;border-radius:7px;cursor:pointer}
+button:hover{border-color:var(--accent)}
+button[aria-pressed="true"]{background:var(--accent);color:var(--bg);border-color:var(--accent)}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:1rem}
+.icard{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:1rem;display:grid;gap:.45rem;align-content:start}
+.icard .top{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem}
+.icard .code{font-family:var(--f-mono);color:var(--accent);font-weight:500}
+.icard dl{margin:0;display:grid;grid-template-columns:6.2rem minmax(0,1fr);gap:.25rem .6rem;font-size:.82rem}
+.icard dt{color:var(--ink-3);font-family:var(--f-mono);font-size:.7rem;text-transform:uppercase;letter-spacing:.05em;padding-top:.15rem}
+.icard dd{margin:0;color:var(--ink-2)}
+ol.steps{margin:0;padding-left:1.3rem;display:grid;gap:.5rem;color:var(--ink-2);max-width:72ch}
+ol.steps b{color:var(--ink)}
+pre{background:var(--panel);border:1px solid var(--rule);border-radius:8px;padding:.8rem 1rem;overflow-x:auto;font-family:var(--f-mono);font-size:.78rem;line-height:1.5;margin:0;color:var(--ink)}
+footer{padding-block:3rem 4rem;color:var(--ink-3);font-size:.82rem;display:grid;gap:.5rem;border-top:1px solid var(--rule);margin-top:3rem}
+.tool{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:1.2rem;align-items:start}
+.tool-form{display:grid;gap:1rem;min-width:0}
+.tool-out{position:sticky;top:calc(env(safe-area-inset-top,0px) + 3.4rem);display:grid;gap:1rem;min-width:0}
+@media (max-width:900px){.tool{grid-template-columns:minmax(0,1fr)}.tool-out{position:static}}
+.fgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:.5rem .8rem;align-items:center;font-size:.86rem}
+.fgrid label{color:var(--ink-2)}
+input[type=text],input[type=number],input[type=search],select{font:inherit;font-size:.85rem;background:var(--bg);color:var(--ink);border:1px solid var(--rule);border-radius:6px;padding:.35rem .5rem;width:100%;min-width:0}
+.checks{display:grid;gap:.4rem;font-size:.86rem}
+.checks .row{display:grid;grid-template-columns:minmax(0,1fr) 9.5rem;gap:.6rem;align-items:center}
+.checks .row span{color:var(--ink-2)}
+#t-core select,#t-coh select{width:auto}
+#t-coh input{width:7rem}
+#t-coh input.lbl{width:100%;min-width:10rem}
+.tbar{display:grid;grid-template-columns:2.2rem minmax(0,1fr) 2.4rem;gap:.5rem;align-items:center;font-size:.82rem}
+.tbar .track{height:12px;background:var(--grid);border-radius:4px;overflow:hidden}
+.tbar .fill{height:100%;background:var(--s1);border-radius:4px}
+.flag{display:flex;gap:.5rem;align-items:flex-start;font-size:.84rem;padding:.5rem .6rem;border-radius:7px;background:var(--accent-soft);color:var(--ink)}
+.flag b{font-family:var(--f-display)}
+#t-recs li{font-size:.88rem}
+#t-recs .gain{font-family:var(--f-mono);color:var(--good-ink);font-weight:500}
+.brief{border:1px solid var(--rule);background:var(--panel);border-radius:10px;padding:1.1rem 1.2rem;display:grid;gap:.6rem}
+.brief-list{margin:0;padding-left:1.2rem;display:grid;gap:.45rem;color:var(--ink-2);max-width:80ch}
+.brief-list b{color:var(--ink)}
+a.btn{font-size:.82rem;border:1px solid var(--accent);color:var(--accent);padding:.4rem .75rem;border-radius:7px;text-decoration:none}
+a.btn:hover{background:var(--accent);color:var(--bg)}
+.recs td:first-child{font-family:var(--f-mono);color:var(--accent)}
+.gainbar{display:inline-block;height:9px;background:var(--good);border-radius:3px;vertical-align:middle;margin-right:.4rem}
+.hero-viz{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:1.4rem;align-items:center;background:var(--panel);border:1px solid var(--rule);border-radius:12px;padding:1.2rem}
+@media (max-width:820px){.hero-viz{grid-template-columns:minmax(0,1fr)}}
+.gauge-wrap{display:grid;gap:.6rem;justify-items:center;text-align:center}
+.toggle{display:inline-flex;border:1px solid var(--rule);border-radius:999px;padding:3px;gap:3px;background:var(--bg)}
+.toggle button{border:0;border-radius:999px;padding:.35rem .9rem;background:transparent}
+.toggle button[aria-pressed="true"]{background:var(--accent);color:var(--bg)}
+.profile{display:grid;gap:.55rem}
+.prow{display:grid;grid-template-columns:2.2rem minmax(0,12rem) minmax(0,1fr) 3rem;gap:.6rem;align-items:center;font-size:.86rem}
+.prow .c{font-family:var(--f-mono);color:var(--accent)}
+.prow .n{color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.prow .tr{position:relative;height:14px;background:var(--grid);border-radius:4px;overflow:hidden}
+.prow .tr i{position:absolute;inset:0 auto 0 0;border-radius:4px;background:var(--s1)}
+.prow .tr b{position:absolute;top:0;bottom:0;width:1px;background:var(--panel);opacity:.9}
+.prow .v{font-family:var(--f-mono);text-align:right;font-variant-numeric:tabular-nums}
+.prow .tr i.up{background:var(--good)}
+@media (prefers-reduced-motion:no-preference){.prow .tr i{transition:width .7s cubic-bezier(.2,.7,.2,1)}#g-arc{transition:stroke-dashoffset .9s cubic-bezier(.2,.7,.2,1)}}
+.filters{display:flex;flex-wrap:wrap;gap:.6rem 1rem;align-items:end}
+label.f{display:grid;gap:.2rem;font-size:.78rem;color:var(--ink-3);min-width:0}
+label.f input,label.f select{min-width:11rem}
+label.f.inline{display:inline-flex;align-items:center;gap:.5rem}
+.ev-summary{font-size:.84rem;color:var(--ink-2)}
+#ev-tb td{font-size:.8rem}
+#ev-tb td.mono{white-space:nowrap;max-width:9rem;overflow:hidden;text-overflow:ellipsis}
+.chapter > .src{font-family:var(--f-mono);font-size:.7rem;color:var(--ink-3)}
+#ev-tb td.t{min-width:16rem}
+#ev-tb a{word-break:break-word}
+.st{font-size:.72rem;padding:.05rem .45rem;border-radius:999px;border:1px solid var(--rule);white-space:nowrap}
+.st.ok{border-color:var(--good)}.st.bad{border-color:var(--critical)}.st.mid{border-color:var(--warn)}
+.progress{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:3px;background:var(--accent);width:0;z-index:20}
+.totop{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:15;border-radius:999px;padding:.5rem .8rem;box-shadow:0 4px 14px rgb(0 0 0 / .18)}
+nav.index a[aria-current="true"]{background:var(--accent);color:var(--bg)}
+nav.index a[aria-current="true"] .n{color:var(--bg)}
+@media (prefers-reduced-motion:no-preference){.bar-anim{transition:width .35s ease}}
+/* ===== case-file identity ===== */
+body{font-size:16.5px;letter-spacing:.003em}
+h1,h2,h3{font-family:var(--f-display)}
+.hero{padding-block:2.4rem 1rem}
+.hero-in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr);gap:1.6rem}
+.hero-in>*{min-width:0}
+.hero-viz>*{min-width:0}
+@media (max-width:640px){.prow{grid-template-columns:2rem minmax(0,1fr) minmax(0,40%) 2.4rem;gap:.45rem}.hero h1{font-size:2.3rem}}
+.caseline{display:flex;flex-wrap:wrap;gap:.3rem 1.6rem;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);border-block:1px solid var(--rule);padding-block:.55rem}
+.caseline span:first-child{color:var(--audit);font-weight:700}
+.hero h1{font-size:clamp(2.6rem,6.4vw,5.4rem);font-weight:800;letter-spacing:-.035em;line-height:.98;max-width:16ch}
+.hero h1 .h1-2{display:block;font-size:.5em;line-height:1.1;font-weight:600;letter-spacing:-.015em;color:var(--ink-2);margin-top:.5rem;max-width:30ch}
+.clash{margin:0;display:grid;grid-template-columns:repeat(3,max-content);justify-content:start;align-items:end;gap:.4rem clamp(.8rem,3vw,2.6rem);border-top:3px solid var(--ink);border-bottom:1px solid var(--rule);padding-block:1.4rem 1.2rem}
+.clash-side{display:grid;gap:.5rem;align-content:end;min-width:0}
+.clash-num{font-family:var(--f-display);font-weight:800;font-size:clamp(4.6rem,15vw,11.5rem);line-height:.82;letter-spacing:-.05em;font-variant-numeric:tabular-nums;color:var(--ink)}
+.clash-num.audit{color:var(--audit)}
+.clash-ne{font-family:var(--f-display);font-weight:400;font-size:clamp(3rem,9vw,7.5rem);line-height:.9;color:var(--ink-3);padding-bottom:1.2rem}
+.clash figcaption{font-size:.92rem;color:var(--ink-2);max-width:28ch}
+.clash-why{grid-column:1/-1;font-size:1.08rem;color:var(--ink);max-width:70ch;border-left:4px solid var(--audit);padding-left:.9rem;margin-top:.4rem}
+.clash-why a{font-weight:600}
+@media (max-width:640px){.clash{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:.3rem .6rem;align-items:start}.clash-side{align-content:start}.clash-ne{align-self:center}.clash-num{font-size:clamp(3.4rem,19vw,6rem)}.clash figcaption{font-size:.78rem}.clash-ne{padding-bottom:.4rem;font-size:2.6rem}}
+.lead{font-size:1.08rem;max-width:72ch}
+.hero-viz,.tiles,.brief,.exhibit,.icard{border-radius:4px}
+.hero-viz{background:var(--panel)}
+.tile .big{font-family:var(--f-display);letter-spacing:-.02em}
+/* shell: index rail + reading column */
+.shell{max-width:1240px;margin:0 auto}
+@media (min-width:1180px){
+  .shell{display:grid;grid-template-columns:214px minmax(0,1fr);gap:2.8rem;align-items:start}
+  nav.index{position:sticky;top:calc(env(safe-area-inset-top,0px) + 1.2rem);margin:3.2rem 0 0;padding:0;border:0;background:transparent}
+  nav.index ol{flex-direction:column;overflow:visible;gap:1px;max-width:none}
+  nav.index li{border-left:2px solid var(--rule)}
+  nav.index a{white-space:normal;border-radius:0 4px 4px 0;padding:.32rem .7rem;font-size:.8rem;line-height:1.3}
+  nav.index a[aria-current="true"]{background:transparent;color:var(--ink);font-weight:600;box-shadow:-2px 0 0 var(--ink)}
+  nav.index a[aria-current="true"] .n{color:var(--audit)}
+  nav.index::before{content:"Contents";display:block;font-family:var(--f-mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);margin-bottom:.6rem}
+  main.wrap{max-width:none;margin:0}
+}
+/* exhibits */
+section.chapter{border-top:1px solid var(--rule);padding-block:3.4rem 1.2rem}
+.chapter-head{position:relative}
+.chapter-head h2{font-size:clamp(1.75rem,3.4vw,2.7rem);font-weight:800;letter-spacing:-.025em;line-height:1.04;max-width:22ch}
+.eyebrow{color:var(--ink-3);letter-spacing:.14em}
+.exhibit{border-color:var(--rule);box-shadow:0 1px 0 var(--rule)}
+.exhibit .cap h3{font-family:var(--f-body);font-weight:700;font-size:.98rem;letter-spacing:-.005em}
+.finding{border-left:4px solid var(--ink);font-size:1.02rem}
+/* rubber-stamp verdicts: the label is the section's tested result */
+.vstamp{--c:var(--accent);position:absolute;right:0;top:-.4rem;display:grid;justify-items:center;text-align:center;gap:.15rem;
+  color:var(--c);border:2px solid var(--c);border-radius:6px;padding:.45rem .8rem .5rem;transform:rotate(-4deg);
+  box-shadow:inset 0 0 0 3px var(--bg),inset 0 0 0 4px var(--c);background:var(--bg);font-family:var(--f-mono);max-width:15rem}
+.vstamp b{font-size:1rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700}
+.vstamp span{font-size:.66rem;line-height:1.3;letter-spacing:.02em}
+.vstamp.conf{--c:var(--ok)} .vstamp.conflict,.vstamp.gap,.vstamp.flag{--c:var(--audit)} .vstamp.mixed{--c:#b7791f} .vstamp.note{--c:var(--accent)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .vstamp.mixed{--c:#f2b44a}}
+:root[data-theme="dark"] .vstamp.mixed{--c:#f2b44a}
+@media (max-width:900px){.vstamp{position:static;justify-self:start;transform:rotate(-2deg);margin-bottom:.2rem}}
+@media (min-width:901px){.chapter-head h2,.chapter-head .prose{margin-right:16.5rem}.chapter-head .prose{max-width:62ch}}
+button,a.btn{border-radius:4px}
+a.btn{border-color:var(--ink);color:var(--ink)} a.btn:hover{background:var(--ink);color:var(--bg)}
+.brief{border-left:4px solid var(--accent)}
+footer{max-width:1240px;margin:3rem auto 0}
+</style>
+
+<header class="hero">
+ <div class="hero-in">
+  <div class="caseline mono"><span>Case file · Romania</span><span>IncNav · Data Dissemination</span><span id="stamp-evidence"></span><span id="stamp-date"></span><span>Team 4 · UNHCR Datathon 2026</span></div>
+  <h1>The numbers exist.<br><span class="h1-2">Can anyone find, read and use them correctly?</span></h1>
+  <figure class="clash" aria-label="The national open-data file reports 201 asylum applications for October 2026; the national total sent to Eurostat is 360.">
+    <div class="clash-side">
+      <div class="clash-num audit">201</div>
+      <figcaption>asylum applications in the <b>national open-data file</b>, October 2026</figcaption>
+    </div>
+    <div class="clash-ne" aria-hidden="true">≠</div>
+    <div class="clash-side">
+      <div class="clash-num">360</div>
+      <figcaption>asylum applications <b>actually lodged</b> that month, as reported to Eurostat</figcaption>
+    </div>
+    <p class="clash-why">The file silently counts only Ukrainian citizens. Nothing in the file, its title or the portal says so. <a href="#trap">See the evidence →</a></p>
+  </figure>
+  <p class="lead">We built seven indicators for the <b>Data Dissemination</b> dimension of UNHCR's Statistical Inclusion Navigator and tested them on every public source on asylum, temporary protection and statelessness in Romania. Every figure on this page is rebuilt by a script that another analyst can re-run. This is exploratory input to IncNav, not an official assessment of Romania.</p>
+  <div class="hero-viz">
+    <div class="gauge-wrap">
+      <div id="ch-gauge"></div>
+      <div class="toggle" role="group" aria-label="Scenario">
+        <button type="button" id="sc-now" aria-pressed="true">Today</button>
+        <button type="button" id="sc-fix" aria-pressed="false">After the 12 fixes</button>
+      </div>
+      <div class="note" id="sc-note"></div>
+    </div>
+    <div class="profile" id="hero-profile"></div>
+  </div>
+  <div class="tiles" id="tiles"></div>
+  <div class="brief">
+    <div class="eyebrow">In one minute</div>
+    <ol class="brief-list">
+      <li><b>What we built.</b> Seven indicators for the IncNav <i>Data Dissemination</i> dimension, each with a numerator, denominator and scoring rule. We tested them on every public source for Romania (<span id="b-inv"></span> evidence records) and ran their automatable parts on 31 European countries.</li>
+      <li><b>Romania scores <span id="b-score"></span>/100: “<span id="b-cat"></span>”, with P(high or above) = <span id="b-p"></span>.</b> The data are fast and regular once found. They are weak on open formats, breakdowns and findability, and parts are mislabelled.</li>
+      <li><b>The finding that matters most.</b> The national open-data file on asylum silently counts only Ukrainians: read as a total, it undercounts October 2026 by <span id="b-under"></span>. A change-point algorithm finds the undocumented switch on its own.</li>
+      <li><b>Why IncNav is needed.</b> General statistical capacity does not predict this. Across Europe, our score is unrelated to the World Bank's data-services pillar (ρ = <span id="b-rho"></span>), so IncNav sees what existing indices cannot.</li>
+    </ol>
+    <div class="btns"><a class="btn" href="#recs">What Romania could fix first</a><a class="btn" href="#tool">Assess another country</a><a class="btn" href="#tests">See the statistical tests</a></div>
+  </div>
+ </div>
+</header>
+
+<div class="shell">
+<nav class="index" aria-label="Sections"><ol>
+  <li><a href="#where"><span class="n">1</span>Where the data live</a></li>
+  <li><a href="#trap"><span class="n">2</span>The hidden subpopulation</a></li>
+  <li><a href="#stock"><span class="n">3</span>One number, two meanings</a></li>
+  <li><a href="#timely"><span class="n">4</span>Timeliness</a></li>
+  <li><a href="#coherence"><span class="n">5</span>Coherence</a></li>
+  <li><a href="#detail"><span class="n">6</span>Disaggregation</a></li>
+  <li><a href="#europe"><span class="n">7</span>Across Europe</a></li>
+  <li><a href="#findable"><span class="n">8</span>Findability</a></li>
+  <li><a href="#context"><span class="n">9</span>Data context</a></li>
+  <li><a href="#ml"><span class="n">10</span>Machine learning</a></li>
+  <li><a href="#nlp"><span class="n">11</span>Text mining</a></li>
+  <li><a href="#tests"><span class="n">12</span>Statistical tests</a></li>
+  <li><a href="#score"><span class="n">13</span>Scores &amp; lab</a></li>
+  <li><a href="#recs"><span class="n">★</span><b>Fix first</b></a></li>
+  <li><a href="#tool"><span class="n">★</span><b>Assess a country</b></a></li>
+  <li><a href="#evidence"><span class="n">⌕</span>Evidence explorer</a></li>
+  <li><a href="#method"><span class="n">14</span>Method</a></li>
+  <li><a href="#bonus"><span class="n">15</span>Bonus: Data Use</a></li>
+</ol></nav>
+
+<main class="wrap">
+
+<section class="chapter" id="where">
+  <div class="chapter-head">
+    <div class="vstamp gap" aria-label="Verdict: Gap"><b>Gap</b><span>2 of 6 core statistics<br>never published nationally</span></div>
+    <div class="eyebrow">Exhibit 1 · Availability &amp; format (D1, D2)</div>
+    <h2>Six core statistics, six channels: who publishes what, and in what form</h2>
+    <div class="prose"><p>We coded every core statistic recommended by the EGRISS standards (IRRS for refugees and asylum-seekers, IROSS for stateless persons) against each channel where a user might find it. <strong>National channels</strong> are the national statistics office (INS: its TEMPO database and the 2021 Census) and the Immigration Inspectorate (IGI), both on its website and on the national open-data portal. Eurostat and UNHCR are shown for reference: they re-publish national data, but they are not the national system's own dissemination.</p></div>
+  </div>
+  <div class="exhibit">
+    <div class="cap"><h3>Best available format, by statistic and channel</h3><span class="note">Hover a cell for the evidence</span></div>
+    <div class="legend" id="lg-matrix"></div>
+    <div class="scroll-x"><div id="ch-matrix" style="min-width:720px"></div></div>
+    <div class="src">Coding sheet: analysis/input/coding_sheet_core_statistics.csv · INS TEMPO: automated search of all <span id="tempo-n"></span> table names for asylum, refugee, protection or statelessness terms returned no match.</div>
+  </div>
+  <p class="finding"><b>4 of 6</b> core statistics have a national release, mostly as text or PDF. Three are structured, all of them only partially. The national statistics office publishes just one of them, stateless persons, and only through the decennial census (61 persons in 2021). The stock of refugees is available only through UNHCR.</p>
+</section>
+
+<section class="chapter" id="trap">
+  <div class="chapter-head">
+    <div class="vstamp conf" aria-label="Verdict: Confirmed"><b>Confirmed</b><span>McNemar p = 0.0002<br>Ukrainians only</span></div>
+    <div class="eyebrow">Exhibit 2 · Metadata &amp; clarity (D5)</div>
+    <h2>The open-data file that silently counts only Ukrainians</h2>
+    <div class="prose"><p>IGI publishes a monthly Excel file on data.gov.ro titled <em>“Temporary protection and asylum applications”</em>. Its sheet <span class="mono">CA</span> gives asylum applications by sex and age. Nothing in the file, the title or the portal description says which applicants are covered.</p>
+    <p>We matched it against Eurostat. In 20 of 22 months the sheet follows Eurostat's figure for <strong>Ukrainian citizens</strong>, not the total (McNemar exact p = 0.0002). IGI's own 2025 annual report confirms it: “37 asylum applications by Ukrainian citizens” in 2025, exactly the sum of the twelve monthly files.</p>
+    <p>July and August 2026 are the exceptions. There the sheet matches the Eurostat <strong>total</strong> (31 vs 30, then 527 vs 525), not the Ukrainian figure (5, then 440). In September it returns to Ukrainians. The coverage changes without notice, so a user cannot tell which population any given month describes. A change-point algorithm finds this switch on its own (section 10).</p></div>
+  </div>
+  <div class="exhibit">
+    <div class="cap"><h3>Asylum applications per month, Romania, 2025–2026</h3><span class="note">Eurostat values are rounded to the nearest 5</span></div>
+    <div class="legend" id="lg-trap"></div>
+    <div id="ch-trap"></div>
+    <div class="src">IGI: data.gov.ro monthly XLSX, sheet CA · Eurostat: migr_asyappctzm (citizen=TOTAL and UA, sex=T, age=TOTAL, applicant=TOTAL) · IGI, Analiza 2025, p. “Protecția temporară”</div>
+  </div>
+  <p class="finding">A user reading the October 2026 file would report <b>201</b> asylum applications. The national total sent to Eurostat is <b>360</b>, so the file undercounts by <b id="undercount"></b>. Until July 2026 the gap was even larger: in 2025 the files sum to <b>37</b> while 1,185 applications were lodged.</p>
+</section>
+
+<section class="chapter" id="stock">
+  <div class="chapter-head">
+    <div class="vstamp conflict" aria-label="Verdict: Conflict"><b>Conflict</b><span>same number,<br>two definitions</span></div>
+    <div class="eyebrow">Exhibit 3 · Coherence (D6)</div>
+    <h2>Temporary protection: one number, two meanings</h2>
+    <div class="prose"><p>Eurostat publishes Romania's series as the number of beneficiaries <strong>at the end of each month</strong>. IGI's 2025 report gives the same December 2025 value, 201,890, but calls it permits “issued or re-issued since the start of the conflict”, a cumulative total. In 2024 the two sources differ by <strong>9.8%</strong> (162,147 vs 179,735), and nothing published explains why.</p>
+    <p>We tested whether the series is in fact cumulative. It is not: a regression of the monthly change on monthly grants shows about <strong>420 exits a month</strong> (intercept CI −569 to −269). The series has never fallen in <strong id="tp-months"></strong> months only because grants always exceeded exits. Romania keeps 93% of those granted protection in the stock, more than 87% of countries. The problem is the <strong>definition published with the number</strong>, not the number itself.</p></div>
+  </div>
+  <div class="exhibit">
+    <div class="cap"><h3>Beneficiaries of temporary protection, Romania (persons)</h3><span class="note">Single scale; dots are figures published by IGI</span></div>
+    <div class="legend" id="lg-stock"></div>
+    <div id="ch-stock"></div>
+    <div class="src">Eurostat migr_asytpsm (citizen=TOTAL, sex=T, age=TOTAL) · IGI Analiza 2023, Evaluare 2024, Analiza 2025 · IGI press release 14.09.2026</div>
+  </div>
+</section>
+
+<section class="chapter" id="timely">
+  <div class="chapter-head">
+    <div class="vstamp mixed" aria-label="Verdict: Mixed"><b>Mixed</b><span>regular: borderline<br>faster: not supported</span></div>
+    <div class="eyebrow">Exhibit 4 · Timeliness &amp; regularity (D3)</div>
+    <h2>More regular, but not faster</h2>
+    <div class="prose"><p>For each open-data release we measured the days between the end of the reference period and the date the dataset appeared on data.gov.ro. The weekly series of 2022–2024 had gaps and one release published <strong id="w-max"></strong> days late. Since the switch to monthly files, every month has been published, with a median delay of <strong id="m-med"></strong> days.</p>
+    <p>The faster publication is <strong>not statistically significant</strong> (Mann–Whitney p = 0.27, Cliff's δ = 0.08). The gain in regularity is borderline: 83 of 97 weeks against 27 of 27 months, Fisher p = 0.026, Holm-adjusted 0.051.</p></div>
+  </div>
+  <div class="two">
+    <div class="exhibit">
+      <div class="cap"><h3>Publication delay per release (days after period end)</h3></div>
+      <div class="legend" id="lg-lag"></div>
+      <div id="ch-lag"></div>
+      <p class="note">Diagonal runs are batches: several weeks uploaded on the same day, so older weeks show longer delays.</p>
+      <div class="src">CKAN metadata_created vs period in title · analysis/out/igi_opendata_releases.csv</div>
+    </div>
+    <div class="exhibit">
+      <div class="cap"><h3>Last 24 months: was each month published?</h3></div>
+      <div id="ch-cal"></div>
+      <div class="legend" id="lg-cal"></div>
+      <div class="src">analysis/out/igi_regularity_24m.csv</div>
+    </div>
+  </div>
+  <div class="exhibit">
+    <div class="cap"><h3>IGI bulletin “Migrație și Azil”: when a file was made vs when it went online</h3><span class="note">Edition year read from each cover, not from the URL</span></div>
+    <div class="legend" id="lg-bul"></div>
+    <div id="ch-bul"></div>
+    <div class="src">PDF creation date (file metadata) · upload month (wp-content path) · analysis/out/igi_bulletins_timeline.csv</div>
+  </div>
+  <p class="finding">Issues 70–72 carry the year <b>2024</b> on the cover and were finished between July and December 2024, but they went online only in <b>April 2025</b>. We counted no missing editions; the delay was in publication.</p>
+</section>
+
+<section class="chapter" id="coherence">
+  <div class="chapter-head">
+    <div class="vstamp conflict" aria-label="Verdict: Conflict"><b>Conflict</b><span>6 of 13 checks<br>fail or need a hidden definition</span></div>
+    <div class="eyebrow">Exhibit 5 · Coherence (D6)</div>
+    <h2>Thirteen cross-checks between national figures and reference sources</h2>
+    <div class="prose"><p>Each check compares a national figure with Eurostat for the same period. The stateless check uses UNHCR, since Eurostat has no comparable series. When the concepts match, a difference within 2% counts as coherent. The real test is whether a user can <strong>reconcile</strong> the two using only what is published.</p>
+    <p>Stateless persons get three different official numbers for almost the same date:</p>
+    <ul style="margin:0;padding-left:1.2rem;display:grid;gap:.2rem">
+      <li>the 2021 Census: <strong>61</strong>;</li>
+      <li>the population statistics INS transmits to Eurostat: <strong>297</strong> on 1 January 2022, not published in TEMPO;</li>
+      <li>UNHCR: <strong>316</strong>.</li>
+    </ul>
+    <p>Two of the three come from the same institution, and neither publication explains the difference. The EGRISS statelessness recommendations (IROSS) note that censuses based on self-declared citizenship undercount statelessness.</p></div>
+  </div>
+  <div class="exhibit">
+    <div class="cap"><h3>Difference of the national figure from Eurostat</h3><span class="note">Bars capped at ±20%; the label shows the true value</span></div>
+    <div class="legend" id="lg-coh"></div>
+    <div class="scroll-x"><div id="ch-coh" style="min-width:640px"></div></div>
+    <div class="src">analysis/out/coherence_checks.csv</div>
+  </div>
+</section>
+
+<section class="chapter" id="detail">
+  <div class="chapter-head">
+    <div class="vstamp flag" aria-label="Verdict: Flag"><b>Flag</b><span>81% of non-zero<br>cells hold 1–4 people</span></div>
+    <div class="eyebrow">Exhibit 6 · Disaggregation (D4) &amp; do no harm</div>
+    <h2>How finely can a user slice the data, and should they?</h2>
+    <div class="prose"><p>IRRS recommends breakdowns by sex, age, citizenship and location, and the Task Outline adds disability. No source offers a disability breakdown for these populations. The national open-data files have sex and age only, and their age classes do not line up with Eurostat's. That blocks comparisons for children and older persons.</p><p>Finer detail also brings disclosure risk. Many cells in the national files hold between 1 and 4 people, where Eurostat rounds to 5.</p></div>
+  </div>
+  <div class="two">
+    <div class="exhibit">
+      <div class="cap"><h3>Breakdowns available, by source</h3></div>
+      <div class="scroll-x"><div id="ch-dims" style="min-width:480px"></div></div>
+      <div class="legend" id="lg-dims"></div>
+    </div>
+    <div class="exhibit">
+      <div class="cap"><h3>Age classes do not align</h3></div>
+      <div id="ch-age"></div>
+      <div class="src">IGI XLSX header rows · Eurostat AGE codelist</div>
+    </div>
+  </div>
+  <div class="exhibit">
+    <div class="cap"><h3>Size of the published cells in IGI's monthly files (sex and age tables)</h3><span class="note" id="cells-n"></span></div>
+    <div id="ch-cells"></div>
+    <div class="legend" id="lg-cells"></div>
+    <div class="src">All 2024–2026 monthly XLSX, sheets PT and CA</div>
+  </div>
+  <p class="finding">Next to D4 we report a separate <b>do-no-harm flag</b>: are cells under 5 people protected by rounding, suppression or aggregation? More breakdowns are never presented as an improvement when they expose small, identifiable groups. Romania's national files currently raise the flag.</p>
+</section>
+
+<section class="chapter" id="europe">
+  <div class="chapter-head">
+    <div class="vstamp conf" aria-label="Verdict: Scales"><b>Scales</b><span>31 countries<br>at zero cost</span></div>
+    <div class="eyebrow">Exhibit 7 · Scalability test · 31 countries</div>
+    <h2>The same rules, run automatically on every European country</h2>
+    <div class="prose"><p>We harvested the European data portal (data.europa.eu), which collects every national open-data portal, and kept datasets on asylum, refugees, temporary protection, statelessness and displacement: <strong id="eu-n"></strong> datasets. For each country we computed the automatable parts of D1, D2, D3 and D5. For D5 we used the portal's own metadata-quality score (MQA). The rules are the same as in the Romania pilot, and the cost is zero.</p>
+    <p>The result confirms the manual pilot independently. Romania publishes many datasets, but a third are operational records (transit centres, payments), only <strong id="eu-ro-mqa"></strong> reach “good” metadata quality, and its statistics office publishes none of them. In 10 of 31 countries, the statistics office does.</p></div>
+  </div>
+  <div class="two">
+    <div class="exhibit">
+      <div class="cap"><h3>Datasets by type of publisher</h3><span class="note">log scale</span></div>
+      <div class="legend" id="lg-eu-pub"></div>
+      <div id="ch-eu-pub"></div>
+    </div>
+    <div class="exhibit">
+      <div class="cap"><h3>Automated profile (0–100)</h3><span class="note">countries with at least one dataset</span></div>
+      <div class="scroll-x"><div id="ch-eu-heat" style="min-width:420px"></div></div>
+      <div class="legend" id="lg-eu-heat"></div>
+    </div>
+  </div>
+  <div class="src">data.europa.eu search API, 4,166 records harvested on 24.11.2026 → title filter → analysis/tari/T1_seturi_FDP_data_europa_eu.csv · MQA “good” = score ≥ 221 · analysis/comparatie_tari.py</div>
+  <p class="finding" id="eu-finding"></p>
+  <div class="exhibit">
+    <div class="cap"><h3>Compare Romania with another country</h3>
+      <label class="f inline"><span>Country</span><select id="cmp-sel"></select></label></div>
+    <div class="two" style="gap:1rem">
+      <div id="ch-cmp"></div>
+      <div id="cmp-text" class="prose" style="font-size:.9rem"></div>
+    </div>
+  </div>
+  <div class="two">
+    <div class="exhibit">
+      <div class="cap"><h3>Validity check: IncNav score vs World Bank SPI, data-services pillar</h3><span class="note" id="val-note"></span></div>
+      <div id="ch-val"></div>
+    </div>
+    <div class="exhibit">
+      <h3>What the validity check shows</h3>
+      <div class="prose" id="val-text" style="font-size:.9rem"></div>
+    </div>
+  </div>
+</section>
+
+<section class="chapter" id="findable">
+  <div class="chapter-head">
+    <div class="vstamp gap" aria-label="Verdict: Weak"><b>Weak</b><span>MRR 0.38<br>0 citations of the portal</span></div>
+    <div class="eyebrow">Exhibit 8 · Findability &amp; accessibility (D7, D2)</div>
+    <h2>Searching the way users search</h2>
+    <div class="prose"><p>We ran twelve searches a journalist or researcher would type into the national portal and recorded where the first IGI dataset with asylum or temporary-protection statistics appears. The mean reciprocal rank (MRR) is <strong id="mrr"></strong>, where 1 would mean the right dataset always comes first. The word users reach for, <em>refugiați</em>, returns 482 results but no IGI statistics in the top 50, because operational datasets on transit centres crowd them out.</p>
+    <p>We also checked the technical accessibility of 53 PDF publications. National PDFs are no worse than international ones: 95% are tagged for screen readers and all declare a language. They rarely carry a title in their metadata, which hurts search.</p></div>
+  </div>
+  <div class="two">
+    <div class="exhibit">
+      <div class="cap"><h3>Rank of the first relevant IGI dataset on data.gov.ro</h3></div>
+      <div id="ch-find"></div>
+      <div class="legend" id="lg-find"></div>
+    </div>
+    <div class="exhibit">
+      <div class="cap"><h3>PDF accessibility checks</h3><span class="note">% of documents</span></div>
+      <div id="ch-pdf"></div>
+      <div class="legend" id="lg-pdf"></div>
+      <div class="src">PyMuPDF: StructTreeRoot, /Lang, metadata title, text layer · analysis/accesibilitate.py</div>
+    </div>
+  </div>
+</section>
+
+<section class="chapter" id="context">
+  <div class="chapter-head">
+    <div class="vstamp note" aria-label="Verdict: Context"><b>Context</b><span>4 regimes<br>tables do not add up</span></div>
+    <div class="eyebrow">Exhibit 9 · Data context (exploratory analysis)</div>
+    <h2>What the published data say, and where they stop adding up</h2>
+    <div class="prose"><p>Asylum applications fell by 90% between 2022 and 2025. A change-point algorithm finds four regimes. The recognition rate roughly doubled, from about 20% to about 50%, but within each citizenship it did not move (odds ratio <strong id="glm-or"></strong> a year, quasi-binomial GLM, p ≈ 0.9). The rise comes entirely from a change in who applies, so a headline recognition rate without a citizenship breakdown invites the wrong reading.</p>
+    <p>The published tables carry a cost for users. Every Eurostat value is rounded to 5, so the parts do not add up to the totals. This happens in <strong id="add-cit"></strong> of months for citizenship, and nothing in the metadata warns about it.</p></div>
+  </div>
+  <div class="exhibit">
+    <div class="cap"><h3>Asylum applications per month and the regimes found by PELT</h3><span class="note">log scale</span></div>
+    <div id="ch-regimes"></div>
+    <div class="legend" id="lg-regimes"></div>
+  </div>
+  <div class="two">
+    <div class="exhibit">
+      <div class="cap"><h3>Recognition rate by citizenship, 2022–2026</h3><span class="note">first-instance decisions</span></div>
+      <div id="ch-rr"></div>
+    </div>
+    <div class="exhibit">
+      <div class="cap"><h3>Published Eurostat tables that do not add up</h3></div>
+      <div id="ch-add"></div>
+      <div class="src">Share of non-zero cells (or months) where Σ parts ≠ published total · analysis/eda.py E9</div>
+    </div>
+  </div>
+</section>
+
+<section class="chapter" id="ml">
+  <div class="chapter-head">
+    <div class="vstamp conf" aria-label="Verdict: Detected"><b>Detected</b><span>undocumented switch<br>found in Jul 2026</span></div>
+    <div class="eyebrow">Exhibit 10 · Machine learning for monitoring</div>
+    <h2>Can an algorithm catch an undocumented change on its own?</h2>
+    <div class="prose"><p>We gave a change-point algorithm (PELT) only the distance between the national open-data file and the two Eurostat references. Nothing told it where to look. It found a single break in <strong id="cp-month"></strong>, exactly where the file switched from covering Ukrainians to covering everyone, and the break holds across a range of penalties. The same algorithm can run on any published series and flag months that need a methodological note.</p>
+    <p>We also clustered 31 countries on how their temporary-protection stock behaves (falls, exits, link with monthly grants). Romania's series is unusual, never falling and closely tracking grants, but it is not unique: it groups with Hungary and Greece. That is why we report a definition conflict, not a data error.</p></div>
+  </div>
+  <div class="two">
+    <div class="exhibit">
+      <div class="cap"><h3>Distance of the IGI file from each reference (log)</h3><span class="note">0 = perfect match</span></div>
+      <div id="ch-cp"></div>
+      <div class="legend" id="lg-cp"></div>
+    </div>
+    <div class="exhibit">
+      <div class="cap"><h3>31 countries by temporary-protection stock dynamics</h3><span class="note" id="cl-note"></span></div>
+      <div id="ch-cl"></div>
+      <div class="legend" id="lg-cl"></div>
+    </div>
+  </div>
+  <div class="exhibit">
+    <div class="cap"><h3>Months flagged by two anomaly detectors (Isolation Forest and robust z-score)</h3><span class="note" id="an-note"></span></div>
+    <div class="scroll-x"><table id="tb-anom"></table></div>
+  </div>
+</section>
+
+<section class="chapter" id="nlp">
+  <div class="chapter-head">
+    <div class="vstamp note" aria-label="Verdict: Audited"><b>Audited</b><span>103 figures<br>second coder κ = 0.66</span></div>
+    <div class="eyebrow">Exhibit 11 · Text mining · <span id="nlp-docs"></span> documents</div>
+    <h2>Reading every publication: who cites whom, and do the numbers agree?</h2>
+    <div class="prose"><p>We built a corpus of <strong id="nlp-pages"></strong> pages from IGI, the national strategies, AIDA, UNHCR, EUAA, FRA and UNICEF. A rule-based extractor pulled every figure on asylum applications and temporary protection, classified its scope, and compared it with Eurostat. We checked 40 extractions by hand: the value was right in <strong id="nlp-prec"></strong> of cases and the audit decision in <strong id="nlp-dec"></strong>.</p>
+    <p>Headline national totals agree with Eurostat. But nearly half of all figures describe a subgroup (one centre, one procedure, one citizenship) with no total next to them. Across the whole corpus, the national open-data portal is <strong>never cited</strong>.</p></div>
+  </div>
+  <div class="two">
+    <div class="exhibit">
+      <div class="cap"><h3>From 103 extracted figures to a coherence verdict</h3></div>
+      <div id="ch-funnel"></div>
+    </div>
+    <div class="exhibit">
+      <div class="cap"><h3>Who is cited: mentions per 10,000 words</h3></div>
+      <div class="scroll-x"><div id="ch-cite" style="min-width:400px"></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="chapter" id="tests">
+  <div class="chapter-head">
+    <div class="vstamp conf" aria-label="Verdict: Tested"><b>Tested</b><span>5 supported<br>3 withdrawn</span></div>
+    <div class="eyebrow">Exhibit 12 · Statistical tests</div>
+    <h2>Every claim on this page, tested</h2>
+    <div class="prose"><p>Eight confirmatory tests use exact or non-parametric methods suited to small samples, with a Holm correction for multiple testing. Three of our own early claims did not survive, and we say so: the temporary-protection series is <strong>not</strong> a pure cumulative count, publication did <strong>not</strong> become measurably faster after 2024, and the drop in source attribution between the two national strategies was an artefact of our text rule, caught by second coding.</p></div>
+  </div>
+  <div class="exhibit">
+    <div class="scroll-x"><table id="tb-tests"></table></div>
+    <div class="src">analysis/statistica.py · analysis/statistica/teste_primare_holm.csv</div>
+  </div>
+</section>
+
+<section class="chapter" id="score">
+  <div class="chapter-head">
+    <div class="eyebrow">13 · Results &amp; scoring lab</div>
+    <h2>Seven indicators, one profile, and how robust it is</h2>
+    <div class="prose"><p>Each indicator is scored from 0 to 100 and placed in one of IncNav's four non-ranking categories: very low (under 25), low (25–49), high (50–74), very high (75+). The whiskers show the range from a 20,000-draw Monte Carlo that varies weights, category thresholds and every judgement call in the coding.</p></div>
+  </div>
+  <div class="exhibit">
+    <div class="cap"><h3>Romania pilot: indicator scores with uncertainty (5th–95th percentile)</h3></div>
+    <div id="ch-score"></div>
+    <div class="legend" id="lg-score"></div>
+  </div>
+  <div class="exhibit">
+    <div class="cap"><h3>Scoring lab: change the weights and see the dimension result</h3><span class="note">Interactive</span></div>
+    <div class="lab">
+      <div class="sliders" id="sliders"></div>
+      <div style="display:grid;gap:1rem;align-content:start">
+        <div class="verdict"><div class="eyebrow">Dimension score (weighted mean)</div><div class="score" id="lab-score">–</div><div class="cat" id="lab-cat">–</div><div class="note" id="lab-note"></div></div>
+        <div class="btns">
+          <button type="button" id="p-equal" aria-pressed="true">Equal weights</button>
+          <button type="button" id="p-access">Users first (D1, D2, D5)</button>
+          <button type="button" id="p-core">Core only (D1–D4)</button>
+        </div>
+        <div class="slider" style="grid-template-columns:minmax(0,1fr) 9rem 2.6rem"><label for="thr">Shift all category thresholds</label><input type="range" id="thr" min="-10" max="10" step="1" value="0"><output id="thr-o" for="thr">0</output></div>
+        <div>
+          <div class="note" style="margin-bottom:.3rem">Monte Carlo distribution of the dimension score (20,000 draws)</div>
+          <div id="ch-hist"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p class="finding" id="robust"></p>
+</section>
+
+<section class="chapter" id="recs">
+  <div class="chapter-head">
+    <div class="eyebrow">★ Recommendations · Romania</div>
+    <h2>What Romania could fix first, ranked by score gain</h2>
+    <div class="prose"><p>Each fix is applied to Romania's actual inputs and re-scored with the same engine as the assessment tool below. The gain is in points on the 0–100 dimension score. Most of the top fixes cost little: they are documentation and links, not new data collection.</p></div>
+  </div>
+  <div class="exhibit">
+    <div class="scroll-x"><table class="recs" id="tb-recs"></table></div>
+    <div class="src">Gains computed in-page from the scoring engine (same rules as analysis/pipeline.py) · evidence for each problem in the sections above</div>
+  </div>
+</section>
+
+<section class="chapter" id="tool">
+  <div class="chapter-head">
+    <div class="eyebrow">★ Tool · use it for any country</div>
+    <h2>Assess a country's dissemination in 30 minutes</h2>
+    <div class="prose"><p>Fill in what you find on the country's official channels. The tool scores D1–D7 with the same rules as the Romania pilot, flags do-no-harm risks, and ranks the fixes that would raise the score most. It opens with Romania's answers as a worked example. Your entries stay in this browser.</p></div>
+  </div>
+  <div class="btns">
+    <button type="button" id="t-ro">Load Romania example</button>
+    <button type="button" id="t-blank">Start a blank assessment</button>
+    <button type="button" id="t-copy-json">Copy results (JSON)</button>
+    <button type="button" id="t-copy-csv">Copy scores (CSV)</button>
+    <button type="button" id="t-import-toggle">Import saved JSON</button>
+    <span class="note" id="t-msg" role="status"></span>
+  </div>
+  <div class="exhibit" id="t-import" hidden>
+    <label for="t-import-text" class="note">Paste JSON exported from this tool</label>
+    <textarea id="t-import-text" rows="5" style="width:100%;font-family:var(--f-mono);font-size:.78rem;background:var(--bg);color:var(--ink);border:1px solid var(--rule);border-radius:6px;padding:.5rem"></textarea>
+    <div class="btns"><button type="button" id="t-import-go">Load</button></div>
+  </div>
+  <div class="tool">
+    <div class="tool-form">
+      <div class="exhibit">
+        <div class="cap"><h3>Country &amp; national channels</h3></div>
+        <div class="fgrid">
+          <label for="t-country">Country</label><input id="t-country" type="text">
+          <label for="t-ch1">Channel A</label><input id="t-ch1" type="text">
+          <label for="t-ch2">Channel B</label><input id="t-ch2" type="text">
+          <label for="t-ch3">Channel C</label><input id="t-ch3" type="text">
+        </div>
+        <p class="note">Use the national statistics office, the producing ministry or agency, and the national open-data portal. International re-publishers (Eurostat, UNHCR) do not count here.</p>
+      </div>
+      <div class="exhibit">
+        <div class="cap"><h3>D1 · D2 Core statistics: best format on each channel</h3><span class="note">0 none · 1 text/PDF · 2 structured, partial · 3 structured, full</span></div>
+        <div class="scroll-x"><table id="t-core"></table></div>
+      </div>
+      <div class="exhibit">
+        <div class="cap"><h3>D3 Timeliness of the main structured series</h3></div>
+        <div class="fgrid">
+          <label for="t-lag">Median delay (days after period end)</label><input id="t-lag" type="number" min="0" step="1">
+          <label for="t-exp">Periods expected (last 24 months)</label><input id="t-exp" type="number" min="1" step="1">
+          <label for="t-pub">Periods actually published</label><input id="t-pub" type="number" min="0" step="1">
+        </div>
+      </div>
+      <div class="exhibit">
+        <div class="cap"><h3>D4 Breakdowns in the structured national data</h3></div>
+        <div id="t-dims" class="checks"></div>
+        <div class="fgrid" style="margin-top:.4rem"><label for="t-cells">Cells under 5 people are protected</label><select id="t-cells"><option value="yes">Yes (rounded, suppressed or aggregated)</option><option value="no">No, small counts published as-is</option><option value="na">Not checked</option></select></div>
+      </div>
+      <div class="exhibit">
+        <div class="cap"><h3>D5 Metadata shipped with each release</h3></div>
+        <div id="t-meta" class="checks"></div>
+      </div>
+      <div class="exhibit">
+        <div class="cap"><h3>D6 Cross-checks with a reference source</h3><span class="note">Eurostat in the EU, UNHCR Refugee Data Finder elsewhere</span></div>
+        <div class="scroll-x"><table id="t-coh"></table></div>
+        <div class="btns"><button type="button" id="t-coh-add">Add a check</button></div>
+      </div>
+      <div class="exhibit">
+        <div class="cap"><h3>D7 Findability &amp; access</h3></div>
+        <div id="t-find" class="checks"></div>
+      </div>
+    </div>
+    <aside class="tool-out">
+      <div class="exhibit">
+        <div class="cap"><h3 id="t-title">Result</h3></div>
+        <div class="verdict"><div class="eyebrow">Dimension score, equal weights</div><div class="score" id="t-score">–</div><div class="cat" id="t-cat">–</div></div>
+        <div id="t-bars"></div>
+        <div id="t-flags"></div>
+      </div>
+      <div class="exhibit">
+        <div class="cap"><h3>What to fix first</h3><span class="note">Ranked by points gained on the dimension</span></div>
+        <ol class="steps" id="t-recs"></ol>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="chapter" id="evidence">
+  <div class="chapter-head">
+    <div class="eyebrow">Evidence explorer · every source behind this page</div>
+    <h2>Check any claim against its source</h2>
+    <div class="prose"><p>Every dataset, report, page and failed request we used is listed here with its link, format, HTTP status and access status. Filter it to find the evidence behind any number on this page.</p></div>
+  </div>
+  <div class="exhibit">
+    <div class="filters">
+      <label class="f"><span>Search</span><input type="search" id="ev-q" placeholder="e.g. temporary protection, census, 502"></label>
+      <label class="f"><span>Publisher</span><select id="ev-org"><option value="">All</option></select></label>
+      <label class="f"><span>Status</span><select id="ev-st"><option value="">All</option></select></label>
+      <label class="f"><span>Use</span><select id="ev-dim"><option value="">All</option></select></label>
+    </div>
+    <div class="ev-summary" id="ev-sum" role="status"></div>
+    <div class="scroll-x"><table id="ev-tb"></table></div>
+    <div class="btns"><button type="button" id="ev-more" hidden>Show 50 more</button></div>
+    <div class="src">_evidenta/inventar_dovezi.csv · rebuilt by _evidenta/build_inventar.py</div>
+  </div>
+</section>
+
+<section class="chapter" id="method">
+  <div class="chapter-head">
+    <div class="eyebrow">14 · Method &amp; replication</div>
+    <h2>What each indicator measures, and how to rebuild it anywhere</h2>
+    <div class="prose"><p>Every indicator has an explicit numerator, denominator and scoring rule. Inputs are public sources only, and judgement calls go into a coding sheet with a link to the evidence.</p></div>
+  </div>
+  <div class="cards" id="cards"></div>
+  <div class="two">
+    <div class="exhibit">
+      <h3>Replicating in another country</h3>
+      <ol class="steps">
+        <li><b>List the core statistics</b> from IRRS and IROSS that apply to the country (asylum flows and decisions, pending cases, refugee and temporary-protection stocks, stateless persons, IDPs where relevant).</li>
+        <li><b>Map the national channels</b>: the statistics office's database, the producing ministry's website, the national open-data portal (usually CKAN, searchable by API).</li>
+        <li><b>Code each statistic by channel</b> on the 0–3 scale (none · text/PDF · structured but partial · structured and complete), keeping a link to the evidence.</li>
+        <li><b>Harvest release metadata</b> from the portal API to compute delays and gaps automatically.</li>
+        <li><b>Cross-check</b> national figures with a reference source: Eurostat in the EU and EFTA, UNHCR's Refugee Data Finder elsewhere.</li>
+        <li><b>Score, then stress-test</b> with the Monte Carlo before reporting a category.</li>
+      </ol>
+    </div>
+    <div class="exhibit">
+      <h3>Run it</h3>
+      <pre>python3 analysis/pipeline.py      # computes D1–D7, checks, Monte Carlo
+python3 analysis/build_app.py     # rebuilds this page from the results
+python3 _evidenta/build_inventar.py  # 320-row evidence inventory</pre>
+      <p class="note">Python 3.9, numpy, PyMuPDF. Outputs go to analysis/out/*.csv. Each evidence row records its URL, access date, HTTP status and how it was saved.</p>
+      <h3 style="margin-top:.6rem">Anchors</h3>
+      <p class="note">ODIN (coverage &amp; openness elements), World Bank SPI pillar 2 (data services), GSBPM phase 7 (Disseminate), EGRISS IRRS/IROSS (population concepts and breakdowns). IncNav adds the displacement lens: whether these populations can be told apart, and whether the published definition matches the figure.</p>
+    </div>
+  </div>
+  <div class="exhibit">
+    <h3>Limits we accept</h3>
+    <ul class="prose" style="padding-left:1.1rem;margin:0">
+      <li>Coding the 0–3 levels takes judgement. The coding sheet makes every call visible, and the Monte Carlo shows how much the result depends on it.</li>
+      <li>From INS we assessed TEMPO (all 1,939 tables) and the 2021 Census citizenship table; household surveys were not assessed. Some IGI pages returned server errors (502) during collection and are logged as not obtained.</li>
+      <li>Cross-country portal measures depend on what each country harvests into data.europa.eu; 8 of 31 countries have no matching dataset there.</li>
+      <li>The NLP claim extraction is rule-based, validated on 40 claims (85% value precision). A second, AI-assisted coding pass (not a human) gives κ = 1.0 on year and 0.66 on the audit decision.</li>
+      <li>Eurostat and UNHCR stocks of refugees and stateless persons were not fully assessed for every series (marked n/a).</li>
+      <li>The temporary-protection stock finding is a question for IGI, not a verdict.</li>
+      <li>Ukrainian citizenship is not a proxy for refugee or temporary-protection status. We never use it that way.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="chapter" id="bonus">
+  <div class="chapter-head">
+    <div class="eyebrow">15 · Bonus: extension to Data Use</div>
+    <h2>Same method, applied to policy documents</h2>
+    <div class="prose"><p>We applied the same evidence-inventory approach to Romania's National Immigration Strategies. Across four policy documents there are only 24 statistical statements about displaced and stateless people. Only 3 say where the figure comes from, and none cites Eurostat. An earlier result, that attribution fell from 56% to 8% between the two strategies, was withdrawn after second coding: the rule had counted “Responsabil: MAI prin IGI” as a source. A Data Use indicator could score the share of statistical statements that carry a traceable public source.</p></div>
+  </div>
+  <div class="exhibit">
+    <div class="cap"><h3>Statistical statements on displacement in the National Immigration Strategies</h3><span class="note">Corrected rule v2, checked against a hand-coded sample of 50 sentences</span></div>
+    <div class="legend" id="lg-use"></div>
+    <div id="ch-use"></div>
+    <div class="src">SNI 2026–2030 (Anexa 1, MAI) · SNI 2021–2024 (HG 884/2021, Anexa 1) · analysis/pipeline.py § 10</div>
+  </div>
+</section>
+</main>
+</div>
+
+<div class="wrap"><footer>
+  <div>Data accessed <span id="f-date"></span>. Sources: Eurostat (migr_asyappctzm, migr_asytpsm, migr_asypenctzm, migr_asydcfstq), IGI (igi.mai.gov.ro and data.gov.ro), INS TEMPO, UNHCR Refugee Data Finder, EGRISS, ODIN, World Bank SPI.</div>
+  <div>Exploratory technical input to IncNav, prepared for the UNHCR Datathon 2026. Not an official IncNav assessment or classification of Romania.</div>
+</footer></div>
+<div class="tip" id="tip" hidden></div>
+
+<script>
+const D = /*__DATA__*/null;
+const NS = "http://www.w3.org/2000/svg";
+const $ = s => document.querySelector(s);
+const fmt = n => n == null ? "–" : Number(n).toLocaleString("en-US");
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+function el(tag, attrs = {}, parent) {
+  const e = document.createElementNS(NS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (parent) parent.appendChild(e);
+  return e;
+}
+function svg(host, w, h) {
+  host.innerHTML = "";
+  const s = el("svg", { viewBox: `0 0 ${w} ${h}`, role: "img" });
+  host.appendChild(s);
+  return s;
+}
+function onFill(c) {
+  const m = c.replace("#", ""); if (m.length < 6) return css("--ink");
+  const [r, g, b] = [0, 2, 4].map(i => parseInt(m.substr(i, 2), 16) / 255).map(v => v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4);
+  return (0.2126 * r + 0.7152 * g + 0.0722 * b) > 0.32 ? "#0b1216" : "#ffffff";
+}
+function txt(parent, x, y, str, attrs = {}) { const t = el("text", Object.assign({ x, y }, attrs), parent); t.textContent = str; return t; }
+const tip = $("#tip");
+function hover(node, html) {
+  node.style.cursor = "default";
+  node.addEventListener("pointerenter", () => { tip.innerHTML = html; tip.hidden = false; });
+  node.addEventListener("pointermove", e => {
+    const r = tip.getBoundingClientRect();
+    let x = e.clientX + 14, y = e.clientY + 14;
+    if (x + r.width > innerWidth - 8) x = e.clientX - r.width - 14;
+    if (y + r.height > innerHeight - 8) y = e.clientY - r.height - 14;
+    tip.style.left = x + "px"; tip.style.top = y + "px";
+  });
+  node.addEventListener("pointerleave", () => { tip.hidden = true; });
+}
+function legend(id, items) {
+  $(id).innerHTML = items.map(([c, l, kind]) => `<span><i class="sw ${kind || ""}" style="background:${c}"></i>${l}</span>`).join("");
+}
+const lin = (d0, d1, r0, r1) => v => r0 + (v - d0) / (d1 - d0) * (r1 - r0);
+const monthIdx = m => { const [y, mo] = m.split("-").map(Number); return y * 12 + mo - 1; };
+const MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const mLabel = m => { const [y, mo] = m.split("-").map(Number); return MONTHS[mo - 1] + " " + y; };
+
+/* ---------- header ---------- */
+const inv = D.inventory, invTotal = Object.values(inv).reduce((a, b) => a + b, 0);
+$("#stamp-evidence").textContent = `${invTotal} evidence records`;
+$("#stamp-date").textContent = `Accessed ${D.access_date}`;
+$("#f-date").textContent = D.access_date;
+$("#tempo-n").textContent = fmt(D.tempo.tables_total);
+const nat = ["INS_TEMPO", "INS_census", "IGI_web", "IGI_opendata"];
+const natPub = Object.keys(D.core).filter(s => Math.max(...nat.map(c => D.matrix[s][c])) >= 1).length;
+const oct = D.series_asylum.find(r => r.month === "2026-10");
+const under = Math.round((1 - oct.igi_ca / oct.es_total) * 100);
+$("#undercount").textContent = under + "%";
+$("#tiles").innerHTML = [
+  [`${natPub} of 6`, "core EGRISS statistics published by a national institution", "coding sheet, D1"],
+  [`${D.indicators[1].score.toFixed(0)}/100`, "open, machine-readable format (D2), the weakest result", "partial series count half"],
+  [`−${under}%`, "undercount if the national open-data file is read as the total (Oct 2026)", "IGI XLSX vs Eurostat"],
+  ["3 sources, 3 numbers", "for asylum applications in 2024: IGI 2,467 · Eurostat 2,400 · UNHCR 2,664", "gap beyond rounding, H4"],
+].map(([b, l, s]) => `<div class="tile"><div class="big">${b}</div><div class="lbl">${l}</div><div class="src">${s}</div></div>`).join("");
+
+/* ---------- 1. matrix ---------- */
+(function () {
+  const ch = ["INS_TEMPO", "INS_census", "IGI_web", "IGI_opendata", "Eurostat", "UNHCR_RDF"];
+  const chL = { INS_TEMPO: "INS · TEMPO", INS_census: "INS · Census", IGI_web: "IGI · website", IGI_opendata: "IGI · data.gov.ro", Eurostat: "Eurostat", UNHCR_RDF: "UNHCR RDF" };
+  const sL = { S1: "Asylum applications (flow)", S2: "First-instance decisions", S3: "Pending applications (stock)", S4: "Intl. protection beneficiaries (stock)", S5: "Temporary protection (stock)", S6: "Stateless persons (stock)" };
+  const lvl = ["Not published", "Text / PDF only", "Structured, partial", "Structured, complete"];
+  const fill = [css("--grid"), css("--seq2"), css("--seq3"), css("--seq5")];
+  const short = ["Not published", "Text / PDF", "Structured · partial", "Structured · full"];
+  const notes = D.coding || {};
+  const W = 860, left = 230, top = 46, cw = (W - left) / ch.length, rh = 40, H = top + rh * 6 + 6;
+  const s = svg($("#ch-matrix"), W, H);
+  ch.forEach((c, i) => {
+    txt(s, left + cw * i + cw / 2, 18, chL[c], { "text-anchor": "middle", "font-weight": 600, fill: css("--ink") });
+    txt(s, left + cw * i + cw / 2, 33, i < 4 ? "national" : "reference", { "text-anchor": "middle", "font-size": 10, fill: css("--ink-3") });
+  });
+  el("line", { x1: left + cw * 4, x2: left + cw * 4, y1: 4, y2: H, stroke: css("--ink-3"), "stroke-dasharray": "3 3" }, s);
+  Object.keys(D.core).forEach((sid, r) => {
+    const y = top + r * rh;
+    txt(s, 0, y + rh / 2 + 4, sid + "  " + sL[sid], { fill: css("--ink") });
+    ch.forEach((c, i) => {
+      const v = D.matrix[sid][c];
+      const x = left + cw * i + 2;
+      const rect = el("rect", { x, y: y + 2, width: cw - 4, height: rh - 4, rx: 4, fill: v == null ? css("--panel") : fill[v], stroke: v == null ? css("--rule") : "none", "stroke-dasharray": v == null ? "3 3" : "" }, s);
+      txt(s, x + (cw - 4) / 2, y + rh / 2 + 4, v == null ? "n/a" : short[v], { "text-anchor": "middle", "font-size": 10.5, fill: v == null ? css("--ink-3") : v === 0 ? css("--ink-2") : onFill(fill[v]), "pointer-events": "none" });
+      const n = (notes[sid] || {})[c] || "";
+      hover(rect, `<b>${sL[sid]}</b><br>${chL[c]}: ${v == null ? "not assessed" : lvl[v]}${n ? "<br><span style='opacity:.8'>" + n + "</span>" : ""}`);
+    });
+  });
+  legend("#lg-matrix", lvl.map((l, i) => [fill[i], l]).concat([[css("--panel"), "Not assessed"]]));
+})();
+
+/* ---------- 2. trap ---------- */
+(function () {
+  const rows = D.series_asylum, W = 760, H = 300, m = { l: 44, r: 96, t: 14, b: 30 };
+  const s = svg($("#ch-trap"), W, H);
+  const x = lin(0, rows.length - 1, m.l, W - m.r), y = lin(0, 560, H - m.b, m.t);
+  const g = el("g", { class: "grid" }, s), ax = el("g", { class: "axis" }, s);
+  [0, 100, 200, 300, 400, 500].forEach(v => { el("line", { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v) }, g); txt(ax, m.l - 6, y(v) + 4, fmt(v), { "text-anchor": "end" }); });
+  rows.forEach((r, i) => { if (i % 3 === 0 || i === rows.length - 1) txt(ax, x(i), H - 10, mLabel(r.month), { "text-anchor": "middle" }); });
+  el("line", { class: "base", x1: m.l, x2: W - m.r, y1: y(0), y2: y(0) }, s);
+  const ser = [["es_total", css("--s1"), "Eurostat: all applicants"], ["es_ua", css("--s3"), "Eurostat: Ukrainian citizens"], ["igi_ca", css("--s2"), "IGI open-data file (sheet CA)"]];
+  ser.forEach(([k, c, l]) => {
+    const pts = rows.map((r, i) => r[k] == null ? null : [x(i), y(r[k])]).filter(Boolean);
+    el("path", { d: "M" + pts.map(p => p.join(",")).join("L"), fill: "none", stroke: c, "stroke-width": k === "igi_ca" ? 2.5 : 2, "stroke-dasharray": k === "es_ua" ? "5 3" : "", "stroke-linejoin": "round" }, s);
+    const last = rows[rows.length - 1];
+    txt(s, W - m.r + 8, y(last[k]) + (k === "es_ua" ? 12 : k === "igi_ca" ? -4 : 4), `${fmt(last[k])} ${k === "es_total" ? "total" : k === "es_ua" ? "UA" : "IGI file"}`, { fill: css("--ink"), "font-weight": 600 });
+  });
+  legend("#lg-trap", ser.map(([k, c, l]) => [c, l, "line"]));
+  // crosshair
+  const cross = el("line", { y1: m.t, y2: H - m.b, stroke: css("--ink-3"), "stroke-width": 1, opacity: 0 }, s);
+  rows.forEach((r, i) => {
+    const hit = el("rect", { x: x(i) - (x(1) - x(0)) / 2, y: m.t, width: x(1) - x(0), height: H - m.b - m.t, fill: "transparent" }, s);
+    hit.addEventListener("pointerenter", () => { cross.setAttribute("x1", x(i)); cross.setAttribute("x2", x(i)); cross.setAttribute("opacity", 1); });
+    hit.addEventListener("pointerleave", () => cross.setAttribute("opacity", 0));
+    hover(hit, `<b>${mLabel(r.month)}</b><br>Eurostat total: ${fmt(r.es_total)}<br>Eurostat Ukrainians: ${fmt(r.es_ua)}<br>IGI file (CA): ${fmt(r.igi_ca)}`);
+  });
+})();
+
+/* ---------- 3. stock ---------- */
+(function () {
+  const rows = D.series_tp.filter(r => r.es_stock != null), W = 760, H = 300, m = { l: 58, r: 20, t: 14, b: 30 };
+  const s = svg($("#ch-stock"), W, H);
+  const i0 = monthIdx(rows[0].month), i1 = monthIdx(rows[rows.length - 1].month);
+  const x = v => lin(i0, i1, m.l, W - m.r)(monthIdx(v)), y = lin(0, 250000, H - m.b, m.t);
+  const g = el("g", { class: "grid" }, s), ax = el("g", { class: "axis" }, s);
+  [0, 50000, 100000, 150000, 200000, 250000].forEach(v => { el("line", { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v) }, g); txt(ax, m.l - 6, y(v) + 4, v / 1000 + "k", { "text-anchor": "end" }); });
+  ["2022-06", "2023-01", "2024-01", "2025-01", "2026-01"].forEach(mm => txt(ax, x(mm), H - 10, mm.slice(0, 4), { "text-anchor": "middle" }));
+  el("line", { class: "base", x1: m.l, x2: W - m.r, y1: y(0), y2: y(0) }, s);
+  const area = rows.map(r => [x(r.month), y(r.es_stock)]);
+  el("path", { d: `M${area[0][0]},${y(0)}L` + area.map(p => p.join(",")).join("L") + `L${area[area.length - 1][0]},${y(0)}Z`, fill: css("--s1"), opacity: .12 }, s);
+  el("path", { d: "M" + area.map(p => p.join(",")).join("L"), fill: "none", stroke: css("--s1"), "stroke-width": 2 }, s);
+  rows.forEach(r => { const hit = el("circle", { cx: x(r.month), cy: y(r.es_stock), r: 6, fill: "transparent" }, s); hover(hit, `<b>${mLabel(r.month)}</b><br>Eurostat end-of-month stock: ${fmt(r.es_stock)}`); });
+  const igi = [["2023-12", 146020, "Analiza 2023"], ["2024-12", 162147, "Evaluare 2024"], ["2025-12", 201890, "Analiza 2025: “issued since the start”"], ["2026-09", 223808, "Press release: “registered since the outbreak”"]];
+  igi.forEach(([mm, v, l], k) => {
+    const c = el("circle", { cx: x(mm), cy: y(v), r: 5.5, fill: css("--s2"), stroke: css("--panel"), "stroke-width": 2 }, s);
+    const es = rows.find(r => r.month === mm) || rows[rows.length - 1];
+    hover(c, `<b>IGI, ${l}</b><br>${fmt(v)} persons<br>Eurostat same month: ${fmt(es.es_stock)}`);
+    if (k === 1) txt(s, x(mm) + 8, y(v) + 16, `IGI 162,147 vs Eurostat ${fmt(es.es_stock)}`, { fill: css("--ink"), "font-size": 11 });
+    if (k === 2) txt(s, x(mm) - 8, y(v) - 12, "identical: 201,890", { fill: css("--ink"), "text-anchor": "end", "font-weight": 600 });
+  });
+  legend("#lg-stock", [[css("--s1"), "Eurostat, reported as end-of-month stock", "line"], [css("--s2"), "Figure published by IGI"]]);
+  $("#tp-months").textContent = D.tp_stock_monotonic.months;
+})();
+
+/* ---------- 4. timeliness ---------- */
+(function () {
+  const T = D.timeliness, W = 520, H = 290, m = { l: 40, r: 12, t: 12, b: 30 };
+  $("#w-max").textContent = T.weekly_max_lag; $("#m-med").textContent = T.monthly_median_lag_last12;
+  const s = svg($("#ch-lag"), W, H);
+  const d = t => new Date(t + "T00:00:00").getTime();
+  const x = lin(d("2022-09-01"), d("2026-11-30"), m.l, W - m.r), y = lin(0, 180, H - m.b, m.t);
+  const g = el("g", { class: "grid" }, s), ax = el("g", { class: "axis" }, s);
+  [0, 30, 60, 90, 120, 150, 180].forEach(v => { el("line", { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v) }, g); txt(ax, m.l - 6, y(v) + 4, v, { "text-anchor": "end" }); });
+  ["2023", "2024", "2025", "2026"].forEach(t => txt(ax, x(d(t + "-01-01")), H - 10, t, { "text-anchor": "middle" }));
+  el("line", { x1: m.l, x2: W - m.r, y1: y(30), y2: y(30), stroke: css("--accent"), "stroke-dasharray": "4 3" }, s);
+  txt(s, W - m.r, y(30) - 5, "30-day target", { "text-anchor": "end", fill: css("--accent"), "font-size": 10.5 });
+  el("line", { class: "base", x1: m.l, x2: W - m.r, y1: y(0), y2: y(0) }, s);
+  [["weekly", css("--s1"), "Weekly files (2022–2024)"], ["monthly", css("--s2"), "Monthly files (2024–2026)"]].forEach(([k, c]) => {
+    T[k].forEach(r => {
+      const dot = el("circle", { cx: x(d(r.end)), cy: y(Math.min(r.lag, 180)), r: 4.2, fill: c, stroke: css("--panel"), "stroke-width": 1.5 }, s);
+      hover(dot, `<b>Period ending ${r.end}</b><br>Published ${r.pub}<br>${r.lag} days later`);
+    });
+  });
+  legend("#lg-lag", [[css("--s1"), "Weekly files (2022–2024)"], [css("--s2"), "Monthly files (2024–2026)"]]);
+  // calendar
+  const C = T.month_status, cs = svg($("#ch-cal"), 360, 220), cols = 6, cw = 58, chh = 46;
+  C.forEach((r, i) => {
+    const cx = (i % cols) * cw + 2, cy = Math.floor(i / cols) * (chh + 6) + 2;
+    const late = r.lag_days > 30;
+    const fillc = r.status !== "publicat" ? css("--critical") : late ? css("--warn") : css("--good");
+    const rect = el("rect", { x: cx, y: cy, width: cw - 6, height: chh, rx: 5, fill: fillc }, cs);
+    const tc = onFill(fillc);
+    txt(cs, cx + 6, cy + 17, mLabel(r.month).replace(" 20", " '"), { fill: tc, "font-size": 10.5, "font-weight": 600, "pointer-events": "none" });
+    txt(cs, cx + 6, cy + 35, r.status === "publicat" ? r.lag_days + " d" : "missing", { fill: tc, "font-size": 12, "font-family": "IBM Plex Mono, monospace", "pointer-events": "none" });
+    hover(rect, `<b>${mLabel(r.month)}</b><br>${r.status === "publicat" ? "Published " + r.lag_days + " days after month end" : "No file"}`);
+  });
+  legend("#lg-cal", [[css("--good"), "✓ Published within 30 days"], [css("--warn"), "! Published after 30 days"], [css("--critical"), "✕ Missing"]]);
+  // bulletins dumbbell
+  const B = D.bulletins, bw = 760, bh = 34 + B.length * 20, bm = { l: 74, r: 20, t: 22, b: 22 };
+  const bs = svg($("#ch-bul"), bw, bh);
+  const bx = lin(d("2021-09-01"), d("2026-12-31"), bm.l, bw - bm.r);
+  const bg = el("g", { class: "grid" }, bs), bax = el("g", { class: "axis" }, bs);
+  ["2022", "2023", "2024", "2025", "2026"].forEach(t => { el("line", { x1: bx(d(t + "-01-01")), x2: bx(d(t + "-01-01")), y1: bm.t - 6, y2: bh - bm.b }, bg); txt(bax, bx(d(t + "-01-01")), 12, t, { "text-anchor": "middle" }); });
+  B.forEach((b, i) => {
+    const yy = bm.t + i * 20 + 8, x1 = bx(d(b.file_created)), x2 = bx(d(b.upload + "-15"));
+    const hl = b.issue_year === "2024";
+    txt(bs, bm.l - 8, yy + 4, `No. ${b.issue} / ${b.issue_year}`, { "text-anchor": "end", fill: hl ? css("--ink") : css("--ink-2"), "font-weight": hl ? 700 : 400 });
+    el("line", { x1, x2, y1: yy, y2: yy, stroke: hl ? css("--s2") : css("--ink-3"), "stroke-width": hl ? 2.5 : 1.5 }, bs);
+    el("circle", { cx: x1, cy: yy, r: 4.5, fill: css("--s1"), stroke: css("--panel"), "stroke-width": 1.5 }, bs);
+    const c2 = el("circle", { cx: x2, cy: yy, r: 4.5, fill: css("--s2"), stroke: css("--panel"), "stroke-width": 1.5 }, bs);
+    const hit = el("rect", { x: Math.min(x1, x2) - 8, y: yy - 9, width: Math.abs(x2 - x1) + 16, height: 18, fill: "transparent" }, bs);
+    hover(hit, `<b>Issue ${b.issue} (${b.issue_year})</b><br>File created ${b.file_created}<br>Online ${b.upload}<br>Gap ≈ ${b.upload_delay_months} months`);
+  });
+  legend("#lg-bul", [[css("--s1"), "PDF created"], [css("--s2"), "Uploaded to igi.mai.gov.ro"]]);
+})();
+
+/* ---------- 5. coherence ---------- */
+(function () {
+  const R = D.coherence, W = 760, rh = 34, H = 30 + R.length * rh, left = 300, right = 210;
+  const vmap = { "coerent": ["Coherent", css("--good"), "✓"], "diferență minoră (2–5%)": ["Minor gap (2–5%)", css("--warn"), "!"], "coerent doar cu o definiție nepublicată": ["Undocumented definition", css("--serious"), "?"], "conflict de concept": ["Concept conflict", css("--critical"), "✕"], "concepte diferite": ["Different concepts", css("--critical"), "✕"], "diferență neexplicată (>5%)": ["Unexplained gap (>5%)", css("--critical"), "✕"] };
+  const en = { C01: "Asylum applications 2022", C02: "Asylum applications 2023", C03: "Asylum applications 2024", C04: "Asylum applications 2025 (press release)", C05: "Asylum applications Jan–Aug 2026", C06: "Asylum applications 2025 (open-data files)", C07: "Asylum applications Oct 2026 (open-data file)", C08: "Temporary protection, end 2023", C09: "Temporary protection, 2024", C10: "Temporary protection, 2025", C11: "Temporary protection, Sep 2026 (press release)", C12: "Stateless persons 2021: Census vs UNHCR", C13: "Stateless persons: INS Census vs INS→Eurostat" };
+  const s = svg($("#ch-coh"), W, H);
+  const x = lin(-20, 20, left, W - right);
+  [-20, -10, 0, 10, 20].forEach(v => { el("line", { x1: x(v), x2: x(v), y1: 18, y2: H, stroke: v === 0 ? css("--ink-3") : css("--grid") }, s); txt(s, x(v), 12, (v > 0 ? "+" : "") + v + "%", { "text-anchor": "middle", class: "axis", fill: css("--ink-3"), "font-size": 10.5 }); });
+  R.forEach((r, i) => {
+    const yy = 24 + i * rh, [vl, vc, ic] = vmap[r.verdict] || [r.verdict, css("--neutral"), "·"];
+    txt(s, 0, yy + 14, en[r.id] || r.comparatie, { fill: css("--ink") });
+    const dv = r.diferenta_pct === "" ? null : Number(r.diferenta_pct);
+    if (dv != null) {
+      const cv = Math.max(-20, Math.min(20, dv));
+      const bar = el("rect", { x: Math.min(x(0), x(cv)), y: yy + 4, width: Math.max(2, Math.abs(x(cv) - x(0))), height: 16, rx: 3, fill: vc }, s);
+      if (Math.abs(dv) > 20) txt(s, x(cv) + (dv < 0 ? -4 : 4), yy + 16, "◀", { "text-anchor": dv < 0 ? "end" : "start", fill: vc, "font-size": 10 });
+      hover(bar, `<b>${en[r.id]}</b><br>IGI: ${fmt(r.valoare_nationala)}<br>Eurostat: ${fmt(r.valoare_eurostat)}<br>Difference: ${dv > 0 ? "+" : ""}${dv}%`);
+    }
+    txt(s, W - right + 10, yy + 9, `${dv == null ? "" : (dv > 0 ? "+" : "") + dv + "%"}`, { fill: css("--ink"), "font-weight": 600, "font-family": "IBM Plex Mono, monospace", "font-size": 11 });
+    txt(s, W - right + 10, yy + 23, `${ic} ${vl}`, { fill: css("--ink-2"), "font-size": 10.5 });
+  });
+  legend("#lg-coh", [[css("--good"), "✓ Coherent (≤2%)"], [css("--warn"), "! Minor gap"], [css("--serious"), "? Needs an unpublished definition"], [css("--critical"), "✕ Conflict or unexplained"]]);
+})();
+
+/* ---------- 6. disaggregation ---------- */
+(function () {
+  const dims = ["Sex", "Age", "Citizenship", "Location", "Disability"];
+  const src = [["IGI · data.gov.ro", [2, 1, 0, 0, 0]], ["IGI · reports (PDF)", [0, 0, 1, 1, 0]], ["INS · Census (stateless)", [2, 0, 0, 2, 0]], ["Eurostat", [2, 2, 2, 0, 0]], ["UNHCR RDF", [2, 1, 2, 0, 0]]];
+  const lab = ["No", "Partial", "Yes"], fill = [css("--grid"), css("--seq2"), css("--seq4")], ink = [css("--ink-3"), css("--ink"), "#fff"];
+  const W = 560, left = 170, top = 30, cw = (W - left) / dims.length, rh = 36, s = svg($("#ch-dims"), W, top + rh * src.length);
+  dims.forEach((d0, i) => txt(s, left + cw * i + cw / 2, 18, d0, { "text-anchor": "middle", "font-weight": 600, fill: css("--ink") }));
+  src.forEach(([n, v], r) => {
+    const y = top + r * rh; txt(s, 0, y + rh / 2 + 3, n, { fill: css("--ink") });
+    v.forEach((k, i) => {
+      el("rect", { x: left + cw * i + 2, y: y + 3, width: cw - 4, height: rh - 6, rx: 4, fill: k == null ? css("--panel") : fill[k], stroke: k == null ? css("--rule") : "none", "stroke-dasharray": "3 3" }, s);
+      txt(s, left + cw * i + cw / 2, y + rh / 2 + 3, k == null ? "n/a" : lab[k], { "text-anchor": "middle", "font-size": 10.5, fill: k == null ? css("--ink-3") : k === 0 ? css("--ink-2") : onFill(fill[k]) });
+    });
+  });
+  legend("#lg-dims", [[fill[2], "Yes, standard classes"], [fill[1], "Partial or non-standard"], [fill[0], "No"]]);
+  // age bands
+  const A = svg($("#ch-age"), 420, 150), ax = lin(0, 80, 92, 410);
+  const rows = [["IGI file", [[0, 15, "0–14"], [15, 18, "15–17"], [18, 36, "18–35"], [36, 56, "36–55"], [56, 80, "56+"]], css("--s2")], ["Eurostat", [[0, 14, "<14"], [14, 18, "14–17"], [18, 35, "18–34"], [35, 65, "35–64"], [65, 80, "65+"]], css("--s1")]];
+  rows.forEach(([n, bands, c], r) => {
+    const y = 18 + r * 52; txt(A, 0, y + 20, n, { fill: css("--ink"), "font-weight": 600 });
+    bands.forEach(([a, b, l]) => { el("rect", { x: ax(a) + 1, y, width: ax(b) - ax(a) - 2, height: 30, rx: 3, fill: c, opacity: .85 }, A); txt(A, (ax(a) + ax(b)) / 2, y + 19, l, { "text-anchor": "middle", fill: "#fff", "font-size": 10, "font-weight": 600 }); });
+  });
+  [0, 14, 18, 35, 65, 80].forEach(v => txt(A, ax(v), 140, v, { "text-anchor": "middle", class: "axis", fill: css("--ink-3"), "font-size": 10 }));
+  // small cells
+  const sc = D.small_cells, parts = [["zero", "0", css("--seq1")], ["1-4", "1–4 people", css("--critical")], ["5-9", "5–9", css("--seq3")], ["10+", "10 or more", css("--seq5")]];
+  $("#cells-n").textContent = `${sc.total} published cells`;
+  const cs = svg($("#ch-cells"), 760, 46); let acc = 0; const cx = lin(0, sc.total, 0, 760);
+  parts.forEach(([k, l, c]) => {
+    const v = sc[k] || 0, r = el("rect", { x: cx(acc) + 1, y: 4, width: Math.max(0, cx(v) - 2), height: 34, rx: 4, fill: c }, cs);
+    if (v / sc.total > .07) txt(cs, cx(acc) + cx(v) / 2, 26, `${v} (${Math.round(v / sc.total * 100)}%)`, { "text-anchor": "middle", fill: k === "zero" ? css("--ink") : "#fff", "font-weight": 600, "pointer-events": "none" });
+    hover(r, `<b>${l}</b><br>${v} cells, ${Math.round(v / sc.total * 100)}% of all published cells`);
+    acc += v;
+  });
+  legend("#lg-cells", parts.map(([k, l, c]) => [c, l]));
+})();
+
+/* ---------- 7. scores + lab ---------- */
+const IND = D.indicators, P05 = D.sensitivity.indicator_p05, P95 = D.sensitivity.indicator_p95;
+const catOf = (v, sh = 0) => v >= 75 + sh ? "Very high" : v >= 50 + sh ? "High" : v >= 25 + sh ? "Low" : "Very low";
+const EN = {
+  D1: ["Public availability", "Share of the six EGRISS core statistics published online by a national institution, in any format.", "core statistics with ≥1 national release", "6 core statistics", "Score = numerator ÷ denominator × 100."],
+  D2: ["Open, machine-readable format", "Share available in a structured open format (CSV, XLSX, API), weighted by completeness.", "Σ weights: complete = 1, partial or subpopulation = 0.5", "6 core statistics", "Best national channel per statistic."],
+  D3: ["Timeliness & regularity", "How fast and how regularly the national structured series are released.", "median delay (≤30 d = 1, ≤60 = ⅔, ≤90 = ⅓) and months published", "last 12 / 24 months", "50% delay score + 50% regularity."],
+  D4: ["Disaggregation", "How many recommended breakdowns the national structured data offer, with standard classes (IRRS plus disability, as named in the Task Outline).", "sex, age, citizenship, location, disability: yes = 1, partial = 0.5", "5 breakdowns", "Reported with a do-no-harm flag for unprotected cells under 5."],
+  D5: ["Metadata & clarity", "Whether a user can tell what the figure measures: population, concept, period, producer, date, licence, method.", "elements present (partial = 0.5)", "7 required elements", "Checked on every national open-data release."],
+  D6: ["Coherence across sources", "Whether published national figures can be reconciled with a reference source using published metadata.", "points per check: coherent 1, minor gap 0.5, undocumented definition 0.25, conflict 0", "12 checks", "Concepts aligned first; ≤2% counts as coherent. Scales via the NLP claim audit."],
+  D7: ["Findability & access", "Whether users can find and reach the statistics through official routes.", "checks passed (partial = 0.5)", "6 checks", "Institution page links to data, portal listing, NSO coverage, release calendar, stable access. Supported by an automated portal-search test (MRR)."],
+};
+(function () {
+  const W = 760, left = 220, rh = 42, H = 30 + IND.length * rh, x = lin(0, 100, left, W - 70);
+  const s = svg($("#ch-score"), W, H);
+  [[0, 25, "Very low"], [25, 50, "Low"], [50, 75, "High"], [75, 100, "Very high"]].forEach(([a, b, l], i) => {
+    el("rect", { x: x(a), y: 18, width: x(b) - x(a), height: H - 18, fill: i % 2 ? css("--grid") : css("--panel"), opacity: .7 }, s);
+    txt(s, (x(a) + x(b)) / 2, 12, l, { "text-anchor": "middle", fill: css("--ink-3"), "font-size": 10.5 });
+  });
+  IND.forEach((d0, i) => {
+    const y = 24 + i * rh;
+    txt(s, 0, y + 12, d0.code, { fill: css("--accent"), "font-family": "IBM Plex Mono, monospace", "font-weight": 500 });
+    txt(s, 30, y + 12, EN[d0.code][0], { fill: css("--ink") });
+    txt(s, 30, y + 27, d0.category, { fill: css("--ink-3"), "font-size": 10.5 });
+    const bar = el("rect", { x: x(0), y: y + 4, width: Math.max(2, x(d0.score) - x(0)), height: 18, rx: 4, fill: css("--s1") }, s);
+    el("line", { x1: x(P05[i]), x2: x(P95[i]), y1: y + 13, y2: y + 13, stroke: css("--ink"), "stroke-width": 1.5 }, s);
+    [P05[i], P95[i]].forEach(v => el("line", { x1: x(v), x2: x(v), y1: y + 8, y2: y + 18, stroke: css("--ink"), "stroke-width": 1.5 }, s));
+    txt(s, x(d0.score) + 8 + (P95[i] > d0.score ? x(P95[i]) - x(d0.score) : 0), y + 17, d0.score.toFixed(0), { fill: css("--ink"), "font-weight": 700, "font-family": "IBM Plex Mono, monospace" });
+    hover(bar, `<b>${d0.code} ${EN[d0.code][0]}</b><br>Score ${d0.score} (${d0.category})<br>90% range ${P05[i]}–${P95[i]}`);
+  });
+  legend("#lg-score", [[css("--s1"), "Romania pilot score"], [css("--ink"), "5th–95th percentile, Monte Carlo", "line"]]);
+})();
+(function () {
+  const host = $("#sliders"), W = {};
+  IND.forEach(d0 => {
+    W[d0.code] = 1;
+    host.insertAdjacentHTML("beforeend", `<div class="slider"><span class="code">${d0.code}</span><label for="w-${d0.code}">${EN[d0.code][0]} · ${d0.score.toFixed(0)}</label><input type="range" id="w-${d0.code}" min="0" max="3" step="0.5" value="1"><output id="o-${d0.code}" for="w-${d0.code}">×1</output></div>`);
+  });
+  const presets = { "p-equal": { D1: 1, D2: 1, D3: 1, D4: 1, D5: 1, D6: 1, D7: 1 }, "p-access": { D1: 2, D2: 2, D3: 1, D4: 1, D5: 2, D6: .5, D7: 1 }, "p-core": { D1: 1, D2: 1, D3: 1, D4: 1, D5: 0, D6: 0, D7: 0 } };
+  function update() {
+    let sw = 0, sv = 0;
+    IND.forEach(d0 => { const w = Number($("#w-" + d0.code).value); W[d0.code] = w; $("#o-" + d0.code).textContent = "×" + w; sw += w; sv += w * d0.score; });
+    const sh = Number($("#thr").value); $("#thr-o").textContent = (sh > 0 ? "+" : "") + sh;
+    const v = sw ? sv / sw : 0;
+    $("#lab-score").textContent = sw ? v.toFixed(1) : "–";
+    $("#lab-cat").textContent = sw ? catOf(v, sh) : "Set at least one weight";
+    $("#lab-note").textContent = sw ? `Thresholds: very high ≥${75 + sh}, high ≥${50 + sh}, low ≥${25 + sh}` : "";
+    drawHist(v, sh);
+  }
+  host.addEventListener("input", () => { document.querySelectorAll(".btns button").forEach(b => b.setAttribute("aria-pressed", "false")); update(); });
+  $("#thr").addEventListener("input", update);
+  Object.keys(presets).forEach(id => $("#" + id).addEventListener("click", e => {
+    Object.entries(presets[id]).forEach(([k, v]) => $("#w-" + k).value = v);
+    document.querySelectorAll(".btns button").forEach(b => b.setAttribute("aria-pressed", String(b.id === id)));
+    update();
+  }));
+  function drawHist(cur, sh) {
+    const h = D.sensitivity.histogram, W2 = 420, H2 = 120, s = svg($("#ch-hist"), W2, H2), mx = Math.max(...h);
+    const x = lin(0, 100, 6, W2 - 6), y = lin(0, mx, H2 - 22, 6), bw = (x(100) - x(0)) / h.length;
+    [25 + sh, 50 + sh, 75 + sh].forEach(t => el("line", { x1: x(t), x2: x(t), y1: 0, y2: H2 - 22, stroke: css("--ink-3"), "stroke-dasharray": "3 3" }, s));
+    h.forEach((v, i) => el("rect", { x: x(0) + i * bw + 1, y: y(v), width: bw - 2, height: Math.max(0, y(0) - y(v)), rx: 2, fill: css("--seq3") }, s));
+    el("line", { class: "base", x1: x(0), x2: x(100), y1: y(0), y2: y(0) }, s);
+    [0, 25, 50, 75, 100].forEach(v => txt(s, x(v), H2 - 6, v, { "text-anchor": "middle", class: "axis", fill: css("--ink-3"), "font-size": 10 }));
+    el("line", { x1: x(cur), x2: x(cur), y1: 0, y2: H2 - 22, stroke: css("--s2"), "stroke-width": 2.5 }, s);
+    txt(s, x(cur) + (cur > 80 ? -4 : 4), 12, "your weights", { fill: css("--ink"), "font-size": 10.5, "text-anchor": cur > 80 ? "end" : "start" });
+  }
+  update();
+  const S = D.sensitivity, cs = S.category_share;
+  $("#robust").innerHTML = `With equal weights the dimension scores <b>${S.dimension_mean_equal_weights}</b>, on the line between <b>low</b> and <b>high</b>. Across 20,000 draws the score stays between <b>${S.p05}</b> and <b>${S.p95}</b> (90% range): low in ${Math.round(cs.Low * 100)}% of draws, high in ${Math.round(cs.High * 100)}%. The profile tells more than the average: Romania is fast and regular once data are found (D3), but weak on open formats (D2), breakdowns (D4) and findability (D7).`;
+})();
+
+/* ---------- 8. cards ---------- */
+$("#cards").innerHTML = IND.map(d0 => { const e = EN[d0.code]; return `<article class="icard"><div class="top"><span class="code">${d0.code}</span><span class="pill">${d0.score.toFixed(0)} · ${d0.category}</span></div><h3>${e[0]}</h3><p class="note" style="color:var(--ink-2)">${e[1]}</p><dl><dt>Numerator</dt><dd>${e[2]}</dd><dt>Denominator</dt><dd>${e[3]}</dd><dt>Rule</dt><dd>${e[4]}</dd><dt>Romania</dt><dd>${(D.ind_en || {})[d0.code] || ""}</dd></dl></article>`; }).join("");
+
+/* ---------- 9. data use ---------- */
+(function () {
+  const U = D.data_use, docs = Object.keys(U), W = 760, rh = 66, H = 20 + docs.length * rh, left = 130;
+  const ms = [["stat_sentences", "Statistical statements on displacement", css("--s1")], ["attributed", "…with a named source", css("--s2")], ["eurostat", "…citing Eurostat", css("--s3")]];
+  const mx = Math.max(...docs.map(k => U[k].stat_sentences)), x = lin(0, mx * 1.1, left, W - 40), s = svg($("#ch-use"), W, H);
+  docs.forEach((k, i) => {
+    const y = 10 + i * rh; txt(s, 0, y + 26, k, { fill: css("--ink"), "font-weight": 600 });
+    ms.forEach(([f, l, c], j) => {
+      const v = U[k][f], yy = y + j * 18;
+      const r = el("rect", { x: x(0), y: yy, width: Math.max(2, x(v) - x(0)), height: 14, rx: 3, fill: c }, s);
+      txt(s, x(v) + 6, yy + 11, v, { fill: css("--ink"), "font-family": "IBM Plex Mono, monospace", "font-size": 11 });
+      hover(r, `<b>${k}</b><br>${l}: ${v}`);
+    });
+  });
+  legend("#lg-use", ms.map(([f, l, c]) => [c, l]));
+})();
+
+/* ---------- 7. across Europe ---------- */
+(function () {
+  const P = D.tari_profil.map(r => ({ ...r, seturi: +r.seturi, cov: +r.acoperire_statistici_baza * 100, mr: r.pondere_machine_readable === "" ? NaN : +r.pondere_machine_readable * 100, mqa: r.MQA_median_pct === "" ? NaN : +r.MQA_median_pct, fresh: r.actualitate_scor === "" ? NaN : +r.actualitate_scor }));
+  $("#eu-n").textContent = fmt(D.tari.T1.seturi_FDP_dupa_filtru_titlu);
+  const ro = P.find(r => r.tara === "RO");
+  $("#eu-ro-mqa").textContent = Math.round(ro.mqa) + "%";
+  const types = [["institut de statistică", "Statistics office", css("--s1")], ["autoritate de migrație/interne", "Migration / interior authority", css("--s2")], ["situații de urgență", "Emergency services", css("--critical")], ["alte instituții", "Other institutions", css("--s3")], ["necunoscut", "Unknown publisher", css("--neutral")]];
+  const order = [...P].sort((a, b) => b.seturi - a.seturi);
+  const W = 520, rh = 15, left = 34, H = 10 + order.length * rh, s = svg($("#ch-eu-pub"), W, H);
+  const lx = v => left + (Math.log10(1 + v) / Math.log10(1 + 500)) * (W - left - 40);
+  order.forEach((r, i) => {
+    const y = 4 + i * rh; let acc = 0;
+    txt(s, 0, y + 10, r.tara, { fill: r.tara === "RO" ? css("--s2") : css("--ink-2"), "font-weight": r.tara === "RO" ? 700 : 400, "font-size": 10 });
+    const ed = D.tari_editori[r.tara] || {};
+    types.forEach(([k, l, c]) => {
+      const v = ed[k] || 0; if (!v) return;
+      const x0 = lx(acc), x1 = lx(acc + v);
+      const rect = el("rect", { x: x0, y: y + 1, width: Math.max(1, x1 - x0 - 1), height: rh - 4, fill: c, rx: 2 }, s);
+      hover(rect, `<b>${r.tara}</b><br>${l}: ${v} datasets`); acc += v;
+    });
+    txt(s, lx(acc) + 4, y + 10, r.seturi ? r.seturi : "none", { fill: css("--ink-3"), "font-size": 9.5 });
+  });
+  legend("#lg-eu-pub", types.map(([k, l, c]) => [c, l]));
+  const has = P.filter(r => r.seturi > 0).sort((a, b) => b.cov - a.cov || b.seturi - a.seturi);
+  const cols = [["cov", "Core coverage (D1)"], ["mr", "Open format (D2)"], ["mqa", "MQA ≥ good (D5)"], ["fresh", "Recency (D3)"]];
+  const W2 = 440, left2 = 40, top2 = 34, cw = (W2 - left2) / cols.length, rh2 = 17, s2 = svg($("#ch-eu-heat"), W2, top2 + has.length * rh2 + 4);
+  const ramp = v => isNaN(v) ? css("--panel") : v >= 75 ? css("--seq5") : v >= 50 ? css("--seq4") : v >= 25 ? css("--seq3") : v > 0 ? css("--seq2") : css("--seq1");
+  cols.forEach(([k, l], j) => txt(s2, left2 + cw * j + cw / 2, 20, l, { "text-anchor": "middle", "font-size": 9.5, fill: css("--ink"), "font-weight": 600 }));
+  has.forEach((r, i) => {
+    const y = top2 + i * rh2;
+    txt(s2, 0, y + 12, r.tara, { fill: r.tara === "RO" ? css("--s2") : css("--ink-2"), "font-weight": r.tara === "RO" ? 700 : 400, "font-size": 10 });
+    cols.forEach(([k], j) => {
+      const v = r[k], f = ramp(v);
+      const rect = el("rect", { x: left2 + cw * j + 1, y: y + 1, width: cw - 2, height: rh2 - 2, rx: 2, fill: f, stroke: r.tara === "RO" ? css("--s2") : "none", "stroke-width": 1.5 }, s2);
+      txt(s2, left2 + cw * j + cw / 2, y + 12, isNaN(v) ? "–" : Math.round(v), { "text-anchor": "middle", "font-size": 9.5, fill: isNaN(v) ? css("--ink-3") : onFill(f), "pointer-events": "none" });
+      hover(rect, `<b>${r.tara}</b><br>${cols[j][1]}: ${isNaN(v) ? "n/a" : Math.round(v)}<br>${r.seturi} datasets`);
+    });
+  });
+  legend("#lg-eu-heat", [[css("--seq1"), "0"], [css("--seq2"), "1–24"], [css("--seq3"), "25–49"], [css("--seq4"), "50–74"], [css("--seq5"), "75–100"]]);
+  const none = D.tari.T1.tari_fara_niciun_set;
+  $("#eu-finding").innerHTML = `<b>${has.length} of 31</b> countries have at least one relevant dataset on the European portal. ${none.length} (${none.join(", ")}) have none. Across countries, volume and coverage go together (Spearman ρ = ${D.tari.T1.corelatie_volum_acoperire_spearman[0].toFixed(2)}). Romania shows why volume is not enough: it is <b>2nd</b> on volume but has the 4th-lowest metadata quality of 21 countries scored.`;
+})();
+
+/* ---------- 8. findability & accessibility ---------- */
+(function () {
+  const F = D.acc.A2.detalii.map(r => ({ ...r, pos: (r.pozitia_primului_set_IGI === null || isNaN(r.pozitia_primului_set_IGI)) ? null : r.pozitia_primului_set_IGI }));
+  $("#mrr").textContent = D.acc.A2.MRR.toFixed(2);
+  const sorted = [...F].sort((a, b) => (a.pos || 99) - (b.pos || 99));
+  const W = 520, rh = 22, left = 150, H = 8 + sorted.length * rh, s = svg($("#ch-find"), W, H), x = lin(0, 1, left, W - 140);
+  sorted.forEach((r, i) => {
+    const y = 4 + i * rh, rr = r.pos ? 1 / r.pos : 0, c = rr >= .5 ? css("--good") : rr > 0 ? css("--warn") : css("--critical");
+    txt(s, 0, y + 14, "“" + r.cautare + "”", { fill: css("--ink"), "font-size": 10.5 });
+    const b = el("rect", { x: x(0), y: y + 3, width: Math.max(3, x(rr) - x(0)), height: rh - 7, rx: 3, fill: c }, s);
+    txt(s, x(rr) + 6, y + 14, r.pos ? `rank ${r.pos} of ${fmt(r.rezultate)}` : `not in top 50 (${fmt(r.rezultate)} results)`, { fill: css("--ink-2"), "font-size": 9.5 });
+    hover(b, `<b>Search “${r.cautare}”</b><br>${fmt(r.rezultate)} results<br>${r.pos ? "first relevant IGI dataset at rank " + r.pos : "no relevant IGI dataset in top 50"}`);
+  });
+  legend("#lg-find", [[css("--good"), "✓ found at rank 1–2"], [css("--warn"), "! found lower"], [css("--critical"), "✕ not found"]]);
+  const G = D.acc.A1.pe_grup, crit = [["etichetat", "Tagged for screen readers"], ["limba_declarata", "Language declared"], ["titlu_metadate", "Title in metadata"], ["strat_text", "Text layer"]];
+  const W2 = 430, rh2 = 46, left2 = 150, s2 = svg($("#ch-pdf"), W2, 10 + crit.length * rh2), x2 = lin(0, 100, left2, W2 - 44);
+  crit.forEach(([k, l], i) => {
+    const y = 6 + i * rh2; txt(s2, 0, y + 20, l, { fill: css("--ink"), "font-size": 11.5 });
+    [["național", css("--s2"), "National"], ["internațional", css("--s1"), "International"]].forEach(([g, c, gl], j) => {
+      const v = G[g][k] * 100, b = el("rect", { x: x2(0), y: y + 4 + j * 17, width: Math.max(2, x2(v) - x2(0)), height: 13, rx: 3, fill: c }, s2);
+      txt(s2, x2(v) + 5, y + 15 + j * 17, Math.round(v) + "%", { fill: css("--ink-2"), "font-size": 11 });
+      hover(b, `<b>${l}</b><br>${gl} PDFs: ${Math.round(v)}% (n=${G[g].n})`);
+    });
+  });
+  legend("#lg-pdf", [[css("--s2"), `National PDFs (n=${G["național"].n})`], [css("--s1"), `International PDFs (n=${G["internațional"].n})`]]);
+})();
+
+/* ---------- 9. data context ---------- */
+(function () {
+  $("#glm-or").textContent = D.eda.E5.GLM_an_OR.toFixed(2);
+  $("#add-cit").textContent = Math.round(D.eda.E9.cetatenii_luni_neaditive_pct * 100) + "%";
+  const S = D.serie_cereri, W = 760, H = 260, m = { l: 46, r: 16, t: 12, b: 26 }, s = svg($("#ch-regimes"), W, H);
+  const i0 = monthIdx(S[0].month), i1 = monthIdx(S[S.length - 1].month);
+  const x = mm => lin(i0, i1, m.l, W - m.r)(monthIdx(mm)), ly = v => lin(Math.log10(20), Math.log10(6000), H - m.b, m.t)(Math.log10(Math.max(20, v)));
+  const g = el("g", { class: "grid" }, s), ax = el("g", { class: "axis" }, s);
+  [20, 50, 100, 200, 500, 1000, 2000, 5000].forEach(v => { el("line", { x1: m.l, x2: W - m.r, y1: ly(v), y2: ly(v) }, g); txt(ax, m.l - 6, ly(v) + 4, fmt(v), { "text-anchor": "end" }); });
+  ["2022-01", "2023-01", "2024-01", "2025-01", "2026-01"].forEach(mm => txt(ax, x(mm), H - 8, mm.slice(0, 4), { "text-anchor": "middle" }));
+  el("path", { d: "M" + S.map(r => x(r.month) + "," + ly(r.v)).join("L"), fill: "none", stroke: css("--s1"), "stroke-width": 1.8 }, s);
+  D.ml.M4.segmente.forEach(sg => {
+    el("line", { x1: x(sg.de_la), x2: x(sg.pana_la), y1: ly(sg.media_lunara), y2: ly(sg.media_lunara), stroke: css("--s2"), "stroke-width": 3 }, s);
+    txt(s, (x(sg.de_la) + x(sg.pana_la)) / 2, ly(sg.media_lunara) - 7, "≈" + Math.round(sg.media_lunara) + "/month", { "text-anchor": "middle", fill: css("--ink"), "font-size": 10, "font-weight": 600 });
+  });
+  D.ml.M4.rupturi.forEach(b => el("line", { x1: x(b), x2: x(b), y1: m.t, y2: H - m.b, stroke: css("--critical"), "stroke-dasharray": "4 3" }, s));
+  S.forEach(r => { const c = el("circle", { cx: x(r.month), cy: ly(r.v), r: 5, fill: "transparent" }, s); hover(c, `<b>${mLabel(r.month)}</b><br>${fmt(r.v)} applications`); });
+  legend("#lg-regimes", [[css("--s1"), "Monthly applications (Eurostat)", "line"], [css("--s2"), "Regime mean (PELT)", "line"], [css("--critical"), "Detected break", "line"]]);
+  const EN_C = { "Ucraina": "Ukraine", "Siria": "Syria", "Bangladesh": "Bangladesh", "Pakistan": "Pakistan", "India": "India", "Nepal": "Nepal", "Afganistan": "Afghanistan", "Irak": "Iraq", "Sri Lanka": "Sri Lanka", "Turcia": "Türkiye", "Somalia": "Somalia", "Egipt": "Egypt", "Palestina": "Palestine", "Sudan": "Sudan", "Etiopia": "Ethiopia", "Maroc": "Morocco" };
+  const C = Object.entries(D.eda.E5.pe_cetatenie_top).map(([k, v]) => ({ n: EN_C[k] || k, d: v.decizii, rr: Math.min(1, v.rr) })).sort((a, b) => b.rr - a.rr);
+  const W2 = 520, rh = 20, left = 150, s2 = svg($("#ch-rr"), W2, 8 + C.length * rh), x2 = lin(0, 100, left, W2 - 40);
+  C.forEach((r, i) => {
+    const y = 4 + i * rh; txt(s2, 0, y + 13, `${r.n} (n=${fmt(r.d)})`, { fill: css("--ink"), "font-size": 10.5 });
+    const b = el("rect", { x: x2(0), y: y + 3, width: Math.max(2, x2(r.rr * 100) - x2(0)), height: rh - 7, rx: 3, fill: css("--s1") }, s2);
+    txt(s2, x2(r.rr * 100) + 5, y + 13, Math.round(r.rr * 100) + "%", { fill: css("--ink-2"), "font-size": 9.5 });
+    hover(b, `<b>${r.n}</b><br>${fmt(r.d)} decisions<br>${Math.round(r.rr * 100)}% positive`);
+  });
+  const E9 = D.eda.E9, A = [["Sex: F + M + unknown ≠ total", E9.sex_neaditiv_pct, `max gap ${E9.sex_gap_max}`], ["Age groups ≠ total", E9.varsta_neaditiv_pct, `max gap ${E9.varsta_gap_max}`], ["Citizenships ≠ total (per month)", E9.cetatenii_luni_neaditive_pct, `max gap ${E9.cetatenii_gap_max_lunar}`]];
+  const s3 = svg($("#ch-add"), 430, 130), x3 = lin(0, 100, 0, 380);
+  A.forEach(([l, v, note], i) => {
+    const y = 4 + i * 42; txt(s3, 0, y + 12, l + " · " + note + " persons", { fill: css("--ink"), "font-size": 11.5 });
+    el("rect", { x: x3(0), y: y + 18, width: x3(100) - x3(0), height: 14, rx: 3, fill: css("--grid") }, s3);
+    el("rect", { x: x3(0), y: y + 18, width: Math.max(2, x3(v * 100) - x3(0)), height: 14, rx: 3, fill: css("--warn") }, s3);
+    txt(s3, x3(100) + 6, y + 30, Math.round(v * 100) + "%", { fill: css("--ink"), "font-weight": 600, "font-size": 11.5 });
+  });
+})();
+
+/* ---------- 10. machine learning ---------- */
+(function () {
+  const S = D.series_asylum.filter(r => r.igi_ca != null), brk = D.ml.M1.rupturi[0];
+  $("#cp-month").textContent = mLabel(brk);
+  const W = 520, H = 240, m = { l: 40, r: 12, t: 12, b: 26 }, s = svg($("#ch-cp"), W, H);
+  const d1 = S.map(r => Math.log1p(r.igi_ca) - Math.log1p(r.es_ua)), d2 = S.map(r => Math.log1p(r.igi_ca) - Math.log1p(r.es_total));
+  const x = lin(0, S.length - 1, m.l, W - m.r), y = lin(-4, 1.5, H - m.b, m.t);
+  const g = el("g", { class: "grid" }, s), ax = el("g", { class: "axis" }, s);
+  [-4, -3, -2, -1, 0, 1].forEach(v => { el("line", { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v) }, g); txt(ax, m.l - 6, y(v) + 4, v, { "text-anchor": "end" }); });
+  S.forEach((r, i) => { if (i % 4 === 0) txt(ax, x(i), H - 8, mLabel(r.month).replace(" 20", " '"), { "text-anchor": "middle" }); });
+  el("line", { class: "base", x1: m.l, x2: W - m.r, y1: y(0), y2: y(0) }, s);
+  const bi = S.findIndex(r => r.month === brk);
+  el("rect", { x: x(bi) - (x(1) - x(0)) / 2, y: m.t, width: W - m.r - (x(bi) - (x(1) - x(0)) / 2), height: H - m.b - m.t, fill: css("--critical"), opacity: .08 }, s);
+  el("line", { x1: x(bi) - (x(1) - x(0)) / 2, x2: x(bi) - (x(1) - x(0)) / 2, y1: m.t, y2: H - m.b, stroke: css("--critical"), "stroke-dasharray": "4 3", "stroke-width": 1.5 }, s);
+  txt(s, x(bi) - (x(1) - x(0)) / 2 - 4, m.t + 12, "break found", { "text-anchor": "end", fill: css("--critical"), "font-size": 10, "font-weight": 600 });
+  [[d1, css("--s3"), "vs Eurostat Ukrainians"], [d2, css("--s1"), "vs Eurostat total"]].forEach(([d, c]) => el("path", { d: "M" + d.map((v, i) => x(i) + "," + y(v)).join("L"), fill: "none", stroke: c, "stroke-width": 2 }, s));
+  S.forEach((r, i) => { const h = el("rect", { x: x(i) - 8, y: m.t, width: 16, height: H - m.b - m.t, fill: "transparent" }, s); hover(h, `<b>${mLabel(r.month)}</b><br>log distance vs UA: ${d1[i].toFixed(2)}<br>vs total: ${d2[i].toFixed(2)}`); });
+  legend("#lg-cp", [[css("--s3"), "IGI file vs Eurostat Ukrainians", "line"], [css("--s1"), "IGI file vs Eurostat total", "line"]]);
+  const M3 = D.ml.M3, Cl = D.clustere.map(r => ({ ...r, PC1: +r.PC1, PC2: +r.PC2, cluster: +r.cluster }));
+  $("#cl-note").textContent = `KMeans k=${M3.k_ales_silhouette}, silhouette ${M3.silhouette[M3.k_ales_silhouette].toFixed(2)}`;
+  const W2 = 520, H2 = 260, s2 = svg($("#ch-cl"), W2, H2), mx = lin(Math.min(...Cl.map(r => r.PC1)) - .4, Math.max(...Cl.map(r => r.PC1)) + .6, 30, W2 - 20), my = lin(Math.min(...Cl.map(r => r.PC2)) - .4, Math.max(...Cl.map(r => r.PC2)) + .4, H2 - 26, 10);
+  const cc = [css("--s1"), css("--s2"), css("--s3")];
+  el("line", { class: "base", x1: 30, x2: W2 - 20, y1: H2 - 26, y2: H2 - 26 }, s2);
+  txt(s2, W2 / 2, H2 - 6, `PC1 (${Math.round(M3.variatie_explicata_PCA[0] * 100)}% of variance): falls & exits →`, { "text-anchor": "middle", fill: css("--ink-3"), "font-size": 9.5 });
+  Cl.forEach(r => {
+    const dot = el("circle", { cx: mx(r.PC1), cy: my(r.PC2), r: r.tara === "RO" ? 7 : 5, fill: cc[r.cluster % 3], stroke: r.tara === "RO" ? css("--ink") : css("--panel"), "stroke-width": r.tara === "RO" ? 2.5 : 1.2 }, s2);
+    txt(s2, mx(r.PC1) + 7, my(r.PC2) - 5, r.tara, { fill: r.tara === "RO" ? css("--ink") : css("--ink-3"), "font-size": r.tara === "RO" ? 13 : 10.5, "font-weight": r.tara === "RO" ? 700 : 400 });
+    hover(dot, `<b>${r.tara}</b> · cluster ${r.cluster}<br>months with a fall: ${Math.round(+r.pondere_scaderi * 100)}%<br>monthly exit rate: ${(+r.rata_iesire_lunara * 100).toFixed(2)}%<br>corr(Δstock, grants): ${(+r.corelatie_dS_acordari).toFixed(2)}`);
+  });
+  const co = Object.entries(M3.co_clusterizare_RO_bootstrap_top).slice(0, 4).map(([k, v]) => `${k} ${Math.round(v * 100)}%`).join(", ");
+  legend("#lg-cl", [[cc[0], "cluster 0"], [cc[1], "cluster 1 (Romania)"], [cc[2], "cluster 2"]]);
+  $("#lg-cl").insertAdjacentHTML("beforeend", `<span>Most often clustered with Romania (bootstrap): ${co}</span>`);
+  const A = D.ml.M2.alerte, EN_C = { UA: "Ukraine", IN: "India", PK: "Pakistan", SY: "Syria", BD: "Bangladesh" };
+  $("#an-note").textContent = `${A.length} months flagged by both methods out of ${fmt(D.ml.M2.celule_analizate)} citizenship × month cells · agreement κ = ${D.ml.M2.acord_IF_vs_MAD_cohen_kappa.toFixed(2)}`;
+  $("#tb-anom").innerHTML = `<tr><th>Citizenship</th><th>Month</th><th class="r">Applications</th><th class="r">Robust z</th><th class="r">IF score</th><th>Should the release carry a note?</th></tr>` + A.map(a => `<tr><td>${EN_C[a.cetatenie] || a.cetatenie}</td><td>${mLabel(a.luna)}</td><td class="r">${fmt(a.valoare)}</td><td class="r">${a.z_robust}</td><td class="r">${a.scor_IF}</td><td>${a.cetatenie === "UA" && a.luna.startsWith("2022") ? "Yes: start of the war (context known)" : a.cetatenie === "UA" ? "Yes: unexplained spike, coincides with the IGI file's coverage switch" : "Yes: one-off surge; no explanatory note in the sources we collected"}</td></tr>`).join("");
+})();
+
+/* ---------- 11. text mining ---------- */
+(function () {
+  const N = D.nlp, Fn = D.nlp_funnel, V = N.validare;
+  $("#nlp-docs").textContent = N.N1.documente; $("#nlp-pages").textContent = fmt(N.N1.pagini);
+  $("#nlp-prec").textContent = Math.round(V.precizie_valoare * 100) + "%"; $("#nlp-dec").textContent = (V.acuratete_decizie_audit * 100).toFixed(1) + "%";
+  const steps = [["Figures extracted", Fn.extrase, css("--s1")], ["…about a subgroup (centre, procedure, citizenship) or another country", Fn.subpopulatie, css("--neutral")], ["…partial period, cumulative or no year", Fn.partial_sau_fara_an, css("--neutral")], ["…numerically a sub-total", Fn.subtotal_numeric, css("--neutral")], ["Comparable with Eurostat", Fn.comparabile, css("--s3")]];
+  const verd = N.N3.verdicte, within5 = Object.entries(verd).reduce((a, [k, v]) => a + (k.startsWith("coerent") || k.startsWith("diferență minoră") ? v : 0), 0);
+  steps.push([`…within 5% of Eurostat`, within5, css("--good")]);
+  const W = 520, rh = 34, s = svg($("#ch-funnel"), W, 8 + steps.length * rh), x = lin(0, Fn.extrase, 0, W - 40);
+  steps.forEach(([l, v, c], i) => {
+    const y = 4 + i * rh;
+    el("rect", { x: 0, y: y + 14, width: Math.max(3, x(v)), height: 14, rx: 3, fill: c }, s);
+    txt(s, Math.max(3, x(v)) + 6, y + 25, v, { fill: css("--ink"), "font-weight": 700, "font-size": 11 });
+    txt(s, 0, y + 10, l, { fill: css("--ink-2"), "font-size": 10 });
+  });
+  const G = { "IGI · buletine": "IGI bulletins", "IGI · analize anuale": "IGI annual reports", "IGI · comunicate": "IGI press releases", "Strategii naționale": "National strategies", "ANOFM / Educație": "Labour & education reports", "AIDA (ECRE)": "AIDA (ECRE)", "UNHCR · rapoarte": "UNHCR updates", "UNHCR · RRP/SEIS": "UNHCR RRP & SEIS", "UNHCR · grupuri de lucru": "UNHCR working groups", "UNHCR · primite echipă": "UNHCR (team files)", "Evaluări & sondaje": "Assessments & surveys", "UE (EUAA, CE)": "EU (EUAA, EC)" };
+  const cols = ["Eurostat", "INS (stat. națională)", "IGI", "UNHCR", "IOM / OIM", "EUAA / EASO", "data.gov.ro"], colL = ["Eurostat", "INS", "IGI", "UNHCR", "IOM", "EUAA", "data.gov.ro"];
+  const rows = D.citari, key = Object.keys(rows[0])[0], W2 = 440, left = 128, top = 24, cw = (W2 - left) / cols.length, rh2 = 21;
+  const s2 = svg($("#ch-cite"), W2, top + rows.length * rh2 + 4), max = Math.max(...rows.flatMap(r => cols.map(c => +r[c])));
+  const colS = ["Eurostat", "INS", "IGI", "UNHCR", "IOM", "EUAA", "data.gov"];
+  colS.forEach((l, j) => txt(s2, left + cw * j + cw / 2, 14, l, { "text-anchor": "middle", "font-size": 10, "font-weight": 600, fill: j === 6 ? css("--critical") : css("--ink") }));
+  rows.forEach((r, i) => {
+    const y = top + i * rh2; txt(s2, 0, y + 14, G[r[key]] || r[key], { fill: css("--ink"), "font-size": 10.5 });
+    cols.forEach((c, j) => {
+      const v = +r[c], t = v === 0 ? 0 : Math.log1p(v) / Math.log1p(max), f = v === 0 ? css("--grid") : t > .66 ? css("--seq5") : t > .4 ? css("--seq4") : t > .2 ? css("--seq3") : css("--seq2");
+      const rect = el("rect", { x: left + cw * j + 1, y: y + 1, width: cw - 2, height: rh2 - 2, rx: 2, fill: f }, s2);
+      txt(s2, left + cw * j + cw / 2, y + 13, v === 0 ? "0" : v < 1 ? v.toFixed(1) : Math.round(v), { "text-anchor": "middle", "font-size": 9.5, fill: v === 0 ? css("--ink-3") : onFill(f), "pointer-events": "none" });
+      hover(rect, `<b>${G[r[key]] || r[key]}</b><br>${colL[j]}: ${v} mentions per 10,000 words`);
+    });
+  });
+})();
+
+/* ---------- 12. statistical tests ---------- */
+(function () {
+  const H = D.stats, en = {
+    "H1 McNemar exact (UA vs total)": ["H1", "The open-data asylum sheet covers Ukrainians only", "McNemar exact (match with UA vs total)", `20 of 22 months match UA; 2 match total`],
+    "H1 Wilcoxon |dif|": ["H1", "…same, on the size of the gaps", "Wilcoxon signed-rank", `MAE ${H.H1.MAE_vs_UA.toFixed(1)} vs UA, ${H.H1.MAE_vs_total.toFixed(1)} vs total; CCC ${H.H1.CCC_UA.toFixed(2)} vs ${H.H1.CCC_total.toFixed(2)}`],
+    "H2a binomial zero scăderi (pooled)": ["H2", "Romania's TP stock never falls, unlike other countries", "Exact binomial vs pooled rate of falls", `0 of 54 falls vs ${(H.H2.p_scadere_pooled_altele * 100).toFixed(0)}% elsewhere; but OLS intercept ${Math.round(H.H2.RO_OLS_intercept)}/month ⇒ not a pure cumulative`],
+    "H3 Mann–Whitney întârziere": ["H3a", "Monthly files are published faster than weekly ones", "Mann–Whitney U, Hodges–Lehmann", `median ${H.H3.mediana_lunar} vs ${H.H3.mediana_saptamanal} days; Cliff's δ ${H.H3.cliffs_delta.toFixed(2)}`],
+    "H3 Fisher regularitate (lunar vs săptămânal)": ["H3b", "Monthly files are more regular", "Fisher exact", `27/27 months vs 83/97 weeks`],
+    "H4 z rotunjire 2024": ["H4", "IGI and Eurostat annual totals differ beyond rounding", "z-test under uniform rounding (σ = 5)", `+67 in 2024, above the ±30 maximum possible from rounding`],
+    "H5 binomial celule mici > 0": ["H5", "Small cells (1–4 persons) are published unprotected", "Exact binomial; Wilson CI", `${Math.round(H.H5.pe_foi.CA.pondere_mici_din_nenule * 100)}% of non-zero asylum cells`],
+    "H6 Fisher atribuire": ["H6", "Source attribution fell in the national strategies (Data Use) — withdrawn: v1 rule invalid", "Fisher exact; Newcombe CI", `${Math.round(H.H6.p_2021 * 100)}% → ${Math.round(H.H6.p_2026 * 100)}% of statistical statements`],
+  };
+  $("#tb-tests").innerHTML = `<tr><th>#</th><th>Hypothesis</th><th>Test</th><th>Effect</th><th class="r">p</th><th class="r">p (Holm)</th><th>Verdict</th></tr>` + H.holm.map(t => {
+    const e = en[t.test] || ["", t.test, "", ""], ok = t["respins_H0_la_0.05"];
+    const verdict = ok ? `<span class="pill" style="border-color:var(--good)"><i>✓</i> supported</span>` : `<span class="pill" style="border-color:var(--critical)"><i>✕</i> not supported</span>`;
+    return `<tr><td class="mono">${e[0]}</td><td>${e[1]}</td><td>${e[2]}</td><td>${e[3]}</td><td class="r mono">${t.p.toExponential(1)}</td><td class="r mono">${t.p_holm.toExponential(1)}</td><td>${verdict}</td></tr>`;
+  }).join("") + `<tr><td class="mono">H7</td><td>Which indicator drives the dimension category</td><td>Dirichlet Monte Carlo, Spearman ρ</td><td>D3 ρ = ${H.H7.corelatii.find(c => c.indicator === "D3").spearman_pondere_vs_scor_dimensiune.toFixed(2)}; P(high) = ${H.H7.P_categorie_high_sau_peste.toFixed(2)}</td><td class="r">–</td><td class="r">–</td><td><span class="pill">descriptive</span></td></tr>`;
+})();
+
+/* ---------- ★ assessment tool ---------- */
+(function () {
+  const STATS = [["S1", "Asylum applications (flow)"], ["S2", "First-instance decisions"], ["S3", "Pending applications (stock)"], ["S4", "Refugees & intl. protection beneficiaries (stock)"], ["S5", "Temporary protection or similar (stock)"], ["S6", "Stateless persons (stock)"], ["S7", "Internally displaced persons (stock)"]];
+  const DIMS = [["sex", "Sex"], ["age", "Age, standard classes"], ["cit", "Citizenship / country of origin"], ["loc", "Sub-national location"], ["dis", "Disability (e.g. Washington Group)"]];
+  const META = [["pop", "Definition of the population covered"], ["concept", "Statistical concept & unit (flow or stock)"], ["period", "Reference period"], ["producer", "Producer"], ["date", "Release date"], ["licence", "Open licence"], ["method", "Methodology, notes or contact"]];
+  const FIND = [["link", "Producer's statistics page links to the datasets"], ["portal", "Datasets listed on the national open-data portal"], ["nso", "National statistics office publishes these statistics"], ["calendar", "Release calendar announced in advance"], ["stable_site", "Producer website reachable on repeated checks"], ["stable_portal", "Open-data portal reachable on repeated checks"]];
+  const TRI = { yes: 1, partial: 0.5, no: 0 };
+  const KEY = "incnav-dissemination-tool-v2";
+  const cohType = { "coerent": "aligned", "diferență minoră (2–5%)": "aligned", "diferență neexplicată (>5%)": "aligned", "coerent doar cu o definiție nepublicată": "undocumented", "conflict de concept": "different", "concepte diferite": "different" };
+  const cohEN = { C01: "Asylum applications 2022", C02: "Asylum applications 2023", C03: "Asylum applications 2024", C04: "Asylum applications 2025 (press release)", C05: "Asylum applications Jan–Aug 2026", C06: "Asylum applications 2025 (open-data files)", C07: "Asylum applications Oct 2026 (open-data file)", C08: "Temporary protection, end 2023", C09: "Temporary protection, 2024", C10: "Temporary protection, 2025", C11: "Temporary protection, Sep 2026", C12: "Stateless persons 2021 (Census vs UNHCR)", C13: "Stateless persons (INS Census vs INS→Eurostat)" };
+
+  function romania() {
+    const core = {};
+    STATS.forEach(([k]) => { core[k] = k === "S7" ? { applies: false, a: 0, b: 0, c: 0 } : { applies: true, a: Math.max(D.matrix[k].INS_TEMPO, D.matrix[k].INS_census), b: D.matrix[k].IGI_web, c: D.matrix[k].IGI_opendata }; });
+    return {
+      country: "Romania (pilot example)", ch: ["INS · TEMPO & Census", "IGI · website", "IGI · data.gov.ro"], core,
+      lag: D.timeliness.monthly_median_lag_last12, exp: 24, pub: Math.round(D.timeliness.regularity_24m * 24),
+      dims: { sex: "yes", age: "partial", cit: "no", loc: "no", dis: "no" }, cells: "no",
+      meta: { pop: "no", concept: "partial", period: "yes", producer: "yes", date: "yes", licence: "yes", method: "no" },
+      coh: D.coherence.map(c => ({ label: cohEN[c.id] || c.comparatie, nat: c.valoare_nationala, ref: c.valoare_eurostat, type: cohType[c.verdict] || "aligned" })),
+      find: { link: "no", portal: "yes", nso: "partial", calendar: "no", stable_site: "partial", stable_portal: "yes" },
+    };
+  }
+  function blank() {
+    const core = {}; STATS.forEach(([k]) => core[k] = { applies: true, a: 0, b: 0, c: 0 });
+    return { country: "", ch: ["National statistics office", "Producing ministry or agency", "National open-data portal"], core, lag: 30, exp: 24, pub: 0,
+      dims: { sex: "no", age: "no", cit: "no", loc: "no", dis: "no" }, cells: "na",
+      meta: Object.fromEntries(META.map(([k]) => [k, "no"])), coh: [{ label: "", nat: "", ref: "", type: "aligned" }], find: Object.fromEntries(FIND.map(([k]) => [k, "no"])) };
+  }
+  let S;
+  try { S = JSON.parse(localStorage.getItem(KEY)); } catch (e) { S = null; }
+  if (!S || !S.core) S = romania();
+
+  const lagScore = d => d <= 30 ? 1 : d <= 60 ? 2 / 3 : d <= 90 ? 1 / 3 : 0;
+  const cohPts = c => {
+    const n = Number(c.nat), r = Number(c.ref);
+    if (c.type === "undocumented") return 0.25;
+    if (c.type === "different") return 0;
+    if (!r || isNaN(n)) return null;
+    const d = Math.abs((n - r) / r * 100);
+    return d <= 2 ? 1 : d <= 5 ? 0.5 : 0;
+  };
+  function score(st) {
+    const app = STATS.filter(([k]) => st.core[k].applies);
+    const best = k => Math.max(+st.core[k].a, +st.core[k].b, +st.core[k].c);
+    const n = app.length || 1;
+    const d1 = 100 * app.filter(([k]) => best(k) >= 1).length / n;
+    const d2 = 100 * app.reduce((a, [k]) => a + ({ 0: 0, 1: 0, 2: .5, 3: 1 })[best(k)], 0) / n;
+    const hasStruct = app.some(([k]) => best(k) >= 2);
+    const reg = st.exp > 0 ? Math.min(1, st.pub / st.exp) : 0;
+    const d3 = hasStruct ? 100 * (0.5 * lagScore(+st.lag) + 0.5 * reg) : 0;
+    const d4 = 100 * DIMS.reduce((a, [k]) => a + TRI[st.dims[k]], 0) / DIMS.length;
+    const d5 = 100 * META.reduce((a, [k]) => a + TRI[st.meta[k]], 0) / META.length;
+    const pts = st.coh.map(cohPts).filter(v => v != null);
+    const d6 = pts.length ? 100 * pts.reduce((a, b) => a + b, 0) / pts.length : null;
+    const d7 = 100 * FIND.reduce((a, [k]) => a + TRI[st.find[k]], 0) / FIND.length;
+    const r1 = x => x == null ? null : Math.round(x * 10) / 10;  // same rounding as analysis/pipeline.py
+    const v = { D1: r1(d1), D2: r1(d2), D3: r1(d3), D4: r1(d4), D5: r1(d5), D6: r1(d6), D7: r1(d7) };
+    const vals = Object.values(v).filter(x => x != null);
+    return { ind: v, dim: vals.reduce((a, b) => a + b, 0) / vals.length, hasStruct };
+  }
+  const clone = o => JSON.parse(JSON.stringify(o));
+  function recs(st) {
+    const base = score(st).dim, out = [];
+    const tryFix = (label, code, mut) => { const t = clone(st); mut(t); const g = score(t).dim - base; if (g > 0.05) out.push({ label, code, g }); };
+    STATS.forEach(([k, l]) => {
+      const c = st.core[k]; if (!c.applies) return;
+      const b = Math.max(c.a, c.b, c.c);
+      if (b < 3) tryFix(b === 0 ? `Start publishing “${l}”, ideally as an open dataset` : b === 1 ? `Publish “${l}” as a structured dataset (CSV/XLSX/API), not only in text or PDF` : `Complete the open dataset for “${l}” (full population, documented concept)`, "D1·D2", t => t.core[k].c = 3);
+    });
+    if (+st.lag > 30) tryFix(`Release within 30 days of the period end (now ${st.lag} days)`, "D3", t => t.lag = 30);
+    if (st.pub < st.exp) tryFix(`Publish the ${st.exp - st.pub} missing period(s) and keep a fixed rhythm`, "D3", t => t.pub = t.exp);
+    DIMS.forEach(([k, l]) => { if (st.dims[k] !== "yes") tryFix(st.dims[k] === "partial" ? `Use standard classes for “${l}” (as Eurostat/IRRS)` : `Add a “${l}” breakdown, with small cells protected`, "D4", t => t.dims[k] = "yes"); });
+    META.forEach(([k, l]) => { if (st.meta[k] !== "yes") tryFix(`Ship “${l}” with every release (a README sheet or the portal description)`, "D5", t => t.meta[k] = "yes"); });
+    st.coh.forEach((c, i) => {
+      const p = cohPts(c); if (p == null || p === 1) return;
+      const what = c.type === "undocumented" ? "Publish the population definition behind" : c.type === "different" ? "Document the concept (flow, stock or cumulative) behind" : "Explain the gap with the reference source for";
+      tryFix(`${what} “${c.label || "check " + (i + 1)}”`, "D6", t => { t.coh[i].type = "aligned"; t.coh[i].nat = t.coh[i].ref; });
+    });
+    FIND.forEach(([k, l]) => { if (st.find[k] !== "yes") tryFix(`Fix: ${l.charAt(0).toLowerCase() + l.slice(1)}`, "D7", t => t.find[k] = "yes"); });
+    return out.sort((a, b) => b.g - a.g).slice(0, 8);
+  }
+
+  const sel = (id, opts, val) => `<select id="${id}">${opts.map(([v, l]) => `<option value="${v}"${String(v) === String(val) ? " selected" : ""}>${l}</option>`).join("")}</select>`;
+  const triOpts = [["yes", "Yes"], ["partial", "Partial"], ["no", "No"]];
+  const lvlOpts = [[0, "0 · none"], [1, "1 · text/PDF"], [2, "2 · partial"], [3, "3 · full"]];
+  function renderForm() {
+    $("#t-country").value = S.country; ["t-ch1", "t-ch2", "t-ch3"].forEach((id, i) => $("#" + id).value = S.ch[i]);
+    $("#t-core").innerHTML = `<tr><th>Statistic</th><th>Applies</th><th>${S.ch[0] || "A"}</th><th>${S.ch[1] || "B"}</th><th>${S.ch[2] || "C"}</th></tr>` + STATS.map(([k, l]) => {
+      const c = S.core[k];
+      return `<tr><td>${k} ${l}</td><td><input type="checkbox" id="ap-${k}"${c.applies ? " checked" : ""} aria-label="${l} applies"></td>` + ["a", "b", "c"].map(x => `<td>${sel(`cv-${k}-${x}`, lvlOpts, c[x])}</td>`).join("") + "</tr>";
+    }).join("");
+    $("#t-lag").value = S.lag; $("#t-exp").value = S.exp; $("#t-pub").value = S.pub;
+    $("#t-dims").innerHTML = DIMS.map(([k, l]) => `<div class="row"><span>${l}</span>${sel("dm-" + k, triOpts, S.dims[k])}</div>`).join("");
+    $("#t-cells").value = S.cells;
+    $("#t-meta").innerHTML = META.map(([k, l]) => `<div class="row"><span>${l}</span>${sel("mt-" + k, triOpts, S.meta[k])}</div>`).join("");
+    $("#t-find").innerHTML = FIND.map(([k, l]) => `<div class="row"><span>${l}</span>${sel("fd-" + k, triOpts, S.find[k])}</div>`).join("");
+    renderCoh();
+  }
+  function renderCoh() {
+    $("#t-coh").innerHTML = `<tr><th>What is compared</th><th class="r">National</th><th class="r">Reference</th><th>Concepts</th><th>Result</th><th></th></tr>` + S.coh.map((c, i) => {
+      const p = cohPts(c);
+      const res = p == null ? "–" : p === 1 ? "✓ coherent" : p === .5 ? "! minor gap" : p === .25 ? "? undocumented" : "✕ conflict";
+      return `<tr><td><input class="lbl" type="text" id="ch-l-${i}" value="${String(c.label).replace(/"/g, "&quot;")}" aria-label="Check ${i + 1} label"></td><td class="r"><input type="number" id="ch-n-${i}" value="${c.nat}" aria-label="National value"></td><td class="r"><input type="number" id="ch-r-${i}" value="${c.ref}" aria-label="Reference value"></td><td>${sel("ch-t-" + i, [["aligned", "Same concept"], ["undocumented", "Hidden definition"], ["different", "Different concept"]], c.type)}</td><td class="mono" id="ch-res-${i}" style="font-size:.76rem;white-space:nowrap">${res}</td><td><button type="button" data-del="${i}" aria-label="Remove check ${i + 1}">✕</button></td></tr>`;
+    }).join("");
+  }
+  function readForm() {
+    S.country = $("#t-country").value; S.ch = ["t-ch1", "t-ch2", "t-ch3"].map(id => $("#" + id).value);
+    STATS.forEach(([k]) => { S.core[k].applies = $("#ap-" + k).checked; ["a", "b", "c"].forEach(x => S.core[k][x] = +$(`#cv-${k}-${x}`).value); });
+    S.lag = +$("#t-lag").value || 0; S.exp = +$("#t-exp").value || 0; S.pub = +$("#t-pub").value || 0;
+    DIMS.forEach(([k]) => S.dims[k] = $("#dm-" + k).value); S.cells = $("#t-cells").value;
+    META.forEach(([k]) => S.meta[k] = $("#mt-" + k).value); FIND.forEach(([k]) => S.find[k] = $("#fd-" + k).value);
+    S.coh.forEach((c, i) => { c.label = $("#ch-l-" + i).value; c.nat = $("#ch-n-" + i).value; c.ref = $("#ch-r-" + i).value; c.type = $("#ch-t-" + i).value; });
+  }
+  function renderOut() {
+    const r = score(S);
+    $("#t-title").textContent = S.country ? `Result: ${S.country}` : "Result";
+    $("#t-score").textContent = r.dim.toFixed(1); $("#t-cat").textContent = catOf(r.dim);
+    $("#t-bars").innerHTML = `<div style="display:grid;gap:.35rem;margin-top:.4rem">` + Object.entries(r.ind).map(([k, v]) => `<div class="tbar"><span class="mono" style="color:var(--accent)">${k}</span><div class="track" title="${EN[k][0]}"><div class="fill bar-anim" style="width:${v == null ? 0 : v}%"></div></div><span class="mono" style="text-align:right">${v == null ? "n/a" : v.toFixed(0)}</span></div>`).join("") + `</div>`;
+    const flags = [];
+    if (S.cells === "no") flags.push(["!", "Do-no-harm flag", "Cells under 5 people are published as they are. Round, suppress or aggregate them before adding breakdowns."]);
+    if (S.cells === "na") flags.push(["?", "Confidentiality not checked", "Check the smallest published cells before scoring D4."]);
+    if (!r.hasStruct) flags.push(["!", "No structured series", "D3 scores 0 because no core statistic is published as structured data."]);
+    $("#t-flags").innerHTML = flags.map(([i, h, t]) => `<div class="flag" style="margin-top:.6rem"><b>${i}</b><div><b>${h}.</b> ${t}</div></div>`).join("");
+    const R2 = recs(S);
+    $("#t-recs").innerHTML = R2.length ? R2.map(x => `<li><span class="gain">+${x.g.toFixed(1)}</span> <span class="mono" style="font-size:.74rem;color:var(--ink-3)">${x.code}</span> ${x.label}</li>`).join("") : "<li>Nothing left to fix on these inputs.</li>";
+    S.coh.forEach((c, i) => { const p = cohPts(c), el2 = $("#ch-res-" + i); if (el2) el2.textContent = p == null ? "–" : p === 1 ? "✓ coherent" : p === .5 ? "! minor gap" : p === .25 ? "? undocumented" : "✕ conflict"; });
+    try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { }
+  }
+  const tool = $("#tool");
+  tool.addEventListener("input", e => { if (e.target.closest(".tool-form")) { readForm(); if (/^t-ch\d$/.test(e.target.id)) { const keep = e.target.id; renderForm(); $("#" + keep).focus(); } renderOut(); } });
+  tool.addEventListener("change", e => { if (e.target.closest(".tool-form")) { readForm(); renderOut(); } });
+  tool.addEventListener("click", e => { const d = e.target.closest("[data-del]"); if (d) { readForm(); S.coh.splice(+d.dataset.del, 1); renderCoh(); renderOut(); } });
+  $("#t-coh-add").addEventListener("click", () => { readForm(); S.coh.push({ label: "", nat: "", ref: "", type: "aligned" }); renderCoh(); renderOut(); });
+  const msg = t => { $("#t-msg").textContent = t; setTimeout(() => $("#t-msg").textContent = "", 4000); };
+  $("#t-ro").addEventListener("click", () => { S = romania(); renderForm(); renderOut(); msg("Romania example loaded."); });
+  $("#t-blank").addEventListener("click", () => { S = blank(); renderForm(); renderOut(); msg("Blank assessment ready."); });
+  function copy(text, what) {
+    const fallback = () => { $("#t-import").hidden = false; const ta = $("#t-import-text"); ta.value = text; ta.focus(); ta.select(); msg(`Copy is blocked here; the ${what} is selected below. Press Cmd/Ctrl+C.`); };
+    try { navigator.clipboard.writeText(text).then(() => msg(`${what} copied to the clipboard.`), fallback); } catch (e) { fallback(); }
+  }
+  $("#t-copy-json").addEventListener("click", () => { readForm(); const r = score(S); copy(JSON.stringify({ tool: "IncNav Dissemination Lab", version: 1, assessed: new Date().toISOString().slice(0, 10), inputs: S, scores: r.ind, dimension: +r.dim.toFixed(1), category: catOf(r.dim) }, null, 1), "JSON"); });
+  $("#t-copy-csv").addEventListener("click", () => { readForm(); const r = score(S); copy("country,indicator,name,score,category\n" + Object.entries(r.ind).map(([k, v]) => `"${S.country}",${k},"${EN[k][0]}",${v == null ? "" : v.toFixed(1)},${v == null ? "" : catOf(v)}`).join("\n") + `\n"${S.country}",DIM,"Data Dissemination",${r.dim.toFixed(1)},${catOf(r.dim)}`, "CSV"); });
+  $("#t-import-toggle").addEventListener("click", () => { $("#t-import").hidden = !$("#t-import").hidden; });
+  $("#t-import-go").addEventListener("click", () => {
+    try { const j = JSON.parse($("#t-import-text").value); const inp = j.inputs || j; if (!inp.core) throw new Error(); S = inp; renderForm(); renderOut(); $("#t-import").hidden = true; msg("Assessment loaded."); }
+    catch (e) { msg("That text is not a JSON export from this tool. Paste the full text copied with “Copy results (JSON)”."); }
+  });
+  window.__incnav = { score, romania };
+  renderForm(); renderOut();
+})();
+
+/* ---------- executive summary, validity, recommendations ---------- */
+(function () {
+  const S = D.sensitivity, V = D.validitate;
+  $("#b-score").textContent = S.dimension_mean_equal_weights.toFixed(1);
+  $("#b-inv").textContent = Object.values(D.inventory).reduce((a, b) => a + b, 0);
+  $("#b-cat").textContent = catOf(S.dimension_mean_equal_weights);
+  $("#b-p").textContent = (S.category_share.High + S.category_share["Very high"]).toFixed(2);
+  const oct = D.series_asylum.find(r => r.month === "2026-10");
+  $("#b-under").textContent = Math.round((1 - oct.igi_ca / oct.es_total) * 100) + "%";
+  const c2 = V.corelatii_compozit["IQ.SPI.PIL2"], co = V.corelatii_compozit["IQ.SPI.OVRL"];
+  $("#b-rho").textContent = c2.rho.toFixed(2);
+  // validity scatter
+  const T = D.validitate_tari.map(r => ({ t: r.tara, y: +r.compozit, x: +r["IQ.SPI.PIL2"] }));
+  $("#val-note").textContent = `${T.length} countries · SPI ${V.an_SPI}`;
+  const W = 520, H = 280, m = { l: 44, r: 16, t: 12, b: 34 }, s = svg($("#ch-val"), W, H);
+  const x = lin(60, 100, m.l, W - m.r), y = lin(0, 100, H - m.b, m.t);
+  const g = el("g", { class: "grid" }, s), ax = el("g", { class: "axis" }, s);
+  [0, 25, 50, 75, 100].forEach(v => { el("line", { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v) }, g); txt(ax, m.l - 6, y(v) + 4, v, { "text-anchor": "end" }); });
+  [60, 70, 80, 90, 100].forEach(v => txt(ax, x(v), H - 18, v, { "text-anchor": "middle" }));
+  txt(s, (m.l + W - m.r) / 2, H - 3, "World Bank SPI, data services pillar →", { "text-anchor": "middle", fill: css("--ink-3"), "font-size": 10 });
+  txt(s, m.l + 4, m.t + 10, "IncNav dissemination score ↑", { fill: css("--ink-3"), "font-size": 10 });
+  const fit = V.regresie_compozit_pe_PIL2;
+  el("line", { x1: x(60), x2: x(100), y1: y(fit.intercept + fit.panta * 60), y2: y(fit.intercept + fit.panta * 100), stroke: css("--ink-3"), "stroke-dasharray": "4 3" }, s);
+  T.forEach(r => {
+    const ro = r.t === "RO", d = el("circle", { cx: x(r.x), cy: y(r.y), r: ro ? 7 : 5, fill: ro ? css("--s2") : css("--s1"), stroke: css("--panel"), "stroke-width": 1.5, opacity: ro ? 1 : .85 }, s);
+    if (r.y > 0 || ro) txt(s, x(r.x) + 7, y(r.y) - 5, r.t, { fill: ro ? css("--ink") : css("--ink-3"), "font-size": ro ? 12 : 9.5, "font-weight": ro ? 700 : 400 });
+    hover(d, `<b>${r.t}</b><br>IncNav automated score: ${r.y.toFixed(0)}<br>SPI data services: ${r.x.toFixed(1)}`);
+  });
+  const zero = T.filter(r => r.y === 0).map(r => r.t);
+  if (zero.length) txt(s, x(100), y(0) - 8, `score 0 (no portal datasets): ${zero.join(", ")}`, { "text-anchor": "end", fill: css("--ink-3"), "font-size": 9.5 });
+  $("#val-text").innerHTML = `<p><b>Expectation.</b> If our indicators measured general statistical capacity, countries scoring high on the World Bank's Statistical Performance Indicators would also score high here.</p>
+    <p><b>Result.</b> They do not. The correlation with the data-services pillar is ρ = ${c2.rho.toFixed(2)} (95% CI ${c2.CI95_bootstrap[0].toFixed(2)} to ${c2.CI95_bootstrap[1].toFixed(2)}), and with the overall SPI ρ = ${co.rho.toFixed(2)} (p = ${co.p.toFixed(2)}). European SPI scores are tightly bunched (overall SPI between 81 and 94), while our score ranges from 0 to 82.</p>
+    <p><b>What it means.</b> Countries with equally strong statistical systems differ widely in how they disseminate statistics on displaced and stateless people. General indices cannot see this, which is the case for IncNav.</p>
+    <p><b>What it does not prove.</b> Convergent validity is not demonstrated. The cross-country score is a portal-based screen: countries such as ${V.tari_SPI_peste_90_si_compozit_sub_25.join(", ")} score low because nothing is harvested into data.europa.eu, though they may publish on their own websites. A full assessment needs the manual coding used in the Romania pilot.</p>`;
+  // recommendations
+  const E = window.__incnav; if (!E) return;
+  const base = E.romania(), b0 = E.score(base).dim;
+  const ci = lbl => base.coh.findIndex(c => c.label.startsWith(lbl));
+  const align = (st, lbl) => { const i = ci(lbl); if (i >= 0) { st.coh[i].type = "aligned"; st.coh[i].nat = st.coh[i].ref; } };
+  const FIX = [
+    ["IGI", "Add a definitions sheet to every monthly open-data file: who is covered, flow or stock, rounding", "D5 · D6", st => { st.meta.pop = "yes"; st.meta.concept = "yes"; align(st, "Asylum applications 2025 (open-data"); align(st, "Asylum applications Oct 2026"); }],
+    ["IGI", "Publish asylum applications for all citizenships as open data, by citizenship, sex and standard age classes", "D2 · D4", st => { st.core.S1.c = 3; st.dims.cit = "yes"; st.dims.age = "yes"; }],
+    ["IGI", "Publish the stock of refugees and beneficiaries of international protection as open data", "D1 · D2", st => { st.core.S4.c = 3; }],
+    ["IGI", "Publish pending asylum cases (stock) as monthly open data", "D1 · D2", st => { st.core.S3.c = 3; }],
+    ["IGI + Eurostat", "Publish the temporary-protection stock, state whether it is a stock or a cumulative count, and reconcile the 2024 gap", "D2 · D6", st => { st.core.S5.c = 3; align(st, "Temporary protection, 2024"); align(st, "Temporary protection, 2025"); align(st, "Temporary protection, Sep 2026"); }],
+    ["IGI", "Link the data.gov.ro datasets from igi.mai.gov.ro/statistici and cite them in bulletins and reports", "D7", st => { st.find.link = "yes"; }],
+    ["IGI", "Announce a release calendar for the monthly files", "D7", st => { st.find.calendar = "yes"; }],
+    ["IGI", "Add a methodology and contact note to each dataset", "D5", st => { st.meta.method = "yes"; }],
+    ["IGI", "Add a county or region breakdown", "D4", st => { st.dims.loc = "yes"; }],
+    ["INS", "Publish in TEMPO the annual stateless count it already sends to Eurostat; explain how it differs from the census figure (61 vs 297)", "D2 · D6 · D7", st => { st.find.nso = "yes"; st.core.S6.a = 3; align(st, "Stateless persons 2021"); align(st, "Stateless persons (INS"); }],
+    ["IGI / MAI", "Keep the statistics pages reliably reachable (intermittent 502 errors during collection)", "D7", st => { st.find.stable_site = "yes"; }],
+    ["IGI + INS", "Collect and publish a disability breakdown (Washington Group short set)", "D4", st => { st.dims.dis = "yes"; }],
+  ];
+  const res = FIX.map(([who, what, ind, f]) => { const st = JSON.parse(JSON.stringify(base)); f(st); return { who, what, ind, g: E.score(st).dim - b0 }; }).sort((a, b) => b.g - a.g);
+  const mx = Math.max(...res.map(r => r.g));
+  const all = JSON.parse(JSON.stringify(base)); FIX.forEach(f => f[3](all)); const allScore = E.score(all).dim;
+  window.__incnavBase = base; window.__incnavAll = all;
+  $("#tb-recs").innerHTML = `<tr><th>#</th><th>Who</th><th>Fix</th><th>Indicators</th><th>Gain (points)</th></tr>` + res.map((r, i) => `<tr><td>${i + 1}</td><td>${r.who}</td><td>${r.what}</td><td class="mono" style="font-size:.78rem">${r.ind}</td><td style="white-space:nowrap"><span class="gainbar" style="width:${Math.round(r.g / mx * 90)}px"></span><span class="mono">+${r.g.toFixed(1)}</span></td></tr>`).join("") +
+    `<tr><td>!</td><td>IGI</td><td><b>Do no harm:</b> round or suppress cells under 5 people before adding any breakdown. This does not change the score, but it removes the flag.</td><td class="mono" style="font-size:.78rem">D4 flag</td><td>–</td></tr>` +
+    `<tr><td></td><td colspan="3"><b>All fixes together</b></td><td class="mono"><b>${b0.toFixed(1)} → ${allScore.toFixed(1)}</b> (${catOf(allScore)})</td></tr>`;
+})();
+
+/* ---------- hero gauge + profile, scenario toggle ---------- */
+(function () {
+  const E = window.__incnav; if (!E) return;
+  const base = window.__incnavBase, all = window.__incnavAll;
+  const now = E.score(base), fix = E.score(all);
+  const W = 340, H = 196, cx = 170, cy = 168, r = 118, s = svg($("#ch-gauge"), W, H);
+  const pt = (v, rr) => { const a = Math.PI * (1 - v / 100); return [cx + rr * Math.cos(a), cy - rr * Math.sin(a)]; };
+  const arc = (v0, v1, rr) => { const [x0, y0] = pt(v0, rr), [x1, y1] = pt(v1, rr); return `M${x0},${y0} A${rr},${rr} 0 0 1 ${x1},${y1}`; };
+  [[0, 25, css("--seq1")], [25, 50, css("--seq2")], [50, 75, css("--seq3")], [75, 100, css("--seq4")]].forEach(([a, b, c]) => el("path", { d: arc(a + .4, b - .4, r + 14), fill: "none", stroke: c, "stroke-width": 6, "stroke-linecap": "butt" }, s));
+  [["Very low", 8, "end"], ["Low", 37.5, "middle"], ["High", 62.5, "middle"], ["Very high", 92, "start"]].forEach(([l, v, an]) => { const [x, y] = pt(v, r + 26); txt(s, x, y + 3, l, { "text-anchor": an, fill: css("--ink-3"), "font-size": 10 }); });
+  el("path", { d: arc(0, 100, r - 8), fill: "none", stroke: css("--grid"), "stroke-width": 18 }, s);
+  const L = Math.PI * (r - 8);
+  const g = el("path", { id: "g-arc", d: arc(0, 100, r - 8), fill: "none", stroke: css("--accent"), "stroke-width": 18, "stroke-dasharray": L, "stroke-dashoffset": L }, s);
+  const big = txt(s, cx, cy - 18, "", { "text-anchor": "middle", fill: css("--ink"), "font-size": 44, "font-weight": 800, "font-family": "Archivo, sans-serif" });
+  const cat = txt(s, cx, cy + 8, "", { "text-anchor": "middle", fill: css("--ink-2"), "font-size": 13, "font-weight": 600 });
+  const host = $("#hero-profile");
+  host.innerHTML = IND.map(d => `<div class="prow"><span class="c">${d.code}</span><span class="n">${EN[d.code][0]}</span><span class="tr"><i id="hp-${d.code}" style="width:0"></i><b style="left:25%"></b><b style="left:50%"></b><b style="left:75%"></b></span><span class="v" id="hv-${d.code}"></span></div>`).join("") +
+    `<div class="note">Bars show each indicator on 0–100; ticks mark the category thresholds (25 / 50 / 75).</div>`;
+  function show(sc, which) {
+    const v = sc.dim;
+    g.setAttribute("stroke-dashoffset", L * (1 - v / 100));
+    big.textContent = v.toFixed(1); cat.textContent = catOf(v);
+    Object.entries(sc.ind).forEach(([k, x]) => {
+      const bar = $("#hp-" + k); bar.style.width = (x || 0) + "%";
+      bar.classList.toggle("up", which === "fix" && x > now.ind[k] + .05);
+      $("#hv-" + k).textContent = x == null ? "n/a" : Math.round(x);
+    });
+    $("#sc-now").setAttribute("aria-pressed", String(which === "now")); $("#sc-fix").setAttribute("aria-pressed", String(which === "fix"));
+    $("#sc-note").textContent = which === "now" ? "Romania today, from published evidence" : `If Romania applied all 12 fixes in “Fix first”: +${(fix.dim - now.dim).toFixed(1)} points`;
+  }
+  $("#sc-now").addEventListener("click", () => show(now, "now"));
+  $("#sc-fix").addEventListener("click", () => show(fix, "fix"));
+  requestAnimationFrame(() => show(now, "now"));
+})();
+
+/* ---------- country comparator ---------- */
+(function () {
+  const P = D.tari_profil.filter(r => +r.seturi > 0 && r.tara !== "RO").map(r => r.tara).sort();
+  const sel = $("#cmp-sel"); sel.innerHTML = P.map(c => `<option${c === "SE" ? " selected" : ""}>${c}</option>`).join("");
+  const get = c => { const r = D.tari_profil.find(x => x.tara === c); const v = D.validitate_tari.find(x => x.tara === c) || {}; return { c, n: +r.seturi, cov: +r.acoperire_statistici_baza * 100, mr: r.pondere_machine_readable === "" ? null : +r.pondere_machine_readable * 100, mqa: r.MQA_median_pct === "" ? null : +r.MQA_median_pct, fr: r.actualitate_scor === "" ? null : +r.actualitate_scor, nso: r.institutul_de_statistica_publica === "True", spi: v["IQ.SPI.OVRL"] ? +v["IQ.SPI.OVRL"] : null, ed: D.tari_editori[c] || {} }; };
+  const M = [["cov", "Core coverage (D1)"], ["mr", "Open format (D2)"], ["fr", "Recency (D3)"], ["mqa", "MQA ≥ good (D5)"]];
+  const TL = { "institut de statistică": "statistics office", "autoritate de migrație/interne": "migration / interior authority", "situații de urgență": "emergency services", "alte instituții": "other institutions", "necunoscut": "unknown" };
+  function draw() {
+    const a = get("RO"), b = get(sel.value), W = 460, rh = 46, left = 130, s = svg($("#ch-cmp"), W, 14 + M.length * rh), x = lin(0, 100, left, W - 44);
+    M.forEach(([k, l], i) => {
+      const y = 8 + i * rh; txt(s, 0, y + 20, l, { fill: css("--ink"), "font-size": 11 });
+      [[a, css("--s2")], [b, css("--s1")]].forEach(([o, c], j) => {
+        const v = o[k]; el("rect", { x: x(0), y: y + 4 + j * 18, width: Math.max(2, x(v || 0) - x(0)), height: 14, rx: 3, fill: v == null ? css("--grid") : c }, s);
+        txt(s, x(v || 0) + 5, y + 15 + j * 18, v == null ? "n/a" : `${Math.round(v)} ${o.c}`, { fill: css("--ink-2"), "font-size": 10 });
+      });
+    });
+    const eds = o => Object.entries(o.ed).sort((p, q) => q[1] - p[1]).map(([k, v]) => `${v} from ${TL[k] || k}`).join(", ");
+    $("#cmp-text").innerHTML = `<p><b style="color:var(--s2)">Romania</b>: ${a.n} datasets (${eds(a)}). Statistics office publishes: ${a.nso ? "yes" : "no"}. SPI overall ${a.spi ? a.spi.toFixed(1) : "n/a"}.</p>
+      <p><b style="color:var(--s1)">${b.c}</b>: ${b.n} datasets (${eds(b)}). Statistics office publishes: ${b.nso ? "yes" : "no"}. SPI overall ${b.spi ? b.spi.toFixed(1) : "n/a"}.</p>
+      <p class="note">Automated screen from data.europa.eu. A full assessment needs the manual coding used for Romania.</p>`;
+  }
+  sel.addEventListener("change", draw); draw();
+})();
+
+/* ---------- evidence explorer ---------- */
+(function () {
+  const tb = $("#ev-tb"), sum = $("#ev-sum"), more = $("#ev-more");
+  let ALL = [], shown = 50;
+  const stClass = s => /VERIFIED|RECEIVED/.test(s) ? "ok" : /NOT_OBTAINED/.test(s) ? "bad" : "mid";
+  const stLabel = s => ({ VERIFIED_FILE: "verified file", "VERIFIED_FILE (la reîncercare)": "verified on retry", NOT_OBTAINED: "not obtained", METADATA_ONLY: "metadata only", RECEIVED_FROM_TEAM: "received from team", PAGE_ONLY: "page only", PARTIAL: "partial" })[s] || s;
+  const dimLabel = d => ({ DISSEMINATION: "Dissemination evidence", DATA_USE: "Data Use / Participation", METHOD: "Method & frameworks" })[d] || d;
+  function opts(id, vals, lab) { $(id).insertAdjacentHTML("beforeend", vals.map(v => `<option value="${v}">${lab ? lab(v) : v}</option>`).join("")); }
+  function render() {
+    const q = $("#ev-q").value.trim().toLowerCase(), o = $("#ev-org").value, st = $("#ev-st").value, dm = $("#ev-dim").value;
+    const F = ALL.filter(r => (!o || r.org === o) && (!st || r.evidence_status === st) && (!dm || r.dimension === dm) &&
+      (!q || (r.product_title + " " + r.source_org + " " + r.notes + " " + r.http_status + " " + r.original_format).toLowerCase().includes(q)));
+    sum.textContent = `Showing ${Math.min(shown, F.length)} of ${F.length} matching records (${ALL.length} in total)`;
+    tb.innerHTML = `<tr><th>ID</th><th>Source</th><th>Publisher</th><th>Format</th><th>HTTP</th><th>Status</th><th>Note (as recorded)</th></tr>` + F.slice(0, shown).map(r => {
+      const t = r.product_title.replace(/</g, "&lt;"), link = /^https?:/.test(r.url) ? `<a href="${r.url}" target="_blank" rel="noopener">${t}</a>` : t;
+      return `<tr><td class="mono">${r.id}</td><td class="t">${link}</td><td>${r.source_org}</td><td class="mono" title="${r.original_format}">${r.original_format.split(" ")[0]}</td><td class="mono" title="${r.http_status.replace(/"/g, "&quot;")}">${r.http_status.replace(/</g, "&lt;")}</td><td><span class="st ${stClass(r.evidence_status)}">${stLabel(r.evidence_status)}</span></td><td style="color:var(--ink-3)">${(r.notes || "").replace(/</g, "&lt;").slice(0, 160)}</td></tr>`;
+    }).join("");
+    more.hidden = F.length <= shown;
+  }
+  fetch("evidence.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
+    ALL = d.map(r => ({ ...r, org: r.source_org.split(/ \(| –/)[0] }));
+    const orgs = [...new Set(ALL.map(r => r.org))].sort((a, b) => ALL.filter(r => r.org === b).length - ALL.filter(r => r.org === a).length).slice(0, 14);
+    opts("#ev-org", orgs); opts("#ev-st", [...new Set(ALL.map(r => r.evidence_status))], stLabel); opts("#ev-dim", [...new Set(ALL.map(r => r.dimension))], dimLabel);
+    ["#ev-q", "#ev-org", "#ev-st", "#ev-dim"].forEach(id => $(id).addEventListener("input", () => { shown = 50; render(); }));
+    more.addEventListener("click", () => { shown += 50; render(); });
+    render();
+  }).catch(() => { sum.textContent = "The evidence list could not be loaded here. It is also available as _evidenta/inventar_dovezi.csv in the project folder."; });
+})();
+
+/* ---------- navigation: scrollspy, progress, back to top ---------- */
+(function () {
+  const links = [...document.querySelectorAll("nav.index a")], map = new Map(links.map(a => [a.getAttribute("href").slice(1), a]));
+  const bar = document.createElement("div"); bar.className = "progress"; document.body.appendChild(bar);
+  const top = document.createElement("button"); top.type = "button"; top.className = "totop"; top.textContent = "↑ Top"; top.hidden = true; document.body.appendChild(top);
+  top.addEventListener("click", () => window.scrollTo({ top: 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }));
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { links.forEach(a => a.removeAttribute("aria-current")); const a = map.get(e.target.id); if (a) { a.setAttribute("aria-current", "true"); a.scrollIntoView({ block: "nearest", inline: "center" }); } }
+  }), { rootMargin: "-45% 0px -50% 0px" });
+  document.querySelectorAll("section.chapter[id]").forEach(s => io.observe(s));
+  addEventListener("scroll", () => { const h = document.documentElement; const p = h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight); bar.style.width = (p * 100).toFixed(1) + "%"; top.hidden = h.scrollTop < 900; }, { passive: true });
+})();
+</script>

@@ -1,11 +1,17 @@
-# Replication documentation: IncNav · Data Dissemination
+# Replication documentation · IncNav Data Dissemination · Statonauts (Team 4)
 
 This guide lets another analyst (a) reproduce every Romania number and (b) apply the indicators to another country. All inputs are public.
 
+**Structure.** The score has 3 indicators, each the mean of its components: I1 Availability and findability (D1, D7), I2 Open, documented format (D2, D5, D6), I3 Timeliness and detail (D3, D4). The dimension score is the equal-weight mean of the 7 components. The diagnostic has two parts: channel (C1–C4) and language (C5).
+
 ## A. Reproduce the Romania pilot
 
+The raw inputs (549 files, about 970 MB) are not in the repository. `data/team4/DATE_BRUTE.md` explains where each group comes from, and `DATE_BRUTE_manifest.csv` lists every file with its size, SHA-256 and public URL. From `data/team4/`:
+
 ```bash
-bash run_all.sh
+unzip statonauts_date_brute_2026-11-24.zip   # open-data package, published separately
+bash descarca_surse.sh                       # public PDFs and pages, checked against the manifest
+bash run_all.sh                              # rebuilds every number, table, figure and the app
 ```
 Requires Python ≥ 3.9. The first run creates `analysis/.venv` with the pinned packages in `analysis/requirements.txt`: numpy 2.0.2, scipy 1.13.1, statsmodels 0.14.6, matplotlib 3.9.4, PyMuPDF 1.26.5. Random seeds are fixed (2026).
 
@@ -77,6 +83,8 @@ Harvest release dates from the portal API (`metadata_created`). Then compute:
 
 Score: 0.5 × delay score + 0.5 × regularity, where the delay score is 1 for ≤30 days, ⅔ for ≤60, ⅓ for ≤90 and 0 above.
 
+**Cap (ODIN rule):** D3 = min(D3, D1). Timeliness cannot score higher than availability: a country that publishes one statistic quickly must not look timely overall. For Romania, D3 is computed as 100 and capped at 66.7. The same cap is applied in every Monte Carlo draw.
+
 ### Step 5: disaggregation (D4) and do-no-harm flag
 In the best structured national dataset, five breakdowns are checked (the four from IRRS plus disability, which the Task Outline names):
 
@@ -103,7 +111,7 @@ Pick at least 6 national figures and compare each with a reference source for th
 | Matches only under an undocumented definition | 0.25 |
 | Concept conflict, or difference >5% unexplained | 0 |
 
-To separate a real difference from rounding: with monthly values rounded to 5, an annual sum has σ = 5 and a maximum error of ±30.
+To separate a real difference from rounding: with integer monthly values rounded to the nearest 5, each month is off by at most 2, so an annual sum is off by at most ±24 (σ = 5 and ±30 under the continuous approximation). A difference above 24 cannot be rounding; this is an arithmetic bound, not a test.
 
 ### Step 8: findability & access (D7)
 Six yes/no checks:
@@ -118,7 +126,10 @@ Log the HTTP status and a timestamp for every failed access.
 
 ### Step 9: score and stress-test
 - Compute each indicator on 0–100, then the profile and the equal-weight mean.
-- Run the Monte Carlo in `analysis/pipeline.py` §9: Dirichlet weights, thresholds ±5, partial codes ±0.25. Report P(category) rather than a single category whenever the probability is below 0.8.
+- Run the Monte Carlo in `analysis/pipeline.py` §9: Dirichlet weights, thresholds ±5, partial codes ±0.25, with D3 ≤ D1 in every draw. Report P(category) rather than a single category whenever the probability is below 0.8.
+- Expected Romania result: **49.8** (90% interval 39.7–58.8, P(high or above) ≈ 0.50). Without the cap it would be 54.6.
+- **Check without Python:** `node scripts/sensibilitate_plafon_odin.js` runs the same Monte Carlo, with and without the cap. `node tests/team4.test.cjs` checks the app engine (49.8; 100 with all 14 fixes and 97.1 with the first 12; D3 ≤ D1 in all 16,384 fix combinations).
+- The executed notebook in `notebooks/` predates the cap and shows 54.6; its first cell says so.
 
 The interactive app (*Assess a country* section) implements steps 3–9 for manual entry and exports JSON/CSV.
 

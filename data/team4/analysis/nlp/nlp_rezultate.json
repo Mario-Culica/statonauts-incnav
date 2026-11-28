@@ -284,7 +284,7 @@
      "formare"
     ]
    },
-   "reconstructie_err": 30.417113380431623,
+   "reconstructie_err": 30.417113380431616,
    "mix_pe_grup": {
     "ANOFM / Educație": {
      "T1": 0.006,
@@ -451,7 +451,7 @@
      "pact"
     ]
    },
-   "reconstructie_err": 43.84548867193794,
+   "reconstructie_err": 43.8459424858857,
    "mix_pe_grup": {
     "AIDA (ECRE)": {
      "T1": 0.208,
@@ -505,7 +505,7 @@
     },
     "UNHCR · primite echipă": {
      "T1": 0.001,
-     "T2": 0.708,
+     "T2": 0.707,
      "T3": 0.005,
      "T4": 0.014,
      "T5": 0.145,

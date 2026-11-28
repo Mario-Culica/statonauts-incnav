@@ -1,0 +1,14 @@
+id,comparatie,valoare_nationala,sursa_nationala,valoare_eurostat,sursa_eurostat,diferenta_pct,verdict,puncte,nota
+C01,Cereri de azil 2022,12369,IGI – Analiza 2023 (grafic multianual),12360,Σ lunar migr_asyappctzm,0.1,coerent,1.0,
+C02,Cereri de azil 2023,10157,IGI – Analiza 2023,10100,Σ lunar migr_asyappctzm,0.6,coerent,1.0,
+C03,Cereri de azil 2024,2467,IGI – Evaluare 2024,2400,Σ lunar migr_asyappctzm,2.8,diferență minoră (2–5%),0.5,Eurostat RO exclude persoanele în procedură Dublin (metadate ESMS) – explicație parțială
+C04,Cereri de azil 2025,1200,IGI – comunicat 20.01.2026,1185,Σ lunar migr_asyappctzm,1.3,coerent,1.0,
+C05,Cereri de azil ian–aug 2026,935,IGI – comunicat 14.09.2026,935,Σ lunar migr_asyappctzm,0.0,coerent,1.0,
+C06,Cereri de azil 2025 – fișierele open data (foaia CA),37,"IGI – data.gov.ro, Σ 12 fișiere lunare",1185,Σ lunar migr_asyappctzm – TOTAL,-96.9,coerent doar cu o definiție nepublicată,0.25,Foaia CA = doar cetățeni ucraineni (confirmat de Analiza IGI 2025: 37 cereri UA); vs Eurostat UA = 35. Definiția lipsește din fișier
+C07,Cereri de azil oct 2026 – fișierul open data (foaia CA),201,IGI – data.gov.ro,360,migr_asyappctzm – TOTAL,-44.2,coerent doar cu o definiție nepublicată,0.25,vs Eurostat UA = 200; aceeași problemă de definiție
+C08,Beneficiari PT – sfârșit 2023,146020,IGI – Analiza 2023,145850,migr_asytpsm stoc dec 2023,0.1,coerent,1.0,
+C09,Beneficiari PT – 2024,162147,IGI – Evaluare 2024,179735,migr_asytpsm stoc dec 2024,-9.8,diferență neexplicată (>5%),0.0,Diferență neexplicată în metadatele publicate
+C10,Beneficiari PT – 2025,201890,IGI – Analiza 2025 („permise emise/re-emise de la începutul conflictului”),201890,migr_asytpsm stoc la sfârșitul lui dec 2025,0.0,conflict de concept,0.0,"Valori identice, dar IGI descrie cifra drept cumulat de la 2022, Eurostat drept stoc la final de lună – conflict de concept"
+C12,Apatrizi – 2021,61,"INS – Recensământul 2021, tabel 1.18 (cetățenie autodeclarată)",316,"UNHCR RDF – stateless, sfârșit 2021",-80.7,concepte diferite,0.0,"Concepte diferite: autodeclarare la recensământ vs evidență administrativă; diferență de 5,2× nedocumentată în metadatele recensământului"
+C13,Apatrizi – INS recensământ (1.12.2021) vs INS→Eurostat (1.1.2022),61,"INS – Recensământul 2021, tabel 1.18",297,"Eurostat migr_pop1ctz (STLS), date transmise de INS",-79.5,concepte diferite,0.0,"Același producător (INS), două cifre de ~4,9× diferență la o lună distanță; concepte nedocumentate în ambele publicații"
+C11,Beneficiari PT – sept 2026,223808,IGI – comunicat 14.09.2026 („înregistrați de la izbucnirea conflictului”),222825,migr_asytpsm stoc aug 2026,0.4,concepte diferite,0.0,"Cumulat vs stoc – concepte diferite, titlul comunicatului sugerează stoc"

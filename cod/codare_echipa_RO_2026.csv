@@ -9,6 +9,6 @@ pt_stoc,PT,1,0,2,1,1,,https://igi.mai.gov.ro/wp-content/uploads/2026/05/ANALIZA-
 pt_noi,PT,3,1,3,3,2.4,age|sex,https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari
 apatrizi,AP,2,1,2,0,0,sex|geo,https://www.recensamantromania.ro/wp-content/uploads/2023/05/Tabel-1.18.xls
 apatrizi_sa,AP,0,0,0,0,0,,
-ocupare,INT,1,0,2,3,3,,https://www.anofm.ro/wp-content/uploads/2026/09/Situatia-incadrarii-cetatenilor-ucraineni_31-august-2026.pdf
-educatie,INT,0,0,0,0,0,,https://www.edupedu.ro/35-000-de-prescolari-si-elevi-ucraineni-invata-in-gradinitele-si-scolile-din-romania-peste-10-000-sunt-inscrisi-si-au-statut-de-elev-de-12-ori-mai-multi-decat-la-inceputul-anului-scolar-trecut/
+ocupare,INT,1,0,2,3,3,,https://www.anofm.ro/wp-content/uploads/2026/11/Situatia-incadrarii-cetatenilor-ucraineni_31-octombrie-2026.pdf
+educatie,INT,1,0,3,1,1,,https://www.edu.ro/sites/default/files/_fi%C8%99iere/Minister/2025/div/Rapoarte_sistem/RAport_Stare_invatamant_preuniversitar_2024-2025.pdf
 social,INT,0,0,0,0,0,,

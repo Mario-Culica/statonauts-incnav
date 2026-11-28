@@ -1,0 +1,83 @@
+{
+ "T1": {
+  "seturi_brute": 4166,
+  "seturi_FDP_dupa_filtru_titlu": 1278,
+  "tari_EU_EFTA_cu_cel_putin_un_set": 23,
+  "tari_fara_niciun_set": [
+   "CZ",
+   "EE",
+   "FI",
+   "HU",
+   "MT",
+   "PT",
+   "IS",
+   "NO"
+  ],
+  "tari_unde_institutul_de_statistica_publica": [
+   "CY",
+   "DK",
+   "DE",
+   "IE",
+   "IT",
+   "LU",
+   "NL",
+   "SE",
+   "LI",
+   "CH"
+  ],
+  "RO": {
+   "seturi": 424,
+   "acoperire_statistici_baza": 0.4,
+   "pondere_machine_readable": 1.0,
+   "MQA_median_pct": 11.79245283018868,
+   "zile_de_la_ultima_actualizare": 10.0,
+   "actualitate_scor": 100.0,
+   "pondere_operational": 0.38443396226415094,
+   "institutul_de_statistica_publica": false,
+   "editori": 2,
+   "pondere_de_la_institutul_de_statistica": 0.0
+  },
+  "mediana_tari_cu_date": {
+   "seturi": 7.0,
+   "acoperire_statistici_baza": 0.2,
+   "pondere_machine_readable": 0.8,
+   "MQA_median_pct": 91.66666666666666,
+   "zile_de_la_ultima_actualizare": 78.0,
+   "actualitate_scor": 50.0,
+   "pondere_operational": 0.0,
+   "institutul_de_statistica_publica": 0.0,
+   "editori": 3.0,
+   "pondere_de_la_institutul_de_statistica": 0.0
+  },
+  "RO_tip_editor": {
+   "situații de urgență": 301,
+   "autoritate de migrație/interne": 123
+  },
+  "RO_rang_volum": 2,
+  "RO_rang_acoperire": 6,
+  "corelatie_volum_acoperire_spearman": [
+   0.8265950567600089,
+   1.1678156016425596e-06
+  ]
+ },
+ "T3": {
+  "RO": {
+   "ultima_luna_cereri": "2026-10",
+   "ultima_luna_PT": "2026-09",
+   "decalaj_luni_cereri": 1,
+   "decalaj_luni_PT": 2,
+   "completitudine_cereri_2022": 1.0
+  },
+  "distributie_decalaj_cereri": {
+   "1": 17,
+   "2": 7,
+   "3": 6,
+   "4": 1
+  },
+  "distributie_decalaj_PT": {
+   "1": 13,
+   "2": 17,
+   "5": 1
+  }
+ }
+}

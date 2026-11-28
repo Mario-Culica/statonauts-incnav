@@ -1,1 +1,4 @@
 .claude/
+
+# pachetul cu datele brute se publică separat (GitHub Release sau Zenodo), nu în repo
+release/

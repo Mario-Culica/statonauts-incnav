@@ -1,0 +1,1681 @@
+{
+ "tp_stock_monotonic": {
+  "months": 55,
+  "decreases": 0,
+  "first": "2022-03",
+  "last": "2026-09"
+ },
+ "small_cells": {
+  "total": 108,
+  "10+": 59,
+  "zero": 12,
+  "1-4": 34,
+  "5-9": 3
+ },
+ "tempo": {
+  "tables_total": 1939,
+  "hits": []
+ },
+ "sensitivity_capped_odin": {"note": "D3 capped at D1 (ODIN rule), as now coded in pipeline.py. Values computed on 26.11.2026 with scripts/sensibilitate_plafon_odin.js (same procedure, JS random generator; a Python rerun may differ by 0.1-0.2). The block sensitivity below is the original uncapped run.", "d3_raw": 100.0, "d3_capped": 66.7, "dimension_mean_equal_weights": 49.8, "p05": 39.7, "p95": 58.8, "p_high_or_above": 0.503, "dimension_without_cap": 54.6},
+ "sensitivity": {
+  "dimension_mean_equal_weights": 54.6,
+  "p05": 41.5,
+  "p50": 54.0,
+  "p95": 69.2,
+  "category_share": {
+   "Very low": 0.0,
+   "Low": 0.316,
+   "High": 0.667,
+   "Very high": 0.017
+  },
+  "indicator_p05": [
+   66.7,
+   18.0,
+   100.0,
+   25.5,
+   61.1,
+   42.9,
+   44.3
+  ],
+  "indicator_p95": [
+   66.7,
+   31.8,
+   100.0,
+   34.5,
+   67.5,
+   49.3,
+   55.8
+  ],
+  "histogram": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   3,
+   3,
+   20,
+   49,
+   173,
+   383,
+   647,
+   1098,
+   1650,
+   2113,
+   2371,
+   2431,
+   2310,
+   1911,
+   1498,
+   1135,
+   787,
+   556,
+   346,
+   230,
+   136,
+   79,
+   40,
+   19,
+   9,
+   2,
+   1,
+   0,
+   0,
+   0
+  ]
+ },
+ "data_use": {
+  "SNI 2026–2030": {
+   "sentences": 681,
+   "fdp_mentions": 243,
+   "stat_sentences": 15,
+   "attributed": 3,
+   "eurostat": 0,
+   "ins": 2,
+   "examples": [
+    "În același context, se poate menționa că un procent de 30,4% din totalul cererilor de azil depuse în anul 2024 a fost reprezentat de străini care aveau emise pe numele lor cel puțin un aviz de angajare în perioada 2020-2",
+    "Astfel, de la începutul conflictului, la nivelul IGI au fost emise/reemise permise de ședere pentru un număr total de 162.147 beneficiari de protecție temporară, din care 160.526 (99.0%) au fost cetățeni ucraineni.",
+    "În intervalul 01.01-31.12.2024, la nivelul IGI au fost înregistrate 47 cereri de azil ale cetățenilor ucraineni strămutați din cauza conflictului, o valoare apropiată celei din anul 2023 când au fost înregistrate 59 cere"
+   ]
+  },
+  "SNI 2021–2024": {
+   "sentences": 509,
+   "fdp_mentions": 182,
+   "stat_sentences": 1,
+   "attributed": 0,
+   "eurostat": 0,
+   "ins": 0,
+   "examples": [
+    "Pe linie de protecție internațională, în anul 2020, a fost atins maximul istoric, fiind înregistrate 6158 cereri, față de 2593 depuse în anul 2019 (creșterea fiind de 137,5%)."
+   ]
+  },
+  "PN AMIF 2021–2027 (v2.0)": {
+   "sentences": 578,
+   "fdp_mentions": 116,
+   "stat_sentences": 8,
+   "attributed": 0,
+   "eurostat": 0,
+   "ins": 0,
+   "examples": [
+    "Conform EUROSTAT, în 2020 în RO au fost înregistrate 6155 cereri azil, dublu față de țările vecine și față de anii anteriori.",
+    "Peste 10100 de solicitanți de azil (SA) au beneficiat de cazare în centrele regionale.",
+    "Între 2018-2020, RO a soluționat peste 4200 cereri protecție internațională, și a primit peste 8700 cereri în baza Reg."
+   ]
+  },
+  "AMIF – raport performanță 2024": {
+   "sentences": 237,
+   "fdp_mentions": 21,
+   "stat_sentences": 0,
+   "attributed": 0,
+   "eurostat": 0,
+   "ins": 0,
+   "examples": []
+  }
+ },
+ "access_date": "2026-11-24",
+ "core": {
+  "S1": "Cereri de azil (flux)",
+  "S2": "Decizii în primă instanță",
+  "S3": "Cereri în curs (stoc)",
+  "S4": "Beneficiari protecție internațională (stoc)",
+  "S5": "Beneficiari protecție temporară (stoc)",
+  "S6": "Persoane apatride (stoc)"
+ },
+ "matrix": {
+  "S1": {
+   "INS_TEMPO": 0,
+   "IGI_web": 1,
+   "IGI_opendata": 2,
+   "Eurostat": 3,
+   "UNHCR_RDF": 3,
+   "INS_census": 0
+  },
+  "S2": {
+   "INS_TEMPO": 0,
+   "IGI_web": 1,
+   "IGI_opendata": 0,
+   "Eurostat": 3,
+   "UNHCR_RDF": 3,
+   "INS_census": 0
+  },
+  "S3": {
+   "INS_TEMPO": 0,
+   "IGI_web": 0,
+   "IGI_opendata": 0,
+   "Eurostat": 3,
+   "UNHCR_RDF": 3,
+   "INS_census": 0
+  },
+  "S4": {
+   "INS_TEMPO": 0,
+   "IGI_web": 0,
+   "IGI_opendata": 0,
+   "Eurostat": 3,
+   "UNHCR_RDF": 3,
+   "INS_census": 0
+  },
+  "S5": {
+   "INS_TEMPO": 0,
+   "IGI_web": 1,
+   "IGI_opendata": 2,
+   "Eurostat": 3,
+   "UNHCR_RDF": 2,
+   "INS_census": 0
+  },
+  "S6": {
+   "INS_TEMPO": 0,
+   "IGI_web": 0,
+   "IGI_opendata": 0,
+   "Eurostat": 3,
+   "UNHCR_RDF": 3,
+   "INS_census": 2
+  }
+ },
+ "indicators": [
+  {
+   "code": "D1",
+   "name": "Disponibilitate publică",
+   "question": "Ce proporție din statisticile de bază (EGRISS) este publicată online de instituțiile naționale?",
+   "numerator": "4 statistici cu cel puțin o publicare națională (orice format)",
+   "denominator": "6 statistici de bază",
+   "score": 66.7,
+   "category": "High"
+  },
+  {
+   "code": "D2",
+   "name": "Format deschis, prelucrabil automat",
+   "question": "Ce proporție e disponibilă în format structurat (CSV/XLSX/API), cu acoperire completă?",
+   "numerator": "Σ ponderi = 1.5 (complet=1, parțial/subpopulație=0,5)",
+   "denominator": "6 statistici de bază",
+   "score": 25.0,
+   "category": "Low"
+  },
+  {
+   "code": "D3",
+   "name": "Actualitate și regularitate",
+   "question": "Cât de repede și cât de regulat sunt publicate seriile naționale structurate?",
+   "numerator": "întârziere mediană 14 zile (ultimele 12 luni) → 1.00; regularitate 1.00",
+   "denominator": "50% întârziere + 50% regularitate, ultimele 24 de luni; D3 ≤ D1 (plafonul ODIN; calculat 100.0)",
+   "score": 66.7,
+   "category": "High"
+  },
+  {
+   "code": "D4",
+   "name": "Dezagregare",
+   "question": "Pe câte dintre dimensiunile recomandate de IRRS sunt dezagregate datele naționale structurate?",
+   "numerator": "sex=1; vârstă=0,5 (clase nestandard); cetățenie=0; geografie=0; dizabilitate=0",
+   "denominator": "5 dimensiuni (IRRS + Task Outline: dizabilitate)",
+   "score": 30.0,
+   "category": "Low"
+  },
+  {
+   "code": "D5",
+   "name": "Metadate și claritate",
+   "question": "Pot utilizatorii înțelege corect ce măsoară statisticile publicate?",
+   "numerator": "definiția populației acoperite=0; concept statistic (flux/stoc) și unitate=0.5; perioada de referință=1; producător=1; data publicării=1; licență deschisă=1; metodologie / contact / notă explicativă=0",
+   "denominator": "7 elemente obligatorii",
+   "score": 64.3,
+   "category": "High"
+  },
+  {
+   "code": "D6",
+   "name": "Coerență între surse",
+   "question": "Se pot reconcilia cifrele naționale publicate cu Eurostat pe baza metadatelor publicate?",
+   "numerator": "Σ puncte = 6",
+   "denominator": "13 comparații",
+   "score": 46.2,
+   "category": "Low"
+  },
+  {
+   "code": "D7",
+   "name": "Găsibilitate și acces",
+   "question": "Pot utilizatorii găsi și accesa statisticile pe căile oficiale?",
+   "numerator": "pagina instituției trimite la datele structurate=0; datele apar pe portalul național de date deschise=1; institutul național de statistică publică statistici FDP=0.5; calendar de publicare anunțat=0; acces stabil la verificări repetate (site instituție)=0.5; acces stabil (portal date deschise)=1",
+   "denominator": "6 verificări",
+   "score": 50.0,
+   "category": "High"
+  }
+ ],
+ "coherence": [
+  {
+   "id": "C01",
+   "comparatie": "Cereri de azil 2022",
+   "valoare_nationala": 12369,
+   "sursa_nationala": "IGI – Analiza 2023 (grafic multianual)",
+   "valoare_eurostat": 12360,
+   "sursa_eurostat": "Σ lunar migr_asyappctzm",
+   "diferenta_pct": 0.1,
+   "verdict": "coerent",
+   "puncte": 1.0,
+   "nota": ""
+  },
+  {
+   "id": "C02",
+   "comparatie": "Cereri de azil 2023",
+   "valoare_nationala": 10157,
+   "sursa_nationala": "IGI – Analiza 2023",
+   "valoare_eurostat": 10100,
+   "sursa_eurostat": "Σ lunar migr_asyappctzm",
+   "diferenta_pct": 0.6,
+   "verdict": "coerent",
+   "puncte": 1.0,
+   "nota": ""
+  },
+  {
+   "id": "C03",
+   "comparatie": "Cereri de azil 2024",
+   "valoare_nationala": 2467,
+   "sursa_nationala": "IGI – Evaluare 2024",
+   "valoare_eurostat": 2400,
+   "sursa_eurostat": "Σ lunar migr_asyappctzm",
+   "diferenta_pct": 2.8,
+   "verdict": "diferență minoră (2–5%)",
+   "puncte": 0.5,
+   "nota": "Eurostat RO exclude persoanele în procedură Dublin (metadate ESMS) – explicație parțială"
+  },
+  {
+   "id": "C04",
+   "comparatie": "Cereri de azil 2025",
+   "valoare_nationala": 1200,
+   "sursa_nationala": "IGI – comunicat 20.01.2026",
+   "valoare_eurostat": 1185,
+   "sursa_eurostat": "Σ lunar migr_asyappctzm",
+   "diferenta_pct": 1.3,
+   "verdict": "coerent",
+   "puncte": 1.0,
+   "nota": ""
+  },
+  {
+   "id": "C05",
+   "comparatie": "Cereri de azil ian–aug 2026",
+   "valoare_nationala": 935,
+   "sursa_nationala": "IGI – comunicat 14.09.2026",
+   "valoare_eurostat": 935,
+   "sursa_eurostat": "Σ lunar migr_asyappctzm",
+   "diferenta_pct": 0.0,
+   "verdict": "coerent",
+   "puncte": 1.0,
+   "nota": ""
+  },
+  {
+   "id": "C06",
+   "comparatie": "Cereri de azil 2025 – fișierele open data (foaia CA)",
+   "valoare_nationala": 37,
+   "sursa_nationala": "IGI – data.gov.ro, Σ 12 fișiere lunare",
+   "valoare_eurostat": 1185,
+   "sursa_eurostat": "Σ lunar migr_asyappctzm – TOTAL",
+   "diferenta_pct": -96.9,
+   "verdict": "coerent doar cu o definiție nepublicată",
+   "puncte": 0.25,
+   "nota": "Foaia CA = doar cetățeni ucraineni (confirmat de Analiza IGI 2025: 37 cereri UA); vs Eurostat UA = 35. Definiția lipsește din fișier"
+  },
+  {
+   "id": "C07",
+   "comparatie": "Cereri de azil oct 2026 – fișierul open data (foaia CA)",
+   "valoare_nationala": 201,
+   "sursa_nationala": "IGI – data.gov.ro",
+   "valoare_eurostat": 360,
+   "sursa_eurostat": "migr_asyappctzm – TOTAL",
+   "diferenta_pct": -44.2,
+   "verdict": "coerent doar cu o definiție nepublicată",
+   "puncte": 0.25,
+   "nota": "vs Eurostat UA = 200; aceeași problemă de definiție"
+  },
+  {
+   "id": "C08",
+   "comparatie": "Beneficiari PT – sfârșit 2023",
+   "valoare_nationala": 146020,
+   "sursa_nationala": "IGI – Analiza 2023",
+   "valoare_eurostat": 145850,
+   "sursa_eurostat": "migr_asytpsm stoc dec 2023",
+   "diferenta_pct": 0.1,
+   "verdict": "coerent",
+   "puncte": 1.0,
+   "nota": ""
+  },
+  {
+   "id": "C09",
+   "comparatie": "Beneficiari PT – 2024",
+   "valoare_nationala": 162147,
+   "sursa_nationala": "IGI – Evaluare 2024",
+   "valoare_eurostat": 179735,
+   "sursa_eurostat": "migr_asytpsm stoc dec 2024",
+   "diferenta_pct": -9.8,
+   "verdict": "diferență neexplicată (>5%)",
+   "puncte": 0.0,
+   "nota": "Diferență neexplicată în metadatele publicate"
+  },
+  {
+   "id": "C10",
+   "comparatie": "Beneficiari PT – 2025",
+   "valoare_nationala": 201890,
+   "sursa_nationala": "IGI – Analiza 2025 („permise emise/re-emise de la începutul conflictului”)",
+   "valoare_eurostat": 201890,
+   "sursa_eurostat": "migr_asytpsm stoc la sfârșitul lui dec 2025",
+   "diferenta_pct": 0.0,
+   "verdict": "conflict de concept",
+   "puncte": 0.0,
+   "nota": "Valori identice, dar IGI descrie cifra drept cumulat de la 2022, Eurostat drept stoc la final de lună – conflict de concept"
+  },
+  {
+   "id": "C12",
+   "comparatie": "Apatrizi – 2021",
+   "valoare_nationala": 61,
+   "sursa_nationala": "INS – Recensământul 2021, tabel 1.18 (cetățenie autodeclarată)",
+   "valoare_eurostat": 316,
+   "sursa_eurostat": "UNHCR RDF – stateless, sfârșit 2021",
+   "diferenta_pct": -80.7,
+   "verdict": "concepte diferite",
+   "puncte": 0.0,
+   "nota": "Concepte diferite: autodeclarare la recensământ vs evidență administrativă; diferență de 5,2× nedocumentată în metadatele recensământului"
+  },
+  {
+   "id": "C13",
+   "comparatie": "Apatrizi – INS recensământ (1.12.2021) vs INS→Eurostat (1.1.2022)",
+   "valoare_nationala": 61,
+   "sursa_nationala": "INS – Recensământul 2021, tabel 1.18",
+   "valoare_eurostat": 297,
+   "sursa_eurostat": "Eurostat migr_pop1ctz (STLS), date transmise de INS",
+   "diferenta_pct": -79.5,
+   "verdict": "concepte diferite",
+   "puncte": 0.0,
+   "nota": "Același producător (INS), două cifre de ~4,9× diferență la o lună distanță; concepte nedocumentate în ambele publicații"
+  },
+  {
+   "id": "C11",
+   "comparatie": "Beneficiari PT – sept 2026",
+   "valoare_nationala": 223808,
+   "sursa_nationala": "IGI – comunicat 14.09.2026 („înregistrați de la izbucnirea conflictului”)",
+   "valoare_eurostat": 222825,
+   "sursa_eurostat": "migr_asytpsm stoc aug 2026",
+   "diferenta_pct": 0.4,
+   "verdict": "concepte diferite",
+   "puncte": 0.0,
+   "nota": "Cumulat vs stoc – concepte diferite, titlul comunicatului sugerează stoc"
+  }
+ ],
+ "timeliness": {
+  "monthly_median_lag_last12": 14.0,
+  "monthly_median_lag_all": 17,
+  "weekly_median_lag": 24,
+  "weekly_max_lag": 164,
+  "monthly_max_lag": 144,
+  "regularity_24m": 1.0,
+  "weekly": [
+   {
+    "end": "2022-10-02",
+    "lag": 15,
+    "pub": "2022-10-17"
+   },
+   {
+    "end": "2022-11-13",
+    "lag": 3,
+    "pub": "2022-11-16"
+   },
+   {
+    "end": "2022-11-20",
+    "lag": 9,
+    "pub": "2022-11-29"
+   },
+   {
+    "end": "2022-12-04",
+    "lag": 5,
+    "pub": "2022-12-09"
+   },
+   {
+    "end": "2023-01-15",
+    "lag": 24,
+    "pub": "2023-02-08"
+   },
+   {
+    "end": "2023-02-12",
+    "lag": 9,
+    "pub": "2023-02-21"
+   },
+   {
+    "end": "2023-02-19",
+    "lag": 2,
+    "pub": "2023-02-21"
+   },
+   {
+    "end": "2023-02-26",
+    "lag": 2,
+    "pub": "2023-02-28"
+   },
+   {
+    "end": "2023-03-05",
+    "lag": 30,
+    "pub": "2023-04-04"
+   },
+   {
+    "end": "2023-03-12",
+    "lag": 23,
+    "pub": "2023-04-04"
+   },
+   {
+    "end": "2023-03-19",
+    "lag": 16,
+    "pub": "2023-04-04"
+   },
+   {
+    "end": "2023-03-26",
+    "lag": 9,
+    "pub": "2023-04-04"
+   },
+   {
+    "end": "2023-04-02",
+    "lag": 2,
+    "pub": "2023-04-04"
+   },
+   {
+    "end": "2023-04-09",
+    "lag": 88,
+    "pub": "2023-07-06"
+   },
+   {
+    "end": "2023-04-16",
+    "lag": 81,
+    "pub": "2023-07-06"
+   },
+   {
+    "end": "2023-04-23",
+    "lag": 74,
+    "pub": "2023-07-06"
+   },
+   {
+    "end": "2023-04-30",
+    "lag": 67,
+    "pub": "2023-07-06"
+   },
+   {
+    "end": "2023-05-07",
+    "lag": 60,
+    "pub": "2023-07-06"
+   },
+   {
+    "end": "2023-05-14",
+    "lag": 53,
+    "pub": "2023-07-06"
+   },
+   {
+    "end": "2023-05-21",
+    "lag": 46,
+    "pub": "2023-07-06"
+   },
+   {
+    "end": "2023-05-28",
+    "lag": 39,
+    "pub": "2023-07-06"
+   },
+   {
+    "end": "2023-06-04",
+    "lag": 32,
+    "pub": "2023-07-06"
+   },
+   {
+    "end": "2023-06-11",
+    "lag": 25,
+    "pub": "2023-07-06"
+   },
+   {
+    "end": "2023-06-18",
+    "lag": 18,
+    "pub": "2023-07-06"
+   },
+   {
+    "end": "2023-06-25",
+    "lag": 11,
+    "pub": "2023-07-06"
+   },
+   {
+    "end": "2023-07-02",
+    "lag": 4,
+    "pub": "2023-07-06"
+   },
+   {
+    "end": "2023-07-09",
+    "lag": 12,
+    "pub": "2023-07-21"
+   },
+   {
+    "end": "2023-07-16",
+    "lag": 4,
+    "pub": "2023-07-20"
+   },
+   {
+    "end": "2023-07-23",
+    "lag": 57,
+    "pub": "2023-09-18"
+   },
+   {
+    "end": "2023-07-30",
+    "lag": 50,
+    "pub": "2023-09-18"
+   },
+   {
+    "end": "2023-08-06",
+    "lag": 43,
+    "pub": "2023-09-18"
+   },
+   {
+    "end": "2023-08-13",
+    "lag": 36,
+    "pub": "2023-09-18"
+   },
+   {
+    "end": "2023-08-20",
+    "lag": 29,
+    "pub": "2023-09-18"
+   },
+   {
+    "end": "2023-08-27",
+    "lag": 22,
+    "pub": "2023-09-18"
+   },
+   {
+    "end": "2023-09-03",
+    "lag": 15,
+    "pub": "2023-09-18"
+   },
+   {
+    "end": "2023-09-10",
+    "lag": 8,
+    "pub": "2023-09-18"
+   },
+   {
+    "end": "2023-09-17",
+    "lag": 1,
+    "pub": "2023-09-18"
+   },
+   {
+    "end": "2023-09-24",
+    "lag": 81,
+    "pub": "2023-12-14"
+   },
+   {
+    "end": "2023-10-01",
+    "lag": 74,
+    "pub": "2023-12-14"
+   },
+   {
+    "end": "2023-10-08",
+    "lag": 67,
+    "pub": "2023-12-14"
+   },
+   {
+    "end": "2023-10-15",
+    "lag": 60,
+    "pub": "2023-12-14"
+   },
+   {
+    "end": "2023-10-22",
+    "lag": 53,
+    "pub": "2023-12-14"
+   },
+   {
+    "end": "2023-10-29",
+    "lag": 46,
+    "pub": "2023-12-14"
+   },
+   {
+    "end": "2023-11-05",
+    "lag": 39,
+    "pub": "2023-12-14"
+   },
+   {
+    "end": "2023-11-12",
+    "lag": 32,
+    "pub": "2023-12-14"
+   },
+   {
+    "end": "2023-11-19",
+    "lag": 25,
+    "pub": "2023-12-14"
+   },
+   {
+    "end": "2023-11-26",
+    "lag": 18,
+    "pub": "2023-12-14"
+   },
+   {
+    "end": "2023-12-03",
+    "lag": 11,
+    "pub": "2023-12-14"
+   },
+   {
+    "end": "2023-12-10",
+    "lag": 4,
+    "pub": "2023-12-14"
+   },
+   {
+    "end": "2023-12-17",
+    "lag": 78,
+    "pub": "2024-03-04"
+   },
+   {
+    "end": "2023-12-24",
+    "lag": 71,
+    "pub": "2024-03-04"
+   },
+   {
+    "end": "2023-12-31",
+    "lag": 64,
+    "pub": "2024-03-04"
+   },
+   {
+    "end": "2024-01-07",
+    "lag": 57,
+    "pub": "2024-03-04"
+   },
+   {
+    "end": "2024-01-14",
+    "lag": 50,
+    "pub": "2024-03-04"
+   },
+   {
+    "end": "2024-01-21",
+    "lag": 43,
+    "pub": "2024-03-04"
+   },
+   {
+    "end": "2024-01-28",
+    "lag": 36,
+    "pub": "2024-03-04"
+   },
+   {
+    "end": "2024-02-04",
+    "lag": 29,
+    "pub": "2024-03-04"
+   },
+   {
+    "end": "2024-02-11",
+    "lag": 22,
+    "pub": "2024-03-04"
+   },
+   {
+    "end": "2024-02-18",
+    "lag": 15,
+    "pub": "2024-03-04"
+   },
+   {
+    "end": "2024-02-25",
+    "lag": 8,
+    "pub": "2024-03-04"
+   },
+   {
+    "end": "2024-03-03",
+    "lag": 1,
+    "pub": "2024-03-04"
+   },
+   {
+    "end": "2024-03-10",
+    "lag": 1,
+    "pub": "2024-03-11"
+   },
+   {
+    "end": "2024-03-17",
+    "lag": 1,
+    "pub": "2024-03-18"
+   },
+   {
+    "end": "2024-03-24",
+    "lag": 1,
+    "pub": "2024-03-25"
+   },
+   {
+    "end": "2024-03-31",
+    "lag": 9,
+    "pub": "2024-04-09"
+   },
+   {
+    "end": "2024-04-07",
+    "lag": 8,
+    "pub": "2024-04-15"
+   },
+   {
+    "end": "2024-04-14",
+    "lag": 1,
+    "pub": "2024-04-15"
+   },
+   {
+    "end": "2024-04-21",
+    "lag": 37,
+    "pub": "2024-05-28"
+   },
+   {
+    "end": "2024-04-28",
+    "lag": 30,
+    "pub": "2024-05-28"
+   },
+   {
+    "end": "2024-05-05",
+    "lag": 23,
+    "pub": "2024-05-28"
+   },
+   {
+    "end": "2024-05-12",
+    "lag": 16,
+    "pub": "2024-05-28"
+   },
+   {
+    "end": "2024-05-19",
+    "lag": 9,
+    "pub": "2024-05-28"
+   },
+   {
+    "end": "2024-05-26",
+    "lag": 2,
+    "pub": "2024-05-28"
+   },
+   {
+    "end": "2024-06-02",
+    "lag": 59,
+    "pub": "2024-07-31"
+   },
+   {
+    "end": "2024-06-09",
+    "lag": 52,
+    "pub": "2024-07-31"
+   },
+   {
+    "end": "2024-06-16",
+    "lag": 45,
+    "pub": "2024-07-31"
+   },
+   {
+    "end": "2024-06-23",
+    "lag": 38,
+    "pub": "2024-07-31"
+   },
+   {
+    "end": "2024-06-30",
+    "lag": 31,
+    "pub": "2024-07-31"
+   },
+   {
+    "end": "2024-07-07",
+    "lag": 24,
+    "pub": "2024-07-31"
+   },
+   {
+    "end": "2024-07-14",
+    "lag": 17,
+    "pub": "2024-07-31"
+   },
+   {
+    "end": "2024-07-21",
+    "lag": 10,
+    "pub": "2024-07-31"
+   },
+   {
+    "end": "2024-07-28",
+    "lag": 3,
+    "pub": "2024-07-31"
+   },
+   {
+    "end": "2024-08-04",
+    "lag": 164,
+    "pub": "2025-01-15"
+   }
+  ],
+  "monthly": [
+   {
+    "end": "2024-08-31",
+    "lag": 144,
+    "pub": "2025-01-22",
+    "files": 1
+   },
+   {
+    "end": "2024-09-30",
+    "lag": 114,
+    "pub": "2025-01-22",
+    "files": 1
+   },
+   {
+    "end": "2024-10-31",
+    "lag": 83,
+    "pub": "2025-01-22",
+    "files": 1
+   },
+   {
+    "end": "2024-11-30",
+    "lag": 53,
+    "pub": "2025-01-22",
+    "files": 1
+   },
+   {
+    "end": "2024-12-31",
+    "lag": 22,
+    "pub": "2025-01-22",
+    "files": 1
+   },
+   {
+    "end": "2025-01-31",
+    "lag": 18,
+    "pub": "2025-02-18",
+    "files": 1
+   },
+   {
+    "end": "2025-02-28",
+    "lag": 35,
+    "pub": "2025-04-04",
+    "files": 1
+   },
+   {
+    "end": "2025-03-31",
+    "lag": 4,
+    "pub": "2025-04-04",
+    "files": 1
+   },
+   {
+    "end": "2025-04-30",
+    "lag": 6,
+    "pub": "2025-05-06",
+    "files": 1
+   },
+   {
+    "end": "2025-05-31",
+    "lag": 4,
+    "pub": "2025-06-04",
+    "files": 1
+   },
+   {
+    "end": "2025-06-30",
+    "lag": 14,
+    "pub": "2025-07-14",
+    "files": 1
+   },
+   {
+    "end": "2025-07-31",
+    "lag": 20,
+    "pub": "2025-08-20",
+    "files": 1
+   },
+   {
+    "end": "2025-08-31",
+    "lag": 5,
+    "pub": "2025-09-05",
+    "files": 1
+   },
+   {
+    "end": "2025-09-30",
+    "lag": 36,
+    "pub": "2025-11-05",
+    "files": 1
+   },
+   {
+    "end": "2025-10-31",
+    "lag": 5,
+    "pub": "2025-11-05",
+    "files": 2
+   },
+   {
+    "end": "2025-11-30",
+    "lag": 11,
+    "pub": "2025-12-11",
+    "files": 1
+   },
+   {
+    "end": "2025-12-31",
+    "lag": 9,
+    "pub": "2026-01-09",
+    "files": 1
+   },
+   {
+    "end": "2026-01-31",
+    "lag": 9,
+    "pub": "2026-02-09",
+    "files": 1
+   },
+   {
+    "end": "2026-02-28",
+    "lag": 17,
+    "pub": "2026-03-17",
+    "files": 1
+   },
+   {
+    "end": "2026-03-31",
+    "lag": 45,
+    "pub": "2026-05-15",
+    "files": 1
+   },
+   {
+    "end": "2026-04-30",
+    "lag": 15,
+    "pub": "2026-05-15",
+    "files": 1
+   },
+   {
+    "end": "2026-05-31",
+    "lag": 11,
+    "pub": "2026-06-11",
+    "files": 1
+   },
+   {
+    "end": "2026-06-30",
+    "lag": 29,
+    "pub": "2026-07-29",
+    "files": 1
+   },
+   {
+    "end": "2026-07-31",
+    "lag": 18,
+    "pub": "2026-08-18",
+    "files": 1
+   },
+   {
+    "end": "2026-08-31",
+    "lag": 9,
+    "pub": "2026-09-09",
+    "files": 1
+   },
+   {
+    "end": "2026-09-30",
+    "lag": 44,
+    "pub": "2026-11-13",
+    "files": 1
+   },
+   {
+    "end": "2026-10-31",
+    "lag": 13,
+    "pub": "2026-11-13",
+    "files": 1
+   }
+  ],
+  "month_status": [
+   {
+    "month": "2024-11",
+    "status": "publicat",
+    "lag_days": 53
+   },
+   {
+    "month": "2024-12",
+    "status": "publicat",
+    "lag_days": 22
+   },
+   {
+    "month": "2025-01",
+    "status": "publicat",
+    "lag_days": 18
+   },
+   {
+    "month": "2025-02",
+    "status": "publicat",
+    "lag_days": 35
+   },
+   {
+    "month": "2025-03",
+    "status": "publicat",
+    "lag_days": 4
+   },
+   {
+    "month": "2025-04",
+    "status": "publicat",
+    "lag_days": 6
+   },
+   {
+    "month": "2025-05",
+    "status": "publicat",
+    "lag_days": 4
+   },
+   {
+    "month": "2025-06",
+    "status": "publicat",
+    "lag_days": 14
+   },
+   {
+    "month": "2025-07",
+    "status": "publicat",
+    "lag_days": 20
+   },
+   {
+    "month": "2025-08",
+    "status": "publicat",
+    "lag_days": 5
+   },
+   {
+    "month": "2025-09",
+    "status": "publicat",
+    "lag_days": 36
+   },
+   {
+    "month": "2025-10",
+    "status": "publicat",
+    "lag_days": 5
+   },
+   {
+    "month": "2025-11",
+    "status": "publicat",
+    "lag_days": 11
+   },
+   {
+    "month": "2025-12",
+    "status": "publicat",
+    "lag_days": 9
+   },
+   {
+    "month": "2026-01",
+    "status": "publicat",
+    "lag_days": 9
+   },
+   {
+    "month": "2026-02",
+    "status": "publicat",
+    "lag_days": 17
+   },
+   {
+    "month": "2026-03",
+    "status": "publicat",
+    "lag_days": 45
+   },
+   {
+    "month": "2026-04",
+    "status": "publicat",
+    "lag_days": 15
+   },
+   {
+    "month": "2026-05",
+    "status": "publicat",
+    "lag_days": 11
+   },
+   {
+    "month": "2026-06",
+    "status": "publicat",
+    "lag_days": 29
+   },
+   {
+    "month": "2026-07",
+    "status": "publicat",
+    "lag_days": 18
+   },
+   {
+    "month": "2026-08",
+    "status": "publicat",
+    "lag_days": 9
+   },
+   {
+    "month": "2026-09",
+    "status": "publicat",
+    "lag_days": 44
+   },
+   {
+    "month": "2026-10",
+    "status": "publicat",
+    "lag_days": 13
+   }
+  ]
+ },
+ "series_asylum": [
+  {
+   "month": "2025-01",
+   "igi_ca": 3,
+   "es_total": 115,
+   "es_ua": 5
+  },
+  {
+   "month": "2025-02",
+   "igi_ca": 5,
+   "es_total": 70,
+   "es_ua": 5
+  },
+  {
+   "month": "2025-03",
+   "igi_ca": 3,
+   "es_total": 130,
+   "es_ua": 5
+  },
+  {
+   "month": "2025-04",
+   "igi_ca": 4,
+   "es_total": 95,
+   "es_ua": 5
+  },
+  {
+   "month": "2025-05",
+   "igi_ca": 6,
+   "es_total": 150,
+   "es_ua": 5
+  },
+  {
+   "month": "2025-06",
+   "igi_ca": 1,
+   "es_total": 135,
+   "es_ua": 0
+  },
+  {
+   "month": "2025-07",
+   "igi_ca": 6,
+   "es_total": 90,
+   "es_ua": 5
+  },
+  {
+   "month": "2025-08",
+   "igi_ca": 2,
+   "es_total": 55,
+   "es_ua": 0
+  },
+  {
+   "month": "2025-09",
+   "igi_ca": 1,
+   "es_total": 80,
+   "es_ua": 0
+  },
+  {
+   "month": "2025-10",
+   "igi_ca": 1,
+   "es_total": 105,
+   "es_ua": 0
+  },
+  {
+   "month": "2025-11",
+   "igi_ca": 1,
+   "es_total": 55,
+   "es_ua": 0
+  },
+  {
+   "month": "2025-12",
+   "igi_ca": 4,
+   "es_total": 105,
+   "es_ua": 5
+  },
+  {
+   "month": "2026-01",
+   "igi_ca": 5,
+   "es_total": 80,
+   "es_ua": 5
+  },
+  {
+   "month": "2026-02",
+   "igi_ca": 3,
+   "es_total": 50,
+   "es_ua": 5
+  },
+  {
+   "month": "2026-03",
+   "igi_ca": 3,
+   "es_total": 70,
+   "es_ua": 5
+  },
+  {
+   "month": "2026-04",
+   "igi_ca": 5,
+   "es_total": 55,
+   "es_ua": 5
+  },
+  {
+   "month": "2026-05",
+   "igi_ca": 1,
+   "es_total": 55,
+   "es_ua": 0
+  },
+  {
+   "month": "2026-06",
+   "igi_ca": 6,
+   "es_total": 70,
+   "es_ua": 5
+  },
+  {
+   "month": "2026-07",
+   "igi_ca": 31,
+   "es_total": 30,
+   "es_ua": 5
+  },
+  {
+   "month": "2026-08",
+   "igi_ca": 527,
+   "es_total": 525,
+   "es_ua": 440
+  },
+  {
+   "month": "2026-09",
+   "igi_ca": 303,
+   "es_total": 435,
+   "es_ua": 305
+  },
+  {
+   "month": "2026-10",
+   "igi_ca": 201,
+   "es_total": 360,
+   "es_ua": 200
+  }
+ ],
+ "series_tp": [
+  {
+   "month": "2022-03",
+   "es_stock": 2030,
+   "igi_pt_permits": null
+  },
+  {
+   "month": "2022-04",
+   "es_stock": 13040,
+   "igi_pt_permits": null
+  },
+  {
+   "month": "2022-05",
+   "es_stock": 33675,
+   "igi_pt_permits": null
+  },
+  {
+   "month": "2022-06",
+   "es_stock": 44135,
+   "igi_pt_permits": null
+  },
+  {
+   "month": "2022-07",
+   "es_stock": 51425,
+   "igi_pt_permits": null
+  },
+  {
+   "month": "2022-08",
+   "es_stock": 61095,
+   "igi_pt_permits": null
+  },
+  {
+   "month": "2022-09",
+   "es_stock": 70700,
+   "igi_pt_permits": null
+  },
+  {
+   "month": "2022-10",
+   "es_stock": 78965,
+   "igi_pt_permits": null
+  },
+  {
+   "month": "2022-11",
+   "es_stock": 89710,
+   "igi_pt_permits": null
+  },
+  {
+   "month": "2022-12",
+   "es_stock": 100955,
+   "igi_pt_permits": null
+  },
+  {
+   "month": "2023-01",
+   "es_stock": 109845,
+   "igi_pt_permits": null
+  },
+  {
+   "month": "2023-02",
+   "es_stock": 117395,
+   "igi_pt_permits": null
+  },
+  {
+   "month": "2023-03",
+   "es_stock": 124035,
+   "igi_pt_permits": null
+  },
+  {
+   "month": "2023-04",
+   "es_stock": 127355,
+   "igi_pt_permits": null
+  },
+  {
+   "month": "2023-05",
+   "es_stock": 131180,
+   "igi_pt_permits": null
+  },
+  {
+   "month": "2023-06",
+   "es_stock": 133545,
+   "igi_pt_permits": null
+  },
+  {
+   "month": "2023-07",
+   "es_stock": 135485,
+   "igi_pt_permits": null
+  },
+  {
+   "month": "2023-08",
+   "es_stock": 137850,
+   "igi_pt_permits": null
+  },
+  {
+   "month": "2023-09",
+   "es_stock": 140585,
+   "igi_pt_permits": null
+  },
+  {
+   "month": "2023-10",
+   "es_stock": 142340,
+   "igi_pt_permits": null
+  },
+  {
+   "month": "2023-11",
+   "es_stock": 144295,
+   "igi_pt_permits": null
+  },
+  {
+   "month": "2023-12",
+   "es_stock": 145850,
+   "igi_pt_permits": null
+  },
+  {
+   "month": "2024-01",
+   "es_stock": 147515,
+   "igi_pt_permits": null
+  },
+  {
+   "month": "2024-02",
+   "es_stock": 149755,
+   "igi_pt_permits": null
+  },
+  {
+   "month": "2024-03",
+   "es_stock": 151615,
+   "igi_pt_permits": null
+  },
+  {
+   "month": "2024-04",
+   "es_stock": 154890,
+   "igi_pt_permits": null
+  },
+  {
+   "month": "2024-05",
+   "es_stock": 158605,
+   "igi_pt_permits": null
+  },
+  {
+   "month": "2024-06",
+   "es_stock": 162065,
+   "igi_pt_permits": null
+  },
+  {
+   "month": "2024-07",
+   "es_stock": 166295,
+   "igi_pt_permits": null
+  },
+  {
+   "month": "2024-08",
+   "es_stock": 169365,
+   "igi_pt_permits": 3516
+  },
+  {
+   "month": "2024-09",
+   "es_stock": 172425,
+   "igi_pt_permits": 3300
+  },
+  {
+   "month": "2024-10",
+   "es_stock": 175330,
+   "igi_pt_permits": 3505
+  },
+  {
+   "month": "2024-11",
+   "es_stock": 177630,
+   "igi_pt_permits": 2986
+  },
+  {
+   "month": "2024-12",
+   "es_stock": 179735,
+   "igi_pt_permits": 2327
+  },
+  {
+   "month": "2025-01",
+   "es_stock": 181115,
+   "igi_pt_permits": 2176
+  },
+  {
+   "month": "2025-02",
+   "es_stock": 182220,
+   "igi_pt_permits": 1653
+  },
+  {
+   "month": "2025-03",
+   "es_stock": 182860,
+   "igi_pt_permits": 1973
+  },
+  {
+   "month": "2025-04",
+   "es_stock": 184415,
+   "igi_pt_permits": 1759
+  },
+  {
+   "month": "2025-05",
+   "es_stock": 185830,
+   "igi_pt_permits": 1697
+  },
+  {
+   "month": "2025-06",
+   "es_stock": 188190,
+   "igi_pt_permits": 2366
+  },
+  {
+   "month": "2025-07",
+   "es_stock": 190490,
+   "igi_pt_permits": 2677
+  },
+  {
+   "month": "2025-08",
+   "es_stock": 192860,
+   "igi_pt_permits": 2762
+  },
+  {
+   "month": "2025-09",
+   "es_stock": 195450,
+   "igi_pt_permits": 2709
+  },
+  {
+   "month": "2025-10",
+   "es_stock": 197700,
+   "igi_pt_permits": 2708
+  },
+  {
+   "month": "2025-11",
+   "es_stock": 199730,
+   "igi_pt_permits": 2233
+  },
+  {
+   "month": "2025-12",
+   "es_stock": 201890,
+   "igi_pt_permits": 2946
+  },
+  {
+   "month": "2026-01",
+   "es_stock": 203645,
+   "igi_pt_permits": 2089
+  },
+  {
+   "month": "2026-02",
+   "es_stock": 205755,
+   "igi_pt_permits": 2196
+  },
+  {
+   "month": "2026-03",
+   "es_stock": 207880,
+   "igi_pt_permits": 2606
+  },
+  {
+   "month": "2026-04",
+   "es_stock": 210380,
+   "igi_pt_permits": 2203
+  },
+  {
+   "month": "2026-05",
+   "es_stock": 212435,
+   "igi_pt_permits": 2599
+  },
+  {
+   "month": "2026-06",
+   "es_stock": 215330,
+   "igi_pt_permits": 3039
+  },
+  {
+   "month": "2026-07",
+   "es_stock": 219360,
+   "igi_pt_permits": 4090
+  },
+  {
+   "month": "2026-08",
+   "es_stock": 222825,
+   "igi_pt_permits": 4573
+  },
+  {
+   "month": "2026-09",
+   "es_stock": 226710,
+   "igi_pt_permits": 4460
+  }
+ ],
+ "bulletins": [
+  {
+   "issue": 64,
+   "issue_year": "2021",
+   "upload": "2021-11",
+   "file_created": "2021-11-08",
+   "upload_delay_months": 0.2
+  },
+  {
+   "issue": 65,
+   "issue_year": "2021",
+   "upload": "2022-02",
+   "file_created": "2021-12-22",
+   "upload_delay_months": 1.8
+  },
+  {
+   "issue": 66,
+   "issue_year": "2022",
+   "upload": "2022-08",
+   "file_created": "2022-08-31",
+   "upload_delay_months": -0.5
+  },
+  {
+   "issue": 67,
+   "issue_year": "2023",
+   "upload": "2023-04",
+   "file_created": "2023-03-07",
+   "upload_delay_months": 1.3
+  },
+  {
+   "issue": 68,
+   "issue_year": "2023",
+   "upload": "2023-06",
+   "file_created": "2023-06-12",
+   "upload_delay_months": 0.1
+  },
+  {
+   "issue": 69,
+   "issue_year": "2023",
+   "upload": "2023-09",
+   "file_created": "2023-09-18",
+   "upload_delay_months": -0.1
+  },
+  {
+   "issue": 70,
+   "issue_year": "2024",
+   "upload": "2025-04",
+   "file_created": "2024-07-03",
+   "upload_delay_months": 9.4
+  },
+  {
+   "issue": 71,
+   "issue_year": "2024",
+   "upload": "2025-04",
+   "file_created": "2024-11-25",
+   "upload_delay_months": 4.6
+  },
+  {
+   "issue": 72,
+   "issue_year": "2024",
+   "upload": "2025-04",
+   "file_created": "2024-12-23",
+   "upload_delay_months": 3.7
+  },
+  {
+   "issue": 73,
+   "issue_year": "2025",
+   "upload": "2025-05",
+   "file_created": "2025-05-19",
+   "upload_delay_months": -0.1
+  },
+  {
+   "issue": 74,
+   "issue_year": "2025",
+   "upload": "2025-08",
+   "file_created": "2025-08-19",
+   "upload_delay_months": -0.1
+  },
+  {
+   "issue": 75,
+   "issue_year": "2025",
+   "upload": "2025-12",
+   "file_created": "2025-12-08",
+   "upload_delay_months": 0.2
+  },
+  {
+   "issue": 76,
+   "issue_year": "2025",
+   "upload": "2026-01",
+   "file_created": "2026-01-14",
+   "upload_delay_months": 0.0
+  },
+  {
+   "issue": 77,
+   "issue_year": "2026",
+   "upload": "2026-05",
+   "file_created": "2026-05-22",
+   "upload_delay_months": -0.2
+  },
+  {
+   "issue": 78,
+   "issue_year": "2026",
+   "upload": "2026-10",
+   "file_created": "2026-09-24",
+   "upload_delay_months": 0.7
+  }
+ ],
+ "age_bands": {
+  "igi": [
+   "0-14",
+   "15-17",
+   "18-35",
+   "36-55",
+   ">=56"
+  ],
+  "eurostat": [
+   "<14",
+   "14-17",
+   "18-34",
+   "35-64",
+   "≥65"
+  ]
+ },
+ "inventory": {
+  "VERIFIED_FILE": 306,
+  "VERIFIED_FILE (la reîncercare)": 3,
+  "METADATA_ONLY": 11,
+  "RECEIVED_FROM_TEAM": 3,
+  "NOT_OBTAINED": 8,
+  "PAGE_ONLY": 2
+ },
+ "igi_opendata": {
+  "datasets_2022_plus": 130,
+  "monthly": 27,
+  "weekly": 83,
+  "license_open_share": 1.0
+ }
+}

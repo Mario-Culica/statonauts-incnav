@@ -1,0 +1,127 @@
+{
+ "IRRS_core_statistics": {
+  "fisier": "EGRISS/2024-EGRISS_IRRS_FINAL_WEB.pdf",
+  "pagini": 8,
+  "potriviri": 0,
+  "exemple": []
+ },
+ "IRRS_dissemination": {
+  "fisier": "EGRISS/2024-EGRISS_IRRS_FINAL_WEB.pdf",
+  "pagini": 8,
+  "potriviri": 0,
+  "exemple": []
+ },
+ "IROSS_core": {
+  "fisier": "EGRISS/International_Recommendations_on_Statelessness_Statistics_Jan_2023_final.pdf",
+  "pagini": 125,
+  "potriviri": 4,
+  "exemple": [
+   {
+    "pagina": 65,
+    "tipar": "339",
+    "fragment": "eracy Yes (4.258-4.264) Education level Yes (4.258-4.288) Economic and property rights: Labour force status and status in employment Yes (4.339-4.351) Sector of activity/ industry Yes (4.356-4.359) Occupation Yes (4.352-4.355) Access to/possession of land Not a recommended topic Hou"
+   },
+   {
+    "pagina": 108,
+    "tipar": "338",
+    "fragment": "levant concepts and analysis procedures prior to statistical release and ensure that results are released free from political interference. 338. National authorities should publish official statelessness statistics (agreed-on indicators with detailed accompanying metadata) on an onl"
+   },
+   {
+    "pagina": 108,
+    "tipar": "339",
+    "fragment": "tract the information needed directly, thus reducing the burden on agencies responsible for the publication of data to respond to requests. 339. Where such a platform does not exist, it is important that national authorities share data on statelessness with UNHCR and other internati"
+   },
+   {
+    "pagina": 109,
+    "tipar": "339",
+    "fragment": "tistics is inherently linked to improved coordination at the national level. Building on the recommendations outlined above (paragraphs 322-339), therefore, a series of practical recommendations for regional and international partners are outlined below. a. Use of/alignment to relev"
+   }
+  ]
+ },
+ "Eurostat_rounding_asylum": {
+  "fisier": "eurostat_RO/metadata/migr_asyapp_esms_accessed_2026-11-24.pdf",
+  "pagini": 5,
+  "potriviri": 2,
+  "exemple": [
+   {
+    "pagina": 1,
+    "tipar": "round\\w*",
+    "fragment": "dered to be unaccompanied minors by age, sex and citizenship. Data are presented by country and aggregated for the European Union. Data are rounded to the nearest 5. Metadata last update 13 November 2026 Statistical concepts and definitions Statistical concepts and definitions for data "
+   },
+   {
+    "pagina": 3,
+    "tipar": "add up|sum of|additiv",
+    "fragment": "get population, or errors in the administrative register system (less often, mainly of technical nature). EU aggregate is calculated as the sum of data from all Member States. It may be overestimated because of a certain risk that the same third-country national could apply for asylum "
+   }
+  ]
+ },
+ "Eurostat_rounding_TP": {
+  "fisier": "eurostat_RO/metadata/migr_asytp_esms_accessed_2026-11-24.pdf",
+  "pagini": 5,
+  "potriviri": 3,
+  "exemple": [
+   {
+    "pagina": 1,
+    "tipar": "round\\w*",
+    "fragment": "nal Statistical Institutes and related immigration agencies. Data are presented by country and aggregation for the European Union. Data are rounded to the nearest 5. Provided data may differ from operational data collected by European or International agencies like EUAA (European Union "
+   },
+   {
+    "pagina": 3,
+    "tipar": "round\\w*",
+    "fragment": " born in or out wedlock or adopted. Other close relatives who lived together as part of the family unit at the time of the circumstances surrounding the mass influx of displaced persons, and who were wholly or mainly dependent on a person referred to in point a) or b) at the time. Refere"
+   },
+   {
+    "pagina": 4,
+    "tipar": "add up|sum of|additiv",
+    "fragment": "EU aggregate is calculated as the sum of data from all Member States. It may be overestimated because of a certain risk that the same third-country national could apply or benefit "
+   }
+  ]
+ },
+ "Eurostat_rounding_compilers": {
+  "fisier": "eurostat_RO/metadata/migr_asyapp_esms_an_Compilers_manual.pdf",
+  "pagini": 58,
+  "potriviri": 18,
+  "exemple": [
+   {
+    "pagina": 13,
+    "tipar": "round\\w*",
+    "fragment": "ons, decisions on applications and resettlement, including tables for unaccompanied minors. All published data on the number of persons are rounded to the nearest five. Aggregations have been made with unrounded figures, so the sum of the values may not equal the total value. The indica"
+   },
+   {
+    "pagina": 13,
+    "tipar": "round\\w*",
+    "fragment": "s for unaccompanied minors. All published data on the number of persons are rounded to the nearest five. Aggregations have been made with unrounded figures, so the sum of the values may not equal the total value. The indicators for asylum and temporary protection are calculated from unr"
+   },
+   {
+    "pagina": 13,
+    "tipar": "round\\w*",
+    "fragment": "d figures, so the sum of the values may not equal the total value. The indicators for asylum and temporary protection are calculated from unrounded figures. Asylum decisions by type of decisions are calculated only for a total number of decisions equal to or greater than 30. The publish"
+   },
+   {
+    "pagina": 18,
+    "tipar": "round\\w*",
+    "fragment": "diary protection means a third-country national or a stateless person who does not qualify as a refugee but in respect of whom substantial grounds have been shown for believing that that person, if returned to his or her country of origin or, in the case of a stateless person, to his o"
+   },
+   {
+    "pagina": 22,
+    "tipar": "round\\w*",
+    "fragment": "s - 2026 edition means a third-country national or a stateless person who does not qualify as a refugee but in respect of whom substantial grounds have been shown for believing that that person, if returned to his or her country of origin or, in the case of a stateless person, to his o"
+   },
+   {
+    "pagina": 22,
+    "tipar": "round\\w*",
+    "fragment": " should refer to decisions against which there is no further possibility to appeal on the substance of the decision but only on procedural grounds. Depending on the national judicial set up, the data on determination in appeal or review may therefore combine data from the first instanc"
+   },
+   {
+    "pagina": 22,
+    "tipar": "round\\w*",
+    "fragment": "diary protection means a third-country national or a stateless person who does not qualify as a refugee but in respect of whom substantial grounds have been shown for believing that that person, if returned to his or her country of origin or, in the case of a stateless person, to his o"
+   },
+   {
+    "pagina": 24,
+    "tipar": "round\\w*",
+    "fragment": "stateless person, from a third country to which that person has been displaced, who is eligible for admission, who does not fall under the grounds for refusal, and who is granted international protection in accordance with Union and national law and has access to a durable solution. Hu"
+   }
+  ]
+ }
+}

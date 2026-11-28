@@ -1,0 +1,1480 @@
+{
+ "generat": "2026-11-28T11:08:08.761Z",
+ "note": "Audit Statonauts rulat în browser; sămânță 20261127.",
+ "H1": {
+  "tabel_lunar": [
+   {
+    "luna": "2025-01",
+    "IGI": 3,
+    "Eurostat_total": 115,
+    "Eurostat_UA": 5,
+    "err_abs_total": -112,
+    "err_abs_UA": -2,
+    "err_rel_total": -0.9739,
+    "err_rel_UA": -0.4,
+    "compatibil_total_rotunjire": false,
+    "compatibil_UA_rotunjire": true,
+    "scop_plauzibil": "ucraineni",
+    "raw_eq_csv": true
+   },
+   {
+    "luna": "2025-02",
+    "IGI": 5,
+    "Eurostat_total": 70,
+    "Eurostat_UA": 5,
+    "err_abs_total": -65,
+    "err_abs_UA": 0,
+    "err_rel_total": -0.9286,
+    "err_rel_UA": 0,
+    "compatibil_total_rotunjire": false,
+    "compatibil_UA_rotunjire": true,
+    "scop_plauzibil": "ucraineni",
+    "raw_eq_csv": true
+   },
+   {
+    "luna": "2025-03",
+    "IGI": 3,
+    "Eurostat_total": 130,
+    "Eurostat_UA": 5,
+    "err_abs_total": -127,
+    "err_abs_UA": -2,
+    "err_rel_total": -0.9769,
+    "err_rel_UA": -0.4,
+    "compatibil_total_rotunjire": false,
+    "compatibil_UA_rotunjire": true,
+    "scop_plauzibil": "ucraineni",
+    "raw_eq_csv": true
+   },
+   {
+    "luna": "2025-04",
+    "IGI": 4,
+    "Eurostat_total": 95,
+    "Eurostat_UA": 5,
+    "err_abs_total": -91,
+    "err_abs_UA": -1,
+    "err_rel_total": -0.9579,
+    "err_rel_UA": -0.2,
+    "compatibil_total_rotunjire": false,
+    "compatibil_UA_rotunjire": true,
+    "scop_plauzibil": "ucraineni",
+    "raw_eq_csv": true
+   },
+   {
+    "luna": "2025-05",
+    "IGI": 6,
+    "Eurostat_total": 150,
+    "Eurostat_UA": 5,
+    "err_abs_total": -144,
+    "err_abs_UA": 1,
+    "err_rel_total": -0.96,
+    "err_rel_UA": 0.2,
+    "compatibil_total_rotunjire": false,
+    "compatibil_UA_rotunjire": true,
+    "scop_plauzibil": "ucraineni",
+    "raw_eq_csv": true
+   },
+   {
+    "luna": "2025-06",
+    "IGI": 1,
+    "Eurostat_total": 135,
+    "Eurostat_UA": 0,
+    "err_abs_total": -134,
+    "err_abs_UA": 1,
+    "err_rel_total": -0.9926,
+    "err_rel_UA": null,
+    "compatibil_total_rotunjire": false,
+    "compatibil_UA_rotunjire": true,
+    "scop_plauzibil": "ucraineni",
+    "raw_eq_csv": true
+   },
+   {
+    "luna": "2025-07",
+    "IGI": 6,
+    "Eurostat_total": 90,
+    "Eurostat_UA": 5,
+    "err_abs_total": -84,
+    "err_abs_UA": 1,
+    "err_rel_total": -0.9333,
+    "err_rel_UA": 0.2,
+    "compatibil_total_rotunjire": false,
+    "compatibil_UA_rotunjire": true,
+    "scop_plauzibil": "ucraineni",
+    "raw_eq_csv": true
+   },
+   {
+    "luna": "2025-08",
+    "IGI": 2,
+    "Eurostat_total": 55,
+    "Eurostat_UA": 0,
+    "err_abs_total": -53,
+    "err_abs_UA": 2,
+    "err_rel_total": -0.9636,
+    "err_rel_UA": null,
+    "compatibil_total_rotunjire": false,
+    "compatibil_UA_rotunjire": true,
+    "scop_plauzibil": "ucraineni",
+    "raw_eq_csv": true
+   },
+   {
+    "luna": "2025-09",
+    "IGI": 1,
+    "Eurostat_total": 80,
+    "Eurostat_UA": 0,
+    "err_abs_total": -79,
+    "err_abs_UA": 1,
+    "err_rel_total": -0.9875,
+    "err_rel_UA": null,
+    "compatibil_total_rotunjire": false,
+    "compatibil_UA_rotunjire": true,
+    "scop_plauzibil": "ucraineni",
+    "raw_eq_csv": true
+   },
+   {
+    "luna": "2025-10",
+    "IGI": 1,
+    "Eurostat_total": 105,
+    "Eurostat_UA": 0,
+    "err_abs_total": -104,
+    "err_abs_UA": 1,
+    "err_rel_total": -0.9905,
+    "err_rel_UA": null,
+    "compatibil_total_rotunjire": false,
+    "compatibil_UA_rotunjire": true,
+    "scop_plauzibil": "ucraineni",
+    "raw_eq_csv": true
+   },
+   {
+    "luna": "2025-11",
+    "IGI": 1,
+    "Eurostat_total": 55,
+    "Eurostat_UA": 0,
+    "err_abs_total": -54,
+    "err_abs_UA": 1,
+    "err_rel_total": -0.9818,
+    "err_rel_UA": null,
+    "compatibil_total_rotunjire": false,
+    "compatibil_UA_rotunjire": true,
+    "scop_plauzibil": "ucraineni",
+    "raw_eq_csv": true
+   },
+   {
+    "luna": "2025-12",
+    "IGI": 4,
+    "Eurostat_total": 105,
+    "Eurostat_UA": 5,
+    "err_abs_total": -101,
+    "err_abs_UA": -1,
+    "err_rel_total": -0.9619,
+    "err_rel_UA": -0.2,
+    "compatibil_total_rotunjire": false,
+    "compatibil_UA_rotunjire": true,
+    "scop_plauzibil": "ucraineni",
+    "raw_eq_csv": true
+   },
+   {
+    "luna": "2026-01",
+    "IGI": 5,
+    "Eurostat_total": 80,
+    "Eurostat_UA": 5,
+    "err_abs_total": -75,
+    "err_abs_UA": 0,
+    "err_rel_total": -0.9375,
+    "err_rel_UA": 0,
+    "compatibil_total_rotunjire": false,
+    "compatibil_UA_rotunjire": true,
+    "scop_plauzibil": "ucraineni",
+    "raw_eq_csv": true
+   },
+   {
+    "luna": "2026-02",
+    "IGI": 3,
+    "Eurostat_total": 50,
+    "Eurostat_UA": 5,
+    "err_abs_total": -47,
+    "err_abs_UA": -2,
+    "err_rel_total": -0.94,
+    "err_rel_UA": -0.4,
+    "compatibil_total_rotunjire": false,
+    "compatibil_UA_rotunjire": true,
+    "scop_plauzibil": "ucraineni",
+    "raw_eq_csv": true
+   },
+   {
+    "luna": "2026-03",
+    "IGI": 3,
+    "Eurostat_total": 70,
+    "Eurostat_UA": 5,
+    "err_abs_total": -67,
+    "err_abs_UA": -2,
+    "err_rel_total": -0.9571,
+    "err_rel_UA": -0.4,
+    "compatibil_total_rotunjire": false,
+    "compatibil_UA_rotunjire": true,
+    "scop_plauzibil": "ucraineni",
+    "raw_eq_csv": true
+   },
+   {
+    "luna": "2026-04",
+    "IGI": 5,
+    "Eurostat_total": 55,
+    "Eurostat_UA": 5,
+    "err_abs_total": -50,
+    "err_abs_UA": 0,
+    "err_rel_total": -0.9091,
+    "err_rel_UA": 0,
+    "compatibil_total_rotunjire": false,
+    "compatibil_UA_rotunjire": true,
+    "scop_plauzibil": "ucraineni",
+    "raw_eq_csv": true
+   },
+   {
+    "luna": "2026-05",
+    "IGI": 1,
+    "Eurostat_total": 55,
+    "Eurostat_UA": 0,
+    "err_abs_total": -54,
+    "err_abs_UA": 1,
+    "err_rel_total": -0.9818,
+    "err_rel_UA": null,
+    "compatibil_total_rotunjire": false,
+    "compatibil_UA_rotunjire": true,
+    "scop_plauzibil": "ucraineni",
+    "raw_eq_csv": true
+   },
+   {
+    "luna": "2026-06",
+    "IGI": 6,
+    "Eurostat_total": 70,
+    "Eurostat_UA": 5,
+    "err_abs_total": -64,
+    "err_abs_UA": 1,
+    "err_rel_total": -0.9143,
+    "err_rel_UA": 0.2,
+    "compatibil_total_rotunjire": false,
+    "compatibil_UA_rotunjire": true,
+    "scop_plauzibil": "ucraineni",
+    "raw_eq_csv": true
+   },
+   {
+    "luna": "2026-07",
+    "IGI": 31,
+    "Eurostat_total": 30,
+    "Eurostat_UA": 5,
+    "err_abs_total": 1,
+    "err_abs_UA": 26,
+    "err_rel_total": 0.0333,
+    "err_rel_UA": 5.2,
+    "compatibil_total_rotunjire": true,
+    "compatibil_UA_rotunjire": false,
+    "scop_plauzibil": "total",
+    "raw_eq_csv": true
+   },
+   {
+    "luna": "2026-08",
+    "IGI": 527,
+    "Eurostat_total": 525,
+    "Eurostat_UA": 440,
+    "err_abs_total": 2,
+    "err_abs_UA": 87,
+    "err_rel_total": 0.0038,
+    "err_rel_UA": 0.1977,
+    "compatibil_total_rotunjire": true,
+    "compatibil_UA_rotunjire": false,
+    "scop_plauzibil": "total",
+    "raw_eq_csv": true
+   },
+   {
+    "luna": "2026-09",
+    "IGI": 303,
+    "Eurostat_total": 435,
+    "Eurostat_UA": 305,
+    "err_abs_total": -132,
+    "err_abs_UA": -2,
+    "err_rel_total": -0.3034,
+    "err_rel_UA": -0.0066,
+    "compatibil_total_rotunjire": false,
+    "compatibil_UA_rotunjire": true,
+    "scop_plauzibil": "ucraineni",
+    "raw_eq_csv": true
+   },
+   {
+    "luna": "2026-10",
+    "IGI": 201,
+    "Eurostat_total": 360,
+    "Eurostat_UA": 200,
+    "err_abs_total": -159,
+    "err_abs_UA": 1,
+    "err_rel_total": -0.4417,
+    "err_rel_UA": 0.005,
+    "compatibil_total_rotunjire": false,
+    "compatibil_UA_rotunjire": true,
+    "scop_plauzibil": "ucraineni",
+    "raw_eq_csv": true
+   }
+  ],
+  "toate_valorile_Eurostat_identice_cu_CSV_H1": true,
+  "luni_UA": 20,
+  "luni_total": 2,
+  "luni_ambigue": 0,
+  "luni_total_lista": [
+   "2026-07",
+   "2026-08"
+  ],
+  "luni_dupa_august_2026": [
+   "2026-09: ucraineni",
+   "2026-10: ucraineni"
+  ],
+  "mcnemar_b_c": [
+   20,
+   2
+  ],
+  "mcnemar_exact_p_unilateral": 0.00006055831909179658,
+  "mcnemar_exact_p_bilateral": 0.00012111663818359315,
+  "subestimare_2025": 0.9688,
+  "subestimare_oct_2026": 0.4417,
+  "pondere_UA_bootstrap_blocuri_IC95": {
+   "bloc_1": [
+    0.773,
+    1
+   ],
+   "bloc_3": [
+    0.727,
+    1
+   ],
+   "bloc_6": [
+    0.727,
+    1
+   ]
+  },
+  "pondere_UA": 0.9091,
+  "concluzie": "Foaia CA urmează cererile ucrainenilor 20 din 22 de luni; în iulie și august 2026 urmează totalul, iar în septembrie și octombrie 2026 revine la ucraineni. Schimbarea de acoperire este temporară, nu permanentă."
+ },
+ "cereri_totaluri": {
+  "perioada": "2022-01–2026-10",
+  "luni": 58,
+  "total_applicant_TOTAL": 27775,
+  "prima_cerere_FRST": 27065,
+  "ulterioare_SSEQ": 680,
+  "FRST_plus_SSEQ": 27745,
+  "diferenta_TOTAL_minus_suma": 30,
+  "pe_ani": {
+   "2022": 12360,
+   "2023": 10100,
+   "2024": 2400,
+   "2025": 1185,
+   "2026": 1730
+  },
+  "explicatie": "Eurostat rotunjește fiecare celulă la multiplu de 5, independent. Totalul (TOTAL) și suma categoriilor (FRST + SSEQ) diferă din rotunjire, nu din eroare; ambele cifre sunt corecte pentru definiția lor."
+ },
+ "H2": {
+  "n": 54,
+  "intercept_a": -418.92,
+  "panta_b": 1.02066,
+  "R2": 0.9917,
+  "se_clasic_a": 74.61,
+  "se_clasic_b": 0.01299,
+  "IC95_a": [
+   -568.6,
+   -269.3
+  ],
+  "IC95_b": [
+   0.9946,
+   1.0467
+  ],
+  "interpretare_diferenta": "G_t − ΔS_t = −a + (1 − b) G_t = 418.9 − 0.0207·G_t; nu sunt „419 ieșiri pe lună”, ci diferența netă medie (ieșiri minus revizuiri/ajustări), care scade ușor odată cu acordările.",
+  "test_comun_a0_b1": {
+   "F": 25.778,
+   "df": [
+    2,
+    52
+   ],
+   "p": 1.665564702945549e-8,
+   "wald_chi2": 51.556
+  },
+  "HAC": {
+   "NW_lag1": {
+    "se_a": 57.81,
+    "se_b": 0.0068,
+    "wald_chi2": 59.84,
+    "p_chi2_2df": 0
+   },
+   "NW_lag3": {
+    "se_a": 56.98,
+    "se_b": 0.007,
+    "wald_chi2": 63.72,
+    "p_chi2_2df": 0
+   },
+   "NW_lag6": {
+    "se_a": 53.85,
+    "se_b": 0.0071,
+    "wald_chi2": 71.74,
+    "p_chi2_2df": 0
+   }
+  },
+  "durbin_watson": 1.848,
+  "autocorelatie_lag1": -0.12,
+  "fara_primele_3_luni": {
+   "n": 51,
+   "a": -405.9,
+   "b": 1.0158,
+   "wald_chi2": 49.7,
+   "p_chi2_2df": 1.6102608111058685e-11
+  },
+  "scaderi_RO": 0,
+  "tranzitii_RO": 54,
+  "p_pooled": 0.1199,
+  "P_zero_binomial_pooled": 0.001010879732560302,
+  "beta_binomial": {
+   "tari": 30,
+   "medie_pondere": 0.1192,
+   "rho_supradispersie": 0.1978,
+   "alpha": 0.483,
+   "beta": 3.573,
+   "P_zero_scaderi": 0.25242564805906736
+  },
+  "raport_stoc_la_cumul_acordari": 0.9279,
+  "denumire_corecta": "raport stoc / cumul acordări (nu „rată de retenție”: nu urmărim persoane)"
+ },
+ "H4": {
+  "regula": "Fiecare valoare lunară Eurostat e rotunjită la cel mai apropiat multiplu de 5. Valorile reale sunt întregi, deci eroarea lunară e în {−2,…,2}; anual, |eroare| ≤ 12 × 2 = 24. Aproximarea continuă (±2,5 pe lună) dă 30 și supraestimează limita.",
+  "limita_intreaga": 24,
+  "limita_continua": 30,
+  "ani": [
+   {
+    "an": "2022",
+    "IGI": 12369,
+    "Eurostat": 12360,
+    "dif": 9,
+    "dif_pct": 0.07,
+    "explicabila_prin_rotunjire": true,
+    "z_original": 1.8,
+    "p_original_normal": 0.07186063822585158
+   },
+   {
+    "an": "2023",
+    "IGI": 10157,
+    "Eurostat": 10100,
+    "dif": 57,
+    "dif_pct": 0.56,
+    "explicabila_prin_rotunjire": false,
+    "z_original": 11.4,
+    "p_original_normal": 4.181190843477097e-30
+   },
+   {
+    "an": "2024",
+    "IGI": 2467,
+    "Eurostat": 2400,
+    "dif": 67,
+    "dif_pct": 2.79,
+    "explicabila_prin_rotunjire": false,
+    "z_original": 13.4,
+    "p_original_normal": 6.046315471890281e-41
+   },
+   {
+    "an": "2025",
+    "IGI": 1199,
+    "Eurostat": 1185,
+    "dif": 14,
+    "dif_pct": 1.18,
+    "explicabila_prin_rotunjire": true,
+    "z_original": 2.8,
+    "p_original_normal": 0.005110260660855864
+   }
+  ],
+  "nota_z": "Testul z original folosește o aproximare normală; pentru |dif| > 24 evenimentul are probabilitate exact 0 sub modelul de rotunjire, deci p-valorile de ordinul 1e-30 sau 1e-41 nu au sens numeric. Le păstrăm ca analiză istorică; concluzia corectă e deterministă."
+ },
+ "H5": {
+  "CA": {
+   "celule": 54,
+   "nenule": 42,
+   "mici_1_4": 34
+  },
+  "PT": {
+   "celule": 54,
+   "nenule": 54,
+   "mici_1_4": 0
+  },
+  "fisher_CA_vs_PT_p": 1.105817390604485e-18,
+  "nota": "Testul binomial original are H0: p = 0, deci orice celulă mică îl respinge; p = 1e-110 nu măsoară nimic util și nu ar trebui să intre în familia Holm. Diferența CA–PT reflectă și mărimea foarte diferită a populațiilor (zeci de cereri vs sute de mii de permise), nu dovedește o politică de protecție diferită. Pragul de 5 e un criteriu de triere, nu un prag universal de dezvăluire."
+ },
+ "scor": {
+  "componente": {
+   "D1": 66.7,
+   "D2": 25,
+   "D3": 66.7,
+   "D4": 30,
+   "D5": 64.3,
+   "D6": 46.2,
+   "D7": 50
+  },
+  "indicatori": {
+   "I1": 58.4,
+   "I2": 45.2,
+   "I3": 48.4
+  },
+  "scor_media_7": 49.843,
+  "media_3_indicatori": 50.667,
+  "D3_necalculat_plafon": 100,
+  "H7_momente_Dirichlet": {
+   "alpha_0.5": {
+    "E_analitic": 49.843,
+    "E_MC": 49.766,
+    "SD_analitic": 7.563,
+    "SD_MC": 7.573,
+    "P5": 36.33,
+    "P95": 61.41,
+    "P_peste_50": 0.5112
+   },
+   "alpha_1": {
+    "E_analitic": 49.843,
+    "E_MC": 49.776,
+    "SD_analitic": 5.672,
+    "SD_MC": 5.693,
+    "P5": 39.97,
+    "P95": 58.81,
+    "P_peste_50": 0.4982
+   },
+   "alpha_2": {
+    "E_analitic": 49.843,
+    "E_MC": 49.821,
+    "SD_analitic": 4.142,
+    "SD_MC": 4.18,
+    "P5": 42.72,
+    "P95": 56.49,
+    "P_peste_50": 0.4928
+   },
+   "alpha_5": {
+    "E_analitic": 49.843,
+    "E_MC": 49.827,
+    "SD_analitic": 2.674,
+    "SD_MC": 2.693,
+    "P5": 45.27,
+    "P95": 54.16,
+    "P_peste_50": 0.4842
+   },
+   "alpha_20": {
+    "E_analitic": 49.843,
+    "E_MC": 49.864,
+    "SD_analitic": 1.351,
+    "SD_MC": 1.357,
+    "P5": 47.6,
+    "P95": 52.07,
+    "P_peste_50": 0.4647
+   }
+  },
+  "leave_one_out": [
+   {
+    "fara": "D1",
+    "scor": 47.03
+   },
+   {
+    "fara": "D2",
+    "scor": 53.98
+   },
+   {
+    "fara": "D3",
+    "scor": 47.03
+   },
+   {
+    "fara": "D4",
+    "scor": 53.15
+   },
+   {
+    "fara": "D5",
+    "scor": 47.43
+   },
+   {
+    "fara": "D6",
+    "scor": 50.45
+   },
+   {
+    "fara": "D7",
+    "scor": 49.82
+   }
+  ],
+  "agregari_alternative": {
+   "media_aritmetica": 49.84,
+   "media_geometrica": 46.85,
+   "minimul_non_compensator": 25,
+   "mediana": 50,
+   "media_3_indicatori": 50.67,
+   "minimul_pe_indicatori": 45.2
+  },
+  "nota_MC_istoric": "Valorile 0,68 / 0,70 și 41,5–69,2 / 41,9–68,9 provin din simulări fără plafonul ODIN pe D3 (D3 = 100): pipeline.py (ponderi + praguri + coduri parțiale) și statistica.py (alt generator, alt set de perturbări). Valoarea curentă, cu plafon, e P = 0,503 și 39,7–58,8 (scripts/sensibilitate_plafon_odin.js). Simularea de aici variază doar ponderile și dă 40,0–58,8 (α = 1), aproape identic cu 39,7–58,8: incertitudinea scorului cu plafon vine aproape în întregime din ponderi; pragurile și codurile parțiale adaugă foarte puțin."
+ },
+ "D3": {
+  "luni_24": 24,
+  "luni_publicate": 24,
+  "regularitate": 1,
+  "intarziere_mediana_ultimele_12": 14,
+  "pondere_sub_30_zile_ultimele_12": 0.833,
+  "serii_aplicabile": 6,
+  "serii_structurate": 3,
+  "serii_structurate_lista": [
+   "S1",
+   "S5",
+   "S6"
+  ],
+  "variante": [
+   {
+    "v": "1. original (mediana ultimelor 12 luni + regularitate)",
+    "D3": 100,
+    "cu_plafon_ODIN": 66.7,
+    "scor": 49.84,
+    "categorie": "scăzut"
+   },
+   {
+    "v": "2. media pe publicări (scorul de întârziere pe fiecare lună)",
+    "D3": 97.2,
+    "cu_plafon_ODIN": 66.7,
+    "scor": 49.84,
+    "categorie": "scăzut"
+   },
+   {
+    "v": "3. media pe seriile aplicabile (seriile fără publicare structurată = 0)",
+    "D3": 50,
+    "scor": 47.46,
+    "categorie": "scăzut"
+   },
+   {
+    "v": "4. condiționat pe seriile produse și structurate",
+    "D3": 100,
+    "scor_daca_nu_ar_fi_plafonat": 54.6,
+    "categorie": "ridicat"
+   },
+   {
+    "v": "5. serii lipsă reprezentate explicit (= varianta 3; plafonul ODIN dă același ordin de mărime)",
+    "D3": 50,
+    "scor": 47.46,
+    "categorie": "scăzut"
+   }
+  ],
+  "concluzie": "D3 = 100 nemodificat provine din faptul că se calculează doar pe seria lunară structurată (mediana întârzierii în ultimele 12 luni ≤ 30 zile și 24/24 luni publicate). Cu seriile lipsă reprezentate explicit, D3 scade la nivelul plafonului ODIN sau sub el; plafonul D3 ≤ D1 deja captează cea mai mare parte a problemei."
+ },
+ "Shapley": {
+  "baza": 49.843,
+  "toate": 100,
+  "castig_total": 50.157,
+  "suma_Shapley": 50.157,
+  "eficienta_verificata": true,
+  "suma_castigurilor_individuale": 50.929,
+  "interventii": [
+   {
+    "id": 2,
+    "cine": "IGI",
+    "ce": "Publish the stock of refugees and beneficiaries of international protection as open data",
+    "componente": "D1 · D2",
+    "castig_individual": 7.13,
+    "Shapley": 7.14
+   },
+   {
+    "id": 3,
+    "cine": "IGI",
+    "ce": "Publish pending asylum cases (stock) as monthly open data",
+    "componente": "D1 · D2",
+    "castig_individual": 7.13,
+    "Shapley": 7.14
+   },
+   {
+    "id": 1,
+    "cine": "IGI",
+    "ce": "Publish asylum applications for all citizenships as open data, by citizenship, sex and standard age classes",
+    "componente": "D2 · D4",
+    "castig_individual": 5.47,
+    "Shapley": 5.47
+   },
+   {
+    "id": 9,
+    "cine": "INS",
+    "ce": "Publish in TEMPO the annual stateless count it already sends to Eurostat; explain how it differs from the census figure (61 vs 297)",
+    "componente": "D2 · D6 · D7",
+    "castig_individual": 4.56,
+    "Shapley": 4.57
+   },
+   {
+    "id": 4,
+    "cine": "IGI + Eurostat",
+    "ce": "Publish the temporary-protection stock, state whether it is a stock or a cumulative count, and reconcile the 2024 gap",
+    "componente": "D2 · D6",
+    "castig_individual": 4.47,
+    "Shapley": 4.48
+   },
+   {
+    "id": 0,
+    "cine": "IGI",
+    "ce": "Add a definitions sheet to every monthly open-data file: who is covered, flow or stock, rounding",
+    "componente": "D5 · D6",
+    "castig_individual": 4.7,
+    "Shapley": 4.29
+   },
+   {
+    "id": 8,
+    "cine": "IGI",
+    "ce": "Add a county or region breakdown",
+    "componente": "D4",
+    "castig_individual": 2.86,
+    "Shapley": 2.86
+   },
+   {
+    "id": 11,
+    "cine": "IGI + INS",
+    "ce": "Collect and publish a disability breakdown (Washington Group short set)",
+    "componente": "D4",
+    "castig_individual": 2.86,
+    "Shapley": 2.86
+   },
+   {
+    "id": 5,
+    "cine": "IGI",
+    "ce": "Link the data.gov.ro datasets from igi.mai.gov.ro/statistici and cite them in bulletins and reports",
+    "componente": "D7",
+    "castig_individual": 2.39,
+    "Shapley": 2.38
+   },
+   {
+    "id": 6,
+    "cine": "IGI",
+    "ce": "Announce a release calendar for the monthly files",
+    "componente": "D7",
+    "castig_individual": 2.39,
+    "Shapley": 2.38
+   },
+   {
+    "id": 12,
+    "cine": "IGI",
+    "ce": "Publish first-instance asylum decisions monthly as open data, by decision type and citizenship (today only in the annual evaluation PDF)",
+    "componente": "D2",
+    "castig_individual": 2.39,
+    "Shapley": 2.38
+   },
+   {
+    "id": 7,
+    "cine": "IGI",
+    "ce": "Add a methodology and contact note to each dataset",
+    "componente": "D5",
+    "castig_individual": 2.04,
+    "Shapley": 2.04
+   },
+   {
+    "id": 10,
+    "cine": "IGI / MAI",
+    "ce": "Keep the statistics pages reliably reachable (intermittent 502 errors during collection)",
+    "componente": "D7",
+    "castig_individual": 1.19,
+    "Shapley": 1.19
+   },
+   {
+    "id": 13,
+    "cine": "IGI + Eurostat",
+    "ce": "Reconcile the annual asylum totals with Eurostat and publish the explanation (Dublin cases, revisions)",
+    "componente": "D6",
+    "castig_individual": 1.37,
+    "Shapley": 0.96
+   }
+  ],
+  "interactiuni_perechi": [
+   {
+    "i": 0,
+    "j": 13,
+    "interactiune": -0.83
+   }
+  ],
+  "nota": "Scorul cu toate intervențiile (100) e un scenariu contrafactual sub regulile de scor actuale, nu o predicție. Suma câștigurilor individuale (50.93) diferă de câștigul combinat (50.16) prin suprapuneri: intervențiile 0 și 13 (-0.83). Valorile Shapley se adună exact la câștigul combinat."
+ },
+ "Optimizare": {
+  "ETICHETA": "SCENARIU IPOTETIC: efortul (1 publicare, 2 agregare din registre, 3 colectare nouă) e o clasificare a echipei, nu un cost oficial.",
+  "efort_ipotetic": [
+   1,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   1,
+   1,
+   3,
+   1,
+   1
+  ],
+  "risc_confidentialitate": [
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  "frontiera_Pareto": [
+   {
+    "efort": 0,
+    "scor": 49.84,
+    "interventii": [],
+    "risc_celule_mici": 0
+   },
+   {
+    "efort": 1,
+    "scor": 56.97,
+    "interventii": [
+     2
+    ],
+    "risc_celule_mici": 0
+   },
+   {
+    "efort": 2,
+    "scor": 64.11,
+    "interventii": [
+     2,
+     3
+    ],
+    "risc_celule_mici": 0
+   },
+   {
+    "efort": 3,
+    "scor": 68.81,
+    "interventii": [
+     0,
+     2,
+     3
+    ],
+    "risc_celule_mici": 0
+   },
+   {
+    "efort": 4,
+    "scor": 73.4,
+    "interventii": [
+     0,
+     2,
+     3,
+     9
+    ],
+    "risc_celule_mici": 0
+   },
+   {
+    "efort": 5,
+    "scor": 77.89,
+    "interventii": [
+     0,
+     2,
+     3,
+     4,
+     9
+    ],
+    "risc_celule_mici": 0
+   },
+   {
+    "efort": 6,
+    "scor": 80.27,
+    "interventii": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     9
+    ],
+    "risc_celule_mici": 0
+   },
+   {
+    "efort": 7,
+    "scor": 83.36,
+    "interventii": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     9
+    ],
+    "risc_celule_mici": 1
+   },
+   {
+    "efort": 8,
+    "scor": 85.74,
+    "interventii": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     9
+    ],
+    "risc_celule_mici": 1
+   },
+   {
+    "efort": 9,
+    "scor": 88.13,
+    "interventii": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     9
+    ],
+    "risc_celule_mici": 1
+   },
+   {
+    "efort": 10,
+    "scor": 90.51,
+    "interventii": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     9,
+     12
+    ],
+    "risc_celule_mici": 1
+   },
+   {
+    "efort": 11,
+    "scor": 92.56,
+    "interventii": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9,
+     12
+    ],
+    "risc_celule_mici": 1
+   },
+   {
+    "efort": 12,
+    "scor": 93.74,
+    "interventii": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     12
+    ],
+    "risc_celule_mici": 1
+   },
+   {
+    "efort": 13,
+    "scor": 95.41,
+    "interventii": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     12
+    ],
+    "risc_celule_mici": 2
+   },
+   {
+    "efort": 14,
+    "scor": 96.6,
+    "interventii": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12
+    ],
+    "risc_celule_mici": 2
+   },
+   {
+    "efort": 15,
+    "scor": 97.14,
+    "interventii": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13
+    ],
+    "risc_celule_mici": 2
+   },
+   {
+    "efort": 16,
+    "scor": 98.27,
+    "interventii": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12
+    ],
+    "risc_celule_mici": 3
+   },
+   {
+    "efort": 17,
+    "scor": 99.46,
+    "interventii": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "risc_celule_mici": 3
+   },
+   {
+    "efort": 18,
+    "scor": 100,
+    "interventii": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "risc_celule_mici": 3
+   }
+  ],
+  "buget": [
+   {
+    "buget": 3,
+    "scor": 68.81,
+    "efort": 3,
+    "interventii": [
+     0,
+     2,
+     3
+    ],
+    "risc_celule_mici": 0
+   },
+   {
+    "buget": 6,
+    "scor": 80.27,
+    "efort": 6,
+    "interventii": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     9
+    ],
+    "risc_celule_mici": 0
+   },
+   {
+    "buget": 9,
+    "scor": 88.13,
+    "efort": 9,
+    "interventii": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     9
+    ],
+    "risc_celule_mici": 1
+   },
+   {
+    "buget": 12,
+    "scor": 93.74,
+    "efort": 12,
+    "interventii": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     12
+    ],
+    "risc_celule_mici": 1
+   },
+   {
+    "buget": 15,
+    "scor": 97.14,
+    "efort": 15,
+    "interventii": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13
+    ],
+    "risc_celule_mici": 2
+   }
+  ],
+  "doar_publicare": {
+   "interventii": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    12,
+    13
+   ],
+   "scor": 88.81
+  },
+  "nota": "Scorurile sunt contrafactuale sub regulile actuale, nu predicții. Intervențiile marcate cu risc (toate cetățeniile, județe, dizabilitate) trebuie însoțite de rotunjire sau suprimare."
+ },
+ "NLP": {
+  "esantion": 40,
+  "decizie_corecta": 39,
+  "acuratete_decizie": 0.975,
+  "IC95_Wilson": [
+   0.871,
+   0.996
+  ],
+  "pe_clase_verdict": {
+   "necomparabil": {
+    "n": 28,
+    "corecte": 27,
+    "acuratete": 0.964,
+    "IC95_Wilson": [
+     0.823,
+     0.994
+    ]
+   },
+   "coerent": {
+    "n": 3,
+    "corecte": 3,
+    "acuratete": 1,
+    "IC95_Wilson": [
+     0.438,
+     1
+    ]
+   },
+   "diferență >5%": {
+    "n": 8,
+    "corecte": 8,
+    "acuratete": 1,
+    "IC95_Wilson": [
+     0.676,
+     1
+    ]
+   },
+   "diferență minoră": {
+    "n": 1,
+    "corecte": 1,
+    "acuratete": 1,
+    "IC95_Wilson": [
+     0.207,
+     1
+    ]
+   }
+  },
+  "acuratete_echilibrata_pe_clase": 0.9911,
+  "acord_valoare": {
+   "n": 40,
+   "acord": 0.875,
+   "kappa": 0.254,
+   "kappa_IC95": [
+    0,
+    0.655
+   ],
+   "PABAK": 0.75,
+   "sursa": "statistica/kappa_validare.json (coloana codorului 1 nu e în CSV-ul public)"
+  },
+  "topicuri_NMF": {
+   "calculate_pe_limba": 8,
+   "raportate": 7,
+   "motiv": "T7 (RO) conține nume de persoane din lista de autori și e retras (do no harm); de aici „8” în cod și „7” în text. Ambele sunt corecte, cu motivul scris."
+  },
+  "regula_subtotal_20pct": "nlp.py, liniile 170–172: o valoare sub 20% din totalul de referință e marcată „posibil sub-total”. Regula e circulară pentru H1: o subnumărare reală ar fi clasificată automat drept sub-populație. Corecție de interpretare: marcajul rămâne doar un semnal de triere; scopul (sub-populație sau subnumărare) se decide din textul propoziției (coloana scope_specific), nu din mărime.",
+  "nota_kappa": "Kappa 0,25 cu acord 87,5% e paradoxul prevalenței: aproape toate valorile sunt corecte la ambii codori, deci acordul așteptat e foarte mare. PABAK arată acordul ajustat; problema reală rămâne că al doilea codor e asistat de AI, nu uman."
+ },
+ "Benchmark": {
+  "ETICHETA": "VALIDARE SINTETICĂ. Rezultatele arată comportamentul regulilor pe date generate, nu performanța pe erori reale.",
+  "scop_H1": {
+   "fara_schimbare (control negativ) · UA 3–15% din total": {
+    "serii": 2000,
+    "luni_pozitive": 0,
+    "precizie": 0,
+    "recall": 0,
+    "F1": 0,
+    "rata_fals_pozitive": 0,
+    "luni_ambigue": 0,
+    "serii_cu_alarma": 0,
+    "eroare_localizare_medie_luni": null
+   },
+   "schimbare_temporara_2_luni · UA 3–15% din total": {
+    "serii": 2000,
+    "luni_pozitive": 4000,
+    "precizie": 1,
+    "recall": 1,
+    "F1": 1,
+    "rata_fals_pozitive": 0,
+    "luni_ambigue": 0,
+    "serii_cu_alarma": 2000,
+    "eroare_localizare_medie_luni": 0
+   },
+   "schimbare_permanenta · UA 3–15% din total": {
+    "serii": 2000,
+    "luni_pozitive": 21276,
+    "precizie": 1,
+    "recall": 1,
+    "F1": 1,
+    "rata_fals_pozitive": 0,
+    "luni_ambigue": 0,
+    "serii_cu_alarma": 2000,
+    "eroare_localizare_medie_luni": 0
+   },
+   "schimbare_temporara_1_luna · UA 3–15% din total": {
+    "serii": 2000,
+    "luni_pozitive": 2000,
+    "precizie": 1,
+    "recall": 1,
+    "F1": 1,
+    "rata_fals_pozitive": 0,
+    "luni_ambigue": 0,
+    "serii_cu_alarma": 2000,
+    "eroare_localizare_medie_luni": 0
+   },
+   "fara_schimbare (control negativ) · UA 50–95% din total (caz dificil, ca august 2026)": {
+    "serii": 2000,
+    "luni_pozitive": 0,
+    "precizie": 0,
+    "recall": 0,
+    "F1": 0,
+    "rata_fals_pozitive": 0,
+    "luni_ambigue": 660,
+    "serii_cu_alarma": 0,
+    "eroare_localizare_medie_luni": null
+   },
+   "schimbare_temporara_2_luni · UA 50–95% din total (caz dificil, ca august 2026)": {
+    "serii": 2000,
+    "luni_pozitive": 4000,
+    "precizie": 1,
+    "recall": 0.9875,
+    "F1": 0.9937,
+    "rata_fals_pozitive": 0,
+    "luni_ambigue": 575,
+    "serii_cu_alarma": 1992,
+    "eroare_localizare_medie_luni": 0.009
+   },
+   "schimbare_permanenta · UA 50–95% din total (caz dificil, ca august 2026)": {
+    "serii": 2000,
+    "luni_pozitive": 20985,
+    "precizie": 1,
+    "recall": 0.9852,
+    "F1": 0.9925,
+    "rata_fals_pozitive": 0,
+    "luni_ambigue": 652,
+    "serii_cu_alarma": 2000,
+    "eroare_localizare_medie_luni": 0.023
+   },
+   "schimbare_temporara_1_luna · UA 50–95% din total (caz dificil, ca august 2026)": {
+    "serii": 2000,
+    "luni_pozitive": 2000,
+    "precizie": 1,
+    "recall": 0.9825,
+    "F1": 0.9912,
+    "rata_fals_pozitive": 0,
+    "luni_ambigue": 682,
+    "serii_cu_alarma": 1965,
+    "eroare_localizare_medie_luni": 0
+   }
+  },
+  "coerenta_H4_D6": {
+   "discrepanta_0": {
+    "regula_determinista_peste_24": 0,
+    "regula_relativa_peste_2pct": 0
+   },
+   "discrepanta_10": {
+    "regula_determinista_peste_24": 0.0013,
+    "regula_relativa_peste_2pct": 0.0023
+   },
+   "discrepanta_25": {
+    "regula_determinista_peste_24": 0.521,
+    "regula_relativa_peste_2pct": 0.2597
+   },
+   "discrepanta_50": {
+    "regula_determinista_peste_24": 1,
+    "regula_relativa_peste_2pct": 0.9993
+   },
+   "discrepanta_100": {
+    "regula_determinista_peste_24": 1,
+    "regula_relativa_peste_2pct": 1
+   }
+  },
+  "stoc_vs_cumul_H2": {
+   "iesiri_0": {
+    "P_zero_scaderi": 1
+   },
+   "iesiri_0.005": {
+    "P_zero_scaderi": 0.9293
+   },
+   "iesiri_0.01": {
+    "P_zero_scaderi": 0.0037
+   },
+   "iesiri_0.02": {
+    "P_zero_scaderi": 0
+   },
+   "iesiri_0.04": {
+    "P_zero_scaderi": 0
+   }
+  },
+  "interpretare": "Regula de compatibilitate cu rotunjirea detectează și schimbările temporare de o lună (spre deosebire de un singur punct de ruptură PELT). Regula deterministă (|dif| > 24) nu dă alarme false sub rotunjire pură, dar ratează discrepanțe mici; regula de 2% depinde de volumul anual. „Zero scăderi” apare și la un stoc adevărat cu ieșiri mici, deci singură nu dovedește un cumul."
+ },
+ "teste": {
+  "total": 15,
+  "trecute": 15,
+  "lista": [
+   {
+    "test": "Componentele sunt în [0, 100]",
+    "trecut": true,
+    "detaliu": "66.7, 25, 66.7, 30, 64.3, 46.2, 50"
+   },
+   {
+    "test": "Plafon ODIN: D3 ≤ D1",
+    "trecut": true,
+    "detaliu": "66.7 ≤ 66.7"
+   },
+   {
+    "test": "Scorul = media celor 7 componente",
+    "trecut": true,
+    "detaliu": 49.8429
+   },
+   {
+    "test": "Indicatorii = media componentelor",
+    "trecut": true,
+    "detaliu": "{\"I1\":58.4,\"I2\":45.2,\"I3\":48.4}"
+   },
+   {
+    "test": "Invarianță la permutarea țărilor de coerență",
+    "trecut": true,
+    "detaliu": "ordinea verificărilor C01–C13 inversată"
+   },
+   {
+    "test": "Invarianță la duplicarea unei verificări? (nu: o verificare dublată schimbă D6, deci duplicatele trebuie eliminate la intrare)",
+    "trecut": true,
+    "detaliu": "test de sensibilitate: confirmă că D6 nu e invariant la duplicate"
+   },
+   {
+    "test": "Monotonie: fiecare intervenție nu scade scorul",
+    "trecut": true,
+    "detaliu": "4.7, 5.47, 7.13, 7.13, 4.47, 2.39, 2.39, 2.04, 2.86, 4.56, 1.19, 2.86, 2.39, 1.37"
+   },
+   {
+    "test": "Monotonie pe toate cele 16.384 de combinații (adăugarea unei intervenții nu scade scorul)",
+    "trecut": true,
+    "detaliu": ""
+   },
+   {
+    "test": "Momente Dirichlet: media MC = media analitică (±0,2)",
+    "trecut": true,
+    "detaliu": "49.776 vs 49.843"
+   },
+   {
+    "test": "Momente Dirichlet: SD MC = SD analitic (±3%)",
+    "trecut": true,
+    "detaliu": "5.693 vs 5.672"
+   },
+   {
+    "test": "Shapley: suma = câștigul combinat",
+    "trecut": true,
+    "detaliu": "50.157 = 50.157"
+   },
+   {
+    "test": "H1: valorile Eurostat din CSV = extrasul brut",
+    "trecut": true,
+    "detaliu": "22 de luni"
+   },
+   {
+    "test": "H1: McNemar unilateral ≈ 6,06e-5 și bilateral ≈ 1,21e-4",
+    "trecut": true,
+    "detaliu": "0.00006055831909179658 / 0.00012111663818359315"
+   },
+   {
+    "test": "H2: panta și interceptul reproduc statistica.py",
+    "trecut": true,
+    "detaliu": "1.0206639527298622, -418.9217116052214"
+   },
+   {
+    "test": "Scorul de bază = 49,8",
+    "trecut": true,
+    "detaliu": 49.843
+   }
+  ]
+ }
+}

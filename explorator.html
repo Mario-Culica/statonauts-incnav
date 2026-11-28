@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Explorează accesibilitatea datelor despre refugiați și apatrizi. Compară 31 de țări, patru indicatori și sursele publice din România.">
+<meta name="description" content="Explorează accesibilitatea datelor despre refugiați și apatrizi. Compară 31 de țări, diagnosticul de canal și sursele publice din România.">
 <meta name="theme-color" content="#0b625b">
 <title>Statonauts — Date care fac oamenii vizibili</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -18,8 +18,8 @@
 <aside class="sidebar" aria-label="Navigare principală">
 <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">s<span>·</span></span><span>statonauts<small>INCNAV · DATA EXPLORER</small></span></a>
 <div class="workspace-label">SPAȚIUL DE ANALIZĂ</div><a class="home-link" href="index.html">Pagina de pornire</a>
-<nav class="side-nav"><a href="#start" class="active">Privire de ansamblu</a><a href="#harta">Explorează România</a><a href="#ue">Compară țările</a><a href="#cos">Statistici și surse</a><a href="#scanner">Scannerul FAIR</a><a href="#d1">Cei patru indicatori</a><a href="#protectie">Protecția datelor</a><a href="#scor">Simulează indicele</a><a href="#codare">Codează o țară</a><a href="#metoda">Metoda exploratorului</a><a href="laborator.html">Laborator · scorul D1–D7</a><a href="analiza.html">Analiza completă · teste și grafice</a><a href="surse.html">Biblioteca de dovezi</a></nav>
-<div class="sidebar-bottom"><div class="pilot-label">PILOT ROMÂNIA</div><p>Mai multă vizibilitate.<br>Decizii mai bine informate.</p><a href="metodologie.html">Metodologie</a><br><a href="surse.html">Biblioteca de surse</a><span>UNHCR Datathon 2026</span></div>
+<nav class="side-nav"><a href="#start" class="active">Privire de ansamblu</a><a href="#harta">Explorează România</a><a href="#ue">Compară țările</a><a href="#cos">Statistici și surse</a><a href="#scanner">Scannerul FAIR</a><a href="#d1">Diagnosticul de canal</a><a href="#protectie">Protecția datelor</a><a href="#scor">Simulează indicele</a><a href="#codare">Codează o țară</a><a href="#metoda">Metoda exploratorului</a><a href="laborator.html">Laborator · scorul, 3 indicatori</a><a href="analiza.html">Analiza completă · teste și grafice</a><a href="surse.html">Biblioteca de dovezi</a></nav>
+<div class="sidebar-bottom"><div class="pilot-label">PILOT ROMÂNIA</div><p>Mai multă vizibilitate.<br>Decizii mai bine informate.</p><a href="metodologie.html">Metodologie</a><br><a href="surse.html">Biblioteca de surse</a><br><a href="politici.html">Propuneri de politici</a><br><a href="ua.html" lang="uk">Коротко українською · EN</a><br><a href="juriu.html" lang="en">For the jury</a><br><a href="reproducere.html">Reproducere în browser</a><span>UNHCR Datathon 2026</span></div>
 </aside>
 <main class="wrap" id="main-content">
 <div class="topbar"><span class="breadcrumb"><a href="index.html">Acasă</a> <span>/</span> <b id="contextCountry">România</b></span><div class="top-actions"><span class="snapshot">Snapshot · 24 nov. 2026</span><button class="btn icon-btn" id="themeToggle" aria-label="Activează tema întunecată">Temă întunecată</button></div></div>
@@ -32,7 +32,7 @@
     <div class="ctl"><label for="selY">Anul de referință</label><select id="selY"><option>2022</option><option>2023</option><option>2024</option><option>2025</option><option selected>2026</option></select></div>
     <p class="ctl-note" id="ctlNote"></p>
   </div>
-  <p class="framework-note"><b>Comparația canalelor · C1–C4, 13 statistici.</b> Aici aceleași statistici sunt notate o dată pe canalul național și o dată pe cel internațional (Eurostat, UNHCR), ca să se vadă decalajul dintre ele. Scorul dimensiunii IncNav pentru România este unul singur, <a href="laborator.html">D1–D7 = 49,8</a>; C1–C4 sunt instrumentul de diagnostic din spatele lui D1, D2, D3 și D4.</p><div class="overview-label"><h2>Imaginea de ansamblu</h2><span id="analysisContext">România · 2026</span></div><div class="gap" id="gapBox"></div><div class="panel overview-chart"><div class="chart-heading"><div><h3>Patru perspective asupra datelor</h3><p class="muted">Indicatori individuali, înainte de plafonarea în indicele de canal.</p></div><div class="legend"><span><i class="sw" style="background:var(--c0)"></i>Național</span><span><i class="sw" style="background:var(--accent)"></i>Internațional</span></div></div><div id="overviewIndicators" class="overview-indicators"></div></div>
+  <p class="framework-note"><b>Diagnosticul de canal · C1–C4, 13 statistici.</b> Aici aceleași statistici sunt notate o dată pe canalul național și o dată pe cel internațional (Eurostat, UNHCR), ca să se vadă decalajul dintre ele. Scorul dimensiunii IncNav pentru România este unul singur, <a href="laborator.html">49,8, din 3 indicatori</a> (I1 Disponibilitate și găsire, I2 Format deschis și documentat, I3 Actualitate și detaliu); C1–C4 sunt partea de canal a diagnosticului din spatele componentelor D1, D2, D3 și D4. Cealaltă parte a diagnosticului e limba (C5).</p><div class="overview-label"><h2>Imaginea de ansamblu</h2><span id="analysisContext">România · 2026</span></div><div class="gap" id="gapBox"></div><div class="panel overview-chart"><div class="chart-heading"><div><h3>Patru perspective asupra datelor</h3><p class="muted">Indicatori individuali, înainte de plafonarea în indicele de canal.</p></div><div class="legend"><span><i class="sw" style="background:var(--c0)"></i>Național</span><span><i class="sw" style="background:var(--accent)"></i>Internațional</span></div></div><div id="overviewIndicators" class="overview-indicators"></div></div>
   <div class="qs" id="qs"></div>
   <nav class="toc" aria-label="Salt la un indicator">
     <a href="#harta">Harta României</a><a href="#cos">Coșul EGRISS</a><a href="#scanner">Scannerul</a><a href="#d1">Disponibilitate</a><a href="#d2">Format și metadate</a><a href="#d3">Actualitate</a><a href="#d4">Dezagregare</a><a href="#protectie">Protecție</a><a href="#scor">Indice</a><a href="#ue">31 de țări</a><a href="#codare">Codează o țară</a><a href="#metoda">Metodă</a>
@@ -48,7 +48,7 @@
   <div id="mapOn" style="display:grid;gap:14px">
     <div class="toolbar">
       <div class="ctl"><label for="selJ">Orașul sau județul</label><select id="selJ" style="border:1px solid var(--line);background:var(--surface);padding:7px 10px;border-radius:6px;min-width:260px"><option value="">Toată țara</option></select></div>
-      <div class="ctl"><label>Ce colorează harta</label><div class="seg" role="group" aria-label="Strat"><button id="lyA" aria-pressed="true">Ucraineni înregistrați la ANOFM</button><button id="lyC" aria-pressed="false">Centre IGI de cazare</button><button id="lyS" aria-pressed="false">Apatrizi, recensământ 2021</button></div></div>
+      <div class="ctl"><label>Ce colorează harta</label><div class="seg" role="group" aria-label="Strat"><button id="lyA" aria-pressed="true">Ucraineni înregistrați la ANOFM</button><button id="lyC" aria-pressed="false">Centre IGI de cazare</button><button id="lyS" aria-pressed="false">Apatrizi, recensământ 2021</button><button id="lyP" aria-pressed="false">Permise PT (UNHCR)</button><button id="lyG" aria-pressed="false">Contracte de muncă (Guvern)</button></div></div>
       <button class="btn" id="mapReset" style="align-self:end">Toată țara</button>
     </div>
     <div class="mapgrid">
@@ -56,7 +56,7 @@
         <div class="legend" id="mapLegend" style="margin-top:8px"></div></div>
       <div class="panel" id="jInfo" style="display:grid;gap:12px;align-content:start"></div>
     </div>
-    <p class="src">Granițe: Eurostat GISCO, NUTS 3 (2021). ANOFM: cetățeni ucraineni înregistrați la agențiile județene, cumulat 24.02.2022–31.08.2026; raportul numește doar primele 12 județe (<a href="https://www.anofm.ro/wp-content/uploads/2026/09/Situatia-incadrarii-cetatenilor-ucraineni_31-august-2026.pdf" target="_blank" rel="noopener">PDF</a>). Centre IGI: INS Tempo TCF0311, capacitate de cazare 2024; localități din <a href="https://igi.mai.gov.ro/wp-content/uploads/2026/05/ANALIZA-IGI-PENTRU-ANUL-2025-SITE.pdf" target="_blank" rel="noopener">Analiza IGI 2025</a>, care dă și ponderile cererilor de permis PT pe 4 județe. Apatrizi: <a href="https://www.recensamantromania.ro/wp-content/uploads/2023/05/Tabel-1.18.xls" target="_blank" rel="noopener">INS, Recensământul 2021, tabelul 1.18</a>. Elevi: clasamentul județelor din datele Ministerului Educației, preluat de Edupedu (2023).</p>
+    <p class="src">Granițe: Eurostat GISCO, NUTS 3 (2021). ANOFM: cetățeni ucraineni înregistrați la agențiile județene, cumulat 24.02.2022–31.10.2026; raportul numește doar primele 12 județe (<a href="https://www.anofm.ro/wp-content/uploads/2026/11/Situatia-incadrarii-cetatenilor-ucraineni_31-octombrie-2026.pdf" target="_blank" rel="noopener">PDF</a>). Centre IGI: INS Tempo TCF0311, capacitate de cazare 2024; localități din <a href="https://igi.mai.gov.ro/wp-content/uploads/2026/05/ANALIZA-IGI-PENTRU-ANUL-2025-SITE.pdf" target="_blank" rel="noopener">Analiza IGI 2025</a>, care dă și ponderile cererilor de permis PT pe 4 județe. Apatrizi: <a href="https://www.recensamantromania.ro/wp-content/uploads/2023/05/Tabel-1.18.xls" target="_blank" rel="noopener">INS, Recensământul 2021, tabelul 1.18</a>. Elevi: clasamentul județelor din datele Ministerului Educației, preluat de Edupedu (2023).</p>
   </div>
 </section>
 
@@ -188,7 +188,7 @@
 <section id="scor">
   <div class="sec-head">
     <h2>Indicele de canal</h2>
-    <p class="muted">Media celor patru indicatori de canal, apoi poarta de protecție. Indicele compară canalele între ele; nu este scorul dimensiunii (acela este D1–D7). C2 și C3 se calculează pe statisticile disponibile, cum cere UNHCR, dar în indice nu pot depăși C1. Regula vine din ODIN (fișa ODD 17.18.1): un element nu poate avea o valoare mai mare decât acoperirea, ca să nu fie umflat de câteva statistici bine publicate. Categoriile IncNav sunt: sub 25 foarte scăzut, 25–49 scăzut, 50–74 ridicat, 75 sau peste foarte ridicat. Aceleași praguri se aplică fiecărui indicator, pentru că toți sunt ponderi dintr-un total (din coș, din celule sau din punctajul maxim), deci 75 înseamnă peste tot „trei sferturi din ce ar trebui”.</p>
+    <p class="muted">Media celor patru indicatori de canal, apoi poarta de protecție. Indicele compară canalele între ele; nu este scorul dimensiunii (acela vine din cei 3 indicatori, I1–I3). C2 și C3 se calculează pe statisticile disponibile, cum cere UNHCR, dar în indice nu pot depăși C1. Regula vine din ODIN (fișa ODD 17.18.1): un element nu poate avea o valoare mai mare decât acoperirea, ca să nu fie umflat de câteva statistici bine publicate. Categoriile IncNav sunt: sub 25 foarte scăzut, 25–49 scăzut, 50–74 ridicat, 75 sau peste foarte ridicat. Aceleași praguri se aplică fiecărui indicator, pentru că toți sunt ponderi dintr-un total (din coș, din celule sau din punctajul maxim), deci 75 înseamnă peste tot „trei sferturi din ce ar trebui”.</p>
   </div>
   <div class="score" id="scoreBox"></div>
   <div class="grid2">
@@ -278,7 +278,7 @@
     <div class="panel" style="display:grid;gap:10px">
       <h3>Pe ce se sprijină</h3>
       <ul class="clean">
-        <li><b>IncNav:</b> C1 și C2 corespund celor doi indicatori ilustrativi din Background paper, cu numărător și numitor explicite. C3 și C4 răspund la celelalte două întrebări din Task Outline. În scorul dimensiunii, ei intră în D1, D2 + D5, D3 și D4.</li>
+        <li><b>IncNav:</b> C1 și C2 corespund celor doi indicatori ilustrativi din Background paper, cu numărător și numitor explicite. C3 și C4 răspund la celelalte două întrebări din Task Outline. În scor, ei intră în componentele D1 (indicatorul I1), D2 + D5 (I2), D3 și D4 (I3).</li>
         <li><b>EGRISS:</b> coșul de 13 statistici urmează populațiile și statisticile de bază din IRRS și IROSS.</li>
         <li><b>ODD 17.18.1 (ODIN):</b> preluăm logica acoperire plus deschidere, regula majorității pentru seriile lunare și trimestriale și geografia la primul nivel administrativ.</li>
         <li><b>Ținta ODD 17.18:</b> cere date dezagregate după statutul migratoriu, care justifică C4.</li>
@@ -313,7 +313,7 @@
       <a href="https://api.unhcr.org/population/v1/population/?coa=ROM&yearFrom=2018&yearTo=2025" target="_blank" rel="noopener">UNHCR Population API</a>,
       <a href="https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari" target="_blank" rel="noopener">IGI pe data.gov.ro</a>,
       <a href="http://statistici.insse.ro:8077/tempo-online/" target="_blank" rel="noopener">INS Tempo Online</a>,
-      <a href="https://www.anofm.ro/wp-content/uploads/2026/09/Situatia-incadrarii-cetatenilor-ucraineni_31-august-2026.pdf" target="_blank" rel="noopener">ANOFM</a>,
+      <a href="https://www.anofm.ro/wp-content/uploads/2026/11/Situatia-incadrarii-cetatenilor-ucraineni_31-octombrie-2026.pdf" target="_blank" rel="noopener">ANOFM</a>,
       <a href="https://asylumineurope.org/wp-content/uploads/2026/06/AIDA-RO_2025-Update.pdf" target="_blank" rel="noopener">AIDA România 2025</a>,
       <a href="https://igi.mai.gov.ro/1-200-de-cereri-de-azil-depuse-in-anul-2025/" target="_blank" rel="noopener">IGI, comunicat anual 2025</a>,
       <a href="https://igi.mai.gov.ro/in-primul-trimestru-al-acestui-an-politistii-de-imigrari-au-inregistrat-peste-200-de-cereri-de-azil-si-au-emis-reemis-peste-8600-de-permise-de-sedere-pentru-beneficiarii-de-protectie-temporara/" target="_blank" rel="noopener">IGI, comunicat T1 2026</a>,

@@ -1,0 +1,75 @@
+{
+ "coder2": "AI-assisted independent second pass (Claude, Anthropic), not a second human coder. Coder 2 checked four figures whose value lay outside the stored text window against the source PDF page.",
+ "N6_extraction": {
+  "value_correct": {
+   "n": 40,
+   "agreement": 0.875,
+   "kappa": 0.254,
+   "kappa_CI95_bootstrap": [
+    0.0,
+    0.655
+   ]
+  },
+  "year_correct": {
+   "n": 30,
+   "agreement": 1.0,
+   "kappa": 1.0,
+   "kappa_CI95_bootstrap": [
+    1.0,
+    1.0
+   ]
+  },
+  "audit_decision_correct": {
+   "n": 40,
+   "agreement": 0.975,
+   "kappa": 0.655,
+   "kappa_CI95_bootstrap": [
+    0.0,
+    1.0
+   ]
+  },
+  "coder2_precision": {
+   "value": 0.975,
+   "year": 0.933,
+   "audit_decision": 0.95
+  },
+  "disagreements": [
+   14,
+   18,
+   20,
+   23,
+   35,
+   39
+  ],
+  "reading": "Year and audit decision agree well. 'Value correct' was read differently: coder 1 also judged whether the number measures the stated metric (e.g. decisions vs applications); coder 2 judged whether the number was read correctly, and verified two values coder 1 could not see in the truncated window. A future codebook should separate 'number read correctly' from 'right metric'."
+ },
+ "H6_data_use": {
+  "rule_v1_attributed_vs_coder2": {
+   "n": 50,
+   "agreement": 0.72,
+   "kappa": 0.0,
+   "kappa_CI95_bootstrap": [
+    0.0,
+    0.0
+   ]
+  },
+  "rule_v1_false_positives": 14,
+  "coder2_statistical_statements": 4,
+  "rule_v2_statistical_vs_coder2": {
+   "n": 50,
+   "agreement": 1.0,
+   "kappa": 1.0,
+   "kappa_CI95_bootstrap": [
+    1.0,
+    1.0
+   ]
+  },
+  "rule_v2_attributed_vs_coder2": {
+   "n": 50,
+   "agreement": 1.0,
+   "kappa": 1.0,
+   "kappa_CI95_bootstrap": null
+  },
+  "reading": "v1 counted any number near an FDP term and any 'IGI' as a source; all 14 v1 attributions were 'Responsabil: MAI prin IGI' action-plan fields, and only 4 of 50 sentences were statistical statements. v2 (analysis/data_use_rules.py) matches coder 2 on this sample. It was tuned on the same sample, so a fresh sample is needed for an unbiased estimate."
+ }
+}

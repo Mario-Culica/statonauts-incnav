@@ -1,0 +1,566 @@
+{
+ "note": "Analize v2 (audit 28.11.2026). Rezultatele sintetice sunt marcate SINTETIC.",
+ "erori": {},
+ "A1_H1_modele_schimbare": {
+  "pseudocount_0.5": {
+   "modele": {
+    "fara_schimbare": {
+     "k": 1,
+     "sse": 34.248,
+     "BIC": 12.828
+    },
+    "schimbare_permanenta": {
+     "k": 3,
+     "sse": 6.658,
+     "ruptura": "2026-07",
+     "BIC": -17.02
+    },
+    "schimbare_temporara": {
+     "k": 4,
+     "sse": 6.658,
+     "fereastra": [
+      "2026-07",
+      "2026-10"
+     ],
+     "BIC": -13.929
+    },
+    "doua_rupturi_trei_regimuri": {
+     "k": 5,
+     "sse": 4.669,
+     "rupturi": [
+      "2026-07",
+      "2026-09"
+     ],
+     "BIC": -18.645
+    }
+   },
+   "model_ales_BIC": "doua_rupturi_trei_regimuri",
+   "CUSUM_max_luna": "2026-10",
+   "CUSUM_max": 15.15,
+   "luni_semnal_pozitiv": [
+    "2026-07",
+    "2026-08"
+   ]
+  },
+  "pseudocount_1.0": {
+   "modele": {
+    "fara_schimbare": {
+     "k": 1,
+     "sse": 33.492,
+     "BIC": 12.337
+    },
+    "schimbare_permanenta": {
+     "k": 3,
+     "sse": 6.162,
+     "ruptura": "2026-07",
+     "BIC": -18.724
+    },
+    "schimbare_temporara": {
+     "k": 4,
+     "sse": 6.162,
+     "fereastra": [
+      "2026-07",
+      "2026-10"
+     ],
+     "BIC": -15.633
+    },
+    "doua_rupturi_trei_regimuri": {
+     "k": 5,
+     "sse": 4.274,
+     "rupturi": [
+      "2026-07",
+      "2026-09"
+     ],
+     "BIC": -20.591
+    }
+   },
+   "model_ales_BIC": "doua_rupturi_trei_regimuri",
+   "CUSUM_max_luna": "2026-10",
+   "CUSUM_max": 15.07,
+   "luni_semnal_pozitiv": [
+    "2026-07",
+    "2026-08"
+   ]
+  },
+  "pseudocount_5.0": {
+   "modele": {
+    "fara_schimbare": {
+     "k": 1,
+     "sse": 22.287,
+     "BIC": 3.376
+    },
+    "schimbare_permanenta": {
+     "k": 3,
+     "sse": 4.127,
+     "ruptura": "2026-07",
+     "BIC": -27.544
+    },
+    "schimbare_temporara": {
+     "k": 4,
+     "sse": 4.127,
+     "fereastra": [
+      "2026-07",
+      "2026-10"
+     ],
+     "BIC": -24.453
+    },
+    "doua_rupturi_trei_regimuri": {
+     "k": 5,
+     "sse": 2.752,
+     "rupturi": [
+      "2026-07",
+      "2026-09"
+     ],
+     "BIC": -30.274
+    }
+   },
+   "model_ales_BIC": "doua_rupturi_trei_regimuri",
+   "CUSUM_max_luna": "2026-10",
+   "CUSUM_max": 12.59,
+   "luni_semnal_pozitiv": [
+    "2026-07",
+    "2026-08"
+   ]
+  },
+  "PELT_sensibilitate": {
+   "pen_0.25x_min1": [
+    "2025-06",
+    "2025-12",
+    "2026-07",
+    "2026-08"
+   ],
+   "pen_0.25x_min2": [
+    "2025-06",
+    "2025-12",
+    "2026-07"
+   ],
+   "pen_0.25x_min3": [
+    "2025-06",
+    "2025-12",
+    "2026-07"
+   ],
+   "pen_0.5x_min1": [
+    "2026-07"
+   ],
+   "pen_0.5x_min2": [
+    "2026-07"
+   ],
+   "pen_0.5x_min3": [
+    "2026-07"
+   ],
+   "pen_1x_min1": [
+    "2026-07"
+   ],
+   "pen_1x_min2": [
+    "2026-07"
+   ],
+   "pen_1x_min3": [
+    "2026-07"
+   ],
+   "pen_2x_min1": [
+    "2026-07"
+   ],
+   "pen_2x_min2": [
+    "2026-07"
+   ],
+   "pen_2x_min3": [
+    "2026-07"
+   ]
+  },
+  "indicator_binar_mai_aproape_de_total": {
+   "luni_1": [
+    "2026-07",
+    "2026-08"
+   ],
+   "luni": 22,
+   "model_fereastra_temporara_SSE": 0.0
+  },
+  "interpretare": "Pe semnalul de mărime, BIC alege două rupturi (iulie și septembrie 2026): un episod iulie–august apropiat de total, apoi un regim din nou apropiat de cererile ucrainenilor, dar cu ponderea ucrainenilor mult mai mare decât înainte. Pe indicatorul binar (mai aproape de total decât de UA), doar iulie și august sunt 1: o fereastră temporară de două luni. O singură ruptură PELT descrie greșit episodul ca permanent."
+ },
+ "A2_H2_stoc_flux": {
+  "n": 54,
+  "a": -418.9217116052205,
+  "b": 1.0206639527298622,
+  "IC95_a": [
+   -568.6296861335718,
+   -269.21373707686917
+  ],
+  "IC95_b": [
+   0.9946040408153631,
+   1.0467238646443613
+  ],
+  "test_comun_F": 25.777855502508153,
+  "test_comun_p": 1.665564702945632e-08,
+  "HAC_lag1": {
+   "se_a": 57.810543925159635,
+   "se_b": 0.006786877269246964,
+   "wald": 59.83741768112569,
+   "p": 1.0150088872428964e-13
+  },
+  "HAC_lag3": {
+   "se_a": 56.980450788396055,
+   "se_b": 0.007002818072477449,
+   "wald": 63.71505943352035,
+   "p": 1.460328755185013e-14
+  },
+  "HAC_lag6": {
+   "se_a": 53.85442653143541,
+   "se_b": 0.007105151449784349,
+   "wald": 71.7440190820208,
+   "p": 2.63623548506754e-16
+  },
+  "Breusch_Pagan_p": 0.6871281429033274,
+  "Ljung_Box_p": {
+   "6": 0.9738078193753354,
+   "12": 0.9856591412330642
+  },
+  "Cook_max": {
+   "luna": "2026-09",
+   "D": 0.2168156457362449,
+   "prag_4_n": 0.07407407407407407
+  },
+  "fara_influente": {
+   "n": 51,
+   "a": -393.5268262461282,
+   "b": 1.0223852431811633,
+   "p_comun": 1.1239025465848001e-13
+  },
+  "sup_F_Chow": {
+   "F": 9.19065641557594,
+   "luna": "2025-06",
+   "nota": "valoare critică Andrews (5%, 2 parametri, 15%) ≈ 11,7"
+  },
+  "identitate": "S_t = S_{t−1} + G_t − E_t + A_t. Datele agregate identifică doar G_t − ΔS_t = E_t − A_t (ieșiri nete de ajustări), nu ieșirile separat.",
+  "interpretare": "Testul comun respinge modelul de cumul pur (a = 0, b = 1) și cu erori HAC. Asta e dovadă împotriva unui cumul pur, nu dovada unei erori de date: diferența medie de ~419/lună poate fi ieșiri reale, revizuiri sau ajustări administrative.",
+  "beta_binomial_ML": {
+   "alpha": 0.8972014710700872,
+   "beta": 6.195430121519206,
+   "tari": 30,
+   "P_zero_scaderi_RO": 0.12917846994246715,
+   "binomial_pooled_P": 0.0010108797325603176,
+   "interpretare": "Cu eterogenitatea dintre țări modelată, zero scăderi în 54 de luni nu mai e un eveniment rar; H2a se slăbește de la „puternic” la „exploratoriu”."
+  }
+ },
+ "A3_H3_loturi": {
+  "fisiere_saptamanale": 83,
+  "date_distincte": 22,
+  "fisiere_lunare": 27,
+  "dif_mediane_saptamanal_minus_lunar": 7.0,
+  "IC95_bootstrap_pe_loturi": [
+   -8.0,
+   18.0
+  ],
+  "MW_nivel_fisier_p": 0.5316997791923533,
+  "MW_nivel_lot_p": 0.13390385678910843,
+  "n_loturi": 22,
+  "interpretare": "Cele 83 de fișiere săptămânale vin în 22 de loturi; testul pe fișiere tratează loturile ca observații independente (pseudoreplicare). Pe loturi, diferența rămâne nesemnificativă, iar intervalul include 0: nu putem spune că publicarea săptămânală e mai lentă, dar nici că e la fel de rapidă."
+ },
+ "A4_H5_confidentialitate_utilitate_SINTETIC": {
+  "tabel_mic_ca_foaia_CA": {
+   "brut_celule_mici_publicate": 34.612,
+   "suprimare_primara_celule_recuperabile_din_totaluri": 0.192,
+   "complementara_pondere_celule_pierdute": 0.645,
+   "rotunjire5_MAE_celula": 1.037,
+   "rotunjire5_eroare_total_rand": 3.861,
+   "rotunjire_aleatoare_MAE_celula": 1.388,
+   "rotunjire_aleatoare_eroare_total_rand": 4.376,
+   "rotunjire5_celule_mici_exacte": 0.0
+  },
+  "tabel_mare_ca_foaia_PT": {
+   "brut_celule_mici_publicate": 0.03,
+   "suprimare_primara_celule_recuperabile_din_totaluri": 0.06,
+   "complementara_pondere_celule_pierdute": 0.002,
+   "rotunjire5_MAE_celula": 1.207,
+   "rotunjire5_eroare_total_rand": 3.558,
+   "rotunjire_aleatoare_MAE_celula": 1.605,
+   "rotunjire_aleatoare_eroare_total_rand": 4.671,
+   "rotunjire5_celule_mici_exacte": 0.0
+  },
+  "ETICHETA": "SINTETIC: tabele generate (Poisson–Gamma), fără nicio legătură cu persoane reale.",
+  "interpretare": "Suprimarea primară singură lasă celule recuperabile din totaluri; complementara le protejează, dar pierde o parte mare din tabel când valorile sunt mici. Rotunjirea la 5 protejează celulele mici cu pierdere mică pe tabele mari, dar mare relativ pe tabele mici; rotunjirea aleatoare e nedeplasată pe totaluri. Pragul de 5 e un criteriu de triere, nu un prag universal."
+ },
+ "A5_H7_incertitudine": {
+  "componente": {
+   "D1": 66.7,
+   "D2": 25.0,
+   "D3": 66.7,
+   "D4": 30.0,
+   "D5": 64.3,
+   "D6": 46.2,
+   "D7": 50.0
+  },
+  "praguri": {
+   "prag_45": 0.8011,
+   "prag_47.5": 0.67065,
+   "prag_50": 0.5068,
+   "prag_52.5": 0.33965,
+   "prag_55": 0.19105
+  },
+  "varianta": {
+   "doar_ponderi": 31.97500094087631,
+   "doar_codare": 0.9153677536722494,
+   "ambele": 33.56315272577617,
+   "pondere_ponderi": 0.9526816864352503,
+   "pondere_codare": 0.027272996704187924
+  },
+  "nota": "Corelațiile Spearman pondere–scor nu sunt contribuții cauzale independente: ponderile Dirichlet sunt dependente (suma 1). Descompunerea de mai sus e aproximativă (interacțiunile intră în „ambele”). Intervalul 39,7–58,9 e un interval de incertitudine metodologică, nu un interval de încredere statistic."
+ },
+ "A6_E5_Kitagawa": {
+  "ani": [
+   2022,
+   2025
+  ],
+  "rata_bruta": [
+   0.24750000000000003,
+   0.5409090909090909
+  ],
+  "schimbare": 0.29340909090909084,
+  "efect_compozitie": 0.2280090821441253,
+  "efect_rate_in_cetatenii": 0.06540000876496559,
+  "IC95_compozitie": [
+   0.2112229092527681,
+   0.24452621392736795
+  ],
+  "IC95_rate": [
+   0.03868729867064384,
+   0.0916358113235602
+  ],
+  "nota": "Descompunere Kitagawa simetrică (medii ale celor doi ani). Bootstrap binomial în fiecare celulă; nu include incertitudinea compoziției. Un coeficient anual nesemnificativ în GLM nu înseamnă că toată schimbarea vine din compoziție."
+ },
+ "A7_E6_backlog": {
+  "denumire_corecta": "raport stoc în așteptare / flux mediu lunar (luni de flux), nu timp de așteptare observat",
+  "ultima_luna": "2026-09",
+  "raport_ultima": 1.0757575757575757,
+  "CV_flux_24_luni": 0.9394639619290834,
+  "ipoteze_Little": "Legea lui Little (L = λW) cere un sistem staționar, cu flux de intrare egal cu cel de ieșire pe termen lung. Coeficientul de variație al fluxului lunar pe 24 de luni e 0.94 și există un episod de cerere (august 2026), deci ipoteza e discutabilă; raportul nu se citește ca durată."
+ },
+ "A8_ML_sensibilitate": {
+  "M2_contaminare": {
+   "0.005": {
+    "alerte": 5,
+    "Jaccard_vs_0.01": 0.625
+   },
+   "0.01": {
+    "alerte": 8,
+    "Jaccard_vs_0.01": 1.0
+   },
+   "0.02": {
+    "alerte": 8,
+    "Jaccard_vs_0.01": 1.0
+   },
+   "0.05": {
+    "alerte": 10,
+    "Jaccard_vs_0.01": 0.8
+   }
+  },
+  "M2_nota": "Acordul IF–MAD nu dovedește că alertele sunt erori: ele sunt anomalii statistice; unele sunt evenimente reale (de ex. august 2026).",
+  "M3": {
+   "silhouette": {
+    "2": 0.45086219116466675,
+    "3": 0.47879372072867304,
+    "4": 0.4439959653489329,
+    "5": 0.34462564657713873,
+    "6": 0.34857476761845896
+   },
+   "k": 3,
+   "ARI_bootstrap_median": 0.8734598734598734,
+   "ARI_bootstrap_IC90": [
+    0.3798235945710313,
+    1.0
+   ],
+   "ARI_leave_one_country_out_min": 0.7607513802804984,
+   "ARI_LOCO_median": 1.0,
+   "RO_distanta_la_centroizi": [
+    4.639,
+    1.18,
+    5.269
+   ],
+   "corelatii_mari_intre_caracteristici": {
+    "pondere_scaderi~rata_iesire_lunara": 0.84,
+    "volatilitate_lunara~max_drawdown": 0.94,
+    "crestere_2023_2026~max_drawdown": -0.77,
+    "crestere_2023_2026~corelatie_dS_acordari": 0.73,
+    "max_drawdown~corelatie_dS_acordari": -0.7
+   },
+   "nota": "Clusterele sunt descriptive; fără validare externă nu sunt „regimuri de raportare” stabilite."
+  }
+ },
+ "A9_N5_stabilitate_NMF": {
+  "ro": {
+   "5": {
+    "stabilitate_cosinus": 0.921,
+    "coerenta_UMass_medie": -38.05
+   },
+   "6": {
+    "stabilitate_cosinus": 0.908,
+    "coerenta_UMass_medie": -37.28
+   },
+   "7": {
+    "stabilitate_cosinus": 0.935,
+    "coerenta_UMass_medie": -41.89
+   },
+   "8": {
+    "stabilitate_cosinus": 0.97,
+    "coerenta_UMass_medie": -41.36
+   },
+   "9": {
+    "stabilitate_cosinus": 0.954,
+    "coerenta_UMass_medie": -38.36
+   },
+   "10": {
+    "stabilitate_cosinus": 0.964,
+    "coerenta_UMass_medie": -38.28
+   }
+  },
+  "en": {
+   "5": {
+    "stabilitate_cosinus": 0.914,
+    "coerenta_UMass_medie": -47.34
+   },
+   "6": {
+    "stabilitate_cosinus": 0.934,
+    "coerenta_UMass_medie": -45.79
+   },
+   "7": {
+    "stabilitate_cosinus": 0.93,
+    "coerenta_UMass_medie": -49.32
+   },
+   "8": {
+    "stabilitate_cosinus": 0.91,
+    "coerenta_UMass_medie": -50.84
+   },
+   "9": {
+    "stabilitate_cosinus": 0.921,
+    "coerenta_UMass_medie": -49.05
+   },
+   "10": {
+    "stabilitate_cosinus": 0.929,
+    "coerenta_UMass_medie": -49.03
+   }
+  },
+  "nota": "Topicurile rămân exploratorii. 8 topicuri calculate pe limbă; în RO, T7 conține nume de persoane și e retras, deci 7 raportate."
+ },
+ "A10_consistenta_Python_JS": {
+  "python": {
+   "D1": 66.7,
+   "D2": 25.0,
+   "D3": 66.7,
+   "D4": 30.0,
+   "D5": 64.3,
+   "D6": 46.2,
+   "D7": 50.0
+  },
+  "javascript": {
+   "D1": 66.7,
+   "D2": 25,
+   "D3": 66.7,
+   "D4": 30,
+   "D5": 64.3,
+   "D6": 46.2,
+   "D7": 50
+  },
+  "identice": true,
+  "scor_python": 49.843,
+  "scor_js": 49.843
+ },
+ "A11_portal_UNHCR_vs_Eurostat": {
+  "sursa": "https://data.unhcr.org/population/get/timeseries?widget_id=693494&geo_id=716&sv_id=54&population_group=5478&frequency=month&fromDate=1900-01-01",
+  "indicator": "Refugees from Ukraine recorded in Romania",
+  "accesat": "2026-11-28",
+  "luni_in_serie": 38,
+  "luni_lipsa": [
+   "2024-01",
+   "2024-05",
+   "2024-08",
+   "2024-09",
+   "2025-02",
+   "2025-04",
+   "2025-07",
+   "2025-09",
+   "2026-01",
+   "2026-02",
+   "2026-04",
+   "2026-06",
+   "2026-07",
+   "2026-08"
+  ],
+  "ruptura": "2024-07",
+  "salt_relativ": 1.010811615046991,
+  "valori_in_jurul_rupturii": {
+   "2024-06": 80654.0,
+   "2024-07": 162180.0
+  },
+  "dif_pct_inainte_mediana": -27.61701478883976,
+  "dif_pct_inainte_min": -50.23354826767038,
+  "dif_pct_dupa_max_abs": 2.474518175531435,
+  "dif_pct_din_2025_max_abs": 0.7139110509897028,
+  "scaderi_lunare_portal": 11,
+  "interpretare": "Până în iunie 2024 seria portalului măsoară altceva decât stocul de protecție temporară (ajunge la −50% față de Eurostat și scade în multe luni); din iulie 2024 sare de la ~81 mii la ~162 mii și urmează stocul Eurostat (sub 2,5%, iar din 2025 sub 0,8%). Pe pagina României nu apare o notă despre ruptură, iar nota explicativă generală a portalului e din iunie 2023. E o schimbare de definiție nesemnalată pe canalul internațional, de același tip ca H1 pe canalul național."
+ },
+ "A12_portal_UNHCR_6_tari": {
+  "BG": {
+   "luni": 36,
+   "salturi_peste_20pct": {
+    "2022-09": -26.4,
+    "2023-06": 71.5,
+    "2023-09": -29.3,
+    "2024-02": 30.4,
+    "2025-05": -21.6
+   },
+   "dif_pct_mediana": -31.0,
+   "dif_pct_min": -69.6,
+   "dif_pct_max": 48.2,
+   "dif_pct_din_2025_max_abs": 8.2
+  },
+  "CZ": {
+   "luni": 39,
+   "salturi_peste_20pct": {
+    "2023-06": -34.3
+   },
+   "dif_pct_mediana": 0.4,
+   "dif_pct_min": -2.7,
+   "dif_pct_max": 55.5,
+   "dif_pct_din_2025_max_abs": 9.9
+  },
+  "HU": {
+   "luni": 42,
+   "salturi_peste_20pct": {
+    "2023-04": 49.4
+   },
+   "dif_pct_mediana": 58.6,
+   "dif_pct_min": 8.7,
+   "dif_pct_max": 93.6,
+   "dif_pct_din_2025_max_abs": 66.3
+  },
+  "PL": {
+   "luni": 35,
+   "salturi_peste_20pct": {
+    "2023-06": -37.7
+   },
+   "dif_pct_mediana": 0.7,
+   "dif_pct_min": -5.5,
+   "dif_pct_max": 62.0,
+   "dif_pct_din_2025_max_abs": 5.1
+  },
+  "RO": {
+   "luni": 38,
+   "salturi_peste_20pct": {
+    "2024-07": 101.1
+   },
+   "dif_pct_mediana": -1.2,
+   "dif_pct_min": -50.2,
+   "dif_pct_max": 91.4,
+   "dif_pct_din_2025_max_abs": 0.7
+  },
+  "SK": {
+   "luni": 45,
+   "salturi_peste_20pct": {},
+   "dif_pct_mediana": 0.1,
+   "dif_pct_min": -3.6,
+   "dif_pct_max": 13.9,
+   "dif_pct_din_2025_max_abs": 8.8
+  },
+  "tari_cu_salturi": 5,
+  "interpretare": "Seria „Refugees from Ukraine recorded” a portalului UNHCR are salturi de peste 20% într-o singură lună în 5 din 6 țări (Polonia −38% și Cehia −34% în iunie 2023, Ungaria +49% în aprilie 2023, Bulgaria mai multe, România +101% în iulie 2024; Slovacia niciunul). Cauza nu e documentată pe paginile de țară. Seria nu poate fi folosită pentru comparații în timp sau între țări fără note de ruptură. Din 2025, România e cea mai apropiată de stocul PT Eurostat (sub 1%); Ungaria diferă încă cu până la 66%."
+ }
+}

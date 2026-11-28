@@ -1,0 +1,529 @@
+{
+ "N1": {
+  "documente": 116,
+  "pagini": 3654,
+  "cuvinte": 1302370,
+  "pe_limba": {
+   "en": 83,
+   "ro": 33
+  },
+  "pe_grup": {
+   "AIDA (ECRE)": {
+    "n": 8,
+    "pagini": 950
+   },
+   "ANOFM / Educație": {
+    "n": 2,
+    "pagini": 178
+   },
+   "Evaluări & sondaje": {
+    "n": 8,
+    "pagini": 426
+   },
+   "IGI · analize anuale": {
+    "n": 4,
+    "pagini": 74
+   },
+   "IGI · buletine": {
+    "n": 15,
+    "pagini": 728
+   },
+   "IGI · comunicate": {
+    "n": 5,
+    "pagini": 7
+   },
+   "Strategii naționale": {
+    "n": 4,
+    "pagini": 119
+   },
+   "UE (EUAA, CE)": {
+    "n": 3,
+    "pagini": 269
+   },
+   "UNHCR · RRP/SEIS": {
+    "n": 3,
+    "pagini": 176
+   },
+   "UNHCR · grupuri de lucru": {
+    "n": 56,
+    "pagini": 692
+   },
+   "UNHCR · primite echipă": {
+    "n": 3,
+    "pagini": 5
+   },
+   "UNHCR · rapoarte": {
+    "n": 5,
+    "pagini": 30
+   }
+  }
+ },
+ "N2": {
+  "afirmatii_extrase": 103,
+  "pe_metric": {
+   "cereri_azil": 85,
+   "beneficiari_PT": 18
+  },
+  "cu_an_identificat": 77,
+  "marcate_partial_sau_cumul": 15
+ },
+ "N3": {
+  "comparabile": 10,
+  "verdicte": {
+   "coerent (≤2%)": 6,
+   "diferență minoră (2–5%)": 2,
+   "coerent (în intervalul stocului din an)": 2
+  },
+  "pe_grup": {
+   "AIDA (ECRE)": 1.0,
+   "IGI · analize anuale": 0.5,
+   "IGI · buletine": 1.0,
+   "IGI · comunicate": 1.0,
+   "Strategii naționale": 0.0
+  },
+  "exemple_diferente_mari": []
+ },
+ "N4": {
+  "mentiuni_per_10k_cuvinte": {
+   "AIDA (ECRE)": {
+    "Eurostat": 0.72,
+    "INS (stat. națională)": 0.0,
+    "IGI": 59.82,
+    "UNHCR": 12.66,
+    "IOM / OIM": 5.07,
+    "EUAA / EASO": 3.43,
+    "data.gov.ro": 0.0
+   },
+   "ANOFM / Educație": {
+    "Eurostat": 1.72,
+    "INS (stat. națională)": 11.59,
+    "IGI": 0.14,
+    "UNHCR": 0.0,
+    "IOM / OIM": 0.29,
+    "EUAA / EASO": 0.0,
+    "data.gov.ro": 0.0
+   },
+   "Evaluări & sondaje": {
+    "Eurostat": 0.08,
+    "INS (stat. națională)": 0.0,
+    "IGI": 0.0,
+    "UNHCR": 6.52,
+    "IOM / OIM": 0.31,
+    "EUAA / EASO": 0.47,
+    "data.gov.ro": 0.0
+   },
+   "IGI · analize anuale": {
+    "Eurostat": 0.0,
+    "INS (stat. națională)": 0.0,
+    "IGI": 56.29,
+    "UNHCR": 1.34,
+    "IOM / OIM": 0.0,
+    "EUAA / EASO": 1.34,
+    "data.gov.ro": 0.0
+   },
+   "IGI · buletine": {
+    "Eurostat": 0.0,
+    "INS (stat. națională)": 0.17,
+    "IGI": 25.15,
+    "UNHCR": 4.62,
+    "IOM / OIM": 0.51,
+    "EUAA / EASO": 2.91,
+    "data.gov.ro": 0.0
+   },
+   "IGI · comunicate": {
+    "Eurostat": 0.0,
+    "INS (stat. națională)": 0.0,
+    "IGI": 84.32,
+    "UNHCR": 0.0,
+    "IOM / OIM": 0.0,
+    "EUAA / EASO": 0.0,
+    "data.gov.ro": 0.0
+   },
+   "Strategii naționale": {
+    "Eurostat": 0.0,
+    "INS (stat. națională)": 0.51,
+    "IGI": 47.31,
+    "UNHCR": 2.88,
+    "IOM / OIM": 1.36,
+    "EUAA / EASO": 2.37,
+    "data.gov.ro": 0.0
+   },
+   "UE (EUAA, CE)": {
+    "Eurostat": 1.11,
+    "INS (stat. națională)": 0.0,
+    "IGI": 0.51,
+    "UNHCR": 13.78,
+    "IOM / OIM": 2.89,
+    "EUAA / EASO": 25.52,
+    "data.gov.ro": 0.0
+   },
+   "UNHCR · RRP/SEIS": {
+    "Eurostat": 0.17,
+    "INS (stat. națională)": 0.5,
+    "IGI": 0.0,
+    "UNHCR": 3.67,
+    "IOM / OIM": 1.34,
+    "EUAA / EASO": 0.0,
+    "data.gov.ro": 0.0
+   },
+   "UNHCR · grupuri de lucru": {
+    "Eurostat": 0.04,
+    "INS (stat. națională)": 0.12,
+    "IGI": 0.95,
+    "UNHCR": 25.98,
+    "IOM / OIM": 4.01,
+    "EUAA / EASO": 0.17,
+    "data.gov.ro": 0.0
+   },
+   "UNHCR · primite echipă": {
+    "Eurostat": 0.0,
+    "INS (stat. națională)": 0.0,
+    "IGI": 0.0,
+    "UNHCR": 71.43,
+    "IOM / OIM": 0.0,
+    "EUAA / EASO": 0.0,
+    "data.gov.ro": 0.0
+   },
+   "UNHCR · rapoarte": {
+    "Eurostat": 0.0,
+    "INS (stat. națională)": 0.0,
+    "IGI": 0.0,
+    "UNHCR": 66.18,
+    "IOM / OIM": 1.02,
+    "EUAA / EASO": 0.0,
+    "data.gov.ro": 0.0
+   }
+  },
+  "documente_care_mentioneaza_INS": 8,
+  "documente_care_mentioneaza_Eurostat": 11,
+  "documente_total": 116
+ },
+ "N5": {
+  "ro": {
+   "pagini": 1051,
+   "vocabular": 5267,
+   "topicuri": {
+    "T1": [
+     "imigrări",
+     "general",
+     "inspectoratului",
+     "inspectoratul",
+     "poliție",
+     "afacerilor",
+     "interne",
+     "migrației",
+     "activitatea"
+    ],
+    "T2": [
+     "învățământul",
+     "școlar",
+     "rural",
+     "urban",
+     "rata",
+     "total",
+     "indicatorului",
+     "cuprindere",
+     "primar"
+    ],
+    "T3": [
+     "image",
+     "responsabil",
+     "surse",
+     "finanțare",
+     "termen",
+     "buget",
+     "externe",
+     "fondurilor",
+     "stat"
+    ],
+    "T4": [
+     "cereri",
+     "ședere",
+     "străini",
+     "înregistrate",
+     "angajare",
+     "teritoriul",
+     "muncă",
+     "străinilor",
+     "emise"
+    ],
+    "T5": [
+     "azil",
+     "cazare",
+     "proceduri",
+     "copiii",
+     "solicitanților",
+     "regional",
+     "centrul",
+     "rădăuți",
+     "solicitanții"
+    ],
+    "T6": [
+     "respondenții",
+     "ucraina",
+     "respondenți",
+     "gazdă",
+     "țara",
+     "vârsta",
+     "dintre",
+     "figura",
+     "peste"
+    ],
+    "T7": [
+     "[redactat: nume de persoane din lista de autori a unui document]"
+    ],
+    "T8": [
+     "didactice",
+     "învățământ",
+     "școlare",
+     "educație",
+     "preuniversitar",
+     "educației",
+     "școlar",
+     "învățământul",
+     "formare"
+    ]
+   },
+   "reconstructie_err": 30.417113380431623,
+   "mix_pe_grup": {
+    "ANOFM / Educație": {
+     "T1": 0.006,
+     "T2": 0.464,
+     "T3": 0.015,
+     "T4": 0.016,
+     "T5": 0.012,
+     "T6": 0.024,
+     "T7": 0.003,
+     "T8": 0.46
+    },
+    "Evaluări & sondaje": {
+     "T1": 0.008,
+     "T2": 0.015,
+     "T3": 0.052,
+     "T4": 0.03,
+     "T5": 0.017,
+     "T6": 0.844,
+     "T7": 0.006,
+     "T8": 0.028
+    },
+    "IGI · analize anuale": {
+     "T1": 0.091,
+     "T2": 0.02,
+     "T3": 0.122,
+     "T4": 0.632,
+     "T5": 0.06,
+     "T6": 0.017,
+     "T7": 0.017,
+     "T8": 0.041
+    },
+    "IGI · buletine": {
+     "T1": 0.268,
+     "T2": 0.009,
+     "T3": 0.086,
+     "T4": 0.152,
+     "T5": 0.269,
+     "T6": 0.079,
+     "T7": 0.09,
+     "T8": 0.046
+    },
+    "IGI · comunicate": {
+     "T1": 0.118,
+     "T2": 0.006,
+     "T3": 0.054,
+     "T4": 0.519,
+     "T5": 0.181,
+     "T6": 0.052,
+     "T7": 0.049,
+     "T8": 0.021
+    },
+    "Strategii naționale": {
+     "T1": 0.056,
+     "T2": 0.008,
+     "T3": 0.635,
+     "T4": 0.198,
+     "T5": 0.032,
+     "T6": 0.019,
+     "T7": 0.003,
+     "T8": 0.049
+    },
+    "UNHCR · grupuri de lucru": {
+     "T1": 0.065,
+     "T2": 0.005,
+     "T3": 0.193,
+     "T4": 0.046,
+     "T5": 0.103,
+     "T6": 0.354,
+     "T7": 0.011,
+     "T8": 0.224
+    }
+   }
+  },
+  "en": {
+   "pagini": 2339,
+   "vocabular": 6000,
+   "topicuri": {
+    "T1": [
+     "asylum",
+     "procedure",
+     "article",
+     "decision",
+     "court",
+     "appeal",
+     "legal",
+     "application",
+     "interview"
+    ],
+    "T2": [
+     "refugees",
+     "services",
+     "refugee",
+     "support",
+     "unhcr",
+     "health",
+     "ukraine",
+     "response",
+     "partners"
+    ],
+    "T3": [
+     "respondents",
+     "figure",
+     "households",
+     "reported",
+     "household",
+     "graph",
+     "survey",
+     "host",
+     "income"
+    ],
+    "T4": [
+     "centre",
+     "detention",
+     "centres",
+     "asylum",
+     "seekers",
+     "reception",
+     "custody",
+     "rooms",
+     "accommodated"
+    ],
+    "T5": [
+     "education",
+     "school",
+     "children",
+     "learning",
+     "ukrainian",
+     "romanian",
+     "language",
+     "educational",
+     "schools"
+    ],
+    "T6": [
+     "border",
+     "police",
+     "serbia",
+     "crossing",
+     "romanian",
+     "irregular",
+     "entry",
+     "available",
+     "information"
+    ],
+    "T7": [
+     "protection",
+     "beneficiaries",
+     "temporary",
+     "residence",
+     "international",
+     "integration",
+     "family",
+     "romanian",
+     "beneficiary"
+    ],
+    "T8": [
+     "european",
+     "asylum",
+     "migration",
+     "euaa",
+     "commission",
+     "countries",
+     "council",
+     "union",
+     "pact"
+    ]
+   },
+   "reconstructie_err": 43.84548867193794,
+   "mix_pe_grup": {
+    "AIDA (ECRE)": {
+     "T1": 0.208,
+     "T2": 0.066,
+     "T3": 0.016,
+     "T4": 0.256,
+     "T5": 0.063,
+     "T6": 0.133,
+     "T7": 0.183,
+     "T8": 0.075
+    },
+    "Evaluări & sondaje": {
+     "T1": 0.006,
+     "T2": 0.231,
+     "T3": 0.295,
+     "T4": 0.017,
+     "T5": 0.292,
+     "T6": 0.02,
+     "T7": 0.045,
+     "T8": 0.095
+    },
+    "UE (EUAA, CE)": {
+     "T1": 0.057,
+     "T2": 0.046,
+     "T3": 0.025,
+     "T4": 0.048,
+     "T5": 0.019,
+     "T6": 0.055,
+     "T7": 0.125,
+     "T8": 0.625
+    },
+    "UNHCR · RRP/SEIS": {
+     "T1": 0.003,
+     "T2": 0.259,
+     "T3": 0.506,
+     "T4": 0.01,
+     "T5": 0.147,
+     "T6": 0.01,
+     "T7": 0.043,
+     "T8": 0.022
+    },
+    "UNHCR · grupuri de lucru": {
+     "T1": 0.006,
+     "T2": 0.368,
+     "T3": 0.329,
+     "T4": 0.031,
+     "T5": 0.158,
+     "T6": 0.027,
+     "T7": 0.042,
+     "T8": 0.039
+    },
+    "UNHCR · primite echipă": {
+     "T1": 0.001,
+     "T2": 0.708,
+     "T3": 0.005,
+     "T4": 0.014,
+     "T5": 0.145,
+     "T6": 0.045,
+     "T7": 0.011,
+     "T8": 0.073
+    },
+    "UNHCR · rapoarte": {
+     "T1": 0.006,
+     "T2": 0.74,
+     "T3": 0.03,
+     "T4": 0.013,
+     "T5": 0.098,
+     "T6": 0.02,
+     "T7": 0.03,
+     "T8": 0.063
+    }
+   }
+  }
+ }
+}

@@ -5,48 +5,58 @@
   "IncNav_Team4_complet.zip (Downloads)"
  ],
  "methodology": "Team4 D1–D7; distinct from repository D1–D4",
+ "hash_note": "SHA-256 of the file with Windows line endings (CRLF) normalised to LF for text files; binary files hashed as is",
  "files": [
   {
    "source_path": "analysis/out/results.json",
    "site_path": "data/team4/analysis/out/results.json",
-   "sha256": "138db77d4bd4b6e0022e27917a6854e21dac47457d0ab64dc545e5ed9717d1bd",
-   "archive_match": true
+   "sha256": "50211085a17e3409d2a58f5ea96097db12648620b8ff3a2415e8bd5bbceb4389",
+   "archive_match": false,
+   "redaction": "edited 2026-11-26: D3 in indicators capped at D1 (ODIN rule, 100 -> 66.7); added block sensitivity_capped_odin (JS port values); original uncapped sensitivity block kept unchanged · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/",
+   "sha256_inainte_de_audit": "b52fe1ef36c420aa3f56ea225e359fc3c1e5c4399da363063f6417cf87cdf0e5"
   },
   {
    "source_path": "analysis/app/evidence.json",
    "site_path": "data/team4/analysis/app/evidence.json",
-   "sha256": "037e358686ce1833dd587d7afe1f2c0d60b90c8153313629a5cb6e1568c28372",
-   "archive_match": true
+   "sha256": "9ec3303fbf1678a5b94536e3f043c0be5d6b00b44d6813736b739584e8d13284",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "037e358686ce1833dd587d7afe1f2c0d60b90c8153313629a5cb6e1568c28372",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/out/indicator_scores.csv",
    "site_path": "data/team4/analysis/out/indicator_scores.csv",
-   "sha256": "0614c3b86c91be80a3e28d7ebf93ec26c110427ff32bfde3457e026634187d3b",
-   "archive_match": true
+   "sha256": "0870d3da833874b487f9df89a786b24e259d1dcd3229c621888729822bf70294",
+   "archive_match": false,
+   "redaction": "edited 2026-11-26: D3 row capped at D1 (ODIN rule, 100 -> 66.7); all other rows unchanged"
   },
   {
    "source_path": "analysis/out/coherence_checks.csv",
    "site_path": "data/team4/analysis/out/coherence_checks.csv",
-   "sha256": "402a7b7b0447aae9d87c25bbae46f4e4ec53e01bb395c4f12cdc89efe33e512f",
+   "sha256": "e119da3db98b32423f4515c864dc09a1db75280ae98c6033e07e50a337d51f58",
    "archive_match": true
   },
   {
    "source_path": "analysis/statistica/H1_serie_lunara.csv",
    "site_path": "data/team4/analysis/statistica/H1_serie_lunara.csv",
-   "sha256": "8d8d6b53c6646f18fe27f5dd7e767d60af07ec49930756a85d603f135faafe5f",
+   "sha256": "8ce3db983e043d1dedf071d6930c0cb98ac57e1559119da4fb67c36bc4082b04",
    "archive_match": true
   },
   {
    "source_path": "analysis/statistica/rezultate.json",
    "site_path": "data/team4/analysis/statistica/rezultate.json",
-   "sha256": "d97962c42654865c7eb7036afcab93b913b27a6ec56cd58d78c18c67a0f0b97f",
-   "archive_match": true
+   "sha256": "0e8c5cfd179f5824f8dc23ddd81b9b64cff830a9af417a1ef698108272251177",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "d97962c42654865c7eb7036afcab93b913b27a6ec56cd58d78c18c67a0f0b97f",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/eda/eda_rezultate.json",
    "site_path": "data/team4/analysis/eda/eda_rezultate.json",
-   "sha256": "98f1758b3f3b665b03cc9a6dfa10b6f42ffbb31c0569dbb5822c041c4825245d",
-   "archive_match": true
+   "sha256": "6cd73264fb43930ae7e3298a22fc11b3809d520c279f9e39096944020c2e78ed",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "98f1758b3f3b665b03cc9a6dfa10b6f42ffbb31c0569dbb5822c041c4825245d",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/tari/T2_profil_tari_portal.csv",
@@ -57,7 +67,7 @@
   {
    "source_path": "analysis/input/TEMPLATE_coding_sheet.csv",
    "site_path": "data/team4/analysis/input/TEMPLATE_coding_sheet.csv",
-   "sha256": "5a76be08a6327216c03770ab3fd1dedad84914f086ee7f26c4ae9c4029409274",
+   "sha256": "c8d4a63e91405321f898d3ef20a7267c32d67e8b7fb4922baeedc9e8c9aa52de",
    "archive_match": true
   },
   {
@@ -69,98 +79,123 @@
   {
    "source_path": "deliverables/1_DIMENSION_CARD.md",
    "site_path": "data/team4/deliverables/1_DIMENSION_CARD.md",
-   "sha256": "7c22f246b1b6d76c8cdd1ecdc72b9fcda66683146fdf1969552529da3dbe503d",
-   "archive_match": true
+   "sha256": "b340da22a52d31fd4df50c34a9a8445dbbe9e1c99b46d37d7399237f934cd01d",
+   "archive_match": false,
+   "redaction": "rewritten 2026-11-26 to one page on the official template, score 49.8 with the ODIN cap; long version kept as 1b_DIMENSION_CARD_EXTENDED.md; title set to Statonauts (Team 4) on 2026-11-26; policy-path line added on 2026-11-27 · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/",
+   "sha256_inainte_de_audit": "82327d8b8dddd7b0d691c8554028424de69d08c55697e9860e8cd8f65f76f863"
   },
   {
    "source_path": "deliverables/2_METHODOLOGICAL_RATIONALE.md",
    "site_path": "data/team4/deliverables/2_METHODOLOGICAL_RATIONALE.md",
-   "sha256": "754895f344d75371c3edd67d43108427e87e7155c4c5b2b76aaebab06f55ec0b",
-   "archive_match": true
+   "sha256": "4048306c49a94f3445801dd8baba22714383f1e640d3fef89f865fd81a75384e",
+   "archive_match": false,
+   "redaction": "rewritten 2026-11-26 to one page, score 49.8 with the ODIN cap; long version kept as 2b_METHODOLOGICAL_RATIONALE_EXTENDED.md; title set to Statonauts (Team 4) on 2026-11-26 · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/",
+   "sha256_inainte_de_audit": "3add173797609ecbfab1a5d421257e0fec2705b62e0ef2b775f883e59ba2551e"
   },
   {
    "source_path": "deliverables/4_REPLICATION.md",
    "site_path": "data/team4/deliverables/4_REPLICATION.md",
-   "sha256": "2b89816c644d266ce691f36ac44df0b241cd2e9c848bf145c93badc76e1c13cc",
-   "archive_match": true
+   "sha256": "4d484129ce23faa93053582c61b1fc4b924d57db906d3ff565538f16e45209fd",
+   "archive_match": false,
+   "redaction": "edited 2026-11-26: ODIN cap on D3 documented in steps 4 and 9, expected result 49.8; title set to Statonauts (Team 4) on 2026-11-26 · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/",
+   "sha256_inainte_de_audit": "70fb6e896d232f9e6dc641e3d368b967af8def66103542db196d218cb85efcd5"
   },
   {
    "source_path": "deliverables/5_BONUS_EXTENSION.md",
    "site_path": "data/team4/deliverables/5_BONUS_EXTENSION.md",
-   "sha256": "33164927d437363f388d9a40a9aff3944eb90528a3f82a9c12e359192e23b338",
-   "archive_match": true
+   "sha256": "6917c72368bb8b6e7b6c878aba7f0005d87541d145884bb2aae49bfdec61bf77",
+   "archive_match": false,
+   "redaction": "edited 2026-11-26/27: title set to Statonauts (Team 4); P1-P2 pilot added to Data Production; Governance and Financing readouts added; overview table added"
   },
   {
    "source_path": "deliverables/3_FULL_ANALYSIS_EN.md",
    "site_path": "data/team4/deliverables/3_FULL_ANALYSIS_EN.md",
-   "sha256": "0f5ba5759b244132c807f5361fcb353406aae8764746fbc51f93a88d92888084",
-   "archive_match": true
+   "sha256": "31f2aa32adcff9777c52240cd4b8cbd5de5ccad6dd61cd4599c2c0154ec0edb4",
+   "archive_match": false,
+   "redaction": "edited 2026-11-26: headline scores updated to 49.8 with the ODIN cap; fix gains recomputed with the app engine; title set to Statonauts (Team 4) on 2026-11-26 · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/",
+   "sha256_inainte_de_audit": "1fa58dd134bc369688beeeb5b6a62ae3d29e39d38b1bdeac561a174ce253b36d"
   },
   {
    "source_path": "notebooks/IncNav_Dissemination_Romania.html",
    "site_path": "data/team4/notebooks/IncNav_Dissemination_Romania.html",
-   "sha256": "8dee880e980eae4060cc4b4b9e27feb86d009c0e8e86e4641374030d2472b213",
-   "archive_match": true
+   "sha256": "c75c76b689bcc94bacae80f7447cfd65df0b9858bd5c9fe9562a676769a0dd4c",
+   "archive_match": false,
+   "redaction": "edited 2026-11-26: note added at the top that outputs predate the ODIN cap (54.6 uncapped, official 49.8); outputs unchanged · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/",
+   "sha256_inainte_de_audit": "4b85f8afc4d57f4013aa3fc18fd569e891be7a7944e22dc8632b23b1abe02e59"
   },
   {
    "source_path": "analysis/statistica/H2_tari_stoc_vs_cumul.csv",
    "site_path": "data/team4/analysis/statistica/H2_tari_stoc_vs_cumul.csv",
-   "sha256": "0a20838e2acefcc7324993e56f1cd93734fd6ec2d0ebcf240346b1a8641063ef",
+   "sha256": "61d9045d6d68a6f72a137c08d35c9e0ca039c173c28b520579d94d3031d1ecfc",
    "archive_match": true
   },
   {
    "source_path": "analysis/statistica/teste_primare_holm.csv",
    "site_path": "data/team4/analysis/statistica/teste_primare_holm.csv",
-   "sha256": "e6373e96c18c3f08d8a9bbbb34bd06e8412d7248e8afbe7ab2492317879fa913",
-   "archive_match": true
+   "sha256": "9c6fdaee499585b1beade9de54748eb964350ef2c67c01f0e88ab1b608a3fd8c",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "564040213ed823e137ec9f7a969d66057a69212556913c3f1bfdc9233813e116",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/statistica/H1_subpopulatie.png",
    "site_path": "data/team4/analysis/statistica/H1_subpopulatie.png",
-   "sha256": "2d0b96114bab7c1f2735a1309352974729641e0055418d5d34b528a34fcf7415",
-   "archive_match": true
+   "sha256": "577801294830e40d961db7fe1041c6b9a6d856ac267c945e06c14baac3c68ae0",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "2d0b96114bab7c1f2735a1309352974729641e0055418d5d34b528a34fcf7415",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/statistica/H4_coerenta_PT.csv",
    "site_path": "data/team4/analysis/statistica/H4_coerenta_PT.csv",
-   "sha256": "e402fb5792021346471412ac30ea8e53276cd79bb1a6bac5a28426dff2138716",
+   "sha256": "85b8e17a4c2fff0ba043b37690f7b0b93a49ceea9d1a2266e5fdc0d3c097fa35",
    "archive_match": true
   },
   {
    "source_path": "analysis/statistica/H2_regresie_tari.csv",
    "site_path": "data/team4/analysis/statistica/H2_regresie_tari.csv",
-   "sha256": "9f8488bcba424537e0da70d8db158836129504964fd1e12b98c1823fbba8a2b8",
+   "sha256": "800913aa33b26208d9cc8680c55985ece203078502880e6d8cbe14df52f0430c",
    "archive_match": true
   },
   {
    "source_path": "analysis/statistica/H7_sensibilitate.png",
    "site_path": "data/team4/analysis/statistica/H7_sensibilitate.png",
-   "sha256": "bfc28c9e924b35a329c9397d8399cd5ba6999051376fa4e8d869737637a21063",
-   "archive_match": true
+   "sha256": "5220c4003ba90c26782adb22ba484077a4067f92f4e1ccaff114dc2896d39b48",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "bfc28c9e924b35a329c9397d8399cd5ba6999051376fa4e8d869737637a21063",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/statistica/H4_coerenta.png",
    "site_path": "data/team4/analysis/statistica/H4_coerenta.png",
-   "sha256": "82b80227e1dedfdb0c600f7a17f90db39b1f37da414b8c339bdf5c43305226e2",
-   "archive_match": true
+   "sha256": "6a305e0724374d19779a07aa8d77aaa0e2a30e60e2a405122ee247cb3b35445b",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "82b80227e1dedfdb0c600f7a17f90db39b1f37da414b8c339bdf5c43305226e2",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/statistica/H6_data_use.png",
    "site_path": "data/team4/analysis/statistica/H6_data_use.png",
-   "sha256": "7e62ee55ceb18783d86a4e2fa02042dd080e2b34592b676c425b91fe2b9ee2ed",
-   "archive_match": true
+   "sha256": "363658c4f126ed9a796d0d59f06d6c3b5293c60f95e1bfbb140b3f1edc644aa3",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "7e62ee55ceb18783d86a4e2fa02042dd080e2b34592b676c425b91fe2b9ee2ed",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/statistica/H2_stoc_cumul.png",
    "site_path": "data/team4/analysis/statistica/H2_stoc_cumul.png",
-   "sha256": "fdbeaef89e960106418c8b3b6ab1864e0679550492dac7c385e22dca295a7e13",
-   "archive_match": true
+   "sha256": "0569cfbb91d5de5f36e428f12042219e15e4a4d2c82b744dd3b33834a85d6b02",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "fdbeaef89e960106418c8b3b6ab1864e0679550492dac7c385e22dca295a7e13",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/statistica/H7_sensibilitate.csv",
    "site_path": "data/team4/analysis/statistica/H7_sensibilitate.csv",
-   "sha256": "fe4214d5d1d33c615965dfa72534568f55d3072f5a0752312d6ae4fbcd1578b5",
-   "archive_match": true
+   "sha256": "48a6bd57d0309ce618345b67f78434b66531e3c22025fc79ecffb323f0f3fabe",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "d43a10d0cdcabeafbf3a78678b4818a03fb7fb4f8caee274e9b2b9579406d3c8",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/statistica/kappa_validare.json",
@@ -171,20 +206,26 @@
   {
    "source_path": "analysis/statistica/H4_coerenta_anuala.csv",
    "site_path": "data/team4/analysis/statistica/H4_coerenta_anuala.csv",
-   "sha256": "4515242a9b2d066c345ff80f67a39746c9fdfd9ccc9ecb6f76b4b3b5506d1cdd",
-   "archive_match": true
+   "sha256": "73975ee85adc00386fdcf4f775332cda600d6cc0958bb3efc7351e947767f41d",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "41402e63466673fa0b84394157464ecc818993342f67c366dbf26f2e2645cbe1",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/statistica/H5_celule_mici.png",
    "site_path": "data/team4/analysis/statistica/H5_celule_mici.png",
-   "sha256": "e70620c0654cf754337ed65a01282e51e43576e33690c1bedeced11322fdea60",
-   "archive_match": true
+   "sha256": "3ac05a059b56e04dd436beacb75e83bf0b9cf88ac6969a38c71521f2f3a7a3cf",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "e70620c0654cf754337ed65a01282e51e43576e33690c1bedeced11322fdea60",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/statistica/H3_actualitate.png",
    "site_path": "data/team4/analysis/statistica/H3_actualitate.png",
-   "sha256": "bfd0b16100d9ce7c6a77985278b5dc7947a49867d9375c050ef64d64e999c1a6",
-   "archive_match": true
+   "sha256": "6a9332ce92fcd0944da2f05681f1422c38155eeaab5538361487b0bfe8ae63ae",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "bfd0b16100d9ce7c6a77985278b5dc7947a49867d9375c050ef64d64e999c1a6",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/statistica/H6_esantion_dubla_codare.csv",
@@ -195,86 +236,114 @@
   {
    "source_path": "analysis/eda/E2_compozitie_chi2.png",
    "site_path": "data/team4/analysis/eda/E2_compozitie_chi2.png",
-   "sha256": "cfe61cbcf306073d5ce86e54b26f667fb4db04ee99d11e7d0dd1d65fe9fe61a1",
-   "archive_match": true
+   "sha256": "493f916cb9a9d145d643b11ebcf879104ab10cfa6e7efbc08944d16dc06dea23",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "cfe61cbcf306073d5ce86e54b26f667fb4db04ee99d11e7d0dd1d65fe9fe61a1",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/eda/E3_demografie.png",
    "site_path": "data/team4/analysis/eda/E3_demografie.png",
-   "sha256": "f94a7cec4f4f2bc05a517fb10ba0bf2881b069790c6958903f24035888ce6d40",
-   "archive_match": true
+   "sha256": "dff90a5f38916c01e7611d9b12c9ee3a0aa272e5692670ea3740b6a0ea7456e9",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "f94a7cec4f4f2bc05a517fb10ba0bf2881b069790c6958903f24035888ce6d40",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/eda/E1_cereri_cetatenii.png",
    "site_path": "data/team4/analysis/eda/E1_cereri_cetatenii.png",
-   "sha256": "7b30b517636d6c9a54fb8b125d0c4b7cac37f3450e5e007a764ad1a8f59c171d",
-   "archive_match": true
+   "sha256": "c6d4fec40223452ccc82857e231cd26b1b783e7936e3b6d2c5f3e8710f30b0d8",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "7b30b517636d6c9a54fb8b125d0c4b7cac37f3450e5e007a764ad1a8f59c171d",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/eda/E6_backlog.png",
    "site_path": "data/team4/analysis/eda/E6_backlog.png",
-   "sha256": "3a6beff5a92d6cc54f1d243fad92e698a56105345ce0a47da10eab14496d2594",
-   "archive_match": true
+   "sha256": "f80905e25bd01450e7a8320830e7c28e058fd444da046d925b217ec98e5bdb24",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "3a6beff5a92d6cc54f1d243fad92e698a56105345ce0a47da10eab14496d2594",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/eda/E5_decizii_recunoastere.png",
    "site_path": "data/team4/analysis/eda/E5_decizii_recunoastere.png",
-   "sha256": "a423e5aa7dd2b37a806666de23624530e40a886f33c0e707d7cd780bc1bd01f8",
-   "archive_match": true
+   "sha256": "917fe5118788143d6a1befa697a188002b5efc89a3938d8b7cfa985929812af6",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "a423e5aa7dd2b37a806666de23624530e40a886f33c0e707d7cd780bc1bd01f8",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/eda/E8_STL.png",
    "site_path": "data/team4/analysis/eda/E8_STL.png",
-   "sha256": "bc41d3aa44f627a9ccc957701c6dd7c7d0760d878d8330601ecee101e89c016d",
-   "archive_match": true
+   "sha256": "6381011ca429bc68a964b1168b9351cfbb3aff642fb37d01bdb651293572984b",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "bc41d3aa44f627a9ccc957701c6dd7c7d0760d878d8330601ecee101e89c016d",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/eda/E9_aditivitate.png",
    "site_path": "data/team4/analysis/eda/E9_aditivitate.png",
-   "sha256": "5f823cc124d8971e772dc809e55946a0ee494b18e314c44aae8330f1d321d864",
-   "archive_match": true
+   "sha256": "0544bcee8d62a25c2c7cd8397bbe4e9099a9d78a8a345a490c73b770a66cc98b",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "5f823cc124d8971e772dc809e55946a0ee494b18e314c44aae8330f1d321d864",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/eda/E7_PT_structura.png",
    "site_path": "data/team4/analysis/eda/E7_PT_structura.png",
-   "sha256": "82472a287d7525cbdd82e1a7a1aa88935dc96baaf9c3d58c9d318cebffdf379c",
-   "archive_match": true
+   "sha256": "097cf4fe7ec351ac1d85b50f71305129330f2a435a8bbcc51528c659b1424922",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "82472a287d7525cbdd82e1a7a1aa88935dc96baaf9c3d58c9d318cebffdf379c",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/ml/ml_rezultate.json",
    "site_path": "data/team4/analysis/ml/ml_rezultate.json",
-   "sha256": "cc8c9445d29ff41b9110a3182e480e3f47d55bb4723758bb7ea563cfd7683edb",
-   "archive_match": true
+   "sha256": "ab2ef671054302c1ee767ebc4b4a8bcbfce6147f7c0b526da9c6abcb98daf518",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "cc8c9445d29ff41b9110a3182e480e3f47d55bb4723758bb7ea563cfd7683edb",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/ml/M2_anomalii.png",
    "site_path": "data/team4/analysis/ml/M2_anomalii.png",
-   "sha256": "d20305912864fcf94fc10b4d0807d9c826a08913a4cafcb4239ccf988446c4e5",
-   "archive_match": true
+   "sha256": "4ff57beccd66cca0042a16eab02ee7b69054100875ff70b540845310a580112d",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "d20305912864fcf94fc10b4d0807d9c826a08913a4cafcb4239ccf988446c4e5",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/ml/M3_tari_caracteristici_clustere.csv",
    "site_path": "data/team4/analysis/ml/M3_tari_caracteristici_clustere.csv",
-   "sha256": "1dec9b6bd3e06c6873e5d6563a5598f4089af753ae860ff7b4ffb620d89a4ee0",
-   "archive_match": true
+   "sha256": "852250eb9f15569b113a3f9ce13a9d91280a60d1b0c2987e3aed9ef43bd3b315",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "1dec9b6bd3e06c6873e5d6563a5598f4089af753ae860ff7b4ffb620d89a4ee0",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/ml/M1_changepoint_acoperire.png",
    "site_path": "data/team4/analysis/ml/M1_changepoint_acoperire.png",
-   "sha256": "706f1715db5e737a3e7237586ac3f2e422b72ce245610de641f59b48a42c3581",
-   "archive_match": true
+   "sha256": "bd9fc011c867aee0217f954e233eea29b7075dbbcb92e7ee04194977f6c061a0",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "706f1715db5e737a3e7237586ac3f2e422b72ce245610de641f59b48a42c3581",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/ml/M3_clustere_tari.png",
    "site_path": "data/team4/analysis/ml/M3_clustere_tari.png",
-   "sha256": "712e826abaf0d7f37d617a7f027998e0b8215bdf75791079d1b52f65418a44b2",
-   "archive_match": true
+   "sha256": "bc2774edea4ceacf488c765a40b998c25eec2e245d8a3020bbbc870e52e37b90",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "712e826abaf0d7f37d617a7f027998e0b8215bdf75791079d1b52f65418a44b2",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/ml/M4_regimuri_cereri.png",
    "site_path": "data/team4/analysis/ml/M4_regimuri_cereri.png",
-   "sha256": "bafd2de2282da8d3cab861cff866f826b1478a0ab80b86c9d22b350ac3667cc8",
-   "archive_match": true
+   "sha256": "fc7597e4d143100accbb678e0454fe90bce52e4845a2cbc08a08f04cb9c4fab5",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "bafd2de2282da8d3cab861cff866f826b1478a0ab80b86c9d22b350ac3667cc8",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/ml/M2_alerte_anomalii.csv",
@@ -291,14 +360,18 @@
   {
    "source_path": "analysis/nlp/N5_topicuri_en.png",
    "site_path": "data/team4/analysis/nlp/N5_topicuri_en.png",
-   "sha256": "e8882389caa38af46d667d26e431ffcf6ecb146b118ab35b6eebc0eebf395962",
-   "archive_match": true
+   "sha256": "dc0fbc2da1a0d7274d924a9255974b11eeda09dc76d2e377aabd3c4cf5e2c331",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "e8882389caa38af46d667d26e431ffcf6ecb146b118ab35b6eebc0eebf395962",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/nlp/N4_amprenta_citari.png",
    "site_path": "data/team4/analysis/nlp/N4_amprenta_citari.png",
-   "sha256": "877cc6c45e175d0ff86acdf6056fa9580200cf7c7400f91d453bf5da8f0eef74",
-   "archive_match": true
+   "sha256": "ea7b8425b2972b9147207056e5f315bd85710b1aecb26fb176d89caae712ef7f",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "877cc6c45e175d0ff86acdf6056fa9580200cf7c7400f91d453bf5da8f0eef74",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/nlp/N6_validare_manuala_etichetata.csv",
@@ -315,9 +388,10 @@
   {
    "source_path": "analysis/nlp/nlp_rezultate.json",
    "site_path": "data/team4/analysis/nlp/nlp_rezultate.json",
-   "sha256": "a4bb3d1d134f44a7458777bdcf6d4cb5533922ee87e8061e56d824607edad2f2",
+   "sha256": "8c339fd7a82d019da46be92f34ab359c9894514e28703e3b09fe4e246edca59d",
    "archive_match": false,
-   "redaction": "N5.ro.topicuri.T7 replaced: the topic terms were personal names; all other values unchanged"
+   "redaction": "N5.ro.topicuri.T7 replaced: the topic terms were personal names; all other values unchanged · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/",
+   "sha256_inainte_de_audit": "a4bb3d1d134f44a7458777bdcf6d4cb5533922ee87e8061e56d824607edad2f2"
   },
   {
    "source_path": "analysis/nlp/N4_citari_per_10k_cuvinte.csv",
@@ -328,14 +402,18 @@
   {
    "source_path": "analysis/nlp/N3_audit_coerenta.png",
    "site_path": "data/team4/analysis/nlp/N3_audit_coerenta.png",
-   "sha256": "2832869c57d505f15042fac52f53322f41be2fc177a76031b464d54a9d92d5a0",
-   "archive_match": true
+   "sha256": "a432f53c39a61c4f6c08b998da46c9951939ae0f47ac28585b648e75d5373512",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "2832869c57d505f15042fac52f53322f41be2fc177a76031b464d54a9d92d5a0",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/nlp/N1_corpus_documente.csv",
    "site_path": "data/team4/analysis/nlp/N1_corpus_documente.csv",
-   "sha256": "dca9b6b528e7a492af12bf76908fe1e269f04f13de3142e508dd53d9e7876c2e",
-   "archive_match": true
+   "sha256": "b706cbe9eda1360208e3c1746eb1810f5a8d899e49efd5765b3b7fd0a9e550fd",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "dca9b6b528e7a492af12bf76908fe1e269f04f13de3142e508dd53d9e7876c2e",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/nlp/N2_N3_afirmatii_extrase_si_verificate.csv",
@@ -364,26 +442,34 @@
   {
    "source_path": "analysis/tari/T3_eurostat_actualitate.png",
    "site_path": "data/team4/analysis/tari/T3_eurostat_actualitate.png",
-   "sha256": "bb3d04c1878b6c9559e0b723644cd1fff32db072b7d8140f844f7e2adb3173f3",
-   "archive_match": true
+   "sha256": "0fdb2aebf3208a678f70ccf4467dcd0c719ac87026362479d567efe1114c93a1",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "bb3d04c1878b6c9559e0b723644cd1fff32db072b7d8140f844f7e2adb3173f3",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/tari/T1_portaluri_nationale.png",
    "site_path": "data/team4/analysis/tari/T1_portaluri_nationale.png",
-   "sha256": "b49d49bfa7cd3dddf8436ada44d8f946f052b22e3e6de8a0921dbdb641121f2d",
-   "archive_match": true
+   "sha256": "2c8cb0084012eca822edb180bb36188d08adee2eaa75e9213e4afa8fa672bf7d",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "b49d49bfa7cd3dddf8436ada44d8f946f052b22e3e6de8a0921dbdb641121f2d",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/validitate/V1_validitate_SPI.png",
    "site_path": "data/team4/analysis/validitate/V1_validitate_SPI.png",
-   "sha256": "83cb76993821cdd86f872828d705b457b62fa5d2f9c65381284d4f1afc5c584f",
-   "archive_match": true
+   "sha256": "6eacdde58f83d3c943e45ed6f7061349d640d12174275fa6cd89ae10cd088885",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "83cb76993821cdd86f872828d705b457b62fa5d2f9c65381284d4f1afc5c584f",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/validitate/validitate_rezultate.json",
    "site_path": "data/team4/analysis/validitate/validitate_rezultate.json",
-   "sha256": "f34f6823cb2d94ddc3b3cefccb6f070310b50684226de078ef3be0d2975e2719",
-   "archive_match": true
+   "sha256": "8fcdcfb356128f729211a56d2c95abf55ffef5ca83a7d72ed951d36077495861",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "f34f6823cb2d94ddc3b3cefccb6f070310b50684226de078ef3be0d2975e2719",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/validitate/V1_tari_incnav_vs_SPI.csv",
@@ -394,8 +480,10 @@
   {
    "source_path": "analysis/accesibilitate/A1_accesibilitate_pdf.png",
    "site_path": "data/team4/analysis/accesibilitate/A1_accesibilitate_pdf.png",
-   "sha256": "6ace1a8bad6b3df26cddb65e7f40d02012f8cd1ad7b5badeeb3c61c690a3f368",
-   "archive_match": true
+   "sha256": "05b572e81df46af320bb25143c1b2cc662c17ba37665d5d0f2b39a0321542d2c",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "6ace1a8bad6b3df26cddb65e7f40d02012f8cd1ad7b5badeeb3c61c690a3f368",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/accesibilitate/A2_gasibilitate_data_gov_ro.csv",
@@ -406,8 +494,10 @@
   {
    "source_path": "analysis/accesibilitate/A1_audit_pdf.csv",
    "site_path": "data/team4/analysis/accesibilitate/A1_audit_pdf.csv",
-   "sha256": "dc59a0450c3a3f378f8357c94334bf18ee11a83004c03852ce5e7bf12675e07a",
-   "archive_match": true
+   "sha256": "e46a1ef32b652131649bbdeb4a282ec9918edb9ef68a5a3af12715f9a0a7c9d0",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "dc59a0450c3a3f378f8357c94334bf18ee11a83004c03852ce5e7bf12675e07a",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/accesibilitate/accesibilitate_rezultate.json",
@@ -418,8 +508,10 @@
   {
    "source_path": "analysis/accesibilitate/A2_gasibilitate.png",
    "site_path": "data/team4/analysis/accesibilitate/A2_gasibilitate.png",
-   "sha256": "c3b5697463a6696897ea1a19d0aa0c9f4c84298af3bb7438a1ec108801f26520",
-   "archive_match": true
+   "sha256": "cdc08f611320e8a99f007a237c1b9b7b4b52a3b983c443e9bd83bd3405980ce2",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "c3b5697463a6696897ea1a19d0aa0c9f4c84298af3bb7438a1ec108801f26520",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/statistica.py",
@@ -442,8 +534,10 @@
   {
    "source_path": "analysis/nlp.py",
    "site_path": "data/team4/analysis/nlp.py",
-   "sha256": "687ff1f1e61ec8409b45dfc9b356c584c982dc30c22b16ad9c5edf73da922a80",
-   "archive_match": true
+   "sha256": "a2fffe28cae65107097bff2c35e5f6f4c6706db829868aaa5bba757cd5281263",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "687ff1f1e61ec8409b45dfc9b356c584c982dc30c22b16ad9c5edf73da922a80",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "analysis/comparatie_tari.py",
@@ -466,8 +560,9 @@
   {
    "source_path": "analysis/pipeline.py",
    "site_path": "data/team4/analysis/pipeline.py",
-   "sha256": "6e65c0d98826404e9f8c6f6ae64c5d65485d2b2272796d8f3948a59aade83923",
-   "archive_match": true
+   "sha256": "34c55789cd9f5adc4e433e5794b42f786bd0a324e4d1f9e534b152218606315e",
+   "archive_match": false,
+   "redaction": "edited 2026-11-26: D3 <= D1 cap added to the indicator and to every Monte Carlo draw; d3_cap_odin block added to the output"
   },
   {
    "source_path": "analysis/data_use_rules.py",
@@ -490,44 +585,98 @@
   {
    "source_path": "notebooks/IncNav_Dissemination_Romania.ipynb",
    "site_path": "data/team4/notebooks/IncNav_Dissemination_Romania.ipynb",
-   "sha256": "9b6f96a6cf4b9d829f73f79b170153e7218f1ef720a36ce1b79bc9d65138b4ed",
-   "archive_match": true
+   "sha256": "38885567d4f7ef5c741dd7b88e8ccab1ce798e45ea75944925406df2cd95effa",
+   "archive_match": false,
+   "redaction": "edited 2026-11-26: first markdown cell added noting that outputs predate the ODIN cap; outputs unchanged · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/",
+   "sha256_inainte_de_audit": "2065dac1833a3a68e051a004b2a65573126a86b23ad017182699c55be74f832b"
   },
   {
    "source_path": "deliverables/3b_ANALIZA_STATISTICA_RO.md",
    "site_path": "data/team4/deliverables/3b_ANALIZA_STATISTICA_RO.md",
-   "sha256": "13f7ecdb3ee4ee4ad178cbd6e4293fcfad20439465a8e7e899bc8255ac2faf2c",
-   "archive_match": true
+   "sha256": "e0d3ddad8225d6add8ee506e88945f43cd3449e013cc4444f838b7853ff5ab58",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "13f7ecdb3ee4ee4ad178cbd6e4293fcfad20439465a8e7e899bc8255ac2faf2c",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
   },
   {
    "source_path": "deliverables/3_ANALIZA_COMPLETA_EDA_STATISTICA_ML_NLP.md",
    "site_path": "data/team4/deliverables/3_ANALIZA_COMPLETA_EDA_STATISTICA_ML_NLP.md",
-   "sha256": "b1a83fb21c5246bb8ea16afcc12150ac97402f057b3241a9e178fb6f5a9dd66d",
-   "archive_match": true
+   "sha256": "fe68da21551ce3de6fbf5074b410c2beb78aa044f618116009af3e5a045bbcee",
+   "archive_match": false,
+   "redaction": "edited 2026-11-26: scores updated to 49.8 with the ODIN cap; title set to Statonauts (Team 4) on 2026-11-26 · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/",
+   "sha256_inainte_de_audit": "c8cbc7ba66037127e0f2999b693ca33cc4cc6a1ed3756e80905f681586e69b7a"
   },
   {
    "source_path": "analysis/out/igi_regularity_24m.csv",
    "site_path": "data/team4/analysis/out/igi_regularity_24m.csv",
-   "sha256": "2892bc8fa09792996b714b92213067af542ef41e0a61649c8826be32d9f91c10",
+   "sha256": "b0fa5049535b42ec66fd927711d2d8a9f6071707a72a37880a632606eb170abd",
    "archive_match": true
   },
   {
    "source_path": "analysis/out/igi_bulletins_timeline.csv",
    "site_path": "data/team4/analysis/out/igi_bulletins_timeline.csv",
-   "sha256": "e882772e760dcf07508c675df3da1f8b537f47f8580048a71bb6b61be3ecf483",
+   "sha256": "ad7cbaecbab6beb9a37e6663d7ab55b2d4cac894b80fc7fdad1b63a223de2c67",
    "archive_match": true
   },
   {
    "source_path": "analysis/out/igi_opendata_releases.csv",
    "site_path": "data/team4/analysis/out/igi_opendata_releases.csv",
-   "sha256": "788956cfc4ac96aec33b45773d9da4a86e7a407af29a5b4ea3711950596eeab6",
+   "sha256": "ed54a2fbd683fff3905712bae20a7454cb58121eff9c98bc3efc32114308888c",
    "archive_match": true
+  },
+  {
+   "source_path": "run_all.sh",
+   "site_path": "data/team4/run_all.sh",
+   "sha256": "36f36dfa493c10e181fa8188181ed67829c13c08f275dcad694c9908c5ea1311",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "db481bf79b22d79113d7bbb1d2396652db58e060f437c3e1d268e973abe78d76",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
+  },
+  {
+   "source_path": "_evidenta/build_inventar.py",
+   "site_path": "data/team4/_evidenta/build_inventar.py",
+   "sha256": "e64c93f71cb21e2c7d55882cdf2c2c23355da1af91d2b2bfa664c4a14802199b",
+   "archive_match": true
+  },
+  {
+   "source_path": "_evidenta/inventar_dovezi.csv",
+   "site_path": "data/team4/_evidenta/inventar_dovezi.csv",
+   "sha256": "0d0a223564557bd5aba61020a191ef66e1e06c73af2fe7881e2d86491e2d5f9f",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "24009fcfa6b073dd0a11fde551f921e9728fd8fcf141ee061ad7bec19973f690",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
+  },
+  {
+   "source_path": "analysis/build_app.py",
+   "site_path": "data/team4/analysis/build_app.py",
+   "sha256": "465b72d0c571c12150470ab94e46cc7cfbdbb039f88a8bbca966d7bbb59140c3",
+   "archive_match": true
+  },
+  {
+   "source_path": "analysis/app/template.html",
+   "site_path": "data/team4/analysis/app/template.html",
+   "sha256": "d9cadc198979b25cb88156f57eb8e5e80d0aa510cd07664ce408e8045564829e",
+   "archive_match": false,
+   "sha256_inainte_de_audit": "466b16a762dd81e2efa21d74fbfc13613404693dc2216bd8884d6f481c2a638c",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
+  },
+  {
+   "source_path": "SURSE.md",
+   "site_path": "data/team4/SURSE.md",
+   "sha256": "f1c19c486dde12d167f0a44130a091e581dcc4e1ad88272d8fb5f2d294c90a3a",
+   "archive_match": true
+  },
+  {
+   "source_path": "analysis/build_notebook.py",
+   "site_path": "data/team4/analysis/build_notebook.py",
+   "sha256": "3b7f6fc72b07d806a3aeafbad5417dc84bfeaf5294a0e49ea9407f20f9852445",
+   "archive_match": false,
+   "redaction": "edited 2026-11-26: ODIN cap D3 <= D1 added to the indicator and to score_state(); four text cells updated (49.8 instead of 54.6) · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/",
+   "sha256_inainte_de_audit": "6cecb981a0ad1bfa64720e0df4529e65ab5fbceecbf31349f40cf9294a8e7be9"
   }
  ],
- "excluded": [
-  {
-   "source_path": "analysis/nlp/N5_topicuri_ro.png",
-   "reason": "figure shows personal names (author names in Romanian topic terms); not published"
-  }
- ]
+ "audit_2026_11_28": {
+  "fisiere_reamprentate": 0,
+  "nota": "Fișierele regenerate din scripturi au amprente noi; diferențele de valori sunt listate în data/team4/analysis/audit/reproducere_comparatie.json."
+ }
 }

@@ -1,0 +1,265 @@
+/* Statonauts – audit reproductibil în browser (27–28.11.2026).
+   Recalculează, din fișierele publicate în proiect, verificările cerute de audit:
+   H1 (tabel lunar, McNemar uni/bilateral, bootstrap pe blocuri), totalurile de cereri,
+   H2 (identitatea stoc–flux, test Wald comun, erori HAC Newey–West, beta-binomial),
+   H4 (limita deterministă de rotunjire), H5 (Fisher), H7 (momente Dirichlet analitice vs Monte Carlo,
+   concentrații alternative, leave-one-out, agregări alternative), variante D3 și Shapley exact pe intervenții.
+   Nu modifică nicio intrare. Generator aleator cu sămânță fixă, deci rezultatele se repetă exact. */
+(function () {
+  'use strict';
+  const BASE = (window.AUDIT_BASE || '');
+
+  /* ---------- utilitare ---------- */
+  function rng(seed) { let s = seed >>> 0; return () => { s = (s + 0x6D2B79F5) >>> 0; let t = s; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+  function gammaSample(a, R) { // Marsaglia–Tsang
+    if (a < 1) { const u = R(); return gammaSample(1 + a, R) * Math.pow(u, 1 / a); }
+    const d = a - 1 / 3, c = 1 / Math.sqrt(9 * d);
+    for (;;) { let x, v; do { const u1 = R(), u2 = R(); x = Math.sqrt(-2 * Math.log(u1 || 1e-300)) * Math.cos(2 * Math.PI * u2); v = 1 + c * x; } while (v <= 0); v = v * v * v; const u = R(); if (u < 1 - 0.0331 * x ** 4 || Math.log(u) < 0.5 * x * x + d * (1 - v + Math.log(v))) return d * v; }
+  }
+  function dirichlet(K, a, R) { const g = Array.from({ length: K }, () => gammaSample(a, R)); const s = g.reduce((x, y) => x + y, 0); return g.map(x => x / s); }
+  const sum = a => a.reduce((x, y) => x + y, 0), mean = a => sum(a) / a.length;
+  const quant = (a, q) => { const s = [...a].sort((x, y) => x - y); const i = (s.length - 1) * q, lo = Math.floor(i), hi = Math.ceil(i); return s[lo] + (s[hi] - s[lo]) * (i - lo); };
+  const r = (x, d = 4) => x == null || !isFinite(x) ? x : Math.round(x * 10 ** d) / 10 ** d;
+  function lnGamma(z) { const g = 7, c = [0.99999999999980993, 676.5203681218851, -1259.1392167224028, 771.32342877765313, -176.61502916214059, 12.507343278686905, -0.13857109526572012, 9.9843695780195716e-6, 1.5056327351493116e-7]; if (z < 0.5) return Math.log(Math.PI / Math.sin(Math.PI * z)) - lnGamma(1 - z); z -= 1; let x = c[0]; for (let i = 1; i < g + 2; i++) x += c[i] / (z + i); const t = z + g + 0.5; return 0.5 * Math.log(2 * Math.PI) + (z + 0.5) * Math.log(t) - t + Math.log(x); }
+  const lnChoose = (n, k) => lnGamma(n + 1) - lnGamma(k + 1) - lnGamma(n - k + 1);
+  function betacf(a, b, x) { const MAXIT = 300, EPS = 3e-14, FPMIN = 1e-300; let qab = a + b, qap = a + 1, qam = a - 1, c = 1, d = 1 - qab * x / qap; if (Math.abs(d) < FPMIN) d = FPMIN; d = 1 / d; let h = d; for (let m = 1; m <= MAXIT; m++) { const m2 = 2 * m; let aa = m * (b - m) * x / ((qam + m2) * (a + m2)); d = 1 + aa * d; if (Math.abs(d) < FPMIN) d = FPMIN; c = 1 + aa / c; if (Math.abs(c) < FPMIN) c = FPMIN; d = 1 / d; h *= d * c; aa = -(a + m) * (qab + m) * x / ((a + m2) * (qap + m2)); d = 1 + aa * d; if (Math.abs(d) < FPMIN) d = FPMIN; c = 1 + aa / c; if (Math.abs(c) < FPMIN) c = FPMIN; d = 1 / d; const del = d * c; h *= del; if (Math.abs(del - 1) < EPS) break; } return h; }
+  function ibeta(x, a, b) { if (x <= 0) return 0; if (x >= 1) return 1; const bt = Math.exp(lnGamma(a + b) - lnGamma(a) - lnGamma(b) + a * Math.log(x) + b * Math.log(1 - x)); return x < (a + 1) / (a + b + 2) ? bt * betacf(a, b, x) / a : 1 - bt * betacf(b, a, 1 - x) / b; }
+  const pF = (F, d1, d2) => ibeta(d2 / (d2 + d1 * F), d2 / 2, d1 / 2); // P(F > f)
+  const pT2 = (t, df) => ibeta(df / (df + t * t), df / 2, 0.5);     // bilateral
+  const binomCdf = (k, n, p) => { let s = 0; for (let i = 0; i <= k; i++) s += Math.exp(lnChoose(n, i) + i * Math.log(p) + (n - i) * Math.log(1 - p)); return Math.min(1, s); };
+  const betaBinomPmf = (k, n, a, b) => Math.exp(lnChoose(n, k) + lnGamma(k + a) + lnGamma(n - k + b) - lnGamma(n + a + b) - lnGamma(a) - lnGamma(b) + lnGamma(a + b));
+  function fisher2x2(a, b, c, d) { const n = a + b + c + d, r1 = a + b, c1 = a + c; const pAt = x => Math.exp(lnChoose(r1, x) + lnChoose(n - r1, c1 - x) - lnChoose(n, c1)); const p0 = pAt(a); let p = 0; for (let x = Math.max(0, c1 - (n - r1)); x <= Math.min(r1, c1); x++) { const px = pAt(x); if (px <= p0 * (1 + 1e-7)) p += px; } return Math.min(1, p); }
+  function parseCSV(t) { const L = t.replace(/\r/g, '').split('\n').filter(Boolean); const h = L[0].split(','); return L.slice(1).map(l => { const v = l.split(','); const o = {}; h.forEach((k, i) => o[k] = v[i]); return o; }); }
+  function parseCSVq(t) { // CSV cu ghilimele
+    const rows = []; let row = [], f = '', q = false;
+    for (let i = 0; i < t.length; i++) { const ch = t[i];
+      if (q) { if (ch === '"') { if (t[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += ch; }
+      else if (ch === '"') q = true; else if (ch === ',') { row.push(f); f = ''; } else if (ch === '\n') { row.push(f); rows.push(row); row = []; f = ''; } else if (ch !== '\r') f += ch; }
+    if (f || row.length) { row.push(f); rows.push(row); }
+    const h = rows[0]; return rows.slice(1).filter(x => x.length > 1).map(v => { const o = {}; h.forEach((k, i) => o[k] = v[i]); return o; });
+  }
+  async function get(p, kind) { const res = await fetch(BASE + p); if (!res.ok) throw new Error(p + ' ' + res.status); return kind === 'json' ? res.json() : res.text(); }
+
+  /* ---------- OLS cu erori clasice și HAC ---------- */
+  function ols(y, x) { // y = a + b x
+    const n = y.length, mx = mean(x), my = mean(y); let sxx = 0, sxy = 0; for (let i = 0; i < n; i++) { sxx += (x[i] - mx) ** 2; sxy += (x[i] - mx) * (y[i] - my); }
+    const b = sxy / sxx, a = my - b * mx, e = y.map((v, i) => v - a - b * x[i]), sse = sum(e.map(v => v * v)), s2 = sse / (n - 2);
+    // (X'X)^-1
+    const sx = sum(x), sxx0 = sum(x.map(v => v * v)), det = n * sxx0 - sx * sx; const XtXi = [[sxx0 / det, -sx / det], [-sx / det, n / det]];
+    const V = XtXi.map(row => row.map(v => v * s2));
+    return { a, b, e, n, V, XtXi, sse, r2: 1 - sse / sum(y.map(v => (v - my) ** 2)) };
+  }
+  function hac(fit, x, L) { // Newey–West, Bartlett
+    const n = fit.n, X = x.map(v => [1, v]), e = fit.e; let S = [[0, 0], [0, 0]];
+    const add = (w, i, j) => { for (let p = 0; p < 2; p++) for (let q = 0; q < 2; q++) S[p][q] += w * e[i] * e[j] * (X[i][p] * X[j][q] + (i !== j ? X[j][p] * X[i][q] : 0)); };
+    for (let i = 0; i < n; i++) add(1, i, i);
+    for (let l = 1; l <= L; l++) { const w = 1 - l / (L + 1); for (let i = l; i < n; i++) add(w, i, i - l); }
+    const A = fit.XtXi, M = (P, Q) => [[P[0][0] * Q[0][0] + P[0][1] * Q[1][0], P[0][0] * Q[0][1] + P[0][1] * Q[1][1]], [P[1][0] * Q[0][0] + P[1][1] * Q[1][0], P[1][0] * Q[0][1] + P[1][1] * Q[1][1]]];
+    return M(M(A, S), A);
+  }
+  function wald(a, b, V, a0, b0) { const d = [a - a0, b - b0], det = V[0][0] * V[1][1] - V[0][1] * V[1][0], Vi = [[V[1][1] / det, -V[0][1] / det], [-V[1][0] / det, V[0][0] / det]]; return d[0] * (Vi[0][0] * d[0] + Vi[0][1] * d[1]) + d[1] * (Vi[1][0] * d[0] + Vi[1][1] * d[1]); }
+  const dw = e => sum(e.slice(1).map((v, i) => (v - e[i]) ** 2)) / sum(e.map(v => v * v));
+  const acf1 = e => { const m = mean(e); return sum(e.slice(1).map((v, i) => (v - m) * (e[i] - m))) / sum(e.map(v => (v - m) ** 2)); };
+
+  async function run() {
+    const OUT = { generat: new Date().toISOString(), note: 'Audit Statonauts rulat în browser; sămânță 20261127.' };
+    /* ================= H1: tabel lunar ================= */
+    const h1 = parseCSV(await get('data/team4/analysis/statistica/H1_serie_lunara.csv'));
+    const asy = parseCSV(await get('data/team4/analysis/audit/input/migr_asyappctzm_RO_TOTAL_UA.csv'));
+    const E = {}; asy.forEach(o => { const k = o.citizen + '|' + o.applicant; (E[k] = E[k] || {})[o.TIME_PERIOD] = o.OBS_VALUE === '' ? null : +o.OBS_VALUE; });
+    const tol = 2; // rotunjire la multiplu de 5, valori întregi: |eroare| ≤ 2
+    const rows = h1.map(o => {
+      const m = o.luna, igi = +o.igi_CA, tot = E['TOTAL|TOTAL'][m], ua = E['UA|TOTAL'][m];
+      const cT = Math.abs(igi - tot) <= tol, cU = Math.abs(igi - ua) <= tol;
+      const scope = cT && !cU ? 'total' : cU && !cT ? 'ucraineni' : cT && cU ? 'ambiguu' : 'niciunul';
+      return { luna: m, IGI: igi, Eurostat_total: tot, Eurostat_UA: ua, err_abs_total: igi - tot, err_abs_UA: igi - ua, err_rel_total: r((igi - tot) / tot, 4), err_rel_UA: ua ? r((igi - ua) / ua, 4) : null, compatibil_total_rotunjire: cT, compatibil_UA_rotunjire: cU, scop_plauzibil: scope, raw_eq_csv: (+o.eurostat_total === tot && +o.eurostat_UA === ua) };
+    });
+    const nUA = rows.filter(x => x.scop_plauzibil === 'ucraineni').length, nT = rows.filter(x => x.scop_plauzibil === 'total').length;
+    const b = rows.filter(x => x.compatibil_UA_rotunjire && !x.compatibil_total_rotunjire).length, c = rows.filter(x => x.compatibil_total_rotunjire && !x.compatibil_UA_rotunjire).length;
+    let tail = 0; for (let k = 0; k <= Math.min(b, c); k++) tail += Math.exp(lnChoose(b + c, k) - (b + c) * Math.log(2));
+    const y25 = rows.filter(x => x.luna.startsWith('2025')), oct = rows.find(x => x.luna === '2026-10');
+    // bootstrap circular pe blocuri pentru ponderea lunilor compatibile cu UA (dependență temporală)
+    const R = rng(20261127), ind = rows.map(x => x.scop_plauzibil === 'ucraineni' ? 1 : 0), bs = {};
+    for (const L of [1, 3, 6]) { const v = []; for (let it = 0; it < 10000; it++) { let s = 0, n = 0; while (n < ind.length) { const st = Math.floor(R() * ind.length); for (let j = 0; j < L && n < ind.length; j++, n++) s += ind[(st + j) % ind.length]; } v.push(s / ind.length); } bs['bloc_' + L] = [r(quant(v, 0.025), 3), r(quant(v, 0.975), 3)]; }
+    OUT.H1 = { tabel_lunar: rows, toate_valorile_Eurostat_identice_cu_CSV_H1: rows.every(x => x.raw_eq_csv), luni_UA: nUA, luni_total: nT, luni_ambigue: rows.filter(x => x.scop_plauzibil === 'ambiguu').length,
+      luni_total_lista: rows.filter(x => x.scop_plauzibil === 'total').map(x => x.luna), luni_dupa_august_2026: rows.filter(x => x.luna > '2026-08').map(x => x.luna + ': ' + x.scop_plauzibil),
+      mcnemar_b_c: [b, c], mcnemar_exact_p_unilateral: tail, mcnemar_exact_p_bilateral: Math.min(1, 2 * tail),
+      subestimare_2025: r(1 - sum(y25.map(x => x.IGI)) / sum(y25.map(x => x.Eurostat_total)), 4), subestimare_oct_2026: r(1 - oct.IGI / oct.Eurostat_total, 4),
+      pondere_UA_bootstrap_blocuri_IC95: bs, pondere_UA: r(nUA / rows.length, 4),
+      concluzie: 'Foaia CA urmează cererile ucrainenilor 20 din 22 de luni; în iulie și august 2026 urmează totalul, iar în septembrie și octombrie 2026 revine la ucraineni. Schimbarea de acoperire este temporară, nu permanentă.' };
+
+    /* ================= totaluri cereri ================= */
+    const months = Object.keys(E['TOTAL|TOTAL']).filter(m => m >= '2022-01' && m <= '2026-10').sort();
+    const sT = sum(months.map(m => E['TOTAL|TOTAL'][m] || 0)), sF = sum(months.map(m => E['TOTAL|FRST'][m] || 0)), sS = sum(months.map(m => E['TOTAL|SSEQ'][m] || 0));
+    const byY = {}; months.forEach(m => { const y = m.slice(0, 4); byY[y] = (byY[y] || 0) + (E['TOTAL|TOTAL'][m] || 0); });
+    OUT.cereri_totaluri = { perioada: months[0] + '–' + months[months.length - 1], luni: months.length, total_applicant_TOTAL: sT, prima_cerere_FRST: sF, ulterioare_SSEQ: sS, FRST_plus_SSEQ: sF + sS, diferenta_TOTAL_minus_suma: sT - sF - sS, pe_ani: byY,
+      explicatie: 'Eurostat rotunjește fiecare celulă la multiplu de 5, independent. Totalul (TOTAL) și suma categoriilor (FRST + SSEQ) diferă din rotunjire, nu din eroare; ambele cifre sunt corecte pentru definiția lor.' };
+
+    /* ================= H2 ================= */
+    const st = parseCSV(await get('data/team4/analysis/audit/input/migr_asytpsm_UE_total.csv')), gr = parseCSV(await get('data/team4/analysis/audit/input/migr_asytpfm_UE_total.csv'));
+    const S = {}, G = {}; st.forEach(o => { if (o.OBS_VALUE !== '') (S[o.geo] = S[o.geo] || {})[o.TIME_PERIOD] = +o.OBS_VALUE; }); gr.forEach(o => { if (o.OBS_VALUE !== '') (G[o.geo] = G[o.geo] || {})[o.TIME_PERIOD] = +o.OBS_VALUE; });
+    const ps = Object.keys(S.RO).filter(p => G.RO[p] != null).sort(), dS = [], g = [], mon = [];
+    for (let i = 1; i < ps.length; i++) { dS.push(S.RO[ps[i]] - S.RO[ps[i - 1]]); g.push(G.RO[ps[i]]); mon.push(ps[i]); }
+    const f = ols(dS, g), tq = 2.0057; // t(0.975; 52)
+    const W = wald(f.a, f.b, f.V, 0, 1), Fst = W / 2, pW = pF(Fst, 2, f.n - 2);
+    const out2 = {};
+    for (const L of [1, 3, 6]) { const Vh = hac(f, g, L); const Wh = wald(f.a, f.b, Vh, 0, 1); out2['NW_lag' + L] = { se_a: r(Math.sqrt(Vh[0][0]), 2), se_b: r(Math.sqrt(Vh[1][1]), 4), wald_chi2: r(Wh, 2), p_chi2_2df: r(Math.exp(-Wh / 2), 6) }; }
+    const fDrop = ols(dS.slice(3), g.slice(3)), Wd = wald(fDrop.a, fDrop.b, fDrop.V, 0, 1);
+    // beta-binomial pentru scăderi (eterogenitate între țări)
+    const cnt = Object.keys(S).filter(k => !k.startsWith('EU') && k !== 'RO').map(k => { const p = Object.keys(S[k]).sort(); let neg = 0; for (let i = 1; i < p.length; i++) if (S[k][p[i]] < S[k][p[i - 1]]) neg++; return { k, n: p.length - 1, neg }; }).filter(o => o.n > 0);
+    const pr = cnt.map(o => o.neg / o.n), mu = mean(pr), vv = sum(pr.map(p => (p - mu) ** 2)) / (pr.length - 1), nbar = mean(cnt.map(o => o.n));
+    const rho = Math.max(1e-6, Math.min(0.99, (vv / (mu * (1 - mu)) - 1 / nbar) / (1 - 1 / nbar))), ab = (1 - rho) / rho;
+    const roN = ps.length - 1, roNeg = (() => { let n = 0; const p = Object.keys(S.RO).sort(); for (let i = 1; i < p.length; i++) if (S.RO[p[i]] < S.RO[p[i - 1]]) n++; return n; })();
+    const pPool = sum(cnt.map(o => o.neg)) / sum(cnt.map(o => o.n));
+    const ratio = S.RO[ps[ps.length - 1]] / sum(ps.map(p => G.RO[p]));
+    OUT.H2 = { n: f.n, intercept_a: r(f.a, 2), panta_b: r(f.b, 5), R2: r(f.r2, 4), se_clasic_a: r(Math.sqrt(f.V[0][0]), 2), se_clasic_b: r(Math.sqrt(f.V[1][1]), 5),
+      IC95_a: [r(f.a - tq * Math.sqrt(f.V[0][0]), 1), r(f.a + tq * Math.sqrt(f.V[0][0]), 1)], IC95_b: [r(f.b - tq * Math.sqrt(f.V[1][1]), 4), r(f.b + tq * Math.sqrt(f.V[1][1]), 4)],
+      interpretare_diferenta: 'G_t − ΔS_t = −a + (1 − b) G_t = ' + r(-f.a, 1) + ' − ' + r(f.b - 1, 4) + '·G_t; nu sunt „' + r(-f.a, 0) + ' ieșiri pe lună”, ci diferența netă medie (ieșiri minus revizuiri/ajustări), care scade ușor odată cu acordările.',
+      test_comun_a0_b1: { F: r(Fst, 3), df: [2, f.n - 2], p: pW, wald_chi2: r(W, 3) }, HAC: out2, durbin_watson: r(dw(f.e), 3), autocorelatie_lag1: r(acf1(f.e), 3),
+      fara_primele_3_luni: { n: fDrop.n, a: r(fDrop.a, 1), b: r(fDrop.b, 4), wald_chi2: r(Wd, 2), p_chi2_2df: Math.exp(-Wd / 2) },
+      scaderi_RO: roNeg, tranzitii_RO: roN, p_pooled: r(pPool, 4), P_zero_binomial_pooled: binomCdf(0, roN, pPool),
+      beta_binomial: { tari: cnt.length, medie_pondere: r(mu, 4), rho_supradispersie: r(rho, 4), alpha: r(mu * ab, 3), beta: r((1 - mu) * ab, 3), P_zero_scaderi: betaBinomPmf(0, roN, mu * ab, (1 - mu) * ab) },
+      raport_stoc_la_cumul_acordari: r(ratio, 4), denumire_corecta: 'raport stoc / cumul acordări (nu „rată de retenție”: nu urmărim persoane)' };
+
+    /* ================= H4: limită deterministă ================= */
+    const h4 = parseCSV(await get('data/team4/analysis/statistica/H4_coerenta_anuala.csv'));
+    OUT.H4 = { regula: 'Fiecare valoare lunară Eurostat e rotunjită la cel mai apropiat multiplu de 5. Valorile reale sunt întregi, deci eroarea lunară e în {−2,…,2}; anual, |eroare| ≤ 12 × 2 = 24. Aproximarea continuă (±2,5 pe lună) dă 30 și supraestimează limita.', limita_intreaga: 24, limita_continua: 30,
+      ani: h4.map(o => ({ an: o.an, IGI: +o.IGI, Eurostat: +o.Eurostat_suma_lunara, dif: +o.dif_IGI_Eurostat, dif_pct: +o.dif_pct, explicabila_prin_rotunjire: Math.abs(+o.dif_IGI_Eurostat) <= 24, z_original: +o.z_rotunjire, p_original_normal: +o.p_doua_cozi })),
+      nota_z: 'Testul z original folosește o aproximare normală; pentru |dif| > 24 evenimentul are probabilitate exact 0 sub modelul de rotunjire, deci p-valorile de ordinul 1e-30 sau 1e-41 nu au sens numeric. Le păstrăm ca analiză istorică; concluzia corectă e deterministă.' };
+
+    /* ================= H5 ================= */
+    OUT.H5 = { CA: { celule: 54, nenule: 42, mici_1_4: 34 }, PT: { celule: 54, nenule: 54, mici_1_4: 0 }, fisher_CA_vs_PT_p: fisher2x2(34, 8, 0, 54),
+      nota: 'Testul binomial original are H0: p = 0, deci orice celulă mică îl respinge; p = 1e-110 nu măsoară nimic util și nu ar trebui să intre în familia Holm. Diferența CA–PT reflectă și mărimea foarte diferită a populațiilor (zeci de cereri vs sute de mii de permise), nu dovedește o politică de protecție diferită. Pragul de 5 e un criteriu de triere, nu un prag universal de dezvăluire.' };
+
+    /* ================= Motor: scor, H7, D3, Shapley ================= */
+    const D = await get('data/team4/analysis/out/results.json', 'json'), eng = createTeam4Engine(D), base = eng.romania(), sc = eng.score(base);
+    const keys = ['D1', 'D2', 'D3', 'D4', 'D5', 'D6', 'D7'], d = keys.map(k => sc.ind[k]), K = 7, dbar = mean(d);
+    const varA = a => sum(d.map(v => (v - dbar) ** 2)) / (K * (K * a + 1)); // Var(Σ w_i d_i), w ~ Dir(a,…,a)
+    const mc = {}; const R2 = rng(20261127);
+    for (const a of [0.5, 1, 2, 5, 20]) { const v = []; for (let it = 0; it < 20000; it++) { const w = dirichlet(K, a, R2); v.push(sum(w.map((x, i) => x * d[i]))); } mc['alpha_' + a] = { E_analitic: r(dbar, 3), E_MC: r(mean(v), 3), SD_analitic: r(Math.sqrt(varA(a)), 3), SD_MC: r(Math.sqrt(sum(v.map(x => (x - mean(v)) ** 2)) / (v.length - 1)), 3), P5: r(quant(v, 0.05), 2), P95: r(quant(v, 0.95), 2), P_peste_50: r(v.filter(x => x >= 50).length / v.length, 4) }; }
+    const loo = keys.map((k, i) => ({ fara: k, scor: r(mean(d.filter((_, j) => j !== i)), 2) }));
+    const geo = Math.exp(mean(d.map(v => Math.log(Math.max(v, 1e-9)))));
+    const gr3 = sc.groups;
+    OUT.scor = { componente: sc.ind, indicatori: gr3, scor_media_7: r(sc.dim, 3), media_3_indicatori: r(mean(Object.values(gr3)), 3), D3_necalculat_plafon: sc.d3raw,
+      H7_momente_Dirichlet: mc, leave_one_out: loo, agregari_alternative: { media_aritmetica: r(dbar, 2), media_geometrica: r(geo, 2), minimul_non_compensator: Math.min(...d), mediana: quant(d, 0.5), media_3_indicatori: r(mean(Object.values(gr3)), 2), minimul_pe_indicatori: Math.min(...Object.values(gr3)) },
+      nota_MC_istoric: 'Valorile 0,68 / 0,70 și 41,5–69,2 / 41,9–68,9 provin din simulări fără plafonul ODIN pe D3 (D3 = 100): pipeline.py (ponderi + praguri + coduri parțiale) și statistica.py (alt generator, alt set de perturbări). Valoarea curentă, cu plafon, e P = 0,503 și 39,7–58,8 (scripts/sensibilitate_plafon_odin.js). Simularea de aici variază doar ponderile și dă 40,0–58,8 (α = 1), aproape identic cu 39,7–58,8: incertitudinea scorului cu plafon vine aproape în întregime din ponderi; pragurile și codurile parțiale adaugă foarte puțin.' };
+
+    // D3: variante
+    const reg = parseCSV(await get('data/team4/analysis/out/igi_regularity_24m.csv'));
+    const lagS = x => x <= 30 ? 1 : x <= 60 ? 2 / 3 : x <= 90 ? 1 / 3 : 0;
+    const last12 = reg.slice(-12), pub = reg.filter(o => o.status === 'publicat'), lags12 = last12.filter(o => o.lag_days !== '').map(o => +o.lag_days);
+    const regularity = pub.length / reg.length, medLag = quant(lags12, 0.5);
+    const best = k => Math.max(+base.core[k].a, +base.core[k].b, +base.core[k].c), app = Object.keys(base.core).filter(k => base.core[k].applies), structured = app.filter(k => best(k) >= 2);
+    const v1 = 100 * (0.5 * lagS(medLag) + 0.5 * regularity), v2 = 100 * (0.5 * mean(lags12.map(lagS)) + 0.5 * regularity), v3 = v1 * structured.length / app.length;
+    const scoreWith = d3 => { const dd = [...d]; dd[2] = d3; return r(mean(dd), 2); };
+    const cat = s => s >= 75 ? 'foarte ridicat' : s >= 50 ? 'ridicat' : s >= 25 ? 'scăzut' : 'foarte scăzut';
+    OUT.D3 = { luni_24: reg.length, luni_publicate: pub.length, regularitate: r(regularity, 4), intarziere_mediana_ultimele_12: medLag, pondere_sub_30_zile_ultimele_12: r(lags12.filter(x => x <= 30).length / lags12.length, 3), serii_aplicabile: app.length, serii_structurate: structured.length, serii_structurate_lista: structured,
+      variante: [
+        { v: '1. original (mediana ultimelor 12 luni + regularitate)', D3: r(v1, 1), cu_plafon_ODIN: r(Math.min(v1, sc.ind.D1), 1), scor: scoreWith(Math.min(v1, sc.ind.D1)) },
+        { v: '2. media pe publicări (scorul de întârziere pe fiecare lună)', D3: r(v2, 1), cu_plafon_ODIN: r(Math.min(v2, sc.ind.D1), 1), scor: scoreWith(Math.min(v2, sc.ind.D1)) },
+        { v: '3. media pe seriile aplicabile (seriile fără publicare structurată = 0)', D3: r(v3, 1), scor: scoreWith(v3) },
+        { v: '4. condiționat pe seriile produse și structurate', D3: r(v1, 1), scor_daca_nu_ar_fi_plafonat: scoreWith(v1) },
+        { v: '5. serii lipsă reprezentate explicit (= varianta 3; plafonul ODIN dă același ordin de mărime)', D3: r(v3, 1), scor: scoreWith(v3) }
+      ].map(o => ({ ...o, categorie: cat(o.scor || o.scor_daca_nu_ar_fi_plafonat) })),
+      concluzie: 'D3 = 100 nemodificat provine din faptul că se calculează doar pe seria lunară structurată (mediana întârzierii în ultimele 12 luni ≤ 30 zile și 24/24 luni publicate). Cu seriile lipsă reprezentate explicit, D3 scade la nivelul plafonului ODIN sau sub el; plafonul D3 ≤ D1 deja captează cea mai mare parte a problemei.' };
+
+    // Shapley exact pe toate intervențiile (2^14 = 16.384 de submulțimi)
+    const nF = eng.fixes.length, val = new Float64Array(1 << nF);
+    for (let m = 0; m < (1 << nF); m++) { const s = eng.romania(); for (let i = 0; i < nF; i++) if (m & (1 << i)) eng.fixes[i][3](s); val[m] = eng.score(s).dim; }
+    const fact = [1]; for (let i = 1; i <= nF; i++) fact[i] = fact[i - 1] * i;
+    const pc = m => { let c2 = 0; while (m) { c2 += m & 1; m >>>= 1; } return c2; };
+    const sh = Array(nF).fill(0);
+    for (let m = 0; m < (1 << nF); m++) { const s = pc(m); for (let i = 0; i < nF; i++) if (!(m & (1 << i))) sh[i] += fact[s] * fact[nF - s - 1] / fact[nF] * (val[m | (1 << i)] - val[m]); }
+    const full = val[(1 << nF) - 1] - val[0], indiv = eng.fixes.map((_, i) => val[1 << i] - val[0]);
+    // interacțiuni pe perechi
+    const pairs = []; for (let i = 0; i < nF; i++) for (let j = i + 1; j < nF; j++) { const it = val[(1 << i) | (1 << j)] - val[1 << i] - val[1 << j] + val[0]; if (Math.abs(it) > 0.05) pairs.push({ i, j, interactiune: r(it, 2) }); }
+    OUT.Shapley = { baza: r(val[0], 3), toate: r(val[(1 << nF) - 1], 3), castig_total: r(full, 3), suma_Shapley: r(sum(sh), 3), eficienta_verificata: Math.abs(sum(sh) - full) < 1e-9, suma_castigurilor_individuale: r(sum(indiv), 3),
+      interventii: eng.fixes.map((fx, i) => ({ id: i, cine: fx[0], ce: fx[1], componente: fx[2], castig_individual: r(indiv[i], 2), Shapley: r(sh[i], 2) })).sort((x, y) => y.Shapley - x.Shapley), interactiuni_perechi: pairs,
+      nota: 'Scorul cu toate intervențiile (' + r(val[(1 << nF) - 1], 1) + ') e un scenariu contrafactual sub regulile de scor actuale, nu o predicție. Suma câștigurilor individuale (' + r(sum(indiv), 2) + ') diferă de câștigul combinat (' + r(full, 2) + ') prin suprapuneri: ' + (pairs.length ? pairs.map(p => 'intervențiile ' + p.i + ' și ' + p.j + ' (' + p.interactiune + ')').join(', ') : 'nicio pereche peste 0,05 puncte') + '. Valorile Shapley se adună exact la câștigul combinat.' };
+
+    /* ================= Optimizare intervenții: frontiera Pareto scor–efort (SCENARIU IPOTETIC) ================= */
+    // Efort ipotetic, nu cost oficial: 1 = doar publicare a ce există; 2 = agregare din registre existente; 3 = colectare nouă.
+    const EFF = [1, 2, 1, 1, 1, 1, 1, 1, 2, 1, 1, 3, 1, 1];
+    const PRIV = [0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0]; // 1 = crește riscul de celule mici; cere rotunjire sau suprimare înainte de publicare
+    const pts = []; for (let m = 0; m < (1 << nF); m++) { let e = 0, pv = 0; for (let i = 0; i < nF; i++) if (m & (1 << i)) { e += EFF[i]; pv += PRIV[i]; } pts.push({ m, scor: val[m], efort: e, risc: pv }); }
+    const front = []; for (const p of pts) { if (!pts.some(q => q.efort <= p.efort && q.scor >= p.scor + 1e-9 && (q.efort < p.efort || q.scor > p.scor + 1e-9))) front.push(p); }
+    const uniq = {}; front.forEach(p => { const k = p.efort; if (!uniq[k] || uniq[k].scor < p.scor) uniq[k] = p; });
+    const ids = m => eng.fixes.map((_, i) => i).filter(i => m & (1 << i));
+    const budget = B => { let best = null; for (const p of pts) if (p.efort <= B && (!best || p.scor > best.scor + 1e-9 || (Math.abs(p.scor - best.scor) < 1e-9 && p.efort < best.efort))) best = p; return { buget: B, scor: r(best.scor, 2), efort: best.efort, interventii: ids(best.m), risc_celule_mici: best.risc }; };
+    const pubOnly = (() => { let m = 0; EFF.forEach((e, i) => { if (e === 1) m |= 1 << i; }); return { interventii: ids(m), scor: r(val[m], 2) }; })();
+    OUT.Optimizare = { ETICHETA: 'SCENARIU IPOTETIC: efortul (1 publicare, 2 agregare din registre, 3 colectare nouă) e o clasificare a echipei, nu un cost oficial.', efort_ipotetic: EFF, risc_confidentialitate: PRIV,
+      frontiera_Pareto: Object.values(uniq).sort((a, b) => a.efort - b.efort).map(p => ({ efort: p.efort, scor: r(p.scor, 2), interventii: ids(p.m), risc_celule_mici: p.risc })),
+      buget: [3, 6, 9, 12, 15].map(budget), doar_publicare: pubOnly,
+      nota: 'Scorurile sunt contrafactuale sub regulile actuale, nu predicții. Intervențiile marcate cu risc (toate cetățeniile, județe, dizabilitate) trebuie însoțite de rotunjire sau suprimare.' };
+
+    /* ================= NLP: metrici pe clase, acord, prevalență ================= */
+    const n6 = parseCSVq(await get('data/team4/analysis/nlp/N6_validare_manuala_etichetata.csv'));
+    const KV = await get("data/team4/analysis/statistica/kappa_validare.json", "json");
+    const wil = (k, n) => { if (!n) return [null, null]; const z = 1.96, p = k / n, den = 1 + z * z / n, c0 = (p + z * z / (2 * n)) / den, h = z * Math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / den; return [r(c0 - h, 3), r(c0 + h, 3)]; };
+    const byV = {}; n6.forEach(o => { const v = (o.verdict || '').split(' (')[0].trim(); const ok1 = o.decizie_audit_corecta === '1' || o.decizie_audit_corecta === '1.0'; (byV[v] = byV[v] || { n: 0, corecte: 0 }); byV[v].n++; if (ok1) byV[v].corecte++; });
+    Object.values(byV).forEach(o => { o.acuratete = r(o.corecte / o.n, 3); o.IC95_Wilson = wil(o.corecte, o.n); });
+    const accs = Object.values(byV).map(o => o.corecte / o.n), nAll = n6.length, okAll = sum(Object.values(byV).map(o => o.corecte));
+    const kap = (a, b) => { const n = a.length, po = a.filter((x, i) => x === b[i]).length / n, pa = mean(a), pb = mean(b), pe = pa * pb + (1 - pa) * (1 - pb); return { n, acord: r(po, 3), kappa: r((po - pe) / (1 - pe), 3), PABAK: r(2 * po - 1, 3), prevalenta_coder1: r(pa, 3), prevalenta_coder2: r(pb, 3) }; };
+    const pick = (o, k) => o[k] === '' || o[k] == null ? null : (+o[k] >= 1 ? 1 : 0);
+    const pv = n6.map(o => [pick(o, 'corect_valoare(0/1)'), pick(o, 'coder2_value_correct')]).filter(x => x[0] != null && x[1] != null);
+    OUT.NLP = { esantion: nAll, decizie_corecta: okAll, acuratete_decizie: r(okAll / nAll, 4), IC95_Wilson: wil(okAll, nAll), pe_clase_verdict: byV, acuratete_echilibrata_pe_clase: r(mean(accs), 4),
+      acord_valoare: (() => { const kv = KV.N6_extraction.value_correct; return { n: kv.n, acord: kv.agreement, kappa: kv.kappa, kappa_IC95: kv.kappa_CI95_bootstrap, PABAK: r(2 * kv.agreement - 1, 3), sursa: "statistica/kappa_validare.json (coloana codorului 1 nu e în CSV-ul public)" }; })(),
+      topicuri_NMF: { calculate_pe_limba: 8, raportate: 7, motiv: 'T7 (RO) conține nume de persoane din lista de autori și e retras (do no harm); de aici „8” în cod și „7” în text. Ambele sunt corecte, cu motivul scris.' },
+      regula_subtotal_20pct: 'nlp.py, liniile 170–172: o valoare sub 20% din totalul de referință e marcată „posibil sub-total”. Regula e circulară pentru H1: o subnumărare reală ar fi clasificată automat drept sub-populație. Corecție de interpretare: marcajul rămâne doar un semnal de triere; scopul (sub-populație sau subnumărare) se decide din textul propoziției (coloana scope_specific), nu din mărime.',
+      nota_kappa: 'Kappa 0,25 cu acord 87,5% e paradoxul prevalenței: aproape toate valorile sunt corecte la ambii codori, deci acordul așteptat e foarte mare. PABAK arată acordul ajustat; problema reală rămâne că al doilea codor e asistat de AI, nu uman.' };
+
+    /* ================= Benchmark sintetic cu erori injectate (SIMULARE) ================= */
+    const RB = rng(777), pois = l => { if (l > 50) { const u = RB(), v = RB(); return Math.max(0, Math.round(l + Math.sqrt(l) * Math.sqrt(-2 * Math.log(u || 1e-12)) * Math.cos(2 * Math.PI * v))); } let L = Math.exp(-l), k = 0, p = 1; do { k++; p *= RB(); } while (p > L); return k - 1; };
+    const round5 = x => 5 * Math.round(x / 5);
+    const classify = (igi, tot, ua) => { const cT = Math.abs(igi - tot) <= 2, cU = Math.abs(igi - ua) <= 2; return cT && !cU ? 'total' : cU && !cT ? 'ua' : cT && cU ? 'ambiguu' : 'niciunul'; };
+    const scen = { 'fara_schimbare (control negativ)': () => null, 'schimbare_temporara_2_luni': () => { const s = 6 + Math.floor(RB() * 12); return [s, s + 2]; }, 'schimbare_permanenta': () => { const s = 6 + Math.floor(RB() * 12); return [s, 22]; }, 'schimbare_temporara_1_luna': () => { const s = 6 + Math.floor(RB() * 14); return [s, s + 1]; } };
+    const bench = {};
+    for (const SH of [[0.03, 0.15], [0.5, 0.95]]) for (const [name0, gen] of Object.entries(scen)) { const name = name0 + (SH[0] < 0.4 ? " · UA 3–15% din total" : " · UA 50–95% din total (caz dificil, ca august 2026)");
+      let tp = 0, fp = 0, fn = 0, tn = 0, amb = 0, detectedSeries = 0, locErr = [];
+      for (let rep = 0; rep < 2000; rep++) {
+        const win = gen(), lamT = 40 + RB() * 120, share = SH[0] + RB() * (SH[1] - SH[0]); let firstTrue = null, firstDet = null, anyDet = false;
+        for (let t = 0; t < 22; t++) {
+          const ua = pois(lamT * share), oth = pois(lamT * (1 - share)), tot = ua + oth, isTot = win && t >= win[0] && t < win[1];
+          const igi = isTot ? tot : ua, c2 = classify(igi, round5(tot), round5(ua));
+          if (c2 === 'ambiguu') amb++;
+          const det = c2 === 'total';
+          if (det && isTot) tp++; else if (det && !isTot) fp++; else if (!det && isTot) fn++; else tn++;
+          if (isTot && firstTrue == null) firstTrue = t; if (det && firstDet == null) firstDet = t; if (det) anyDet = true;
+        }
+        if (anyDet) detectedSeries++; if (firstTrue != null && firstDet != null) locErr.push(Math.abs(firstDet - firstTrue));
+      }
+      const prec = tp / (tp + fp || 1), rec = tp / (tp + fn || 1);
+      bench[name] = { serii: 2000, luni_pozitive: tp + fn, precizie: r(prec, 4), recall: r(rec, 4), F1: r(2 * prec * rec / (prec + rec || 1), 4), rata_fals_pozitive: r(fp / (fp + tn || 1), 5), luni_ambigue: amb, serii_cu_alarma: detectedSeries, eroare_localizare_medie_luni: locErr.length ? r(mean(locErr), 3) : null };
+    }
+    // coerență: discrepanță injectată vs rotunjire legitimă
+    const coh = {};
+    for (const mag of [0, 10, 25, 50, 100]) { let flagDet = 0, flag2pct = 0; for (let rep = 0; rep < 3000; rep++) { const m12 = Array.from({ length: 12 }, () => pois(20 + RB() * 200)), trueSum = sum(m12), pub = sum(m12.map(round5)), nat = trueSum + mag; const dif = Math.abs(nat - pub); if (dif > 24) flagDet++; if (dif / pub > 0.02) flag2pct++; } coh['discrepanta_' + mag] = { regula_determinista_peste_24: r(flagDet / 3000, 4), regula_relativa_peste_2pct: r(flag2pct / 3000, 4) }; }
+    // stoc vs cumul: regula „zero scăderi în 54 de luni”
+    const sc2 = {};
+    for (const exitRate of [0, 0.005, 0.01, 0.02, 0.04]) { let zero = 0; for (let rep = 0; rep < 3000; rep++) { let S2 = 50000, dec = 0; for (let t = 0; t < 54; t++) { const gT = pois(3000 * (t < 6 ? 5 : 1) * (0.5 + RB())), ex = exitRate * S2 * (0.5 + RB()); const nS = S2 + gT - ex; if (nS < S2) dec++; S2 = nS; } if (dec === 0) zero++; } sc2['iesiri_' + exitRate] = { P_zero_scaderi: r(zero / 3000, 4) }; }
+    OUT.Benchmark = { ETICHETA: 'VALIDARE SINTETICĂ. Rezultatele arată comportamentul regulilor pe date generate, nu performanța pe erori reale.', scop_H1: bench, coerenta_H4_D6: coh, stoc_vs_cumul_H2: sc2,
+      interpretare: 'Regula de compatibilitate cu rotunjirea detectează și schimbările temporare de o lună (spre deosebire de un singur punct de ruptură PELT). Regula deterministă (|dif| > 24) nu dă alarme false sub rotunjire pură, dar ratează discrepanțe mici; regula de 2% depinde de volumul anual. „Zero scăderi” apare și la un stoc adevărat cu ieșiri mici, deci singură nu dovedește un cumul.' };
+
+    /* ================= teste automate (proprietăți) ================= */
+    const T = [];
+    const ok = (name, cond, det) => T.push({ test: name, trecut: !!cond, detaliu: det });
+    ok('Componentele sunt în [0, 100]', d.every(v => v >= 0 && v <= 100), d.join(', '));
+    ok('Plafon ODIN: D3 ≤ D1', sc.ind.D3 <= sc.ind.D1, sc.ind.D3 + ' ≤ ' + sc.ind.D1);
+    ok('Scorul = media celor 7 componente', Math.abs(sc.dim - dbar) < 1e-9, r(sc.dim, 4));
+    ok('Indicatorii = media componentelor', Math.abs(gr3.I1 - r(mean([sc.ind.D1, sc.ind.D7]), 1)) < 1e-9 && Math.abs(gr3.I3 - r(mean([sc.ind.D3, sc.ind.D4]), 1)) < 1e-9, JSON.stringify(gr3));
+    ok('Invarianță la permutarea țărilor de coerență', (() => { const s2 = structuredClone(base); s2.coh.reverse(); return Math.abs(eng.score(s2).dim - sc.dim) < 1e-9; })(), 'ordinea verificărilor C01–C13 inversată');
+    ok('Invarianță la duplicarea unei verificări? (nu: o verificare dublată schimbă D6, deci duplicatele trebuie eliminate la intrare)', (() => { const s2 = structuredClone(base); s2.coh.push(structuredClone(s2.coh[0])); return eng.score(s2).ind.D6 !== sc.ind.D6; })(), 'test de sensibilitate: confirmă că D6 nu e invariant la duplicate');
+    ok('Monotonie: fiecare intervenție nu scade scorul', indiv.every(x => x >= -1e-9), indiv.map(x => r(x, 2)).join(', '));
+    ok('Monotonie pe toate cele ' + (1 << nF).toLocaleString('ro-RO') + ' de combinații (adăugarea unei intervenții nu scade scorul)', (() => { for (let m = 0; m < (1 << nF); m++) for (let i = 0; i < nF; i++) if (!(m & (1 << i)) && val[m | (1 << i)] < val[m] - 1e-9) return false; return true; })(), '');
+    ok('Momente Dirichlet: media MC = media analitică (±0,2)', Math.abs(mc.alpha_1.E_MC - mc.alpha_1.E_analitic) < 0.2, mc.alpha_1.E_MC + ' vs ' + mc.alpha_1.E_analitic);
+    ok('Momente Dirichlet: SD MC = SD analitic (±3%)', Math.abs(mc.alpha_1.SD_MC / mc.alpha_1.SD_analitic - 1) < 0.03, mc.alpha_1.SD_MC + ' vs ' + mc.alpha_1.SD_analitic);
+    ok('Shapley: suma = câștigul combinat', OUT.Shapley.eficienta_verificata, OUT.Shapley.suma_Shapley + ' = ' + OUT.Shapley.castig_total);
+    ok('H1: valorile Eurostat din CSV = extrasul brut', OUT.H1.toate_valorile_Eurostat_identice_cu_CSV_H1, '22 de luni');
+    ok('H1: McNemar unilateral ≈ 6,06e-5 și bilateral ≈ 1,21e-4', Math.abs(OUT.H1.mcnemar_exact_p_unilateral - 6.0558e-5) < 1e-8 && Math.abs(OUT.H1.mcnemar_exact_p_bilateral - 1.2112e-4) < 1e-8, OUT.H1.mcnemar_exact_p_unilateral + ' / ' + OUT.H1.mcnemar_exact_p_bilateral);
+    ok('H2: panta și interceptul reproduc statistica.py', Math.abs(f.b - 1.02066) < 1e-4 && Math.abs(f.a + 418.92) < 0.05, f.b + ', ' + f.a);
+    ok('Scorul de bază = 49,8', r(sc.dim, 1) === 49.8, r(sc.dim, 3));
+    OUT.teste = { total: T.length, trecute: T.filter(t => t.trecut).length, lista: T };
+    window.AUDIT = OUT; return OUT;
+  }
+  window.runAudit = run;
+})();
