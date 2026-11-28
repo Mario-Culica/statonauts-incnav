@@ -1,0 +1,68 @@
+# Pentru coleg: cum preiei și continui proiectul
+
+Stare la 28.11.2026. Scorul României: **49,8** (3 indicatori: I1 58,4 · I2 45,2 · I3 48,4). Cu toate cele 14 intervenții, simulatorul ajunge la 100. Auditul complet e în `data/team4/deliverables/AUDIT_REPORT.md`.
+
+## 1. Codul
+
+```bash
+git config --global core.longpaths true      # pe Windows, înainte de clonare
+git clone https://github.com/Mario-Culica/statonauts-incnav.git
+cd statonauts-incnav
+```
+
+## 2. Datele brute (nu sunt în git)
+
+Instantaneul complet din 24.11.2026 e atașat la Release-ul privat **`date-2026-11-24`** al repository-ului:
+`statonauts_instantaneu_complet_2026-11-24.zip` (≈ 614 MB; 1 GB dezarhivat; 450 de fișiere, amprentele în `MANIFEST_instantaneu.csv`).
+
+```bash
+gh release download date-2026-11-24 -R Mario-Culica/statonauts-incnav
+# dezarhivează conținutul în data/team4/ (lângă run_all.sh), astfel încât să existe data/team4/eurostat_RO/, data/team4/IGI/ …
+```
+
+Nu sunt în arhivă materialele organizatorilor (`_brief_datathon`, `_fisiere_primite`) și cele 3 documente primite direct de la echipa UNHCR (`UNHCR/rapoarte_primite_de_la_echipa`). Le ai deja; copiază-le în aceleași căi dacă vrei corpusul NLP complet (116 documente). Arhiva e privată: conține documente ale altor instituții, care nu se publică.
+
+## 3. Rularea analizelor
+
+Python 3.12 (testat pe 3.12.10, Windows 11). Din `data/team4`:
+
+```bash
+python -m venv analysis/.venv
+analysis/.venv/Scripts/python -m pip install -r analysis/requirements.txt    # Linux/macOS: analysis/.venv/bin/python
+bash run_all.sh
+```
+
+Durează ~6 minute. `run_all.sh` setează singur UTF-8 și folosește `python -m nbconvert`. Pe Windows, dacă apare o eroare de cale prea lungă (limita de 260 de caractere), copiază `data/team4` într-un dosar scurt (de exemplu `C:\st`) și rulează de acolo. Versiunile exacte: `analysis/requirements-lock-py312-windows.txt`.
+
+## 4. Aplicația
+
+Paginile citesc fișiere JSON, deci au nevoie de un server local. Din rădăcina repository-ului:
+
+```bash
+python -m http.server 8769
+# apoi http://localhost:8769/index.html
+```
+
+Verificări rapide: `reproducere.html` (11 verificări) și `audit.html` (15 teste). Prezentarea se reconstruiește cu `bash scripts/build_deck.sh`, pagina „Analiza completă” cu `python scripts/build_analysis.py`.
+
+## 5. Unde e ce
+
+| Ce | Unde |
+|---|---|
+| Motorul de scor (aplicație) | `team4-engine.js` (3 indicatori, 14 intervenții) |
+| Analizele Python | `data/team4/analysis/*.py`; audit: `audit_v2.py` |
+| Rezultate | `data/team4/analysis/out/`, `statistica/`, `audit/` … |
+| Livrabile | `data/team4/deliverables/` (fișa 1 pagină, raționament, analize, replicare) |
+| Ce s-a schimbat | `data/team4/deliverables/CHANGELOG.md` |
+| Ce a mai rămas | `data/team4/deliverables/AUDIT_TASKS.md`, `OUTSTANDING_VALIDATION.md` |
+| Sursele, cifră cu cifră | `cod/registru_surse.md` |
+| Versiunea de dinainte de audit | `data/team4/_legacy/2026-11-27_inainte_de_audit/` |
+| Prezentarea | `deck/ro/index.html`, `deck/en/index.html`; repetiția: `deck/REPETITIE.md` |
+
+## 6. Ce ar fi de făcut în continuare
+
+1. **Recodarea umană** (cea mai importantă): completează formularul din `recodare.html`, fără să te uiți la codarea echipei, apoi `node recodare/kappa_recodare.js`.
+2. **Adnotarea NLP nouă**, după protocolul din `OUTSTANDING_VALIDATION.md` (doi oameni, nu AI).
+3. Repetiția pitch-ului cu cifrele noi: 49,8 → 88,8 → 97,1 → 100.
+
+Reguli păstrate în tot proiectul: doar date reale, verificate la sursă; „nepublicat” nu înseamnă 0; fără nume de persoane (topicul NMF cu nume se redactează automat, imaginea `N5_topicuri_ro.png` nu se urcă).
