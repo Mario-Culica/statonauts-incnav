@@ -22,6 +22,15 @@ gh release download date-2026-11-24 -R Mario-Culica/statonauts-incnav
 
 Nu sunt în arhivă materialele organizatorilor (`_brief_datathon`, `_fisiere_primite`) și cele 3 documente primite direct de la echipa UNHCR (`UNHCR/rapoarte_primite_de_la_echipa`). Le ai deja; copiază-le în aceleași căi dacă vrei corpusul NLP complet (116 documente). Arhiva e privată: conține documente ale altor instituții, care nu se publică.
 
+**Dovezile pilotului Bulgaria–Polonia** sunt în același Release, separat: `statonauts_pilot_BG_PL_dovezi_2026-11-28.zip` (≈ 17 MB; 57 de fișiere oficiale descărcate pe 28.11.2026 + `manifest_dovezi.csv` cu SHA-256 și linkul sursei fiecăruia). SHA-256 al arhivei: `7f7f2bff8bf15bcdd6139d578f31780015dcda5e487a09db25b1f97639f8baad`.
+
+```bash
+gh release download date-2026-11-24 -R Mario-Culica/statonauts-incnav -p "statonauts_pilot_BG_PL*"
+# dezarhivează oriunde; deschizi fișierul din motivul fiecărei celule din pilot.html (căile sunt cele din manifest)
+```
+
+Folosește-le când verifici codarea pilotului: agenția bulgară își suprascrie fișierele lunar, deci pe site nu mai găsești exact ce am codat noi. Pentru scoruri (`pilot.html`) nu îți trebuie: acolo e destul `data/team4/analysis/pilot/pilot_tari.json`.
+
 ## 3. Rularea analizelor
 
 Python 3.12 (testat pe 3.12.10, Windows 11). Din `data/team4`:

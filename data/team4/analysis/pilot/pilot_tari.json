@@ -3,7 +3,7 @@
   "data_colectarii": "2026-11-28",
   "statut_codare": "PRELIMINAR: codare asistată de AI (Claude), făcută din surse oficiale descărcate și citite pe 28.11.2026. NU e codare umană. Trebuie verificată de un om (sarcina E din Human Validation Lab) înainte de a fi raportată ca rezultat.",
   "reguli": "Aceleași reguli ca la România: data/team4/deliverables/CODEBOOK.md §2 (coduri 0–3 pe statistică × canal național; D3 plafonat la D1; elementele D4, D5, D7 da / parțial / nu). Canalele internaționale (Eurostat, UNHCR) servesc doar ca referință în D6, nu se punctează.",
-  "dovezi": "Fișierele descărcate sunt listate cu SHA-256 în manifest_dovezi.csv. Răspunsurile Eurostat și UNHCR (licență deschisă) sunt în input/. Fișierele naționale nu se redistribuie în repository (se adaugă în arhiva instantaneului).",
+  "dovezi": "Fișierele descărcate sunt listate cu SHA-256 în manifest_dovezi.csv. Răspunsurile Eurostat și UNHCR (licență deschisă) sunt în input/. Fișierele naționale nu sunt în repository: sunt în arhiva privată statonauts_pilot_BG_PL_dovezi_2026-11-28.zip din Release-ul date-2026-11-24 (SHA-256 7f7f2bff8bf15bcdd6139d578f31780015dcda5e487a09db25b1f97639f8baad).",
   "tari": [
     {
       "cod": "BG",

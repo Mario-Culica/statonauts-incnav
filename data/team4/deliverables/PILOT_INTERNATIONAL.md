@@ -72,6 +72,6 @@ Roughly 2–3 hours for both countries (not timed precisely), including finding 
 - `analysis/pilot/pilot_tari.json`: the coding, with the reason for each cell, the coherence checks and their sources.
 - `analysis/pilot/input/`: Eurostat and UNHCR API responses (open licence).
 - `analysis/pilot/descarca_eurostat.py`: downloads the Eurostat references again.
-- `analysis/pilot/manifest_dovezi.csv`: SHA-256 of every downloaded file. The national files themselves go into the data snapshot, not the repository.
+- `analysis/pilot/manifest_dovezi.csv`: SHA-256 and source URL of every downloaded file. The files themselves are in the private release asset `statonauts_pilot_BG_PL_dovezi_2026-11-28.zip` (release `date-2026-11-24`), not in the repository.
 - `pilot.html`: scores recomputed in the browser, with the full coding table.
 - `ONBOARDING_NEW_COUNTRY.md`: the step-by-step template used here.
