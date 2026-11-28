@@ -1,0 +1,66 @@
+{
+ "G-1": {
+  "mod": "brut",
+  "celule_mici_reale": 12,
+  "are_celule_mici_vizibile": true,
+  "are_suprimate": false,
+  "rotunjit": false,
+  "risc_complementar": false
+ },
+ "G-2": {
+  "mod": "rotunjit5",
+  "celule_mici_reale": 12,
+  "are_celule_mici_vizibile": false,
+  "are_suprimate": false,
+  "rotunjit": true,
+  "risc_complementar": false
+ },
+ "G-3": {
+  "mod": "suprimat_primar",
+  "celule_mici_reale": 7,
+  "are_celule_mici_vizibile": false,
+  "are_suprimate": true,
+  "rotunjit": false,
+  "risc_complementar": true
+ },
+ "G-4": {
+  "mod": "suprimat_complementar",
+  "celule_mici_reale": 13,
+  "are_celule_mici_vizibile": false,
+  "are_suprimate": true,
+  "rotunjit": false,
+  "risc_complementar": false
+ },
+ "G-5": {
+  "mod": "brut",
+  "celule_mici_reale": 1,
+  "are_celule_mici_vizibile": true,
+  "are_suprimate": false,
+  "rotunjit": false,
+  "risc_complementar": false
+ },
+ "G-6": {
+  "mod": "rotunjit5",
+  "celule_mici_reale": 3,
+  "are_celule_mici_vizibile": false,
+  "are_suprimate": false,
+  "rotunjit": true,
+  "risc_complementar": false
+ },
+ "G-7": {
+  "mod": "suprimat_primar",
+  "celule_mici_reale": 1,
+  "are_celule_mici_vizibile": false,
+  "are_suprimate": true,
+  "rotunjit": false,
+  "risc_complementar": true
+ },
+ "G-8": {
+  "mod": "suprimat_complementar",
+  "celule_mici_reale": 2,
+  "are_celule_mici_vizibile": false,
+  "are_suprimate": true,
+  "rotunjit": false,
+  "risc_complementar": false
+ }
+}

@@ -1,0 +1,200 @@
+1
+00:00:02,656 --> 00:00:10,046
+Bun venit la Statonauts. În câteva minute îți arătăm ce face această aplicație și cum o folosești.
+
+2
+00:00:10,203 --> 00:00:22,148
+Proiectul a fost făcut pentru UNHCR Datathon 2026, în cadrul inițiativei IncNav, pe dimensiunea Data Dissemination, adică diseminarea datelor.
+
+3
+00:00:22,312 --> 00:00:34,372
+Întrebarea noastră e simplă: poate cineva din România să afle, din surse oficiale, câți refugiați, solicitanți de azil și apatrizi trăiesc aici și ce știm despre ei?
+
+4
+00:00:34,531 --> 00:00:46,046
+Răspunsul îl rezumăm într-un singur scor, de la 0 la 100. România obține 49,8, adică „scăzut”, chiar la limita cu „ridicat”.
+
+5
+00:00:46,203 --> 00:01:01,678
+Scorul vine din 3 indicatori: disponibilitate și găsire, 58,4; format deschis și documentat, 45,2; actualitate și detaliu, 48,4.
+
+6
+00:01:01,828 --> 00:01:17,303
+Fiecare indicator are componente măsurabile, numite D1 până la D7. Intervalul de sensibilitate este 39,7 – 58,8, deci rezultatul e prudent, nu exact.
+
+7
+00:01:17,469 --> 00:01:28,994
+De ce nu e scorul mai mare? Diagnosticul arată că datele există, dar ajung la public mai ales prin Eurostat și UNHCR, nu prin canalele naționale.
+
+8
+00:01:29,156 --> 00:01:44,486
+Pe aceleași 13 statistici, canalul național obține 48, iar cel internațional 66. În plus, 0 din 7 statistici naționale sunt disponibile în ucraineană sau engleză.
+
+9
+00:01:44,640 --> 00:01:55,810
+Mai jos sunt constatările principale. De exemplu: fișierul IGI cu cererile de azil acoperă, fără să spună, doar o parte din solicitanți.
+
+10
+00:01:55,969 --> 00:02:12,334
+Dacă îl citești ca total, în 2025 subestimezi cererile cu aproximativ 97 la sută. Iar pentru apatrizi apar două cifre, 61 și 297, pentru că măsoară concepte diferite.
+
+11
+00:02:14,734 --> 00:02:21,304
+Acum Exploratorul. Aici poți răsfoi datele singur, fără să știi programare.
+
+12
+00:02:21,453 --> 00:02:30,093
+Harta României arată, pe județe, ce se poate afla. Alegem, de exemplu, județul Cluj.
+
+13
+00:02:32,765 --> 00:02:45,365
+Panoul de lângă hartă arată ce date publice există pentru județul ales. Poți schimba stratul hărții: de exemplu, permisele de protecție temporară raportate de UNHCR.
+
+14
+00:02:45,515 --> 00:02:49,965
+Sau apatrizii din recensământul din 2021.
+
+15
+00:02:50,125 --> 00:03:04,035
+Coșul de statistici de bază conține cele șase statistici pe care le căutăm la fiecare sursă: cereri de azil, decizii, cereri în așteptare, refugiați, protecție temporară și apatrizi.
+
+16
+00:03:04,187 --> 00:03:11,562
+Pentru fiecare, vezi unde e publicată și în ce format: tabel deschis, PDF sau deloc.
+
+17
+00:03:11,719 --> 00:03:19,014
+Un principiu important este „do no harm”: statisticile nu trebuie să permită identificarea unei persoane.
+
+18
+00:03:19,172 --> 00:03:30,382
+Harta de căldură arată unde apar celule mici, cu mai puțin de 5 persoane, publicate fără protecție. De aceea scorul nu răsplătește publicarea cu orice preț.
+
+19
+00:03:30,531 --> 00:03:40,486
+Aceeași metodă rulează automat și pe 31 de țări din Uniunea Europeană și Spațiul Economic European, pe portalurile lor de date deschise.
+
+20
+00:03:40,640 --> 00:03:47,090
+Asta arată că abordarea nu e făcută doar pentru România: se poate repeta în orice țară.
+
+21
+00:03:49,094 --> 00:03:54,189
+Laboratorul Statonauts adună analiza și scorul într-un singur loc.
+
+22
+00:03:54,359 --> 00:04:04,189
+Aici vezi cei 3 indicatori și cele 7 componente. La fiecare, butonul „Cum se calculează” explică exact regula folosită.
+
+23
+00:04:04,359 --> 00:04:21,134
+O regulă importantă: actualitatea, D3, nu poate depăși disponibilitatea, D1. Este regula ODIN, folosită și pentru indicatorul ONU 17.18.1, și ne împiedică să umflăm scorul.
+
+24
+00:04:21,281 --> 00:04:29,976
+Acesta e graficul central al analizei: cererile de azil pe lună, din fișierul IGI, comparate cu Eurostat.
+
+25
+00:04:30,125 --> 00:04:43,845
+În 20 din 22 de luni, fișierul IGI se potrivește cu cererile cetățenilor ucraineni, nu cu totalul. Doar în iulie și august 2026 urmează totalul.
+
+26
+00:04:44,000 --> 00:04:51,520
+Fișierul nu spune nicăieri ce acoperă. Asta e o problemă de metadate, nu de calitatea datelor.
+
+27
+00:04:51,672 --> 00:04:59,097
+Simulatorul răspunde la întrebarea: ce se schimbă dacă instituțiile publică mai bine datele pe care le au deja?
+
+28
+00:04:59,250 --> 00:05:07,745
+Bifăm prima intervenție: publicarea stocului de beneficiari de protecție internațională. Scorul crește imediat.
+
+29
+00:05:07,890 --> 00:05:12,080
+Apoi publicarea lunară a cererilor de azil în așteptare.
+
+30
+00:05:12,234 --> 00:05:22,214
+Cu toate cele 14 intervenții, scorul ajunge la 100. Toate sunt pași de publicare, fără să fie numărată din nou nicio persoană.
+
+31
+00:05:25,672 --> 00:05:33,672
+Pagina Analiza completă conține toate testele statistice, graficele și limitele lor, cu dovezile la vedere.
+
+32
+00:05:33,828 --> 00:05:41,993
+Fiecare test e raportat înainte și după corecția Holm pentru teste multiple, ca să nu prezentăm întâmplări drept rezultate.
+
+33
+00:05:42,156 --> 00:05:49,631
+Urmează analiza exploratorie, modelele de machine learning, analiza textului și testele de robustețe.
+
+34
+00:05:54,031 --> 00:06:01,831
+Pagina Propuneri transformă analiza în pași concreți: cine trebuie să facă ce și ce câștig aduce fiecare pas.
+
+35
+00:06:02,000 --> 00:06:13,045
+Fazele arată drumul de la 49,8 la 88,8, apoi la 97,1 și, în final, la 100.
+
+36
+00:06:13,203 --> 00:06:23,753
+Fiecare propunere are instituția responsabilă, efortul și beneficiarii. De exemplu, unul din cinci beneficiari de protecție temporară este copil.
+
+37
+00:06:25,672 --> 00:06:35,387
+Metodologia explică definițiile înainte de scor: ce populații urmărim, după recomandările EGRISS, și ce reguli de numărare folosim.
+
+38
+00:06:35,531 --> 00:06:44,601
+Fiecare prag e etichetat ca standard, convenție sau judecată, ca să fie clar ce e ales de noi și ce e impus de standarde.
+
+39
+00:06:44,750 --> 00:06:51,750
+Tot aici sunt sursele alternative pe care le-am verificat, de la UNHCR la date administrative.
+
+40
+00:06:53,687 --> 00:07:01,772
+Am aplicat aceleași reguli și în Bulgaria și Polonia. Pagina recalculează scorurile acum, cu același motor.
+
+41
+00:07:01,937 --> 00:07:16,167
+Bulgaria obține 53,4, iar Polonia 76,5. Codarea celor două țări e încă preliminară: a fost făcută cu asistență AI și urmează să fie verificată de un om.
+
+42
+00:07:16,328 --> 00:07:23,698
+Diferențele vin din ce publică țările, nu din ce produc: toate trei trimit aceleași date la Eurostat.
+
+43
+00:07:26,422 --> 00:07:34,147
+Nu trebuie să ne crezi pe cuvânt. Pagina Reproducere refă calculul în browserul tău, fără nicio instalare.
+
+44
+00:07:34,297 --> 00:07:41,372
+Verifică scorul, indicatorii, simularea Monte Carlo și amprentele digitale ale fișierelor.
+
+45
+00:07:45,312 --> 00:07:54,452
+Biblioteca de surse reunește 333 de dovezi: fiecare cifră are o sursă, un format și o stare de acces.
+
+46
+00:07:54,609 --> 00:08:01,754
+Poți căuta orice, de exemplu „Eurostat”, și vezi imediat ce documente susțin constatarea.
+
+47
+00:08:05,172 --> 00:08:13,667
+În colțul din dreapta jos este asistentul Statonauts. Răspunde la întrebări folosind doar datele verificate din proiect.
+
+48
+00:08:13,812 --> 00:08:18,612
+Îl întrebăm, de exemplu, care este scorul României.
+
+49
+00:08:21,765 --> 00:08:29,655
+Pe scurt: datele despre refugiați și apatrizi există în România, dar se văd mai ales în afara țării.
+
+50
+00:08:29,797 --> 00:08:39,952
+Statonauts măsoară cât de bine sunt publicate, arată de ce și ce se poate îmbunătăți, iar fiecare cifră poate fi verificată. Mulțumim!
+

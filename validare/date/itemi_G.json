@@ -1,0 +1,422 @@
+[
+ {
+  "id": "G-1",
+  "sarcina": "G",
+  "set": "final",
+  "eticheta": "TABEL SINTETIC (generat, nu sunt date reale)",
+  "coloane": [
+   "Luna 1",
+   "Luna 2",
+   "Luna 3",
+   "Luna 4",
+   "Luna 5"
+  ],
+  "randuri": [
+   "Categoria A",
+   "Categoria B",
+   "Categoria C",
+   "Categoria D"
+  ],
+  "celule": [
+   [
+    "0",
+    "0",
+    "3",
+    "1",
+    "8"
+   ],
+   [
+    "4",
+    "1",
+    "16",
+    "2",
+    "3"
+   ],
+   [
+    "5",
+    "9",
+    "3",
+    "3",
+    "3"
+   ],
+   [
+    "4",
+    "2",
+    "0",
+    "4",
+    "5"
+   ]
+  ],
+  "totaluri_rand_publicate": [
+   "12",
+   "26",
+   "23",
+   "15"
+  ]
+ },
+ {
+  "id": "G-2",
+  "sarcina": "G",
+  "set": "final",
+  "eticheta": "TABEL SINTETIC (generat, nu sunt date reale)",
+  "coloane": [
+   "Luna 1",
+   "Luna 2",
+   "Luna 3",
+   "Luna 4",
+   "Luna 5"
+  ],
+  "randuri": [
+   "Categoria A",
+   "Categoria B",
+   "Categoria C",
+   "Categoria D"
+  ],
+  "celule": [
+   [
+    "5",
+    "0",
+    "0",
+    "0",
+    "5"
+   ],
+   [
+    "0",
+    "0",
+    "0",
+    "5",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "0",
+    "0",
+    "5"
+   ],
+   [
+    "0",
+    "0",
+    "15",
+    "0",
+    "30"
+   ]
+  ],
+  "totaluri_rand_publicate": null
+ },
+ {
+  "id": "G-3",
+  "sarcina": "G",
+  "set": "final",
+  "eticheta": "TABEL SINTETIC (generat, nu sunt date reale)",
+  "coloane": [
+   "Luna 1",
+   "Luna 2",
+   "Luna 3",
+   "Luna 4",
+   "Luna 5"
+  ],
+  "randuri": [
+   "Categoria A",
+   "Categoria B",
+   "Categoria C",
+   "Categoria D"
+  ],
+  "celule": [
+   [
+    "5",
+    "*",
+    "*",
+    "15",
+    "*"
+   ],
+   [
+    "*",
+    "23",
+    "*",
+    "0",
+    "*"
+   ],
+   [
+    "0",
+    "22",
+    "5",
+    "*",
+    "0"
+   ],
+   [
+    "12",
+    "0",
+    "19",
+    "7",
+    "0"
+   ]
+  ],
+  "totaluri_rand_publicate": [
+   "27",
+   "27",
+   "30",
+   "38"
+  ]
+ },
+ {
+  "id": "G-4",
+  "sarcina": "G",
+  "set": "final",
+  "eticheta": "TABEL SINTETIC (generat, nu sunt date reale)",
+  "coloane": [
+   "Luna 1",
+   "Luna 2",
+   "Luna 3",
+   "Luna 4",
+   "Luna 5"
+  ],
+  "randuri": [
+   "Categoria A",
+   "Categoria B",
+   "Categoria C",
+   "Categoria D"
+  ],
+  "celule": [
+   [
+    "*",
+    "8",
+    "6",
+    "*",
+    "*"
+   ],
+   [
+    "0",
+    "*",
+    "*",
+    "*",
+    "18"
+   ],
+   [
+    "*",
+    "6",
+    "*",
+    "*",
+    "*"
+   ],
+   [
+    "8",
+    "*",
+    "0",
+    "*",
+    "*"
+   ]
+  ],
+  "totaluri_rand_publicate": null
+ },
+ {
+  "id": "G-5",
+  "sarcina": "G",
+  "set": "final",
+  "eticheta": "TABEL SINTETIC (generat, nu sunt date reale)",
+  "coloane": [
+   "Luna 1",
+   "Luna 2",
+   "Luna 3",
+   "Luna 4",
+   "Luna 5"
+  ],
+  "randuri": [
+   "Categoria A",
+   "Categoria B",
+   "Categoria C",
+   "Categoria D"
+  ],
+  "celule": [
+   [
+    "3",
+    "57",
+    "5",
+    "12",
+    "17"
+   ],
+   [
+    "5",
+    "16",
+    "19",
+    "60",
+    "120"
+   ],
+   [
+    "29",
+    "16",
+    "34",
+    "0",
+    "15"
+   ],
+   [
+    "67",
+    "37",
+    "82",
+    "38",
+    "58"
+   ]
+  ],
+  "totaluri_rand_publicate": [
+   "94",
+   "220",
+   "94",
+   "282"
+  ]
+ },
+ {
+  "id": "G-6",
+  "sarcina": "G",
+  "set": "final",
+  "eticheta": "TABEL SINTETIC (generat, nu sunt date reale)",
+  "coloane": [
+   "Luna 1",
+   "Luna 2",
+   "Luna 3",
+   "Luna 4",
+   "Luna 5"
+  ],
+  "randuri": [
+   "Categoria A",
+   "Categoria B",
+   "Categoria C",
+   "Categoria D"
+  ],
+  "celule": [
+   [
+    "15",
+    "30",
+    "0",
+    "25",
+    "80"
+   ],
+   [
+    "15",
+    "5",
+    "15",
+    "245",
+    "5"
+   ],
+   [
+    "0",
+    "5",
+    "5",
+    "105",
+    "25"
+   ],
+   [
+    "0",
+    "55",
+    "20",
+    "110",
+    "65"
+   ]
+  ],
+  "totaluri_rand_publicate": null
+ },
+ {
+  "id": "G-7",
+  "sarcina": "G",
+  "set": "final",
+  "eticheta": "TABEL SINTETIC (generat, nu sunt date reale)",
+  "coloane": [
+   "Luna 1",
+   "Luna 2",
+   "Luna 3",
+   "Luna 4",
+   "Luna 5"
+  ],
+  "randuri": [
+   "Categoria A",
+   "Categoria B",
+   "Categoria C",
+   "Categoria D"
+  ],
+  "celule": [
+   [
+    "14",
+    "282",
+    "22",
+    "147",
+    "59"
+   ],
+   [
+    "96",
+    "9",
+    "112",
+    "17",
+    "14"
+   ],
+   [
+    "45",
+    "28",
+    "7",
+    "46",
+    "11"
+   ],
+   [
+    "6",
+    "91",
+    "174",
+    "*",
+    "61"
+   ]
+  ],
+  "totaluri_rand_publicate": [
+   "524",
+   "248",
+   "137",
+   "335"
+  ]
+ },
+ {
+  "id": "G-8",
+  "sarcina": "G",
+  "set": "final",
+  "eticheta": "TABEL SINTETIC (generat, nu sunt date reale)",
+  "coloane": [
+   "Luna 1",
+   "Luna 2",
+   "Luna 3",
+   "Luna 4",
+   "Luna 5"
+  ],
+  "randuri": [
+   "Categoria A",
+   "Categoria B",
+   "Categoria C",
+   "Categoria D"
+  ],
+  "celule": [
+   [
+    "22",
+    "5",
+    "9",
+    "23",
+    "17"
+   ],
+   [
+    "11",
+    "59",
+    "24",
+    "29",
+    "17"
+   ],
+   [
+    "62",
+    "31",
+    "*",
+    "38",
+    "*"
+   ],
+   [
+    "120",
+    "*",
+    "148",
+    "*",
+    "130"
+   ]
+  ],
+  "totaluri_rand_publicate": null
+ }
+]

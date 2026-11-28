@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-11-28 (seara) · Pilot internațional și figura H1
+- Pilot pe Bulgaria și Polonia cu codebook-ul neschimbat (`analysis/pilot/pilot_tari.json`, `pilot.html`, `PILOT_INTERNATIONAL.md`): 53,4 și 76,5 (România 49,8). Codare **asistată de AI, preliminară**, de verificat de un om. 57 de fișiere oficiale descărcate, cu SHA-256 în `manifest_dovezi.csv`; referințele Eurostat și UNHCR în `analysis/pilot/input/`.
+- Șablon pentru o țară nouă: `ONBOARDING_NEW_COUNTRY.md`.
+- `audit.html`: 2 teste noi pentru pilot (23/23).
+- Slide-ul „trust” (RO și EN): tabelul cu 3 luni înlocuit cu graficul celor 22 de luni IGI vs Eurostat (total și ucraineni), generat de `scripts/build_fig_h1.py`. Notele vorbitorului spun acum „iulie și august 2026”.
+- Matricea de punctaj, registrul, întrebările juriului și README actualizate.
+
+## 2026-11-28 (după-amiază) · Etapa finală: validare umană și apărare
+- Human Validation Lab (`validare/`, `run_annotation.sh`, `HUMAN_TASKS_START_HERE.md`): sarcinile A–G, doi adnotatori orbi, răspunsuri blocate, adjudecare, salvare locală; eșantion blocat (sămânța 20261128, împărțire pe documente).
+- `calculeaza_validare.py`: kappa Cohen (și ponderat), alpha Krippendorff, AC1 Gwet, bootstrap pe documente; verificat cu scikit-learn.
+- `audit.html`: 6 sisteme ipotetice (21/21 teste).
+- Documente noi: `CODEBOOK.md`, `FINAL_SCORING_MATRIX.md` (+ JSON), `JURY_DEFENCE.md` (52 de întrebări), `POINT_LOSS_REGISTER.md` (cu recenzii adversariale simulate și plan instituțional), `REPRODUCIBILITY_REPORT.md`.
+- Rezultatele nu s-au schimbat: scorul rămâne 49,8.
+
 ## 2026-11-28 (noapte) · A doua inspecție a linkurilor UNHCR
 - Aceeași serie „recorded” pentru BG, CZ, HU, PL, SK (audit A12): salturi > 20% într-o lună în 5 din 6 țări.
 - Extrase cu sursă, pagină și SHA-256: „Transitioning from temporary protection” (România: 80.504 din 183.516 ar rămâne, 44%, scenariu) și „Lives on hold #7” (România: 46% / 29% / 9% / 17%). Folosite în propunerea 2, metodologie, documente, registru și asistent (întrebare nouă despre intenții).

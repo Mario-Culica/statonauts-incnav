@@ -1,0 +1,38 @@
+[
+ {
+  "id": "F-1",
+  "sarcina": "F",
+  "set": "final",
+  "sarcina_utilizator": "Găsește numărul total de cereri de azil depuse în România în 2025, dintr-o sursă oficială românească."
+ },
+ {
+  "id": "F-2",
+  "sarcina": "F",
+  "set": "final",
+  "sarcina_utilizator": "Găsește numărul de apatrizi din România (orice an), dintr-o sursă oficială românească."
+ },
+ {
+  "id": "F-3",
+  "sarcina": "F",
+  "set": "final",
+  "sarcina_utilizator": "Găsește cel mai recent stoc al beneficiarilor de protecție temporară din România."
+ },
+ {
+  "id": "F-4",
+  "sarcina": "F",
+  "set": "final",
+  "sarcina_utilizator": "Găsește o defalcare oficială pe vârstă a solicitanților de azil sau a beneficiarilor de protecție temporară din România."
+ },
+ {
+  "id": "F-5",
+  "sarcina": "F",
+  "set": "final",
+  "sarcina_utilizator": "Găsește un set de date prelucrabil automat (CSV, XLSX, API) despre refugiați sau protecție temporară în România."
+ },
+ {
+  "id": "F-6",
+  "sarcina": "F",
+  "set": "final",
+  "sarcina_utilizator": "Găsește definiția populației acoperite de un tabel publicat de IGI (cine e numărat)."
+ }
+]

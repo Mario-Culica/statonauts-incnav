@@ -1,5 +1,5 @@
 {
- "generat": "2026-11-28T11:08:08.761Z",
+ "generat": "2026-11-28T16:09:22.582Z",
  "note": "Audit Statonauts rulat în browser; sămânță 20261127.",
  "H1": {
   "tabel_lunar": [
@@ -1396,9 +1396,190 @@
   },
   "interpretare": "Regula de compatibilitate cu rotunjirea detectează și schimbările temporare de o lună (spre deosebire de un singur punct de ruptură PELT). Regula deterministă (|dif| > 24) nu dă alarme false sub rotunjire pură, dar ratează discrepanțe mici; regula de 2% depinde de volumul anual. „Zero scăderi” apare și la un stoc adevărat cu ieșiri mici, deci singură nu dovedește un cumul."
  },
+ "Scenarii": {
+  "ETICHETA": "SCENARII IPOTETICE construite cu motorul aplicației; arată răspunsul logic al indicatorilor, nu date reale.",
+  "scoruri": {
+   "produse dar nepublice (nimic național)": {
+    "componente": {
+     "D1": 0,
+     "D2": 0,
+     "D3": 0,
+     "D4": 30,
+     "D5": 64.3,
+     "D6": 46.2,
+     "D7": 50
+    },
+    "indicatori": {
+     "I1": 25,
+     "I2": 36.8,
+     "I3": 15
+    },
+    "scor": 27.2
+   },
+   "publice, doar PDF scanate": {
+    "componente": {
+     "D1": 100,
+     "D2": 0,
+     "D3": 0,
+     "D4": 100,
+     "D5": 100,
+     "D6": 100,
+     "D7": 100
+    },
+    "indicatori": {
+     "I1": 100,
+     "I2": 66.7,
+     "I3": 50
+    },
+    "scor": 71.4
+   },
+   "structurate, cu definiția populației greșită": {
+    "componente": {
+     "D1": 100,
+     "D2": 100,
+     "D3": 100,
+     "D4": 100,
+     "D5": 71.4,
+     "D6": 0,
+     "D7": 100
+    },
+    "indicatori": {
+     "I1": 100,
+     "I2": 57.1,
+     "I3": 100
+    },
+    "scor": 81.6
+   },
+   "la zi, dar doar pentru o subpopulație (parțial)": {
+    "componente": {
+     "D1": 100,
+     "D2": 50,
+     "D3": 100,
+     "D4": 100,
+     "D5": 100,
+     "D6": 100,
+     "D7": 100
+    },
+    "indicatori": {
+     "I1": 100,
+     "I2": 83.3,
+     "I3": 100
+    },
+    "scor": 92.9
+   },
+   "complete, dar imposibil de găsit": {
+    "componente": {
+     "D1": 100,
+     "D2": 100,
+     "D3": 100,
+     "D4": 100,
+     "D5": 100,
+     "D6": 100,
+     "D7": 0
+    },
+    "indicatori": {
+     "I1": 50,
+     "I2": 100,
+     "I3": 100
+    },
+    "scor": 85.7
+   },
+   "sistem complet (referință)": {
+    "componente": {
+     "D1": 100,
+     "D2": 100,
+     "D3": 100,
+     "D4": 100,
+     "D5": 100,
+     "D6": 100,
+     "D7": 100
+    },
+    "indicatori": {
+     "I1": 100,
+     "I2": 100,
+     "I3": 100
+    },
+    "scor": 100
+   }
+  },
+  "teste": [
+   {
+    "test": "Nimic publicat național → D1 = 0 și D2 = 0, iar D3 nu poate depăși D1",
+    "trecut": true,
+    "detaliu": "{\"D1\":0,\"D2\":0,\"D3\":0,\"D4\":30,\"D5\":64.3,\"D6\":46.2,\"D7\":50}"
+   },
+   {
+    "test": "Doar PDF → D1 = 100, dar D2 = 0 (formatul e penalizat separat de disponibilitate)",
+    "trecut": true,
+    "detaliu": "{\"D1\":100,\"D2\":0,\"D3\":0,\"D4\":100,\"D5\":100,\"D6\":100,\"D7\":100}"
+   },
+   {
+    "test": "Definiție greșită → D5 și D6 scad, D1/D2 rămân 100 (problema e de interpretare, nu de disponibilitate)",
+    "trecut": true,
+    "detaliu": "{\"D1\":100,\"D2\":100,\"D3\":100,\"D4\":100,\"D5\":71.4,\"D6\":0,\"D7\":100}"
+   },
+   {
+    "test": "Doar subpopulație (cod 2) → D2 = 50, D1 = 100",
+    "trecut": true,
+    "detaliu": "{\"D1\":100,\"D2\":50,\"D3\":100,\"D4\":100,\"D5\":100,\"D6\":100,\"D7\":100}"
+   },
+   {
+    "test": "Imposibil de găsit → doar D7 = 0; restul rămân 100",
+    "trecut": true,
+    "detaliu": "{\"D1\":100,\"D2\":100,\"D3\":100,\"D4\":100,\"D5\":100,\"D6\":100,\"D7\":0}"
+   },
+   {
+    "test": "Sistem complet → scor 100",
+    "trecut": true,
+    "detaliu": "100"
+   }
+  ],
+  "limita_cunoscuta": "Suprimarea justificată a celulelor mici nu are în motorul actual un cod separat: o dezagregare protejată prin suprimare primește „partial”, nu „yes”. Un cod „protejat justificat” e propus în codebook (CODEBOOK.md), nu implementat în scor."
+ },
+ "Pilot": {
+  "ETICHETA": "Codare preliminară asistată de AI; de verificat de un om.",
+  "scoruri": {
+   "BG": {
+    "scor": 53.4,
+    "componente": {
+     "D1": 50,
+     "D2": 33.3,
+     "D3": 50,
+     "D4": 60,
+     "D5": 42.9,
+     "D6": 87.5,
+     "D7": 50
+    },
+    "indicatori": {
+     "I1": 50,
+     "I2": 54.6,
+     "I3": 55
+    },
+    "d3_inainte_de_plafon": 95.8
+   },
+   "PL": {
+    "scor": 76.5,
+    "componente": {
+     "D1": 83.3,
+     "D2": 75,
+     "D3": 83.3,
+     "D4": 60,
+     "D5": 78.6,
+     "D6": 80.6,
+     "D7": 75
+    },
+    "indicatori": {
+     "I1": 79.2,
+     "I2": 78.1,
+     "I3": 71.7
+    },
+    "d3_inainte_de_plafon": 85.4
+   }
+  }
+ },
  "teste": {
-  "total": 15,
-  "trecute": 15,
+  "total": 23,
+  "trecute": 23,
   "lista": [
    {
     "test": "Componentele sunt în [0, 100]",
@@ -1474,6 +1655,46 @@
     "test": "Scorul de bază = 49,8",
     "trecut": true,
     "detaliu": 49.843
+   },
+   {
+    "test": "Scenariu: Nimic publicat național → D1 = 0 și D2 = 0, iar D3 nu poate depăși D1",
+    "trecut": true,
+    "detaliu": "{\"D1\":0,\"D2\":0,\"D3\":0,\"D4\":30,\"D5\":64.3,\"D6\":46.2,\"D7\":50}"
+   },
+   {
+    "test": "Scenariu: Doar PDF → D1 = 100, dar D2 = 0 (formatul e penalizat separat de disponibilitate)",
+    "trecut": true,
+    "detaliu": "{\"D1\":100,\"D2\":0,\"D3\":0,\"D4\":100,\"D5\":100,\"D6\":100,\"D7\":100}"
+   },
+   {
+    "test": "Scenariu: Definiție greșită → D5 și D6 scad, D1/D2 rămân 100 (problema e de interpretare, nu de disponibilitate)",
+    "trecut": true,
+    "detaliu": "{\"D1\":100,\"D2\":100,\"D3\":100,\"D4\":100,\"D5\":71.4,\"D6\":0,\"D7\":100}"
+   },
+   {
+    "test": "Scenariu: Doar subpopulație (cod 2) → D2 = 50, D1 = 100",
+    "trecut": true,
+    "detaliu": "{\"D1\":100,\"D2\":50,\"D3\":100,\"D4\":100,\"D5\":100,\"D6\":100,\"D7\":100}"
+   },
+   {
+    "test": "Scenariu: Imposibil de găsit → doar D7 = 0; restul rămân 100",
+    "trecut": true,
+    "detaliu": "{\"D1\":100,\"D2\":100,\"D3\":100,\"D4\":100,\"D5\":100,\"D6\":100,\"D7\":0}"
+   },
+   {
+    "test": "Scenariu: Sistem complet → scor 100",
+    "trecut": true,
+    "detaliu": "100"
+   },
+   {
+    "test": "Pilot: Bulgaria = 53,4 și Polonia = 76,5 cu motorul neschimbat",
+    "trecut": true,
+    "detaliu": "53.4 / 76.5"
+   },
+   {
+    "test": "Pilot: D3 ≤ D1 (plafonul ODIN) în ambele țări",
+    "trecut": true,
+    "detaliu": "BG 50 ≤ 50 · PL 83.3 ≤ 83.3"
    }
   ]
  }

@@ -1,0 +1,104 @@
+{
+ "celule": {
+  "E-S1-INS_TEMPO": {
+   "nivel_echipa": "0",
+   "nota_echipa": "Niciun tabel TEMPO nu conține azil/refugiați/protecție (căutare automată în denumirile tuturor tabelelor)"
+  },
+  "E-S2-INS_TEMPO": {
+   "nivel_echipa": "0",
+   "nota_echipa": "idem"
+  },
+  "E-S3-INS_TEMPO": {
+   "nivel_echipa": "0",
+   "nota_echipa": "idem"
+  },
+  "E-S4-INS_TEMPO": {
+   "nivel_echipa": "0",
+   "nota_echipa": "idem"
+  },
+  "E-S5-INS_TEMPO": {
+   "nivel_echipa": "0",
+   "nota_echipa": "idem"
+  },
+  "E-S6-INS_TEMPO": {
+   "nivel_echipa": "0",
+   "nota_echipa": "idem"
+  },
+  "E-S1-IGI_web": {
+   "nivel_echipa": "1",
+   "nota_echipa": "Comunicat 20.01.2026: 1.200 cereri în 2025; Analiza 2025: 1.199 (PDF/HTML, text)"
+  },
+  "E-S2-IGI_web": {
+   "nivel_echipa": "1",
+   "nota_echipa": "Evaluare 2024: 1.932 cereri soluționate, 242 statut de refugiat, 482 protecție subsidiară (PDF)"
+  },
+  "E-S3-IGI_web": {
+   "nivel_echipa": "0",
+   "nota_echipa": "Analiza 2025 menționează cereri în curs fără valoare numerică explicită"
+  },
+  "E-S4-IGI_web": {
+   "nivel_echipa": "0",
+   "nota_echipa": "Doar beneficiari ai programelor de integrare (1.019) – nu stocul de beneficiari"
+  },
+  "E-S5-IGI_web": {
+   "nivel_echipa": "1",
+   "nota_echipa": "Comunicat 14.09.2026: 223.808 înregistrați de la începutul conflictului (cumulat)"
+  },
+  "E-S6-IGI_web": {
+   "nivel_echipa": "0",
+   "nota_echipa": "Nicio valoare găsită în analizele 2022–2025 sau comunicate"
+  },
+  "E-S1-IGI_opendata": {
+   "nivel_echipa": "2",
+   "nota_echipa": "XLSX lunar, foaia CA – doar cetățeni ucraineni (subpopulație nedocumentată)"
+  },
+  "E-S2-IGI_opendata": {
+   "nivel_echipa": "0",
+   "nota_echipa": "Nepublicat"
+  },
+  "E-S3-IGI_opendata": {
+   "nivel_echipa": "0",
+   "nota_echipa": "Nepublicat"
+  },
+  "E-S4-IGI_opendata": {
+   "nivel_echipa": "0",
+   "nota_echipa": "Nepublicat"
+  },
+  "E-S5-IGI_opendata": {
+   "nivel_echipa": "2",
+   "nota_echipa": "XLSX lunar, foaia PT – permise emise (flux), nu stoc; concept nedocumentat"
+  },
+  "E-S6-IGI_opendata": {
+   "nivel_echipa": "0",
+   "nota_echipa": "Nepublicat"
+  },
+  "E-S1-INS_census": {
+   "nivel_echipa": "0",
+   "nota_echipa": "Recensământul nu identifică solicitanții de azil"
+  },
+  "E-S2-INS_census": {
+   "nivel_echipa": "0",
+   "nota_echipa": "Nu se aplică"
+  },
+  "E-S3-INS_census": {
+   "nivel_echipa": "0",
+   "nota_echipa": "Nu se aplică"
+  },
+  "E-S4-INS_census": {
+   "nivel_echipa": "0",
+   "nota_echipa": "Recensământul 2021 nu are variabilă de statut de protecție"
+  },
+  "E-S5-INS_census": {
+   "nivel_echipa": "0",
+   "nota_echipa": "Recensământ 1.12.2021 – anterior protecției temporare"
+  },
+  "E-S6-INS_census": {
+   "nivel_echipa": "2",
+   "nota_echipa": "Recensământ 2021, tabel 1.18 XLS: 61 apatrizi (cetățenie autodeclarată), pe sexe și județe, celule mici suprimate (*); concept diferit de IROSS și decenal → parțial"
+  }
+ },
+ "elemente": {
+  "D4": {},
+  "nota": "Codurile echipei pentru D4/D5/D7 sunt în team4-engine.js (romania()); comparația se face după blocare."
+ }
+}

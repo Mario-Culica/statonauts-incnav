@@ -240,6 +240,33 @@
     OUT.Benchmark = { ETICHETA: 'VALIDARE SINTETICĂ. Rezultatele arată comportamentul regulilor pe date generate, nu performanța pe erori reale.', scop_H1: bench, coerenta_H4_D6: coh, stoc_vs_cumul_H2: sc2,
       interpretare: 'Regula de compatibilitate cu rotunjirea detectează și schimbările temporare de o lună (spre deosebire de un singur punct de ruptură PELT). Regula deterministă (|dif| > 24) nu dă alarme false sub rotunjire pură, dar ratează discrepanțe mici; regula de 2% depinde de volumul anual. „Zero scăderi” apare și la un stoc adevărat cu ieșiri mici, deci singură nu dovedește un cumul.' };
 
+    /* ================= Comportament conceptual: sisteme statistice ipotetice (SCENARII) ================= */
+    const mk = f => { const s = eng.romania(); f(s); return eng.score(s); };
+    const allCore = (s, lvl) => Object.keys(s.core).forEach(k => { if (s.core[k].applies) { s.core[k].a = 0; s.core[k].b = lvl; s.core[k].c = 0; } });
+    const allYes = o => Object.keys(o).forEach(k => o[k] = 'yes');
+    const perfect = s => { allCore(s, 3); allYes(s.dims); allYes(s.meta); allYes(s.find); s.lag = 10; s.pub = s.exp; s.coh.forEach(c => { c.type = 'aligned'; c.nat = c.ref; }); };
+    const SC = {
+      'produse dar nepublice (nimic național)': mk(s => { allCore(s, 0); }),
+      'publice, doar PDF scanate': mk(s => { perfect(s); allCore(s, 1); }),
+      'structurate, cu definiția populației greșită': mk(s => { perfect(s); s.meta.pop = 'no'; s.meta.concept = 'no'; s.coh.forEach(c => { c.type = 'different'; }); }),
+      'la zi, dar doar pentru o subpopulație (parțial)': mk(s => { perfect(s); allCore(s, 2); }),
+      'complete, dar imposibil de găsit': mk(s => { perfect(s); Object.keys(s.find).forEach(k => s.find[k] = 'no'); }),
+      'sistem complet (referință)': mk(s => perfect(s))
+    };
+    const v = k => SC[k].ind;
+    const CT = [];
+    const exp = (name, cond, det) => CT.push({ test: name, trecut: !!cond, detaliu: det });
+    exp('Nimic publicat național → D1 = 0 și D2 = 0, iar D3 nu poate depăși D1', v('produse dar nepublice (nimic național)').D1 === 0 && v('produse dar nepublice (nimic național)').D2 === 0 && v('produse dar nepublice (nimic național)').D3 === 0, JSON.stringify(v('produse dar nepublice (nimic național)')));
+    exp('Doar PDF → D1 = 100, dar D2 = 0 (formatul e penalizat separat de disponibilitate)', v('publice, doar PDF scanate').D1 === 100 && v('publice, doar PDF scanate').D2 === 0, JSON.stringify(v('publice, doar PDF scanate')));
+    exp('Definiție greșită → D5 și D6 scad, D1/D2 rămân 100 (problema e de interpretare, nu de disponibilitate)', v('structurate, cu definiția populației greșită').D1 === 100 && v('structurate, cu definiția populației greșită').D2 === 100 && v('structurate, cu definiția populației greșită').D5 < 100 && v('structurate, cu definiția populației greșită').D6 === 0, JSON.stringify(v('structurate, cu definiția populației greșită')));
+    exp('Doar subpopulație (cod 2) → D2 = 50, D1 = 100', v('la zi, dar doar pentru o subpopulație (parțial)').D2 === 50 && v('la zi, dar doar pentru o subpopulație (parțial)').D1 === 100, JSON.stringify(v('la zi, dar doar pentru o subpopulație (parțial)')));
+    exp('Imposibil de găsit → doar D7 = 0; restul rămân 100', v('complete, dar imposibil de găsit').D7 === 0 && ['D1', 'D2', 'D4', 'D5', 'D6'].every(k => v('complete, dar imposibil de găsit')[k] === 100), JSON.stringify(v('complete, dar imposibil de găsit')));
+    exp('Sistem complet → scor 100', Math.abs(SC['sistem complet (referință)'].dim - 100) < 1e-9, String(SC['sistem complet (referință)'].dim));
+    OUT.Scenarii = { ETICHETA: 'SCENARII IPOTETICE construite cu motorul aplicației; arată răspunsul logic al indicatorilor, nu date reale.',
+      scoruri: Object.fromEntries(Object.entries(SC).map(([k, r]) => [k, { componente: r.ind, indicatori: r.groups, scor: r1(r.dim, 1) }])), teste: CT,
+      limita_cunoscuta: 'Suprimarea justificată a celulelor mici nu are în motorul actual un cod separat: o dezagregare protejată prin suprimare primește „partial”, nu „yes”. Un cod „protejat justificat” e propus în codebook (CODEBOOK.md), nu implementat în scor.' };
+    function r1(x, n) { return Math.round(x * 10 ** n) / 10 ** n; }
+
     /* ================= teste automate (proprietăți) ================= */
     const T = [];
     const ok = (name, cond, det) => T.push({ test: name, trecut: !!cond, detaliu: det });
@@ -258,7 +285,16 @@
     ok('H1: McNemar unilateral ≈ 6,06e-5 și bilateral ≈ 1,21e-4', Math.abs(OUT.H1.mcnemar_exact_p_unilateral - 6.0558e-5) < 1e-8 && Math.abs(OUT.H1.mcnemar_exact_p_bilateral - 1.2112e-4) < 1e-8, OUT.H1.mcnemar_exact_p_unilateral + ' / ' + OUT.H1.mcnemar_exact_p_bilateral);
     ok('H2: panta și interceptul reproduc statistica.py', Math.abs(f.b - 1.02066) < 1e-4 && Math.abs(f.a + 418.92) < 0.05, f.b + ', ' + f.a);
     ok('Scorul de bază = 49,8', r(sc.dim, 1) === 49.8, r(sc.dim, 3));
-    OUT.teste = { total: T.length, trecute: T.filter(t => t.trecut).length, lista: T };
+    (OUT.Scenarii.teste || []).forEach(t => T.push({ test: "Scenariu: " + t.test, trecut: t.trecut, detaliu: t.detaliu }));
+    /* Pilot internațional (codare preliminară, asistată de AI): același motor, aceleași reguli */
+    try {
+      const P = await get('data/team4/analysis/pilot/pilot_tari.json', 'json'), ps = {};
+      P.tari.forEach(t => { const s = eng.score(t); ps[t.cod] = { scor: r(s.dim, 1), componente: s.ind, indicatori: s.groups, d3_inainte_de_plafon: s.d3raw }; });
+      OUT.Pilot = { ETICHETA: 'Codare preliminară asistată de AI; de verificat de un om.', scoruri: ps };
+      ok('Pilot: Bulgaria = 53,4 și Polonia = 76,5 cu motorul neschimbat', ps.BG && ps.PL && ps.BG.scor === 53.4 && ps.PL.scor === 76.5, ps.BG && ps.PL ? ps.BG.scor + ' / ' + ps.PL.scor : 'lipsă');
+      ok('Pilot: D3 ≤ D1 (plafonul ODIN) în ambele țări', P.tari.every(t => { const s = eng.score(t); return s.ind.D3 <= s.ind.D1; }), 'BG ' + ps.BG.componente.D3 + ' ≤ ' + ps.BG.componente.D1 + ' · PL ' + ps.PL.componente.D3 + ' ≤ ' + ps.PL.componente.D1);
+    } catch (e) { ok('Pilot: fișierul se încarcă', false, String(e)); }
+    OUT.teste ={ total: T.length, trecute: T.filter(t => t.trecut).length, lista: T };
     window.AUDIT = OUT; return OUT;
   }
   window.runAudit = run;

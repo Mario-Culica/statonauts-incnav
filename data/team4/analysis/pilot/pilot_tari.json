@@ -1,0 +1,78 @@
+{
+  "titlu": "Pilot internațional IncNav Data Dissemination: Bulgaria și Polonia",
+  "data_colectarii": "2026-11-28",
+  "statut_codare": "PRELIMINAR: codare asistată de AI (Claude), făcută din surse oficiale descărcate și citite pe 28.11.2026. NU e codare umană. Trebuie verificată de un om (sarcina E din Human Validation Lab) înainte de a fi raportată ca rezultat.",
+  "reguli": "Aceleași reguli ca la România: data/team4/deliverables/CODEBOOK.md §2 (coduri 0–3 pe statistică × canal național; D3 plafonat la D1; elementele D4, D5, D7 da / parțial / nu). Canalele internaționale (Eurostat, UNHCR) servesc doar ca referință în D6, nu se punctează.",
+  "dovezi": "Fișierele descărcate sunt listate cu SHA-256 în manifest_dovezi.csv. Răspunsurile Eurostat și UNHCR (licență deschisă) sunt în input/. Fișierele naționale nu se redistribuie în repository (se adaugă în arhiva instantaneului).",
+  "tari": [
+    {
+      "cod": "BG",
+      "country": "Bulgaria (pilot)",
+      "ch": ["NSI · recensământ", "ДАБ (Agenția de Stat pentru Refugiați) · site", "data.egov.bg · portal"],
+      "canale_url": ["https://census2021.bg/публикации/", "https://aref.government.bg/актуална-информация/актуална-информация", "https://data.egov.bg"],
+      "core": {
+        "S1": {"applies": true, "a": 0, "b": 3, "c": 0, "motiv": "ДАБ: XLSX lunar (ian.–oct. 2026) și anual, toți solicitanții, pe cetățenie, sex și 5 clase de vârstă (C-Monthly-Applications-2026_10.xlsx). Portalul are doar seturi 2017–2020, în afara ferestrei."},
+        "S2": {"applies": true, "a": 0, "b": 3, "c": 0, "motiv": "ДАБ: XLSX lunar cu decizii pe tip (statut de refugiat, statut umanitar, refuz, încetare), cetățenie, sex, vârstă (C-Monthly-Decisions-2026_10.xlsx)."},
+        "S3": {"applies": true, "a": 0, "b": 0, "c": 0, "motiv": "Cererile în așteptare (stoc) nu apar pe niciun canal național verificat. Eurostat le are (migr_asypenctzm: 905 în sept. 2026)."},
+        "S4": {"applies": true, "a": 0, "b": 0, "c": 0, "motiv": "Stocul beneficiarilor de protecție internațională nu e publicat național (doar fluxurile de decizii)."},
+        "S5": {"applies": true, "a": 0, "b": 0, "c": 0, "motiv": "ДАБ publică doar înregistrările lunare pentru protecție temporară, în PDF (TPD_BG_0.pdf, total cumulat 236.654). Stocul nu e publicat. Variantă de sensibilitate: S5 = 1 dacă se acceptă fluxul în PDF."},
+        "S6": {"applies": true, "a": 1, "b": 0, "c": 0, "motiv": "NSI: recensământul 2021, 539 de persoane fără cetățenie, doar în textul PDF (StatBook_Census2021.pdf, p. 33). Nu am găsit tabel structurat."},
+        "S7": {"applies": false, "a": 0, "b": 0, "c": 0, "motiv": "IDP: nu se aplică."}
+      },
+      "lag": 12, "lag_nota": "Fișierele pentru oct. 2026 au Last-Modified 12.11.2026 (12 zile). Fișierele anterioare sunt suprascrise, deci se poate măsura o singură publicare.",
+      "exp": 24, "pub": 22, "pub_nota": "Pe site sunt luni separate pentru ian. 2025–oct. 2026 (22). Nov.–dec. 2024 apar doar în totalul anual.",
+      "dims": {"sex": "yes", "age": "yes", "cit": "yes", "loc": "no", "dis": "no"},
+      "dims_nota": "Clasele de vârstă 0–13, 14–17, 18–34, 35–64, 65+ sunt cele Eurostat.",
+      "cells": "yes", "cells_nota": "Semnal do no harm: tabelele lunare publică celule nenule sub 5, nerotunjite (de ex. 1 statut de refugiat în ian. 2026, cetățenie Rusia).",
+      "meta": {"pop": "partial", "concept": "partial", "period": "yes", "producer": "yes", "date": "no", "licence": "no", "method": "no"},
+      "meta_nota": "Titlurile numesc populația și perioada, dar nu există definiții, dată de publicare, licență sau notă metodologică pe pagină ori în fișiere.",
+      "coh": [
+        {"label": "Asylum applications 2024", "nat": 12250, "ref": 12260, "type": "aligned", "sursa_ref": "migr_asyappctza, applicant=TOTAL"},
+        {"label": "Asylum applications 2025", "nat": 3895, "ref": 3895, "type": "aligned", "sursa_ref": "migr_asyappctza"},
+        {"label": "Asylum applications Jan–Oct 2026", "nat": 1884, "ref": 1890, "type": "aligned", "sursa_ref": "migr_asyappctzm, suma ian.–oct."},
+        {"label": "First-instance decisions 2024 (refugee + humanitarian + refusal)", "nat": 8091, "ref": 8220, "type": "aligned", "sursa_ref": "migr_asydcfsta; încetările (7.299) nu intră în definiția Eurostat"},
+        {"label": "First-instance decisions 2025 (refugee + humanitarian + refusal)", "nat": 4662, "ref": 4655, "type": "aligned", "sursa_ref": "migr_asydcfsta"},
+        {"label": "Temporary protection registrations 2025", "nat": 20418, "ref": 20385, "type": "aligned", "sursa_ref": "migr_asytpfm, suma 2025"},
+        {"label": "Temporary protection registrations Jan–Oct 2026", "nat": 18873, "ref": 18845, "type": "aligned", "sursa_ref": "migr_asytpfm"},
+        {"label": "Stateless persons 2021 (Census vs UNHCR)", "nat": 539, "ref": 1120, "type": "different", "sursa_ref": "UNHCR Refugee Data Finder 2021; concept diferit, ca la România (C12)"}
+      ],
+      "find": {"link": "yes", "portal": "no", "nso": "partial", "calendar": "no", "stable_site": "yes", "stable_portal": "partial"},
+      "find_nota": "Fișierele sunt chiar pe pagina ДАБ. Portalul are doar seturi 2017–2020 și a răspuns 403 la două încercări (curl și browser, 28.11.2026). NSI publică doar apatrizii din recensământ. Nu există calendar de publicare."
+    },
+    {
+      "cod": "PL",
+      "country": "Polonia (pilot)",
+      "ch": ["GUS · recensământ", "UdSC (Oficiul pentru Străini) · gov.pl și migracje.gov.pl", "dane.gov.pl · portal"],
+      "canale_url": ["https://stat.gov.pl/spisy-powszechne/nsp-2021/nsp-2021-wyniki-ostateczne/", "https://www.gov.pl/web/udsc/statystyki-migracyjne", "https://dane.gov.pl"],
+      "core": {
+        "S1": {"applies": true, "a": 0, "b": 3, "c": 2, "motiv": "UdSC: XLSX anual pe toate cetățeniile și sex (Zestawienie_roczne_-_2025_r.xlsx, 13.232 de persoane) și rapoarte lunare XLSX. Pe portal, doar cererile primite de Poliția de Frontieră, trimestrial (subpopulație → 2)."},
+        "S2": {"applies": true, "a": 0, "b": 3, "c": 0, "motiv": "UdSC: XLSX anual și lunar cu decizii pe tip (Geneva, protecție subsidiară, tolerat, negativ, încetare), cetățenie și sex."},
+        "S3": {"applies": true, "a": 0, "b": 0, "c": 0, "motiv": "Stocul cererilor în așteptare nu apare pe canalele naționale verificate. Eurostat: 10.640 în aug. 2026."},
+        "S4": {"applies": true, "a": 0, "b": 3, "c": 0, "motiv": "UdSC: stocul documentelor valabile la 01.01.2026, pe cetățenie: statut de refugiat 3.267, protecție subsidiară 17.982 (foaia KARTY POBYTU); aceleași date zilnic pe migracje.gov.pl."},
+        "S5": {"applies": true, "a": 0, "b": 3, "c": 3, "motiv": "Ministerul Digitalizării pe dane.gov.pl: persoane cu statut UKR, lunar, pe powiat, sex și an de naștere, CC0 (STATYSTYKI_POWIAT_UKR_20261116.xlsx, 845.355). UdSC: protecție temporară 969.248 la 01.01.2026."},
+        "S6": {"applies": true, "a": 2, "b": 0, "c": 0, "motiv": "GUS: recensământul 2021, XLSX (anexa, Tabl. 12–14): 66 de apatrizi, pe sex, vârstă și voievodat. Codat 2, ca recensământul INS la România."},
+        "S7": {"applies": false, "a": 0, "b": 0, "c": 0, "motiv": "IDP: nu se aplică."}
+      },
+      "lag": 21.5, "lag_nota": "Mediana întârzierilor rapoartelor lunare UdSC din 2026 (Last-Modified față de sfârșitul lunii): 26, 19, 23, 18, 17, 31, 38, 20 de zile. Raportul pe oct. 2026 nu era publicat la 28.11.2026 (58 de zile).",
+      "exp": 24, "pub": 17, "pub_nota": "Rapoarte lunare găsite pentru nov. 2024–oct. 2026: 2025 (8 luni: 02–06, 08–10), 2026 (9 luni: 01–09, cu iunie în raportul semestrial). Lipsesc nov.–dec. 2024, ian., iul., nov., dec. 2025 și oct. 2026.",
+      "dims": {"sex": "yes", "age": "partial", "cit": "yes", "loc": "partial", "dis": "no"},
+      "dims_nota": "Vârsta: protecția temporară are anul nașterii, dar tabelele de azil nu au clase standard. Locul: doar protecția temporară e pe powiat.",
+      "cells": "yes", "cells_nota": "Semnal do no harm: tabelele UdSC publică celule de 1–4 pe cetățenie. Fișierul pentru protecție temporară maschează doar valorile sub 2 („<2”, 2.039 de celule).",
+      "meta": {"pop": "yes", "concept": "partial", "period": "yes", "producer": "yes", "date": "yes", "licence": "partial", "method": "partial"},
+      "meta_nota": "Titlurile spun clar „numărul de persoane care…” și raportul lunar explică cererile față de persoane și regula Dublin. Harta migracje.gov.pl nu spune că numără cereri, nu persoane. Licența CC0 apare doar pe dane.gov.pl. Note metodologice există, dar parțial.",
+      "coh": [
+        {"label": "Asylum applications 2024 (persons)", "nat": 17053, "ref": 16910, "type": "aligned", "sursa_ref": "migr_asyappctza, applicant=TOTAL"},
+        {"label": "Asylum applications 2025 (persons)", "nat": 13232, "ref": 13230, "type": "aligned", "sursa_ref": "migr_asyappctza"},
+        {"label": "Asylum applications Sep 2026 (monthly report)", "nat": 381, "ref": 380, "type": "aligned", "sursa_ref": "migr_asyappctzm"},
+        {"label": "Asylum applications 2025 (migracje.gov.pl map)", "nat": 12345, "ref": 13230, "type": "undocumented", "sursa_ref": "harta pare să numere cereri, nu persoane; definiția nu e publicată"},
+        {"label": "First-instance decisions 2024 (Geneva + subsidiary + tolerated + negative)", "nat": 8553, "ref": 8580, "type": "aligned", "sursa_ref": "migr_asydcfsta"},
+        {"label": "First-instance decisions 2025 (Geneva + subsidiary + tolerated + negative)", "nat": 7587, "ref": 7590, "type": "aligned", "sursa_ref": "migr_asydcfsta"},
+        {"label": "Temporary protection stock 01.01.2026 (UdSC)", "nat": 969248, "ref": 969250, "type": "aligned", "sursa_ref": "migr_asytpsm 2025-12"},
+        {"label": "Temporary protection stock Nov 2026 (dane.gov.pl) vs Oct 2026", "nat": 845355, "ref": 848285, "type": "aligned", "sursa_ref": "migr_asytpsm 2026-10; datele de referință diferă cu ~11 zile"},
+        {"label": "Stateless persons 2021 (Census vs UNHCR)", "nat": 66, "ref": 1387, "type": "different", "sursa_ref": "UNHCR Refugee Data Finder 2021; concept diferit, ca la România (C12)"}
+      ],
+      "find": {"link": "yes", "portal": "partial", "nso": "partial", "calendar": "partial", "stable_site": "yes", "stable_portal": "yes"},
+      "find_nota": "Fișierele sunt pe paginile UdSC de pe gov.pl. Pe portal e doar protecția temporară (și cererile Poliției de Frontieră); UdSC are acolo un singur set, un link HTML din 2019. GUS publică doar apatrizii din recensământ. Calendar anunțat doar pentru protecția temporară („în a doua marți a lunii”)."
+    }
+  ]
+}

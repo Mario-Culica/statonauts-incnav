@@ -1,0 +1,140 @@
+{
+ "D-2ffaf443d9": {
+  "verdict_automat": "necomparabil (sub-populație / altă arie)",
+  "dif_pct": "",
+  "scope_specific": "True",
+  "posibil_subtotal": "True"
+ },
+ "D-c41bd46555": {
+  "verdict_automat": "necomparabil (sub-populație / altă arie)",
+  "dif_pct": "",
+  "scope_specific": "True",
+  "posibil_subtotal": "False"
+ },
+ "D-4aa7c7d778": {
+  "verdict_automat": "diferență >5%",
+  "dif_pct": "-85.56962025316456",
+  "scope_specific": "False",
+  "posibil_subtotal": "True"
+ },
+ "D-fa840d0f54": {
+  "verdict_automat": "necomparabil (valoare implauzibilă – probabil notă de subsol lipită)",
+  "dif_pct": "",
+  "scope_specific": "True",
+  "posibil_subtotal": "False"
+ },
+ "D-9cf7bea359": {
+  "verdict_automat": "necomparabil (sub-populație / altă arie)",
+  "dif_pct": "",
+  "scope_specific": "True",
+  "posibil_subtotal": "False"
+ },
+ "D-9415ded417": {
+  "verdict_automat": "necomparabil (an lipsă sau perioadă parțială/cumul)",
+  "dif_pct": "",
+  "scope_specific": "False",
+  "posibil_subtotal": "False"
+ },
+ "D-7b9a86adf1": {
+  "verdict_automat": "necomparabil (an lipsă sau perioadă parțială/cumul)",
+  "dif_pct": "",
+  "scope_specific": "False",
+  "posibil_subtotal": "False"
+ },
+ "D-00f3c33c08": {
+  "verdict_automat": "necomparabil (fără total anual de referință)",
+  "dif_pct": "",
+  "scope_specific": "False",
+  "posibil_subtotal": "False"
+ },
+ "D-bf524c6167": {
+  "verdict_automat": "necomparabil (sub-populație / altă arie)",
+  "dif_pct": "",
+  "scope_specific": "True",
+  "posibil_subtotal": "True"
+ },
+ "D-47ea116bce": {
+  "verdict_automat": "coerent (≤2%)",
+  "dif_pct": "0.7722772277227723",
+  "scope_specific": "False",
+  "posibil_subtotal": "False"
+ },
+ "D-a71054dd61": {
+  "verdict_automat": "necomparabil (sub-populație / altă arie)",
+  "dif_pct": "",
+  "scope_specific": "True",
+  "posibil_subtotal": "False"
+ },
+ "D-131d257714": {
+  "verdict_automat": "necomparabil (sub-populație / altă arie)",
+  "dif_pct": "",
+  "scope_specific": "True",
+  "posibil_subtotal": "False"
+ },
+ "D-102c578a0b": {
+  "verdict_automat": "diferență >5%",
+  "dif_pct": "-85.56962025316456",
+  "scope_specific": "False",
+  "posibil_subtotal": "True"
+ },
+ "D-a232266453": {
+  "verdict_automat": "coerent (≤2%)",
+  "dif_pct": "1.2658227848101267",
+  "scope_specific": "False",
+  "posibil_subtotal": "False"
+ },
+ "D-2085f218fd": {
+  "verdict_automat": "diferență >5%",
+  "dif_pct": "-90.63291139240506",
+  "scope_specific": "False",
+  "posibil_subtotal": "True"
+ },
+ "D-011f3648b0": {
+  "verdict_automat": "necomparabil (sub-populație / altă arie)",
+  "dif_pct": "",
+  "scope_specific": "True",
+  "posibil_subtotal": "True"
+ },
+ "D-ae311e4e75": {
+  "verdict_automat": "diferență >5%",
+  "dif_pct": "-85.56962025316456",
+  "scope_specific": "False",
+  "posibil_subtotal": "True"
+ },
+ "D-f9adcab3af": {
+  "verdict_automat": "necomparabil (sub-populație / altă arie)",
+  "dif_pct": "",
+  "scope_specific": "True",
+  "posibil_subtotal": "False"
+ },
+ "D-087700de26": {
+  "verdict_automat": "necomparabil (sub-populație / altă arie)",
+  "dif_pct": "",
+  "scope_specific": "True",
+  "posibil_subtotal": "False"
+ },
+ "D-9c1827ccfb": {
+  "verdict_automat": "necomparabil (an lipsă sau perioadă parțială/cumul)",
+  "dif_pct": "",
+  "scope_specific": "False",
+  "posibil_subtotal": "False"
+ },
+ "D-84c5d442f7": {
+  "verdict_automat": "necomparabil (an lipsă sau perioadă parțială/cumul)",
+  "dif_pct": "",
+  "scope_specific": "False",
+  "posibil_subtotal": "False"
+ },
+ "D-4a7654f900": {
+  "verdict_automat": "coerent (≤2%)",
+  "dif_pct": "1.1814345991561181",
+  "scope_specific": "False",
+  "posibil_subtotal": "False"
+ },
+ "D-c7d8950986": {
+  "verdict_automat": "necomparabil (sub-populație / altă arie)",
+  "dif_pct": "",
+  "scope_specific": "True",
+  "posibil_subtotal": "True"
+ }
+}

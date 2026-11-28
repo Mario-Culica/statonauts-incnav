@@ -1,0 +1,812 @@
+[
+ {
+  "id": "E-S4-IGI_web",
+  "sarcina": "E",
+  "tip": "statistica_canal",
+  "set": "final",
+  "statistica": "S4 Beneficiari de protecție internațională (stoc)",
+  "populatie_egriss": "Refugiați și beneficiari de protecție subsidiară (IRRS)",
+  "canal": "IGI_web",
+  "url_canal": "https://igi.mai.gov.ro/informatii-publice/statistici/",
+  "fisier_dovada": "IGI/2_Analize_anuale/ANALIZA-IGI-PENTRU-ANUL-2025-SITE.pdf",
+  "fisier_local": "data/team4/IGI/2_Analize_anuale/ANALIZA-IGI-PENTRU-ANUL-2025-SITE.pdf",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "E-S3-IGI_opendata",
+  "sarcina": "E",
+  "tip": "statistica_canal",
+  "set": "final",
+  "statistica": "S3 Cereri în curs de soluționare (stoc)",
+  "populatie_egriss": "Solicitanți de azil (IRRS)",
+  "canal": "IGI_opendata",
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari",
+  "fisier_dovada": "IGI/5_data_gov_ro_XLSX/",
+  "fisier_local": "data/team4/IGI/5_data_gov_ro_XLSX/",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "E-D5-licence",
+  "sarcina": "E",
+  "tip": "element",
+  "set": "final",
+  "componenta": "D5",
+  "element": "Licența deschisă",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ],
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari"
+ },
+ {
+  "id": "E-S2-IGI_opendata",
+  "sarcina": "E",
+  "tip": "statistica_canal",
+  "set": "final",
+  "statistica": "S2 Decizii în primă instanță",
+  "populatie_egriss": "Solicitanți de azil / refugiați (IRRS)",
+  "canal": "IGI_opendata",
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari",
+  "fisier_dovada": "IGI/5_data_gov_ro_XLSX/",
+  "fisier_local": "data/team4/IGI/5_data_gov_ro_XLSX/",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "E-D5-pop",
+  "sarcina": "E",
+  "tip": "element",
+  "set": "final",
+  "componenta": "D5",
+  "element": "Definiția populației acoperite",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ],
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari"
+ },
+ {
+  "id": "E-D7-portal",
+  "sarcina": "E",
+  "tip": "element",
+  "set": "final",
+  "componenta": "D7",
+  "element": "Seturile apar pe portalul național de date deschise",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ],
+  "url_canal": "https://igi.mai.gov.ro/informatii-publice/statistici/"
+ },
+ {
+  "id": "E-S2-IGI_web",
+  "sarcina": "E",
+  "tip": "statistica_canal",
+  "set": "final",
+  "statistica": "S2 Decizii în primă instanță",
+  "populatie_egriss": "Solicitanți de azil / refugiați (IRRS)",
+  "canal": "IGI_web",
+  "url_canal": "https://igi.mai.gov.ro/informatii-publice/statistici/",
+  "fisier_dovada": "IGI/2_Analize_anuale/Evaluare.pdf",
+  "fisier_local": "data/team4/IGI/2_Analize_anuale/Evaluare.pdf",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "E-D5-method",
+  "sarcina": "E",
+  "tip": "element",
+  "set": "final",
+  "componenta": "D5",
+  "element": "Metodologie, note, contact",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ],
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari"
+ },
+ {
+  "id": "E-D5-concept",
+  "sarcina": "E",
+  "tip": "element",
+  "set": "final",
+  "componenta": "D5",
+  "element": "Conceptul (flux sau stoc) și unitatea",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ],
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari"
+ },
+ {
+  "id": "E-S5-IGI_opendata",
+  "sarcina": "E",
+  "tip": "statistica_canal",
+  "set": "final",
+  "statistica": "S5 Beneficiari de protecție temporară (stoc)",
+  "populatie_egriss": "Persoane în situații asemănătoare refugiaților (IRRS – TP)",
+  "canal": "IGI_opendata",
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari",
+  "fisier_dovada": "IGI/5_data_gov_ro_XLSX/",
+  "fisier_local": "data/team4/IGI/5_data_gov_ro_XLSX/",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "E-S3-IGI_web",
+  "sarcina": "E",
+  "tip": "statistica_canal",
+  "set": "final",
+  "statistica": "S3 Cereri în curs de soluționare (stoc)",
+  "populatie_egriss": "Solicitanți de azil (IRRS)",
+  "canal": "IGI_web",
+  "url_canal": "https://igi.mai.gov.ro/informatii-publice/statistici/",
+  "fisier_dovada": "IGI/2_Analize_anuale/ANALIZA-IGI-PENTRU-ANUL-2025-SITE.pdf",
+  "fisier_local": "data/team4/IGI/2_Analize_anuale/ANALIZA-IGI-PENTRU-ANUL-2025-SITE.pdf",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "E-D4-dis",
+  "sarcina": "E",
+  "tip": "element",
+  "set": "final",
+  "componenta": "D4",
+  "element": "Dizabilitate",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ],
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari"
+ },
+ {
+  "id": "E-S6-INS_census",
+  "sarcina": "E",
+  "tip": "statistica_canal",
+  "set": "final",
+  "statistica": "S6 Persoane apatride (stoc)",
+  "populatie_egriss": "Apatrizi (IROSS)",
+  "canal": "INS_census",
+  "url_canal": "https://www.recensamantromania.ro/rezultate-rpl-2021/",
+  "fisier_dovada": "INS_TEMPO/recensamant_2021/Tabel-1.18_populatie_dupa_cetatenie.xls",
+  "fisier_local": "data/team4/INS_TEMPO/recensamant_2021/Tabel-1.18_populatie_dupa_cetatenie.xls",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "E-S1-INS_TEMPO",
+  "sarcina": "E",
+  "tip": "statistica_canal",
+  "set": "final",
+  "statistica": "S1 Cereri de azil (flux)",
+  "populatie_egriss": "Solicitanți de azil (IRRS)",
+  "canal": "INS_TEMPO",
+  "url_canal": "http://statistici.insse.ro:8077/tempo-online/",
+  "fisier_dovada": "INS_TEMPO/lista_completa_tabele_TEMPO.json",
+  "fisier_local": "data/team4/INS_TEMPO/lista_completa_tabele_TEMPO.json",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "E-S3-INS_census",
+  "sarcina": "E",
+  "tip": "statistica_canal",
+  "set": "final",
+  "statistica": "S3 Cereri în curs de soluționare (stoc)",
+  "populatie_egriss": "Solicitanți de azil (IRRS)",
+  "canal": "INS_census",
+  "url_canal": "https://www.recensamantromania.ro/rezultate-rpl-2021/",
+  "fisier_dovada": "",
+  "fisier_local": "data/team4/",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "E-S6-IGI_opendata",
+  "sarcina": "E",
+  "tip": "statistica_canal",
+  "set": "final",
+  "statistica": "S6 Persoane apatride (stoc)",
+  "populatie_egriss": "Apatrizi (IROSS)",
+  "canal": "IGI_opendata",
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari",
+  "fisier_dovada": "IGI/5_data_gov_ro_XLSX/",
+  "fisier_local": "data/team4/IGI/5_data_gov_ro_XLSX/",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "E-D7-stable_site",
+  "sarcina": "E",
+  "tip": "element",
+  "set": "final",
+  "componenta": "D7",
+  "element": "Acces stabil la site-ul instituției (verificări repetate)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ],
+  "url_canal": "https://igi.mai.gov.ro/informatii-publice/statistici/"
+ },
+ {
+  "id": "E-D4-cit",
+  "sarcina": "E",
+  "tip": "element",
+  "set": "final",
+  "componenta": "D4",
+  "element": "Cetățenie / țară de origine",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ],
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari"
+ },
+ {
+  "id": "E-S3-INS_TEMPO",
+  "sarcina": "E",
+  "tip": "statistica_canal",
+  "set": "final",
+  "statistica": "S3 Cereri în curs de soluționare (stoc)",
+  "populatie_egriss": "Solicitanți de azil (IRRS)",
+  "canal": "INS_TEMPO",
+  "url_canal": "http://statistici.insse.ro:8077/tempo-online/",
+  "fisier_dovada": "INS_TEMPO/lista_completa_tabele_TEMPO.json",
+  "fisier_local": "data/team4/INS_TEMPO/lista_completa_tabele_TEMPO.json",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "E-D4-sex",
+  "sarcina": "E",
+  "tip": "element",
+  "set": "final",
+  "componenta": "D4",
+  "element": "Sex",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ],
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari"
+ },
+ {
+  "id": "E-S1-INS_census",
+  "sarcina": "E",
+  "tip": "statistica_canal",
+  "set": "final",
+  "statistica": "S1 Cereri de azil (flux)",
+  "populatie_egriss": "Solicitanți de azil (IRRS)",
+  "canal": "INS_census",
+  "url_canal": "https://www.recensamantromania.ro/rezultate-rpl-2021/",
+  "fisier_dovada": "INS_TEMPO/recensamant_2021/Tabel-1.18_populatie_dupa_cetatenie.xls",
+  "fisier_local": "data/team4/INS_TEMPO/recensamant_2021/Tabel-1.18_populatie_dupa_cetatenie.xls",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "E-D4-age",
+  "sarcina": "E",
+  "tip": "element",
+  "set": "final",
+  "componenta": "D4",
+  "element": "Vârstă pe clase standard",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ],
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari"
+ },
+ {
+  "id": "E-D5-period",
+  "sarcina": "E",
+  "tip": "element",
+  "set": "final",
+  "componenta": "D5",
+  "element": "Perioada de referință",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ],
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari"
+ },
+ {
+  "id": "E-D7-nso",
+  "sarcina": "E",
+  "tip": "element",
+  "set": "final",
+  "componenta": "D7",
+  "element": "Institutul național de statistică publică aceste statistici",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ],
+  "url_canal": "https://igi.mai.gov.ro/informatii-publice/statistici/"
+ },
+ {
+  "id": "E-S4-INS_census",
+  "sarcina": "E",
+  "tip": "statistica_canal",
+  "set": "final",
+  "statistica": "S4 Beneficiari de protecție internațională (stoc)",
+  "populatie_egriss": "Refugiați și beneficiari de protecție subsidiară (IRRS)",
+  "canal": "INS_census",
+  "url_canal": "https://www.recensamantromania.ro/rezultate-rpl-2021/",
+  "fisier_dovada": "",
+  "fisier_local": "data/team4/",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "E-S6-INS_TEMPO",
+  "sarcina": "E",
+  "tip": "statistica_canal",
+  "set": "final",
+  "statistica": "S6 Persoane apatride (stoc)",
+  "populatie_egriss": "Apatrizi (IROSS)",
+  "canal": "INS_TEMPO",
+  "url_canal": "http://statistici.insse.ro:8077/tempo-online/",
+  "fisier_dovada": "INS_TEMPO/lista_completa_tabele_TEMPO.json",
+  "fisier_local": "data/team4/INS_TEMPO/lista_completa_tabele_TEMPO.json",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "E-S5-INS_census",
+  "sarcina": "E",
+  "tip": "statistica_canal",
+  "set": "final",
+  "statistica": "S5 Beneficiari de protecție temporară (stoc)",
+  "populatie_egriss": "Persoane în situații asemănătoare refugiaților (IRRS – TP)",
+  "canal": "INS_census",
+  "url_canal": "https://www.recensamantromania.ro/rezultate-rpl-2021/",
+  "fisier_dovada": "",
+  "fisier_local": "data/team4/",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "E-D7-stable_portal",
+  "sarcina": "E",
+  "tip": "element",
+  "set": "final",
+  "componenta": "D7",
+  "element": "Acces stabil la portalul de date deschise",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ],
+  "url_canal": "https://igi.mai.gov.ro/informatii-publice/statistici/"
+ },
+ {
+  "id": "E-S2-INS_TEMPO",
+  "sarcina": "E",
+  "tip": "statistica_canal",
+  "set": "final",
+  "statistica": "S2 Decizii în primă instanță",
+  "populatie_egriss": "Solicitanți de azil / refugiați (IRRS)",
+  "canal": "INS_TEMPO",
+  "url_canal": "http://statistici.insse.ro:8077/tempo-online/",
+  "fisier_dovada": "INS_TEMPO/lista_completa_tabele_TEMPO.json",
+  "fisier_local": "data/team4/INS_TEMPO/lista_completa_tabele_TEMPO.json",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "E-S6-IGI_web",
+  "sarcina": "E",
+  "tip": "statistica_canal",
+  "set": "final",
+  "statistica": "S6 Persoane apatride (stoc)",
+  "populatie_egriss": "Apatrizi (IROSS)",
+  "canal": "IGI_web",
+  "url_canal": "https://igi.mai.gov.ro/informatii-publice/statistici/",
+  "fisier_dovada": "",
+  "fisier_local": "data/team4/",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "E-D4-loc",
+  "sarcina": "E",
+  "tip": "element",
+  "set": "final",
+  "componenta": "D4",
+  "element": "Localizare subnațională",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ],
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari"
+ },
+ {
+  "id": "E-S4-INS_TEMPO",
+  "sarcina": "E",
+  "tip": "statistica_canal",
+  "set": "final",
+  "statistica": "S4 Beneficiari de protecție internațională (stoc)",
+  "populatie_egriss": "Refugiați și beneficiari de protecție subsidiară (IRRS)",
+  "canal": "INS_TEMPO",
+  "url_canal": "http://statistici.insse.ro:8077/tempo-online/",
+  "fisier_dovada": "INS_TEMPO/lista_completa_tabele_TEMPO.json",
+  "fisier_local": "data/team4/INS_TEMPO/lista_completa_tabele_TEMPO.json",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "E-S2-INS_census",
+  "sarcina": "E",
+  "tip": "statistica_canal",
+  "set": "final",
+  "statistica": "S2 Decizii în primă instanță",
+  "populatie_egriss": "Solicitanți de azil / refugiați (IRRS)",
+  "canal": "INS_census",
+  "url_canal": "https://www.recensamantromania.ro/rezultate-rpl-2021/",
+  "fisier_dovada": "",
+  "fisier_local": "data/team4/",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "E-D5-date",
+  "sarcina": "E",
+  "tip": "element",
+  "set": "final",
+  "componenta": "D5",
+  "element": "Data publicării",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ],
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari"
+ },
+ {
+  "id": "E-S5-INS_TEMPO",
+  "sarcina": "E",
+  "tip": "statistica_canal",
+  "set": "final",
+  "statistica": "S5 Beneficiari de protecție temporară (stoc)",
+  "populatie_egriss": "Persoane în situații asemănătoare refugiaților (IRRS – TP)",
+  "canal": "INS_TEMPO",
+  "url_canal": "http://statistici.insse.ro:8077/tempo-online/",
+  "fisier_dovada": "INS_TEMPO/lista_completa_tabele_TEMPO.json",
+  "fisier_local": "data/team4/INS_TEMPO/lista_completa_tabele_TEMPO.json",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "E-S4-IGI_opendata",
+  "sarcina": "E",
+  "tip": "statistica_canal",
+  "set": "final",
+  "statistica": "S4 Beneficiari de protecție internațională (stoc)",
+  "populatie_egriss": "Refugiați și beneficiari de protecție subsidiară (IRRS)",
+  "canal": "IGI_opendata",
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari",
+  "fisier_dovada": "IGI/5_data_gov_ro_XLSX/",
+  "fisier_local": "data/team4/IGI/5_data_gov_ro_XLSX/",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "E-S5-IGI_web",
+  "sarcina": "E",
+  "tip": "statistica_canal",
+  "set": "final",
+  "statistica": "S5 Beneficiari de protecție temporară (stoc)",
+  "populatie_egriss": "Persoane în situații asemănătoare refugiaților (IRRS – TP)",
+  "canal": "IGI_web",
+  "url_canal": "https://igi.mai.gov.ro/informatii-publice/statistici/",
+  "fisier_dovada": "IGI/3_Comunicate/html_original/peste-220-000-de-cetateni-ucraineni-beneficiaza-de-protectie-temporara-in-romania.html",
+  "fisier_local": "data/team4/IGI/3_Comunicate/html_original/peste-220-000-de-cetateni-ucraineni-beneficiaza-de-protectie-temporara-in-romania.html",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "E-D7-calendar",
+  "sarcina": "E",
+  "tip": "element",
+  "set": "final",
+  "componenta": "D7",
+  "element": "Există un calendar de publicare anunțat",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ],
+  "url_canal": "https://igi.mai.gov.ro/informatii-publice/statistici/"
+ },
+ {
+  "id": "E-D5-producer",
+  "sarcina": "E",
+  "tip": "element",
+  "set": "final",
+  "componenta": "D5",
+  "element": "Producătorul",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ],
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari"
+ },
+ {
+  "id": "E-S1-IGI_web",
+  "sarcina": "E",
+  "tip": "statistica_canal",
+  "set": "final",
+  "statistica": "S1 Cereri de azil (flux)",
+  "populatie_egriss": "Solicitanți de azil (IRRS)",
+  "canal": "IGI_web",
+  "url_canal": "https://igi.mai.gov.ro/informatii-publice/statistici/",
+  "fisier_dovada": "IGI/3_Comunicate/html_original/1-200-de-cereri-de-azil-depuse-in-anul-2025.html",
+  "fisier_local": "data/team4/IGI/3_Comunicate/html_original/1-200-de-cereri-de-azil-depuse-in-anul-2025.html",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "E-D7-link",
+  "sarcina": "E",
+  "tip": "element",
+  "set": "final",
+  "componenta": "D7",
+  "element": "Pagina producătorului trimite la seturile de date",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ],
+  "url_canal": "https://igi.mai.gov.ro/informatii-publice/statistici/"
+ },
+ {
+  "id": "E-S1-IGI_opendata",
+  "sarcina": "E",
+  "tip": "statistica_canal",
+  "set": "final",
+  "statistica": "S1 Cereri de azil (flux)",
+  "populatie_egriss": "Solicitanți de azil (IRRS)",
+  "canal": "IGI_opendata",
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari",
+  "fisier_dovada": "IGI/5_data_gov_ro_XLSX/",
+  "fisier_local": "data/team4/IGI/5_data_gov_ro_XLSX/",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ }
+]

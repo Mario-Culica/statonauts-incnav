@@ -1,0 +1,285 @@
+{
+  "source": "UNHCR Datathon 2026 - Counted in, official scoring sheet",
+  "checked": "2026-11-28",
+  "note": "Weights per criterion only; questions are not weighted. Assessment ranges are team judgement, not official scores.",
+  "status_codes": {
+    "met": "direct evidence",
+    "partial": "met with stated limitations",
+    "open": "not done",
+    "human": "needs human input"
+  },
+  "criteria": [
+    {
+      "id": "1",
+      "name": "Conceptual validity and coherence",
+      "weight": 25,
+      "before": [
+        18,
+        21
+      ],
+      "now": [
+        20,
+        23
+      ],
+      "questions": [
+        {
+          "id": "1.1",
+          "status": "partial",
+          "human": true,
+          "evidence": [
+            "CODEBOOK.md#1",
+            "CODEBOOK.md#4",
+            "audit.html"
+          ],
+          "weakness": "no external expert review of S1-S7",
+          "action": "expert review"
+        },
+        {
+          "id": "1.2",
+          "status": "partial",
+          "human": false,
+          "evidence": [
+            "CODEBOOK.md#5",
+            "5_BONUS_EXTENSION.md"
+          ],
+          "weakness": "D1/Production boundary must be stated in pitch",
+          "action": "one line in rationale"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Methodological robustness and limitations",
+      "weight": 35,
+      "before": [
+        24,
+        28
+      ],
+      "now": [
+        27,
+        31
+      ],
+      "questions": [
+        {
+          "id": "2.1",
+          "status": "partial",
+          "human": true,
+          "evidence": [
+            "CODEBOOK.md#2",
+            "recodare/"
+          ],
+          "weakness": "two-coder test not done",
+          "action": "Lab task E"
+        },
+        {
+          "id": "2.2",
+          "status": "partial",
+          "human": true,
+          "evidence": [
+            "metodologie.html#surse-alternative",
+            "analysis/nlp.py"
+          ],
+          "weakness": "NLP not validated",
+          "action": "Lab tasks A-D"
+        },
+        {
+          "id": "2.3",
+          "status": "met",
+          "human": false,
+          "evidence": [
+            "CODEBOOK.md#3"
+          ],
+          "weakness": "thresholds are conventions",
+          "action": "stated"
+        },
+        {
+          "id": "2.4",
+          "status": "met",
+          "human": false,
+          "evidence": [
+            "CODEBOOK.md#1",
+            "CODEBOOK.md#4",
+            "team4-engine.js"
+          ],
+          "weakness": "IRIS not applicable",
+          "action": null
+        },
+        {
+          "id": "2.5",
+          "status": "partial",
+          "human": false,
+          "evidence": [
+            "AUDIT_REPORT.md",
+            "OUTSTANDING_VALIDATION.md",
+            "audit.html"
+          ],
+          "weakness": "unknown scored 0 after retry",
+          "action": "codebook L1"
+        },
+        {
+          "id": "2.6",
+          "status": "partial",
+          "human": false,
+          "evidence": [
+            "3_FULL_ANALYSIS_EN.md#H5",
+            "AUDIT_REPORT.md#AUD-09",
+            "analysis/input/redactare_termeni_sha256.txt"
+          ],
+          "weakness": "no protected code",
+          "action": "codebook L2"
+        },
+        {
+          "id": "2.7",
+          "status": "partial",
+          "human": true,
+          "evidence": [
+            "AUDIT_REPORT.md",
+            "FINAL_REVIEW.md"
+          ],
+          "weakness": "NLP and Data Use not human-validated",
+          "action": "Lab"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Reproducibility and scalability",
+      "weight": 20,
+      "before": [
+        14,
+        16
+      ],
+      "now": [
+        17,
+        19
+      ],
+      "questions": [
+        {
+          "id": "3.1",
+          "status": "met",
+          "human": false,
+          "evidence": [
+            "cod/registru_surse.md",
+            "data/provenance.json",
+            "MANIFEST_instantaneu.csv"
+          ],
+          "weakness": "snapshot private",
+          "action": null
+        },
+        {
+          "id": "3.2",
+          "status": "partial",
+          "human": true,
+          "evidence": [
+            "PILOT_INTERNATIONAL.md",
+            "pilot.html",
+            "analysis/pilot/pilot_tari.json",
+            "ONBOARDING_NEW_COUNTRY.md",
+            "analysis/comparatie_tari.py"
+          ],
+          "weakness": "Bulgaria and Poland codings are AI-assisted, not yet human-checked",
+          "action": "human check of pilot cells"
+        },
+        {
+          "id": "3.3",
+          "status": "met",
+          "human": false,
+          "evidence": [
+            "REPRODUCIBILITY_REPORT.md",
+            "reproducere.html",
+            "audit.html"
+          ],
+          "weakness": "Linux untested",
+          "action": null
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Clarity and presentation",
+      "weight": 20,
+      "before": [
+        14,
+        17
+      ],
+      "now": [
+        15,
+        18
+      ],
+      "questions": [
+        {
+          "id": "4.1",
+          "status": "open",
+          "human": true,
+          "evidence": [
+            "deck/",
+            "REPETITIE.md",
+            "1_DIMENSION_CARD.pdf"
+          ],
+          "weakness": "not rehearsed with timer",
+          "action": "rehearsal"
+        },
+        {
+          "id": "4.2",
+          "status": "met",
+          "human": false,
+          "evidence": [
+            "deck/ro/project/slides/trust.html",
+            "scripts/build_fig_h1.py"
+          ],
+          "weakness": null,
+          "action": null
+        }
+      ]
+    },
+    {
+      "id": "bonus",
+      "name": "Extension to additional dimensions",
+      "weight": 5,
+      "before": [
+        3,
+        4
+      ],
+      "now": [
+        3,
+        4
+      ],
+      "questions": [
+        {
+          "id": "B.1",
+          "status": "met",
+          "human": false,
+          "evidence": [
+            "5_BONUS_EXTENSION.md"
+          ]
+        },
+        {
+          "id": "B.2",
+          "status": "met",
+          "human": false,
+          "evidence": [
+            "5_BONUS_EXTENSION.md"
+          ]
+        },
+        {
+          "id": "B.3",
+          "status": "partial",
+          "human": true,
+          "evidence": [
+            "5_BONUS_EXTENSION.md#1",
+            "analysis/data_use_rules.py"
+          ],
+          "weakness": "Data Use not human-validated"
+        },
+        {
+          "id": "B.4",
+          "status": "met",
+          "human": false,
+          "evidence": [
+            "5_BONUS_EXTENSION.md"
+          ]
+        }
+      ]
+    }
+  ]
+}
