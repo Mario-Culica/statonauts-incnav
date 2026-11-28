@@ -13,7 +13,7 @@ cd statonauts-incnav
 ## 2. Datele brute (nu sunt în git)
 
 Instantaneul complet din 24.11.2026 e atașat la Release-ul privat **`date-2026-11-24`** al repository-ului:
-`statonauts_instantaneu_complet_2026-11-24.zip` (≈ 614 MB; 1 GB dezarhivat; 450 de fișiere, amprentele în `MANIFEST_instantaneu.csv`).
+`statonauts_instantaneu_complet_2026-11-24.zip` (≈ 614 MB; 1 GB dezarhivat; 450 de fișiere, amprentele în `MANIFEST_instantaneu.csv`). SHA-256 al arhivei: `106516f15dba53811a4173792d8de0c28e378ce14f688292ee6f8bf56d723464`.
 
 ```bash
 gh release download date-2026-11-24 -R Mario-Culica/statonauts-incnav
@@ -32,7 +32,7 @@ analysis/.venv/Scripts/python -m pip install -r analysis/requirements.txt    # L
 bash run_all.sh
 ```
 
-Durează ~6 minute. `run_all.sh` setează singur UTF-8 și folosește `python -m nbconvert`. Pe Windows, dacă apare o eroare de cale prea lungă (limita de 260 de caractere), copiază `data/team4` într-un dosar scurt (de exemplu `C:\st`) și rulează de acolo. Versiunile exacte: `analysis/requirements-lock-py312-windows.txt`.
+Durează ~6 minute. Testat pe 28.11.2026 exact așa (clonă nouă + arhiva din Release): exit 0, rezultate identice cu cele din repo; singura diferență e corpusul NLP (113 documente în loc de 116) dacă nu adaugi cele 3 documente primite de la echipa UNHCR. `run_all.sh` setează singur UTF-8 și folosește `python -m nbconvert`. Pe Windows, dacă apare o eroare de cale prea lungă (limita de 260 de caractere), copiază `data/team4` într-un dosar scurt (de exemplu `C:\st`) și rulează de acolo. Versiunile exacte: `analysis/requirements-lock-py312-windows.txt`.
 
 ## 4. Aplicația
 

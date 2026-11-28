@@ -8,6 +8,8 @@ Echipa **Statonauts**, UNHCR Datathon 2026 „Counted in”, dimensiunea IncNav 
 
 Toate cifrele sunt reale, extrase și verificate la sursă pe 24 noiembrie 2026. Nicio valoare nu e simulată. Unde o sursă nu publică nimic scriem „nepublicat”, nu 0.
 
+> **Preiei proiectul?** Citește întâi [`PENTRU_COLEG.md`](PENTRU_COLEG.md): codul e aici, iar datele brute (instantaneul din 24.11.2026, ~614 MB) sunt în Release-ul privat `date-2026-11-24`.
+
 ## Ce e în repo
 
 | Cale | Ce conține |
