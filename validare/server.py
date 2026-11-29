@@ -18,6 +18,7 @@ from urllib.parse import parse_qs, urlparse
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SAVE = os.path.join(ROOT, "validare", "adnotari")
 os.makedirs(os.path.join(SAVE, "istoric"), exist_ok=True)
+RAW = os.environ.get("INCNAV_RAW", os.path.join(os.path.expanduser("~"), "stw"))
 SAFE = re.compile(r"^[A-Za-z0-9_-]{1,40}$")
 
 
@@ -27,6 +28,14 @@ class H(SimpleHTTPRequestHandler):
 
     def translate_path(self, path):
         p = super().translate_path(path)
+        # Dovezile arhivate (instantaneul din 24.11.2026) nu sunt în git. Dacă nu sunt dezarhivate în data/team4/,
+        # le căutăm în dosarul indicat de INCNAV_RAW (implicit ~/stw, unde le ține echipa). Nimic nu se copiază în proiect.
+        rel = urlparse(path).path
+        if not os.path.exists(p) and rel.startswith("/data/team4/"):
+            from urllib.parse import unquote
+            alt = os.path.join(RAW, *unquote(rel[len("/data/team4/"):]).split("/"))
+            if os.path.exists("\\\\?\\" + os.path.abspath(alt) if os.name == "nt" else alt):
+                p = alt
         # Windows: căile peste 260 de caractere cer prefixul \\?\ (altfel fișierul nu se poate deschide)
         if os.name == "nt" and len(p) > 240 and not p.startswith("\\\\?\\"):
             p = "\\\\?\\" + os.path.abspath(p)

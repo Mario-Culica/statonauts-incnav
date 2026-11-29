@@ -129,7 +129,7 @@ Log the HTTP status and a timestamp for every failed access.
 - Run the Monte Carlo in `analysis/pipeline.py` §9: Dirichlet weights, thresholds ±5, partial codes ±0.25, with D3 ≤ D1 in every draw. Report P(category) rather than a single category whenever the probability is below 0.8.
 - Expected Romania result: **49.8** (90% interval 39.7–58.8, P(high or above) ≈ 0.50). Without the cap it would be 54.6.
 - **Check without Python:** `node scripts/sensibilitate_plafon_odin.js` runs the same Monte Carlo, with and without the cap. `node tests/team4.test.cjs` checks the app engine (49.8; 100 with all 14 fixes and 97.1 with the first 12; D3 ≤ D1 in all 16,384 fix combinations).
-- The executed notebook in `notebooks/` predates the cap and shows 54.6; its first cell says so.
+- The executed notebook in `notebooks/` was regenerated on 28.11.2026 and shows 49.8 (54.6 appears only as the uncapped variant).
 
 The interactive app (*Assess a country* section) implements steps 3–9 for manual entry and exports JSON/CSV.
 

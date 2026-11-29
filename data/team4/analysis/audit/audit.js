@@ -294,6 +294,20 @@
       ok('Pilot: Bulgaria = 53,4 și Polonia = 76,5 cu motorul neschimbat', ps.BG && ps.PL && ps.BG.scor === 53.4 && ps.PL.scor === 76.5, ps.BG && ps.PL ? ps.BG.scor + ' / ' + ps.PL.scor : 'lipsă');
       ok('Pilot: D3 ≤ D1 (plafonul ODIN) în ambele țări', P.tari.every(t => { const s = eng.score(t); return s.ind.D3 <= s.ind.D1; }), 'BG ' + ps.BG.componente.D3 + ' ≤ ' + ps.BG.componente.D1 + ' · PL ' + ps.PL.componente.D3 + ' ≤ ' + ps.PL.componente.D1);
     } catch (e) { ok('Pilot: fișierul se încarcă', false, String(e)); }
+    /* Codebook L1: elementele codate „parțial” doar pentru că sursa a fost temporar inaccesibilă → limită inferioară (nu) și superioară (da) */
+    try {
+      const P = await get('data/team4/analysis/pilot/pilot_tari.json', 'json');
+      const lim = (st, keys) => { const lo = JSON.parse(JSON.stringify(st)), hi = JSON.parse(JSON.stringify(st)); keys.forEach(k => { lo.find[k] = 'no'; hi.find[k] = 'yes'; }); return [r(eng.score(lo).dim, 1), r(eng.score(st).dim, 1), r(eng.score(hi).dim, 1)]; };
+      const bg = P.tari.find(t => t.cod === 'BG');
+      OUT.Limite_L1 = { ETICHETA: 'Limite pentru accesul temporar inaccesibil (codebook L1). Scorul principal nu se schimbă.',
+        Romania: { elemente: ['D7 · stable_site (erori 502 intermitente la IGI)'], inferior_principal_superior: lim(base, ['stable_site']) },
+        Bulgaria: { elemente: ['D7 · stable_portal (portalul a răspuns 403 de două ori)'], inferior_principal_superior: lim(bg, ['stable_portal']) } };
+      const tp = JSON.parse(JSON.stringify(base)); tp.dims.age = 'protected';
+      OUT.Cod_protejat_L2 = { ETICHETA: 'Codul „protected” (codebook L2) contează ca „yes”. În codarea României nicio defalcare nu e parțială din cauza suprimării, deci scorul nu se schimbă.',
+        test_age_protected: r(eng.score(tp).ind.D4, 1) };
+      ok('L1: limitele încadrează scorul principal (România)', OUT.Limite_L1.Romania.inferior_principal_superior[0] <= 49.8 && OUT.Limite_L1.Romania.inferior_principal_superior[2] >= 49.8, OUT.Limite_L1.Romania.inferior_principal_superior.join(' / '));
+      ok('L2: „protected” contează ca „yes” în D4', OUT.Cod_protejat_L2.test_age_protected === 40, 'D4 cu vârsta protejată = ' + OUT.Cod_protejat_L2.test_age_protected);
+    } catch (e) { ok('L1/L2: calcul', false, String(e)); }
     OUT.teste ={ total: T.length, trecute: T.filter(t => t.trecut).length, lista: T };
     window.AUDIT = OUT; return OUT;
   }

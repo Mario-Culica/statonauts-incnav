@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-11-29 (prânz) · Sursele: toate publice
+- Cele 3 documente UNHCR din corpusul NLP (planul GBV, fișa RLO/CBO, Building Bridges) sunt publice pe data.unhcr.org (99537, 124993, 119560); descărcate și comparate: SHA-256 identic cu copiile primite. Nicio cifră nu se schimbă. Linkuri: `analysis/input/documente_unhcr_publice.csv`; descărcare automată: `analysis/input/descarca_documente_unhcr.py`.
+- Tabelul testelor din aplicație aliniat cu auditul (H2 exploratoriu, H4 limita ±24, H5 descriptiv); graficul H4 refăcut cu limita deterministă (`H4_limita_determinista.png`).
+
+## 2026-11-29 · Pilotul în documente, limitele L1 și L2
+- Fișa și justificarea (1 pagină fiecare, PDF-uri refăcute) pomenesc pilotul: Bulgaria 53,4, Polonia 76,5 (preliminar). Text scurtat ca să rămână pe o pagină; amprente actualizate în `data/provenance.json`.
+- Slide-ul „Orice țară, orice an” (RO și EN): cardul cu pilotul. Pagina pentru juriu și subsolul paginilor: legături spre pilot și spre laboratorul de validare.
+- L1: limite pentru elementele inaccesibile temporar (România 48,7–51,0; scorul rămâne 49,8). L2: codul „protected” în motor (nu schimbă România). `audit.html` 25/25.
+
 ## 2026-11-28 (seara) · Pilot internațional și figura H1
 - Pilot pe Bulgaria și Polonia cu codebook-ul neschimbat (`analysis/pilot/pilot_tari.json`, `pilot.html`, `PILOT_INTERNATIONAL.md`): 53,4 și 76,5 (România 49,8). Codare **asistată de AI, preliminară**, de verificat de un om. 57 de fișiere oficiale descărcate, cu SHA-256 în `manifest_dovezi.csv`; referințele Eurostat și UNHCR în `analysis/pilot/input/`.
 - Șablon pentru o țară nouă: `ONBOARDING_NEW_COUNTRY.md`.

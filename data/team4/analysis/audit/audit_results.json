@@ -1,5 +1,5 @@
 {
- "generat": "2026-11-28T16:09:22.582Z",
+ "generat": "2026-11-29T08:37:58.202Z",
  "note": "Audit Statonauts rulat în browser; sămânță 20261127.",
  "H1": {
   "tabel_lunar": [
@@ -1577,9 +1577,36 @@
    }
   }
  },
+ "Limite_L1": {
+  "ETICHETA": "Limite pentru accesul temporar inaccesibil (codebook L1). Scorul principal nu se schimbă.",
+  "Romania": {
+   "elemente": [
+    "D7 · stable_site (erori 502 intermitente la IGI)"
+   ],
+   "inferior_principal_superior": [
+    48.7,
+    49.8,
+    51
+   ]
+  },
+  "Bulgaria": {
+   "elemente": [
+    "D7 · stable_portal (portalul a răspuns 403 de două ori)"
+   ],
+   "inferior_principal_superior": [
+    52.2,
+    53.4,
+    54.6
+   ]
+  }
+ },
+ "Cod_protejat_L2": {
+  "ETICHETA": "Codul „protected” (codebook L2) contează ca „yes”. În codarea României nicio defalcare nu e parțială din cauza suprimării, deci scorul nu se schimbă.",
+  "test_age_protected": 40
+ },
  "teste": {
-  "total": 23,
-  "trecute": 23,
+  "total": 25,
+  "trecute": 25,
   "lista": [
    {
     "test": "Componentele sunt în [0, 100]",
@@ -1695,6 +1722,16 @@
     "test": "Pilot: D3 ≤ D1 (plafonul ODIN) în ambele țări",
     "trecut": true,
     "detaliu": "BG 50 ≤ 50 · PL 83.3 ≤ 83.3"
+   },
+   {
+    "test": "L1: limitele încadrează scorul principal (România)",
+    "trecut": true,
+    "detaliu": "48.7 / 49.8 / 51"
+   },
+   {
+    "test": "L2: „protected” contează ca „yes” în D4",
+    "trecut": true,
+    "detaliu": "D4 cu vârsta protejată = 40"
    }
   ]
  }

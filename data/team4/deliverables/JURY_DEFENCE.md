@@ -26,7 +26,7 @@ Each answer gives the short reply (say this), the technical detail (if asked aga
 | 13 | Why equal weights? | No evidence for unequal weights; ODIN and SPI also use unweighted means. | Dirichlet: 90% range 39.7–58.9 | `CODEBOOK.md` §3 | that weights are optimal |
 | 14 | Why cap D3 at D1? | ODIN rule: openness of coverage cannot exceed coverage. | SDG 17.18.1 metadata p. 2, p. 4; D3 raw 100 → 66.7 | `team4-engine.js` | — |
 | 15 | How uncertain is 49.8? | Monte Carlo 39.7–58.8; P(above the “high” threshold) ≈ 0.50. | JS and Python agree (58.8/58.9) | `audit.html` | a precise rank |
-| 16 | What does “nepublicat” vs 0 mean? | Not published is a finding; unknown is not 0 until checked twice. | L1 in codebook | `CODEBOOK.md` L1 | that unknown = 0 is ideal |
+| 16 | What does “nepublicat” vs 0 mean? | Not published is a finding; access failures are bounded: Romania 48.7–51.0. | L1 in codebook | `CODEBOOK.md` L1 | that unknown = 0 is ideal |
 | 17 | What is the main finding? | The IGI monthly sheet's scope is undocumented; it diverged from Eurostat in Jul–Aug 2026. | H1: 20 of 22 months consistent; McNemar p_Holm 3.0e-4 | `3_FULL_ANALYSIS_EN.md`, `audit.html` | that IGI is wrong or switched permanently |
 | 18 | Is H2 significant? | Yes, jointly (F 25.8, p 1.7e-8); the beta-binomial check is weaker (P 0.13). | both reported | `AUDIT_REPORT.md` | “exits” wording (withdrawn) |
 | 19 | And H3b? | Not significant after Holm (p 0.077). | — | `AUDIT_REPORT.md` | that it is confirmed |
@@ -59,7 +59,7 @@ Each answer gives the short reply (say this), the technical detail (if asked aga
 | 36 | Do you reward publishing small cells? | No; small cells are flagged. | 81% of non-zero cells in the IGI asylum sheet are 1–4 persons (Wilson CI 67–90%) | `3_FULL_ANALYSIS_EN.md` | demonstrated re-identification risk |
 | 37 | What is the privacy–utility experiment? | A synthetic test of suppression vs usefulness. | A4 | `AUDIT_REPORT.md` | real-data results |
 | 38 | Are personal names in outputs? | No; automatic redaction, one image withheld. | hashed term list | `analysis/input/redactare_termeni_sha256.txt` | — |
-| 39 | Is suppression penalised? | Not intentionally, but there is no “protected” code yet. | L2 | `CODEBOOK.md` L2 | that this is solved |
+| 39 | Is suppression penalised? | No: a “protected” code counts as full when suppression follows a documented rule. | L2 | `CODEBOOK.md` L2, `team4-engine.js` | that Romania suppresses (it does not) |
 | 40 | Was AI used? | Yes for coding assistance and the second pass; disclosed. | — | `FINAL_REVIEW.md` | that the second pass was human |
 
 ## E. Reproducibility and scale
@@ -67,7 +67,7 @@ Each answer gives the short reply (say this), the technical detail (if asked aga
 | # | Question | Short answer | Technical detail | Evidence | Do not claim |
 |---|---|---|---|---|---|
 | 41 | Can I rerun it? | Clone, add the snapshot, run one script: exit 0 in ~6 minutes. | tested from a fresh clone | `REPRODUCIBILITY_REPORT.md` | Linux tested |
-| 42 | Tests? | 23/23 browser tests; 11/11 values on the reproduction page. | — | `audit.html`, `reproducere.html` | — |
+| 42 | Tests? | 25/25 browser tests; 11/11 values on the reproduction page. | — | `audit.html`, `reproducere.html` | — |
 | 43 | Another country? | Yes: we applied the unchanged codebook to Bulgaria (53.4) and Poland (76.5); Romania is 49.8. | same 6 statistics, 3 national channels, same rules; scores from the same engine | `PILOT_INTERNATIONAL.md`, `pilot.html` | that the pilot codings are human or a ranking |
 | 44 | What does a new country need? | Its source list, the 7-step template and two coders; roughly 2.5–4 hours per country for one coder. | onboarding template | `ONBOARDING_NEW_COUNTRY.md` | a measured cost for a coder without AI |
 | 45 | Inter-coder reliability? | Not established yet; Lab ready for two blind coders. | κ, weighted κ, α, AC1, bootstrap by document | `validare/`, `calculeaza_validare.py` | a κ value before it exists |

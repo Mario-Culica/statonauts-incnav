@@ -79,26 +79,29 @@
   {
    "source_path": "deliverables/1_DIMENSION_CARD.md",
    "site_path": "data/team4/deliverables/1_DIMENSION_CARD.md",
-   "sha256": "b340da22a52d31fd4df50c34a9a8445dbbe9e1c99b46d37d7399237f934cd01d",
+   "sha256": "4afe94c9bfb09eed725b8dc6484946cb6c6087f53d897a02b0b059c32ed107c0",
    "archive_match": false,
-   "redaction": "rewritten 2026-11-26 to one page on the official template, score 49.8 with the ODIN cap; long version kept as 1b_DIMENSION_CARD_EXTENDED.md; title set to Statonauts (Team 4) on 2026-11-26; policy-path line added on 2026-11-27 · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/",
-   "sha256_inainte_de_audit": "82327d8b8dddd7b0d691c8554028424de69d08c55697e9860e8cd8f65f76f863"
+   "redaction": "rewritten 2026-11-26 to one page on the official template, score 49.8 with the ODIN cap; long version kept as 1b_DIMENSION_CARD_EXTENDED.md; title set to Statonauts (Team 4) on 2026-11-26; policy-path line added on 2026-11-27 · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · editat la 29.11.2026: adăugat pilotul Bulgaria–Polonia (codare preliminară), text scurtat ca să rămână pe o pagină",
+   "sha256_inainte_de_audit": "82327d8b8dddd7b0d691c8554028424de69d08c55697e9860e8cd8f65f76f863",
+   "sha256_anterior": "b340da22a52d31fd4df50c34a9a8445dbbe9e1c99b46d37d7399237f934cd01d"
   },
   {
    "source_path": "deliverables/2_METHODOLOGICAL_RATIONALE.md",
    "site_path": "data/team4/deliverables/2_METHODOLOGICAL_RATIONALE.md",
-   "sha256": "4048306c49a94f3445801dd8baba22714383f1e640d3fef89f865fd81a75384e",
+   "sha256": "0c805f84f13427134b29af6c8da71bfdac359eee5165e2ee0a2a3074f2d20817",
    "archive_match": false,
-   "redaction": "rewritten 2026-11-26 to one page, score 49.8 with the ODIN cap; long version kept as 2b_METHODOLOGICAL_RATIONALE_EXTENDED.md; title set to Statonauts (Team 4) on 2026-11-26 · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/",
-   "sha256_inainte_de_audit": "3add173797609ecbfab1a5d421257e0fec2705b62e0ef2b775f883e59ba2551e"
+   "redaction": "rewritten 2026-11-26 to one page, score 49.8 with the ODIN cap; long version kept as 2b_METHODOLOGICAL_RATIONALE_EXTENDED.md; title set to Statonauts (Team 4) on 2026-11-26 · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · editat la 29.11.2026: adăugat pilotul Bulgaria–Polonia (codare preliminară), text scurtat ca să rămână pe o pagină",
+   "sha256_inainte_de_audit": "3add173797609ecbfab1a5d421257e0fec2705b62e0ef2b775f883e59ba2551e",
+   "sha256_anterior": "4048306c49a94f3445801dd8baba22714383f1e640d3fef89f865fd81a75384e"
   },
   {
    "source_path": "deliverables/4_REPLICATION.md",
    "site_path": "data/team4/deliverables/4_REPLICATION.md",
-   "sha256": "4d484129ce23faa93053582c61b1fc4b924d57db906d3ff565538f16e45209fd",
+   "sha256": "71437f1d7289b0b9a2ad07ad33fa32c893355430d5ceef24607894b2e1df003c",
    "archive_match": false,
-   "redaction": "edited 2026-11-26: ODIN cap on D3 documented in steps 4 and 9, expected result 49.8; title set to Statonauts (Team 4) on 2026-11-26 · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/",
-   "sha256_inainte_de_audit": "70fb6e896d232f9e6dc641e3d368b967af8def66103542db196d218cb85efcd5"
+   "redaction": "edited 2026-11-26: ODIN cap on D3 documented in steps 4 and 9, expected result 49.8; title set to Statonauts (Team 4) on 2026-11-26 · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · editat la 29.11.2026: nota despre notebook actualizată (notebook-ul regenerat la 28.11.2026 arată 49,8)",
+   "sha256_inainte_de_audit": "70fb6e896d232f9e6dc641e3d368b967af8def66103542db196d218cb85efcd5",
+   "sha256_anterior": "4d484129ce23faa93053582c61b1fc4b924d57db906d3ff565538f16e45209fd"
   },
   {
    "source_path": "deliverables/5_BONUS_EXTENSION.md",

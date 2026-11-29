@@ -58,10 +58,18 @@ SCENE = [
         ("", ("wait", 1.5)),
     ]),
     ("Analiza completă", "analiza.html", [
-        ("Pagina Analiza completă conține toate testele statistice, graficele și limitele lor, cu dovezile la vedere.", None),
-        ("Fiecare test e raportat înainte și după corecția Holm pentru teste multiple, ca să nu prezentăm întâmplări drept rezultate.", ("find_id", "teste")),
-        ("Urmează analiza exploratorie, modelele de machine learning, analiza textului și testele de robustețe.", ("find_id", "eda")),
-        ("", ("scroll", 700)),
+        ("Pagina Analiza completă adună toate testele statistice, graficele și limitele lor, cu dovezile la vedere.", None),
+    ]),
+    ("Testele statistice", "analiza.html", [
+        ("Acesta este tabelul tuturor testelor statistice: opt teste, cu valoarea p înainte și după corecția Holm pentru teste multiple.", ("find_id", "teste")),
+        ("Corecția Holm contează: când faci mai multe teste deodată, unele ies „semnificative” din întâmplare. Holm ridică ștacheta pentru fiecare.", ("js", "document.querySelector('#teste tbody tr').style.outline='3px solid #B4361B'")),
+        ("Primul rând este testul central. McNemar arată că în 20 din 22 de luni fișierul IGI urmează cererile ucrainenilor, nu totalul. După Holm, p este 0,0003.", None),
+        ("Nu toate ipotezele au rezistat. Regularitatea publicării, H3b, nu mai e semnificativă după Holm, iar H6 a fost retrasă. Le arătăm deschis, nu le ascundem.", ("js", "document.querySelector('#teste tbody tr').style.outline='';[...document.querySelectorAll('#teste tbody tr')].slice(4,5).concat([...document.querySelectorAll('#teste tbody tr')].slice(7)).forEach(r=>r.style.outline='3px solid #B4361B')")),
+        ("Poți alege pragul și poți păstra doar testele semnificative.", ("click", "#onlySignificant")),
+        ("", ("wait", 2)),
+        ("Fiecare ipoteză are și o fișă proprie: întrebarea, metoda, rezultatul, limitele și graficul.", ("js", "document.querySelectorAll('#teste tbody tr').forEach(r=>r.style.outline='');const c=document.getElementById('onlySignificant');c.click();document.getElementById('h1').scrollIntoView({behavior:'smooth',block:'start'})")),
+        ("", ("scroll", 550)),
+        ("Mai jos urmează analiza exploratorie, modelele de machine learning, analiza textului și testele de robustețe.", ("find_id", "eda")),
     ]),
     ("Propunerile", "politici.html", [
         ("Pagina Propuneri transformă analiza în pași concreți: cine trebuie să facă ce și ce câștig aduce fiecare pas.", None),
@@ -94,7 +102,7 @@ SCENE = [
         ("", ("wait", 3)),
     ]),
     ("Pe scurt", "index.html", [
-        ("Pe scurt: datele despre refugiați și apatrizi există în România, dar se văd mai ales în afara țării.", ("top", None)),
+        ("Pe scurt: datele despre refugiați și apatrizi există în România, dar se văd mai ales în afara țării.", ("js", "document.querySelector('.sta-panel')&&document.querySelector('.sta-launch').click();window.scrollTo({top:0,behavior:'smooth'})")),
         ("Statonauts măsoară cât de bine sunt publicate, arată de ce și ce se poate îmbunătăți, iar fiecare cifră poate fi verificată. Mulțumim!", None),
     ]),
 ]

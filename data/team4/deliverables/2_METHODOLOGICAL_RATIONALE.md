@@ -15,23 +15,21 @@ We first built 7 separate measures; on the mentor's advice we grouped them into 
 - **EGRISS IRRS/IROSS:** the population groups and the breakdowns behind D4. Citizenship is never treated as status.
 - **What we add for displaced and stateless persons:** coverage measured on EGRISS groups, a test of whether the definition matches the number, and a do-no-harm flag for cells under 5.
 
-**Boundaries with other dimensions.**
-- *Data Production* asks whether people are identified in sources. We ask whether what is produced is released, readable and reachable.
-- *Governance* covers mandates.
-- *Data Use* starts once a user has the number.
-- *Meaningful Participation* is a separate dimension. We touch it only through the language part of the diagnostic (C5) and by sharing results back in Ukrainian.
+**Boundaries with other dimensions.** *Data Production* asks whether people are identified in sources; we ask whether what is produced is released, readable and reachable. *Governance* covers mandates, *Data Use* starts once a user has the number, and *Meaningful Participation* is separate: we touch it only through the language diagnostic (C5) and by sharing results back in Ukrainian.
 
 **Alternatives considered and rejected.**
-1. **Portal dataset counts.** Volume is not coverage: Romania has 424 displacement-related datasets on data.europa.eu, yet only 12% reach “good” metadata quality.
-2. **Population estimation** (capture–recapture, small-area estimation). It needs microdata, so it belongs to Data Production.
-3. **Ukrainian citizenship as a proxy for protection status.** It contradicts EGRISS, and the IGI file shows the harm when the proxy is undocumented.
-4. **Expert rating of portals.** We use rule-based coding with evidence attached to each code instead. Judgement remains only in a few partial codes, which the Monte Carlo varies by ±0.25.
+1. **Portal dataset counts:** volume is not coverage (424 Romanian datasets on data.europa.eu, only 12% with “good” metadata).
+2. **Population estimation** (capture–recapture, small-area): needs microdata, so it belongs to Data Production.
+3. **Ukrainian citizenship as a proxy for status:** contradicts EGRISS; the IGI file shows the harm.
+4. **Expert rating of portals:** replaced by rule-based coding with evidence per code; the Monte Carlo varies the few partial codes by ±0.25.
 
-**Scoring choices.** Each component is a proportion on 0–100, as in ODIN; each indicator is the mean of its components (I1 58.4, I2 45.2, I3 48.4). The score is the equal-weight mean of the 7 components, the rule fixed before grouping and used in every sensitivity run. The mean of the 3 indicators would be 50.7, which would cross into “high”; we keep the original rule rather than change it after seeing the result.
-- **Categories:** the four IncNav categories use fixed cut-offs (25/50/75). We do not claim they are equally hard to reach, so we test them: thresholds ±5, random Dirichlet weights, delay thresholds ±15 days, 20,000 draws.
-- **Result:** the profile of the 3 indicators and 7 components is stable, but the overall category is not. Romania sits on the low/high boundary at 49.8 (90% interval 39.7–58.8). That is why we report the profile with the score.
+**Scoring choices.** Components are proportions on 0–100, as in ODIN; indicators are means of their components (I1 58.4, I2 45.2, I3 48.4). The score is the equal-weight mean of the 7 components, a rule fixed before grouping. The mean of the 3 indicators (50.7) would cross into “high”; we keep the original rule.
+- **Categories:** fixed IncNav cut-offs (25/50/75), not claimed to be equally hard to reach; tested with thresholds ±5, Dirichlet weights and delay thresholds ±15 days (20,000 draws).
+- **Result:** the profile is stable, the category is not: Romania sits on the low/high boundary (49.8; 90% interval 39.7–58.8), so we report the profile with the score.
 - **Partial credit:** 0.5, used only where the evidence shows partial coverage.
 - **D6 tolerance:** 2% for “coherent” and 5% for a “minor gap”, wider than the rounding error.
+
+**Transferability.** The unchanged codebook gives Bulgaria 53.4 and Poland 76.5 (preliminary, AI-assisted coding). Their structured tables match Eurostat almost exactly, so Romania's low D6 reflects undocumented scope, not a harsh rule.
 
 **What we do not claim.**
 - This is not an official assessment of Romania.

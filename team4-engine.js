@@ -10,7 +10,8 @@ function createTeam4Engine(D){
     { code: "I2", ro: "Format deschis și documentat", en: "Open, documented format", parts: ["D2", "D5", "D6"], q_ro: "Se pot descărca într-un format deschis, cu definiții, și se potrivesc cu referința?", q_en: "Can they be downloaded in an open format, with definitions, and do they match the reference?" },
     { code: "I3", ro: "Actualitate și detaliu", en: "Timeliness and detail", parts: ["D3", "D4"], q_ro: "Sunt la zi și defalcate pe sex, vârstă, cetățenie, loc, dizabilitate?", q_en: "Are they up to date and broken down by sex, age, citizenship, location, disability?" }
   ];
-  const TRI = { yes: 1, partial: 0.5, no: 0 };
+  /* Statonauts (codebook L2): „protected” = defalcare publicată, cu celule suprimate după o regulă documentată; contează ca „yes”, ca protecția să nu fie penalizată. */
+  const TRI = { yes: 1, protected: 1, partial: 0.5, no: 0 };
   const KEY = "incnav-dissemination-tool-v2";
   const cohType = { "coerent": "aligned", "diferență minoră (2–5%)": "aligned", "diferență neexplicată (>5%)": "aligned", "coerent doar cu o definiție nepublicată": "undocumented", "conflict de concept": "different", "concepte diferite": "different" };
   const cohEN = { C01: "Asylum applications 2022", C02: "Asylum applications 2023", C03: "Asylum applications 2024", C04: "Asylum applications 2025 (press release)", C05: "Asylum applications Jan–Aug 2026", C06: "Asylum applications 2025 (open-data files)", C07: "Asylum applications Oct 2026 (open-data file)", C08: "Temporary protection, end 2023", C09: "Temporary protection, 2024", C10: "Temporary protection, 2025", C11: "Temporary protection, Sep 2026", C12: "Stateless persons 2021 (Census vs UNHCR)", C13: "Stateless persons (INS Census vs INS→Eurostat)" };

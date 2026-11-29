@@ -122,6 +122,8 @@ def actiune(page, a):
                 box.click()
                 page.keyboard.type(a[1], delay=90)
                 page.keyboard.press("Enter")
+        elif tip == "js":
+            page.evaluate(a[1])
         elif tip == "wait":
             pass
     except Exception as e:  # o acțiune ratată nu oprește filmarea; se vede în jurnal

@@ -4,7 +4,7 @@
 
 **Question it answers:** Can a user in the country find the official statistics on these populations, open them in an open format, get them on time, at the needed level of detail, and read them correctly?
 
-**What it measures:** how the national statistical system itself releases 6 core statistics that apply to Romania (an operational selection informed by IRRS and IROSS, not an official EGRISS list): asylum applications, first-instance decisions, pending cases, refugees and international protection (stock), temporary protection, and stateless persons. National channels are the statistics office, the producing agency and the open-data portal. Eurostat and UNHCR are the reference. IDP statistics (IRIS) are out of scope for this pilot; internal displacement would need a separate module.
+**What it measures:** how the national statistical system itself releases 6 core statistics that apply to Romania (an operational selection informed by IRRS and IROSS, not an official EGRISS list): asylum applications, first-instance decisions, pending cases, refugees and international protection (stock), temporary protection, and stateless persons. National channels are the statistics office, the producing agency and the open-data portal. Eurostat and UNHCR are the reference. IDP statistics (IRIS) are out of scope.
 
 **Anchor and added value:** builds on ODIN (openness elements, 0–100 scale, timeliness capped at availability), SPI pillar 2, GSBPM phase 7 and EGRISS IRRS/IROSS. It adds three things: coverage defined by EGRISS population groups; a check that the published definition matches the published number (D5, D6, both in I2); and a do-no-harm flag on small cells. I1 and I2 follow the two illustrative indicators of the Background paper; I3 answers the Task Outline's “how often” and “how detailed”.
 
@@ -27,7 +27,7 @@
 | D3 Timeliness | 0.5 × delay + 0.5 × regularity, **capped at D1** | 66.7 |
 | D4 Disaggregation | sex, age, citizenship, location, disability / 5, plus a flag for cells under 5 | 30 + flag |
 
-**Limitations:** the national coding relies on judgement in a few partial codes. Human recoding is ready but not yet done; the second pass so far was AI-assisted. Results are valid at the extraction date (24–26 Nov 2026); Eurostat revises monthly figures. Only published data are seen.
+**Limitations:** the national coding relies on judgement in a few partial codes. Human recoding is ready but not yet done; the second pass so far was AI-assisted. Results are valid at the extraction date (24–26 Nov 2026); Eurostat revises monthly figures. Full detail: `1b_DIMENSION_CARD_EXTENDED.md`.
 
 **Romania result: 49.8 out of 100, “low”, on the threshold with “high”** (90% interval 39.7–58.8; high or above in 50% of 20,000 simulations). **Confidence: medium.**
 
@@ -35,6 +35,5 @@
 - **Reason, from the 2025 National Statistical Programme:** the IGI work aims at “transmission to Eurostat” and provides only a press release for the national public.
 - **Key evidence:** the open-data asylum file covers Ukrainians only without saying so (2025 undercounted by 97%); the same temporary-protection figure is “cumulative” at IGI and a “stock” at Eurostat; stateless persons are 61 in the census and 297 in what INS sends to Eurostat.
 - **Diagnostic, language (C5):** 0 of 7 national statistics are available in Ukrainian or English.
-- **Policy path:** publishing only what already exists lifts the score from 49.8 to 88.8; county and all-citizenship tables from existing registers reach 97.1; a disability breakdown completes it to 100 (eight proposals, each with who acts and what decision it enables).
-
-*Full detail: `1b_DIMENSION_CARD_EXTENDED.md`.*
+- **Same rules elsewhere (preliminary, AI-assisted):** Bulgaria 53.4, Poland 76.5.
+- **Policy path:** publishing only what already exists lifts the score from 49.8 to 88.8; county and all-citizenship tables from existing registers reach 97.1; a disability breakdown completes it to 100 (eight proposals, each naming who acts).

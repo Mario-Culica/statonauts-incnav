@@ -5,3 +5,10 @@ release/
 
 # videoclipul turului (mare; se regenerează cu scripts/video/fa_video.py)
 video/*.mp4
+
+# dosarul de predare (generat; se trimite separat)
+predare/
+
+# adnotările din laborator rămân locale până termină ambii adnotatori (altfel testul nu mai e orb)
+validare/adnotari/*.json
+validare/adnotari/istoric/*.json

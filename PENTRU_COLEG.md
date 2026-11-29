@@ -20,7 +20,7 @@ gh release download date-2026-11-24 -R Mario-Culica/statonauts-incnav
 # dezarhivează conținutul în data/team4/ (lângă run_all.sh), astfel încât să existe data/team4/eurostat_RO/, data/team4/IGI/ …
 ```
 
-Nu sunt în arhivă materialele organizatorilor (`_brief_datathon`, `_fisiere_primite`) și cele 3 documente primite direct de la echipa UNHCR (`UNHCR/rapoarte_primite_de_la_echipa`). Le ai deja; copiază-le în aceleași căi dacă vrei corpusul NLP complet (116 documente). Arhiva e privată: conține documente ale altor instituții, care nu se publică.
+Nu sunt în arhivă materialele organizatorilor (`_brief_datathon`, `_fisiere_primite`) și cele 3 documente UNHCR din `UNHCR/rapoarte_primite_de_la_echipa`. Acestea sunt **publice** pe data.unhcr.org (verificat pe 29.11.2026: amprenta SHA-256 e identică cu copia primită); linkurile sunt în `data/team4/analysis/input/documente_unhcr_publice.csv`. Le descarci în căile corecte cu `python analysis/input/descarca_documente_unhcr.py` (din `data/team4/`), ca să ai corpusul NLP complet (116 documente). Arhiva e privată: conține documente ale altor instituții, care nu se publică.
 
 **Dovezile pilotului Bulgaria–Polonia** sunt în același Release, separat: `statonauts_pilot_BG_PL_dovezi_2026-11-28.zip` (≈ 17 MB; 57 de fișiere oficiale descărcate pe 28.11.2026 + `manifest_dovezi.csv` cu SHA-256 și linkul sursei fiecăruia). SHA-256 al arhivei: `7f7f2bff8bf15bcdd6139d578f31780015dcda5e487a09db25b1f97639f8baad`.
 
@@ -41,7 +41,7 @@ analysis/.venv/Scripts/python -m pip install -r analysis/requirements.txt    # L
 bash run_all.sh
 ```
 
-Durează ~6 minute. Testat pe 28.11.2026 exact așa (clonă nouă + arhiva din Release): exit 0, rezultate identice cu cele din repo; singura diferență e corpusul NLP (113 documente în loc de 116) dacă nu adaugi cele 3 documente primite de la echipa UNHCR. `run_all.sh` setează singur UTF-8 și folosește `python -m nbconvert`. Pe Windows, dacă apare o eroare de cale prea lungă (limita de 260 de caractere), copiază `data/team4` într-un dosar scurt (de exemplu `C:\st`) și rulează de acolo. Versiunile exacte: `analysis/requirements-lock-py312-windows.txt`.
+Durează ~6 minute. Testat pe 28.11.2026 exact așa (clonă nouă + arhiva din Release): exit 0, rezultate identice cu cele din repo; singura diferență e corpusul NLP (113 documente în loc de 116) dacă nu descarci cele 3 documente UNHCR publice (vezi mai sus). `run_all.sh` setează singur UTF-8 și folosește `python -m nbconvert`. Pe Windows, dacă apare o eroare de cale prea lungă (limita de 260 de caractere), copiază `data/team4` într-un dosar scurt (de exemplu `C:\st`) și rulează de acolo. Versiunile exacte: `analysis/requirements-lock-py312-windows.txt`.
 
 ## 4. Aplicația
 

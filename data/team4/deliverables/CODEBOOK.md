@@ -93,7 +93,7 @@ Is there evidence that the statistic is collected or compiled?
 
 ## 6. Limitations of the codebook
 
-- **L1 Missing evidence:** “unknown” and “temporarily inaccessible” are recorded but scored as 0 after retries. A lower–upper bound version (unknown = 0 vs unknown = full) is proposed, not implemented.
-- **L2 Justified suppression:** a breakdown protected by suppression is coded “partial”, not penalised as absent, but there is no separate “protected” code yet.
+- **L1 Missing evidence:** “unknown” and “temporarily inaccessible” are recorded and scored after retries. **Bounds are now computed** (`audit.html`, block `Limite_L1`): each element coded partial only because access failed is set to “no” (lower) and “yes” (upper). Romania (IGI site, intermittent 502 errors): **48.7 – 49.8 – 51.0**; Bulgaria pilot (portal 403): 52.2 – 53.4 – 54.6. The headline score is unchanged; the upper bound crossing 50 confirms that Romania sits on the low/high threshold.
+- **L2 Justified suppression:** a separate code **“protected”** now exists (`team4-engine.js`): a breakdown published with cells suppressed under a documented rule counts as “yes”, so protection is never penalised. In the Romania coding no breakdown is partial because of suppression (age is partial because the classes are not standard), so the score does not change; a test in `audit.html` checks the rule.
 - **L3 Judgement:** partial codes and D6 tolerances involve judgement; inter-rater reliability is pending (Human Validation Lab, task E).
 - **L4 One country:** the codebook has been applied fully to Romania only; the 31-country analysis is an automated portal screening.
