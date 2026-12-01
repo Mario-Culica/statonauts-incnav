@@ -53,7 +53,7 @@ Open `deck/en/index.html` and press “Speaker notes”. Time every rehearsal. T
 
 **“What do you do about small cells?”** The protection flag: cells under 5 persons should be rounded or suppressed before any new breakdown. Eurostat rounds to multiples of 5; IGI does not. Justified suppression is never penalised.
 
-**“How can we check the figures ourselves?”** Open `reproducere.html`: the page recomputes in the browser the v2.2 score (35.5, plus Bulgaria and Poland), the v1 baseline (49.8, with its Monte Carlo 39.7–58.8), the intervention path and the fingerprints of the 93 files, with no installation. All 13 checks pass. For the whole pipeline: `bash data/team4/run_all.sh` and `python data/team4/analysis/v2/metodologie_v2.py`.
+**“How can we check the figures ourselves?”** Open `reproducere.html`: the page recomputes in the browser the v2.2 score (35.5, plus Bulgaria and Poland), the v1 baseline (49.8, with its Monte Carlo 39.7–58.8), the intervention path and the fingerprints of the 93 files, with no installation. All 14 checks pass. For the whole pipeline: `bash data/team4/run_all.sh` and `python data/team4/analysis/v2/metodologie_v2.py`.
 
 **“Where do we find each criterion of the grid?”** In `juriu.html`: every question of the official grid, with the answer and the link to the evidence.
 

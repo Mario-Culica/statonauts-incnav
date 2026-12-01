@@ -21,6 +21,65 @@
 - **Human-validation guides (English):** removed the Romanian button labels that no longer exist in the translated lab.
 - **Privacy:** personal fields of dataset maintainers removed from the archived Ukrainian and Serbian portal responses; `international.py` now redacts them on save.
 
+## 2026-12-01 · Code review: Python 3.9 fix, cross-platform checks, continuous integration
+- **Bug:** `scripts/build_analysis.py` used an f-string valid only from Python 3.12 (PEP 701), although the documents require Python ≥ 3.9. Fixed; every Python file now compiles on 3.9, and the rebuilt `analiza.html` is byte-identical.
+- **Cross-platform browser checks:** `scripts/check_pages_errors.py` and `tests/test_v2_proprietati.py`, like `verify_app_figures.py`, take `VERIFY_BROWSER` (Edge by default; Chrome or Chromium on macOS and Linux).
+- **Continuous integration:** `.github/workflows/checks.yml` (GitHub Actions, every push and pull request; no raw data needed). Python 3.9 and 3.12 on Ubuntu 24.04: all files compile, the v2.2 scores are recomputed and must equal the committed files, coding-sheet scorer, IncNav-X tests. Node 20: `tests/team4.test.cjs`, run for the first time. Chromium: app figures, page errors, v2.2 properties. All 4 jobs pass.
+- **Node test fixed:** the SHA-256 test hashed raw bytes, while the register and `reproducere.html` normalise CRLF to LF in text files; the test now uses the same rule (it failed on CSV files saved on Windows).
+- `REPRODUCIBILITY_REPORT.md`, `README.md` and `4_REPLICATION.md`: the "not tested on Linux / Python 3.9 / Node" statements replaced by what CI and the macOS run now cover; the full pipeline with raw data remains tested on Windows only.
+
+## 2026-12-01 · App reviewed against the revised chapters
+- Checked first: all 20 pages pass `scripts/verify_app_figures.py` (v2.2 values, no unlabelled older value, no page error) and no internal link is broken.
+- `politici.html`: the proposals table showed v1 gains; it now shows the v2.2 Shapley contribution of the interventions in each proposal (`incnav_x/results/twin.json`; values add up to 64.5 = 100 − 35.5), with a table of all 20 interventions.
+- `laborator.html`: the Sobol result (about 90% of the uncertainty from the weights) added next to the interval; version history removed from the score badge; new table "How Romania was coded", statistic by statistic.
+- `metodologie.html`: Sobol added to the uncertainty card; source file of the channel diagnostic named; new section "Apply it to another country" (blank sheet, instructions, filled example, `score_coding_sheet_v2.py`).
+- `reproducere.html`: new check, the v2.2 scores recomputed in the browser from the coding sheet alone (passes for RO, BG, PL with the bounds).
+- `juriu.html`: answers updated to the revised chapters (Task Outline questions and the Background paper definition, the Production boundary, the coding sheet, Sobol); two outdated statements corrected ("0–3 coding scale", "D3 ≤ D1 cap" and "category on the threshold", which described v1) and the small-cell figure aligned with H5 (34 of 42).
+- Notebook (`notebooks/IncNav_Dissemination_Romania.*`): §35 link to a private app replaced by the repository app.
+- `data/provenance.json`: SHA-256 updated for the edited deliverables and notebook, each with a note.
+- `scripts/verify_app_figures.py`: browser selectable with `VERIFY_BROWSER` (Edge by default; Chrome or Chromium on macOS and Linux). Re-run after the changes: 0 problems.
+
+## 2026-12-01 · Bonus extension reviewed (chapter 5)
+- `5_BONUS_EXTENSION.md`, no new data collected:
+  - Each proposed dimension now says why it is proposed; a no-double-counting rule added (one fact is scored once per dimension, against that dimension's question).
+  - Participation: the AMIF Monitoring Committee is recorded under Governance, as §6.3 already required (the two sections contradicted each other).
+  - Production: the §6.2 ratios (P-SURV, P-ADM) are the proposal; the first P1/P2 version, which counted INS TEMPO as a source, is marked as superseded.
+  - Data Use: the link between the document-level U and the statement-level U1–U4 explained; U2 = 3 of 24 (12.5%) and U3 = 2 of 24 (8.3%) stated, U1 and U4 marked as not computed.
+  - Governance and Financing coded on the 6 core statistics (the 13 of the channel diagnostic as an extended variant); "same 0–3 scale" replaced by the v2.2 coding logic and Sobol.
+
+## 2026-12-01 · Replication documentation reviewed (chapter 4)
+- **New tool:** `analysis/v2/score_coding_sheet_v2.py` scores any country from a filled v2.2 coding sheet (CSV), without editing code, and reports the bounds for unknown values. On the filled Romania, Bulgaria and Poland sheet it reproduces `rezultate_v2.json` exactly (35.5, 43.0, 68.3, every component and both bounds). Test: `tests/test_score_coding_sheet_v2.py` (5 of 5 pass, including a perfect country = 100 and an empty one = 0).
+- `4_REPLICATION.md`: part B ("apply to another country") rewritten on v2.2; it described v1 (D3 capped at D1, one 30-day threshold, licence in D5, D6 with 0.25 points, D7 with "the NSO publishes"). Each step now gives the v2.2 formula, the coding-sheet columns and a Romania example. The structure line corrected (score = mean of the 3 indicators). Pipeline table completed with the v2.2 and other scripts; expected v2.2 results stated. Test table aligned (H4 deterministic bound, H7 Sobol on v2.2). The reference to an "Assess a country" app section, which does not exist in this app, removed.
+- `ONBOARDING_NEW_COUNTRY.md`: aligned with the v2.2 coding sheet and the new scorer; timings kept.
+
+## 2026-12-01 · Romania pilot reviewed (chapter 3)
+- `3_FULL_ANALYSIS_EN.md` reorganised on v2.2; no test, finding or score changed. Every new value is read from `analysis/v2/rezultate_v2.json`, `coduri_v2.json`, `diagnostic_channel_RO.json` and `incnav_x/results/twin.json`.
+  - v2.2 result first; v1, v2 and v2.1 moved to Appendix A (development history), with a version table.
+  - New §2: how each core statistic was coded (release, format and licence, coverage, lag and regularity, breakdowns) and the country-level D5, D6 and D7 elements.
+  - New feasibility table, component by component (what can be automated, what needs a person).
+  - Recommendations now use the exact v2.2 Shapley values for all 20 proposals (sum 64.5 = 100 − 35.5) instead of the v1 gains.
+  - "What the pilot changed in the method" rewritten to match v2.2 (it described v1 elements that no longer exist).
+  - H2 withdrawal reworded ("net outflows, not exits as such"); H6 added to the withdrawn claims; H7 row on v2.2 (Sobol).
+  - The dead link to a private app replaced by the repository app; reproduction commands corrected (`data/team4/run_all.sh`, `analysis/v2/metodologie_v2.py`) with expected results.
+- `3b_STATISTICAL_ANALYSIS_EN.md`: methodology note rewritten (H1–H6 are method-independent; H7 points to the v2.2 sensitivity).
+
+## 2026-12-01 · Methodological rationale reviewed (chapter 2)
+- `2_METHODOLOGICAL_RATIONALE.md` and its one-page PDF revised; method and values unchanged (checked against `analysis/v2/rezultate_v2.json`).
+  - Opens with the Background paper definition (p. 2) and maps each of its words to a component.
+  - D5 and D6 anchored in the standards (Background paper "documented", IROSS §338); the IGI file is now the illustration, not the justification.
+  - The v2 history paragraph replaced by the four v2.2 scoring rules and their reasons, including thresholds by periodicity.
+  - Equal weights justified: other aggregations (geometric 29.0, Mazziotta–Pareto 25.1) keep Romania "low".
+  - Added: the Production boundary (S3 and S4 are produced but not published nationally), why protection is a flag, IRIS and the S7 rule.
+- `2b_METHODOLOGICAL_RATIONALE_EXTENDED.md`: the aggregation sentence no longer reads as a ranking.
+
+## 2026-12-01 · Dimension card reviewed (chapter 1)
+- `1_DIMENSION_CARD.md` and its one-page PDF revised; the method and every v2.2 value are unchanged.
+  - The three Task Outline questions are quoted and mapped to I1–I3.
+  - Version history removed from the card (it stays in this changelog).
+  - The channel diagnostic (48 national vs 66 international, gap 18, 17–41) now has a source file: `analysis/v2/diagnostic_channel_RO.json`, read from the explorer engine.
+  - Data sources split into those in the score and context-only sources (ANOFM, Ministry of Education).
+  - Added: Sobol result (about 90% of the uncertainty comes from the indicator weights), a justified confidence statement, the Romania small-cell result (34 of 42 non-zero cells, 81%), the status of the 25/50/75 bands as conventions, and the BG/PL comparison as differences with intervals instead of an order.
+
 ## 2026-12-01 (afternoon) · Method documents brought to v2.2; English versions
 - **The documents that describe the current method are now on v2.2**, in English and in Romanian. All values come from `analysis/v2/rezultate_v2.json`, `analysis/v2/coduri_v2.json` and `analysis/incnav_x/results/` (`twin.json`, `international.json`). No new figure was computed.
   - `1b_DIMENSION_CARD_EXTENDED.md` / `ro/1b_FISA_DIMENSIUNII_EXTINSA.md` and `2b_METHODOLOGICAL_RATIONALE_EXTENDED.md` / `ro/2b_JUSTIFICARE_METODOLOGICA_EXTINSA.md`: rewritten on v2.2 (coverage rule, 30/45/90 thresholds, S7 rule, mean of the 3 indicators); v1, v2 and v2.1 stay in a history paragraph; the “historical result (v1)” label removed.

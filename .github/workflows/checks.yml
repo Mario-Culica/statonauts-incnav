@@ -1,0 +1,73 @@
+# Reproducibility checks on Linux, on every push and pull request.
+# They need no raw data: they recompute the v2.2 scores from the committed codes, run the test suites,
+# and load every page of the site in a headless browser.
+name: checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    name: Python ${{ matrix.python }} · scores and tests
+    runs-on: ubuntu-24.04  # ubuntu-latest (26.04) no longer ships Python 3.9
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.9", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install numpy (the only dependency of the v2.2 scripts and IncNav-X)
+        run: pip install numpy==2.0.2
+      - name: Every Python file compiles
+        run: git ls-files '*.py' | grep -v '^_legacy/' | xargs python -m py_compile
+      - name: v2.2 scores are reproduced exactly (Romania 35.5, Bulgaria 43.0, Poland 68.3)
+        run: |
+          cd data/team4 && python analysis/v2/metodologie_v2.py > /dev/null
+          cd ../.. && git diff --exit-code -- data/team4/analysis/v2/rezultate_v2.json data/team4/analysis/v2/coduri_v2.json
+      - name: Coding-sheet scorer (any country from a filled CSV)
+        run: python tests/test_score_coding_sheet_v2.py
+      - name: IncNav-X tests
+        run: python tests/test_incnavx.py
+
+  node:
+    name: Node · v1 app engine and file fingerprints
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node --test tests/team4.test.cjs
+
+  pages:
+    name: Site · figures, page errors, properties (Chromium)
+    runs-on: ubuntu-latest
+    env:
+      VERIFY_BROWSER: chromium
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Playwright and Chromium
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Start the local server (port 8770)
+        run: |
+          python validare/server.py > server.log 2>&1 &
+          for i in $(seq 1 30); do curl -sf http://localhost:8770/index.html > /dev/null && break; sleep 1; done
+      - name: Figures on every page match the result files
+        run: python scripts/verify_app_figures.py
+      - name: No JavaScript, console or request errors on any page
+        run: python scripts/check_pages_errors.py
+      - name: v2.2 property tests in the browser engine
+        run: python tests/test_v2_proprietati.py

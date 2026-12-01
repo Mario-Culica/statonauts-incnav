@@ -40,7 +40,8 @@ SCEN = {
 JS = open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "team4-engine-v2.js"), encoding="utf-8").read()
 res = {"nota": "Test countries, not real data.", "scenarii": {}, "teste": []}
 with sync_playwright() as p:
-    b = p.chromium.launch(channel="msedge", headless=True)
+    ch = os.environ.get("VERIFY_BROWSER", "msedge")  # chrome or chromium on macOS / Linux
+    b = p.chromium.launch(channel=None if ch == "chromium" else ch, headless=True)
     pg = b.new_page()
     pg.set_content("<html><body></body></html>")
     pg.add_script_tag(content=JS)
