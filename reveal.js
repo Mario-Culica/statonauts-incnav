@@ -20,7 +20,9 @@
       c.style.setProperty('--mx', (e.clientX - r.left) + 'px'); c.style.setProperty('--my', (e.clientY - r.top) + 'px');
     }, { passive: true });
   }
-  if (reduce || !('IntersectionObserver' in window)) return;
+  // the explorer is a working tool with its own views: nothing there fades in
+  var isApp = !!document.getElementById('themeToggle') || /explorator\.html$/.test(location.pathname);
+  if (reduce || isApp || !('IntersectionObserver' in window)) return;
   document.documentElement.classList.add('st-js');
   var SEL = '.route-grid>a,.report-notes>article,.finding-grid article,.feature-card,.info-card,.analysis-card,.evidence-card,.fix-item,.chart-card,.score-feature,.panel,.indicator-row';
   // after the reveal, remove the classes so card hover uses its own transitions
@@ -80,6 +82,10 @@
   new MutationObserver(function (muts) {
     muts.forEach(function (m) { m.addedNodes.forEach(function (n) { if (n.nodeType === 1) { watch(n.parentElement || document); watchNums(n.parentElement || document); } }); });
   }).observe(document.body, { childList: true, subtree: true });
+  // safety net on scroll and resize: anything that is on screen is shown, even if the observer missed it
+  var pend = false;
+  var sweep = function () { if (pend) return; pend = true; requestAnimationFrame(function () { pend = false; document.querySelectorAll('.st-reveal:not(.st-in)').forEach(function (el) { var r = el.getBoundingClientRect(); if (r.top < innerHeight && r.bottom > 0 && r.width > 0) show(el); }); }); };
+  addEventListener('scroll', sweep, { passive: true }); addEventListener('resize', sweep); document.addEventListener('click', function () { setTimeout(sweep, 60); });
   // safety net: nothing stays hidden
   setTimeout(function () { document.querySelectorAll('.st-reveal:not(.st-in)').forEach(function (el) {
     var r = el.getBoundingClientRect(); if (r.top < innerHeight) show(el); }); }, 1500);

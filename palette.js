@@ -34,6 +34,15 @@
   ];
   var idx = { en: 1, ro: 2, uk: 3 }[LG] || 1;
   var items = PAGES.map(function (p) { return { href: base + p[0], label: p[idx], kind: p[0].indexOf('#') > 0 || /fisa|evaluare/.test(p[0]) ? U.tool : U.page, text: (p[1] + ' ' + p[2] + ' ' + p[3] + ' ' + p[4]).toLowerCase() }; });
+  var C = { en: { cmd: 'Command', th: 'Switch light / dark theme', ln: 'Change language: ', cp: 'Copy the link to this page', pr: 'Print or save this page as PDF', ks: 'Show keyboard shortcuts', copied: 'Link copied' },
+    ro: { cmd: 'Comandă', th: 'Schimbă tema luminoasă / întunecată', ln: 'Schimbă limba: ', cp: 'Copiază linkul acestei pagini', pr: 'Printează sau salvează pagina ca PDF', ks: 'Arată scurtăturile de tastatură', copied: 'Link copiat' },
+    uk: { cmd: 'Команда', th: 'Світла / темна тема', ln: 'Змінити мову: ', cp: 'Копіювати посилання на сторінку', pr: 'Друкувати або зберегти як PDF', ks: 'Показати клавіатурні скорочення', copied: 'Посилання скопійовано' } }[LG] || {};
+  var act = function (label, words, run) { items.push({ label: label, kind: C.cmd, text: (label + ' ' + words).toLowerCase(), run: run }); };
+  act(C.th, 'theme dark light night tema intunecata темна', function () { var b = document.querySelector('.sta-theme'); if (b) b.click(); });
+  [['en', 'English'], ['ro', 'Română'], ['uk', 'Українська']].forEach(function (l) { if (l[0] !== LG) act(C.ln + l[1], 'language limba мова ' + l[0], function () { localStorage.setItem('sta-lang', l[0]); var u = new URL(location.href); u.searchParams.delete('lang'); location.replace(u.href); }); });
+  act(C.cp, 'copy link share url copiaza', function () { var u = location.href; (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(function () { var t = document.createElement('div'); t.className = 'sta-new on'; t.style.top = 'auto'; t.style.bottom = '24px'; t.textContent = C.copied; document.body.appendChild(t); setTimeout(function () { t.remove(); }, 1600); }, function () { window.prompt('Copy:', u); }); });
+  act(C.pr, 'print pdf save printeaza', function () { setTimeout(function () { window.print(); }, 50); });
+  act(C.ks, 'keyboard shortcuts keys help scurtaturi', function () { if (window.STA_shortcuts) window.STA_shortcuts(); });
   fetch(base + 'data/cifre.json').then(function (r) { return r.json(); }).then(function (D) {
     D.figures.forEach(function (f) { var tt = (f.i18n && f.i18n[LG] && f.i18n[LG].title) || f.title; items.push({ href: base + 'cifre.html#' + f.id, label: tt + ' · ' + Number(f.value).toLocaleString(), kind: U.fig, text: (tt + ' ' + f.title + ' ' + f.question).toLowerCase() }); });
   }).catch(function () {});
@@ -50,13 +59,14 @@
     input.addEventListener('keydown', function (e) {
       if (e.key === 'ArrowDown') { sel = Math.min(sel + 1, shown.length - 1); paint(); e.preventDefault(); }
       else if (e.key === 'ArrowUp') { sel = Math.max(sel - 1, 0); paint(); e.preventDefault(); }
-      else if (e.key === 'Enter' && shown[sel]) { location.href = shown[sel].href; close(); }
+      else if (e.key === 'Enter' && shown[sel]) { go(shown[sel]); }
       else if (e.key === 'Escape') close();
     });
-    box.addEventListener('click', function (e) { if (e.target === box) close(); var li = e.target.closest('li[data-i]'); if (li) { location.href = shown[+li.dataset.i].href; close(); } });
+    box.addEventListener('click', function (e) { if (e.target === box) close(); var li = e.target.closest('li[data-i]'); if (li) go(shown[+li.dataset.i]); });
     var host = document.querySelector('.sta-tools') || document.querySelector('.site-header');
     if (host) { var b = document.createElement('button'); b.type = 'button'; b.className = 'pal-btn'; b.title = U.ph; b.setAttribute('aria-label', U.ph); b.innerHTML = '⌕<span class="pal-k"> ' + U.hint + '</span>'; b.addEventListener('click', open); host.appendChild(b); }
   }
+  function go(it) { close(); if (it.run) it.run(); else location.href = it.href; }
   function render() {
     var q = norm(input.value.trim());
     shown = items.filter(function (it) { return !q || q.split(/\s+/).every(function (w) { return norm(it.text + ' ' + it.label).indexOf(w) >= 0; }); }).slice(0, 12);

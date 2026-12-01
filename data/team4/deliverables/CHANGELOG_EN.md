@@ -2,13 +2,17 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 35.5.*
 
-## 2026-12-03 (later) · New features: dark theme, page contents, shortcuts, figure images
+## 2026-12-03 (later) · New features: dark theme, page contents, shortcuts, figure images, glossary, visit notice, commands
 
 - **Dark theme** on every page (`theme.css`, switch in the header next to the language; the choice is remembered). The explorer keeps its own switch.
 - **“On this page”** (`product.js`): on long pages a list of the sections follows you and marks where you are (left margin on wide screens, a button on smaller ones); a **back-to-top** button appears after scrolling.
 - **Keyboard shortcuts**: `?` lists them; `T` switches the theme; `G` then `H` / `F` / `L` opens Home, Key figures or the Lab; `J` / `K` jumps to the next or previous section; `Ctrl K` and `/` search as before. In EN, RO and UA.
 - **Key figures as images**: each card has “Image (PNG)”, a 1200 × 675 picture with the question, the number, the period, the warning and the source, ready for a report or a post.
-- Checks: figures 0 problems, page errors 0 problems, properties 17/17, no horizontal overflow at 390 px on 13 pages.
+- **Glossary** (`glossary.js`): on the English pages, the first mention of a technical term in each section (D1–D7, I1–I3, Shapley, Sobol, Monte Carlo, EGRISS, IRRS, IROSS, ODIN, IGI, INS, PSNA) has a dotted underline and a short definition on hover, focus or tap.
+- **New since your last visit**: a short notice when the daily observatory recorded changes in the sources since the visitor's previous visit, with a link to them.
+- **Commands in the search** (`Ctrl K`): switch theme, change language, copy the page link, print or save as PDF, show the shortcuts.
+- **Explorer fixed**: the colour variables added for the language switch overrode the explorer's own colours (buttons and the active menu item became unreadable), and 35 panels stayed invisible because the fade-in never fired in the explorer's views. The variables are removed, the explorer no longer fades anything in, and on the other pages anything on screen is shown even if the fade-in missed it. Back-to-top is not shown in the explorer (it covered the side menu).
+- Checks: figures 0 problems, page errors 0 problems, properties 17/17, reproduction 4/4, no horizontal overflow at 390 px on 13 pages, no invisible block on 15 pages after scrolling.
 
 ## 2026-12-03 · Design: Key figures, Lab, Score a country, Observatory, Proposals, Explorer, Jury, Sources, Reproduction, Pilot, Methodology
 

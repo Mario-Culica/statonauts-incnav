@@ -4,9 +4,9 @@
   'use strict';
   var LG = window.STA_LANG || localStorage.getItem('sta-lang') || 'en';
   var T = {
-    en: { toc: 'On this page', top: 'Back to top', keys: 'Keyboard shortcuts', close: 'Close', k: [['Ctrl K', 'Search pages, figures and tools'], ['/', 'Search'], ['T', 'Switch light / dark theme'], ['G then H', 'Go to the home page'], ['G then F', 'Go to the key figures'], ['G then L', 'Go to the Lab'], ['J / K', 'Next / previous section'], ['?', 'Show this list'], ['Esc', 'Close']] },
-    ro: { toc: 'Pe această pagină', top: 'Înapoi sus', keys: 'Scurtături de tastatură', close: 'Închide', k: [['Ctrl K', 'Caută pagini, cifre și instrumente'], ['/', 'Caută'], ['T', 'Temă luminoasă / întunecată'], ['G apoi H', 'Mergi la pagina de start'], ['G apoi F', 'Mergi la cifrele-cheie'], ['G apoi L', 'Mergi la Laborator'], ['J / K', 'Secțiunea următoare / anterioară'], ['?', 'Arată această listă'], ['Esc', 'Închide']] },
-    uk: { toc: 'На цій сторінці', top: 'Нагору', keys: 'Клавіатурні скорочення', close: 'Закрити', k: [['Ctrl K', 'Пошук сторінок, цифр та інструментів'], ['/', 'Пошук'], ['T', 'Світла / темна тема'], ['G потім H', 'На головну'], ['G потім F', 'До ключових цифр'], ['G потім L', 'До лабораторії'], ['J / K', 'Наступний / попередній розділ'], ['?', 'Показати цей список'], ['Esc', 'Закрити']] }
+    en: { toc: 'On this page', top: 'Back to top', news: function (n, w) { return 'Since your last visit the daily observatory recorded ' + n + (n === 1 ? ' change' : ' changes') + ' in the sources (latest: ' + w + ').'; }, see: 'See what changed', keys: 'Keyboard shortcuts', close: 'Close', k: [['Ctrl K', 'Search pages, figures and tools'], ['/', 'Search'], ['T', 'Switch light / dark theme'], ['G then H', 'Go to the home page'], ['G then F', 'Go to the key figures'], ['G then L', 'Go to the Lab'], ['J / K', 'Next / previous section'], ['?', 'Show this list'], ['Esc', 'Close']] },
+    ro: { toc: 'Pe această pagină', top: 'Înapoi sus', news: function (n, w) { return 'De la ultima vizită, observatorul zilnic a înregistrat ' + n + (n === 1 ? ' schimbare' : ' schimbări') + ' în surse (ultima: ' + w + ').'; }, see: 'Vezi ce s-a schimbat', keys: 'Scurtături de tastatură', close: 'Închide', k: [['Ctrl K', 'Caută pagini, cifre și instrumente'], ['/', 'Caută'], ['T', 'Temă luminoasă / întunecată'], ['G apoi H', 'Mergi la pagina de start'], ['G apoi F', 'Mergi la cifrele-cheie'], ['G apoi L', 'Mergi la Laborator'], ['J / K', 'Secțiunea următoare / anterioară'], ['?', 'Arată această listă'], ['Esc', 'Închide']] },
+    uk: { toc: 'На цій сторінці', top: 'Нагору', news: function (n, w) { return 'Від вашого останнього візиту щоденна обсерваторія зафіксувала змін у джерелах: ' + n + ' (остання: ' + w + ').'; }, see: 'Що змінилося', keys: 'Клавіатурні скорочення', close: 'Закрити', k: [['Ctrl K', 'Пошук сторінок, цифр та інструментів'], ['/', 'Пошук'], ['T', 'Світла / темна тема'], ['G потім H', 'На головну'], ['G потім F', 'До ключових цифр'], ['G потім L', 'До лабораторії'], ['J / K', 'Наступний / попередній розділ'], ['?', 'Показати цей список'], ['Esc', 'Закрити']] }
   }[LG] || null;
   var U = T;
   var base = (document.currentScript && document.currentScript.src) ? document.currentScript.src.replace(/product\.js.*$/, '') : '';
@@ -30,8 +30,9 @@
       var mark = function () { var y = 220, cur = 0; secs.forEach(function (s, i) { if (s.el.getBoundingClientRect().top < y) cur = i; }); links.forEach(function (a, i) { a.classList.toggle('on', i === cur); }); toc.classList.toggle('show', scrollY > innerHeight * .6); };
       addEventListener('scroll', mark, { passive: true }); mark();
     }
-    // 2. back to top
-    var up = document.createElement('button'); up.type = 'button'; up.className = 'sta-top'; up.setAttribute('aria-label', U.top); up.title = U.top;
+    // 2. back to top (not in the explorer, whose side menu sits in that corner)
+    var isApp = !!document.getElementById('themeToggle');
+    var up = document.createElement('button'); if (isApp) up.hidden = true; up.type = 'button'; up.className = 'sta-top'; up.setAttribute('aria-label', U.top); up.title = U.top;
     up.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>';
     up.addEventListener('click', function () { scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }); });
     document.body.appendChild(up);
@@ -61,5 +62,21 @@
       }
     });
   }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+  // 4. what changed since the last visit (from the daily observatory); the first visit only records the date
+  function news() {
+    if (/observator\.html$/.test(location.pathname)) { localStorage.setItem('sta-seen', new Date().toISOString()); return; }
+    fetch(base + 'observator/latest.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (D) {
+      var seen = localStorage.getItem('sta-seen'); localStorage.setItem('sta-seen', new Date().toISOString());
+      if (!seen) return;
+      var ev = (D.events || []).filter(function (e) { return e.checked > seen; }); if (!ev.length) return;
+      var bar = document.createElement('div'); bar.className = 'sta-new'; bar.setAttribute('role', 'status');
+      bar.innerHTML = '<i aria-hidden="true"></i><span></span><a href="' + base + 'observator.html">' + U.see + '</a><button type="button" aria-label="' + U.close + '">×</button>';
+      bar.querySelector('span').textContent = U.news(ev.length, ev[0].what);
+      bar.querySelector('button').addEventListener('click', function () { bar.classList.remove('on'); setTimeout(function () { bar.remove(); }, 300); });
+      document.body.appendChild(bar); requestAnimationFrame(function () { bar.classList.add('on'); });
+      setTimeout(function () { bar.classList.remove('on'); }, 12000);
+    }).catch(function () {});
+  }
+  window.STA_shortcuts = function () { var d = document.querySelector('.sta-keys'); if (d) d.hidden = false; };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { start(); news(); }); else { start(); news(); }
 })();
