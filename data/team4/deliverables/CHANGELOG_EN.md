@@ -2,6 +2,17 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 35.5.*
 
+## 2026-12-01 · App reviewed against the revised chapters
+- Checked first: all 20 pages pass `scripts/verify_app_figures.py` (v2.2 values, no unlabelled older value, no page error) and no internal link is broken.
+- `politici.html`: the proposals table showed v1 gains; it now shows the v2.2 Shapley contribution of the interventions in each proposal (`incnav_x/results/twin.json`; values add up to 64.5 = 100 − 35.5), with a table of all 20 interventions.
+- `laborator.html`: the Sobol result (about 90% of the uncertainty from the weights) added next to the interval; version history removed from the score badge; new table "How Romania was coded", statistic by statistic.
+- `metodologie.html`: Sobol added to the uncertainty card; source file of the channel diagnostic named; new section "Apply it to another country" (blank sheet, instructions, filled example, `score_coding_sheet_v2.py`).
+- `reproducere.html`: new check, the v2.2 scores recomputed in the browser from the coding sheet alone (passes for RO, BG, PL with the bounds).
+- `juriu.html`: answers updated to the revised chapters (Task Outline questions and the Background paper definition, the Production boundary, the coding sheet, Sobol); two outdated statements corrected ("0–3 coding scale", "D3 ≤ D1 cap" and "category on the threshold", which described v1) and the small-cell figure aligned with H5 (34 of 42).
+- Notebook (`notebooks/IncNav_Dissemination_Romania.*`): §35 link to a private app replaced by the repository app.
+- `data/provenance.json`: SHA-256 updated for the edited deliverables and notebook, each with a note.
+- `scripts/verify_app_figures.py`: browser selectable with `VERIFY_BROWSER` (Edge by default; Chrome or Chromium on macOS and Linux). Re-run after the changes: 0 problems.
+
 ## 2026-12-01 · Bonus extension reviewed (chapter 5)
 - `5_BONUS_EXTENSION.md`, no new data collected:
   - Each proposed dimension now says why it is proposed; a no-double-counting rule added (one fact is scored once per dimension, against that dimension's question).

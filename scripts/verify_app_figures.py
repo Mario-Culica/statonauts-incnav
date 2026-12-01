@@ -7,6 +7,7 @@ Loads each page in headless Edge (local server on http://localhost:8770), takes 
      v1 components) that appear without a version label nearby;
   3. leftover Romanian words outside a list of proper names and quoted source titles.
 Usage: python scripts/verify_app_figures.py   (exit code 1 if a problem is found)
+Browser: Edge by default; set VERIFY_BROWSER=chrome (or chromium) on macOS or Linux.
 """
 import json, os, re, sys
 from pathlib import Path
@@ -37,7 +38,8 @@ NAMES = {"București", "Constanța", "Iași", "Timiș", "Galați", "Brașov", "M
 
 problems = 0
 with sync_playwright() as p:
-    b = p.chromium.launch(channel="msedge", headless=True)
+    ch = os.environ.get("VERIFY_BROWSER", "msedge")
+    b = p.chromium.launch(channel=None if ch == "chromium" else ch, headless=True)
     pg = b.new_page()
     errs = []
     pg.on("pageerror", lambda e: errs.append(str(e)))
