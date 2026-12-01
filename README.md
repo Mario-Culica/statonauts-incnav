@@ -76,6 +76,7 @@ The raw data are not in git. [`data/team4/DATE_BRUTE.md`](data/team4/DATE_BRUTE.
    - `node scripts/sensibilitate_plafon_odin.js`: the v1 Monte Carlo without Python.
    - `python scripts/verify_app_figures.py`: checks the figures shown in every app page against the result files. It reports v2.2 headline values that do not match `rezultate_v2.json`, older values shown without a version label, and leftover Romanian text. It needs the local server on port 8770 (`python validare/server.py`) and Playwright; Edge by default, or `VERIFY_BROWSER=chrome` / `chromium` on macOS and Linux (also for `check_pages_errors.py` and `tests/test_v2_proprietati.py`). The exit code is 1 if it finds a problem.
    - `python tests/test_score_coding_sheet_v2.py`: the coding-sheet scorer reproduces Romania, Bulgaria and Poland exactly.
+   - The coding sheet `data/team4/analysis/v2/coding_sheet_v2_RO_BG_PL_ai_assisted.csv` is the authority for the v2.2 codes: `metodologie_v2.py` applies any code edited there and prints the change.
 5. **Continuous integration:** `.github/workflows/checks.yml` runs all of the above that needs no raw data on every push and pull request (Linux, Python 3.9 and 3.12, Node, Chromium).
 6. **Rebuilding the pages:** `python scripts/build_analysis.py` rebuilds `analiza.html`. `bash scripts/build_deck.sh` rebuilds the pitch after any change in `deck/*/project/slides/`.
 

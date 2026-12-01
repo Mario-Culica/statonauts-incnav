@@ -1,9 +1,9 @@
-"""Construiește inventarul de dovezi (inventar_dovezi.csv) din fișierele salvate.
+"""Builds the evidence inventory (inventar_dovezi.csv) from the saved files.
 
-Reguli: anul ediției se ia doar din textul documentului; data publicării rămâne
-UNKNOWN dacă nu e afișată explicit; luna încărcării din calea wp-content este
-marcată ca atare și nu este folosită ca an al ediției.
-Rulare: python3 _evidenta/build_inventar.py (din folderul proiectului).
+Rules: the edition year is taken only from the document text; the publication date stays
+UNKNOWN unless it is shown explicitly; the upload month in the wp-content path is
+marked as such and is not used as the edition year.
+Run: python3 _evidenta/build_inventar.py (from the project folder).
 """
 import csv, glob, json, os, re
 
@@ -11,7 +11,7 @@ import fitz  # PyMuPDF
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
-ACCESS = "2026-11-24"  # data locală (EET); timestamp-urile sunt în UTC
+ACCESS = "2026-11-24"  # local date (EET); timestamps are in UTC
 U = "UNKNOWN"
 IGI_502_TS = "2026-11-23T22:20Z (print automat); 2026-11-23T22:31:49Z (HEAD pe toate PDF-urile IGI)"
 
@@ -181,7 +181,7 @@ for f in sorted(glob.glob("IGI/4_Statistici_arhiva/*.pdf")):
         file_creation_date=pdf_created(f), original_format="PDF", http_status="200", machine_readable_data="NO",
         statistical_content_relevant="NO (în afara perioadei 2022–2026)", evidence_status="VERIFIED_FILE")
 
-# ---------- IGI pe data.gov.ro ----------
+# ---------- IGI on data.gov.ro ----------
 pk = json.load(open("IGI/5_data_gov_ro_XLSX/IGI_data_gov_ro_catalog_complet.json"))
 log = {r["url"]: r for r in csv.DictReader(open("IGI/5_data_gov_ro_XLSX/_jurnal_descarcare.csv"))}
 for p in pk:
@@ -352,7 +352,7 @@ for t, url, st, note in [
         machine_readable_data=U, statistical_content_relevant="TO_VERIFY",
         evidence_status="PAGE_ONLY" if st == "200" else "NOT_OBTAINED", notes=note)
 
-# ---------- Lot 3: evaluări și sondaje ----------
+# ---------- Batch 3: evaluations and surveys ----------
 L3 = SC + "Lot3_evaluari_si_sondaje/"
 for f, org, t, url, ptype in [
     ("UNHCR_Participatory_Assessment_Romania_2025.pdf", "UNHCR", "Participatory Assessment Romania 2025", "https://data.unhcr.org/en/documents/details/123902", "assessment"),
@@ -389,7 +389,7 @@ for t, url, st, ts in [
         machine_readable_data=U, statistical_content_relevant="TO_VERIFY", evidence_status="NOT_OBTAINED",
         notes="De descărcat manual din browser.")
 
-# ---------- Surse adăugate / recuperate la reîncercare (24.11.2026, ~01:22 UTC) ----------
+# ---------- Sources added / recovered on retry (24.11.2026, ~01:22 UTC) ----------
 RETRY_TS = "2026-11-24T01:22Z"
 for r in rows:
     if r["product_title"].startswith("Arhiva evaluărilor IGI") or r["product_title"].startswith("Programul Național AMIF"):

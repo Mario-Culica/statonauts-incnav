@@ -1,16 +1,16 @@
-"""Sarcina R din Human Validation Lab: recall-ul extragerii NLP.
-Sarcina A măsoară mai ales precizia: pornește de la propoziții deja găsite. Aici pornim de la pagini întregi, alese
-fără să ne uităm la ce a extras modelul. Adnotatorul notează toate afirmațiile statistice de pe pagină. Abia după
-blocare se compară cu ce a extras nlp.py pe aceeași pagină (referinta_R.json).
+"""Task R of the Human Validation Lab: the recall of the NLP extraction.
+Task A mostly measures precision: it starts from sentences already found. Here we start from whole pages, chosen
+without looking at what the model extracted. The annotator marks every statistical claim on the page. Only after
+locking are they compared with what nlp.py extracted on the same page (referinta_R.json).
 
-Selecția paginilor (sămânța 20261130), independentă de extractor:
-- stratul M: pagini care numesc una dintre cele două mărimi pe care le extrage modelul („cerere de azil”,
-  „protecție temporară”, „asylum application”, „temporary protection”) și au o cifră: 16 pagini;
-- stratul T: alte pagini cu un termen tematic (refugiat, apatrid, azil, asylum, refugee…) și o cifră: 8 pagini;
-- stratul R: restul paginilor cu text: 6 pagini, ca să vedem dacă afirmațiile apar și în afara filtrelor.
-Cel mult 2 pagini din același document. Filtrele folosesc doar vocabularul, nu regulile sau rezultatele extractorului.
-Probabilitatea de includere e salvată pe item, ca recall-ul să poată fi ponderat.
-Rulare: python pregateste_recall.py <N1_corpus_documente.csv> <N2_N3_afirmatii.csv> <radacina_date_brute> <dosar_iesire>"""
+Page selection (seed 20261130), independent of the extractor:
+- stratum M: pages that name one of the two quantities the model extracts ("cerere de azil",
+  "protecție temporară", "asylum application", "temporary protection") and contain a figure: 16 pages;
+- stratum T: other pages with a thematic term (refugiat, apatrid, azil, asylum, refugee…) and a figure: 8 pages;
+- stratum R: the remaining pages with text: 6 pages, to see whether claims also appear outside the filters.
+At most 2 pages from the same document. The filters use only the vocabulary, not the extractor's rules or results.
+The inclusion probability is saved per item, so that recall can be weighted.
+Run: python pregateste_recall.py <N1_corpus_documente.csv> <N2_N3_afirmatii.csv> <raw_data_root> <output_folder>"""
 import csv
 import json
 import os

@@ -1,15 +1,15 @@
-"""IncNav Human Validation Lab – pregătirea automată a eșantioanelor (versiunea v1, 28.11.2026).
+"""IncNav Human Validation Lab – automatic preparation of the samples (version v1, 28.11.2026).
 
-Rulare din data/team4 (cu instantaneul de date dezarhivat lângă run_all.sh):
+Run from data/team4 (with the data snapshot unzipped next to run_all.sh):
     python analysis/validare/pregateste_validare.py
-Scrie în ../../validare/date/ (rădăcina site-ului):
-    itemi_<sarcina>.json        – ce vede adnotatorul (fără predicțiile modelului și fără codarea echipei)
-    referinta_<sarcina>.json    – predicțiile modelului / codarea echipei, încărcate DOAR după blocare, pentru comparație
-    cadru_esantionare.json      – sămânța, cadrul, straturile, probabilitățile de includere, împărțirea pe documente, versiunea
-Împărțirea se face pe DOCUMENTE (nu pe propoziții), ca să nu existe scurgeri între seturi:
-    antrenament (15%) · ghid (10%) · calibrare (10%) · evaluare finală blocată (55%) · provocare (10%).
-Eșantionul final e probabilistic (stratificat după limbă × relevanță), cu probabilitățile de includere salvate,
-ca rezultatele să poată fi ponderate. Setul de provocare e îmbogățit cu cazuri dificile și se raportează separat.
+Writes to ../../validare/date/ (the site root):
+    itemi_<task>.json        – what the annotator sees (without the model's predictions and without the team's coding)
+    referinta_<task>.json    – the model's predictions / the team's coding, loaded ONLY after locking, for comparison
+    cadru_esantionare.json   – the seed, the frame, the strata, the inclusion probabilities, the split by documents, the version
+The split is by DOCUMENTS (not by sentences), so that there is no leakage between sets:
+    training (15%) · guide (10%) · calibration (10%) · locked final evaluation (55%) · challenge (10%).
+The final sample is probabilistic (stratified by language × relevance), with the inclusion probabilities saved,
+so that the results can be weighted. The challenge set is enriched with hard cases and reported separately.
 """
 import csv
 import hashlib
@@ -24,7 +24,7 @@ import fitz
 SEED = 20261128
 VERSION = "v1-2026-11-28"
 ROOT = "."                      # data/team4
-SITE = os.path.join("..", "..")  # rădăcina repository-ului
+SITE = os.path.join("..", "..")  # the repository root
 OUT = os.environ.get("VALIDARE_OUT", os.path.join(SITE, "validare", "date"))
 os.makedirs(OUT, exist_ok=True)
 rng = random.Random(SEED)
@@ -42,7 +42,7 @@ try:
 except FileNotFoundError:
     pass
 
-# ------------------------------------------------------------------ corpusul și propozițiile candidate
+# ------------------------------------------------------------------ the corpus and the candidate sentences
 docs = list(csv.DictReader(open("analysis/nlp/N1_corpus_documente.csv", encoding="utf-8")))
 
 
@@ -62,7 +62,7 @@ def has_stat_number(s):
 frame = []
 for d in docs:
     path = d["fisier"].replace("\\", "/")
-    # documentele primite de la echipa UNHCR nu se redistribuie: nu intră în eșantioanele publicate
+    # the documents received from the UNHCR team are not redistributed: they stay out of the published samples
     if "rapoarte_primite_de_la_echipa" in path or "primite" in d.get("grup", ""):
         continue
     if not os.path.exists(path):
@@ -80,7 +80,7 @@ for d in docs:
                           "pagina": pno, "text": s, "context_inainte": " ".join(ss[max(0, i - 2):i]), "context_dupa": " ".join(ss[i + 1:i + 3]),
                           "relevant_kw": bool(KW.search(s)), "url_public": public.get(path, "")})
 
-# cele 40 de cifre deja folosite la validarea NLP anterioară (N6) nu mai sunt independente: ies din cadru
+# the 40 figures already used in the earlier NLP validation (N6) are no longer independent: they leave the frame
 n6 = set()
 for fn in ("analysis/nlp/N6_validare_manuala_etichetata.csv", "analysis/nlp/N6_esantion_validare_extractie_nou.csv"):
     if os.path.exists(fn):
@@ -88,7 +88,7 @@ for fn in ("analysis/nlp/N6_validare_manuala_etichetata.csv", "analysis/nlp/N6_e
 n6 = {x for x in n6 if len(x) > 40}
 frame = [f for f in frame if not any(x[:80] in re.sub(r"\W+", "", f["text"].lower()) or re.sub(r"\W+", "", f["text"].lower())[:80] in x for x in n6)]
 
-# deduplicare (același text în mai multe documente, de exemplu buletine repetate)
+# deduplication (the same text in several documents, e.g. repeated bulletins)
 seen, uniq = set(), []
 for f in frame:
     h = hashlib.sha1(re.sub(r"\W+", "", f["text"].lower()).encode()).hexdigest()
@@ -97,7 +97,7 @@ for f in frame:
     seen.add(h); f["hash"] = h; uniq.append(f)
 frame = uniq
 
-# ------------------------------------------------------------------ împărțirea pe documente
+# ------------------------------------------------------------------ the split by documents
 doc_ids = sorted({f["doc_id"] for f in frame})
 rng.shuffle(doc_ids)
 n = len(doc_ids)
@@ -114,14 +114,14 @@ def item_id(prefix, f):
 
 
 def strat_sample(pool, n_total, key):
-    """Eșantion stratificat cu alocare egală pe straturi; probabilitățile de includere se salvează pentru ponderare."""
+    """Stratified sample with equal allocation across strata; the inclusion probabilities are saved for weighting."""
     by = defaultdict(list)
     for f in pool:
         by[key(f)].append(f)
     N = len(pool)
     out = []
     for k, g in sorted(by.items()):
-        nh = max(1, n_total // len(by)) if g else 0  # alocare egală pe straturi (ponderi = 1/p_includere)
+        nh = max(1, n_total // len(by)) if g else 0  # equal allocation across strata (weights = 1/p_inclusion)
         nh = min(nh, len(g))
         pick = rng.sample(g, nh)
         for f in pick:
@@ -132,7 +132,7 @@ def strat_sample(pool, n_total, key):
 
 strat_key = lambda f: f"{f['limba']}|{'relevant' if f['relevant_kw'] else 'nerelevant'}"
 
-# ------------------------------------------------------------------ Sarcina A – detectarea afirmațiilor statistice
+# ------------------------------------------------------------------ Task A – detecting statistical claims
 final_pool = [f for f in frame if f["set"] == "final"]
 A_final = strat_sample(final_pool, 80, strat_key)
 A_train = rng.sample([f for f in frame if f["set"] == "antrenament"], min(8, len([f for f in frame if f["set"] == "antrenament"])))
@@ -147,11 +147,11 @@ def pack_A(lst, setname):
              "fisier_local": "data/team4/" + f["fisier"], "url_public": f["url_public"], "strat": f.get("strat", ""), "p_includere": f.get("p_includere")} for f in lst]
 
 
-# ------------------------------------------------------------------ Sarcina C – extragere numerică (pasaje relevante din setul final, fără predicții)
+# ------------------------------------------------------------------ Task C – numeric extraction (relevant passages from the final set, without predictions)
 C_pool = [f for f in final_pool if f["relevant_kw"] and f["hash"] not in {x["hash"] for x in A_final}]
 C_final = rng.sample(C_pool, min(30, len(C_pool)))
 
-# ------------------------------------------------------------------ Sarcina D – comparabilitate (afirmațiile extrase × referința Eurostat)
+# ------------------------------------------------------------------ Task D – comparability (extracted claims × the Eurostat reference)
 claims = list(csv.DictReader(open("analysis/nlp/N2_N3_afirmatii_extrase_si_verificate.csv", encoding="utf-8")))
 ref_text = {"cereri_azil": "Eurostat migr_asyappctzm: cereri de azil, România, toate cetățeniile, total anual (suma lunilor, valori rotunjite la 5)",
             "beneficiari_PT": "Eurostat migr_asytpsm: beneficiari de protecție temporară, România, stoc la sfârșitul lunii (interval min–max în anul respectiv)"}
@@ -167,15 +167,15 @@ for c in cl[:24]:
     D_ref[iid] = {"verdict_automat": c["verdict"], "dif_pct": c["dif_pct"], "scope_specific": c["scope_specific"], "posibil_subtotal": c["posibil_subtotal"]}
 
 # ------------------------------------------------------------------ Sarcina B – atribuirea sursei (documente de politici)
-# Antrenament: eșantionul H6 retras (50 de propoziții pe care regula v2 a fost ajustată). Final: propoziții NOI din aceleași documente,
-# excluzând orice propoziție din H6 (scurgere la nivel de propoziție evitată; la nivel de document imposibil cu doar 4 documente – limitare raportată).
+# Training: the withdrawn H6 sample (50 sentences on which rule v2 was tuned). Final: NEW sentences from the same documents,
+# excluding every sentence in H6 (leakage at sentence level avoided; at document level impossible with only 4 documents – a reported limitation).
 h6 = list(csv.DictReader(open("analysis/statistica/H6_esantion_dubla_codare.csv", encoding="utf-8")))
 h6_text = {re.sub(r"\W+", "", r["propozitie"].lower()) for r in h6}
 B_train = [{"id": "B-T" + str(i), "sarcina": "B", "set": "antrenament", "document": r["document"], "text": r["propozitie"]} for i, r in enumerate(h6[:10])]
 pol = [f for f in frame if f["grup"] == "Strategii naționale" and re.sub(r"\W+", "", f["text"].lower()) not in h6_text]
 B_final = rng.sample(pol, min(30, len(pol)))
 
-# ------------------------------------------------------------------ Sarcina E – codarea D1–D7 (fără codurile echipei)
+# ------------------------------------------------------------------ Task E – coding D1–D7 (without the team's codes)
 cs = list(csv.DictReader(open("analysis/input/coding_sheet_core_statistics.csv", encoding="utf-8")))
 CH_URL = {"INS_TEMPO": "http://statistici.insse.ro:8077/tempo-online/", "INS_census": "https://www.recensamantromania.ro/rezultate-rpl-2021/",
           "IGI_web": "https://igi.mai.gov.ro/informatii-publice/statistici/", "IGI_opendata": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari"}
@@ -202,7 +202,7 @@ for grp, lst, comp in (("dims", DIM, "D4"), ("meta", META, "D5"), ("find", FIND,
                         "url_canal": CH_URL["IGI_opendata"] if comp != "D7" else CH_URL["IGI_web"]})
 rng.shuffle(E_items)
 
-# ------------------------------------------------------------------ Sarcina F – găsibilitate (pilot mic de utilizabilitate)
+# ------------------------------------------------------------------ Task F – findability (a small usability pilot)
 F_items = [{"id": f"F-{i+1}", "sarcina": "F", "set": "final", "sarcina_utilizator": t} for i, t in enumerate([
     "Găsește numărul total de cereri de azil depuse în România în 2025, dintr-o sursă oficială românească.",
     "Găsește numărul de apatrizi din România (orice an), dintr-o sursă oficială românească.",
@@ -211,7 +211,7 @@ F_items = [{"id": f"F-{i+1}", "sarcina": "F", "set": "final", "sarcina_utilizato
     "Găsește un set de date prelucrabil automat (CSV, XLSX, API) despre refugiați sau protecție temporară în România.",
     "Găsește definiția populației acoperite de un tabel publicat de IGI (cine e numărat)."])]
 
-# ------------------------------------------------------------------ Sarcina G – triere de confidențialitate (tabele SINTETICE)
+# ------------------------------------------------------------------ Task G – confidentiality triage (SYNTHETIC tables)
 G_items, G_ref = [], {}
 for i in range(8):
     rows, cols = 4, 5

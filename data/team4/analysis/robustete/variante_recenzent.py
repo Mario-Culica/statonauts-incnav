@@ -1,8 +1,8 @@
-"""Variante de robustețe cerute de recenzia din 29.11.2026 (itemii 4–9). Scorul principal NU se schimbă (49,8).
-Variantele sunt raportate alături, ca analiză de sensibilitate. Toate intrările sunt cele publicate în proiect:
-out/results.json (România) și pilot/pilot_tari.json (Bulgaria, Polonia, codare preliminară asistată de AI).
-Codarea D4 pe statistică pentru România vine din fișierele arhivate citate în câmpul `dovada`.
-Rulare: python variante_recenzent.py [radacina_repo]   → robustete/variante_recenzent.json + VARIANTE_RECENZENT.md"""
+"""Robustness variants requested by the 29.11.2026 review (items 4–9). The main score does NOT change (49.8).
+The variants are reported alongside, as a sensitivity analysis. All inputs are the ones published in the project:
+out/results.json (Romania) and pilot/pilot_tari.json (Bulgaria, Poland, preliminary AI-assisted coding).
+The per-statistic D4 coding for Romania comes from the archived files cited in the `dovada` field.
+Run: python variante_recenzent.py [repo_root]   → robustete/variante_recenzent.json + VARIANTE_RECENZENT.md"""
 import json
 import math
 import os
@@ -24,7 +24,7 @@ COH = {"coerent": "aligned", "diferență minoră (2–5%)": "aligned", "diferen
 
 
 def r1(x):
-    return None if x is None else round(x * 10) / 10  # aceeași rotunjire ca motorul
+    return None if x is None else round(x * 10) / 10  # the same rounding as the engine
 
 
 def romania():
@@ -78,7 +78,7 @@ def geo(a):
 
 def agg(v):
     xs = list(v.values())
-    # indicatorii se rotunjesc la o zecimală, ca în motorul aplicației (58,4 · 45,2 · 48,4)
+    # indicators are rounded to one decimal, as in the app engine (58.4 · 45.2 · 48.4)
     ind = {"I1": r1((v["D1"] + v["D7"]) / 2), "I2": r1((v["D2"] + v["D5"] + v["D6"]) / 3), "I3": r1((v["D3"] + v["D4"]) / 2)}
     return {"media_7": round(sum(xs) / 7, 1), "media_3_indicatori": round(sum(ind.values()) / 3, 1),
             "geometrica_7": round(geo(xs), 1), "geometrica_3_indicatori": round(geo(list(ind.values())), 1),
@@ -93,14 +93,14 @@ base = {}
 for c, t in tari.items():
     v, raw = score(t)
     base[c] = {"componente": v, "d3_brut": raw, **agg(v)}
-    assert base[c]["media_7"] == EXPECT[c], (c, base[c]["media_7"])  # aceeași valoare ca motorul aplicației
+    assert base[c]["media_7"] == EXPECT[c], (c, base[c]["media_7"])  # the same value as the app engine
 
 out = {"nota": "Variante de sensibilitate; scorul principal rămâne media celor 7 componente. Bulgaria și Polonia: codare preliminară, asistată de AI, în curs de verificare umană (sarcina P).",
        "baza": base}
 
-# --- 4. D3 la nivel de statistică (D3*) vs D3 plafonat la D1
-#     Actualitatea s-a măsurat doar pentru seriile lunare IGI de pe data.gov.ro (S1 foaia CA, S5 foaia PT).
-#     S2 (evaluarea anuală, PDF) și S6 (recensământ, decenal) există, dar actualitatea lor nu a fost măsurată.
+# --- 4. D3 per statistic (D3*) vs D3 capped at D1
+#     Timeliness was measured only for the IGI monthly series on data.gov.ro (S1 sheet CA, S5 sheet PT).
+#     S2 (the annual evaluation, PDF) and S6 (census, every ten years) exist, but their timeliness was not measured.
 ro = tari["RO"]
 lag1 = .5 * lag_score(ro["lag"]) + .5 * min(1, ro["pub"] / ro["exp"])
 st = {}
@@ -119,7 +119,7 @@ out["D3_pe_statistica"] = {"pe_statistica": st, "D3_stelat": d3s, "D3_plafonat_f
                            "scor_dimensiune": sc_d3,
                            "citire": f"Plafonul min(D3, D1) = {base['RO']['componente']['D3']} coincide cu limita superioară a lui D3* (necunoscut = 1). Limita inferioară este {d3s['necunoscut = 0']}. Scorul dimensiunii rămâne între {min(sc_d3.values())} și {max(sc_d3.values())}. Scorul principal este deci capătul optimist: presupune că cele două serii necronometrate (S2, S6) sunt la fel de actuale ca seriile lunare. Dacă nu sunt, scorul scade până la {min(sc_d3.values())}."}
 
-# --- 6. D2 împărțit: citibil de mașină vs complet
+# --- 6. D2 split: machine-readable vs complete
 d2 = {}
 for c, t in tari.items():
     struct = sum(best(t, k) >= 2 for k in S)
@@ -131,11 +131,11 @@ for c, t in tari.items():
              "scor_cu_8_componente": round(sum(v8.values()) / 8, 1)}
 out["D2_impartit"] = {"tari": d2, "citire": "D2 actual = media celor două, (D2a + D2b) / 2. Împărțirea nu schimbă D2. Schimbă doar ponderea, dacă cele două devin componente separate."}
 
-# --- 6b. D2c: licența de reutilizare a statisticilor publicate structurat (recenzia, runda a doua)
-#     România, pe statistică: seturile IGI de pe data.gov.ro au CC-BY-4.0 în catalogul CKAN
+# --- 6b. D2c: the reuse licence of statistics published in structured form (review, second round)
+#     Romania, per statistic: the IGI datasets on data.gov.ro carry CC-BY-4.0 in the CKAN catalogue
 #     (IGI/5_data_gov_ro_XLSX/IGI_data_gov_ro_catalog_complet.json, 132 de seturi CC-BY-4.0, 12 OGL-ROU-1.0);
-#     tabelul 1.18 al recensământului de pe site-ul INS: licența nu a fost verificată.
-#     Bulgaria și Polonia: doar codul la nivel de țară (D5 „licence”), nu pe statistică.
+#     table 1.18 of the census on the INS site: the licence was not checked.
+#     Bulgaria and Poland: only the country-level code (D5 “licence”), not per statistic.
 LIC_RO = {"S1": ("da", "data.gov.ro, CC-BY-4.0"), "S5": ("da", "data.gov.ro, CC-BY-4.0"), "S6": (None, "site-ul INS, licență neverificată")}
 ok = sum(1 for v in LIC_RO.values() if v[0] == "da")
 lic = {"RO": {"pe_statistica": {k: {"licenta_deschisa": v[0] or "neverificat", "nota": v[1]} for k, v in LIC_RO.items()},
@@ -144,7 +144,7 @@ for c in ("BG", "PL"):
     lic[c] = {"cod_la_nivel_de_tara": tari[c]["meta"]["licence"], "D2c_aproximativ": r1(100 * TRI[tari[c]["meta"]["licence"]]), "nota": "codul D5 de licență, preliminar (asistat de AI); nu e verificat pe statistică"}
 out["D2_licenta"] = {"tari": lic, "citire": "Formatul deschis nu garantează dreptul de reutilizare. D2c raportează ce parte din statisticile structurate are o licență deschisă declarată. Licența intră deja în D5 (un element din 7), deci D2c e o verificare, nu o componentă nouă."}
 
-# --- 7. D6: acoperire și reper comun
+# --- 7. D6: coverage and a common benchmark
 COMMON = {"RO": ["C03", "C04", "C12"], "BG": ["Asylum applications 2024", "Asylum applications 2025", "Stateless persons 2021"],
           "PL": ["Asylum applications 2024", "Asylum applications 2025 (persons)", "Stateless persons 2021"]}
 STATMAP = [("asylum applications", "S1"), ("cereri de azil", "S1"), ("first-instance", "S2"), ("temporary protection", "S5"), ("beneficiari pt", "S5"), ("stateless", "S6"), ("apatrizi", "S6")]
@@ -157,7 +157,7 @@ for c, t in tari.items():
     bench = r1(100 * sum(pts) / 3)
     az = [p for x, p in zip(picks, pts) if not x["label"].lower().startswith(("stateless", "apatrizi"))]
     assert len(az) == 2
-    bench2 = r1(100 * sum(az) / 2)  # fără apatrizi: recensământul și UNHCR nu măsoară același concept
+    bench2 = r1(100 * sum(az) / 2)  # without stateless persons: the census and UNHCR do not measure the same concept
     d6[c] = {"D6_actual": base[c]["componente"]["D6"], "verificari": len(t["coh"]), "statistici_verificate": cov, "acoperire": f"{len(cov)} din 6",
              "reper_comun": {x["label"]: p for x, p in zip(picks, pts)}, "D6_reper_comun": bench,
              "scor_cu_D6_reper_comun": agg(score(t, d6=bench)[0])["media_7"],
@@ -166,19 +166,19 @@ out["D6_acoperire_si_reper"] = {"tari": d6, "reper": "cereri de azil 2024, cerer
                                 "citire": "D6 actual folosește toate verificările disponibile, deci numărul lor diferă între țări. Reperul comun le face comparabile.",
                                 "comparabilitate_conceptuala": "Verificarea apatrizilor (recensământ vs UNHCR) nu compară același concept: recensământul numără persoanele care s-au declarat fără cetățenie la data recensământului; cifra UNHCR (Refugee Data Finder) vine din altă sursă, cu altă definiție, iar în toate cele trei țări perechea e codată „concepte diferite” (la România, C12). Regula D6 dă 0 pentru „concepte diferite”, deci verificarea notează lipsa unei definiții reconciliate publicate, nu o eroare de calcul. De aceea raportăm și reperul doar cu cele două verificări de azil, unde conceptul (cereri depuse, Eurostat migr_asyappctza) este același."}
 
-# --- 8. D7 neutru instituțional (fără elementul „INS publică”)
+# --- 8. Institution-neutral D7 (without the “INS publishes” element)
 neutral = [k for k in FIND if k != "nso"]
 d7 = {c: {"D7_actual": base[c]["componente"]["D7"], "D7_neutru": score(t, find_keys=neutral)[0]["D7"], "scor_cu_D7_neutru": agg(score(t, find_keys=neutral)[0])["media_7"]} for c, t in tari.items()}
 out["D7_neutru"] = {"tari": d7, "citire": "Elementul „institutul de statistică publică” favorizează un anumit model instituțional. Fără el, D7 măsoară doar găsirea și stabilitatea, oricine ar fi producătorul."}
 
-# --- 9. Ponderi efective și reguli de agregare
+# --- 9. Effective weights and aggregation rules
 RULES = ("media_7", "media_3_indicatori", "geometrica_7", "geometrica_3_indicatori", "minimul_indicatorilor")
 out["agregare"] = {"ponderi_efective_media_7": {"I1 (D1, D7)": "2/7", "I2 (D2, D5, D6)": "3/7", "I3 (D3, D4)": "2/7"},
                    "ponderi_media_3_indicatori": {"I1": "1/3 (D1, D7 câte 1/6)", "I2": "1/3 (D2, D5, D6 câte 1/9)", "I3": "1/3 (D3, D4 câte 1/6)"},
                    "tari": {c: {k: b[k] for k in RULES} for c, b in base.items()},
                    "ordinea_tarilor": {k: sorted(base, key=lambda c, k=k: -base[c][k]) for k in RULES}}
 
-# --- 5. D4 statistică × defalcare (România), codat din fișierele arhivate
+# --- 5. D4 statistic × breakdown (Romania), coded from the archived files
 D4M = {
     "S1": {"sursa": "IGI data.gov.ro, foaia CA (doar cetățeni ucraineni)", "dovada": "IGI/5_data_gov_ro_XLSX/2026-11-13_luna-septembrie-2026-protectie-temporara-si-solicitari-azil__luna_septembrie-2026.xlsx, foaia CA",
            "sex": "yes", "age": "partial", "cit": "no", "loc": "no", "dis": "no", "celule_mici_neprotejate": True},

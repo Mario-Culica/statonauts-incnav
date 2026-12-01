@@ -1,15 +1,15 @@
-"""Machine learning pentru auditul diseminării.
+"""Machine learning for the dissemination audit.
 
-Rulare: analysis/.venv/bin/python analysis/ml.py
-Ieșiri: analysis/ml/*.png, *.csv, ml_rezultate.json
+Run: analysis/.venv/bin/python analysis/ml.py
+Outputs: analysis/ml/*.png, *.csv, ml_rezultate.json
 
-M1  Detectarea rupturilor (change-point, PELT) în relația dintre fișierul IGI și Eurostat
-    → poate un algoritm găsi singur schimbarea nedocumentată de acoperire? (validare pe ruptura cunoscută iul–aug 2026)
-M2  Detectarea anomaliilor (Isolation Forest + scor robust MAD) pe matricea cetățenie × lună Eurostat
-    → alerte automate pentru vârfuri care cer o notă metodologică
-M3  Clusterizarea a 31 de țări după dinamica raportării stocului de protecție temporară
-    (KMeans cu alegerea lui k prin silhouette, Ward, PCA) → unde se încadrează România?
-M4  Regimuri în seria lunară a cererilor de azil (PELT pe log) – contextul pentru indicatori
+M1  Change-point detection (PELT) in the relation between the IGI file and Eurostat
+    → can an algorithm find the undocumented coverage change on its own? (validated on the known Jul–Aug 2026 break)
+M2  Anomaly detection (Isolation Forest + robust MAD score) on the Eurostat citizenship × month matrix
+    → automatic alerts for peaks that call for a methodological note
+M3  Clustering of 31 countries by how they report the temporary-protection stock
+    (KMeans with k chosen by silhouette, Ward, PCA) → where does Romania fit?
+M4  Regimes in the monthly series of asylum applications (PELT on log) – context for the indicators
 """
 import csv, json, os
 from collections import defaultdict
@@ -46,14 +46,14 @@ def save(fig, name):
 
 RES = json.load(open("analysis/out/results.json", encoding="utf-8"))
 
-# =========================================================================== M1 change-point pe relația IGI–Eurostat
+# =========================================================================== M1 change point in the IGI–Eurostat relation
 S = pd.DataFrame(RES["series_asylum"]).dropna()
 S = S.set_index("month")
-# semnal 2D: distanța log a fișierului IGI față de fiecare referință (0 = potrivire perfectă)
+# 2D signal: log distance of the IGI file from each reference (0 = perfect match)
 sig = np.column_stack([np.log1p(S.igi_ca) - np.log1p(S.es_ua), np.log1p(S.igi_ca) - np.log1p(S.es_total)])
 n = len(sig)
 sigma = np.median(np.abs(np.diff(sig, axis=0)), axis=0) / 0.6745 + 1e-6
-pen = 2 * np.log(n) * sig.shape[1]  # BIC-like pe date standardizate
+pen = 2 * np.log(n) * sig.shape[1]  # BIC-like on standardised data
 algo = rpt.Pelt(model="l2", min_size=1, jump=1).fit(sig / sigma)
 bk = algo.predict(pen=pen)
 segments = []
@@ -69,7 +69,7 @@ found = {s["de_la"] for s in segments[1:]}
 R["M1"] = {"algoritm": "PELT, cost L2, penalizare 2·ln(n)·d pe semnal standardizat robust (MAD)", "n_luni": n,
            "rupturi": [S.index[b] for b in bk[:-1]], "segmente": segments,
            "ruptura_cunoscuta_iul_2026_detectata": bool(known & found)}
-# robustețe: penalizări diferite
+# robustness: different penalties
 R["M1"]["sensibilitate_penalizare"] = {f"{p:.1f}": [S.index[b] for b in rpt.Pelt(model="l2", min_size=1, jump=1).fit(sig / sigma).predict(pen=p)[:-1]]
                                        for p in (pen / 2, pen, pen * 2, pen * 4)}
 fig, ax = plt.subplots(2, 1, figsize=(11, 5.2), sharex=True)
@@ -85,12 +85,12 @@ ax[1].axhline(0, color="#8a959b", lw=1); ax[1].legend(frameon=False); ax[1].set_
 ax[1].set_xticks(x[::3]); ax[1].set_xticklabels(S.index[::3])
 save(fig, "M1_changepoint_acoperire.png")
 
-# =========================================================================== M2 anomalii pe cetățenie × lună
+# =========================================================================== M2 anomalies by citizenship × month
 app = pd.read_csv("eurostat_RO/migr_asyappctzm_RO_linear.csv", usecols=["citizen", "sex", "applicant", "age", "TIME_PERIOD", "OBS_VALUE"])
 A = app[(app.sex == "T") & (app.age == "TOTAL") & (app.applicant == "TOTAL")]
 AGG = {"TOTAL", "EXT_EU27_2020", "EU27_2020", "UNK", "RNC", "UK_OCT"}
 M = A[~A.citizen.isin(AGG)].pivot_table(index="citizen", columns="TIME_PERIOD", values="OBS_VALUE").fillna(0)
-M = M[M.sum(axis=1) >= 100]  # cetățenii cu volum suficient
+M = M[M.sum(axis=1) >= 100]  # citizenships with enough volume
 feat_rows = []
 for c, row in M.iterrows():
     v = row.values.astype(float)
@@ -111,7 +111,7 @@ flags = F[F.iso_flag & F.mad_flag & (F.value >= 30)].sort_values("iso_score", as
 flags_out = [{"cetatenie": r.citizen, "luna": r.month, "valoare": int(r.value), "z_robust": round(r.robust_z, 1), "scor_IF": round(r.iso_score, 3)} for r in flags.itertuples()]
 R["M2"] = {"celule_analizate": int(len(F)), "cetatenii": int(M.shape[0]), "alerte_ambele_metode": len(flags_out), "alerte": flags_out[:15],
            "acord_IF_vs_MAD_cohen_kappa": None}
-# acord între metode (kappa Cohen)
+# agreement between methods (Cohen's kappa)
 a1, a2 = F.iso_flag.values, F.mad_flag.values
 po = (a1 == a2).mean(); pe_ = a1.mean() * a2.mean() + (1 - a1.mean()) * (1 - a2.mean())
 R["M2"]["acord_IF_vs_MAD_cohen_kappa"] = float((po - pe_) / (1 - pe_))
@@ -126,7 +126,7 @@ ax.set_title(f"M2. Automatically detected anomalies: {len(flags_out)} alerts in 
 ax.set_ylabel("applications / month")
 save(fig, "M2_anomalii.png")
 
-# =========================================================================== M3 clusterizare țări (raportare PT)
+# =========================================================================== M3 clustering of countries (TP reporting)
 
 
 def load_eu(path):
@@ -167,7 +167,7 @@ km = KMeans(kbest, n_init=50, random_state=SEED).fit(Xc)
 C["cluster"] = km.labels_
 pca = PCA(2, random_state=SEED).fit(Xc)
 Z = pca.transform(Xc)
-# stabilitate: bootstrap – cât de des stă RO cu aceleași țări
+# stability: bootstrap – how often RO falls with the same countries
 co = defaultdict(int)
 B = 300
 rng = np.random.default_rng(SEED)
@@ -205,7 +205,7 @@ for lbl in ax[1].get_xticklabels():
         lbl.set_color(PAL[1]); lbl.set_fontweight("bold")
 save(fig, "M3_clustere_tari.png")
 
-# =========================================================================== M4 regimuri în cererile de azil
+# =========================================================================== M4 regimes in asylum applications
 tot = A[A.citizen == "TOTAL"].set_index("TIME_PERIOD").OBS_VALUE.sort_index()
 y = np.log1p(tot.values).reshape(-1, 1)
 s4 = np.median(np.abs(np.diff(y[:, 0]))) / 0.6745

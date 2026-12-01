@@ -21,6 +21,12 @@
 - **Human-validation guides (English):** removed the Romanian button labels that no longer exist in the translated lab.
 - **Privacy:** personal fields of dataset maintainers removed from the archived Ukrainian and Serbian portal responses; `international.py` now redacts them on save.
 
+## 2026-12-01 · Code review, second part: one source for the codes, wider figure check, English code comments
+- **The coding sheet is the authority for the codes.** `metodologie_v2.py` now reads `coding_sheet_v2_RO_BG_PL_ai_assisted.csv` (`apply_sheet`); where a code differs from the embedded value, the sheet wins and the change is printed. Today they agree (0 differences) and `rezultate_v2.json` and `coduri_v2.json` are byte-identical. Checked the other way: setting Romania's "method" metadata to "yes" in the sheet moves the score to 37.4, as expected (not committed). `export_fisa_codare_v2.py` now writes the regularity share at full precision and LF line endings, so the sheet is an exact copy of the codes.
+- **Wider figure check:** `scripts/verify_app_figures.py` also requires, page by page, values read from the result files: the D1–D7 components and the 48 / 66 / 18 channel figures on the Lab page, the channel figures on Methodology, all 18 non-zero Shapley values on Proposals, and the score, interval and P(≥ 50) on the jury page. Result: 0 problems.
+- **Code comments in English:** 284 comments and docstrings in 37 files (analysis scripts, engines, validation lab, build scripts) translated; code, data keys and outputs unchanged. Checked: every Python file compiles, `metodologie_v2.py` output identical, `analiza.html` identical, IncNav-X 35/35, properties 17/17, page errors 0.
+- **Rationale:** the compensatory nature of the mean is stated (one severe defect alone still leaves 83–89 on synthetic test countries), with the non-compensatory safeguards; the one-page PDF is regenerated and still one page.
+
 ## 2026-12-01 · Code review: Python 3.9 fix, cross-platform checks, continuous integration
 - **Bug:** `scripts/build_analysis.py` used an f-string valid only from Python 3.12 (PEP 701), although the documents require Python ≥ 3.9. Fixed; every Python file now compiles on 3.9, and the rebuilt `analiza.html` is byte-identical.
 - **Cross-platform browser checks:** `scripts/check_pages_errors.py` and `tests/test_v2_proprietati.py`, like `verify_app_figures.py`, take `VERIFY_BROWSER` (Edge by default; Chrome or Chromium on macOS and Linux).

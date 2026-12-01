@@ -1,14 +1,14 @@
-"""NLP pe corpusul de documente (PDF/HTML) colectat pentru România.
+"""NLP on the document corpus (PDF/HTML) collected for Romania.
 
-Rulare: analysis/.venv/bin/python analysis/nlp.py
-Ieșiri: analysis/nlp/*.png, *.csv, nlp_rezultate.json
+Run: analysis/.venv/bin/python analysis/nlp.py
+Outputs: analysis/nlp/*.png, *.csv, nlp_rezultate.json
 
-N1  Construirea corpusului (pagini, cuvinte, limbă – detecție pe cuvinte de legătură)
-N2  Extragerea automată a afirmațiilor numerice (cereri de azil, beneficiari PT) cu an și context
-N3  Audit automat de coerență: fiecare cifră extrasă comparată cu Eurostat (D6 scalat la ~150 de documente)
-N4  Amprenta citărilor: cine citează Eurostat, INS, IGI, UNHCR, IOM, EUAA, data.gov.ro
-N5  Topic modeling (TF-IDF + NMF) pe pagini, separat RO / EN
-N6  Validare: eșantion de afirmații extrase pentru verificare manuală (precizia extracției)
+N1  Building the corpus (pages, words, language – detected from function words)
+N2  Automatic extraction of numeric claims (asylum applications, TP beneficiaries) with year and context
+N3  Automatic coherence audit: each extracted figure compared with Eurostat (D6 scaled to ~150 documents)
+N4  Citation footprint: who cites Eurostat, INS, IGI, UNHCR, IOM, EUAA, data.gov.ro
+N5  Topic modelling (TF-IDF + NMF) on pages, RO and EN separately
+N6  Validation: a sample of extracted claims for manual checking (extraction precision)
 """
 import csv, json, os, re
 from collections import Counter, defaultdict
@@ -81,7 +81,7 @@ D.to_csv(f"{OUT}/N1_corpus_documente.csv", index=False)
 R["N1"] = {"documente": len(D), "pagini": int(D.pagini.sum()), "cuvinte": int(D.cuvinte.sum()),
            "pe_limba": D.limba.value_counts().to_dict(), "pe_grup": D.groupby("grup").agg(n=("doc_id", "count"), pagini=("pagini", "sum")).to_dict("index")}
 
-# ------------------------------------------------------------------ N2 extragerea afirmațiilor numerice
+# ------------------------------------------------------------------ N2 extraction of numeric claims
 NUM = r"(\d{1,3}(?:[.,\s]\d{3})+|\d+)"
 PATTERNS = [
     ("cereri_azil", "ro", re.compile(NUM + r"\s+(?:de\s+)?(?:noi\s+)?cereri\s+(?:de\s+azil|de\s+protec[țţ]ie\s+interna[țţ]ional[ăa])", re.I)),
@@ -97,7 +97,7 @@ SCOPE = re.compile(r"accelerat|ucrainen|ukrainian|cet[ăa][țţ]eni(?:lor)?\s+(?
 
 
 def year_for(s, pos):
-    """Anul cel mai apropiat care PRECEDE numărul în aceeași propoziție; altfel cel mai apropiat după."""
+    """The closest year that PRECEDES the number in the same sentence; otherwise the closest one after it."""
     ys = [(m.start(), int(m.group(1))) for m in re.finditer(r"\b(20(?:1\d|2[0-6]))\b", s)]
     if not ys:
         return None
@@ -121,7 +121,7 @@ for pg in pages:
                     continue
                 pre = s[max(0, m.start(1) - 1):m.start(1)]
                 if pre and not pre.isspace() and pre not in "(„\"":
-                    continue  # număr lipit de cuvântul anterior = notă de subsol (ex. „units.43”)
+                    continue  # a number glued to the previous word = a footnote (e.g. “units.43”)
                 start = m.start()
                 yr = year_for(s, start)
                 window = s[max(0, start - 140):m.end() + 60]
@@ -131,7 +131,7 @@ C = pd.DataFrame(claims).drop_duplicates(subset=["doc_id", "metric", "valoare", 
 R["N2"] = {"afirmatii_extrase": int(len(C)), "pe_metric": C.metric.value_counts().to_dict(),
            "cu_an_identificat": int(C.an.notna().sum()), "marcate_partial_sau_cumul": int(C.partial_sau_cumul.sum())}
 
-# ------------------------------------------------------------------ N3 audit de coerență vs Eurostat
+# ------------------------------------------------------------------ N3 coherence audit vs Eurostat
 es = defaultdict(float)
 for r in csv.DictReader(open("eurostat_RO/migr_asyappctzm_RO_linear.csv")):
     if r["citizen"] == "TOTAL" and r["sex"] == "T" and r["age"] == "TOTAL" and r["applicant"] == "TOTAL":
@@ -172,7 +172,7 @@ def verdict(row):
 
 vv = C.apply(verdict, axis=1, result_type="expand")
 C["verdict"], C["dif_pct"] = vv[0], vv[1]
-# nivel de încredere în cifra extrasă: probabil sub-total (ex. o cetățenie, o structură) dacă e < 20% din referință
+# confidence in the extracted figure: probably a subtotal (e.g. one citizenship, one facility) if < 20% of the reference
 C["posibil_subtotal"] = C.apply(lambda r: pd.notna(r.an) and ((r.metric == "cereri_azil" and int(r.an) in es and r.valoare < 0.2 * es[int(r.an)])
                                                              or (r.metric == "beneficiari_PT" and int(r.an) in tp_range and r.valoare < 0.2 * tp_range[int(r.an)][0])), axis=1)
 C.to_csv(f"{OUT}/N2_N3_afirmatii_extrase_si_verificate.csv", index=False)
@@ -196,7 +196,7 @@ for metric, col, a in (("cereri_azil", "#2a78d6", ax[0]), ("beneficiari_PT", "#e
 ax[0].set_title("N3. Asylum applications: figures in documents vs Eurostat"); ax[1].set_title("TP beneficiaries: figures in documents vs Eurostat")
 fig.savefig(f"{OUT}/N3_audit_coerenta.png"); plt.close(fig)
 
-# ------------------------------------------------------------------ N4 amprenta citărilor
+# ------------------------------------------------------------------ N4 citation footprint
 SRC = {"Eurostat": r"\bEurostat\b", "INS (stat. națională)": r"Institutul\s+Na[țţ]ional\s+de\s+Statistic|National\s+Institute\s+of\s+Statistics|\bINS\b(?!\w)",
        "IGI": r"\bIGI\b|Inspectoratul\s+General\s+pentru\s+Imigr|General\s+Inspectorate\s+for\s+Immigration|Romanian\s+Immigration",
        "UNHCR": r"\bUNHCR\b|\bICNUR\b|Înaltul\s+Comisariat", "IOM / OIM": r"\bIOM\b|\bOIM\b|International\s+Organization\s+for\s+Migration",
@@ -236,8 +236,8 @@ for lang, stop in (("ro", RO_STOP), ("en", "english")):
     W = nmf.transform(X)
     terms = np.array(vec.get_feature_names_out())
     tops = {f"T{i + 1}": terms[np.argsort(c)[::-1][:9]].tolist() for i, c in enumerate(nmf.components_)}
-    # do no harm (audit 28.11.2026): un topic format din nume de persoane (lista de autori a unui document) se redactează
-    # automat, înainte de salvare și de grafic. Lista conține doar amprente SHA-256, nu numele în clar.
+    # do no harm (audit 28.11.2026): a topic made of personal names (a document's author list) is redacted
+    # automatically, before saving and plotting. The list holds only SHA-256 fingerprints, not the names in clear.
     _hp = "analysis/input/redactare_termeni_sha256.txt"
     if os.path.exists(_hp):
         import hashlib
@@ -258,11 +258,11 @@ for lang, stop in (("ro", RO_STOP), ("en", "english")):
     fig.savefig(f"{OUT}/N5_topicuri_{lang}.png"); plt.close(fig)
 R["N5"] = topics_out
 
-# ------------------------------------------------------------------ N6 eșantion de validare
+# ------------------------------------------------------------------ N6 validation sample
 rng = np.random.default_rng(SEED)
 samp = C.iloc[rng.choice(len(C), size=min(40, len(C)), replace=False)][["doc_id", "grup", "pagina", "metric", "valoare", "an", "partial_sau_cumul", "scope_specific", "verdict", "propozitie"]]
 samp["corect_metric(0/1)"] = ""; samp["corect_valoare(0/1)"] = ""; samp["corect_an(0/1)"] = ""
-samp.to_csv(f"{OUT}/N6_esantion_validare_extractie_nou.csv", index=False)  # eșantionul etichetat manual: N6_validare_manuala_etichetata.csv
+samp.to_csv(f"{OUT}/N6_esantion_validare_extractie_nou.csv", index=False)  # the hand-labelled sample: N6_validare_manuala_etichetata.csv
 
 json.dump(R, open(f"{OUT}/nlp_rezultate.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1, default=str)
 for k, v in R.items():

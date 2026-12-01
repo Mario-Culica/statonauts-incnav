@@ -1,12 +1,12 @@
-"""IncNav Human Validation Lab – server local (fără internet, fără servicii plătite).
+"""IncNav Human Validation Lab – local server (no internet, no paid services).
 
-Servește rădăcina repository-ului (aplicația, laboratorul, PDF-urile din data/team4 dacă instantaneul e dezarhivat)
-și salvează adnotările în fișiere locale, ca să nu se piardă dacă se golește browserul:
-    POST /api/save   {"adnotator": "A", "date": {...}}  → validare/adnotari/<adnotator>.json  + copie cu marcaj de timp în validare/adnotari/istoric/
-    GET  /api/list                                     → lista fișierelor de adnotări
-    GET  /api/load?adnotator=A                         → ultima versiune salvată
-Pornire:  python validare/server.py   (sau: bash run_annotation.sh)   apoi http://localhost:8770/validare/
-Se leagă doar la 127.0.0.1: nu e accesibil din rețea."""
+Serves the repository root (the app, the lab, the PDFs in data/team4 if the snapshot is unzipped)
+and saves annotations in local files, so they are not lost if the browser is cleared:
+    POST /api/save   {"adnotator": "A", "date": {...}}  → validare/adnotari/<annotator>.json  + a timestamped copy in validare/adnotari/istoric/
+    GET  /api/list                                     → the list of annotation files
+    GET  /api/load?adnotator=A                         → the latest saved version
+Start:  python validare/server.py   (or: bash run_annotation.sh)   then http://localhost:8770/validare/
+Binds only to 127.0.0.1: it is not reachable from the network."""
 import json
 import os
 import re
@@ -28,8 +28,8 @@ class H(SimpleHTTPRequestHandler):
 
     def translate_path(self, path):
         p = super().translate_path(path)
-        # Dovezile arhivate (instantaneul din 24.11.2026) nu sunt în git. Dacă nu sunt dezarhivate în data/team4/,
-        # le căutăm în dosarul indicat de INCNAV_RAW (implicit ~/stw, unde le ține echipa). Nimic nu se copiază în proiect.
+        # The archived evidence (the 24.11.2026 snapshot) is not in git. If it is not unzipped in data/team4/,
+        # we look for it in the folder given by INCNAV_RAW (default ~/stw, where the team keeps it). Nothing is copied into the project.
         rel = urlparse(path).path
         # the existence check also needs the long-path form, or a project file over 260 characters
         # would be taken as missing and replaced by an older archived copy
@@ -39,7 +39,7 @@ class H(SimpleHTTPRequestHandler):
             alt = os.path.join(RAW, *unquote(rel[len("/data/team4/"):]).split("/"))
             if os.path.exists("\\\\?\\" + os.path.abspath(alt) if os.name == "nt" else alt):
                 p = alt
-        # Windows: căile peste 260 de caractere cer prefixul \\?\ (altfel fișierul nu se poate deschide)
+        # Windows: paths over 260 characters need the \\?\ prefix (otherwise the file cannot be opened)
         if os.name == "nt" and len(p) > 240 and not p.startswith("\\\\?\\"):
             p = "\\\\?\\" + os.path.abspath(p)
         return p
@@ -75,7 +75,7 @@ class H(SimpleHTTPRequestHandler):
         p = os.path.join(SAVE, who + ".json")
         tmp = p + ".tmp"
         json.dump(data, open(tmp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-        os.replace(tmp, p)  # scriere atomică: fișierul vechi nu se strică dacă salvarea e întreruptă
+        os.replace(tmp, p)  # atomic write: the old file is not damaged if saving is interrupted
         stamp = time.strftime("%Y%m%d-%H%M%S")
         json.dump(data, open(os.path.join(SAVE, "istoric", f"{who}_{stamp}.json"), "w", encoding="utf-8"), ensure_ascii=False)
         return self._json(200, {"salvat": os.path.relpath(p, ROOT), "ora": stamp})

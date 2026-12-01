@@ -1,8 +1,8 @@
-"""Figura H1 pentru slide-ul „trust”: cererile de azil lunare IGI față de Eurostat (total și ucraineni).
+"""Figure H1 for the "trust" slide: IGI monthly asylum applications against Eurostat (total and Ukrainians).
 
-Citește data/team4/analysis/statistica/H1_serie_lunara.csv (aceleași 22 de luni testate în H1)
-și pune un SVG inline între marcajele <!--H1FIG--> ... <!--/H1FIG--> din deck/ro și deck/en.
-Rulare: python scripts/build_fig_h1.py   apoi   bash scripts/build_deck.sh"""
+Reads data/team4/analysis/statistica/H1_serie_lunara.csv (the same 22 months tested in H1)
+and puts an inline SVG between the <!--H1FIG--> ... <!--/H1FIG--> markers in deck/ro and deck/en.
+Run: python scripts/build_fig_h1.py   then   bash scripts/build_deck.sh"""
 import csv
 import os
 import re
@@ -26,7 +26,7 @@ TXT = {
 def svg(lang):
     t = TXT[lang]
     p = [f'<svg viewBox="0 0 {W} {H}" width="100%" height="380" role="img" aria-label="{t["title"]}" style="font-family:\'Public Sans\',Arial,sans-serif;font-size:25px">']
-    # banda iulie–august 2026 (lunile în care IGI urmează totalul)
+    # the July–August 2026 band (the months in which IGI follows the total)
     i7 = next(i for i, r in enumerate(rows) if r["luna"] == "2026-07")
     p.append(f'<rect x="{x(i7) - 14:.1f}" y="{T}" width="{x(i7 + 1) - x(i7) + 28:.1f}" height="{H - T - B}" fill="var(--redsoft)"/>')
     p.append(f'<text x="{x(i7) - 20:.1f}" y="{T + 22}" text-anchor="end" fill="var(--red)" font-weight="700">{t["band"]}</text>')
@@ -45,7 +45,7 @@ def svg(lang):
     p.append(f'<polyline points="{line("eurostat_UA")}" fill="none" stroke="var(--accent)" stroke-width="4"/>')
     for i, r in enumerate(rows):
         p.append(f'<circle cx="{x(i):.1f}" cy="{y(float(r["igi_CA"])):.1f}" r="7" fill="var(--red)" stroke="var(--card)" stroke-width="2"/>')
-    # legendă
+    # legend
     lx, ly = L + 16, T + 34
     p.append(f'<line x1="{lx}" x2="{lx + 34}" y1="{ly}" y2="{ly}" stroke="var(--soft)" stroke-width="3" stroke-dasharray="8 6"/><text x="{lx + 44}" y="{ly + 7}" fill="var(--ink)">{t["tot"]}</text>')
     p.append(f'<line x1="{lx}" x2="{lx + 34}" y1="{ly + 36}" y2="{ly + 36}" stroke="var(--accent)" stroke-width="4"/><text x="{lx + 44}" y="{ly + 45}" fill="var(--ink)">{t["ua"]}</text>')
@@ -59,7 +59,7 @@ for lang in ("ro", "en"):
     s = open(f, encoding="utf-8").read()
     if "<!--H1FIG-->" in s:
         s = re.sub(r"<!--H1FIG-->.*?<!--/H1FIG-->", lambda m: svg(lang), s, flags=re.S)
-    else:  # prima rulare: înlocuiește titlul și tabelul cu cele 3 luni
+    else:  # first run: replace the title and the table with the 3 months
         s = re.sub(r"<h3>[^<]*</h3>\s*<table.*?</table>", lambda m: svg(lang), s, count=1, flags=re.S)
     open(f, "w", encoding="utf-8", newline="\n").write(s)
     print("actualizat", os.path.relpath(f, ROOT))

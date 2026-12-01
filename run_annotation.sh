@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Pornește IncNav Human Validation Lab local: http://localhost:8770/validare/
-# Adnotările se salvează automat în validare/adnotari/ (și în browser, ca rezervă).
+# Starts the IncNav Human Validation Lab locally: http://localhost:8770/validare/
+# Annotations are saved automatically in validare/adnotari/ (and in the browser, as a backup).
 cd "$(dirname "$0")"
 PY="$(command -v python3 || command -v python || true)"
 [ -n "$PY" ] || { echo "Nu găsesc Python. Instalează Python 3 sau deschide validare/index.html direct (salvarea se face atunci doar în browser + export)."; exit 1; }

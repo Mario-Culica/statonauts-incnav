@@ -1,5 +1,5 @@
-"""Exportă prezentarea (deck/ro și deck/en) în PDF: un slide pe pagină, 16:9, plus o variantă cu notele vorbitorului.
-Cere serverul local pornit (port 8770). Rulare: python scripts/deck_pdf.py [dosar_iesire]"""
+"""Exports the presentation (deck/ro and deck/en) to PDF: one slide per page, 16:9, plus a version with the speaker notes.
+Needs the local server running (port 8770). Run: python scripts/deck_pdf.py [output_folder]"""
 import os
 import sys
 
@@ -37,7 +37,7 @@ with sync_playwright() as pw:
                 else:
                     p = doc.new_page(width=595, height=842)  # A4: slide sus, notele dedesubt
                     p.insert_image(fitz.Rect(36, 36, 559, 330), stream=im)
-                    # Arial din Windows, ca să apară diacriticele românești (ă, â, î, ș, ț)
+                    # Windows Arial, so that the Romanian diacritics (ă, â, î, ș, ț) are shown
                     p.insert_textbox(fitz.Rect(36, 350, 559, 806), nt, fontsize=11, fontname="arialro",
                                      fontfile=os.environ.get("NOTE_FONT", r"C:\Windows\Fonts\arial.ttf"))
             name = titlu + ("_cu_note" if cu_note else "") + ".pdf"

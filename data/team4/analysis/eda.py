@@ -1,18 +1,18 @@
-"""EDA + teste statistice pe datele Eurostat pentru România (2022–2026).
+"""EDA + statistical tests on Eurostat data for Romania (2022–2026).
 
-Rulare: analysis/.venv/bin/python analysis/eda.py
-Ieșiri: analysis/eda/*.png, *.csv, eda_rezultate.json
+Run: analysis/.venv/bin/python analysis/eda.py
+Outputs: analysis/eda/*.png, *.csv, eda_rezultate.json
 
-E1  Evoluția cererilor de azil și compoziția pe cetățenii
-E2  Schimbarea compoziției pe ani: chi-pătrat, V Cramér, reziduuri standardizate, HHI
-E3  Structura demografică (sex, minori): trend Cochran–Armitage, IC Wilson
-E4  Cereri ulterioare (subsequent) vs prima cerere
-E5  Decizii: rata de recunoaștere pe trimestre și pe cetățenii; GLM binomial
-E6  Cereri în curs (backlog): raport stoc / flux lunar, trend Theil–Sen
-E7  Protecția temporară: compoziție pe sex și vârstă, ponderea UA
-E8  Sezonalitate: descompunere STL, Kruskal–Wallis pe luni
-E9  Calitatea datelor diseminate: rotunjire, aditivitate (părțile ≠ totalul)
-E10 Stoc PT vs cumul raportat de IGI (comparație la date fixe)
+E1  Asylum applications over time and their composition by citizenship
+E2  Change in composition by year: chi-square, Cramér's V, standardised residuals, HHI
+E3  Demographic structure (sex, minors): Cochran–Armitage trend, Wilson CI
+E4  Subsequent applications vs first applications
+E5  Decisions: recognition rate by quarter and by citizenship; binomial GLM
+E6  Pending cases (backlog): stock / monthly flow ratio, Theil–Sen trend
+E7  Temporary protection: composition by sex and age, share of UA citizens
+E8  Seasonality: STL decomposition, Kruskal–Wallis by month
+E9  Quality of the disseminated data: rounding, additivity (parts ≠ total)
+E10 TP stock vs the cumulative count reported by IGI (comparison at fixed dates)
 """
 import json, os
 
@@ -67,7 +67,7 @@ def cramers_v(tab):
     return chi2, p, dof, np.sqrt(chi2 / (n * (min(r, k) - 1))), exp
 
 
-# ------------------------------------------------------------------ încărcare
+# ------------------------------------------------------------------ loading
 app = pd.read_csv("eurostat_RO/migr_asyappctzm_RO_linear.csv", usecols=["citizen", "sex", "applicant", "age", "TIME_PERIOD", "OBS_VALUE"])
 app["date"] = pd.to_datetime(app.TIME_PERIOD)
 app["year"] = app.date.dt.year
@@ -79,7 +79,7 @@ A = app[(app.sex == "T") & (app.age == "TOTAL") & (app.applicant == "TOTAL")]
 tot_m = A[A.citizen == "TOTAL"].set_index("date").OBS_VALUE.sort_index()
 cit = A[~A.citizen.isin(AGG)]
 
-# ------------------------------------------------------------------ E1 evoluție + compoziție
+# ------------------------------------------------------------------ E1 trend + composition
 top = cit.groupby("citizen").OBS_VALUE.sum().nlargest(7).index.tolist()
 piv = cit.assign(c=np.where(cit.citizen.isin(top), cit.citizen, "Altele")).pivot_table(index="date", columns="c", values="OBS_VALUE", aggfunc="sum").fillna(0)
 piv = piv[top + ["Altele"]]
@@ -92,7 +92,7 @@ R["E1"] = {"total_2022_2026": int(tot_m.sum()), "pe_an": {int(k): int(v) for k, 
            "top7": {nm(c): int(cit[cit.citizen == c].OBS_VALUE.sum()) for c in top},
            "maxim_lunar": [str(tot_m.idxmax().date()), int(tot_m.max())]}
 
-# ------------------------------------------------------------------ E2 compoziție pe ani: chi-pătrat
+# ------------------------------------------------------------------ E2 composition by year: chi-square
 top10 = cit.groupby("citizen").OBS_VALUE.sum().nlargest(10).index
 ct = cit.assign(c=np.where(cit.citizen.isin(top10), cit.citizen, "Altele")).pivot_table(index="year", columns="c", values="OBS_VALUE", aggfunc="sum").fillna(0)
 chi2, p, dof, V, exp = cramers_v(ct.values)
@@ -115,7 +115,7 @@ sex_y = S[S.age == "TOTAL"].pivot_table(index="year", columns="sex", values="OBS
 age_y = S[S.sex == "T"].pivot_table(index="year", columns="age", values="OBS_VALUE", aggfunc="sum")
 fem = sex_y["F"] / (sex_y["F"] + sex_y["M"])
 minors = age_y["Y_LT18"] / age_y["TOTAL"]
-# Cochran–Armitage pentru trend în proporții (implementare standard)
+# Cochran–Armitage test for trend in proportions (standard implementation)
 
 
 def cochran_armitage(k, n, x):
@@ -146,7 +146,7 @@ F = app[(app.citizen == "TOTAL") & (app.sex == "T") & (app.age == "TOTAL")].pivo
 R["E4"] = {"pondere_ulterioare": {int(y): float(r["SSEQ"] / r["TOTAL"]) if r["TOTAL"] else 0 for y, r in F.iterrows()},
            "ulterioare_total": int(F["SSEQ"].sum()), "prima_total": int(F["FRST"].sum())}
 
-# ------------------------------------------------------------------ E5 decizii și rata de recunoaștere
+# ------------------------------------------------------------------ E5 decisions and recognition rate
 D = dec[(dec.sex == "T") & (dec.age == "TOTAL")]
 Dt = D[D.citizen == "TOTAL"].pivot_table(index="TIME_PERIOD", columns="decision", values="OBS_VALUE")
 Dt["rr"] = Dt["POS"] / Dt["TOTAL"]
@@ -155,8 +155,8 @@ Dc = D[~D.citizen.isin(AGG)].pivot_table(index="citizen", columns="decision", va
 Dc = Dc[Dc.TOTAL >= 100].sort_values("TOTAL", ascending=False)
 Dc["rr"] = Dc.POS / Dc.TOTAL
 Dc["rfg_share_of_pos"] = Dc.POS_RFG / Dc.POS.replace(0, np.nan)
-# GLM quasi-binomial (supradispersie): rata de recunoaștere ~ cetățenie + an, TOATE cetățeniile cu >=100 decizii
-# (un top-10 e instabil: SD și LK au același volum, 330, dar rate de 67% vs 0%)
+# quasi-binomial GLM (over-dispersion): recognition rate ~ citizenship + year, ALL citizenships with >=100 decisions
+# (a top-10 cut is unstable: SD and LK have the same volume, 330, but rates of 67% vs 0%)
 _d = D[~D.citizen.isin(AGG | {"STLS"}) & D.decision.isin(["TOTAL", "POS"])].pivot_table(index=["citizen", "TIME_PERIOD"], columns="decision", values="OBS_VALUE").reset_index().fillna(0)
 _keep = _d.groupby("citizen").TOTAL.sum(); _keep = _keep[_keep >= 100].index
 glm_df = _d[_d.citizen.isin(_keep) & (_d.TOTAL > 0)].assign(year=lambda x: x.TIME_PERIOD.str[:4].astype(int),
@@ -206,7 +206,7 @@ ax[1].plot(ratio.index, ratio.values, color=PAL[2]); ax[1].set_ylabel("months of
 ax[1].set_title(f"Relative backlog (Kendall τ={kt.statistic:.2f}, p={kt.pvalue:.1e})")
 save(fig, "E6_backlog.png")
 
-# ------------------------------------------------------------------ E7 protecție temporară – structură
+# ------------------------------------------------------------------ E7 temporary protection – structure
 T_ = tp[tp.citizen == "TOTAL"]
 tsx = T_[T_.age == "TOTAL"].pivot_table(index="TIME_PERIOD", columns="sex", values="OBS_VALUE")
 tag = T_[T_.sex == "T"].pivot_table(index="TIME_PERIOD", columns="age", values="OBS_VALUE")
@@ -223,7 +223,7 @@ ax.plot(idx, ua_share.reindex(tsx.index).values * 100, color=PAL[0], label="% UA
 ax.set_ylim(0, 105); ax.legend(frameon=False); ax.set_title("E7. Profile of temporary protection beneficiaries (Eurostat)")
 save(fig, "E7_PT_structura.png")
 
-# ------------------------------------------------------------------ E8 sezonalitate (STL pe log)
+# ------------------------------------------------------------------ E8 seasonality (STL on log)
 y = np.log1p(tot_m.asfreq("MS"))
 stl = STL(y, period=12, robust=True).fit()
 resid_season = (y - stl.trend)
@@ -237,7 +237,7 @@ ax[1].plot(y.index, np.expm1(stl.trend), color=PAL[1]); ax[1].set_ylabel("trend"
 ax[2].bar(y.index, stl.seasonal, width=20, color=PAL[2]); ax[2].set_ylabel("seasonal (log)")
 save(fig, "E8_STL.png")
 
-# ------------------------------------------------------------------ E9 calitatea datelor: rotunjire și aditivitate
+# ------------------------------------------------------------------ E9 data quality: rounding and additivity
 mult5 = float((app.OBS_VALUE % 5 == 0).mean())
 At = app[(app.age == "TOTAL") & (app.applicant == "TOTAL")]
 sx = At.pivot_table(index=["citizen", "TIME_PERIOD"], columns="sex", values="OBS_VALUE", aggfunc="sum")

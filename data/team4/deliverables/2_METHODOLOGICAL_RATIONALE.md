@@ -8,12 +8,12 @@
 D5 and D6 come from the standards, not from the pilot: the Background paper asks for *documented* release, and IROSS §338 asks for publication online with detailed metadata at regular intervals. The pilot shows why: the IGI open asylum file is structured, monthly and openly licensed, yet silently covers only Ukrainian citizens (20 of 22 months; McNemar p_Holm = 0.0003). D5 scores metadata as *correct*, not just present; D6 checks the figure against Eurostat for the same concept.
 
 **Four scoring rules, and why.**
-1. **One defect, one component:** format and licence in D2, lateness in D3, breakdowns in D4, a wrong label in D5, a differing figure in D6, findability in D7, so no defect is counted twice.
+1. **One defect, one component:** format and licence in D2, lateness in D3, breakdowns in D4, a wrong label in D5, a differing figure in D6, findability in D7.
 2. **A fixed denominator of 6 statistics, unpublished = 0 on every element** (ODIN's hierarchy). A denominator of published statistics only is not monotone: one more weak release can lower the score (tested: Bulgaria 53.7 → 51.2).
 3. **Coverage:** a release is credited by the share of the population it covers, so a file for 38.5% of applicants counts as 38.5% of a release.
-4. **Timeliness by periodicity:** lag thresholds of 30, 45 and 90 days for monthly, quarterly and annual statistics, as required by Reg. 862/2007 (amended by 2020/851); one threshold for all would be wrong for annual data.
+4. **Timeliness by periodicity:** lag thresholds of 30, 45 and 90 days for monthly, quarterly and annual statistics (Reg. 862/2007, amended by 2020/851).
 
-**How it builds on existing frameworks.** **ODIN:** openness elements, the 0–100 scale, the coverage hierarchy. **World Bank SPI pillar 2** and **GSBPM phase 7:** release practices and outcomes. **EGRISS:** IRRS and IROSS give the populations and breakdowns; IRIS adds IDPs (S7) only where a country has them. Citizenship is never treated as status. **PARIS21** concerns financing (SDG 17.18.3), so it is used in the bonus. **What we add:** coverage by EGRISS group, metadata tested for correctness, coherence with the reference, and a do-no-harm flag.
+**How it builds on existing frameworks.** **ODIN:** openness elements, the 0–100 scale, the coverage hierarchy. **World Bank SPI pillar 2** and **GSBPM phase 7:** release practices and outcomes. **EGRISS:** IRRS and IROSS give the populations and breakdowns; IRIS adds IDPs (S7) only where a country has them. Citizenship is never treated as status. **PARIS21** (financing) is used in the bonus. **What we add:** coverage by EGRISS group, metadata tested for correctness, coherence with the reference, and a do-no-harm flag.
 
 **Protection as a flag, not a score.** More data cannot compensate for an identification risk, so small cells (1–4 persons) are reported beside D4 and never added. Justified suppression or rounding is never penalised.
 
@@ -26,6 +26,6 @@ D5 and D6 come from the standards, not from the pilot: the Background paper asks
 4. **Expert rating of portals:** replaced by rule-based coding with evidence for each code.
 5. **Search-rank metrics (MRR, Recall@k):** not reproducible across time, place and user; kept as a diagnostic.
 
-**Aggregation and categories.** The score is the mean of the 3 indicators, so an indicator's weight does not depend on how many components it has. Weights drive about 90% of the uncertainty (Sobol), so we tested other rules: geometric mean 29.0, Mazziotta–Pareto 25.1; Romania stays “low”. The arithmetic mean is the most favourable to Romania and is kept for transparency. The 25/50/75 bands are IncNav conventions, so we report P(score ≥ 50) directly: 0.07 for Romania (35.5; 90% interval 19.2–51.4).
+**Aggregation and categories.** The score is the mean of the 3 indicators, so an indicator's weight does not depend on how many components it has. Weights drive about 90% of the uncertainty (Sobol), so we tested other rules: geometric mean 29.0, Mazziotta–Pareto 25.1; Romania stays “low”. The arithmetic mean is the most favourable to Romania and is kept for transparency. It is compensatory (one severe defect alone still leaves 83–89 in synthetic tests), so the non-compensatory IncNav-X measure U is reported beside it. The 25/50/75 bands are IncNav conventions, so we report P(score ≥ 50) directly: 0.07 for Romania (35.5; 90% interval 19.2–51.4).
 
 **What we do not claim.** This is not an official IncNav assessment. We do not say the temporary-protection series is wrong, only that its two official definitions contradict each other. Convergent validity is not shown: no external measure of dissemination for these populations exists, and the SPI check is inconclusive (ρ = −0.07, n = 30).

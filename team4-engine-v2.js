@@ -1,8 +1,8 @@
-/* Statonauts · metodologia v2.2 (01.12.2026: acoperirea publicării, praguri de întârziere pe periodicitate; v2 din 30.11.2026).
-   Aceleași reguli ca data/team4/analysis/v2/metodologie_v2.py; codurile vin din data/team4/analysis/v2/coduri_v2.json.
-   Baseline-ul v1 (team4-engine.js, 49,8) rămâne neschimbat.
-   Regula „un defect, o componentă”; numitorul = cele 6 statistici aplicabile (monoton: a publica mai mult nu scade scorul);
-   scorul = media celor 3 indicatori; necunoscut ≠ 0 (0,5, mijlocul intervalului, cu limite raportate). */
+/* Statonauts · methodology v2.2 (01.12.2026: publication coverage, lag thresholds by periodicity; v2 of 30.11.2026).
+   The same rules as data/team4/analysis/v2/metodologie_v2.py; the codes come from data/team4/analysis/v2/coduri_v2.json.
+   The v1 baseline (team4-engine.js, 49.8) stays unchanged.
+   The rule "one defect, one component"; the denominator = the 6 applicable statistics (monotone: publishing more does not lower the score);
+   the score = the mean of the 3 indicators; unknown ≠ 0 (0.5, the midpoint, with bounds reported). */
 function createTeam4EngineV2() {
   const S = ['S1', 'S2', 'S3', 'S4', 'S5', 'S6'];
   const DIMS = ['sex', 'age', 'cit', 'loc', 'dis'];
@@ -12,9 +12,9 @@ function createTeam4EngineV2() {
   const r1 = x => Math.floor(x * 10 + 0.5 + 1e-9) / 10;  // la fel ca rh() din metodologie_v2.py
   const pts = (n, r) => { const d = Math.abs((n - r) / r * 100); return d <= 2 ? 1 : d <= 5 ? 0.5 : 0; };
   const d4stat = c => { const app = DIMS.filter(k => c.d4[k] !== 'n/a'); return app.reduce((a, k) => a + TRI[c.d4[k]], 0) / app.length; };
-  /* D6 pe 6 locuri fixe (S1, S2, S5 × 2024, 2025): nepublicat sau necomparabil = 0; neverificat de noi = necunoscut. */
+  /* D6 on 6 fixed slots (S1, S2, S5 × 2024, 2025): not published or not comparable = 0; not checked by us = unknown. */
   function d6(T, fill) {
-    // un loc (statistică, an) se numără o singură dată: duplicatele nu schimbă scorul
+    // a slot (statistic, year) counts only once: duplicates do not change the score
     const seen = {}, uniq = T.d6_nucleu.filter(x => { const k = x[0] + '|' + x[1]; if (seen[k]) return false; seen[k] = 1; return true; });
     const done = uniq.map(x => pts(x[2], x[3])), miss = (T.d6_lipsa || []).filter(x => { const k = x[0] + '|' + x[1]; if (seen[k]) return false; seen[k] = 1; return true; });
     const unk = miss.filter(x => x[2] === 'neverificat').length;
@@ -23,12 +23,12 @@ function createTeam4EngineV2() {
   function score(T, opts) {
     opts = opts || {};
     const fill = opts.fill == null ? 'medie' : opts.fill, st = T.statistici;
-    // S7 (IDP) intră doar unde se aplică; atunci numitorul e 7. opts.core6 dă scorul pe nucleul comun de 6, pentru comparații.
+    // S7 (IDPs) counts only where it applies; the denominator is then 7. opts.core6 gives the score on the common core of 6, for comparisons.
     const SS = S.concat(!opts.core6 && st.S7 && st.S7.aplicabil ? ['S7'] : []), N = SS.length;
     const pub = SS.filter(k => st[k].p);
-    const u = fill === 'medie' ? 0.5 : fill; // necunoscut = 0,5 (monoton), cu limitele 0 și 1
+    const u = fill === 'medie' ? 0.5 : fill; // unknown = 0.5 (monotone), with bounds 0 and 1
     const val = (r, f) => r[f] != null ? r[f] : u;
-    // v2.2: o proprietate se creditează pe publicarea care o are, înmulțită cu acoperirea ei din populația statisticii
+    // v2.2: a property is credited on the release that has it, multiplied by its coverage of the statistic's population
     const credit = (k, q) => { const c = st[k], b = (c.cov != null ? c.cov : 1) * q(c); return c.full ? Math.max(b, q(c.full)) : b; };
     const den = opts.conditional ? pub.length : N;
     const v = {
@@ -72,7 +72,7 @@ function createTeam4EngineV2() {
       T.d6_lipsa = (T.d6_lipsa || []).map(x => (x[0] === 'S2' && x[2] === 'nepublicat') ? [x[0], x[1], 'neverificat'] : x);
     }],
     ['IGI + Eurostat', 'D6', T => { T.d6_nucleu = T.d6_nucleu.map(x => x[0] === 'S1' ? [x[0], x[1], x[3], x[3], 'reconciliat'] : x); }],
-    // 15–18 (01.12.2026): golurile rămase după primele 14; Eurostat are S2, S3, S5 pe cetățenie, sex și vârstă, dar S4 (migr_resvalid) fără sex și vârstă
+    // 15–18 (01.12.2026): the gaps left after the first 14; Eurostat has S2, S3, S5 by citizenship, sex and age, but S4 (migr_resvalid) without sex and age
     ['IGI', 'D4', T => { ['S1', 'S2', 'S3', 'S4', 'S5'].forEach(k => { const c = T.statistici[k]; if (c.p) { c.d4.sex = 'yes'; c.d4.age = 'yes'; } }); }],
     ['IGI', 'D4', T => { ['S3', 'S4'].forEach(k => { const c = T.statistici[k]; if (c.p && c.d4.cit !== 'n/a') c.d4.cit = 'yes'; }); }],
     ['INS', 'D4', T => { const c = T.statistici.S6; if (c.p) c.d4.age = 'yes'; }],

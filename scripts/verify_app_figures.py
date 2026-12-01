@@ -28,6 +28,18 @@ f1 = lambda x: f"{x:.1f}"
 EXPECT = {"RO score": f1(ro["scor"]), "BG score": f1(V2["tari"]["BG"]["scor"]), "PL score": f1(V2["tari"]["PL"]["scor"]),
           "RO interval": f"{f1(ro['monte_carlo_90'][0])}–{f1(ro['monte_carlo_90'][1])}",
           **{k: f1(v) for k, v in ro["indicatori"].items()}}
+# Figures that specific pages must show, read from the result files (not only the headline values).
+CH = json.loads((ROOT / "data/team4/analysis/v2/diagnostic_channel_RO.json").read_text(encoding="utf-8"))
+TW = json.loads((ROOT / "data/team4/analysis/incnav_x/results/twin.json").read_text(encoding="utf-8"))["shapley"]
+chan = [("channel national", str(CH["national"]["index"])), ("channel international", str(CH["international"]["index"])),
+        ("channel gap", str(CH["gap_points"]))]
+comps = [(k, f1(v)) for k, v in ro["componente"].items()]
+REQUIRE = {
+    "laborator.html": [("RO score", f1(ro["scor"]))] + comps + chan + [("RO interval", EXPECT["RO interval"])],
+    "metodologie.html": [("RO score", f1(ro["scor"]))] + chan,
+    "politici.html": [(f"Shapley #{x['interventie']}", f"+{x['Shapley_S']:.2f}") for x in TW if x["Shapley_S"]],
+    "juriu.html": [("RO score", f1(ro["scor"])), ("RO interval", EXPECT["RO interval"]), ("P(>=50)", f"{ro['P_peste_50']:.2f}")],
+}
 LABEL = re.compile(r"v1|v2\b|v2\.1|baseline|histor|earlier|previous|before|old|was |withdrawn|archiv|record", re.I)
 STALE = [r"49[.,]8", r"45[.,]7", r"43[.,]7", r"88[.,]8", r"97[.,]1", r"39[.,]7\s*[–-]\s*58[.,][89]",
          r"\bD2\D{0,8}25\b", r"\bD3\D{0,8}66[.,]7", r"\bD4\D{0,8}30\b", r"\bD5\D{0,8}64[.,]3", r"\bD6\D{0,8}46[.,]2"]
@@ -60,10 +72,13 @@ with sync_playwright() as p:
         words = [w for w in RO_WORD.findall(txt) if isinstance(w, str)]
         rows = re.findall(RO_WORD, txt)
         ro_words = sorted({(w if isinstance(w, str) else w[0]) for w in RO_WORD.finditer(txt) for w in [w.group(0)]} - NAMES)
-        bad = bool(stale or errs)
+        missing = [f"{k} {v}" for k, v in REQUIRE.get(page, []) if v not in txt]
+        bad = bool(stale or errs or missing)
         problems += bad
         print(f"\n== {page}: headline values {sorted(found)}; unlabelled older values {len(stale)}; "
               f"Romanian words {len(ro_words)}; page errors {len(errs)}")
+        for m in missing:
+            print("   expected figure not shown:", m)
         for s in stale[:6]:
             print("   older value without a label:", s)
         if ro_words:

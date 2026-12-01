@@ -4,13 +4,13 @@ function createTeam4Engine(D){
   const DIMS = [["sex", "Sex"], ["age", "Age, standard classes"], ["cit", "Citizenship / country of origin"], ["loc", "Sub-national location"], ["dis", "Disability (e.g. Washington Group)"]];
   const META = [["pop", "Definition of the population covered"], ["concept", "Statistical concept & unit (flow or stock)"], ["period", "Reference period"], ["producer", "Producer"], ["date", "Release date"], ["licence", "Open licence"], ["method", "Methodology, notes or contact"]];
   const FIND = [["link", "Producer's statistics page links to the datasets"], ["portal", "Datasets listed on the national open-data portal"], ["nso", "National statistics office publishes these statistics"], ["calendar", "Release calendar announced in advance"], ["stable_site", "Producer website reachable on repeated checks"], ["stable_portal", "Open-data portal reachable on repeated checks"]];
-  /* 3 indicatori, fiecare cu componentele lui. I1 și I2 urmează cei doi indicatori ilustrativi din Background paper IncNav; I3 răspunde la întrebările „cât de des” și „cât de detaliat” din Task Outline. */
+  /* 3 indicators, each with its components. I1 and I2 follow the two illustrative indicators of the IncNav Background paper; I3 answers the Task Outline questions "how often" and "how detailed". */
   const GROUPS = [
     { code: "I1", ro: "Disponibilitate și găsire", en: "Availability and findability", parts: ["D1", "D7"], q_ro: "Statisticile există pe canalul național și pot fi găsite?", q_en: "Do the statistics exist on the national channel and can they be found?" },
     { code: "I2", ro: "Format deschis și documentat", en: "Open, documented format", parts: ["D2", "D5", "D6"], q_ro: "Se pot descărca într-un format deschis, cu definiții, și se potrivesc cu referința?", q_en: "Can they be downloaded in an open format, with definitions, and do they match the reference?" },
     { code: "I3", ro: "Actualitate și detaliu", en: "Timeliness and detail", parts: ["D3", "D4"], q_ro: "Sunt la zi și defalcate pe sex, vârstă, cetățenie, loc, dizabilitate?", q_en: "Are they up to date and broken down by sex, age, citizenship, location, disability?" }
   ];
-  /* Statonauts (codebook L2): „protected” = defalcare publicată, cu celule suprimate după o regulă documentată; contează ca „yes”, ca protecția să nu fie penalizată. */
+  /* Statonauts (codebook L2): "protected" = a breakdown published with cells suppressed by a documented rule; it counts as "yes", so that protection is not penalised. */
   const TRI = { yes: 1, protected: 1, partial: 0.5, no: 0 };
   const KEY = "incnav-dissemination-tool-v2";
   const cohType = { "coerent": "aligned", "diferență minoră (2–5%)": "aligned", "diferență neexplicată (>5%)": "aligned", "coerent doar cu o definiție nepublicată": "undocumented", "conflict de concept": "different", "concepte diferite": "different" };
@@ -46,8 +46,8 @@ function createTeam4Engine(D){
     const hasStruct = app.some(([k]) => best(k) >= 2);
     const reg = st.exp > 0 ? Math.min(1, st.pub / st.exp) : 0;
     const d3raw = hasStruct ? 100 * (0.5 * lagScore(+st.lag) + 0.5 * reg) : 0;
-    // Statonauts: regula ODIN (fișa ODD 17.18.1) – un element de calitate nu poate depăși acoperirea.
-    // Actualitatea se măsoară doar pe seriile care există, deci e plafonată la disponibilitate (D1).
+    // Statonauts: the ODIN rule (SDG 17.18.1 metadata sheet) – a quality element cannot exceed coverage.
+    // Timeliness is measured only on the series that exist, so it is capped at availability (D1).
     const d3 = Math.min(d3raw, d1);
     const d4 = 100 * DIMS.reduce((a, [k]) => a + TRI[st.dims[k]], 0) / DIMS.length;
     const d5 = 100 * META.reduce((a, [k]) => a + TRI[st.meta[k]], 0) / META.length;
@@ -57,7 +57,7 @@ function createTeam4Engine(D){
     const r1 = x => x == null ? null : Math.round(x * 10) / 10;  // same rounding as analysis/pipeline.py
     const v = { D1: r1(d1), D2: r1(d2), D3: r1(d3), D4: r1(d4), D5: r1(d5), D6: r1(d6), D7: r1(d7) };
     const vals = Object.values(v).filter(x => x != null);
-    // Statonauts: cele 7 componente sunt grupate în 3 indicatori (I1–I3). Scorul rămâne media celor 7 componente.
+    // Statonauts: the 7 components are grouped into 3 indicators (I1–I3). The score stays the mean of the 7 components.
     const grp = {};
     GROUPS.forEach(g => { const xs = g.parts.map(p => v[p]).filter(x => x != null); grp[g.code] = xs.length ? r1(xs.reduce((a, b) => a + b, 0) / xs.length) : null; });
     return { ind: v, groups: grp, dim: vals.reduce((a, b) => a + b, 0) / vals.length, hasStruct, d3raw: r1(d3raw) };
@@ -79,7 +79,7 @@ function createTeam4Engine(D){
     ["INS", "Publish in TEMPO the annual stateless count it already sends to Eurostat; explain how it differs from the census figure (61 vs 297)", "D2 · D6 · D7", st => { st.find.nso = "yes"; st.core.S6.a = 3; align(st, "Stateless persons 2021"); align(st, "Stateless persons (INS"); }],
     ["IGI / MAI", "Keep the statistics pages reliably reachable (intermittent 502 errors during collection)", "D7", st => { st.find.stable_site = "yes"; }],
     ["IGI + INS", "Collect and publish a disability breakdown (Washington Group short set)", "D4", st => { st.dims.dis = "yes"; }],
-    // Statonauts, 28.11.2026: cele două goluri rămase după primele 12 intervenții (D2 83,3 și D6 96,2). Ambele sunt doar publicare.
+    // Statonauts, 28.11.2026: the two gaps left after the first 12 interventions (D2 83.3 and D6 96.2). Both are publication only.
     ["IGI", "Publish first-instance asylum decisions monthly as open data, by decision type and citizenship (today only in the annual evaluation PDF)", "D2", st => { st.core.S2.c = 3; }],
     ["IGI + Eurostat", "Reconcile the annual asylum totals with Eurostat and publish the explanation (Dublin cases, revisions)", "D6", st => { st.coh.forEach(c => { if (c.label.startsWith("Asylum applications 20")) { c.type = "aligned"; c.nat = c.ref; } }); }],
   ];

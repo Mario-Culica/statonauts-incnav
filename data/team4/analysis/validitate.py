@@ -1,12 +1,12 @@
-"""Validitatea indicatorilor: măsoară ce spun că măsoară? (criteriul 1 din fișa de jurizare)
+"""Validity of the indicators: do they measure what they claim? (criterion 1 of the scoring sheet)
 
-Validitate convergentă: scorul nostru automat de diseminare FDP pe țări ar trebui să coreleze POZITIV,
-  dar nu perfect, cu performanța generală a sistemului statistic (World Bank SPI, pilonul 2 „data services”).
-Validitate discriminantă: corelația ar trebui să fie mai slabă cu piloni fără legătură cu diseminarea
-  (pilonul 4 „data sources”) decât cu pilonul 2.
-Valoare adăugată IncNav: țări cu sistem statistic general puternic pot avea totuși o diseminare slabă pentru
-  persoanele strămutate – asta e exact ce nu vede SPI.
-Rulare: analysis/.venv/bin/python analysis/validitate.py   (după analysis/comparatie_tari.py)
+Convergent validity: our automated cross-country score for FDP dissemination should correlate POSITIVELY,
+  but not perfectly, with the general performance of the statistical system (World Bank SPI, pillar 2 "data services").
+Discriminant validity: the correlation should be weaker with pillars unrelated to dissemination
+  (pillar 4 "data sources") than with pillar 2.
+IncNav added value: countries with a strong general statistical system can still disseminate poorly for
+  displaced persons – exactly what SPI does not see.
+Run: analysis/.venv/bin/python analysis/validitate.py   (after analysis/comparatie_tari.py)
 """
 import csv, json, os
 
@@ -35,7 +35,7 @@ spi = pd.read_csv("comparatie_tari/worldbank_SPI_31_tari_accesat_2026-11-24.csv"
 spi = spi[spi.an == spi[spi.valoare.notna()].an.max()].pivot_table(index="iso3", columns="indicator", values="valoare")
 an_spi = int(pd.read_csv("comparatie_tari/worldbank_SPI_31_tari_accesat_2026-11-24.csv").query("valoare == valoare").an.max())
 
-# scor compozit IncNav automat (0–100): media componentelor disponibile; țările fără niciun set primesc 0 la acoperire
+# automatic IncNav composite score (0–100): the mean of the available components; countries with no dataset get 0 on coverage
 X = pd.DataFrame(index=P.index)
 X["D1_acoperire"] = P.acoperire_statistici_baza * 100
 X["D2_format"] = P.pondere_machine_readable * 100
@@ -70,11 +70,11 @@ for col, lab in [("IQ.SPI.PIL2", "SPI pilonul 2 – servicii de date (convergent
 R["corelatii_compozit"] = res
 # componente individuale vs pilonul 2
 R["componente_vs_PIL2"] = {c: dict(zip(["rho", "p", "CI95"], rho_ci(D[c].fillna(0), D["IQ.SPI.PIL2"]))) for c in ["D1_acoperire", "D2_format", "D3_actualitate", "D5_MQA"]}
-# NSO publică vs SPI
+# NSO publishes vs SPI
 a = D[D.NSO_publica == 1]["IQ.SPI.OVRL"]; b = D[D.NSO_publica == 0]["IQ.SPI.OVRL"]
 mw = stats.mannwhitneyu(a, b, alternative="greater")
 R["NSO_publica_vs_SPI"] = {"n_da": int(len(a)), "n_nu": int(len(b)), "median_SPI_da": float(a.median()), "median_SPI_nu": float(b.median()), "MW_p_unilateral": float(mw.pvalue)}
-# valoarea adăugată: reziduuri – țări unde diseminarea FDP e mult sub ce ar prezice SPI
+# added value: residuals – countries where FDP dissemination is well below what SPI would predict
 fit = np.polyfit(D["IQ.SPI.PIL2"], D.compozit, 1)
 D["rezidual"] = D.compozit - np.polyval(fit, D["IQ.SPI.PIL2"])
 R["regresie_compozit_pe_PIL2"] = {"panta": float(fit[0]), "intercept": float(fit[1])}

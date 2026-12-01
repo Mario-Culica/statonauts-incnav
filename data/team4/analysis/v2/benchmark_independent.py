@@ -1,12 +1,12 @@
-"""Benchmark independent (set de test): alte țări (Bulgaria, Polonia), alte semințe, trei niveluri de zgomot și scenarii noi.
-Detectorii sunt înghețați: aceleași reguli și praguri ca în benchmark_injectii.py (setul de dezvoltare, România). Se schimbă doar
-de unde vin seria de referință și subpopulația. Nimic nu se ajustează pe acest set.
-Varianta „v2.2” a regulii lunare a fost aleasă pe setul de DEZVOLTARE (vezi analiza alarmelor false din acest script, pe România),
-apoi evaluată aici o singură dată.
-Datele: seriile Eurostat arhivate pe 28.11.2026 (pilot/eurostat): cereri lunare total și cetățeni ucraineni (migr_asyappctzm),
-cereri first-time (migr_asyappctza_frst, anual), stocul (migr_asytpsm) și înregistrările (migr_asytpfm) de protecție temporară.
-REZULTATELE DESCRIU METODELE, NU ȚĂRILE: cazurile sunt construite.
-Rulare: python benchmark_independent.py <dosar_eurostat_pilot> <dosar_eurostat_RO> <dosar_iesire>"""
+"""Independent benchmark (test set): other countries (Bulgaria, Poland), other seeds, three noise levels and new scenarios.
+The detectors are frozen: the same rules and thresholds as in benchmark_injectii.py (the development set, Romania). Only
+the source of the reference series and of the subpopulation changes. Nothing is tuned on this set.
+The “v2.2” variant of the monthly rule was chosen on the DEVELOPMENT set (see the false-alarm analysis in this script, on Romania),
+then evaluated here once.
+Data: the Eurostat series archived on 28.11.2026 (pilot/eurostat): monthly applications, total and Ukrainian citizens (migr_asyappctzm),
+first-time applications (migr_asyappctza_frst, annual), the temporary-protection stock (migr_asytpsm) and registrations (migr_asytpfm).
+THE RESULTS DESCRIBE THE METHODS, NOT THE COUNTRIES: the cases are constructed.
+Run: python benchmark_independent.py <eurostat_pilot_folder> <eurostat_RO_folder> <output_folder>"""
 import json
 import os
 import random
@@ -38,7 +38,7 @@ for c in ("BG", "PL"):
     print(c, len(tot), "luni de cereri;", len(st), "luni de protecție temporară")
 
 
-# ---------------------------------------------------------------- detectori înghețați (aceleași reguli și praguri ca setul de dezvoltare)
+# ---------------------------------------------------------------- frozen detectors (the same rules and thresholds as the development set)
 def ours(rel, monthly_rule="v2.1"):
     f = {}
     ref, s = np.asarray(rel["ref"], float), np.asarray(rel["serie"], float)
@@ -52,7 +52,7 @@ def ours(rel, monthly_rule="v2.1"):
             f["D6"] = "diferență anuală"
     if monthly_rule == "v2.1":
         bad = [i for i in keep if abs(s[i] - ref[i]) > max(2.5, .05 * ref[i]) and not (rel["suprimat"] and ref[i] < 5)]
-    else:  # v2.2 (aleasă pe setul de dezvoltare): o lună e semnalată doar dacă depășește și limita de rotunjire, și 10%
+    else:  # v2.2 (chosen on the development set): a month is flagged only if it exceeds both the rounding bound and 10%
         bad = [i for i in keep if abs(s[i] - ref[i]) > max(2.5 * 2, .10 * ref[i]) and not (rel["suprimat"] and ref[i] < 5)]
     if bad and "D6" not in f:
         f["D6"] = "lună în afara toleranței"
@@ -100,12 +100,12 @@ def release(c, kind, rng, nrng, noise):
         rel["serie"] = np.round(D["ua"] * (1 + nrng.normal(0, noise, n)))
     elif kind == "schimbare_temporara_definitie":
         s0 = rng.randint(4, n - 6); L = rng.randint(2, 5); rel["serie"][s0:s0 + L] = D["ua"][s0:s0 + L]
-    elif kind.startswith("stoc_flux_cumul"):  # cumulul REAL al înregistrărilor, etichetat „stoc”
+    elif kind.startswith("stoc_flux_cumul"):  # the REAL cumulative count of registrations, labelled “stock”
         cum = D["stoc"][0] + np.cumsum(D["flux"]) - D["flux"][0]
         rel["serie"] = np.round(cum if "greu" not in kind else D["stoc"] + .3 * (cum - D["stoc"]))
     elif kind == "amestec_first_time":  # nou: cereri first-time prezentate ca total (≈ 3–12% mai mic)
         rel["serie"] = np.round(rel["serie"] * rng.uniform(.88, .97))
-    elif kind == "fisier_perioada_partiala":  # nou: lipsesc ultimele 3–6 luni (fișier rămas în urmă)
+    elif kind == "fisier_perioada_partiala":  # new: the last 3–6 months are missing (a file left behind)
         k = rng.randint(3, 6); rel["luni_lipsa"] = list(range(n - k, n)); rel["fisiere"] = n - k
     elif kind == "intarziere":
         rel["lag"] = rng.randint(31, 120)
@@ -120,7 +120,7 @@ def release(c, kind, rng, nrng, noise):
     elif kind == "revizie_legitima":
         for i in rng.sample(range(n), 2):
             rel["serie"][i] = round(rel["serie"][i] * rng.choice([1.03, .97]))
-    elif kind == "soc_real_ambele_serii":  # nou: un salt real, prezent și în referință (nu e defect)
+    elif kind == "soc_real_ambele_serii":  # new: a real jump, also present in the reference (not a defect)
         pass
     return rel
 
@@ -145,13 +145,13 @@ for seed, noise in ((101, .005), (202, .015), (303, .03)):
             "precizie": round(pr, 3), "recall": round(rc, 3), "F1": round(2 * pr * rc / (pr + rc), 3) if pr + rc else 0,
             "alarme_false": round(fp / (fp + tn), 3), "pe_tip": {k: round(v[0] / v[1], 2) for k, v in per.items()}}
 
-# ---------------------------------------------------------------- de unde vin alarmele false pe setul de DEZVOLTARE (România), regula lunară
+# ---------------------------------------------------------------- where the false alarms on the DEVELOPMENT set (Romania) come from, monthly rule
 a = pd.read_csv(os.path.join(SRC_RO, "migr_asyappctzm_RO_linear.csv"))
 ro = a[(a.applicant == "TOTAL") & (a.sex == "T") & (a.age == "TOTAL") & (a.citizen == "TOTAL")].set_index("TIME_PERIOD").OBS_VALUE.sort_index().values.astype(float)
 dev = np.random.default_rng(20261201)
 trig = {"v2.1": {"luni_mici_sub_50": 0, "luni_mari": 0}, "v2.2": {"luni_mici_sub_50": 0, "luni_mari": 0}}
 for _ in range(300):
-    s = np.round(np.round(ro * (1 + dev.normal(0, .015, len(ro)))) / 5) * 5  # rotunjire legitimă + zgomot
+    s = np.round(np.round(ro * (1 + dev.normal(0, .015, len(ro)))) / 5) * 5  # legitimate rounding + noise
     for rule in ("v2.1", "v2.2"):
         tol = (lambda r: max(2.5, .05 * r)) if rule == "v2.1" else (lambda r: max(5, .10 * r))
         for i in range(len(ro)):

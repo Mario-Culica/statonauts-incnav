@@ -1,5 +1,5 @@
-"""Caută în documentele-sursă (PDF/HTML din instantaneu) pasajele care confirmă sau infirmă afirmațiile metodologice ale proiectului.
-Scrie analysis/audit/verificare_surse.json cu fragmente scurte (≤ 300 de caractere) și pagina."""
+"""Searches the source documents (PDF/HTML in the snapshot) for passages that confirm or contradict the project's methodological claims.
+Writes analysis/audit/verificare_surse.json with short excerpts (≤ 300 characters) and the page."""
 import json
 import re
 import sys

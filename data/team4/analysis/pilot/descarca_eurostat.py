@@ -1,4 +1,4 @@
-"""Descarcă referințele Eurostat pentru pilot (API dissemination 1.0, JSON-stat) și le salvează brut."""
+"""Downloads the Eurostat references for the pilot (dissemination API 1.0, JSON-stat) and saves them raw."""
 import json, sys, urllib.request, os, hashlib
 sys.stdout.reconfigure(encoding="utf-8")
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "input")

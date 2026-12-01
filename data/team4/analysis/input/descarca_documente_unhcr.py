@@ -1,6 +1,6 @@
-"""Descarcă de pe data.unhcr.org cele 3 documente UNHCR din corpusul NLP și verifică amprenta SHA-256.
-Sunt publice (verificat 29.11.2026); copiile primite de la echipă sunt identice bit cu bit.
-Rulare din data/team4/: python analysis/input/descarca_documente_unhcr.py"""
+"""Downloads the 3 UNHCR documents of the NLP corpus from data.unhcr.org and checks their SHA-256 fingerprints.
+They are public (checked 29.11.2026); the copies received from the team are bit-for-bit identical.
+Run from data/team4/: python analysis/input/descarca_documente_unhcr.py"""
 import csv, hashlib, os, sys, urllib.request
 sys.stdout.reconfigure(encoding="utf-8")
 HERE = os.path.dirname(os.path.abspath(__file__))

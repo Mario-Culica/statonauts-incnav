@@ -118,7 +118,9 @@ python analysis/v2/score_coding_sheet_v2.py <your_sheet>.csv
 
 It prints D1–D7, I1–I3, the score, the category and the bounds when every unknown is set to 0 or 1, and writes `<your_sheet>_scores.json`. Categories are the IncNav bands, used as conventions: very high ≥ 75, high 50–74.9, low 25–49.9, very low < 25.
 
-For uncertainty, add the country's codes to `analysis/v2/metodologie_v2.py` (`TARI`) and run it: 20,000 Monte Carlo draws (Dirichlet weights, lag thresholds, D6 tolerance, partial codes 0.25–0.75, unknowns 0–1) and Sobol indices. Report P(score ≥ 50) rather than a single category whenever it is between 0.2 and 0.8. A second person codes the same cells blind (`recodare/`, Human Validation Lab task E) before the result is reported; report Cohen's κ.
+**The coding sheet is the authority for the codes.** `metodologie_v2.py` reads `coding_sheet_v2_RO_BG_PL_ai_assisted.csv` and, where a code there differs from the value embedded in the script (for example after the human check), uses the sheet and prints the change. To correct a code, edit the sheet and re-run the script.
+
+For uncertainty, add the country's block to `analysis/v2/metodologie_v2.py` (`TARI`) and its rows to the sheet, then run it: 20,000 Monte Carlo draws (Dirichlet weights, lag thresholds, D6 tolerance, partial codes 0.25–0.75, unknowns 0–1) and Sobol indices. Report P(score ≥ 50) rather than a single category whenever it is between 0.2 and 0.8. A second person codes the same cells blind (`recodare/`, Human Validation Lab task E) before the result is reported; report Cohen's κ.
 
 ### The diagnostic (outside the score)
 - **Channel C1–C4:** the same questions on 13 statistics, coded once for the national channel and once for the international one; computed in `explorator.html` (Romania: 48 vs 66; `analysis/v2/diagnostic_channel_RO.json`).

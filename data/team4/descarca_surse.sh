@@ -1,14 +1,14 @@
 #!/usr/bin/env bash
-# Descarcă documentele publice din DATE_BRUTE_manifest.csv (grupul 3: PDF și HTML ale instituțiilor)
-# și verifică fiecare fișier cu SHA-256 față de manifest.
+# Downloads the public documents in DATE_BRUTE_manifest.csv (group 3: institutions' PDF and HTML files)
+# and checks each file's SHA-256 against the manifest.
 # Rulare, din data/team4/:  bash descarca_surse.sh
-# Fișierele existente nu sunt rescrise. Rezultatul se scrie în descarcare_raport.csv.
+# Existing files are not overwritten. The result is written to descarcare_raport.csv.
 set -uo pipefail
 cd "$(dirname "$0")"
 command -v curl >/dev/null || { echo "Lipsește curl."; exit 1; }
 if command -v sha256sum >/dev/null; then SHA="sha256sum"; else SHA="shasum -a 256"; fi
 echo "path,status,detail" > descarcare_raport.csv
-# coloane: path,bytes,sha256,in_repo,evidence_id,public_url (CSV cu ghilimele)
+# columns: path,bytes,sha256,in_repo,evidence_id,public_url (quoted CSV)
 tail -n +2 DATE_BRUTE_manifest.csv | while IFS= read -r line; do
   path=$(printf '%s' "$line" | awk -F'","' '{gsub(/^"/,"",$1); print $1}')
   sha=$(printf '%s' "$line" | awk -F'","' '{print $3}')

@@ -1,12 +1,12 @@
-"""Benchmark experimental: probleme de diseminare injectate controlat în date reale curate.
-Datele curate: seriile Eurostat pentru România (cereri de azil lunare pe cetățenii, migr_asyappctzm; stocul de protecție temporară,
-migr_asytpsm), 2022–2026. Peste ele simulăm „publicări naționale” cu defecte cunoscute și cu controale negative (rotunjire și
-suprimare legitime, publicări curate). REZULTATELE SUNT DESPRE METODE, NU DESPRE ROMÂNIA: cazurile sunt construite.
+"""Experimental benchmark: dissemination problems injected under control into clean real data.
+The clean data: Romania's Eurostat series (monthly asylum applications by citizenship, migr_asyappctzm; the temporary-protection stock,
+migr_asytpsm), 2022–2026. On top of them we simulate “national publications” with known defects and with negative controls (legitimate
+rounding and suppression, clean publications). THE RESULTS ARE ABOUT METHODS, NOT ABOUT ROMANIA: the cases are constructed.
 
-Comparăm detectorii metodologiei noastre (regulile D3, D5, D6, D7 și testele H1/H2) cu evaluări de bază care se uită doar la
-disponibilitate, format, volum sau actualitate. Măsuri: precizie, recall, F1, rata alarmelor false pe controalele negative,
-eroarea de localizare a schimbării de definiție (PELT).
-Rulare: python benchmark_injectii.py <dosar_eurostat_RO> <dosar_iesire>"""
+We compare the detectors of our methodology (the D3, D5, D6, D7 rules and the H1/H2 tests) with baseline assessments that look only at
+availability, format, volume or timeliness. Measures: precision, recall, F1, the false-alarm rate on negative controls,
+the localisation error of the definition change (PELT).
+Run: python benchmark_injectii.py <eurostat_RO_folder> <output_folder>"""
 import json
 import os
 import random
@@ -40,29 +40,29 @@ def r5(x):
 
 
 def release(kind, hard=False):
-    """O publicare simulată + adevărul despre ea (ce defect are)."""
+    """A simulated publication + the truth about it (which defect it has)."""
     rel = {"tip": kind, "serie": tot.values.astype(float).copy(), "luni": months[:], "meta": {"pop": "toți solicitanții", "concept": "flux"},
            "lag": rng.randint(5, 25), "link": 200, "fisiere": len(months), "dupl": 0, "format": "xlsx", "suprimat": False, "stoc": False,
            "start_def": None}
     n = len(months)
-    # zgomot realist între publicarea națională și Eurostat (revizii, cazuri Dublin, date diferite de extragere): ≈ 1,5%
+    # realistic noise between national publication and Eurostat (revisions, Dublin cases, different extraction dates): ≈ 1.5%
     noise = 1 + np_rng.normal(0, .015, n)
     rel["serie"] = np.round(rel["serie"] * noise)
-    if kind == "revizie_legitima":  # control negativ: 1–2 luni revizuite cu 3–4%, cu notă de revizie publicată
+    if kind == "revizie_legitima":  # negative control: 1–2 months revised by 3–4%, with a published revision note
         for i in rng.sample(range(n), rng.randint(1, 2)):
             rel["serie"][i] = round(rel["serie"][i] * rng.choice([1.03, 1.04, .97, .96]))
         rel["meta"]["revizii"] = "notă de revizie publicată"
-    if kind == "subpopulatie":  # o singură cetățenie, etichetată ca total
-        # greu: cetățenia dominantă (≈ totalul în lunile cu un singur grup mare)
+    if kind == "subpopulatie":  # a single citizenship, labelled as the total
+        # hard: the dominant citizenship (≈ the total in months with a single large group)
         c = top[0] if hard else rng.choice(top[:3]); rel["serie"] = cit[c].values.astype(float)
     elif kind == "cetatenii_eliminate":
-        pool = list(big.index[10:25]) if hard else top[:6]  # greu: cetățenii mici
+        pool = list(big.index[10:25]) if hard else top[:6]  # hard: small citizenships
         k = rng.randint(1, 3); cs = rng.sample(pool, k); rel["serie"] = tot.values - cit[cs].sum(axis=1).values
     elif kind == "schimbare_temporara_definitie":
         s0 = rng.randint(8, n - 14); L = 2 if hard else rng.randint(4, 12); c = rng.choice(top[:3])
         rel["serie"][s0:s0 + L] = cit[c].values[s0:s0 + L]; rel["start_def"] = s0
-    elif kind == "stoc_flux_cumul":  # protecție temporară: se publică un cumul, etichetat „stoc”
-        # cumulul înregistrărilor = stocul + toți cei ieșiți din sistem; rata lunară de ieșire e un parametru al benchmark-ului
+    elif kind == "stoc_flux_cumul":  # temporary protection: a cumulative count is published, labelled “stock”
+        # cumulative registrations = the stock + everyone who left the system; the monthly exit rate is a benchmark parameter
         st = tp.values.astype(float); rate = rng.uniform(.002, .006) if hard else rng.uniform(.01, .03)
         rel["serie"] = st + np.cumsum(rate * st); rel["ref_stoc"] = st; rel["stoc"] = True; rel["meta"]["concept"] = "stoc"; rel["luni"] = list(tp.index)
     elif kind == "intarziere":
@@ -78,9 +78,9 @@ def release(kind, hard=False):
         rel["link"] = rng.choice([404, 500, 503])
     elif kind == "eroare_numerica":
         i = rng.randrange(n); rel["serie"][i] = rel["serie"][i] * (rng.choice([1.08, 1.12, 0.9]) if hard else rng.choice([2.0, 3.0, 0.3, 10.0])) + (0 if hard else 7); rel["eroare_luna"] = i
-    elif kind == "rotunjire_legitima":  # control negativ: rotunjire la 5, documentată
+    elif kind == "rotunjire_legitima":  # negative control: rounding to 5, documented
         rel["serie"] = r5(rel["serie"]); rel["meta"]["rotunjire"] = "la 5"
-    elif kind == "suprimare_legitima":  # control negativ: valori sub 5 suprimate după o regulă publicată
+    elif kind == "suprimare_legitima":  # negative control: values under 5 suppressed by a published rule
         rel["suprimat"] = True; rel["meta"]["confidentialitate"] = "celule < 5 suprimate"
     return rel
 
@@ -92,14 +92,14 @@ NEG = {"curat", "rotunjire_legitima", "suprimare_legitima", "revizie_legitima"}
 
 # ---------------------------------------------------------------- detectori
 def ours(rel):
-    """Regulile metodologiei noastre: întoarce setul de probleme semnalate și componenta care le notează."""
+    """The rules of our methodology: returns the set of flagged problems and the component that scores them."""
     f = {}
     ref = rel.get("ref_stoc", tot.values.astype(float))
     stoc_caz = "ref_stoc" in rel
     s = np.asarray(rel["serie"], float)
     keep = [i for i in range(len(s)) if i not in rel.get("luni_lipsa", [])]
     s_, r_ = s[keep], ref[keep]
-    # D6: totalul anual față de referință, cu toleranța de rotunjire (±2,5 pe lună) și 5%
+    # D6: the annual total against the reference, with the rounding tolerance (±2.5 a month) and 5%
     yrs = {}
     for i in keep:
         yrs.setdefault(rel["luni"][i][:4], []).append(i)
@@ -108,17 +108,17 @@ def ours(rel):
         bound = 2.5 * len(ix)
         if abs(nat - rf) > max(bound, .05 * rf):
             f["D6"] = "diferență anuală peste rotunjire și 5%"
-    # D6 lunar, cu limita de rotunjire: localizează erorile punctuale
+    # monthly D6, with the rounding bound: locates point errors
     bad = [i for i in keep if abs(s[i] - ref[i]) > max(2.5, .05 * ref[i]) and not (rel["suprimat"] and ref[i] < 5)]
     if bad and "D6" not in f and len(bad) >= 1:
         f["D6"] = "lună în afara toleranței"
-    # H1 (subpopulație): seria urmează mai bine o cetățenie decât totalul
+    # H1 (subpopulation): the series follows one citizenship better than the total
     if len(keep) >= 6 and not stoc_caz:
         err_tot = np.mean(np.abs(s_ - tot.values[keep]))
         err_best = min(np.mean(np.abs(s_ - cit[c].values[keep])) for c in top)
         if err_best < err_tot and rel["meta"].get("pop") == "toți solicitanții":
             f["D5"] = "titlul spune „toți”, dar seria urmează o subpopulație"
-    # H2 (stoc vs cumul): etichetat stoc, dar nu scade niciodată, deși stocul de referință scade
+    # H2 (stock vs cumulative): labelled a stock, but never falls, although the reference stock falls
     if rel["meta"].get("concept") == "stoc":
         if np.all(np.diff(s_) >= 0) and np.any(np.diff(r_) < 0):
             f["D5"] = "etichetat stoc, dar se comportă ca un cumul"
@@ -138,7 +138,7 @@ def ours(rel):
 
 
 def ours_no_reference(rel):
-    """Aceleași reguli, dar fără o referință externă (ca în afara UE): rămân doar verificările interne."""
+    """The same rules, but without an external reference (as outside the EU): only the internal checks remain."""
     f = {k: v for k, v in ours(rel).items() if k in ("D3", "D7", "calitatea_inventarului")}
     m = rel["meta"]
     if m.get("pop") is None or m.get("concept") is None:
@@ -200,7 +200,7 @@ for name, fn in DET.items():
                               "rata_alarmelor_false": round(fp / (fp + tn), 3) if fp + tn else 0,
                               "rata_de_detectie_pe_tip": {k: round(v[0] / v[1], 2) for k, v in sorted(per.items())}}
 
-# localizarea schimbării de definiție: PELT pe raportul publicat / referință
+# locating the definition change: PELT on the published / reference ratio
 errs = []
 for c in [x for x in cases if x["tip"] == "schimbare_temporara_definitie"]:
     ratio = np.asarray(c["serie"], float) / np.maximum(tot.values.astype(float), 1)
@@ -210,7 +210,7 @@ for c in [x for x in cases if x["tip"] == "schimbare_temporara_definitie"]:
         errs.append(abs(first - c["start_def"]))
 res["localizare_schimbare_definitie_PELT"] = {"cazuri": N_EACH, "detectate": len(errs), "eroare_mediana_luni": float(np.median(errs)) if errs else None,
                                               "eroare_max_luni": int(max(errs)) if errs else None, "exact_in_luna": int(sum(e == 0 for e in errs))}
-# ce prinde doar metodologia noastră
+# what only our methodology catches
 only = {k: v for k, v in res["detectori"]["metodologia noastră"]["rata_de_detectie_pe_tip"].items()
         if k in DEFECT and all(res["detectori"][b]["rata_de_detectie_pe_tip"].get(k, 0) == 0 for b in DET if not b.startswith("metodologia"))}
 res["detectate_doar_de_metodologia_noastra"] = only

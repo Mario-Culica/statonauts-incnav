@@ -1,7 +1,7 @@
-"""Sarcina P din Human Validation Lab: verificarea umană a codării Bulgaria și Polonia (preliminară, asistată de AI).
-Pentru fiecare țară: toate cele 18 celule statistică × canal + 7 elemente D4/D5/D7 alese cu sămânță fixă = 25 de itemi.
-Codul AI rămâne în referinta_P.json și se arată doar după blocarea răspunsurilor.
-Rulare: python pregateste_pilot_verificare.py <pilot_tari.json> <dosar_iesire>"""
+"""Task P of the Human Validation Lab: human checking of the Bulgaria and Poland coding (preliminary, AI-assisted).
+For each country: all 18 statistic × channel cells + 7 D4/D5/D7 elements chosen with a fixed seed = 25 items.
+The AI code stays in referinta_P.json and is shown only after the answers are locked.
+Run: python pregateste_pilot_verificare.py <pilot_tari.json> <output_folder>"""
 import json
 import os
 import random
@@ -22,8 +22,8 @@ EL = {"dims": ("D4", {"sex": "Sex", "age": "Vârstă pe clase standard", "cit": 
 TRI = {"yes": "da (1)", "partial": "parțial (0,5)", "no": "nu (0)"}
 OPT_C = ["0 nepublicat", "1 doar PDF sau pagină web", "2 structurat, dar parțial", "3 structurat și complet", "necunoscut", "nu se aplică", "temporar inaccesibil"]
 OPT_E = ["da (1)", "parțial (0,5)", "nu (0)", "necunoscut", "nu se aplică", "temporar inaccesibil"]
-D = "data/team4/pilot/"  # servit local din dosarul cu dovezi (INCNAV_RAW/pilot), nu din git
-EVID = {  # (țară, statistică, canal 0/1/2) → fișierul oficial arhivat pe 28.11.2026
+D = "data/team4/pilot/"  # served locally from the evidence folder (INCNAV_RAW/pilot), not from git
+EVID = {  # (country, statistic, channel 0/1/2) → the official file archived on 28.11.2026
     ("BG", "S6", 0): D + "BG/nsi/StatBook_Census2021.pdf",
     ("BG", "S1", 1): D + "BG/sar/C-Monthly-Applications-2026_10.xlsx", ("BG", "S2", 1): D + "BG/sar/C-Monthly-Decisions-2026_10.xlsx",
     ("BG", "S3", 1): D + "BG/sar/pagina_statistici.html", ("BG", "S4", 1): D + "BG/sar/pagina_statistici.html",

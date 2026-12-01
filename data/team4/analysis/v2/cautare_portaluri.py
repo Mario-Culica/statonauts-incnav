@@ -1,9 +1,9 @@
-"""D7 · protocol reproductibil de căutare pe portalurile naționale de date deschise (diagnostic, nu intră în scor).
-Interogări fixe pe statistică, în limba națională, scrise înainte de rulare; regulile de relevanță sunt fixate tot înainte
-(cuvinte-cheie în titlu sau descriere și, pentru România, producătorul). Se arhivează răspunsul brut (JSON) al fiecărei interogări
-și se repetă căutarea, ca să se vadă dacă rezultatele sunt stabile. Măsuri: succes@1, succes@10, MRR (rangul reciproc mediu).
-Bulgaria: API-ul data.egov.bg a răspuns 403, deci nu poate fi măsurată (raportat, nu ghicit).
-Rulare: python cautare_portaluri.py <dosar_iesire> [repetari=2]"""
+"""D7 · reproducible search protocol on national open-data portals (a diagnostic, not in the score).
+Fixed queries per statistic, in the national language, written before the run; the relevance rules are also fixed before
+(keywords in the title or description and, for Romania, the producer). The raw response (JSON) of each query is archived
+and the search is repeated, to see whether results are stable. Measures: success@1, success@10, MRR (mean reciprocal rank).
+Bulgaria: the data.egov.bg API answered 403, so it cannot be measured (reported, not guessed).
+Run: python cautare_portaluri.py <output_folder> [repeats=2]"""
 import datetime
 import json
 import os
@@ -32,7 +32,7 @@ Q = {
 
 
 def fetch(url, tries=3):
-    """curl (data.gov.ro închide conexiunea TLS deschisă de urllib); reîncercare de 3 ori, cu pauză."""
+    """curl (data.gov.ro closes the TLS connection opened by urllib); 3 retries, with a pause."""
     import subprocess
     for i in range(tries):
         r = subprocess.run(["curl", "-s", "-m", "30", "-A", UA["User-Agent"], url], capture_output=True)

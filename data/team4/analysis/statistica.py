@@ -1,18 +1,18 @@
-"""Analiza statistică – ipoteze despre diseminarea statisticilor privind persoanele strămutate (România).
+"""Statistical analysis – hypotheses about the dissemination of statistics on displaced persons (Romania).
 
-Rulare (din folderul proiectului, după analysis/pipeline.py):
+Run (from the project folder, after analysis/pipeline.py):
     analysis/.venv/bin/python analysis/statistica.py
-Dependențe: numpy, scipy, statsmodels, matplotlib, PyMuPDF (în analysis/.venv).
-Ieșiri: analysis/statistica/*.csv, *.png, rezultate.json
+Dependencies: numpy, scipy, statsmodels, matplotlib, PyMuPDF (in analysis/.venv).
+Outputs: analysis/statistica/*.csv, *.png, rezultate.json
 
-Ipoteze (H0 = ipoteza nulă):
- H1  Fișierul open data IGI (foaia CA) măsoară subpopulația ucrainenilor, nu totalul cererilor de azil.
- H2  Seria Eurostat a României privind protecția temporară (PT), definită ca stoc, se comportă ca un cumul.
- H3  Trecerea de la seriile săptămânale la cele lunare a redus întârzierea publicării.
- H4  Totalurile anuale publicate de IGI diferă de Eurostat peste eroarea de rotunjire.
- H5  Fișierele IGI publică celule mici (1–4 persoane) fără protecție.
- H6  (extensie Data Use) Atribuirea surselor în strategiile naționale a scăzut între SNI 2021–2024 și SNI 2026–2030.
- H7  Ce indicator determină categoria dimensiunii (sensibilitate globală).
+Hypotheses (H0 = the null hypothesis):
+ H1  The IGI open-data file (sheet CA) measures the subpopulation of Ukrainians, not total asylum applications.
+ H2  Romania's Eurostat series on temporary protection (TP), defined as a stock, behaves like a cumulative count.
+ H3  The move from weekly to monthly series reduced the publication delay.
+ H4  The annual totals published by IGI differ from Eurostat beyond the rounding error.
+ H5  The IGI files publish small cells (1–4 persons) without protection.
+ H6  (Data Use extension) Source attribution in the national strategies fell between SNI 2021–2024 and SNI 2026–2030.
+ H7  Which indicator drives the dimension category (global sensitivity).
 """
 import csv, glob, html, json, math, os, re, zipfile
 from collections import defaultdict
@@ -59,7 +59,7 @@ def wilson(k, n):
 
 
 # =====================================================================================
-# H1 – subpopulație nedocumentată în fișierul open data IGI
+# H1 – undocumented subpopulation in the IGI open-data file
 # =====================================================================================
 S = [r for r in RES["series_asylum"] if r["igi_ca"] is not None]
 months = [r["month"] for r in S]
@@ -83,11 +83,11 @@ def boot_ccc(x, y, B=10000):
     return np.percentile(v, [2.5, 97.5])
 
 
-# Eurostat rotunjește la multiplu de 5 → valoarea reală e în [v-2.5, v+2.5] (pentru v=0: 0..2)
+# Eurostat rounds to multiples of 5 → the true value lies in [v-2.5, v+2.5] (for v=0: 0..2)
 tol = 2.5
 match_ua = np.abs(d_ua) <= tol
 match_tot = np.abs(d_tot) <= tol
-# McNemar exact pe perechi discordante
+# exact McNemar on discordant pairs
 b = int(np.sum(match_ua & ~match_tot))
 c = int(np.sum(~match_ua & match_tot))
 p_mcnemar = stats.binomtest(b, b + c, .5, alternative="greater").pvalue if b + c else 1.0
@@ -128,7 +128,7 @@ ax[1].set_xlabel("mean of the two sources"); ax[1].set_ylabel("IGI − Eurostat"
 save(fig, "H1_subpopulatie.png")
 
 # =====================================================================================
-# H2 – „stocul” PT se comportă ca un cumul?
+# H2 – does the TP “stock” behave like a cumulative count?
 # =====================================================================================
 def load_eu(path):
     d = defaultdict(dict)
@@ -162,12 +162,12 @@ p_binom_pool = stats.binom.cdf(ro["scaderi"], ro["tranzitii"], p_pool)
 p_binom_med = stats.binom.cdf(ro["scaderi"], ro["tranzitii"], p_med)
 zero_neg = [r["tara"] for r in rows if r["scaderi"] == 0]
 ratios = np.array([r["raport_stoc_cumul"] for r in others if not math.isnan(r["raport_stoc_cumul"])])
-# regresie ΔStoc ~ Acordări (RO)
+# regression ΔStock ~ Grants (RO)
 ps = sorted(p for p in stock["RO"] if p in grant["RO"])
 dS = np.array([stock["RO"][b2] - stock["RO"][a2] for a2, b2 in zip(ps, ps[1:])])
 G = np.array([grant["RO"][b2] for b2 in ps[1:]])
 ols = sm.OLS(dS, sm.add_constant(G)).fit()
-# aceeași regresie pentru celelalte țări (panta) – comparație
+# the same regression for the other countries (the slope) – comparison
 slopes = []
 for g in [r["tara"] for r in others]:
     p2 = sorted(p for p in stock[g] if p in grant.get(g, {}))
@@ -206,7 +206,7 @@ ax[2].set_xlabel("TP grants in month t"); ax[2].set_ylabel("Δ stock in month t"
 save(fig, "H2_stoc_cumul.png")
 
 # =====================================================================================
-# H3 – actualitate: regim săptămânal vs lunar
+# H3 – timeliness: weekly vs monthly regime
 # =====================================================================================
 rel = list(csv.DictReader(open("analysis/out/igi_opendata_releases.csv", encoding="utf-8")))
 wk = np.array([float(r["lag_days"]) for r in rel if r["kind"] == "săptămânal"])
@@ -227,7 +227,7 @@ _we = sorted(_dt.date.fromisoformat(r["period_end"]) for r in rel if r["kind"] =
 exp_w = (_we[-1] - _we[0]).days // 7 + 1
 got_w = len(set(_we))
 _me = sorted(r["period_end"] for r in rel if r["kind"] == "lunar")
-exp_m = len(_me)  # seria lunară e continuă aug 2024 – oct 2026 (verificat în pipeline)
+exp_m = len(_me)  # the monthly series is continuous Aug 2024 – Oct 2026 (checked in the pipeline)
 fe_reg = stats.fisher_exact([[got_w, exp_w - got_w], [exp_m, 0]], alternative="less")
 REPORT["H3"] = {"saptamani_asteptate": exp_w, "saptamani_publicate": got_w, "luni_asteptate": exp_m, "luni_publicate": exp_m,
     "acoperire_saptamanal": got_w / exp_w, "acoperire_saptamanal_CI95": wilson(got_w, exp_w), "acoperire_lunar_CI95": wilson(exp_m, exp_m),
@@ -257,7 +257,7 @@ ax[1].set_xlabel("order of the monthly files (Aug 2024 → Oct 2026)"); ax[1].se
 save(fig, "H3_actualitate.png")
 
 # =====================================================================================
-# H4 – coerență anuală peste eroarea de rotunjire
+# H4 – annual coherence beyond the rounding error
 # =====================================================================================
 es_year = defaultdict(float)
 for r in csv.DictReader(open("eurostat_RO/migr_asyappctzm_RO_linear.csv")):
@@ -350,7 +350,7 @@ ax.set_xlabel("% of non-zero cells with 1–4 persons (95% Wilson CI)"); ax.set_
 save(fig, "H5_celule_mici.png")
 
 # =====================================================================================
-# H6 – (Data Use) atribuirea sursei în strategiile naționale
+# H6 – (Data Use) source attribution in the national strategies
 # =====================================================================================
 import fitz  # noqa: E402
 
@@ -368,7 +368,7 @@ a1 = sum(x for _, x in H6S["SNI 2021–2024"]); n1 = len(H6S["SNI 2021–2024"])
 a2 = sum(x for _, x in H6S["SNI 2026–2030"]); n2 = len(H6S["SNI 2026–2030"])
 fe6 = stats.fisher_exact([[a1, n1 - a1], [a2, n2 - a2]], alternative="greater")
 rd = a1 / n1 - a2 / n2
-# IC Newcombe (metoda 10) pentru diferența de proporții
+# Newcombe CI (method 10) for the difference of proportions
 l1, u1 = wilson(a1, n1); l2, u2 = wilson(a2, n2)
 p1, p2 = a1 / n1, a2 / n2
 rd_lo = rd - math.sqrt((p1 - l1) ** 2 + (u2 - p2) ** 2)
@@ -376,7 +376,7 @@ rd_hi = rd + math.sqrt((u1 - p1) ** 2 + (p2 - l2) ** 2)
 REPORT["H6"] = {"SNI_2021_atribuite": a1, "SNI_2021_n": n1, "SNI_2026_atribuite": a2, "SNI_2026_n": n2,
                 "p_2021": p1, "p_2026": p2, "CI_2021": [l1, u1], "CI_2026": [l2, u2], "diferenta": rd, "diferenta_CI95_Newcombe": [rd_lo, rd_hi],
                 "fisher_OR": float(fe6.statistic), "fisher_p": float(fe6.pvalue)}
-# eșantion pentru dublă codare umană (validare – kappa Cohen)
+# sample for human double coding (validation – Cohen's kappa)
 sample = []
 for k, lst in H6S.items():
     idx = RNG.choice(len(lst), size=min(25, len(lst)), replace=False)
@@ -393,7 +393,7 @@ ax.set_xlabel("% of statistical claims with a named source (95% CI)"); ax.set_ti
 save(fig, "H6_data_use.png")
 
 # =====================================================================================
-# H7 – sensibilitate globală: ce pondere determină categoria?
+# H7 – global sensitivity: which weight drives the category?
 # =====================================================================================
 ind = RES["indicators"]; base = np.array([i["score"] for i in ind])
 N = 20000
@@ -415,7 +415,7 @@ ax.set_title("H7. What pushes the score up or down")
 save(fig, "H7_sensibilitate.png")
 
 # =====================================================================================
-# Corecție pentru testări multiple (Holm) – testele confirmatorii primare
+# Correction for multiple testing (Holm) – the primary confirmatory tests
 # =====================================================================================
 primary = [("H1 McNemar exact (UA vs total)", REPORT["H1"]["mcnemar_exact_p"]),
            ("H1 Wilcoxon |dif|", REPORT["H1"]["wilcoxon_p"]),

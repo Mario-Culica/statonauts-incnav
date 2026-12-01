@@ -1,13 +1,13 @@
-"""IncNav Human Validation Lab – calculul automat al metricilor de validare (v1, 28.11.2026).
+"""IncNav Human Validation Lab – automatic computation of the validation metrics (v1, 28.11.2026).
 
-Rulare din rădăcina repository-ului:  python data/team4/analysis/validare/calculeaza_validare.py [A] [B]
-Citește validare/adnotari/<A>.json, <B>.json și (opțional) adjudecare.json; itemii și referințele din validare/date/.
-Scrie validare/rezultate/raport_validare.json și validare/rezultate/RAPORT_VALIDARE.md.
+Run from the repository root:  python data/team4/analysis/validare/calculeaza_validare.py [A] [B]
+Reads validare/adnotari/<A>.json, <B>.json and (optionally) adjudecare.json; the items and references from validare/date/.
+Writes validare/rezultate/raport_validare.json and validare/rezultate/RAPORT_VALIDARE.md.
 
-Separă strict: (1) acordul om–om; (2) acordul om–model sau om–echipă; (3) performanța modelului față de etichetele adjudecate.
-Dacă există un singur adnotator, raportul spune explicit că fiabilitatea între evaluatori NU poate fi stabilită.
-Intervalele de încredere: bootstrap pe documente (clustere), 2.000 de replici, sămânță fixă.
-Nu se raportează nicio metrică pentru care nu există date: câmpul apare ca „indisponibil”."""
+Keeps strictly apart: (1) human–human agreement; (2) human–model or human–team agreement; (3) model performance against the adjudicated labels.
+If there is only one annotator, the report says explicitly that inter-rater reliability can NOT be established.
+Confidence intervals: bootstrap over documents (clusters), 2,000 replicates, fixed seed.
+No metric is reported without data: the field appears as “unavailable”."""
 import json
 import re
 import math
@@ -53,7 +53,7 @@ def cohen(a, b):
 
 
 def weighted_kappa(a, b, cats):
-    """Kappa ponderat pătratic pentru coduri ordinale."""
+    """Quadratic-weighted kappa for ordinal codes."""
     n = len(a)
     if n == 0:
         return None
@@ -69,7 +69,7 @@ def weighted_kappa(a, b, cats):
 
 
 def kripp_alpha(a, b, level="nominal", cats=None):
-    """Alpha Krippendorff pentru doi codori, fără valori lipsă (perechile cu lipsă sunt excluse înainte)."""
+    """Krippendorff's alpha for two coders, with no missing values (pairs with a missing value are excluded first)."""
     pairs = list(zip(a, b))
     if not pairs:
         return None
@@ -95,7 +95,7 @@ def kripp_alpha(a, b, level="nominal", cats=None):
 
 
 def gwet_ac2(a, b, cats):
-    """Gwet AC2 cu ponderi pătratice (pentru coduri ordinale): AC2 = (pa − pe) / (1 − pe), pa = Σ w_kl p_kl, pe = T_w / (q(q − 1)) Σ π_k (1 − π_k)."""
+    """Gwet's AC2 with quadratic weights (for ordinal codes): AC2 = (pa − pe) / (1 − pe), pa = Σ w_kl p_kl, pe = T_w / (q(q − 1)) Σ π_k (1 − π_k)."""
     n = len(a); q = len(cats)
     if n == 0 or q < 2:
         return None
@@ -124,7 +124,7 @@ def gwet_ac1(a, b):
 
 
 def boot_ci(pairs, stat, groups):
-    """Bootstrap pe clustere (documente)."""
+    """Cluster bootstrap (documents)."""
     by = defaultdict(list)
     for p, g in zip(pairs, groups):
         by[g].append(p)
@@ -173,7 +173,7 @@ def prf(y_true, y_pred, positive=True, weights=None):
 
 
 def confusion(a, b):
-    """Matricea de confuzie a × b și P/R/F1 pe clase, cu a ca referință (de ex. omul adjudecat față de AI, sau A față de B)."""
+    """The a × b confusion matrix and P/R/F1 by class, with a as the reference (e.g. the adjudicated human against AI, or A against B)."""
     cls = sorted(set(a) | set(b), key=str)
     m = {x: {y: 0 for y in cls} for x in cls}
     for x, y in zip(a, b):
@@ -187,7 +187,7 @@ def confusion(a, b):
 
 
 def wilson_half(p, n, z=1.96):
-    """Jumătatea intervalului Wilson 95%: cât de precis poate fi un acord sau o proporție estimată pe n itemi."""
+    """Half-width of the 95% Wilson interval: how precisely an agreement or a proportion can be estimated on n items."""
     if not n:
         return None
     d = 1 + z * z / n
@@ -199,7 +199,7 @@ V2_MAP_D4 = {"da (1)": "yes", "parțial (0,5)": "partial", "nu (0)": "no", "nu s
 
 
 def _motor_v2():
-    """Funcțiile de scor din metodologie_v2.py (aceeași formulă, nu o copie): se iau definițiile de la nivelul modulului, fără calculele lungi."""
+    """The scoring functions from metodologie_v2.py (the same formula, not a copy): the module-level definitions are taken, without the long computations."""
     import ast
     src = open(os.path.join(ROOT, "data", "team4", "analysis", "v2", "metodologie_v2.py"), encoding="utf-8").read()
     keep = {"S", "DIMS", "META6", "FIND5", "TRI", "U", "LEG", "PRAG"}
@@ -207,13 +207,13 @@ def _motor_v2():
             or (isinstance(n, ast.Assign) and all(isinstance(t, ast.Name) and t.id in keep for t in n.targets))]
     ns = {}
     exec(compile(ast.Module(body=body, type_ignores=[]), "metodologie_v2 (funcții)", "exec"), ns)
-    ns["TRI"] = dict(ns["TRI"], unk=.5)  # o defalcare marcată „necunoscut” de adnotator = 0,5, ca orice necunoscut în v2
+    ns["TRI"] = dict(ns["TRI"], unk=.5)  # a breakdown marked “unknown” by the annotator = 0.5, like any unknown in v2
     return ns
 
 
 def v2_score_from(ans_by_id):
-    """Recalculează scorul v2.2 pentru fiecare țară din codurile unui adnotator (sarcina V), cu motorul canonic.
-    Codurile neadnotate rămân cele din coduri_v2.json; „necunoscut” rămâne necunoscut (0,5), nu devine codul AI."""
+    """Recomputes the v2.2 score for each country from one annotator's codes (task V), with the canonical engine.
+    Codes not annotated stay as in coduri_v2.json; "unknown" stays unknown (0.5) and does not become the AI code."""
     import copy
     path = os.path.join(ROOT, "data", "team4", "analysis", "v2", "coduri_v2.json")
     if not os.path.exists(path):
@@ -235,7 +235,7 @@ def v2_score_from(ans_by_id):
                 if not a:
                     continue
                 v = a.get("cod"); used += 1
-                if v == "necunoscut":  # necunoscut ≠ 0 și nici codul AI: devine necunoscut (imputat ca în v2, cu limite)
+                if v == "necunoscut":  # unknown ≠ 0 and not the AI code either: it becomes unknown (imputed as in v2, with bounds)
                     if f == "cov":
                         x["cov"] = .5
                     elif f == "lic":
@@ -246,14 +246,14 @@ def v2_score_from(ans_by_id):
                         x["d4"][f] = "unk"
                     continue
                 if f == "cov":
-                    # „o parte”: păstrăm partea măsurată de noi dacă și codul AI spune „o parte”; altfel necunoscut (0,5)
+                    # “a part”: we keep the part we measured if the AI code also says “a part”; otherwise unknown (0.5)
                     x["cov"] = cov_b[v] if v in cov_b else (x["cov"] if 0 < x.get("cov", 1) < 1 else .5)
                 elif f == "lic" and v in V2_MAP_LIC:
                     x["lic"] = V2_MAP_LIC[v]
                 elif f in ("sex", "age", "cit", "loc", "dis") and v in V2_MAP_D4:
                     x["d4"][f] = V2_MAP_D4[v]
                 elif f == "lag" and v in lag_b:
-                    # același interval ca valoarea măsurată exact → păstrăm valoarea exactă; altfel limita de sus a intervalului
+                    # the same interval as the exactly measured value → keep the exact value; otherwise the upper bound of the interval
                     if not (x.get("lag") is not None and M["lag_score"](x["lag"], D) == M["lag_score"](lag_b[v], D)):
                         x["lag"] = lag_b[v]
                 elif f == "lag" and v == "nicio publicare în fereastră":
@@ -262,7 +262,7 @@ def v2_score_from(ans_by_id):
                     rb = lambda q: 1 if q >= 1 else .875 if q >= .75 else .5 if q >= .25 else .125 if q > 0 else 0  # noqa: E731
                     if not (x.get("reg") is not None and rb(x["reg"]) == reg_b[v]):
                         x["reg"] = reg_b[v]
-        r = M["comp"](T)  # aceeași funcție ca scorul publicat (acoperire, praguri pe periodicitate, D6 pe 6 locuri)
+        r = M["comp"](T)  # the same function as the published score (coverage, thresholds by periodicity, D6 on 6 slots)
         out[c] = {"scor_v2": r["scor"], "componente": r["componente"], "coduri_adnotate_folosite": used}
     return out
 
@@ -309,7 +309,7 @@ def main():
     R = {"adnotatori_gasiti": list(anns), "avertisment": None, "sarcini": {}}
     if len(anns) < 2:
         R["avertisment"] = "Există mai puțin de doi adnotatori umani: fiabilitatea între evaluatori NU poate fi stabilită. Rezultatele de mai jos sunt doar descriptive."
-    team = {"D3_necalculat": 100.0, "D6": 46.2}  # din analysis/out/results.json (D3 calculat 100, plafonat la D1; D6 din cele 13 verificări)
+    team = {"D3_necalculat": 100.0, "D6": 46.2}  # from analysis/out/results.json (D3 computed 100, capped at D1; D6 from the 13 checks)
     try:
         res = json.load(open(os.path.join(ROOT, "data", "team4", "analysis", "out", "results.json"), encoding="utf-8"))
         ind = {i["code"]: i["score"] for i in res["indicators"]}
@@ -344,7 +344,7 @@ def main():
                     bystat[common[k].split("-")[1]].append(xa[k][0] == xb[k][0])
                 T["acord_pe_statistica"] = {s: round(sum(v) / len(v), 3) for s, v in sorted(bystat.items())}
             elif t in "KIOQXZM":
-                # IncNav-X: categorii nominale; acordul om–om pe toate variantele („dovezi insuficiente” inclus ca variantă)
+                # IncNav-X: nominal categories; human–human agreement on all variants (“insufficient evidence” included as a variant)
                 T["om_om_nominal"] = agree_block(xa, xb, grp)
             elif t == "B":
                 ok = [k for k in range(len(common)) if xa[k] in ORD_B and xb[k] in ORD_B]
@@ -352,7 +352,7 @@ def main():
                 T["om_om_nominal_toate"] = agree_block(xa, xb, grp)
             else:
                 T["om_om"] = agree_block(xa, xb, grp)
-            # dezacorduri pentru adjudecare
+            # disagreements for adjudication
             T["dezacorduri"] = sum(x != y for x, y in zip(xa, xb))
         if t == "C" and len(pair) == 2:
             a_, b_ = per[pair[0]], per[pair[1]]
@@ -421,7 +421,7 @@ def main():
                         dif = [i for i in ids if v[i]["v"]["cod"] != rf[i]["cod_ai"]]
                         T.setdefault("om_vs_codarea_AI", {}).setdefault(n, {})[tara] = {"n": len(ids), "acord": r3(1 - len(dif) / len(ids)), "diferite": dif}
         if t == "R":
-            # Recall pe pagini întregi, alese independent de extractor. Ținta modelului: cereri de azil și beneficiari PT.
+            # Recall on whole pages, chosen independently of the extractor. The model's target: asylum applications and TP beneficiaries.
             rf = ref("R")
             TINTA = {"solicitanți de azil", "beneficiari de protecție temporară"}
             num = lambda x: re.sub(r"\D", "", str(x or ""))  # noqa: E731
@@ -461,7 +461,7 @@ def main():
         if t == "F":
             for n, v in per.items():
                 T.setdefault("pilot_utilizabilitate", {})[n] = [{"item": i, "rezultat": a["v"].get("reusit"), "secunde": a["v"].get("secunde"), "clicuri": a["v"].get("clicuri"), "sursa": a["v"].get("sursa")} for i, a in sorted(v.items())]
-        # matrici de confuzie, P/R/F1 pe clase și precizia de care e capabil eșantionul
+        # confusion matrices, P/R/F1 by class, and the precision the sample can support
         if len(pair) == 2 and main_key:
             a_, b_ = per[pair[0]], per[pair[1]]
             common = [i for i in a_ if i in b_ and a_[i]["v"].get(main_key) and b_[i]["v"].get(main_key)]

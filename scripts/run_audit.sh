@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
-# Rulează auditul din audit.html într-un browser fără interfață și salvează rezultatele.
-# Cerințe: serverul local pornit pe portul 8769 (de exemplu `python -m http.server 8769` sau configurația din .claude/launch.json)
-# și Microsoft Edge sau Chrome. Nu are nevoie de Python sau Node.
+# Runs the audit in audit.html in a headless browser and saves the results.
+# Requirements: the local server running on port 8769 (for example `python -m http.server 8769` or the configuration in .claude/launch.json)
+# and Microsoft Edge or Chrome. It needs neither Python nor Node.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 PORT="${PORT:-8769}"

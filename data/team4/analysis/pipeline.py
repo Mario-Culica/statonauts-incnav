@@ -1,12 +1,12 @@
-"""IncNav – Data Dissemination: pilot România (UNHCR Datathon 2026, echipa 4).
+"""IncNav – Data Dissemination: Romania pilot (UNHCR Datathon 2026, Team 4).
 
-Rulare (din folderul proiectului):  python3 analysis/pipeline.py
-Dependențe: Python ≥3.9, numpy, PyMuPDF (fitz). Restul e stdlib.
-Intrări: fișierele descărcate în folderul proiectului + analysis/input/coding_sheet_core_statistics.csv
-Ieșiri:  analysis/out/*.csv și analysis/out/results.json
+Run (from the project folder):  python3 analysis/pipeline.py
+Dependencies: Python ≥3.9, numpy, PyMuPDF (fitz). The rest is the standard library.
+Inputs: the files downloaded into the project folder + analysis/input/coding_sheet_core_statistics.csv
+Outputs:  analysis/out/*.csv and analysis/out/results.json
 
-Fiecare indicator are: definiție, numărător/numitor, regula de scor și sursele de dovezi.
-Scala comună 0–100; categorii IncNav: Very high ≥75, High 50–74.9, Low 25–49.9, Very low <25.
+Each indicator has: a definition, a numerator/denominator, the scoring rule and the evidence sources.
+Common 0–100 scale; IncNav categories: Very high ≥75, High 50–74.9, Low 25–49.9, Very low <25.
 """
 import csv, datetime as dt, glob, html, json, os, re, statistics, zipfile
 from collections import Counter, defaultdict
@@ -18,7 +18,7 @@ os.chdir(ROOT)
 OUT = "analysis/out"
 os.makedirs(OUT, exist_ok=True)
 ACCESS_DATE = dt.date(2026, 11, 24)
-R = {}  # rezultate pentru raport
+R = {}  # results for the report
 
 CORE = {
     "S1": "Cereri de azil (flux)",
@@ -46,7 +46,7 @@ def write_csv(name, rows, fields=None):
         w.writerows(rows)
 
 
-# ---------------------------------------------------------------- utilitare XLSX (fără openpyxl)
+# ---------------------------------------------------------------- XLSX utilities (without openpyxl)
 def xlsx_cells(path, sheet_idx):
     z = zipfile.ZipFile(path)
     ss = []
@@ -64,7 +64,7 @@ def xlsx_cells(path, sheet_idx):
 
 
 def xlsx_table(path, sheet_idx):
-    """Returnează {'sex': {...}, 'age': {...}, 'total': n} pentru foile IGI (layout fix: A/B sex, C/D vârstă)."""
+    """Returns {'sex': {...}, 'age': {...}, 'total': n} for the IGI sheets (fixed layout: A/B sex, C/D age)."""
     c = xlsx_cells(path, sheet_idx)
     if not c:
         return None
@@ -151,7 +151,7 @@ weekly = [r for r in releases if r["kind"] == "săptămânal"]
 lag_m = [r["lag_days"] for r in monthly]
 lag_w = [r["lag_days"] for r in weekly]
 
-# regularitate: ultimele 24 de luni încheiate înainte de data accesării, minus luna curentă
+# regularity: the last 24 complete months before the access date, excluding the current month
 exp_months = []
 y, m = 2024, 11
 while (y, m) <= (2026, 10):
@@ -167,7 +167,7 @@ for ym in exp_months:
 write_csv("igi_regularity_24m.csv", month_status)
 regularity = sum(s["status"] == "publicat" for s in month_status) / len(month_status)
 
-# ---------------------------------------------------------------- 3. Coerență între surse
+# ---------------------------------------------------------------- 3. Coherence across sources
 def ym_sum(series, year):
     return sum(v for p, v in series.items() if p.startswith(year))
 
@@ -177,7 +177,7 @@ igi_pt = {dt.date.fromisoformat(r["period_end"]).strftime("%Y-%m"): r.get("PT_to
 igi_ca_2025 = sum(v for k, v in igi_ca.items() if k.startswith("2025") and isinstance(v, int))
 
 checks = [
-    # id, ce se compară, valoare națională, sursă națională, valoare Eurostat, ce Eurostat, concept OK?, notă
+    # id, what is compared, national value, national source, Eurostat value, which Eurostat, concept OK?, note
     ("C01", "Cereri de azil 2022", 12369, "IGI – Analiza 2023 (grafic multianual)", es_app_year["2022"], "Σ lunar migr_asyappctzm", True, ""),
     ("C02", "Cereri de azil 2023", 10157, "IGI – Analiza 2023", es_app_year["2023"], "Σ lunar migr_asyappctzm", True, ""),
     ("C03", "Cereri de azil 2024", 2467, "IGI – Evaluare 2024", es_app_year["2024"], "Σ lunar migr_asyappctzm", True,
@@ -228,13 +228,13 @@ for cid, what, nat, nsrc, es, essrc, concept_ok, note in checks:
                      "puncte": pts, "nota": note})
 write_csv("coherence_checks.csv", coh_rows)
 
-# Test: stocul Eurostat PT pentru RO scade vreodată de la o lună la alta? (un stoc real scade la plecări)
+# Test: does the Eurostat TP stock for RO ever fall from one month to the next? (a real stock falls when people leave)
 tp_periods = sorted(es_tp)
 decreases = [(a, b) for a, b in zip(tp_periods, tp_periods[1:]) if es_tp[b] < es_tp[a]]
 R["tp_stock_monotonic"] = {"months": len(tp_periods), "decreases": len(decreases),
                            "first": tp_periods[0], "last": tp_periods[-1]}
 
-# ---------------------------------------------------------------- 4. Dezagregare și celule mici
+# ---------------------------------------------------------------- 4. Disaggregation and small cells
 age_bands_igi = ["0-14", "15-17", "18-35", "36-55", ">=56"]
 age_bands_es = ["<14", "14-17", "18-34", "35-64", "≥65"]
 small = Counter()
@@ -255,7 +255,7 @@ for r in monthly:
                 small["10+"] += 1
 R["small_cells"] = dict(small)
 
-# ---------------------------------------------------------------- 5. Buletine IGI – an ediție vs încărcare
+# ---------------------------------------------------------------- 5. IGI bulletins – edition year vs upload
 import fitz  # noqa: E402
 
 bulletins = []
@@ -270,13 +270,13 @@ for b in bulletins:
     b["upload_delay_months"] = round((up - fc).days / 30.4, 1)
 write_csv("igi_bulletins_timeline.csv", bulletins)
 
-# ---------------------------------------------------------------- 6. INS TEMPO – căutare în toate tabelele
+# ---------------------------------------------------------------- 6. INS TEMPO – search across all tables
 tempo = json.load(open("INS_TEMPO/lista_completa_tabele_TEMPO.json"))
 kw = re.compile(r"\bazil|\brefugi|protec\w* (interna|tempor)|apatrid|strămut|stramut", re.I)
 tempo_hits = [t for t in tempo if kw.search(t["name"])]
 R["tempo"] = {"tables_total": len(tempo), "hits": [{"code": t["code"], "name": t["name"]} for t in tempo_hits]}
 
-# ---------------------------------------------------------------- 7. Matricea statistici de bază × canal
+# ---------------------------------------------------------------- 7. Core statistics × channel matrix
 coding = list(csv.DictReader(open("analysis/input/coding_sheet_core_statistics.csv", encoding="utf-8")))
 matrix = defaultdict(dict)
 for c in coding:
@@ -287,7 +287,7 @@ best_nat = {s: max(matrix[s][ch] for ch in national_channels) for s in CORE}
 # ---------------------------------------------------------------- 8. Indicatori
 IND = []
 
-# D1 – Disponibilitate publică națională
+# D1 – National public availability
 d1_num = sum(best_nat[s] >= 1 for s in CORE)
 IND.append(dict(code="D1", name="Disponibilitate publică",
                 question="Ce proporție din statisticile de bază (EGRISS) este publicată online de instituțiile naționale?",
@@ -302,18 +302,18 @@ IND.append(dict(code="D2", name="Format deschis, prelucrabil automat",
                 numerator=f"Σ ponderi = {d2:g} (complet=1, parțial/subpopulație=0,5)",
                 denominator=f"{len(CORE)} statistici de bază", score=100 * d2 / len(CORE)))
 
-# D3 – Actualitate și regularitate (pentru seriile naționale structurate)
+# D3 – Timeliness and regularity (for the structured national series)
 med_lag = statistics.median(lag_m[-12:])
 lag_score = 1 if med_lag <= 30 else 2 / 3 if med_lag <= 60 else 1 / 3 if med_lag <= 90 else 0
 d3_raw = 100 * (0.5 * lag_score + 0.5 * regularity)
-# Plafonul ODIN (fișa ODD 17.18.1): actualitatea nu poate depăși disponibilitatea, deci D3 ≤ D1.
+# ODIN cap (SDG 17.18.1 metadata sheet): timeliness cannot exceed availability, so D3 ≤ D1.
 d3 = min(d3_raw, IND[0]["score"])
 IND.append(dict(code="D3", name="Actualitate și regularitate",
                 question="Cât de repede și cât de regulat sunt publicate seriile naționale structurate?",
                 numerator=f"întârziere mediană {med_lag:g} zile (ultimele 12 luni) → {lag_score:.2f}; regularitate {regularity:.2f}; calculat {d3_raw:.1f}, plafonat la D1 = {IND[0]['score']:.1f} (regula ODIN)",
                 denominator="50% întârziere + 50% regularitate, ultimele 24 de luni; D3 ≤ D1", score=d3))
 
-# D4 – Dezagregare (dimensiuni IRRS) în cea mai bună sursă națională structurată
+# D4 – Disaggregation (IRRS dimensions) in the best structured national source
 dims = {"sex": 1, "vârstă (clase standard)": 0.5, "cetățenie / țară de origine": 0, "geografie subnațională": 0, "dizabilitate": 0}
 d4 = sum(dims.values()) / len(dims)
 IND.append(dict(code="D4", name="Dezagregare",
@@ -321,7 +321,7 @@ IND.append(dict(code="D4", name="Dezagregare",
                 numerator="sex=1; vârstă=0,5 (clase nestandard); cetățenie=0; geografie=0; dizabilitate=0",
                 denominator="5 dimensiuni (IRRS + Task Outline: dizabilitate)", score=100 * d4))
 
-# D5 – Metadate (checklist pe seturile open data IGI 2022–2026)
+# D5 – Metadata (checklist on the IGI open datasets 2022–2026)
 lic = sum(r["license"] not in (None, "", "notspecified") for r in releases) / len(releases)
 meta = {"definiția populației acoperite": 0, "concept statistic (flux/stoc) și unitate": 0.5,
         "perioada de referință": 1, "producător": 1, "data publicării": 1,
@@ -332,17 +332,17 @@ IND.append(dict(code="D5", name="Metadate și claritate",
                 numerator="; ".join(f"{k}={v:g}" for k, v in meta.items()),
                 denominator="7 elemente obligatorii", score=100 * d5))
 
-# D6 – Coerență cu sursele de referință
+# D6 – Coherence with the reference sources
 d6 = sum(r["puncte"] for r in coh_rows) / len(coh_rows)
 IND.append(dict(code="D6", name="Coerență între surse",
                 question="Se pot reconcilia cifrele naționale publicate cu Eurostat pe baza metadatelor publicate?",
                 numerator=f"Σ puncte = {sum(r['puncte'] for r in coh_rows):g}",
                 denominator=f"{len(coh_rows)} comparații", score=100 * d6))
 
-# D7 – Găsibilitate și accesibilitate tehnică
+# D7 – Findability and technical accessibility
 find = {"pagina instituției trimite la datele structurate": 0, "datele apar pe portalul național de date deschise": 1,
         "institutul național de statistică publică statistici FDP": 0.5, "calendar de publicare anunțat": 0,
-        # site instituție: 502 la 22:20–22:35Z, 200 la reîncercare 01:22Z → intermitent (0,5)
+        # institution site: 502 at 22:20–22:35Z, 200 on retry at 01:22Z → intermittent (0.5)
         "acces stabil la verificări repetate (site instituție)": 0.5, "acces stabil (portal date deschise)": 1}
 d7 = sum(find.values()) / len(find)
 IND.append(dict(code="D7", name="Găsibilitate și acces",
@@ -359,12 +359,12 @@ write_csv("indicator_scores.csv", IND)
 rng = np.random.default_rng(2026)
 N = 20000
 base = np.array([i["score"] for i in IND])
-partial_mask = {"D2": 2, "D4": 1, "D5": 1, "D6": 6}  # nr. de elemente codate „parțial”
+partial_mask = {"D2": 2, "D4": 1, "D5": 1, "D6": 6}  # number of elements coded “partial”
 dim_scores, cats = [], Counter()
 ind_draws = np.zeros((N, len(IND)))
 for k in range(N):
     s = base.copy()
-    # incertitudine de codare: fiecare cod parțial (0,5/0,25) variază uniform ±0,25
+    # coding uncertainty: each partial code (0.5/0.25) varies uniformly ±0.25
     s[0] = base[0]
     s[1] = 100 * (sum(rng.uniform(0.25, 0.75) for _ in range(3))) / 6
     s[3] = 100 * (1 + rng.uniform(0.25, 0.75)) / 5
@@ -373,7 +373,7 @@ for k in range(N):
     pts = [r["puncte"] for r in coh_rows]
     pts = [p if p in (0, 1) else rng.uniform(max(0, p - 0.25), min(1, p + 0.25)) for p in pts]
     s[5] = 100 * sum(pts) / len(pts)
-    # D3: prag de întârziere ±15 zile
+    # D3: lag threshold ±15 days
     shift = rng.uniform(-15, 15)
     ls = 1 if med_lag <= 30 + shift else 2 / 3 if med_lag <= 60 + shift else 1 / 3
     s[2] = min(100 * (0.5 * ls + 0.5 * regularity), s[0])  # plafonul ODIN: D3 ≤ D1
@@ -397,7 +397,7 @@ R["sensitivity"] = {
     "histogram": np.histogram(dim_scores, bins=40, range=(0, 100))[0].tolist(),
 }
 
-# ---------------------------------------------------------------- 10. Bonus Data Use – strategiile naționale
+# ---------------------------------------------------------------- 10. Bonus Data Use – national strategies
 def doc_stats(path):
     t = " ".join(" ".join(p.get_text() for p in fitz.open(path)).split())
     from data_use_rules import FDP as fdp, split_sentences, is_stat, is_attributed  # v2 rules, validated by second coding
@@ -416,7 +416,7 @@ R["data_use"] = {
     "AMIF – raport performanță 2024": doc_stats("DATA_USE/Programul_National_AMIF/FAMI2024-rap.-anual-performanta.pdf"),
 }
 
-# ---------------------------------------------------------------- 11. Export pentru raport
+# ---------------------------------------------------------------- 11. Export for the report
 R["access_date"] = ACCESS_DATE.isoformat()
 R["core"] = CORE
 R["matrix"] = {s: matrix[s] for s in CORE}

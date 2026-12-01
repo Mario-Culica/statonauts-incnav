@@ -1,6 +1,6 @@
-"""Compară rezultatele JSON regenerate cu cele arhivate (reproducere pe instantaneul din 24.11.2026).
-Utilizare: python compara_reproducere.py <dosar_vechi> <dosar_nou> > raport.json
-Raportează, pentru fiecare fișier, numărul de valori numerice identice, diferite (cu toleranță relativă 1e-6) și lipsă."""
+"""Compares regenerated JSON results with the archived ones (reproduction on the 24.11.2026 snapshot).
+Usage: python compara_reproducere.py <old_folder> <new_folder> > report.json
+Reports, for each file, the number of numeric values that are identical, different (relative tolerance 1e-6) and missing."""
 import json
 import math
 import sys

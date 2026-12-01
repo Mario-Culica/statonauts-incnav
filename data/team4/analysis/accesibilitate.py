@@ -1,11 +1,11 @@
-"""Accesibilitatea și găsibilitatea produselor publicate (componente automate pentru D2 și D7).
+"""Accessibility and findability of the published products (automated components for D2 and D7).
 
-A1  Audit tehnic de accesibilitate pentru PDF-uri (proxy pentru WCAG / PDF-UA):
-    structură etichetată (StructTreeRoot / MarkInfo), limbă declarată (/Lang), titlu în metadate,
-    strat de text (caractere/pagină), dimensiune (MB/pagină). Producători naționali vs internaționali.
-A2  Test de găsibilitate pe portalul național (CKAN data.gov.ro): pentru căutări pe care le-ar face un utilizator,
-    în ce poziție apare primul set IGI cu statistici de azil / protecție temporară? (reciprocal rank)
-Rulare: analysis/.venv/bin/python analysis/accesibilitate.py
+A1  Technical accessibility audit of PDFs (a proxy for WCAG / PDF-UA):
+    tagged structure (StructTreeRoot / MarkInfo), declared language (/Lang), title in the metadata,
+    text layer (characters per page), size (MB per page). National vs international producers.
+A2  Findability test on the national portal (CKAN data.gov.ro): for searches a user would make,
+    at what position does the first IGI dataset with asylum / temporary protection statistics appear? (reciprocal rank)
+Run: analysis/.venv/bin/python analysis/accesibilitate.py
 """
 import glob, json, os, re, urllib.parse, urllib.request
 
@@ -81,7 +81,7 @@ ax.set_ylabel("% of PDFs (95% CI)"); ax.set_ylim(0, 105); ax.legend(frameon=Fals
 ax.set_title("A1. Technical accessibility of PDFs: national vs international producers")
 fig.savefig(f"{OUT}/A1_accesibilitate_pdf.png"); plt.close(fig)
 
-# ------------------------------------------------------------------ A2 găsibilitate pe data.gov.ro
+# ------------------------------------------------------------------ A2 findability on data.gov.ro
 queries = ["azil", "cereri de azil", "solicitanti azil", "protectie temporara", "refugiati", "refugiati ucraina", "ucraineni",
            "imigrari", "straini", "protectie internationala", "apatrizi", "statistici azil"]
 TARGET = re.compile(r"protec[țţ]ie temporar|solicit[ăa]ri azil|cereri de azil", re.I)

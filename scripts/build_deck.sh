@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Generează deck/ro/index.html și deck/en/index.html din slide-urile din deck/*/project.
+# Builds deck/ro/index.html and deck/en/index.html from the slides in deck/*/project.
 set -e
 cd "$(dirname "$0")/.."
 for L in ro en; do D=deck/$L; P=$D/project

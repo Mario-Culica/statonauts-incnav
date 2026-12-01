@@ -1,5 +1,5 @@
-"""Recalculează amprentele din data/provenance.json pentru fișierele regenerate la auditul din 28.11.2026.
-Păstrează amprenta anterioară în câmpul sha256_inainte_de_audit și adaugă o notă. Rulare din rădăcina site-ului."""
+"""Recomputes the fingerprints in data/provenance.json for the files regenerated at the 28.11.2026 audit.
+Keeps the previous fingerprint in the sha256_inainte_de_audit field and adds a note. Run from the site root."""
 import hashlib
 import json
 

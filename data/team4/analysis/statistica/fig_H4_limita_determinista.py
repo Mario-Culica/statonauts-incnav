@@ -1,7 +1,7 @@
-"""H4 după audit (AUD-05): diferența anuală IGI − Eurostat față de limita deterministă de rotunjire ±24.
-Valorile reale sunt întregi; Eurostat rotunjește fiecare lună la multiplu de 5, deci o lună e greșită cu cel mult 2,
-iar un an (12 luni) cu cel mult ±24. Doar diferențele din afara benzii nu pot veni din rotunjire.
-Intrare: H4_coerenta_anuala.csv (aceeași ca în statistica.py). Ieșire: H4_limita_determinista.png."""
+"""H4 after the audit (AUD-05): the annual IGI − Eurostat difference against the deterministic rounding bound of ±24.
+True values are integers; Eurostat rounds each month to a multiple of 5, so a month is off by at most 2,
+and a year (12 months) by at most ±24. Only differences outside the band cannot come from rounding.
+Input: H4_coerenta_anuala.csv (the same as in statistica.py). Output: H4_limita_determinista.png."""
 import csv
 import os
 

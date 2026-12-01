@@ -1,10 +1,10 @@
-"""Sarcina V din Human Validation Lab: verificarea codurilor v2 pe statistică (metodologia v2.2, 01.12.2026).
-Pentru fiecare statistică publicată național, în România, Bulgaria și Polonia:
-  acoperirea populației de către publicarea structurată (v2.2), licența (D2), cele 5 defalcări (D4), întârzierea ultimei publicări
-  (praguri pe periodicitate: lunar 30, trimestrial 45, anual 90 de zile) și regularitatea în fereastra nov. 2024–oct. 2026 (D3).
-Toți itemii, nu un eșantion: v2 se calculează din ei. Codul pus cu AI e în referinta_V.json și apare doar după blocare.
-Ordinea: România întâi (volumul „esențial” ia doar România), apoi Bulgaria și Polonia.
-Rulare: python pregateste_v2.py <coduri_v2.json> <pilot_tari.json> <dosar_iesire>"""
+"""Task V of the Human Validation Lab: checking the v2 per-statistic codes (methodology v2.2, 01.12.2026).
+For each nationally published statistic, in Romania, Bulgaria and Poland:
+  the population coverage of the structured release (v2.2), the licence (D2), the 5 breakdowns (D4), the lag of the latest release
+  (thresholds by periodicity: monthly 30, quarterly 45, annual 90 days) and the regularity in the window Nov 2024–Oct 2026 (D3).
+All items, not a sample: v2 is computed from them. The AI code is in referinta_V.json and appears only after locking.
+Order: Romania first (the "essential" workload takes only Romania), then Bulgaria and Poland.
+Run: python pregateste_v2.py <coduri_v2.json> <pilot_tari.json> <output_folder>"""
 import json
 import os
 import sys
@@ -23,13 +23,13 @@ LOCAL_RO = {"S1": "data/team4/IGI/5_data_gov_ro_XLSX/2026-11-13_luna-septembrie-
             "S2": "data/team4/IGI/2_Analize_anuale/Evaluare.pdf", "S5": "data/team4/IGI/5_data_gov_ro_XLSX/2026-11-13_luna-septembrie-2026-protectie-temporara-si-solicitari-azil__luna_septembrie-2026.xlsx",
             "S6": "data/team4/INS_TEMPO/recensamant_2021/Tabel-1.18_populatie_dupa_cetatenie.xls"}
 PER = {"lunar": 24, "trimestrial": 8, "anual": 2}
-# unde se vede dovada (pagina, foaia, rândul), ca adnotatorul să nu caute prin document
+# where the evidence is (the page, sheet, row), so the annotator does not have to search the document
 PASAJ_RO = {"S1": "Fișierul XLSX lunar (sept. 2026), foaia „CA”: coloanele Sex și Interval varsta; nu există coloană de cetățenie sau de județ. Licența apare pe pagina setului de pe data.gov.ro.",
             "S2": "Evaluarea IGI 2024, pagina 9: „1.932 cereri soluționate · 724 soluționate pozitiv · 242 statut de refugiat · 482 protecție subsidiară”. Pe site, subsolul spune „Copyright © DGCTI”.",
             "S5": "Fișierul XLSX lunar (sept. 2026), foaia „PT”: coloanele Sex și Interval varsta.",
             "S6": "Tabelul 1.18 al recensământului: coloana „Apatrid”, pe trei blocuri (total, masculin, feminin) și pe rânduri: macroregiuni, regiuni, județe. Nu are vârstă."}
 PAG_RO = {"S2": 9}
-# exerciții de încălzire: seturi Eurostat (nu intră în scor), cu răspunsul arătat imediat după trimitere
+# warm-up exercises: Eurostat datasets (not scored), with the answer shown right after submission
 EXERCITII = [
     ("V-EX-lic", "Licența de reutilizare a setului Eurostat migr_asyappctzm", "da, licență deschisă declarată", "Eurostat publică datele sub licența CC BY 4.0 (politica de reutilizare Eurostat), deci „da”."),
     ("V-EX-cit", "Defalcarea „Cetățenie / țară de origine” în migr_asyappctzm", "da (1)", "Setul are dimensiunea citizen (țara de cetățenie), deci „da”."),
@@ -37,7 +37,7 @@ EXERCITII = [
     ("V-EX-loc", "Defalcarea „Localizare subnațională” în migr_asyappctzm", "nu (0)", "Setul e la nivel de țară, fără regiuni sau județe, deci „nu”.")]
 OPT_LIC = ["da, licență deschisă declarată", "nu, nicio licență deschisă", "necunoscut", "temporar inaccesibil"]
 OPT_D4 = ["da (1)", "parțial (0,5)", "nu (0)", "nu se aplică", "necunoscut"]
-PRAG = {"lunar": 30, "trimestrial": 45, "anual": 90}  # ca în metodologie_v2.py
+PRAG = {"lunar": 30, "trimestrial": 45, "anual": 90}  # as in metodologie_v2.py
 
 
 def opt_lag(D):

@@ -1,19 +1,19 @@
-"""Statonauts – analize corectate și extinse cerute de auditul din 28.11.2026 (v2).
+"""Statonauts – corrected and extended analyses requested by the 28.11.2026 audit (v2).
 
-Nu înlocuiește nicio analiză existentă: scripturile originale (pipeline.py, statistica.py, eda.py, ml.py, nlp.py,
-validitate.py) rămân neschimbate, iar rezultatele lor vechi sunt păstrate în _legacy/2026-11-27_inainte_de_audit/.
-Acest script adaugă, pe aceleași date:
-  A1  H1: modele fără schimbare / schimbare permanentă / temporară / multiple, CUSUM, sensibilitate la pseudocount și penalizare
-  A2  H2: identitatea stoc–flux, test comun a = 0 și b = 1, HAC Newey–West, Breusch–Pagan, Ljung–Box, Cook, scanare de rupturi
-  A3  H3: bootstrap pe date de publicare (loturi), comparație la nivel de fișier vs lot
-  A4  H5: experiment sintetic confidențialitate–utilitate (fără date reale despre persoane)
-  A5  H7: praguri, concentrații Dirichlet, descompunerea varianței pe surse de incertitudine
-  A6  E5: descompunere Kitagawa a schimbării ratei brute de recunoaștere, cu bootstrap
-  A7  E6: raportul stoc în așteptare / flux lunar (nu „timp de așteptare”), ipotezele legii lui Little
-  A8  M2: sensibilitatea Isolation Forest la contaminare; M3: silhouette, ARI bootstrap, leave-one-country-out
-  A9  N5: stabilitatea NMF pe semințe și pe numărul de topicuri, coerență UMass
-  A10 consistență Python–JavaScript (componentele din results.json vs motorul aplicației, prin audit_results.json)
-Rulare (din dosarul de date):  python analysis/audit_v2.py   → analysis/audit/audit_v2_rezultate.json
+It replaces no existing analysis: the original scripts (pipeline.py, statistica.py, eda.py, ml.py, nlp.py,
+validitate.py) stay unchanged, and their old results are kept in _legacy/2026-11-27_inainte_de_audit/.
+This script adds, on the same data:
+  A1  H1: models with no change / a permanent / temporary / multiple change, CUSUM, sensitivity to the pseudocount and the penalty
+  A2  H2: the stock–flow identity, joint test a = 0 and b = 1, HAC Newey–West, Breusch–Pagan, Ljung–Box, Cook, break scan
+  A3  H3: bootstrap on publication dates (batches), file-level vs batch-level comparison
+  A4  H5: synthetic confidentiality–utility experiment (no real data about persons)
+  A5  H7: thresholds, Dirichlet concentrations, variance decomposition by source of uncertainty
+  A6  E5: Kitagawa decomposition of the change in the crude recognition rate, with bootstrap
+  A7  E6: the pending stock / monthly flow ratio (not a "waiting time"), the assumptions of Little's law
+  A8  M2: sensitivity of Isolation Forest to contamination; M3: silhouette, bootstrap ARI, leave-one-country-out
+  A9  N5: NMF stability across seeds and numbers of topics, UMass coherence
+  A10 Python–JavaScript consistency (the components in results.json vs the app engine, via audit_results.json)
+Run (from the data folder):  python analysis/audit_v2.py   → analysis/audit/audit_v2_rezultate.json
 """
 import json
 import math
@@ -39,7 +39,7 @@ def section(name):
     def deco(fn):
         try:
             R[name] = fn()
-        except Exception as e:  # o secțiune eșuată nu le oprește pe celelalte; eroarea e raportată
+        except Exception as e:  # a failed section does not stop the others; the error is reported
             R["erori"][name] = f"{type(e).__name__}: {e}"
             traceback.print_exc()
         return fn
@@ -78,7 +78,7 @@ def a1():
         for m in models.values():
             m["BIC"] = n * math.log(max(m["sse"], 1e-12) / n) + m["k"] * math.log(n)
         bestm = min(models, key=lambda k: models[k]["BIC"])
-        # CUSUM pe semnal standardizat
+        # CUSUM on the standardised signal
         z = (d - np.median(d)) / (1.4826 * np.median(np.abs(d - np.median(d))) + 1e-9)
         cs = np.cumsum(z)
         out[f"pseudocount_{pc}"] = {"modele": {k: {kk: (round(vv, 3) if isinstance(vv, float) else vv) for kk, vv in v.items()} for k, v in models.items()},
@@ -127,11 +127,11 @@ def a2():
     out["Breusch_Pagan_p"] = float(bp[1])
     out["Ljung_Box_p"] = {str(k): float(v) for k, v in zip(lb.index, lb.lb_pvalue)}
     out["Cook_max"] = {"luna": ps[1:][int(np.argmax(cook))], "D": float(cook.max()), "prag_4_n": 4 / len(dS)}
-    # fără observațiile influente (Cook > 4/n)
+    # without the influential observations (Cook > 4/n)
     keep = cook <= 4 / len(dS)
     f2 = sm.OLS(dS[keep], X[keep]).fit()
     out["fara_influente"] = {"n": int(keep.sum()), "a": float(f2.params[0]), "b": float(f2.params[1]), "p_comun": float(np.squeeze(f2.f_test("const = 0, x1 = 1").pvalue))}
-    # scanare de ruptură (sup-F de tip Chow, 15% trimming); valoarea p asimptotică nu e calculată: raportăm doar statistica
+    # break scan (Chow-type sup-F, 15% trimming); the asymptotic p-value is not computed: only the statistic is reported
     n = len(dS); best = None
     for t in range(int(.15 * n), int(.85 * n)):
         s1 = sm.OLS(dS[:t], X[:t]).fit().ssr + sm.OLS(dS[t:], X[t:]).fit().ssr
@@ -142,7 +142,7 @@ def a2():
     out["identitate"] = "S_t = S_{t−1} + G_t − E_t + A_t. Datele agregate identifică doar G_t − ΔS_t = E_t − A_t (ieșiri nete de ajustări), nu ieșirile separat."
     out["interpretare"] = ("Testul comun respinge modelul de cumul pur (a = 0, b = 1) și cu erori HAC. Asta e dovadă împotriva unui cumul pur, nu dovada "
                            "unei erori de date: diferența medie de ~419/lună poate fi ieșiri reale, revizuiri sau ajustări administrative.")
-    # beta-binomial cu estimare ML pentru scăderi între țări
+    # beta-binomial with ML estimation for falls across countries
     cnt = []
     for g, s_ in stock.items():
         if g == "RO":
@@ -203,9 +203,9 @@ def a4():
             T = rng.poisson(lam * rng.gamma(2, .5, size=(6, 9)))  # 6 categorii × 9 luni
             small = (T > 0) & (T < 5)
             rowt, colt = T.sum(1), T.sum(0)
-            # 1. publicare brută
+            # 1. raw publication
             acc["brut_celule_mici_publicate"].append(small.sum())
-            # 2. suprimare primară (<5) fără complementară: celulele suprimate se recuperează din totaluri dacă sunt singure pe rând
+            # 2. primary suppression (<5) without complementary suppression: suppressed cells are recovered from totals when alone in a row
             sup = T.astype(float).copy(); sup[small] = np.nan
             recov = 0
             for i in range(6):
@@ -215,7 +215,7 @@ def a4():
                 if np.isnan(sup[:, j]).sum() == 1:
                     recov += 1
             acc["suprimare_primara_celule_recuperabile_din_totaluri"].append(recov)
-            # 3. suprimare + complementară (cea mai mică celulă nesuprimată de pe rândul/coloana cu o singură suprimare)
+            # 3. suppression + complementary suppression (the smallest unsuppressed cell in the row/column with a single suppression)
             sc = sup.copy()
             for i in range(6):
                 if np.isnan(sc[i]).sum() == 1:
@@ -224,7 +224,7 @@ def a4():
                 if np.isnan(sc[:, j]).sum() == 1:
                     col = np.where(np.isnan(sc[:, j]), np.inf, sc[:, j]); sc[int(np.argmin(col)), j] = np.nan
             acc["complementara_pondere_celule_pierdute"].append(np.isnan(sc).mean())
-            # 4. rotunjire la 5 (deterministă) și rotunjire aleatoare nedeplasată la 5
+            # 4. rounding to 5 (deterministic) and unbiased random rounding to 5
             r5 = 5 * np.round(T / 5)
             low = 5 * np.floor(T / 5); pr = (T - low) / 5; rr = low + 5 * (rng.random(T.shape) < pr)
             acc["rotunjire5_MAE_celula"].append(np.abs(r5 - T).mean())
@@ -249,12 +249,12 @@ def a5():
     out = {"componente": ind}
     W = rng.dirichlet(np.ones(7), 20000); s = W @ d
     out["praguri"] = {f"prag_{t}": float((s >= t).mean()) for t in (45, 47.5, 50, 52.5, 55)}
-    # surse de incertitudine: ponderi vs codare parțială (±0,25 pe codurile parțiale → aproximat ca ±σ pe componente)
-    # σ pe componente din intervalele raportate de pipeline (indicator_p05/p95 din simularea originală)
+    # sources of uncertainty: weights vs partial coding (±0.25 on the partial codes → approximated as ±σ on the components)
+    # σ per component from the intervals reported by the pipeline (indicator_p05/p95 from the original simulation)
     p05 = np.array(RES.get("sensitivity", {}).get("indicator_p05", [np.nan] * 7), float)
     p95 = np.array(RES.get("sensitivity", {}).get("indicator_p95", [np.nan] * 7), float)
     sd = (p95 - p05) / (2 * 1.645)
-    sd[2] = 0.0  # D3 plafonat: nu variază cât timp D1 nu variază
+    sd[2] = 0.0  # capped D3: it does not vary as long as D1 does not vary
     C = d + rng.normal(0, 1, (20000, 7)) * sd
     s_w = W @ d; s_c = C.mean(1); s_wc = np.einsum("ij,ij->i", W, C)
     out["varianta"] = {"doar_ponderi": float(s_w.var()), "doar_codare": float(s_c.var()), "ambele": float(s_wc.var()),
@@ -280,7 +280,7 @@ def a6():
         a = a.reindex(idx).fillna(0); b = b.reindex(idx).fillna(0)
         ca, cb = a.TOTAL / a.TOTAL.sum(), b.TOTAL / b.TOTAL.sum()
         ra = (a.POS.clip(upper=a.TOTAL) / a.TOTAL.replace(0, np.nan)); rb = (b.POS.clip(upper=b.TOTAL) / b.TOTAL.replace(0, np.nan))
-        # rate lipsă (cetățenie absentă într-un an): se folosește rata celuilalt an (contribuție de rată 0)
+        # missing rates (citizenship absent in a year): the other year's rate is used (rate contribution 0)
         ra2, rb2 = ra.fillna(rb).fillna(0), rb.fillna(ra).fillna(0)
         crude_a, crude_b = float((ca * ra2).sum()), float((cb * rb2).sum())
         comp = float(((cb - ca) * (ra2 + rb2) / 2).sum()); rate = float(((rb2 - ra2) * (ca + cb) / 2).sum())
@@ -373,7 +373,7 @@ def a8():
 def a9():
     from sklearn.decomposition import NMF
     from sklearn.feature_extraction.text import TfidfVectorizer
-    g = runpy.run_path("analysis/nlp.py", run_name="nlp_for_audit")  # re-rulează nlp.py (determinist) ca să obțină paginile
+    g = runpy.run_path("analysis/nlp.py", run_name="nlp_for_audit")  # re-runs nlp.py (deterministic) to get the pages
     P, RO_STOP = g["P"], g["RO_STOP"]
     out = {}
     for lang, stop in (("ro", RO_STOP), ("en", "english")):
@@ -389,7 +389,7 @@ def a9():
                 An = A_ / np.linalg.norm(A_, axis=1, keepdims=True); Bn = B_ / np.linalg.norm(B_, axis=1, keepdims=True)
                 return float((An @ Bn.T).max(axis=1).mean())
             stab = np.mean([match(comps[i], comps[j]) for i in range(5) for j in range(5) if i != j])
-            # coerență UMass pe primii 10 termeni
+            # UMass coherence on the top 10 terms
             df = np.asarray(Xb.sum(0)).ravel()
             coh = []
             for c in comps[0]:
@@ -430,7 +430,7 @@ def a11():
     J["dif"] = J.UNHCR_portal - J.Eurostat_stoc_PT
     J["dif_pct"] = J.dif / J.Eurostat_stoc_PT * 100
     J.round(2).to_csv(f"{OUT}/A11_portal_UNHCR_vs_Eurostat.csv")
-    # ruptura: cea mai mare schimbare relativă lună la lună a seriei portalului
+    # the break: the largest month-on-month relative change in the portal series
     ch = U.sort_index().pct_change()
     brk = ch.abs().idxmax()
     before, after = J[J.index < brk], J[J.index >= brk]
@@ -444,7 +444,7 @@ def a11():
             "interpretare": "Până în iunie 2024 seria portalului măsoară altceva decât stocul de protecție temporară (ajunge la −50% față de Eurostat și scade în multe luni); din iulie 2024 sare de la ~81 mii la ~162 mii și urmează stocul Eurostat (sub 2,5%, iar din 2025 sub 0,8%). Pe pagina României nu apare o notă despre ruptură, iar nota explicativă generală a portalului e din iunie 2023. E o schimbare de definiție nesemnalată pe canalul internațional, de același tip ca H1 pe canalul național."}
 
 
-# =========================================================================== A12 aceeași serie, 6 țări (date noi, accesate 28.11.2026)
+# =========================================================================== A12 the same series, 6 countries (new data, accessed 28.11.2026)
 @section("A12_portal_UNHCR_6_tari")
 def a12():
     u = json.load(open("analysis/audit/input/unhcr_portal_recorded_6tari_accesat_2026-11-28.json", encoding="utf-8"))

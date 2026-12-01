@@ -520,7 +520,7 @@
 
     // tour
     if (scoreIntent(BYID.tur, q, toks) >= 2) return done(BYID.tur.fn({}), 'tur');
-    // simulation: "what if…", "apply…", "tick…" (RO: „ce-ar fi dacă…”, „aplică…”, „bifează…”)
+    // simulation: "what if…", "apply…", "tick…" (the Romanian forms are matched too)
     if (/(ce-ar fi|ce ar fi|daca igi|daca ins|daca s-ar|simuleaza|aplica|bifeaza|what if|what would happen if|suppose|apply|if igi)/.test(q)) {
       var sim = simulate(q); if (sim) return sim.then(function (r) { return r ? withTopic(r, 'fix') : BYID.fix.fn({}); });
     }

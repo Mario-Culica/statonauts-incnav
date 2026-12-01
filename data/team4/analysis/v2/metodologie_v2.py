@@ -1,41 +1,42 @@
-"""Metodologia v2 (auditul metodologic final, 30.11.2026). Baseline-ul (v1, 49,8) rămâne neschimbat în team4-engine.js
-și e raportat alături. v2 schimbă doar ce e conceptual greșit sau redundant în v1:
+"""Methodology v2 (final methodological audit, 30.11.2026). The baseline (v1, 49.8) stays unchanged in team4-engine.js
+and is reported alongside. v2 changes only what is conceptually wrong or redundant in v1:
 
-  regula „un defect, o componentă”:
-    nepublicat → D1 · format sau licență → D2 · întârziere sau neregularitate → D3 · defalcări lipsă → D4 ·
-    metadate lipsă sau greșite (inclusiv o subpopulație nedeclarată) → D5 · cifre diferite pentru același concept → D6 ·
-    greu de găsit sau instabil → D7
-  numitorul rămâne cele 6 statistici aplicabile (ca ODIN): o statistică nepublicată are 0 la fiecare proprietate
-  de diseminare. E o penalizare încuibată, intenționată: păstrează monotonia (a publica mai mult nu scade niciodată scorul).
-  Varianta condiționată (numitor = statisticile publicate, ca indicatorul ilustrativ din Background paper) e raportată:
-  elimină penalizarea încuibată, dar poate face ca publicarea unei statistici noi să scadă scorul.
+  the rule "one defect, one component":
+    not published → D1 · format or licence → D2 · lateness or irregularity → D3 · missing breakdowns → D4 ·
+    missing or wrong metadata (including an undeclared subpopulation) → D5 · different figures for the same concept → D6 ·
+    hard to find or unstable → D7
+  the denominator stays the 6 applicable statistics (as in ODIN): an unpublished statistic scores 0 on every dissemination
+  property. This nested penalty is intended: it keeps monotonicity (publishing more never lowers the score).
+  The conditional variant (denominator = the published statistics, as in the Background paper's illustrative indicator) is reported:
+  it removes the nested penalty, but publishing a new statistic can then lower the score.
 
-  D1 neschimbat: o statistică e disponibilă dacă există o publicare națională publică (orice format) pentru populația ei.
-     Capacitatea de producție (date trimise la Eurostat, dar nepublicate) nu contează.
-  D2 = media pe 6 statistici a (format + licență) / 2. Format: 1 dacă există o publicare structurată (CSV, XLSX, API), 0 altfel.
-     Licență: 1 dacă publicarea structurată sau principală declară o licență deschisă, 0 dacă nu declară.
-     Completitudinea (subpopulația) nu mai intră aici: e o problemă de metadate (D5).
-  D3 = media pe 6 statistici a (0,5 × întârziere + 0,5 × regularitate). Regularitatea se măsoară față de periodicitatea legală
-     Eurostat (Reg. 862/2007, Reg. 2020/851): S1, S3, S5 lunar; S2 trimestrial; S4, S6 anual; fereastra nov. 2024–oct. 2026.
-     Plafonul min(D3, D1) dispare: cu numitorul 6, D3 nu poate depăși D1.
-  D4 = matricea statistică × defalcare (sex, vârstă pe clase standard, cetățenie, loc, dizabilitate), media pe 6 statistici a
-     cotei de defalcări publicate dintre cele aplicabile (cetățenia nu se aplică apatrizilor; nici protecției temporare
-     acordate doar ucrainenilor). Orice format: formatul e penalizat doar în D2.
-  D5 = 6 elemente (licența a trecut în D2), notate pe existență ȘI corectitudine: 1 există și e corect, 0,5 parțial,
-     0 lipsește sau e greșit (de exemplu un titlu care descrie totalul, dar fișierul are doar o subpopulație).
-  D6 = nucleul comparabil între țări: pentru S1, S2 și S5, totalul național anual pe 2024 și 2025 față de Eurostat,
-     doar unde conceptul e același. Perechile cu concept diferit (apatrizi la recensământ vs UNHCR, cumulat vs stoc)
-     trec în auditul național extins (raportat, nu notat), pentru că problema lor e deja notată în D5.
-  D7 = 5 elemente, fără „institutul de statistică publică” (neutru instituțional).
-  Scorul = media celor 3 indicatori (I1 = D1, D7 · I2 = D2, D5, D6 · I3 = D3, D4). Ponderile nu mai depind de câte
-     componente are un indicator.
+  D1 unchanged: a statistic is available if a public national release exists for its population (any format).
+     Production capacity (data sent to Eurostat but not published) does not count.
+  D2 = mean over the 6 statistics of (format + licence) / 2. Format: 1 if a structured release exists (CSV, XLSX, API), 0 otherwise.
+     Licence: 1 if the structured or main release declares an open licence, 0 if it declares none.
+     Completeness (the subpopulation) no longer counts here: it is a metadata problem (D5).
+  D3 = mean over the 6 statistics of (0.5 × lag + 0.5 × regularity). Regularity is measured against the legal Eurostat
+     periodicity (Reg. 862/2007, Reg. 2020/851): S1, S3, S5 monthly; S2 quarterly; S4, S6 annual; window Nov 2024–Oct 2026.
+     The min(D3, D1) cap disappears: with denominator 6, D3 cannot exceed D1.
+  D4 = the statistic × breakdown matrix (sex, age in standard classes, citizenship, location, disability), the mean over the 6
+     statistics of the share of applicable breakdowns published (citizenship does not apply to stateless persons, nor to temporary
+     protection granted only to Ukrainians). Any format: format is penalised only in D2.
+  D5 = 6 elements (the licence moved to D2), scored on presence AND correctness: 1 present and correct, 0.5 partial,
+     0 missing or wrong (for example a title that describes the total while the file holds only a subpopulation).
+  D6 = the core comparable across countries: for S1, S2 and S5, the national annual total for 2024 and 2025 against Eurostat,
+     only where the concept is the same. Pairs with different concepts (stateless persons in the census vs UNHCR, cumulative vs stock)
+     go to the extended national audit (reported, not scored), because their problem is already scored in D5.
+  D7 = 5 elements, without "the statistics office publishes" (institution-neutral).
+  The score = the mean of the 3 indicators (I1 = D1, D7 · I2 = D2, D5, D6 · I3 = D3, D4). The weights no longer depend on how many
+     components an indicator has.
 
-  Necunoscut ≠ 0: un element nemăsurat primește 0,5 (mijlocul intervalului), nu media celor măsurate, ca să rămână
-  monoton; limitele (necunoscut = 0 și = 1) sunt raportate mereu, iar fiecare necunoscut e trecut pe lista de verificat.
+  Unknown ≠ 0: an unmeasured element takes 0.5 (the midpoint), not the mean of the measured ones, so that the score stays
+  monotone; the bounds (unknown = 0 and = 1) are always reported, and each unknown is put on the list to check.
 
-Codurile v2 pe statistică vin din fișierele arhivate. Pentru România le-am extras cu asistență AI din fișiere pe care echipa
-le-a codat deja la nivel de țară; pentru Bulgaria și Polonia sunt preliminare (asistate de AI). Toate trebuie verificate de
-un om (laboratorul, sarcinile E și P). Rulare: python metodologie_v2.py [radacina_repo]"""
+The v2 per-statistic codes come from the archived files. For Romania we extracted them with AI assistance from files the team
+had already coded at country level; for Bulgaria and Poland they are preliminary (AI-assisted). All must be checked by
+a person (the lab, tasks E and P). Since 1 Dec 2026 the coding sheet (CSV) is the authority for the codes (see apply_sheet).
+Run: python metodologie_v2.py [repo_root]"""
 import json
 import math
 import os
@@ -50,11 +51,11 @@ META6 = ["pop", "concept", "period", "producer", "date", "method"]
 FIND5 = ["link", "portal", "calendar", "stable_site", "stable_portal"]
 TRI = {"yes": 1, "protected": 1, "partial": .5, "no": 0}
 U = None  # necunoscut
-LEG = {"S1": "lunar", "S2": "trimestrial", "S3": "lunar", "S4": "anual", "S5": "lunar", "S6": "anual", "S7": "anual"}  # S7 (persoane strămutate intern): anual, ca raportarea IDMC/UNHCR
+LEG = {"S1": "lunar", "S2": "trimestrial", "S3": "lunar", "S4": "anual", "S5": "lunar", "S6": "anual", "S7": "anual"}  # S7 (internally displaced persons): annual, like IDMC/UNHCR reporting
 
 
-# v2.2: pragul de întârziere depinde de periodicitatea cerută (1, 2, 3 perioade de referință, convenție):
-# lunar 30/60/90 de zile (pragurile v1), trimestrial 45/90/135, anual 90/180/270. Un prag unic de 30 de zile nu e potrivit pentru date anuale.
+# v2.2: the lag threshold depends on the required periodicity (1, 2, 3 reference periods, a convention):
+# monthly 30/60/90 days (the v1 thresholds), quarterly 45/90/135, annual 90/180/270. A single 30-day threshold does not suit annual data.
 PRAG = {"lunar": 30, "trimestrial": 45, "anual": 90}
 
 
@@ -63,7 +64,7 @@ def lag_score(d, D=30):
 
 
 def tim(lag, reg, D=30):
-    """timeliness = 0,5 × scorul întârzierii + 0,5 × regularitate; None dacă una lipsește; nicio publicare în fereastră = 0."""
+    """timeliness = 0.5 × the lag score + 0.5 × regularity; None if one is missing; no release in the window = 0."""
     if lag is None and reg == 0:
         return 0.0
     if lag is None or reg is None:
@@ -72,7 +73,7 @@ def tim(lag, reg, D=30):
 
 
 def refresh_t(T):
-    """Recalculează actualitatea din întârziere și regularitate, cu pragul periodicității fiecărei statistici."""
+    """Recomputes timeliness from lag and regularity, with the periodicity threshold of each statistic."""
     for k, c in T["statistici"].items():
         for rel in (c, c.get("full")):
             if rel and rel.get("p", 1) and ("lag" in rel or "reg" in rel):
@@ -85,12 +86,12 @@ def pts(nat, ref):
 
 
 # ------------------------------------------------------------------ codurile v2
-# p = publicat național; f = format structurat; lic = licență deschisă declarată; t = actualitate; d4 = defalcări
-# sursa = de unde vine codul; status = cine trebuie să-l verifice
+# p = published nationally; f = structured format; lic = open licence declared; t = timeliness; d4 = breakdowns
+# sursa = where the code comes from; status = who has to check it
 RO = {
     "statistici": {
         "S1": {"p": 1, "f": 1, "lic": 1, "lag": 14, "reg": 1.0, "t": tim(14, 1.0), "d4": {"sex": "yes", "age": "partial", "cit": "no", "loc": "no", "dis": "no"},
-               "cov": round(1122 / 2915, 3),  # foaia CA acoperă 1.122 din 2.915 cereri (Eurostat), nov. 2024–oct. 2026 (results.json, series_asylum)
+               "cov": round(1122 / 2915, 3),  # sheet CA covers 1,122 of 2,915 applications (Eurostat), Nov 2024–Oct 2026 (results.json, series_asylum)
                "full": {"f": 0, "lic": 0, "lag": 20, "reg": 0, "d4": {"sex": "no", "age": "no", "cit": "no", "loc": "no", "dis": "no"},
                         "sursa": "comunicatul IGI din 20.01.2026: 1.200 de cereri în 2025 (total, fără serie lunară, fără defalcări; site „Copyright”)"},
                "sursa": "data.gov.ro, foaia CA (CC-BY-4.0 în catalogul CKAN); întârziere mediană 14 zile, 24/24 luni; acoperă doar 38,5% din cereri; analiza IGI 2025 nu dă cererile pe cetățenii"},
@@ -98,7 +99,7 @@ RO = {
                "sursa": "doar Evaluarea IGI 2024 (PDF creat pe 15.04.2025, ≈105 zile după anul de referință; 1 publicare din 8 trimestre așteptate); decizii doar pe tip; site „Copyright © DGCTI”, fără licență deschisă"},
         "S3": {"p": 0}, "S4": {"p": 0},
         "S5": {"p": 1, "f": 1, "lic": 1, "lag": 14, "reg": 1.0, "t": tim(14, 1.0), "d4": {"sex": "yes", "age": "partial", "cit": "n/a", "loc": "no", "dis": "no"},
-               "cov": 0.0,  # foaia PT numără permisele emise în lună (flux), nu stocul: nu acoperă statistica S5 (stoc)
+               "cov": 0.0,  # sheet PT counts the permits issued in the month (a flow), not the stock: it does not cover statistic S5 (stock)
                "full": {"f": 0, "lic": 0, "lag": 105, "reg": 1 / 24, "d4": {"sex": "no", "age": "no", "cit": "n/a", "loc": "no", "dis": "no"},
                         "sursa": "stocul apare doar în Evaluarea IGI 2024 (162.147, PDF din 15.04.2025); analiza 2025 (21.05.2026) dă doar cumulul 201.890"},
                "sursa": "data.gov.ro, foaia PT (CC-BY-4.0): permise emise lunar, nu stocul; cetățenia nu se aplică"},
@@ -158,16 +159,85 @@ PL = {
 TARI = {"RO": RO, "BG": BG, "PL": PL}
 
 
+# --- The coding sheet (CSV) is the authority for the codes. The dictionaries above keep the sources and notes; when a code
+# in coding_sheet_v2_RO_BG_PL_ai_assisted.csv differs (for example after the human check), the sheet's value is used and
+# the change is printed. Regenerate the sheet from coduri_v2.json with export_fisa_codare_v2.py only to start a new sheet.
+def apply_sheet(tari, path):
+    import csv
+    if not os.path.exists(path):
+        print("coding sheet not found, embedded codes used:", path)
+        return []
+    num = lambda v: None if v.strip() == "" else (int(float(v)) if float(v).is_integer() and "." not in v else float(v))
+    D4 = {"sex": "sex", "age": "age", "citizenship": "cit", "location": "loc", "disability": "dis"}
+    ST = {"not_published": "nepublicat", "not_comparable": "necomparabil", "not_checked": "neverificat"}
+    changes = []
+
+    def put(obj, key, val, where, default=None):
+        if obj.get(key, default) != val:
+            changes.append(f"{where} {key}: {obj.get(key, default)!r} -> {val!r}")
+            obj[key] = val
+
+    for r in csv.DictReader(open(path, encoding="utf-8-sig")):
+        c = r["country"]
+        if c not in tari:
+            continue
+        T, rt, it = tari[c], r["record_type"], r["item"]
+        if rt in ("statistic", "full_release"):
+            stat = T["statistici"].setdefault(it, {"p": 0})
+            rel = stat if rt == "statistic" else stat.setdefault("full", {})
+            where = f"{c} {it}{' full' if rt == 'full_release' else ''}"
+            if rt == "statistic":
+                put(rel, "p", num(r["published"]) or 0, where)
+                if not rel["p"]:
+                    continue
+                cov = num(r["coverage_share"])
+                put(rel, "cov", 1 if cov is None else cov, where, default=1)
+            put(rel, "f", num(r["structured"]), where)
+            put(rel, "lic", num(r["open_licence"]), where)
+            if "lag" in rel or r["lag_days"].strip() or r["regularity_share"].strip():
+                put(rel, "lag", num(r["lag_days"]), where)
+                put(rel, "reg", num(r["regularity_share"]), where)
+            put(rel, "d4", {D4[k]: r[k].strip() for k in D4}, where)
+        elif rt == "metadata":
+            put(T["meta"], it, r["code"].strip(), f"{c} metadata")
+        elif rt == "findability":
+            put(T["find"], it, r["code"].strip(), f"{c} findability")
+        elif rt == "d6_slot":
+            s, y = it.split()
+            y = int(y)
+            done = [x for x in T["d6_nucleu"] if (x[0], x[1]) == (s, y)]
+            miss = [x for x in T["d6_lipsa"] if (x[0], x[1]) == (s, y)]
+            if r["status"] == "checked":
+                new = (s, y, num(r["national_value"]), num(r["reference_value"]), done[0][4] if done else r["notes"])
+                if not done or tuple(done[0][:4]) != new[:4]:
+                    changes.append(f"{c} D6 {it}: {done[0][:4] if done else miss} -> {new[:4]}")
+                    T["d6_nucleu"] = [x for x in T["d6_nucleu"] if (x[0], x[1]) != (s, y)] + [new]
+                    T["d6_lipsa"] = [x for x in T["d6_lipsa"] if (x[0], x[1]) != (s, y)]
+            elif r["status"] in ST:
+                new = (s, y, ST[r["status"]])
+                if done or not miss or miss[0][2] != new[2]:
+                    changes.append(f"{c} D6 {it}: -> {new[2]}")
+                    T["d6_nucleu"] = [x for x in T["d6_nucleu"] if (x[0], x[1]) != (s, y)]
+                    T["d6_lipsa"] = [x for x in T["d6_lipsa"] if (x[0], x[1]) != (s, y)] + [new]
+    print(f"coding sheet: {len(changes)} code(s) differ from the embedded values" + (", the sheet is used:" if changes else ""))
+    for x in changes:
+        print("   ", x)
+    return changes
+
+
+SHEET_CHANGES = apply_sheet(TARI, os.path.join(os.path.dirname(os.path.abspath(__file__)), "coding_sheet_v2_RO_BG_PL_ai_assisted.csv"))
+
+
 def d4_stat(c):
     app = [k for k in DIMS if c["d4"][k] != "n/a"]
     return sum(TRI[c["d4"][k]] for k in app) / len(app)
 
 
 def d6(T, fill="medie"):
-    """D6 pe 6 locuri fixe (S1, S2, S5 × 2024, 2025), ca celelalte componente: o țară cu puține verificări nu e avantajată.
-    verificat → puncte · nepublicat național sau concept necomparabil → 0 · neverificat de noi → necunoscut (media celor verificate, sau limita)."""
+    """D6 on 6 fixed slots (S1, S2, S5 × 2024, 2025), like the other components: a country with few checks is not favoured.
+    checked → points · not published nationally or a non-comparable concept → 0 · not checked by us → unknown (the midpoint, or the bound)."""
     seen, uniq, miss = set(), [], []
-    for x in T["d6_nucleu"]:  # un loc (statistică, an) se numără o singură dată
+    for x in T["d6_nucleu"]:  # a slot (statistic, year) counts only once
         if (x[0], x[1]) not in seen:
             seen.add((x[0], x[1])); uniq.append(x)
     for x in T.get("d6_lipsa", []):
@@ -176,25 +246,25 @@ def d6(T, fill="medie"):
     done = [pts(n, r) for _, _, n, r, _ in uniq]
     unk = sum(1 for x in miss if x[2] == "neverificat")
     assert len(done) + len(miss) == 6, len(done) + len(miss)
-    f = .5 if fill == "medie" else fill  # neverificat de noi = 0,5, cu limitele 0 și 1
+    f = .5 if fill == "medie" else fill  # not checked by us = 0.5, with bounds 0 and 1
     return 100 * (sum(done) + unk * f) / 6
 
 
 def comp(T, fill="medie", conditional=False, core6=False):
-    """fill: 'medie' (media elementelor măsurate de același tip), 0 sau 1 (limite)."""
+    """fill: 'medie' (unknown = 0.5), 0 or 1 (bounds)."""
     refresh_t(T)
     st = T["statistici"]
-    # S7 (IDP) intră doar unde se aplică (țara are persoane strămutate intern); atunci numitorul e 7. core6=True dă scorul pe nucleul comun de 6, pentru comparații.
+    # S7 (IDPs) counts only where it applies (the country has internally displaced persons); the denominator is then 7. core6=True gives the score on the common core of 6, for comparisons.
     SS = S + (["S7"] if (not core6 and st.get("S7", {}).get("aplicabil")) else [])
     N = len(SS)
     pub = [k for k in SS if st[k].get("p")]
-    u = .5 if fill == "medie" else fill  # necunoscut = 0,5 (mijlocul intervalului), nu media: media strică monotonia
+    u = .5 if fill == "medie" else fill  # unknown = 0.5 (the midpoint), not the mean: the mean breaks monotonicity
 
     def val(rel, field):
         return rel[field] if rel.get(field) is not None else u
 
     def credit(k, q):
-        """v2.2: o proprietate se creditează pe publicarea care o are, înmulțită cu cât din populația statisticii acoperă acea publicare."""
+        """v2.2: a property is credited on the release that has it, multiplied by how much of the statistic's population that release covers."""
         c = st[k]; best = c.get("cov", 1) * q(c)
         return max(best, q(c["full"])) if c.get("full") else best
 
@@ -212,7 +282,7 @@ def comp(T, fill="medie", conditional=False, core6=False):
 
 
 def rh(x):
-    """Rotunjire la o zecimală, jumătatea în sus, ca Math.round din team4-engine-v2.js (Python round() rotunjește la par)."""
+    """Round to one decimal, half up, like Math.round in team4-engine-v2.js (Python round() rounds half to even)."""
     return math.floor(x * 10 + .5 + 1e-9) / 10
 
 
@@ -230,7 +300,7 @@ for c, T in TARI.items():
     r["status_coduri"] = T["status"]
     out["tari"][c] = r
 
-# --- monotonie: fiecare statistică publicată în plus nu scade scorul (numitorul 6) vs varianta condiționată
+# --- monotonicity: each extra published statistic does not lower the score (denominator 6) vs the conditional variant
 def add_bare(T, k):
     T2 = json.loads(json.dumps(T))
     T2["statistici"][k] = {"p": 1, "f": 0, "lic": 0, "lag": None, "reg": 0, "t": 0.0, "d4": {d: "no" for d in DIMS}}
@@ -246,7 +316,7 @@ for c, T in TARI.items():
                    "conditionat": [out["tari"][c]["varianta_conditionata_pe_publicate"], comp(add_bare(T, k), conditional=True)["scor"]]}
 out["test_monotonie"] = {"descriere": "o statistică nouă publicată doar în PDF, fără licență, defalcări sau actualitate", "tari": mono}
 
-# --- intervențiile pentru România sub v2 (aceleași 14 propuneri, aplicate pe codurile v2)
+# --- the interventions for Romania under v2 (the same 14 proposals, applied to the v2 codes)
 def fx(T, f):
     T = json.loads(json.dumps(T)); st = T["statistici"]
     full = lambda d4: {"p": 1, "f": 1, "lic": 1, "t": 1.0, "d4": d4}  # noqa: E731
@@ -273,9 +343,9 @@ def fx(T, f):
             if st[k].get("p"): st[k]["d4"]["dis"] = "yes"
     if f == 13:
         st["S2"].update(f=1, lic=1, t=1.0, lag=0, reg=1.0); st["S2"]["d4"]["cit"] = "yes"
-        T["d6_lipsa"] = [(a_, y, "neverificat") if (a_ == "S2" and r_ == "nepublicat") else (a_, y, r_) for a_, y, r_ in T.get("d6_lipsa", [])]  # publicat, dar încă nu comparat
+        T["d6_lipsa"] = [(a_, y, "neverificat") if (a_ == "S2" and r_ == "nepublicat") else (a_, y, r_) for a_, y, r_ in T.get("d6_lipsa", [])]  # published, but not yet compared
     if f == 14: T["d6_nucleu"] = [x if x[0] != "S1" else (x[0], x[1], x[3], x[3], "reconciliat") for x in T["d6_nucleu"]]
-    # 15–18: golurile rămase după primele 14; Eurostat are S2, S3, S5 pe cetățenie, sex și vârstă, dar S4 (migr_resvalid) fără sex și vârstă
+    # 15–18: the gaps left after the first 14; Eurostat has S2, S3, S5 by citizenship, sex and age, but S4 (migr_resvalid) without sex and age
     if f == 15:
         for k in ("S1", "S2", "S3", "S4", "S5"):
             if st[k].get("p"): st[k]["d4"]["sex"] = "yes"; st[k]["d4"]["age"] = "yes"
@@ -297,12 +367,12 @@ for f in range(1, 19):
     path.append(comp(cur)["scor"])
 out["interventii_RO_v2"] = {"scor_dupa_fiecare_cumulat": path, "nota": "aceeași ordine ca în v1 pentru 1–14; 15–18 (adăugate pe 01.12.2026) acoperă golurile rămase (în mare parte date deja trimise la Eurostat; S4 pe sex și vârstă ar fi o tabulare nouă). 3, 4, 9, 12, 13, 15–17 se aplică pe codurile v2 pe statistică. Statisticile publicate prin intervenții primesc licență deschisă, actualitate și format structurat, dar doar defalcările pe care le numește propunerea."}
 
-# --- starea fiecărei statistici (taxonomia din auditul final). Starea decide numitorul și tratamentul, nu doar 0/1.
-#     neaplicabil → iese din numitor · publicat / publicat_partial / suprimat_justificat → contează ca publicat
-#     (suprimarea după o regulă documentată nu e penalizată) · produs_nepublicat și neprodus → 0 (eșec de diseminare;
-#     raportate separat, fiindcă primul e o problemă de diseminare, al doilea și una de producție) · nepublicat_productie_neverificata → 0,
-#     cu nota că nu știm dacă există date · temporar_inaccesibil → reîncercare după ≥ 24 h; dacă persistă, nedisponibil pentru utilizator
-#     · dovezi_insuficiente → necunoscut, cu limite.
+# --- the status of each statistic (the taxonomy of the final audit). The status decides the denominator and the treatment, not only 0/1.
+#     not applicable → leaves the denominator · published / partly published / justifiably suppressed → counts as published
+#     (suppression by a documented rule is not penalised) · produced but not published and not produced → 0 (a dissemination failure;
+#     reported separately, because the first is a dissemination problem, the second also a production problem) · not published, production unverified → 0,
+#     with a note that we do not know whether data exist · temporarily inaccessible → retry after ≥ 24 h; if it persists, unavailable to the user
+#     · insufficient evidence → unknown, with bounds.
 STARE = {
     "RO": {"S1": "publicat", "S2": "publicat", "S3": "produs_nepublicat", "S4": "produs_nepublicat", "S5": "publicat", "S6": "publicat"},
     "BG": {"S1": "publicat", "S2": "publicat", "S3": "produs_nepublicat", "S4": "nepublicat_productie_neverificata", "S5": "nepublicat_productie_neverificata", "S6": "publicat"},
@@ -311,11 +381,11 @@ STARE = {
 DOVADA_PRODUS = {"RO": "Eurostat are S3 (migr_asypenctzm) și S4 (migr_resvalid) pentru România (fișa de codare, nivel 3)",
                  "BG": "Eurostat are S3 (migr_asypenctzm: 905 în sept. 2026); pentru S4 și S5 (stoc) nu am verificat",
                  "PL": "Eurostat are S3 (migr_asypenctzm: 10.640 în aug. 2026)"}
-# acoperirea publicării structurate (diagnostic; în scor, o subpopulație nedeclarată e notată o singură dată, în D5)
+# coverage of the structured release (diagnostic; in the score, an undeclared subpopulation is scored once, in D5)
 ACOP_STRUCT = {"RO": {"S1": .5, "S2": 0, "S5": .5, "S6": 1}, "BG": {"S1": 1, "S2": 1, "S6": 0}, "PL": {"S1": 1, "S2": 1, "S4": 1, "S5": 1, "S6": 1}}
-# D2 pe elemente, testat pe fișierele românești arhivate (pandas.read_excel): 156 de fișiere XLSX separate, câte unul pe lună sau săptămână;
-# foile CA și PT au două tabele alăturate (coloane duplicate), deci nu se citesc direct ca un singur tabel; tabelul 1.18 are titlu
-# și rânduri goale deasupra antetului; în catalogul CKAN formatul apare scris în trei feluri (XLSX, .XLSX, XLSX.).
+# D2 by element, tested on the archived Romanian files (pandas.read_excel): 156 separate XLSX files, one per month or week;
+# sheets CA and PT hold two tables side by side (duplicate columns), so they cannot be read directly as one table; table 1.18 has a title
+# and blank rows above the header; in the CKAN catalogue the format is written in three ways (XLSX, .XLSX, XLSX.).
 D2_ELEM_RO = {"citibil_de_masina": "3 din 6 statistici (S1, S5, S6)", "licenta_deschisa": "2 din 3 verificate (S1, S5; S6 neverificat)",
               "descarcare_integrala": "1 din 3 (doar recensământul; seria IGI cere 156 de descărcări separate)",
               "parsare_fara_interventie": "0 din 3 (tabele alăturate în aceeași foaie; titlu și rânduri goale peste antet)",
@@ -336,8 +406,8 @@ out["diagnostice_v2"] = {"tari": diag, "citire": "Diagnosticele nu intră în sc
 for c, x in diag.items():
     print(c, "D1", x["D1_disponibilitate"], "| D1|producție", x["D1_conditionat_de_productie"], "| acoperire structurată completă", x["acoperire_structurata_completa"], "| produse nepublicate", x["statistici_produse_nepublicate"])
 
-# --- incertitudine metodologică (aceeași procedură ca v1): ponderi Dirichlet(1) pe cei 3 indicatori, praguri de întârziere
-#     și de coerență ±5, fiecare cod „partial” între 0,25 și 0,75, necunoscutele între 0 și 1. 20.000 de simulări, sămânța 2026.
+# --- methodological uncertainty (the same procedure as v1): Dirichlet(1) weights on the 3 indicators, lag and coherence
+#     thresholds ±5, each “partial” code between 0.25 and 0.75, unknowns between 0 and 1. 20,000 draws, seed 2026.
 import random  # noqa: E402
 
 rng = random.Random(2026)
@@ -369,10 +439,10 @@ for c, T in TARI.items():
     out["tari"][c]["P_peste_50"] = round(sum(x >= 50 for x in xs) / len(xs), 2)
     print(c, "MC 90%", out["tari"][c]["monte_carlo_90"], "P(≥50)", out["tari"][c]["P_peste_50"])
 
-# --- analiza globală a sensibilității (Sobol, estimatorii Saltelli 2010 și Jansen), pe 7 surse de incertitudine metodologică:
-#     ponderile indicatorilor, pragurile de întârziere, toleranța D6, valoarea codului „parțial”, valorile necunoscute,
-#     selecția statisticilor (fără una din cele 6) și selecția verificărilor D6 (fără unul din cele 6 locuri).
-#     Incertitudinea statistică (eroarea de codare) nu e aici: o măsoară validarea umană (sarcinile E, P, V).
+# --- global sensitivity analysis (Sobol, Saltelli 2010 and Jansen estimators), over 7 sources of methodological uncertainty:
+#     the indicator weights, the lag thresholds, the D6 tolerance, the value of the “partial” code, the unknown values,
+#     the choice of statistics (one of the 6 left out) and the choice of D6 checks (one of the 6 slots left out).
+#     Statistical uncertainty (coding error) is not here: human validation measures it (tasks E, P, V).
 import numpy as np  # noqa: E402
 
 FACT = ["ponderi", "prag_intarziere", "toleranta_D6", "cod_partial", "necunoscute", "selectia_statisticilor", "selectia_verificarilor_D6"]
@@ -380,7 +450,7 @@ FACT = ["ponderi", "prag_intarziere", "toleranta_D6", "cod_partial", "necunoscut
 
 def model(T, x):
     global lag_score, pts
-    w3, x = x[:3], x[2:]  # x[0..2] = ponderile (grup), apoi x[1..6] = ceilalți 6 factori
+    w3, x = x[:3], x[2:]  # x[0..2] = the weights (a group), then x[1..6] = the other 6 factors
     a, b = (x[1] - .5) * 10, (x[2] - .5) * 2
     o_lag, o_pts = lag_score, pts
     lag_score = lambda d, D=30: 1 if d <= D + a else 2 / 3 if d <= 2 * D + a else 1 / 3 if d <= 3 * D + a else 0  # noqa: E731
@@ -393,13 +463,13 @@ def model(T, x):
                 if c.get(f) is None:
                     c[f] = x[4]
     drop = int(x[5] * 7)
-    if 1 <= drop <= 6:  # fără o statistică: numitorul devine 5
+    if 1 <= drop <= 6:  # without one statistic: the denominator becomes 5
         k = S[drop - 1]; T2["statistici"][k] = {"p": 0, "_exclus": True}
     dslot = int(x[6] * 7)
     slots = [(s_, y) for s_ in ("S1", "S2", "S5") for y in (2024, 2025)]
     r = comp(T2, fill=x[4])
     v = dict(r["componente"])
-    if 1 <= drop <= 6:  # rescalăm D1–D4 la 5 statistici
+    if 1 <= drop <= 6:  # rescale D1–D4 to 5 statistics
         for kk in ("D1", "D2", "D3", "D4"):
             v[kk] = v[kk] * 6 / 5
     if 1 <= dslot <= 6:
@@ -436,8 +506,8 @@ sens = {c: sobol(T) for c, T in TARI.items()}
 for c, x in sens.items():
     print(c, "Sobol ST:", x["ST_total"], "| S1:", x["S1_prim_ordin"], "| interacțiuni", x["interactiuni"])
 
-# --- compensabilitate: cât poate o disponibilitate bună să acopere metadate sau coerență slabe
-def mpi(ind):  # Mazziotta–Pareto Index (penalizare pentru profil neuniform; folosit de Istat)
+# --- compensability: how far good availability can make up for weak metadata or coherence
+def mpi(ind):  # Mazziotta–Pareto Index (penalty for an uneven profile; used by Istat)
     m = np.mean(ind); sd = np.std(ind)
     return round(float(m - sd * (sd / m)) if m else 0, 1)
 
@@ -453,7 +523,7 @@ out["sensibilitate_globala"] = {"metoda": "Sobol (Saltelli 2010 pentru S1, Janse
                                 "citire": "ST arată cât din variația scorului vine din fiecare sursă, inclusiv interacțiunile. Diferența dintre suma S1 și 1 măsoară interacțiunile."}
 print("agregări:", {c: {k: v for k, v in x.items() if k != "profil"} for c, x in agg.items()}, "| ordinea:", order)
 
-# --- D6 descompus: coerența numerică, comparabilitatea semantică și acoperirea verificărilor, raportate separat
+# --- D6 broken down: numeric coherence, semantic comparability and coverage of the checks, reported separately
 d6dec = {}
 for c, T in TARI.items():
     lip = {(x[0], x[1]): x[2] for x in T.get("d6_lipsa", [])}
@@ -470,7 +540,7 @@ out["D6_descompus"] = {"tari": d6dec, "citire": ("D6 = Σ puncte / 6. Un loc nep
 print("D6 descompus:", d6dec)
 
 
-# --- diferențele dintre țări, pe aceleași scenarii metodologice (aceleași ponderi, praguri, cod parțial), nu prin suprapunerea intervalelor
+# --- differences between countries, on the same methodological scenarios (same weights, thresholds, partial code), not by overlapping intervals
 def eval_params(T, prm, rng):
     global lag_score, pts
     a, b, part, w = prm
@@ -483,7 +553,7 @@ def eval_params(T, prm, rng):
         if cc.get("p"):
             for f in ("lic", "t"):
                 if cc.get(f) is None:
-                    cc[f] = rng.random()  # necunoscutele rămân specifice fiecărei țări
+                    cc[f] = rng.random()  # the unknowns stay specific to each country
     r = comp(T2)
     lag_score, pts, TRI["partial"] = o_lag, o_pts, .5
     return sum(wi * r["indicatori"][k] for wi, k in zip(w, ("I1", "I2", "I3")))
@@ -504,7 +574,7 @@ print("diferențe:", out["diferente_intre_tari"]["tari"])
 
 dest = os.path.join(A, "v2")
 json.dump(out, open(os.path.join(dest, "rezultate_v2.json"), "w", encoding="utf-8", newline="\n"), ensure_ascii=False, indent=1)
-# sursa unică a codurilor, citită și de team4-engine-v2.js (aplicația și pagina de reproducere)
+# the codes as used (sheet applied), read by team4-engine-v2.js (the app and the reproduction page)
 json.dump({"versiune": out["versiune"], "periodicitate_legala": LEG, "tari": TARI}, open(os.path.join(dest, "coduri_v2.json"), "w", encoding="utf-8", newline="\n"), ensure_ascii=False, indent=1)
 for c, r in out["tari"].items():
     print(c, "v2", r["scor"], r["indicatori"], r["componente"], "| limite", r["limite_necunoscute"], "| condiționat", r["varianta_conditionata_pe_publicate"], "| v1", r["baseline_v1"], "| necunoscute", r["necunoscute"])

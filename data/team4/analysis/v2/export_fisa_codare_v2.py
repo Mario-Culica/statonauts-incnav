@@ -1,6 +1,6 @@
-"""Exportă fișa de codare v2.2: o variantă goală (pentru orice țară nouă) și varianta completată pentru România, Bulgaria și Polonia
-din coduri_v2.json. Codurile completate sunt asistate de AI și nu sunt încă verificate de doi oameni (sarcina V din laborator).
-Rulare: python export_fisa_codare_v2.py <coduri_v2.json> <dosar_iesire>"""
+"""Exports the v2.2 coding sheet: a blank version (for any new country) and the filled version for Romania, Bulgaria and Poland
+from coduri_v2.json. The filled codes are AI-assisted and not yet checked by two people (lab task V).
+Run: python export_fisa_codare_v2.py <coduri_v2.json> <output_folder>"""
 import csv
 import json
 import os
@@ -50,7 +50,7 @@ def rows(country, T=None):
                   "published": x.get("p", "") if T else "", "coverage_share": (x.get("cov", 1) if x.get("p") else "") if T else "",
                   "periodicity": PER[s], "structured": x.get("f", "") if x.get("p") else "",
                   "open_licence": "" if x.get("lic") is None else x.get("lic"), "lag_days": "" if lag is None else lag,
-                  "regularity_share": "" if x.get("reg") is None else round(x["reg"], 3),
+                  "regularity_share": "" if x.get("reg") is None else x["reg"],
                   "sex": d4.get("sex", ""), "age": d4.get("age", ""), "citizenship": d4.get("cit", ""), "location": d4.get("loc", ""), "disability": d4.get("dis", ""),
                   "evidence": x.get("sursa", "")})
         fu = x.get("full")
@@ -58,7 +58,7 @@ def rows(country, T=None):
             fd = fu.get("d4", {})
             r.append({"record_type": "full_release", "country": country, "item": s, "label": name + " · separate full-population release", "published": 1, "coverage_share": 1,
                       "periodicity": PER[s], "structured": fu.get("f", ""), "open_licence": "" if fu.get("lic") is None else fu.get("lic"),
-                      "lag_days": "" if fu.get("lag") is None else fu["lag"], "regularity_share": "" if fu.get("reg") is None else round(fu["reg"], 3),
+                      "lag_days": "" if fu.get("lag") is None else fu["lag"], "regularity_share": "" if fu.get("reg") is None else fu["reg"],
                       "sex": fd.get("sex", ""), "age": fd.get("age", ""), "citizenship": fd.get("cit", ""), "location": fd.get("loc", ""), "disability": fd.get("dis", ""),
                       "evidence": fu.get("sursa", "")})
     for k in META:
@@ -79,9 +79,9 @@ def rows(country, T=None):
 
 os.makedirs(OUT, exist_ok=True)
 with open(os.path.join(OUT, "coding_sheet_v2_blank.csv"), "w", encoding="utf-8-sig", newline="") as f:
-    w = csv.DictWriter(f, COLS); w.writeheader(); w.writerows(rows("<country>"))
+    w = csv.DictWriter(f, COLS, lineterminator="\n"); w.writeheader(); w.writerows(rows("<country>"))
 with open(os.path.join(OUT, "coding_sheet_v2_RO_BG_PL_ai_assisted.csv"), "w", encoding="utf-8-sig", newline="") as f:
-    w = csv.DictWriter(f, COLS); w.writeheader()
+    w = csv.DictWriter(f, COLS, lineterminator="\n"); w.writeheader()
     for c in ("RO", "BG", "PL"):
         w.writerows(rows(c, C["tari"][c]))
 with open(os.path.join(OUT, "coding_sheet_v2_instructions.txt"), "w", encoding="utf-8", newline="\n") as f:

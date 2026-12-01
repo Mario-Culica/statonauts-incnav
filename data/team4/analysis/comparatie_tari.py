@@ -1,11 +1,11 @@
-"""Test de scalabilitate: aceleași componente automate ale indicatorilor, aplicate tuturor țărilor europene.
+"""Scalability test: the same automated components of the indicators, applied to every European country.
 
-Surse (publice, fără autentificare):
-  1) data.europa.eu – catalogul european care preia portalurile naționale de date deschise (DCAT-AP),
-     cu scorul oficial de calitate a metadatelor (MQA, 0–405).
-  2) Eurostat SDMX – ultima perioadă publicată și completitudinea, pe țară (migr_asyappctzm, migr_asytpsm).
-Rulare: analysis/.venv/bin/python analysis/comparatie_tari.py   (după descărcarea datelor brute, vezi REPLICATION)
-Ieșiri: analysis/tari/*.csv, *.png, tari_rezultate.json
+Sources (public, no authentication):
+  1) data.europa.eu – the European catalogue that harvests national open-data portals (DCAT-AP),
+     with the official metadata quality score (MQA, 0–405).
+  2) Eurostat SDMX – the latest published period and completeness, by country (migr_asyappctzm, migr_asytpsm).
+Run: analysis/.venv/bin/python analysis/comparatie_tari.py   (after downloading the raw data, see REPLICATION)
+Outputs: analysis/tari/*.csv, *.png, tari_rezultate.json
 """
 import csv, json, os, re
 from collections import Counter, defaultdict
@@ -73,7 +73,7 @@ for c in EU_EFTA:
     prof.append({"tara": c, "seturi": n,
                  "acoperire_statistici_baza": sum(s[k].any() for k in CORE) / len(CORE) if n else 0,
                  "pondere_machine_readable": s.machine_readable.mean() if n else np.nan,
-                 "MQA_median_pct": (s.mqa >= 221).mean() * 100 if n and s.mqa.notna().any() else np.nan,  # % seturi cu MQA „good” sau „excellent” (prag oficial 221)
+                 "MQA_median_pct": (s.mqa >= 221).mean() * 100 if n and s.mqa.notna().any() else np.nan,  # % of datasets with MQA “good” or “excellent” (official threshold 221)
                  "zile_de_la_ultima_actualizare": (ACCESS - s.modificat.max()).days if n and s.modificat.notna().any() else np.nan,
                  "actualitate_scor": (lambda d: 100 if d <= 45 else 67 if d <= 90 else 33 if d <= 365 else 0)((ACCESS - s.modificat.max()).days) if n and s.modificat.notna().any() else np.nan,
                  "pondere_operational": s.operational.mean() if n else np.nan,
@@ -122,7 +122,7 @@ for lbl in ax[1].get_yticklabels():
 ax[1].set_title("Automatic country profile (0–100), same rules as the pilot")
 fig.savefig(f"{OUT}/T1_portaluri_nationale.png"); plt.close(fig)
 
-# ------------------------------------------------------------------ 2. Eurostat: actualitate și completitudine pe țări
+# ------------------------------------------------------------------ 2. Eurostat: timeliness and completeness by country
 def eu_series(path):
     d = defaultdict(dict)
     for r in csv.DictReader(open(path)):
