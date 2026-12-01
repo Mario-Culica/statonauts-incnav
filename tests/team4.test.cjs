@@ -37,12 +37,15 @@ test('All 2^n combinations (16,384 for 14 interventions) keep scores finite and 
   assert.ok(result.ind.D3 <= result.ind.D1);
  }
 });
+const TEXT=['.csv','.md','.json','.py','.txt','.html','.htm','.ipynb','.sh','.js','.css','.xml','.svg'];
 test('Imported files match the SHA-256 register', () => {
  const provenance = require('../data/provenance.json');
  assert.ok(provenance.files.length >= 84);
  for(const entry of provenance.files) {
-  const buffer=fs.readFileSync(require('node:path').join(__dirname,'..',entry.site_path));
-  assert.equal(crypto.createHash('sha256').update(buffer).digest('hex'),entry.sha256);
+  let buffer=fs.readFileSync(require('node:path').join(__dirname,'..',entry.site_path));
+  // same rule as reproducere.html and the register: text files are hashed with CRLF line endings normalised to LF
+  if(TEXT.includes(require('node:path').extname(entry.site_path).toLowerCase())) buffer=Buffer.from(buffer.toString('latin1').replace(/\r\n/g,'\n'),'latin1');
+  assert.equal(crypto.createHash('sha256').update(buffer).digest('hex'),entry.sha256,entry.site_path);
   assert.ok(entry.archive_match===true || Boolean(entry.redaction));
  }
 });
