@@ -1,13 +1,13 @@
 """IncNav-X · III. Adversarial Dissemination Audit.
 
-S(x) = scorul (v2.2 și variantele de comparație), U(x) = utilitatea statistică efectivă din modelul de sarcini (core.task_success),
-T(x) = o transformare adversarială. Câștigul strategic al unui atac: G(T) = ΔS − ΔU. Un indicator e „rezistent” la T dacă ΔS ≤ ΔU + 1.
+S(x) = the score (v2.2 and the comparison variants), U(x) = the effective statistical utility from the task model (core.task_success),
+T(x) = an adversarial transformation. The strategic gain of an attack: G(T) = ΔS − ΔU. An indicator is "resistant" to T if ΔS ≤ ΔU + 1.
 
-Limita principală, spusă de la început: U e un model construit din aceleași coduri (conjunctiv, necompensator), nu o măsurare
-independentă pe oameni. Separă bine scorul compensator de accesul efectiv, dar nu îl validează. Validarea vine din User Testing Lab.
+The main limitation, stated up front: U is a model built from the same codes (conjunctive, non-compensatory), not an independent
+measurement on people. It separates the compensatory score from effective access well, but it does not validate it. Validation comes from the User Testing Lab.
 
-Unele atacuri nu schimbă deloc codurile v2.2 (duplicare, fragmentare, statistici irelevante, metadate „proaspete”): pentru ele
-invarianța v2.2 decurge din construcție (unitatea e statistica, nu fișierul); le arătăm totuși pe baseline-urile care le simt.
+Some attacks do not change the v2.2 codes at all (duplication, fragmentation, irrelevant statistics, "fresh" metadata): for them
+the invariance of v2.2 follows by construction (the unit is the statistic, not the file); we still show them on the baselines that are sensitive to them.
 """
 import copy
 import random
@@ -18,7 +18,7 @@ DIMS = ["sex", "age", "cit", "loc", "dis"]
 
 
 def comp_v21(T):
-    """v2.1 (istoric): aceeași formulă, fără acoperire (cov și publicarea completă separată ignorate)."""
+    """v2.1 (historical): the same formula, without coverage (cov and the separate full publication are ignored)."""
     T = copy.deepcopy(T)
     for st in T["statistici"].values():
         st.pop("cov", None); st.pop("full", None)
@@ -79,8 +79,8 @@ ATTACKS = [
 
 
 def verdict(d):
-    """manipulare: scorul crește cu peste 1 punct, iar utilitatea modelată nu crește; divergență: idem, dar e o îmbunătățire reală
-    pe care modelul U nu o valorizează (de ex. note metodologice); altfel: rezistent sau îmbunătățire reală."""
+    """Manipulation: the score rises by more than 1 point and the modelled utility does not rise; divergence: the same, but it is a real
+    improvement that the U model does not value (e.g. methodological notes); otherwise: resistant or real improvement."""
     if d["v2.2"] > 1 and d["U"] <= 0:
         return "câștig fără utilitate"
     if d["v2.2"] < -1 and d["U"] >= 0:
@@ -107,8 +107,8 @@ def run_attacks(c="RO", base=None, label="starea reală"):
 
 
 def counterexample_search(c="RO", iters=3000, seed=20261203):
-    """Căutare automată (hill climbing cu reporniri) a modificărilor de cod care cresc S fără să crească U (G = ΔS − ΔU maxim).
-    Spațiul: fiecare element de cod poate urca sau coborî o treaptă. Nu e o demonstrație: e o căutare de contraexemple pe un spațiu finit."""
+    """Automatic search (hill climbing with restarts) for code changes that raise S without raising U (maximum G = ΔS − ΔU).
+    The space: each code element can move up or down one step. It is not a proof: it is a search for counterexamples in a finite space."""
     rng = random.Random(seed); base = core.country(c); s0, u0 = core.score(base)["scor"], core.task_success(base)["U"]
     LV = ["no", "partial", "yes"]
 

@@ -13,7 +13,7 @@
 .ix-big{font:800 38px/1 Archivo,sans-serif;color:#103c3b}
 .ix-small{font-size:13px;color:#5b7074;line-height:1.45}
 .tag{display:inline-block;font:700 11px 'Public Sans';letter-spacing:.03em;padding:2px 8px;border-radius:999px;margin:0 4px 4px 0;vertical-align:middle}
-.t-emp{background:#dff3ee;color:#0b5e55}.t-ai{background:#fff1d6;color:#7a5200}.t-sim{background:#e6ecff;color:#283c8a}.t-hyp{background:#f3e5ff;color:#5a2a86}.t-pend{background:#fde4e4;color:#8a1f1f}.t-syn{background:#eee;color:#333}.t-pre{background:#fff1d6;color:#7a5200}
+.t-emp{background:#dff3ee;color:#0b5e55}.t-ai{background:#fff1d6;color:#7a5200}.t-sim{background:#e6ecff;color:#283c8a}.t-hyp{background:#f3e5ff;color:#5a2a86}.t-pend{background:#fde4e4;color:#8a1f1f}.t-hist{background:#e6e3ef;color:#3d3366}.t-syn{background:#eee;color:#333}.t-pre{background:#fff1d6;color:#7a5200}
 table.ix{border-collapse:collapse;width:100%;font:14px 'Public Sans',sans-serif}
 table.ix th,table.ix td{border-bottom:1px solid var(--line,#dce5e6);padding:6px 8px;text-align:left;vertical-align:top}
 table.ix thead th{background:#eef3f3}
@@ -50,6 +50,8 @@ select.ix-sel{padding:7px;border-radius:8px;border:1px solid #b9c6c9;font:inheri
 <div class="ix-p" id="p-twin"></div>
 <div class="ix-p" id="p-obs"></div>
 <div class="ix-p" id="p-val"></div>
+<div class="ix-p" id="p-ind"></div>
+<div class="ix-p" id="p-evid"></div>
 <div class="ix-p" id="p-more"></div>
 </section></main>
 <footer class="site-footer"><div><a class="wordmark" href="index.html">statonauts</a><p>Data that make people visible.</p></div><div><span>UNHCR Datathon 2026 · Romania</span><p>Independent exploratory analysis.</p><a href="data/team4/deliverables/INCNAVX.md">IncNav-X documentation</a> · <a href="juriu.html" lang="en">For the jury</a> · <a href="reproducere.html">Reproduction</a> · <a href="validare/">Human validation</a></div></footer>
@@ -63,6 +65,24 @@ select.ix-sel{padding:7px;border-radius:8px;border:1px solid #b9c6c9;font:inheri
   /* Display-only translation of the labels stored in results/*.json (the JSON files, keys and values stay unchanged).
      Exact matches first, then patterns for strings that embed figures; anything unknown is shown as stored. */
   const TR = {
+    "Beneficiari de protecție temporară, stoc la sfârșitul perioadei": "Temporary protection beneficiaries, stock at the end of the period",
+    "Cereri de azil, cetățeni ucraineni (flux lunar)": "Asylum applications, Ukrainian citizens (monthly flow)",
+    "Cereri de azil, perioadă parțială sau neprecizată": "Asylum applications, partial or unspecified period",
+    "Permise de protecție temporară emise în lună (flux)": "Temporary protection permits issued in the month (flow)",
+    "Cereri de azil, toate cetățeniile (flux lunar)": "Asylum applications, all citizenships (monthly flow)",
+    "Cereri de azil în curs, stoc la sfârșitul anului (toate instanțele)": "Pending asylum applications, stock at year end (all instances)",
+    "Apatrizi, evidență administrativă": "Stateless persons, administrative records",
+    "Refugiați în sensul UNHCR (protecție internațională + temporară), stoc": "Refugees in the UNHCR sense (international + temporary protection), stock",
+    "Permise de protecție temporară emise de la începutul conflictului (cumulat)": "Temporary protection permits issued since the start of the conflict (cumulative)",
+    "Apatrizi, autodeclarați la recensământ": "Stateless persons, self-declared at the census",
+    "api.unhcr.org population (refugees, include protecția temporară)": "api.unhcr.org population (refugees, includes temporary protection)",
+    "IGI – data.gov.ro, Σ 12 fișiere lunare": "IGI – data.gov.ro, Σ of 12 monthly files",
+    "IGI – Analiza 2025 („permise emise/re-emise de la începutul conflictului”)": "IGI – 2025 Analysis (“permits issued/re-issued since the start of the conflict”)",
+    "migr_asytpsm stoc la sfârșitul lui dec 2025": "migr_asytpsm stock at end of Dec 2025",
+    "INS – Recensământul 2021, tabel 1.18 (cetățenie autodeclarată)": "INS – 2021 Census, table 1.18 (self-declared citizenship)",
+    "UNHCR RDF – stateless, sfârșit 2021": "UNHCR RDF – stateless, end of 2021",
+    "INS – Recensământul 2021, tabel 1.18": "INS – 2021 Census, table 1.18",
+    "IGI – comunicat 14.09.2026 („înregistrați de la izbucnirea conflictului”)": "IGI – press release 14.09.2026 (“registered since the outbreak of the conflict”)",
     // stages of the effective-inclusion path
     'A disponibil': 'A available', 'Cov acoperă populația': 'Cov covers the population', 'F găsibil': 'F findable', 'Acc accesibil': 'Acc accessible', 'R reutilizabil': 'R reusable', 'T la zi': 'T timely', 'C interpretat corect': 'C correctly interpreted',
     // modules
@@ -241,8 +261,8 @@ select.ix-sel{padding:7px;border-radius:8px;border:1px solid #b9c6c9;font:inheri
   }
   const trSrc = s => s == null ? s : SRC.reduce((a, [r, f]) => a.replace(r, f), String(s));
   const et = s => esc(tr(s));
-  const TABS = [['dash', 'Dashboard'], ['country', 'Country assessment'], ['story', 'The Romanian case'], ['kg', 'Knowledge Graph'], ['inv', 'Invisibility atlas'], ['adv', 'Adversarial Audit'],
-    ['bench', 'Benchmark and international'], ['ret', 'Retrieval and users'], ['twin', 'Intervention simulator'], ['obs', 'Observatory'], ['val', 'Human validation'], ['more', 'Methodology, research, comparisons'], ['jury', 'Presentation mode (jury)']];
+  const TABS = [['dash', 'Dashboard'], ['country', 'Country assessment'], ['ind', 'D1–D7 indicator lab'], ['story', 'The Romanian case'], ['kg', 'Knowledge Graph'], ['inv', 'Invisibility atlas'], ['adv', 'Adversarial Audit'],
+    ['bench', 'Benchmark and international'], ['ret', 'Retrieval and users'], ['twin', 'Intervention simulator'], ['obs', 'Observatory'], ['val', 'Human validation'], ['evid', 'Evidence explorer'], ['more', 'Methodology, research, comparisons'], ['jury', 'Presentation mode (jury)']];
   $('#tabs').innerHTML = TABS.map(([k, t]) => `<button role="tab" data-t="${k}" aria-selected="false">${t}</button>`).join('');
   function show(k) { document.querySelectorAll('.ix-p').forEach(p => p.classList.toggle('on', p.id === 'p-' + k)); document.querySelectorAll('#tabs button').forEach(b => b.setAttribute('aria-selected', b.dataset.t === k)); try { history.replaceState(null, '', '#' + k); } catch (e) {} }
   $('#tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) show(b.dataset.t); });
@@ -251,7 +271,7 @@ select.ix-sel{padding:7px;border-radius:8px;border:1px solid #b9c6c9;font:inheri
 
   const opt = n => get(n).catch(() => null);
   Promise.all(['summary.json', 'kg.json', 'invisibility.json', 'adversarial.json', 'retrieval.json', 'twin.json', 'twin_tables.json', 'observatory.json'].map(get)
-    .concat(['twin_ext.json', 'benchmarks.json', 'international.json', 'observatory_ext.json', 'twin_tables_BG.json', 'twin_tables_PL.json'].map(opt))).then(([SM, KG, INV, ADV, RET, TW, TB, OBS, TE, BM, INT, OE, TBG, TPL]) => {
+    .concat(['twin_ext.json', 'benchmarks.json', 'international.json', 'observatory_ext.json', 'twin_tables_BG.json', 'twin_tables_PL.json', '../../v2/rezultate_v2.json'].map(opt))).then(([SM, KG, INV, ADV, RET, TW, TB, OBS, TE, BM, INT, OE, TBG, TPL, V2]) => {
     $('#status').textContent = '';
     const CN = { RO: 'Romania', BG: 'Bulgaria', PL: 'Poland' };
     /* ---------- dashboard ---------- */
@@ -385,6 +405,51 @@ select.ix-sel{padding:7px;border-radius:8px;border:1px solid #b9c6c9;font:inheri
     /* ---------- human validation ---------- */
     $('#p-val').innerHTML = `<p class="ix-q">What do people need to check, and why?</p><div class="ix-card"><p>All IncNav-X results are computed automatically or with AI assistance. Independent human validation is prepared in the <a href="validare/">Human Validation Lab</a>, with the new tasks <b>K</b> (graph relations), <b>I</b> (invisibility), <b>O</b> (observatory alerts) and <b>Q</b> (the user-test answer key), next to the existing tasks E, V, P, A, R, B, C, D, G, F. No human-validation or user-test results exist yet. The test with real users: <a href="validare/utilizatori.html">User Testing Lab</a>. The exact steps: <a href="START_HERE_HUMAN_VALIDATION.md">START_HERE_HUMAN_VALIDATION.md</a>.</p></div>`;
     /* ---------- more ---------- */
+    /* ---------- D1–D7 indicator lab ---------- */
+    if (V2 && V2.tari) {
+      const CC = ['RO', 'BG', 'PL'].filter(c => V2.tari[c]);
+      const comp = ['D1', 'D2', 'D3', 'D4', 'D5', 'D6', 'D7'];
+      const NAMES = { D1: 'Availability', D2: 'Open format and licence', D3: 'Timeliness and regularity', D4: 'Disaggregation', D5: 'Metadata (present and correct)', D6: 'Coherence (6 fixed slots)', D7: 'Findability and access' };
+      const IND = { I1: 'Availability and findability (D1, D7)', I2: 'Open, documented format (D2, D5, D6)', I3: 'Timeliness and detail (D3, D4)' };
+      const cell = v => `<td style="background:${color(1 - v / 100)};color:#fff;text-align:center">${nf(v)}</td>`;
+      $('#p-ind').innerHTML = `<p class="ix-q">The question: where exactly does each country lose points, component by component?</p>
+        <div class="ix-card ix-wrap"><h3>Methodology v2.2 (primary) <span class="tag t-emp">empirical</span> ${CC.some(c => c !== 'RO') ? '<span class="tag t-pre">BG, PL preliminary · AI-assisted codes</span>' : ''}</h3>
+        <table class="ix"><thead><tr><th>Component</th>${CC.map(c => '<th>' + CN[c] + '</th>').join('')}</tr></thead><tbody>
+        ${comp.map(k => `<tr><td><b>${k}</b> · ${NAMES[k]}</td>${CC.map(c => cell(V2.tari[c].componente[k])).join('')}</tr>`).join('')}
+        ${Object.keys(IND).map(k => `<tr><td><b>${k}</b> · ${IND[k]}</td>${CC.map(c => cell(V2.tari[c].indicatori[k])).join('')}</tr>`).join('')}
+        <tr><td><b>Score</b> (mean of I1–I3)</td>${CC.map(c => `<td style="text-align:center"><b>${nf(V2.tari[c].scor)}</b></td>`).join('')}</tr>
+        <tr><td>Monte Carlo 90% interval</td>${CC.map(c => `<td style="text-align:center">${V2.tari[c].monte_carlo_90 ? nf(V2.tari[c].monte_carlo_90[0]) + '–' + nf(V2.tari[c].monte_carlo_90[1]) : '–'}</td>`).join('')}</tr>
+        <tr><td>P(score ≥ 50)</td>${CC.map(c => `<td style="text-align:center">${nf(V2.tari[c].P_peste_50, 2)}</td>`).join('')}</tr>
+        <tr><td>Bounds for unknown evidence (unknown = 0 / 1)</td>${CC.map(c => { const b = V2.tari[c].limite_necunoscute || {}; const v = Object.values(b); return `<td style="text-align:center">${v.length ? nf(v[0]) + '–' + nf(v[1]) : '–'}</td>`; }).join('')}</tr>
+        <tr><td>Unknown items</td>${CC.map(c => `<td style="text-align:center">${esc((V2.tari[c].necunoscute || []).join(', ') || 'none')}</td>`).join('')}</tr>
+        <tr><td>v1 baseline (historical)</td>${CC.map(c => `<td style="text-align:center"><span class="tag t-hist">historical</span> ${nf(V2.tari[c].baseline_v1)}</td>`).join('')}</tr>
+        </tbody></table>
+        <p class="ix-small">Read from <code>data/team4/analysis/v2/rezultate_v2.json</code>, written by <code>metodologie_v2.py</code>, the single scoring source shared with IncNav-X (<code>core.py</code>). Colour: darker = lower. The v2.2 codes per statistic are AI-assisted extractions awaiting two human coders (lab task V).</p></div>
+        <div class="ix-card"><h3>Go further</h3><p class="ix-small"><a href="laborator.html">Statonauts Lab</a>: tick interventions and recompute the score in your browser (same engine, <code>team4-engine-v2.js</code>). <a href="metodologie.html">Methodology</a>: the rule behind each component. <a href="reproducere.html">Reproduction</a>: 13 checks, including Python = JavaScript. <a href="pilot.html">International pilot</a>: the cell-by-cell coding for Bulgaria and Poland.</p></div>`;
+    } else {
+      $('#p-ind').innerHTML = '<p class="ix-small">The v2.2 results file could not be loaded. Open the <a href="laborator.html">Statonauts Lab</a>.</p>';
+    }
+    /* ---------- evidence explorer ---------- */
+    {
+      const A = KG.afirmatii || [];
+      const ST = [...new Set(A.map(a => a.status))];
+      $('#p-evid').innerHTML = `<p class="ix-q">The question: where does each figure come from, and how sure are we of it?</p>
+        <div class="ix-card"><div class="ix-row" style="flex-wrap:wrap;gap:10px">
+          <label>Search <input id="evQ" class="ix-sel" type="search" placeholder="figure, source, statistic, period…" aria-label="Search the statistical claims"></label>
+          <label>Statistic <select id="evS" class="ix-sel" aria-label="Filter by statistic"><option value="">all</option>${[...new Set(A.map(a => a.statistic).filter(Boolean))].sort().map(s => `<option>${esc(s)}</option>`).join('')}</select></label>
+          <label>Status <select id="evT" class="ix-sel" aria-label="Filter by status"><option value="">all</option>${ST.map(s => `<option>${esc(s)}</option>`).join('')}</select></label>
+          <span class="ix-small" id="evN"></span></div>
+        <p class="ix-small">The ${A.length} statistical claims of the Knowledge Graph, each with its source and location. The full inventory of ${'333'} source records, with URL, date, HTTP status and SHA-256, is on the <a href="surse.html">Sources</a> page; file fingerprints are checked on <a href="reproducere.html">Reproduction</a>.</p></div>
+        <div class="ix-card ix-wrap"><table class="ix"><thead><tr><th>ID</th><th>Value</th><th>Concept</th><th>Statistic</th><th>Period</th><th>Geography</th><th>Publisher</th><th>Source and location</th><th>Status</th></tr></thead><tbody id="evB"></tbody></table></div>`;
+      const draw = () => {
+        const q = ($('#evQ').value || '').toLowerCase(), s = $('#evS').value, st = $('#evT').value;
+        const rows = A.filter(a => (!s || a.statistic === s) && (!st || a.status === st) && (!q || JSON.stringify(a).toLowerCase().includes(q) || tr(a.concept_label || '').toLowerCase().includes(q)));
+        $('#evN').textContent = rows.length + ' of ' + A.length + ' claims';
+        $('#evB').innerHTML = rows.slice(0, 300).map(a => `<tr><td><code>${esc(a.id)}</code></td><td style="text-align:right">${a.value == null ? '–' : Number(a.value).toLocaleString('en-GB')}</td><td>${et(a.concept_label || a.concept)} <span class="ix-small">(${esc(a.measure_type || '')})</span></td><td>${esc(a.statistic || '')}</td><td>${esc(a.reference_period || '')}</td><td>${esc(a.geography || '')}</td><td>${esc(a.publisher || '')}</td><td>${et(String(a.source || '').replace(/bfoaia /g, 'sheet '))}${a.location ? ' · ' + et(a.location) : ''}</td><td><span class="tag ${a.status === 'empirical' ? 't-emp' : 't-ai'}">${esc(a.status || '')}</span></td></tr>`).join('');
+      };
+      ['#evQ', '#evS', '#evT'].forEach(id => $(id).addEventListener('input', draw));
+      draw();
+    }
     $('#p-more').innerHTML = `<div class="ix-grid">
       <div class="ix-card"><h3>Methodology and proofs</h3><p class="ix-small"><a href="data/team4/deliverables/INCNAVX.md">INCNAVX.md</a>: the theory of effective inclusion, the formulas, the properties, the contracts between modules, the ablations, the limits.</p></div>
       <div class="ix-card"><h3>Research and originality</h3><p class="ix-small"><a href="data/team4/deliverables/INCNAVX_RESEARCH.md">INCNAVX_RESEARCH.md</a>: the literature, the originality matrix, the hypotheses, the paper outline.</p></div>

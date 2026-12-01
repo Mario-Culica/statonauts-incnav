@@ -1,13 +1,13 @@
-"""IncNav-X · V. Digital Twin, extensia: modelul sistemului instituțional, pârghii noi, constrângeri, cost de oportunitate,
-scenarii suplimentare, distribuții și tabelele pentru Bulgaria și Polonia.
+"""IncNav-X · V. Digital Twin, the extension: the model of the institutional system, new levers, constraints, opportunity cost,
+additional scenarios, distributions and the tables for Bulgaria and Poland.
 
-- Sistemul: un graf construit din Knowledge Graph (publicatori, producători) și din canalele codate: instituții → baze de date → portaluri →
-  fluxuri → utilizatori. Un blocaj = un flux care ajunge la Eurostat, dar nu la publicul național.
-- Pârghii noi (P21–P25), peste cele 18 + P19, P20: API, căutare îmbunătățită pe portal, PDF-uri accesibile, agregate alternative cu protecție,
-  automatizarea fluxurilor (publicare lunară la zi). Cu 25 de pârghii, enumerarea exactă (2^25) nu mai e fezabilă: folosim Shapley prin
-  eșantionarea permutărilor (cu eroare standard) și căutare locală pentru optimul cu buget; aproximarea e verificată pe problema cu 18
-  pârghii, unde știm optimul exact.
-- Constrângeri: buget (ipotetic), capacitate instituțională (numărul de intervenții pe instituție), timp (durate ipotetice pe tip, ≤ 12 luni pe instituție).
+- The system: a graph built from the Knowledge Graph (publishers, producers) and from the coded channels: institutions → databases → portals →
+  flows → users. A bottleneck = a flow that reaches Eurostat but not the national public.
+- New levers (P21–P25), on top of the 18 + P19, P20: API, improved portal search, accessible PDFs, alternative aggregates with protection,
+  automation of the flows (up-to-date monthly publication). With 25 levers, exact enumeration (2^25) is no longer feasible: we use Shapley via
+  permutation sampling (with standard error) and local search for the budget optimum; the approximation is checked on the problem with 18
+  levers, where we know the exact optimum.
+- Constraints: budget (hypothetical), institutional capacity (number of interventions per institution), time (hypothetical durations per type, ≤ 12 months per institution).
 """
 import copy
 import json
@@ -18,7 +18,7 @@ import numpy as np
 import core
 import digital_twin as dt
 
-DUR = {"diseminare": 3, "tabulare nouă": 6, "colectare nouă": 12}  # luni, ipotetic
+DUR = {"diseminare": 3, "tabulare nouă": 6, "colectare nouă": 12}  # months, hypothetical
 EXTRA = {21: ("API pentru seriile lunare (IGI, data.gov.ro)", "diseminare", 1.5), 22: ("Căutare îmbunătățită: metadate și cuvinte-cheie pe portal (data.gov.ro)", "diseminare", .5),
          23: ("PDF-uri accesibile (etichetate) pentru publicările complete (IGI, INS)", "diseminare", 1.0),
          24: ("Agregate alternative cu protecție: trimestre și grupuri de cetățenii (IGI)", "tabulare nouă", 1.5),
@@ -70,7 +70,7 @@ def apply(T, plan):
                     if st[k]["d4"].get(d) == "no":
                         st[k]["d4"][d] = "protected"
     if 26 in plan:
-        T["_parsabil"] = 1.0  # răspunde vulnerabilității A08 (0 din 3 fișiere românești se citesc fără intervenție manuală)
+        T["_parsabil"] = 1.0  # addresses vulnerability A08 (0 of 3 Romanian files can be read without manual intervention)
     if 25 in plan:
         for k, c in st.items():
             if c.get("p") and c.get("f") and k in ("S1", "S3", "S5"):
@@ -110,7 +110,7 @@ def system_graph(c="RO"):
 
 
 def shapley_perm(base, levers, n_perm=600, seed=11):
-    """Shapley prin eșantionarea permutărilor (Castro et al. 2009): φ_i = media contribuției marginale a lui i în ordinea aleatoare; eroarea standard raportată."""
+    """Shapley via permutation sampling (Castro et al. 2009): φ_i = the mean marginal contribution of i in random order; the standard error is reported."""
     rng = random.Random(seed); contrib = {i: [] for i in levers}; cache = {}
 
     def v(sset):
@@ -126,7 +126,7 @@ def shapley_perm(base, levers, n_perm=600, seed=11):
 
 
 def local_search(base, levers, B, starts=8, seed=5, cap=None, months=None):
-    """Optim aproximativ cu buget (și opțional capacitate și timp): pornire greedy după U/cost + căutare locală (adaugă, scoate, schimbă)."""
+    """Approximate budget optimum (and optionally capacity and time): greedy start by U/cost + local search (add, remove, swap)."""
     rng = random.Random(seed)
 
     def feas(P):
@@ -176,7 +176,7 @@ def local_search(base, levers, B, starts=8, seed=5, cap=None, months=None):
 def main():
     base = core.country("RO"); tw = core.rd("incnav_x", "results", "twin.json")
     out = {"status": "simulated · costuri, durate și capacități ipotetice · U = model necalibrat", "sistem": {c: system_graph(c) for c in ("RO", "BG", "PL")}}
-    # verificarea aproximării: căutarea locală pe problema cu 18 pârghii + P19, P20 față de optimul exact cunoscut
+    # check of the approximation: local search on the problem with 18 levers + P19, P20 against the known exact optimum
     exact = tw["optim_buget"]["mediu"]["U"]
     approx18 = local_search(base, list(range(1, 21)), 8)
     out["verificarea_aproximarii"] = {"exact (enumerare)": exact, "cautare_locala": approx18, "diferenta_U": round(exact["U"] - approx18["U"], 1)}
@@ -193,23 +193,23 @@ def main():
     phi = out["shapley_26_parghii (permutări)"]; best_rate = max(v["phi_U"] / cost(int(i)) for i, v in phi.items())
     for i, v in phi.items():
         out["cost_de_oportunitate"]["pe_interventie (U pierdut dacă bugetul ei mergea la cea mai bună alternativă)"][i] = round(best_rate * cost(int(i)) - v["phi_U"], 2)
-    # scenarii suplimentare, pe planul optim după acces (buget mediu, 25 de pârghii)
+    # additional scenarios, on the optimal plan by access (mean budget, 25 levers)
     plan = out["optim_26_parghii"]["mediu"]["plan"]
 
     def ev(T):
         return {"S": core.score(T)["scor"], "U": round(U_of(T), 1)}
 
-    def surge(T):  # ipotetic: o creștere bruscă a cererilor întârzie publicarea lunară cu 30 de zile
+    def surge(T):  # hypothetical: a sudden rise in applications delays the monthly publication by 30 days
         for c in T["statistici"].values():
             if c.get("p") and c.get("lag") is not None:
                 c["lag"] += 30
         return T
 
-    def law(T):  # o statistică nouă devine obligatorie (ca S7): numitorul crește, iar statistica nu e încă publicată
+    def law(T):  # a new statistic becomes mandatory (like S7): the denominator grows, and the statistic is not yet published
         T["statistici"]["S7"] = {"aplicabil": True, "p": 0}; return T
     out["scenarii_suplimentare"] = {"fără șoc": ev(apply(core.country("RO"), plan)), "creștere bruscă a cererilor (+30 de zile întârziere, ipotetic)": ev(surge(apply(core.country("RO"), plan))),
                                     "modificare legislativă: o statistică nouă obligatorie": ev(law(apply(core.country("RO"), plan)))}
-    # distribuții: incertitudinea valorii „parțial” (0,35–0,65) pentru cele două planuri optime (18 pârghii)
+    # distributions: the uncertainty of the "partial" value (0.35–0.65) for the two optimal plans (18 levers)
     orig = core._tri; rng = random.Random(3); dist = {"plan_optim_U": [], "plan_optim_S": []}
     for _ in range(150):
         pv = rng.uniform(.35, .65); core._tri = lambda v, pv=pv: {"yes": 1.0, "protected": 1.0, "partial": pv, "no": 0.0}.get(v, .5)
@@ -219,7 +219,7 @@ def main():
     out["distributii_U (P5, mediana, P95; cod parțial 0,35–0,65)"] = {k: q(v) for k, v in dist.items()}
     out["planul_optim_U_e_mai_bun_in"] = round(float(np.mean([a > b for a, b in zip(dist["plan_optim_U"], dist["plan_optim_S"])])), 3)
     core.write("twin_ext.json", out)
-    # tabelele pentru Bulgaria și Polonia (intervențiile 1–18, formulate pentru România, aplicate mecanic)
+    # the tables for Bulgaria and Poland (interventions 1–18, formulated for Romania, applied mechanically)
     for c in ("BG", "PL"):
         S, U0, U1, R = dt.enumerate_all(c)
         import base64

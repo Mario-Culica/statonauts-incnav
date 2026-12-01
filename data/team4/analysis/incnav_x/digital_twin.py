@@ -1,13 +1,13 @@
-"""IncNav-X · V. Statistical Dissemination Digital Twin (prototip: simulator de scenarii, nu un geamăn digital calibrat).
+"""IncNav-X · V. Statistical Dissemination Digital Twin (prototype: a scenario simulator, not a calibrated digital twin).
 
-Starea x = codurile v2.2 ale țării (din coduri_v2.json, structurate semantic în KG). O intervenție e o transformare a stării
-(cele 18 din metodologie_v2.fx, plus două pârghii noi: P19 traducerea în ucraineană/engleză, P20 protecția celulelor mici).
-Rezultate pentru fiecare plan (submulțime de intervenții):
-  S = scorul v2.2 (motorul canonic), U = accesul efectiv modelat (core.task_success), R = riscul de dezvăluire (indice ipotetic),
-  C = costul (unități normalizate IPOTETICE: nu există costuri reale publicate; le tratăm ca incertitudine).
-Enumerare exactă a celor 2^18 planuri pentru intervențiile 1–18 (P19 și P20 sunt ortogonale: P19 schimbă doar etapa de limbă din U,
-P20 doar R), deci și a celor 2^20 planuri. Optimizarea cu buget e exactă (căutare exhaustivă; nu e nevoie de ILP la această mărime).
-Ce NU face: nu are dinamică temporală calibrată (nu avem serii de intervenții reale), nu demonstrează efecte cauzale.
+The state x = the country's v2.2 codes (from coduri_v2.json, structured semantically in the KG). An intervention is a transformation of the state
+(the 18 of metodologie_v2.fx, plus two new levers: P19 translation into Ukrainian/English, P20 protection of small cells).
+Results for each plan (subset of interventions):
+  S = the v2.2 score (the canonical engine), U = the modelled effective access (core.task_success), R = the disclosure risk (hypothetical index),
+  C = the cost (HYPOTHETICAL normalised units: no real costs are published; we treat them as uncertainty).
+Exact enumeration of the 2^18 plans for interventions 1–18 (P19 and P20 are orthogonal: P19 changes only the language stage of U,
+P20 only R), and therefore of the 2^20 plans. Budget optimisation is exact (exhaustive search; ILP is not needed at this size).
+What it does NOT do: it has no calibrated time dynamics (we have no series of real interventions), and it does not demonstrate causal effects.
 """
 import base64
 import itertools
@@ -21,15 +21,15 @@ import numpy as np
 import core
 
 N = 18
-COST = {"diseminare": (1.0, 0.5, 2.0), "tabulare nouă": (2.0, 1.0, 4.0), "colectare nouă": (4.0, 2.0, 8.0)}  # (mediu, min, max), ipotetic
+COST = {"diseminare": (1.0, 0.5, 2.0), "tabulare nouă": (2.0, 1.0, 4.0), "colectare nouă": (4.0, 2.0, 8.0)}  # (mean, min, max), hypothetical
 EXTRA = {19: ("Rezumate și metadate în ucraineană și engleză (IGI, INS)", "diseminare", (1.0, .5, 2.0)),
          20: ("Protecția celulelor mici (rotunjire la 5, suprimare secundară) (IGI)", "diseminare", (1.5, 1.0, 3.0))}
 SENS = ("age", "cit", "loc", "dis")
 
 
 def risk(T, sdc):
-    """Indice IPOTETIC de risc de dezvăluire: ponderea defalcărilor sensibile publicate fără protecție, pe statisticile de flux lunar
-    (unde celulele mici sunt frecvente: 81% din celulele nenule ale foii CA au 1–4 persoane). Protecția (P20) îl reduce cu 80% (ipotetic)."""
+    """HYPOTHETICAL disclosure-risk index: the share of sensitive breakdowns published without protection, on the monthly flow statistics
+    (where small cells are frequent: 81% of the non-zero cells of the CA sheet have 1–4 persons). Protection (P20) reduces it by 80% (hypothetical)."""
     st = T["statistici"]; cells = 0; exp = 0
     for s in ("S1", "S2", "S5"):
         if st[s].get("p"):
@@ -67,7 +67,7 @@ def enumerate_all(c="RO", procs=None):
 
 
 def shapley(v, n):
-    """Shapley exact: φ_i = Σ_{S ⊆ N∖{i}} |S|!(n−|S|−1)!/n! · (v(S ∪ {i}) − v(S)); v e un tablou indexat după masca de biți."""
+    """Exact Shapley: φ_i = Σ_{S ⊆ N∖{i}} |S|!(n−|S|−1)!/n! · (v(S ∪ {i}) − v(S)); v is an array indexed by bit mask."""
     idx = np.arange(2 ** n); size = np.array([bin(x).count("1") for x in range(2 ** n)])
     w = np.array([math.factorial(k) * math.factorial(n - k - 1) / math.factorial(n) for k in range(n)])
     phi = []
@@ -78,7 +78,7 @@ def shapley(v, n):
 
 
 def banzhaf_interaction(v, n):
-    """Interacțiunea medie (Banzhaf) a perechii (i, j) pe toate contextele: media lui v(S∪ij) − v(S∪i) − v(S∪j) + v(S). > 0 sinergie, < 0 redundanță."""
+    """The mean (Banzhaf) interaction of the pair (i, j) over all contexts: the mean of v(S∪ij) − v(S∪i) − v(S∪j) + v(S). > 0 synergy, < 0 redundancy."""
     idx = np.arange(2 ** n); out = {}
     for i, j in itertools.combinations(range(n), 2):
         S_ = idx[((idx >> i) & 1 == 0) & ((idx >> j) & 1 == 0)]
@@ -87,7 +87,7 @@ def banzhaf_interaction(v, n):
 
 
 def dependencies(v, n, tol=1e-6):
-    """i depinde de j dacă i nu aduce nimic când j lipsește, dar aduce când j e prezent (pe media contextelor)."""
+    """i depends on j if i adds nothing when j is absent but adds something when j is present (on the mean over contexts)."""
     idx = np.arange(2 ** n); dep = []
     for i in range(n):
         for j in range(n):
@@ -128,14 +128,14 @@ def main():
     masks = np.arange(2 ** N)
     c0 = costs()
     base_cost = plan_cost(masks, c0)
-    # 20 de pârghii: P19 (traducere) și P20 (protecție) se combină ortogonal
+    # 20 levers: P19 (translation) and P20 (protection) combine orthogonally
     plans = {}
     for tr in (0, 1):
         for sdc in (0, 1):
             cost = base_cost + tr * c0[18] + sdc * c0[19]
             U = U1 if tr else U0; Rk = R * (0.2 if sdc else 1)
             plans[(tr, sdc)] = (cost, U, Rk)
-    # Shapley exact: S pe 18 jucători; U pe 19 (18 + traducere); R pe 19 (18 + protecție)
+    # exact Shapley: S over 18 players; U over 19 (18 + translation); R over 19 (18 + protection)
     Uv = np.concatenate([U0, U1]); Rv = np.concatenate([R, R * .2])
     phS = shapley(S.astype(np.float64), N) + [0.0, 0.0]
     phU = shapley(Uv.astype(np.float64), N + 1); phU = phU[:N] + [phU[N], 0.0]
@@ -147,7 +147,7 @@ def main():
     inter = banzhaf_interaction(Uv[:2 ** N].astype(np.float64), N)
     top = sorted(inter.items(), key=lambda kv: -abs(kv[1]))[:12]
     deps = dependencies(Uv[:2 ** N].astype(np.float64), N)
-    # buget: optim exact după S și după U, la costurile medii; apoi robustețe pe 400 de extrageri de costuri
+    # budget: exact optimum by S and by U, at the mean costs; then robustness over 400 cost draws
     budgets = {"redus": 4, "mediu": 8, "ridicat": 16}
     opt = {}
     for bn, B in budgets.items():
@@ -186,14 +186,14 @@ def main():
                 freq[i] += 1
         freq[18] += tr; freq[19] += sdc
     robust = [{"interventie": i + 1, "nume": names[i + 1], "frecventa_in_planul_optim_U": round(float(freq[i] / draws), 3)} for i in range(N + 2)]
-    # frontiere Pareto (costuri medii): cost–U și cost–S, cu traducerea inclusă ca opțiune
+    # Pareto frontiers (mean costs): cost–U and cost–S, with translation included as an option
     allc = np.concatenate([plans[(0, 0)][0], plans[(1, 0)][0]]); allU = np.concatenate([U0, U1]); allS = np.concatenate([S, S])
     fU = pareto(allc, allU); fS = pareto(allc, allS)
 
     def lab(k):
         tr = k >= 2 ** N; m = k % (2 ** N)
         return {"plan": [i + 1 for i in range(N) if m >> i & 1] + ([19] if tr else []), "cost": round(float(allc[k]), 1), "U": round(float(allU[k]), 1), "S": round(float(allS[k]), 1)}
-    # scenarii de șoc, aplicate planului robust (bugetul mediu, după U) și planului optim după S
+    # shock scenarios, applied to the robust plan (mean budget, by U) and to the optimal plan by S
     shock = {}
     planU = opt["mediu"]["U"]["plan"]; planS = opt["mediu"]["S"]["plan"]
 

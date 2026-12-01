@@ -1,12 +1,12 @@
-"""IncNav-X · validarea internațională.
+"""IncNav-X · international validation.
 
-Separă clar patru niveluri:
-  1. screening automat: cele 31 de țări UE/SEE (din analiza existentă tari/), plus un screening NON-UE nou (Ucraina, Serbia, Republica Moldova);
-  2. audit național complet: doar România (cod uman + AI), Bulgaria și Polonia (preliminar, AI-assisted);
-  3. validare umană: neîncepută (laborator);
-  4. validare externă: neîncepută (IGI, INS, expert).
-Screeningul non-UE testează independența de Eurostat: referința e UNHCR (anuală), iar portalurile naționale sunt interogate cu căutări fixe în limba
-națională (ucraineană, sârbă). Lipsa unui rezultat nu înseamnă că statistica nu există: înseamnă doar că protocolul nu a găsit-o.
+Keeps four levels clearly separate:
+  1. automatic screening: the 31 EU/EEA countries (from the existing analysis in tari/), plus a new NON-EU screening (Ukraine, Serbia, Republic of Moldova);
+  2. full national audit: only Romania (human + AI coding), Bulgaria and Poland (preliminary, AI-assisted);
+  3. human validation: not started (lab);
+  4. external validation: not started (IGI, INS, expert).
+The non-EU screening tests independence from Eurostat: the reference is UNHCR (annual), and the national portals are queried with fixed searches in the
+national language (Ukrainian, Serbian). The absence of a result does not mean the statistic does not exist: it only means the protocol did not find it.
 """
 import datetime
 import json

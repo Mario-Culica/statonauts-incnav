@@ -1,9 +1,11 @@
 # Audit report · IncNav Data Dissemination · Statonauts (Team 4)
 
+> **Historical record (methodology v1, 27–28 Nov 2026).** This audit was run on the v1 version (49.8). The current headline is methodology v2.2: Romania 35.5 (90% interval 19.2–51.4), Bulgaria 43.0, Poland 68.3; see `METHODOLOGY_AUDIT_V2.md`.
+
 **Audit date:** 27–28 November 2026. **Scope:** the working version of the project (score 49.8 with the ODIN cap on D3; the 7 components D1–D7 grouped into 3 indicators I1–I3; channel and language diagnostic C1–C5).
 **Data:** the original snapshot accessed on 24.11.2026 (unchanged). **Execution:** Python 3.12.10 on Windows 11 (all 13 scripts of `run_all.sh`) and the browser audit `audit.html` (JavaScript, same engine as the app).
 
-> **Pe scurt (RO).** Am reprodus tot proiectul din datele brute și am verificat fiecare cifră importantă. Cele mai multe cifre se reproduc exact. Am găsit și corectat 33 de probleme: valori p învechite (0,051 în loc de 0,077), o limită de rotunjire greșită (±30 în loc de ±24), interpretări prea tari (H2 „419 ieșiri pe lună”, H2a, schimbarea „permanentă” din H1, „toată creșterea ratei de recunoaștere e compoziție”), afirmații greșite despre surse („nicio avertizare în metadate”, „lista oficială EGRISS”, maparea unu-la-unu pe GSBPM) și un risc de confidențialitate la re-rulare (nume de persoane în topicul NMF). Scorul rămâne **49,8**, iar clasificarea („scăzut, la limită”) e robustă la toate variantele corectate ale lui D3.
+> **In short.** We reproduced the whole project from the raw data and checked every important figure. Most figures reproduce exactly. We found and corrected 33 issues: outdated p-values (0.051 instead of 0.077), a wrong rounding bound (±30 instead of ±24), over-strong interpretations (H2 “419 exits a month”, H2a, the “permanent” switch in H1, “all the rise in the recognition rate is composition”), wrong statements about sources (“no warning in the metadata”, “the official EGRISS list”, the one-to-one mapping to GSBPM) and a confidentiality risk on re-running (names of persons in the NMF topic). The v1 score stays **49.8**, and its classification (“low, on the threshold”) is robust to every corrected D3 variant.
 
 ---
 

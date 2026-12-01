@@ -46,21 +46,21 @@ Then open:
 3. Choose the option with keys 1–9 and write the **reason**. The reason is mandatory for K, I, O, Q, X, Z, M and E.
 4. “Insufficient evidence” is a valid answer. Do not guess.
 5. `Enter` submits, `N` jumps to the next unanswered item, `S` skips, `U` marks “unsure”.
-6. The first items marked “PRACTICE” (“EXERCIȚIU”) show you the correct answer and do not count.
+6. The first items marked “PRACTICE” show you the correct answer and do not count.
 7. The AI code appears **only after you lock the whole task**. Do not look at your colleague's answers until you have both finished.
 
 ## 4. What the colleague does, independently
 
 - They receive the repository. For tasks E and P they also receive the data archives (see `HUMAN_TASKS_START_HERE_EN.md`).
 - They choose **Annotator B** and do the same tasks on their own computer.
-- They export the file with the “Export annotations” button (“Exportă adnotările”) and put it in `validare/adnotari/B.json`.
+- They export the file with the “Export the annotations (JSON)” button and put it in `validare/adnotari/B.json`.
 
 ## 5. The user test
 
 - **Participants:** people who have **not** worked on the project (students, journalists, NGOs and, if possible, a displaced person). Give them the link `validare/utilizatori.html` on your computer or theirs, with the server running.
 - **Before you start:** check the answer key (task Q). If a key is wrong, tell me and I will fix it before the first participant.
 - **What we collect:** the page asks for consent and does not collect names, e-mail addresses or IP addresses. Answers are saved in `validare/adnotari/utilizator_<code>.json`. These files are not committed to git.
-- **Trial run:** for a trial run, tick “trial run” (“rulare de probă”). It does not count in the results.
+- **Trial run:** for a trial run, tick “This is a trial run (not included in the results)”. It does not count in the results.
 - **What we do not do:** do not help the participant find the answer. Only record whether they asked for help.
 
 ## 6. Adjudication

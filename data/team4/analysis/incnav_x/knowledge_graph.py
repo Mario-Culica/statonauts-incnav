@@ -1,15 +1,15 @@
 """IncNav-X · I. Statistical Knowledge Graph.
 
 G = (V, E, W):
-  V = afirmații statistice (claim), concepte (SKOS), instituții (PROV Agent), dovezi (PROV Entity / DCAT Distribution);
-  E = relații tipizate (equivalentTo, comparableWith, incompatibleWith, subsetOf, aggregatesTo, contradicts, duplicates,
+  V = statistical statements (claim), concepts (SKOS), institutions (PROV Agent), evidence (PROV Entity / DCAT Distribution);
+  E = typed relations (equivalentTo, comparableWith, incompatibleWith, subsetOf, aggregatesTo, contradicts, duplicates,
       publishedBy, producedBy, hasDefinition, hasPopulation, hasReferencePeriod, hasEvidence, revisedBy, hasConfidentialityRule);
-  W = ponderea unei relații derivate = încrederea regulii (1 pentru relații declarate în dovezi; 0,5–0,9 pentru inferențe numerice,
-      după cât de sigură e regula); nu e o probabilitate calibrată.
+  W = the weight of a derived relation = the confidence of the rule (1 for relations stated in the evidence; 0.5–0.9 for numerical inferences,
+      depending on how reliable the rule is); it is not a calibrated probability.
 
-Afirmațiile vin numai din dovezi deja arhivate de proiect: auditul de coerență (13 verificări), seriile lunare IGI vs Eurostat,
-stocul de protecție temporară, apatrizii și cele 103 afirmații extrase prin NLP. Nimic nu e generat.
-Regula de bază: lipsa unei relații nu înseamnă falsitate. Fiecare alertă are dovezi și explicații alternative.
+The statements come only from evidence the project has already archived: the coherence audit (13 checks), the monthly IGI vs Eurostat series,
+the temporary-protection stock, stateless persons and the 103 statements extracted by NLP. Nothing is generated.
+The basic rule: the absence of a relation does not mean falsity. Every alert has evidence and alternative explanations.
 """
 import csv
 import json
@@ -18,9 +18,9 @@ import os
 
 import core
 
-ROUND5 = 2.5  # Eurostat rotunjește la multiplu de 5: valoarea reală e în [v − 2,5, v + 2,5)
+ROUND5 = 2.5  # Eurostat rounds to a multiple of 5: the real value lies in [v − 2.5, v + 2.5)
 
-PENDING_ES = {"2022-12": 1290, "2023-12": 1620, "2024-12": 390, "2025-12": 295}  # Eurostat migr_asypenctzm, RO, TOTAL (CSV arhivat 23.11.2026)
+PENDING_ES = {"2022-12": 1290, "2023-12": 1620, "2024-12": 390, "2025-12": 295}  # Eurostat migr_asypenctzm, RO, TOTAL (CSV archived 23.11.2026)
 
 CONCEPTS = {
     "asy_app_total": ("Cereri de azil, toate cetățeniile (flux lunar)", "flow", "S1"),
@@ -59,18 +59,18 @@ def claim(cid, value, concept, period, publisher, producer, source, declared=Non
 def build():
     R = core.rd("out", "results.json")
     C = []
-    # 1. auditul de coerență (13 verificări; verdictele echipei sunt referința de dezvoltare, nu validare umană)
+    # 1. the coherence audit (13 checks; the team's verdicts are the development reference, not human validation)
     cmap = {"C01": ("asy_app_annual", "asy_app_annual", "2022"), "C02": ("asy_app_annual", "asy_app_annual", "2023"), "C03": ("asy_app_annual", "asy_app_annual", "2024"),
             "C04": ("asy_app_annual", "asy_app_annual", "2025"), "C05": ("asy_app_partial", "asy_app_annual", "2026-01/2026-08"),
             "C06": ("asy_app_UA", "asy_app_annual", "2025"), "C07": ("asy_app_UA", "asy_app_total", "2026-10"),
             "C08": ("tp_stock", "tp_stock", "2023-12"), "C09": ("tp_stock", "tp_stock", "2024-12"), "C10": ("tp_cumulative", "tp_stock", "2025-12"),
             "C11": ("tp_cumulative", "tp_stock", "2026-08/09"), "C12": ("stateless_census", "stateless_admin", "2021-12"), "C13": ("stateless_census", "stateless_admin", "2021-12/2022-01")}
-    declared_nat = {"C06": "asy_app_annual", "C07": "asy_app_total", "C11": "tp_stock"}  # ce sugerează titlul/eticheta publicării naționale
+    declared_nat = {"C06": "asy_app_annual", "C07": "asy_app_total", "C11": "tp_stock"}  # what the title/label of the national publication suggests
     gt = {}
     for x in R["coherence"]:
         a, b, per = cmap[x["id"]]
         if x["id"] == "C05":
-            a = "asy_app_annual"  # aceeași perioadă parțială la ambele surse: comparabile
+            a = "asy_app_annual"  # the same partial period in both sources: comparable
         pub_n = "INS" if x["id"] in ("C12", "C13") else "IGI"
         ref_pub = "UNHCR" if x["id"] == "C12" else "Eurostat"
         C.append(claim(x["id"] + "-nat", x["valoare_nationala"], a, per, pub_n, pub_n, x["sursa_nationala"], declared_nat.get(x["id"]), note=x["nota"]))
@@ -79,23 +79,23 @@ def build():
         gt[(x["id"] + "-nat", x["id"] + "-ref")] = {"coerent": "coherent", "diferență minoră (2–5%)": "minor", "diferență neexplicată (>5%)": "contradiction",
                                                      "conflict de concept": "concept_conflict", "concepte diferite": "not_comparable",
                                                      "coerent doar cu o definiție nepublicată": "undeclared_subpopulation"}[x["verdict"]]
-    # 2. seria lunară IGI (foaia CA, etichetată „solicitări de azil”) vs Eurostat total și UA
+    # 2. the monthly IGI series (the CA sheet, labelled "solicitări de azil", i.e. asylum applications) vs Eurostat total and UA
     for r in R["series_asylum"]:
         m = r["month"]
-        # R3: conceptul real se deduce din date (cea mai apropiată referință), nu se fixează de mână
+        # R3: the real concept is inferred from the data (the closest reference), not fixed by hand
         real = "asy_app_UA" if abs(r["igi_ca"] - r["es_ua"]) <= abs(r["igi_ca"] - r["es_total"]) else "asy_app_total"
         C.append(claim(f"CA-{m}", r["igi_ca"], real, m, "IGI", "IGI", "data.gov.ro, foaia CA", declared="asy_app_total",
                        note="conceptul real se deduce din comparație (vezi regulile R2, R3); eticheta fișierului spune „solicitări de azil”"))
         C.append(claim(f"ES-T-{m}", r["es_total"], "asy_app_total", m, "Eurostat", "IGI", "migr_asyappctzm, TOTAL", round_rule="5"))
         C.append(claim(f"ES-UA-{m}", r["es_ua"], "asy_app_UA", m, "Eurostat", "IGI", "migr_asyappctzm, UA", round_rule="5"))
-    # 3. protecția temporară: stocul Eurostat și permisele lunare IGI (flux)
+    # 3. temporary protection: the Eurostat stock and the monthly IGI permits (flow)
     for r in R["series_tp"]:
         m = r["month"]
         C.append(claim(f"TP-ES-{m}", r["es_stock"], "tp_stock", m, "Eurostat", "IGI", "migr_asytpsm", round_rule="5"))
         if r.get("igi_pt_permits") is not None:
             C.append(claim(f"TP-IGI-{m}", r["igi_pt_permits"], "tp_permits_month", m, "IGI", "IGI", "data.gov.ro, foaia PT", declared="tp_stock",
                            note="fișierul se numește „protecție temporară”, fără să spună că numără permise emise în lună"))
-    # 3b. UNHCR (din registrul observatorului: observația live a API-ului) și Eurostat, cereri în curs la sfârșitul anului
+    # 3b. UNHCR (from the observatory register: the live API observation) and Eurostat, pending applications at year end
     try:
         reg = [json.loads(l) for l in open(core.L(os.path.join(core.RESULTS, "observatory_registry.jsonl")), encoding="utf-8")]
         un = [o for o in reg if o["sursa"] == "unhcr-RO" and o["schema"].get("Romania")][-1]
@@ -104,12 +104,12 @@ def build():
             C.append(claim(f"UN-AS-{y['year']}", float(y["asylum_seekers"]), "asy_pending", str(y["year"]), "UNHCR", "IGI", "api.unhcr.org population (asylum_seekers)", published=ts, version=un["hash"][:12]))
             C.append(claim(f"UN-ST-{y['year']}", float(y["stateless"]), "stateless_admin", str(y["year"]), "UNHCR", "IGI/INS", "api.unhcr.org population (stateless)", published=ts, version=un["hash"][:12]))
             C.append(claim(f"UN-RF-{y['year']}", float(y["refugees"]), "ip_tp_all", str(y["year"]), "UNHCR", "IGI", "api.unhcr.org population (refugees, include protecția temporară)", published=ts, version=un["hash"][:12]))
-    except Exception as e:  # registrul lipsește: graful se construiește fără UNHCR, iar lipsa e raportată, nu ascunsă
+    except Exception as e:  # the register is missing: the graph is built without UNHCR, and the gap is reported, not hidden
         C.append(claim("UN-LIPSA", 0, "asy_pending", "?", "UNHCR", None, f"registrul observatorului indisponibil: {e}", status="insufficient_evidence"))
     for per, v in PENDING_ES.items():
         C.append(claim(f"ES-PEN-{per[:4]}", v, "asy_pending", per[:4], "Eurostat", "IGI", "migr_asypenctzm, TOTAL, decembrie", round_rule="5", version="LAST UPDATE 23/11/26"))
     corpus = {r["doc_id"]: r for r in csv.DictReader(open(core.L(os.path.join(core.ANALYSIS, "nlp", "N1_corpus_documente.csv")), encoding="utf-8-sig"))}
-    # 4. afirmațiile extrase prin NLP (asistat de algoritm; extragerea a fost validată pe 40 de cifre, recall nemăsurat)
+    # 4. the statements extracted by NLP (algorithm-assisted; the extraction was validated on 40 figures, recall not measured)
     rows = list(csv.DictReader(open(core.L(os.path.join(core.ANALYSIS, "nlp", "N2_N3_afirmatii_extrase_si_verificate.csv")), encoding="utf-8-sig")))
     for i, r in enumerate(rows):
         try:
@@ -132,7 +132,7 @@ def diff_pct(a, b):
 
 
 def interval_gap(a, b):
-    """Distanța relativă dintre intervalele de incertitudine (0 dacă se suprapun): propagă rotunjirea Eurostat."""
+    """The relative distance between the uncertainty intervals (0 if they overlap): propagates the Eurostat rounding."""
     lo = max(a["uncertainty"][0], b["uncertainty"][0]); hi = min(a["uncertainty"][1], b["uncertainty"][1])
     if lo <= hi:
         return 0.0
@@ -140,10 +140,10 @@ def interval_gap(a, b):
 
 
 def classify(a, b):
-    """Regulile R1, R4, R5, R8, R9 pentru o pereche declarată ca fiind „aceeași cifră” într-o sursă și în alta."""
+    """Rules R1, R4, R5, R8, R9 for a pair declared to be "the same figure" in one source and another."""
     ca, cb = a["concept"], b["concept"]
     if frozenset((ca, cb)) in INCOMPATIBLE:
-        if a["declared_concept"] != ca and a["declared_concept"] == cb:  # eticheta pretinde conceptul celuilalt
+        if a["declared_concept"] != ca and a["declared_concept"] == cb:  # the label claims the other one's concept
             return "concept_conflict", "R4/R5: aceeași cifră e numită „" + CONCEPTS[a["declared_concept"]][0] + "” la o sursă și altfel la cealaltă"
         if ca.startswith("stateless") or "permits" in ca:
             return "not_comparable", "R1: concepte diferite, documentate în dovezi; nu se compară numeric"
@@ -163,13 +163,13 @@ def classify(a, b):
 
 
 def naive(a, b):
-    """Baseline: comparare numerică simplă, fără concepte (aceeași statistică și an; > 5% = contradicție)."""
+    """Baseline: simple numerical comparison, without concepts (same statistic and year; > 5% = contradiction)."""
     d = abs(diff_pct(a, b))
     return "coherent" if d <= 2 else "minor" if d <= 5 else "contradiction"
 
 
 PROBLEM = {"contradiction", "concept_conflict", "undeclared_subpopulation"}
-EXT = {}  # defecte de diseminare; „not_comparable” și „minor” nu sunt alerte
+EXT = {}  # dissemination defects; "not_comparable" and "minor" are not alerts
 
 
 def infer(C, gt):
@@ -188,13 +188,13 @@ def infer(C, gt):
         E.append(rel(k, b2, "subsetOf", 1.0, "SKOS", "cetățenii ucraineni ⊂ toți solicitanții", "definiție"))
     for p in INCOMPATIBLE:
         a_, b_ = sorted(p); E.append(rel(a_, b_, "incompatibleWith", 1.0, "SKOS", "concepte diferite (stoc, flux, cumulat, autodeclarare)", "definiție"))
-    # perechi: auditul de coerență + seria lunară CA vs Eurostat total
+    # pairs: the coherence audit + the monthly CA series vs Eurostat total
     for (x, y), lab in gt.items():
         pairs.append((x, y, lab, "audit de coerență"))
     for c in C:
         if c["id"].startswith("CA-"):
             m = c["id"][3:]
-            # referința: schimbarea temporară de acoperire documentată în proiect (iulie–august 2026 foaia CA ≈ total; în rest ≈ ucraineni)
+            # the reference: the temporary coverage change documented in the project (July–August 2026 the CA sheet ≈ total; otherwise ≈ Ukrainians)
             pairs.append((c["id"], f"ES-T-{m}", "coherent_or_rounding" if m in ("2026-07", "2026-08") else "undeclared_subpopulation", "seria lunară CA vs total"))
     out_pairs = []
     for x, y, lab, src in pairs:
@@ -216,10 +216,10 @@ def infer(C, gt):
                                             "contradiction": "revizie nedocumentată, excluderea procedurilor Dublin, dată de referință diferită"}[k],
                            "evidence": [a["source"], b["source"]], "indicators": {"undeclared_subpopulation": ["D1 acoperire", "D5"], "concept_conflict": ["D5", "D6"], "contradiction": ["D6"]}[k],
                            "state": "new", "status": "ai_assisted"})
-    # R6 agregare: Σ lunar CA 2025 vs cifra anuală raportată (C06)
+    # R6 aggregation: Σ monthly CA 2025 vs the reported annual figure (C06)
     s25 = sum(by[f"CA-2025-{m:02d}"]["value"] for m in range(1, 13))
     E.append(rel("CA-2025-*", "C06-nat", "aggregatesTo", 1.0 if s25 == by["C06-nat"]["value"] else .3, "R6", f"Σ celor 12 luni = {s25}; cifra anuală = {by['C06-nat']['value']}", "data.gov.ro"))
-    # R3 schimbare de definiție: conceptul cel mai apropiat se schimbă în timp (UA → total)
+    # R3 definition change: the closest concept changes over time (UA → total)
     close = []
     for c in C:
         if c["id"].startswith("CA-"):
@@ -231,20 +231,20 @@ def infer(C, gt):
                        "population": core.POP["S1"], "explanation": "R3: populația la care corespunde foaia CA se schimbă în " + " și apoi în ".join(switch) + " (ucraineni → total → ucraineni), fără notă în fișier",
                        "alternatives": "creștere reală a cererilor ucrainene în aceeași lună (verificat: Eurostat UA = 5 în iulie 2026, deci nu)", "evidence": ["data.gov.ro, foaia CA", "migr_asyappctzm"],
                        "indicators": ["D1 acoperire", "D5", "D6"], "state": "new", "status": "ai_assisted"})
-    # hasPopulation: fiecare afirmație → populația statisticii
+    # hasPopulation: each statement → the statistic's population
     for c in C:
         E.append(rel(c["id"], c["population"] or "necunoscută", "hasPopulation", 1.0, "declarat", "populația statisticii", c["source"]))
-    # equivalentTo: aceeași cifră (în intervalul de rotunjire), același concept și perioadă, la doi publicatori
+    # equivalentTo: the same figure (within the rounding interval), the same concept and period, at two publishers
     for p in out_pairs:
         a_, b_ = by[p["a"]], by[p["b"]]
         if p["KG"] in ("coherent", "legit_rounding") and a_["concept"] == b_["concept"] and interval_gap(a_, b_) == 0 and abs(diff_pct(a_, b_)) <= 2:
             E.append(rel(p["a"], p["b"], "equivalentTo", .9, "R11", "aceeași valoare în intervalul de incertitudine, același concept și perioadă", [a_["source"], b_["source"]]))
-    # derivedFrom: cifrele Eurostat derivă din datele administrative IGI (producătorul) și totalul anual din cele lunare
+    # derivedFrom: the Eurostat figures derive from the IGI administrative data (the producer), and the annual total from the monthly ones
     for c in C:
         if c["publisher"] == "Eurostat" and c["producer"] == "IGI":
             E.append(rel(c["id"], "IGI · date administrative", "derivedFrom", 1.0, "declarat", "Eurostat publică datele transmise de IGI (Reg. 862/2007)", c["source"]))
     E.append(rel("C06-nat", "CA-2025-*", "derivedFrom", 1.0, "R6", "totalul anual = suma celor 12 fișiere lunare", "data.gov.ro"))
-    # R7 neconcordanță temporală: perioada de referință e după anul publicării documentului (imposibil) → alertă de extragere
+    # R7 temporal mismatch: the reference period is after the document's publication year (impossible) → extraction alert
     t_bad = []
     for c in C:
         if c["id"].startswith("NLP") and c["publication_date"] and c["reference_period"][:4].isdigit() and int(c["reference_period"][:4]) > int(c["publication_date"][:4]):
@@ -252,7 +252,7 @@ def infer(C, gt):
             alerts.append({"id": f"KG-{len(alerts) + 1:03d}", "type": "temporal_inconsistency", "claims": [c["id"]], "values": [c["value"]], "period": c["reference_period"], "statistic": c["statistic"],
                            "population": c["population"], "explanation": f"R7: anul de referință {c['reference_period']} e după anul documentului {c['publication_date']}", "alternatives": "eroare de extragere a anului (cel mai probabil) sau o proiecție, nu o observație",
                            "evidence": [c["source"], c["location"]], "indicators": ["NLP"], "state": "new", "status": "ai_assisted"})
-    # R10 revizuiri: aceeași statistică și același an în documente diferite, valori diferite → revizie posibilă (dacă documentul e mai nou) sau conflict
+    # R10 revisions: the same statistic and year in different documents, different values → possible revision (if the document is newer) or conflict
     from collections import defaultdict
     grp = defaultdict(list)
     for c in C:
@@ -268,7 +268,7 @@ def infer(C, gt):
                 E.append(rel(a_["id"], b_["id"], "revisedBy" if later else "contradicts", .5, "R10",
                              ("revizie posibilă: documentul mai nou dă altă valoare pentru același an" if later else "două documente din același an, valori diferite"), [a_["source"], b_["source"]]))
                 rev.append({"an": y, "a": a_["id"], "b": b_["id"], "valori": [a_["value"], b_["value"]], "tip": "revizie posibilă" if later else "conflict", "nota": "nu se poate distinge revizia de un subtotal fără verificare umană"})
-    # comparațiile IGI–Eurostat–UNHCR pe aceleași concepte (cereri în curs, apatrizi)
+    # the IGI–Eurostat–UNHCR comparisons on the same concepts (pending applications, stateless persons)
     tri = []
     for y in ("2022", "2023", "2024", "2025"):
         if f"UN-AS-{y}" in by and f"ES-PEN-{y}" in by:
@@ -302,7 +302,7 @@ def metrics(pairs, key):
 
 
 def other_countries():
-    """Test pe țări pe care regulile nu au fost dezvoltate: perechile D6 ale Bulgariei și Poloniei (același concept)."""
+    """Test on countries the rules were not developed on: the D6 pairs of Bulgaria and Poland (the same concept)."""
     out = []
     for c in ("BG", "PL"):
         for s, y, n, r, note in core.country(c)["d6_nucleu"]:
@@ -314,7 +314,7 @@ def other_countries():
 
 
 def jsonld(C, E):
-    """Export interoperabil minim: PROV-O (proveniență), SKOS (concepte), DCAT (surse); vocabulare W3C, fără infrastructură grea."""
+    """Minimal interoperable export: PROV-O (provenance), SKOS (concepts), DCAT (sources); W3C vocabularies, without heavy infrastructure."""
     ctx = {"prov": "http://www.w3.org/ns/prov#", "skos": "http://www.w3.org/2004/02/skos/core#", "dcat": "http://www.w3.org/ns/dcat#",
            "dct": "http://purl.org/dc/terms/", "ix": "https://statonauts.example/incnav-x#", "sdmx-measure": "http://purl.org/linked-data/sdmx/2009/measure#"}
     g = [{"@id": "ix:" + k, "@type": "skos:Concept", "skos:prefLabel": v[0], "ix:measureType": v[1], "ix:statistic": v[2]} for k, v in CONCEPTS.items()]
@@ -342,7 +342,7 @@ ix:ClaimShape a sh:NodeShape ; sh:targetClass ix:StatisticalClaim ;
 
 
 def validate_shape(C):
-    """Verificarea formei (echivalentul SHACL de mai sus, executat în Python, fără motor RDF)."""
+    """Shape validation (the SHACL equivalent above, executed in Python, without an RDF engine)."""
     bad = [c["id"] for c in C if not isinstance(c["value"], (int, float)) or not c["concept"] or not c["reference_period"] or not c["source"]]
     return {"afirmatii": len(C), "neconforme": bad}
 
@@ -354,7 +354,7 @@ def by_id(C, k):
 def main():
     C, gt = build()
     E, alerts, pairs = infer(C, gt)
-    # un singur test de etichetare: perechile CA din 2026-07 încolo sunt „coerente sau rotunjire” (fără problemă)
+    # a single labelling test: the CA pairs from 2026-07 onwards are "coherent or rounding" (no problem)
     for p in pairs:
         if p["eticheta_referinta"] == "coherent_or_rounding":
             p["eticheta_referinta"] = "coherent"

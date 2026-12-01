@@ -1,5 +1,7 @@
 # Final methodological audit and methodology v2 · Statonauts (Team 4)
 
+> **Archived version (methodology v2.1, Romania 43.7).** Superseded by v2.2 on 1 Dec 2026. The current headline is methodology v2.2: Romania 35.5 (90% interval 19.2–51.4), Bulgaria 43.0, Poland 68.3; see `METHODOLOGY_AUDIT_V2.md`.
+
 Version 2.1, 1 December 2026.
 - **Code.** Scripts: `analysis/v2/metodologie_v2.py` (Python) and `team4-engine-v2.js` (browser). Both read the same codes in `analysis/v2/coduri_v2.json`, and `reproducere.html` checks that they give identical results.
 - **Tests.** Property tests: `tests/test_v2_proprietati.py`. Benchmark: `analysis/v2/benchmark_injectii.py`.

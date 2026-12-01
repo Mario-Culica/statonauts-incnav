@@ -5,7 +5,7 @@ import os
 import core
 
 NAMES = ["summary.json", "kg.json", "invisibility.json", "adversarial.json", "retrieval.json", "twin.json", "twin_tables.json", "observatory.json",
-         "twin_ext.json", "benchmarks.json", "international.json", "observatory_ext.json", "twin_tables_BG.json", "twin_tables_PL.json"]
+         "twin_ext.json", "benchmarks.json", "international.json", "observatory_ext.json", "twin_tables_BG.json", "twin_tables_PL.json", "../../v2/rezultate_v2.json"]
 
 
 def main():

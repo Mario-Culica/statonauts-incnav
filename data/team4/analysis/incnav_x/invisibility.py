@@ -1,14 +1,14 @@
 """IncNav-X · II. Statistical Invisibility Index.
 
-Tensorul vizibilității: V[s, n, u, k] ∈ [0, 1] pentru statistica s, nevoia n (total sau o defalcare), profilul de utilizator u
-și tipul de invizibilitate k (cele 10 tipuri). Măști explicite:
-  M_app = 0 unde nevoia nu se aplică (de ex. cetățenia la apatrizi) → celula iese din calcul;
-  M_conf = 1 unde lipsa e o suprimare justificată (cod „protected”) → nu e invizibilitate negativă, e raportată separat;
-  M_unk  = 1 unde dovezile sunt insuficiente → celula intră cu limitele [0, 1] (identificare parțială), nu cu o valoare ghicită.
-Invizibilitatea producției (k = 1) e raportată separat: ține de dimensiunea Data Production, nu de Data Dissemination.
+The visibility tensor: V[s, n, u, k] ∈ [0, 1] for statistic s, need n (total or a breakdown), user profile u
+and invisibility type k (the 10 types). Explicit masks:
+  M_app = 0 where the need does not apply (e.g. citizenship for stateless persons) → the cell is left out of the calculation;
+  M_conf = 1 where the absence is a justified suppression (code "protected") → it is not negative invisibility, it is reported separately;
+  M_unk  = 1 where the evidence is insufficient → the cell enters with the bounds [0, 1] (partial identification), not with a guessed value.
+Production invisibility (k = 1) is reported separately: it belongs to the Data Production dimension, not to Data Dissemination.
 
-Ce NU face indicele: nu estimează câte persoane sunt neacoperite. Asta cere un numitor populațional valid, și îl raportăm
-doar unde există (§ persoane_neacoperite).
+What the index does NOT do: it does not estimate how many persons are not covered. That needs a valid population denominator, and we report it
+only where one exists (§ persoane_neacoperite).
 """
 import os
 import random
@@ -21,7 +21,7 @@ STATE_PROD = {"publicat": 1.0, "publicat_partial": 1.0, "suprimat_justificat": 1
 
 
 def kg_flags():
-    """Alertele semantice ale grafului, pe statistică (folosite la tipurile 4 și 10)."""
+    """The graph's semantic alerts, per statistic (used for types 4 and 10)."""
     try:
         k = core.rd("incnav_x", "results", "kg.json")
     except Exception:
@@ -33,12 +33,12 @@ def kg_flags():
 
 
 def cell(T, stare, s, n, u, flags, users=core.USERS):
-    """Vizibilitatea pe fiecare tip, pentru o sarcină. Valori None = necunoscut (intră cu limite)."""
+    """The visibility for each type, for one task. None values = unknown (they enter with bounds)."""
     st = T["statistici"][s]; prof = users[u]
     v = {t: 1.0 for t in TYPES}; mask = {"protejat": False, "necunoscut": []}
     v["1 producție"] = STATE_PROD.get(stare.get(s, "publicat"), None)
     if not st.get("p"):
-        v["2 publicare"] = 0.0 if v["1 producție"] != 0.0 else 1.0  # neprodus → nu e o problemă de publicare
+        v["2 publicare"] = 0.0 if v["1 producție"] != 0.0 else 1.0  # not produced → not a publication problem
         for t in TYPES[2:]:
             v[t] = 0.0
         return v, mask
@@ -81,7 +81,7 @@ def index(c, T=None):
     diag = core.rd("v2", "rezultate_v2.json")["diagnostice_v2"]["tari"].get(c, {})
     stare = diag.get("stare", {}); flags = kg_flags() if c == "RO" else {}
     tasks = core.task_space(T)
-    # statisticile nepublicate nu au defalcări codate: sarcinile lor se construiesc pe nevoile profilului
+    # unpublished statistics have no coded breakdowns: their tasks are built on the profile's needs
     rows = []
     for s, n, u in tasks:
         v, m = cell(T, stare, s, n, u, flags)
@@ -96,7 +96,7 @@ def index(c, T=None):
             heat.setdefault(s, {})[t] = round(1 - (statistics.mean(known) if known else .5), 3)
             heat_lo.setdefault(s, {})[t] = round(1 - (sum(known) + (len(vals) - len(known))) / len(vals), 3)
             heat_hi.setdefault(s, {})[t] = round(1 - sum(known) / len(vals), 3)
-    # cauza dominantă: primul tip (în ordinea traseului) la care sarcina pierde cel mai mult
+    # the dominant cause: the first type (in pathway order) at which the task loses the most
     first = {t: 0 for t in TYPES}
     for s, n, u, v, m in rows:
         gaps = [(t, 1 - (v[t] if v[t] is not None else .5)) for t in TYPES[1:]]
@@ -107,10 +107,10 @@ def index(c, T=None):
     by_pop = {}
     for s, n, u, v, m in rows:
         x = [1 - (v[t] if v[t] is not None else .5) for t in dissem]
-        by_pop.setdefault(core.POP_GROUP[s], []).append(1.0 if any(xx == 1 for xx in x) else 0.0)  # sarcină blocată
+        by_pop.setdefault(core.POP_GROUP[s], []).append(1.0 if any(xx == 1 for xx in x) else 0.0)  # blocked task
     pop = {k: round(100 * statistics.mean(x), 1) for k, x in by_pop.items()}
-    # SII = ponderea nevoilor de informație complet blocate: cel puțin un tip de diseminare are vizibilitate 0 (sarcina nu poate reuși).
-    # Limitele: necunoscutele ca 0 (blocate, sus) sau ca 1 (deblocate, jos). Profilul pe tipuri (harta) arată de ce.
+    # SII = the share of completely blocked information needs: at least one dissemination type has visibility 0 (the task cannot succeed).
+    # The bounds: unknowns as 0 (blocked, upper) or as 1 (unblocked, lower). The profile by type (the map) shows why.
     def blocked(v, u):
         return any((v[t] if v[t] is not None else u) == 0 for t in dissem)
     sii = 100 * statistics.mean(blocked(v, .5) for *_, v, m in rows) if rows else 0
@@ -126,7 +126,7 @@ def index(c, T=None):
 
 
 def inclusion_gap(c):
-    """Statistical Inclusion Gap: disponibilitate nominală → acoperire → acces efectiv → interpretare corectă."""
+    """Statistical Inclusion Gap: nominal availability → coverage → effective access → correct interpretation."""
     T = core.country(c); st = T["statistici"]; S6 = [k for k in core.engine()["S"]]
     nominal = 100 * sum(1 for k in S6 if st[k].get("p")) / 6
     covered = 100 * sum(max(st[k].get("cov", 1), 1 if st[k].get("full") else 0) for k in S6 if st[k].get("p")) / 6
@@ -139,7 +139,7 @@ def inclusion_gap(c):
 
 
 def persons_uncovered():
-    """Doar unde există un numitor populațional valid (Eurostat sau UNHCR pentru aceeași populație și perioadă)."""
+    """Only where a valid population denominator exists (Eurostat or UNHCR for the same population and period)."""
     R = core.rd("out", "results.json")
     s = R["series_asylum"]; ca = sum(r["igi_ca"] for r in s); tot = sum(r["es_total"] for r in s)
     tp = R["series_tp"][-1]
@@ -152,8 +152,8 @@ def persons_uncovered():
 
 
 def added_value(n=3000, seed=20261202):
-    """Aduce SII informație peste scorul v2.2? Pe stări obținute din codurile reale ale României prin subseturi aleatoare de intervenții:
-    corelația Spearman S–SII și perechile cu scor v2.2 aproape egal (|ΔS| ≤ 1) dar SII foarte diferit (|ΔSII| ≥ 10)."""
+    """Does SII add information beyond the v2.2 score? On states obtained from Romania's real codes through random subsets of interventions:
+    the Spearman correlation S–SII and the pairs with a nearly equal v2.2 score (|ΔS| ≤ 1) but a very different SII (|ΔSII| ≥ 10)."""
     import adversarial
     rng = random.Random(seed); base = core.country("RO"); pts = []; v21 = []
     for _ in range(n):
@@ -175,7 +175,7 @@ def added_value(n=3000, seed=20261202):
     r21 = rank(v21); rho21 = 1 - 6 * sum((a - b) ** 2 for a, b in zip(r21, ri)) / (len(S_) * (len(S_) ** 2 - 1))
     near = disc = 0; ex = None
     for i in range(len(pts)):
-        for j in range(i + 1, min(len(pts), i + 400)):  # perechi dintr-o fereastră fixă (eșantion de perechi, nu toate)
+        for j in range(i + 1, min(len(pts), i + 400)):  # pairs from a fixed window (a sample of pairs, not all of them)
             if abs(pts[i][0] - pts[j][0]) <= 1:
                 near += 1
                 if abs(pts[i][1] - pts[j][1]) >= 10:
@@ -187,7 +187,7 @@ def added_value(n=3000, seed=20261202):
 
 
 def population_heatmap(c="RO"):
-    """Populație × tip: deficitul mediu pe sarcinile fiecărei populații (refugiați, solicitanți, protecție temporară, apatrizi, IDP unde există)."""
+    """Population × type: the mean deficit over each population's tasks (refugees, applicants, temporary protection, stateless persons, IDPs where they exist)."""
     T = core.prep(core.country(c)); diag = core.rd("v2", "rezultate_v2.json")["diagnostice_v2"]["tari"].get(c, {}); flags = kg_flags() if c == "RO" else {}
     out = {}
     for s_, n, u in core.task_space(T):
@@ -201,7 +201,7 @@ def population_heatmap(c="RO"):
 
 
 def sensitivity(c="RO"):
-    """Sensibilitate și stabilitate: valoarea unui cod „parțial” (0,25 / 0,5 / 0,75), eliminarea câte unui profil și a câte unei statistici."""
+    """Sensitivity and stability: the value of a "partial" code (0.25 / 0.5 / 0.75), dropping one profile at a time and one statistic at a time."""
     base = index(c)["SII"]; out = {"baza": base}
     orig = core._tri
     for pv in (.25, .75):
@@ -228,9 +228,9 @@ def sensitivity(c="RO"):
 
 
 def alt_aggregates():
-    """Utilitatea agregatelor alternative, pe datele Eurostat arhivate (cereri lunare pe cetățenie, România, 2025):
-    câte celule (cetățenie × perioadă) rămân publicabile peste pragul de 5 și cât din total rămâne atribuit unei cetățenii.
-    Eurostat rotunjește deja la 5, deci riscul real al celulelor mici IGI nu se poate reconstitui de aici: măsurăm doar utilitatea păstrată."""
+    """The utility of alternative aggregates, on the archived Eurostat data (monthly applications by citizenship, Romania, 2025):
+    how many cells (citizenship × period) remain publishable above the threshold of 5 and how much of the total remains attributed to a citizenship.
+    Eurostat already rounds to 5, so the real risk of the small IGI cells cannot be reconstructed from here: we only measure the utility retained."""
     import csv as _csv
     f = os.path.join(core.RAW, "eurostat_RO", "migr_asyappctzm_RO_linear.csv")
     if not os.path.exists(f):

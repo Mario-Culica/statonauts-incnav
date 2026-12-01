@@ -1,13 +1,13 @@
-"""IncNav-X · VI. Observatory, extensia.
+"""IncNav-X · VI. Observatory, the extension.
 
-  conectori: SDMX (structura fluxului Eurostat), site instituțional IGI, PDF (HEAD), XLSX (ultimul fișier lunar IGI din CKAN: foi și antete),
-             INS (tabelul recensământului), plus verificarea tuturor linkurilor de dovadă folosite în coduri;
-  detectare: linkuri moarte, perioade lipsă (Eurostat), valori modificate între observații (revizii), licențe și formate, structura fișierelor;
-  detectori secvențiali suplimentari în walk-forward: EWMA, Isolation Forest (metoda existentă din ml.py), BOCPD (Adams și MacKay 2007, gaussian);
-  operare: configurare de frecvență pe sursă, execuție incrementală (sare sursele verificate recent), jurnal de rulare, tratarea erorilor;
-  reproducere istorică: instantanee ale codurilor și ale rezultatelor (hash) și evaluate_at(data);
-  bucla după intervenție: verify_plan(plan, instantaneu_înainte, instantaneu_după) spune ce intervenții se văd efectiv în date.
-Nu e un serviciu activ: rulează la cerere sau programat de utilizator.
+  connectors: SDMX (the Eurostat dataflow structure), the IGI institutional site, PDF (HEAD), XLSX (the latest monthly IGI file in CKAN: sheets and headers),
+              INS (the census table), plus a check of all the evidence links used in the codes;
+  detection: dead links, missing periods (Eurostat), values changed between observations (revisions), licences and formats, file structure;
+  additional sequential detectors in walk-forward: EWMA, Isolation Forest (the existing method in ml.py), BOCPD (Adams and MacKay 2007, Gaussian);
+  operation: per-source frequency configuration, incremental execution (skips recently checked sources), run log, error handling;
+  historical reproduction: snapshots of the codes and of the results (hash) and evaluate_at(date);
+  the post-intervention loop: verify_plan(plan, snapshot_before, snapshot_after) says which interventions are actually visible in the data.
+It is not a running service: it runs on demand or on a schedule set by the user.
 """
 import datetime
 import glob
@@ -70,7 +70,7 @@ def due(src, prev, C, force):
 
 
 def collect_ext(force=False):
-    """Execuție incrementală: o sursă se verifică doar dacă a trecut intervalul din configurare (sau --force)."""
+    """Incremental execution: a source is checked only if the configured interval has passed (or with --force)."""
     C = conf(); prev = ob.last_obs(); new = []; t0 = time.time(); errors = []
     jobs = []
     if due("sdmx-asy", prev, C, force):
@@ -105,7 +105,7 @@ def collect_ext(force=False):
         except Exception as e:
             errors.append({"sursa": sid, "eroare": str(e)[:200]})
         time.sleep(C["pauza_intre_cereri_s"])
-    # XLSX: ultimul fișier lunar IGI din catalog (foi, antete, hash); fișierul nu se păstrează, doar amprenta structurii
+    # XLSX: the latest monthly IGI file in the catalogue (sheets, headers, hash); the file is not kept, only the fingerprint of its structure
     xl = None
     if due("igi-xlsx-ultimul", prev, C, force):
         try:
@@ -130,7 +130,7 @@ def collect_ext(force=False):
                     f.write(json.dumps(xl, ensure_ascii=False) + "\n")
         except Exception as e:
             errors.append({"sursa": "igi-xlsx-ultimul", "eroare": str(e)[:200]})
-    # verificarea linkurilor de dovadă
+    # check of the evidence links
     links = {}
     if due("linkuri", prev, C, force):
         for k, u in LINKS.items():
@@ -146,7 +146,7 @@ def collect_ext(force=False):
 
 
 def eurostat_checks():
-    """Perioade lipsă și valori modificate între observațiile Eurostat din registru (revizii)."""
+    """Missing periods and values changed between the Eurostat observations in the register (revisions)."""
     reg = [json.loads(l) for l in open(core.L(ob.REG), encoding="utf-8")] if os.path.exists(core.L(ob.REG)) else []
     out = {}
     for sid in ("eurostat-asy-RO", "eurostat-tp-RO"):
@@ -154,13 +154,13 @@ def eurostat_checks():
         if not obs:
             continue
         last = obs[-1]; per = last["schema"].get("perioade") or []
-        now = datetime.date.today(); exp = (now.replace(day=1) - datetime.timedelta(days=1 + 31 * 1)).strftime("%Y-%m")  # luna așteptată, cu o întârziere de ~2 luni
+        now = datetime.date.today(); exp = (now.replace(day=1) - datetime.timedelta(days=1 + 31 * 1)).strftime("%Y-%m")  # the expected month, with a delay of ~2 months
         out[sid] = {"ultima_perioada": per[-1] if per else None, "asteptata_cel_putin": exp, "perioada_lipsa": bool(per) and per[-1] < exp,
                     "observatii": len(obs), "continut_schimbat_intre_observatii": len({o["hash"] for o in obs}) > 1}
     return out
 
 
-# ------------------------------------------------------------------ detectori secvențiali suplimentari
+# ------------------------------------------------------------------ additional sequential detectors
 def ewma(sig, warm=6, lam=.3, L=3):
     flags = []
     for t in range(warm, len(sig)):
@@ -174,7 +174,7 @@ def ewma(sig, warm=6, lam=.3, L=3):
 
 
 def bocpd(sig, hazard=1 / 24, sd=.6, warm=6):
-    """BOCPD gaussian cu varianța cunoscută (Adams și MacKay 2007): semnalează t dacă P(run length = 0 | date până la t) > 0,5."""
+    """Gaussian BOCPD with known variance (Adams and MacKay 2007): flags t if P(run length = 0 | data up to t) > 0.5."""
     R = np.array([1.0]); flags = []; mus = [sig[0]]; ns = [1]
     for t in range(1, len(sig)):
         x = sig[t]
@@ -209,7 +209,7 @@ def retro_ext():
     return out
 
 
-# ------------------------------------------------------------------ reproducere istorică și bucla după intervenție
+# ------------------------------------------------------------------ historical reproduction and the post-intervention loop
 def snapshot(label=None):
     d = datetime.date.today().isoformat() if not label else label
     p = os.path.join(SNAP, d); os.makedirs(core.L(p), exist_ok=True)
@@ -222,7 +222,7 @@ def snapshot(label=None):
 
 
 def evaluate_at(date):
-    """Refă evaluarea la o dată istorică: cel mai recent instantaneu ≤ dată, cu verificarea hash-urilor, și observațiile registrului ≤ dată."""
+    """Redoes the evaluation at a historical date: the most recent snapshot ≤ date, with hash verification, and the register observations ≤ date."""
     snaps = sorted(os.path.basename(x) for x in glob.glob(core.L(os.path.join(SNAP, "*"))))
     ok = [x for x in snaps if x <= date]
     if not ok:
@@ -242,7 +242,7 @@ CHECKS = {3: lambda b, a: not b["statistici"]["S4"].get("p") and a["statistici"]
 
 
 def verify_plan(plan, before, after):
-    """Bucla Monitor: pentru fiecare intervenție din plan, s-a văzut efectiv în codurile noi? Și cât s-au schimbat S și U?"""
+    """The Monitor loop: for each intervention in the plan, is it actually visible in the new codes? And how much did S and U change?"""
     res = {}
     for i in plan:
         f = CHECKS.get(i)
@@ -258,7 +258,7 @@ def main(argv=()):
     out["detectori_suplimentari"] = retro_ext()
     sp = snapshot(); out["instantaneu"] = os.path.relpath(sp, core.HERE)
     out["reproducere_istorica"] = evaluate_at(datetime.date.today().isoformat())
-    # demonstrație a buclei: un „după” SINTETIC (codurile de azi cu P3 și P5 aplicate), etichetat ca atare
+    # demonstration of the loop: a SYNTHETIC "after" (today's codes with P3 and P5 applied), labelled as such
     b = core.country("RO"); a = core.apply_fixes(core.country("RO"), [3, 5])
     out["bucla_dupa_interventie (demonstrație sintetică)"] = verify_plan([3, 5, 7], b, a)
     out["status"] = "conectori live (la cerere) · detectori: simulated walk-forward · bucla: demonstrație pe date sintetice"

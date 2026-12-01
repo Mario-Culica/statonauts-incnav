@@ -39,7 +39,7 @@ Status: ✅ met with direct evidence · ◐ met with stated limitations · ☐ o
 
 | # | Official question | Evidence (verified) | Remaining weakness | Action | Status |
 |---|---|---|---|---|---|
-| 4.1 | Is the work communicated clearly and convincingly within the time available? | 15-minute deck RO/EN (17 slides with timings and speaker notes, `deck/REPETITIE.md`); 3 indicators + 1 diagnostic; one-page card (PDF, 1 page) | not rehearsed with a timer | rehearsal | ☐ 👤 |
+| 4.1 | Is the work communicated clearly and convincingly within the time available? | 15-minute deck RO/EN (17 slides with timings and speaker notes, `deck/REHEARSAL_EN.md`); 3 indicators + 1 diagnostic; one-page card (PDF, 1 page) | not rehearsed with a timer | rehearsal | ☐ 👤 |
 | 4.2 | Is the narrative of the presentation clear, and are the visuals effective? | central case (undocumented scope, temporary Jul–Aug 2026); map; channel bars; v2.2 policy path 35.5 → 86.3 (12) → 92.7 (14) → 100 (18) | done: 22-month IGI vs Eurostat chart on the “trust” slide (RO and EN), built by `scripts/build_fig_h1.py` | — | ✅ |
 
 ## 5. Bonus (max +5): methodological extension to additional dimensions
