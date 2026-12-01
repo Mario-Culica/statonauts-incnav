@@ -2,6 +2,14 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 35.5.*
 
+## 2026-12-02 (evening) · Design refresh of the site (no change to content or figures)
+
+- `modern.css`: the decorative layer (animated gradient borders, glows, hover lifts, blurred reveal, pill menu) is replaced by a quieter style: flat surfaces with hairline borders, 8–10 px corners, tabular figures, a plain text menu with an underline marker.
+- `reveal.js`: reading-progress line under the header, big figures count up to their printed value when they come into view (the final text is the original text), a faint pointer light on cards. All of it is off with reduced motion.
+- Mobile: no page is wider than the screen any more (`laborator.html`, `evaluare.html`, `observator.html` overflowed at 390 px); on phones the header scrolls away.
+- `scripts/verify_app_figures.py` reads figures with reduced motion, so it checks the final values.
+- Checks: figures 0 problems, page errors 0 problems.
+
 ## 2026-12-02 (later) · Third check of the UNHCR pages and the IGI press releases; AUD-34 corrected
 - **AUD-34 corrected:** the July 2024 break in the UNHCR “recorded” series does have a published reason, in the “Population Movement Trends” dashboard on the Romania page (data.unhcr.org/en/dataviz/399): since Schengen accession for air and sea travel, the number of refugees present can no longer be calculated from border crossings. The note gives no date and is not linked to the series. Corrected in `AUDIT_REPORT.md` and on the methodology page.
 - **IGI press releases of 14.09 and 28.10.2026** (asylum applications Jan–Aug 935 and Jan–Sep 1,369) are now in the source text of the RO S1 full-population release. They are year-to-date totals, so, as for the January release, they add no monthly period: **the score stays 35.5** (an earlier estimate of +0.2 counted them under a looser rule and was wrong).

@@ -57,7 +57,7 @@ problems = 0
 with sync_playwright() as p:
     ch = os.environ.get("VERIFY_BROWSER", "msedge")
     b = p.chromium.launch(channel=None if ch == "chromium" else ch, headless=True)
-    pg = b.new_page()
+    pg = b.new_page(reduced_motion="reduce")  # figures are read in their final state (no count-up animation)
     errs = []
     pg.on("pageerror", lambda e: errs.append(str(e)))
     for page in PAGES:

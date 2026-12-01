@@ -1,159 +1,114 @@
-/* Statonauts – strat vizual comun pentru carduri, butoane și antet.
-   Se încarcă după foile existente; nu schimbă structura paginilor. */
+/* Statonauts · shared visual layer (design refresh, December 2026).
+   Quiet and precise, like a statistical bulletin: hairline borders, flat surfaces, tabular figures,
+   one accent colour and no decorative motion. Loaded after public.css; it does not change page structure. */
 :root{
-  --st-grad:linear-gradient(120deg,#0b6f60 0%,#3fa58c 35%,#b8e8cf 55%,#3fa58c 75%,#0b6f60 100%);
-  --st-radius:20px;
-  --st-radius-sm:14px;
-  --st-shadow:0 1px 2px rgba(16,60,59,.05),0 8px 24px -12px rgba(16,60,59,.16);
-  --st-shadow-hover:0 2px 4px rgba(16,60,59,.06),0 22px 44px -18px rgba(16,60,59,.30);
-  --st-ease:cubic-bezier(.22,.7,.2,1);
+  --st-radius:10px;
+  --st-radius-sm:8px;
+  --st-line:#d9e3e3;
+  --st-line-strong:#b9cbca;
+  --st-shadow:0 1px 0 rgba(16,60,59,.04);
+  --st-shadow-hover:0 1px 0 rgba(16,60,59,.06),0 6px 18px -10px rgba(16,60,59,.18);
+  --st-ease:cubic-bezier(.2,.7,.2,1);
 }
-@keyframes st-gradient-shift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
-@keyframes st-pulse{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.25)}}
 
-/* ---------- Carduri ---------- */
-.feature-card,.info-card,.analysis-card,.evidence-card,.fix-item,.chart-card,.panel{
-  border-radius:var(--st-radius);
-  border-color:#e1e9ea;
-  box-shadow:var(--st-shadow);
-  transition:transform .35s var(--st-ease),box-shadow .35s var(--st-ease),border-color .35s var(--st-ease),background-color .35s var(--st-ease);
-}
-.feature-card,.info-card,.analysis-card,.evidence-card,.fix-item,.chart-card{
-  position:relative;isolation:isolate;
-  background:linear-gradient(180deg,#ffffff 0%,#fbfdfc 100%);
+/* ---------- Type ---------- */
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1{letter-spacing:-.035em}
+h2{letter-spacing:-.025em}
+h3{letter-spacing:-.012em}
+.page-intro h1{letter-spacing:-.035em}
+p{line-height:1.68}
+h1,h2,h3{text-wrap:balance}
+p,li{text-wrap:pretty}
+.finding-number,.kf-num,.metric-big,.score-feature>b,.paired-score b,table td,.meter+span{font-variant-numeric:tabular-nums lining-nums}
+
+/* ---------- Cards: flat surface, hairline border, border darkens on hover ---------- */
+.feature-card,.info-card,.analysis-card,.evidence-card,.fix-item,.chart-card,.panel,.route-grid>a,.report-notes>article,.kf-card{
+  border:1px solid var(--st-line);border-radius:var(--st-radius);background:#fff;box-shadow:var(--st-shadow);
+  transition:border-color .2s var(--st-ease),box-shadow .2s var(--st-ease),background-color .2s var(--st-ease);
 }
 .fix-item,.evidence-card{border-radius:var(--st-radius-sm)}
-
-/* contur în gradient, vizibil la hover și la focus */
-.feature-card::before,.info-card::before,.analysis-card::before,.evidence-card::before,.fix-item::before,.chart-card::before,.score-feature::before{
-  content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1.5px;pointer-events:none;
-  background:var(--st-grad);background-size:300% 300%;
-  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
-  -webkit-mask-composite:xor;mask-composite:exclude;
-  opacity:0;transition:opacity .4s var(--st-ease);
-  animation:st-gradient-shift 6s ease infinite;z-index:1;
+.feature-card:hover,.info-card:hover,.evidence-card:hover,.fix-item:hover,.chart-card:hover,.analysis-card:hover,.route-grid>a:hover,.report-notes>article:hover{
+  border-color:var(--st-line-strong);box-shadow:var(--st-shadow-hover);
 }
-.feature-card:hover,.info-card:hover,.evidence-card:hover,.fix-item:hover,.chart-card:hover{
-  transform:translateY(-4px);box-shadow:var(--st-shadow-hover);border-color:transparent;
-}
-.analysis-card:hover{box-shadow:var(--st-shadow-hover);border-color:transparent}
-.feature-card:hover::before,.info-card:hover::before,.analysis-card:hover::before,.evidence-card:hover::before,
-.fix-item:hover::before,.chart-card:hover::before,.feature-card:focus-visible::before,.fix-item:focus-within::before{opacity:1}
-.fix-item:has(input:checked){background:linear-gradient(180deg,#f2faf6,#eaf6f0);border-color:#bfe0d1}
-.fix-item:has(input:checked)::before{opacity:.8}
+.fix-item:has(input:checked){background:#f2f8f5;border-color:#9fcbb8}
+.feature-card{padding:36px}
+.feature-card .text-link{display:inline-flex;align-items:center;gap:6px}
+.feature-card .text-link::after{content:"→";transition:transform .2s var(--st-ease)}
+.feature-card:hover .text-link::after{transform:translateX(3px)}
+.teal-card{background:#f1f7f4}
 
-/* card principal, cu link */
-.feature-card{padding:36px;overflow:hidden}
-.feature-card::after{
-  content:"";position:absolute;right:-80px;top:-80px;width:220px;height:220px;border-radius:50%;
-  background:radial-gradient(circle,rgba(184,232,207,.55),transparent 70%);
-  opacity:0;transition:opacity .5s var(--st-ease),transform .6s var(--st-ease);transform:scale(.8);z-index:-1;
-}
-.feature-card:hover::after{opacity:1;transform:scale(1)}
-.feature-card .text-link{display:flex;align-items:center;gap:8px}
-.feature-card .text-link::after{content:"↗";display:inline-block;transition:transform .35s var(--st-ease)}
-.feature-card:hover .text-link::after{transform:translate(3px,-3px)}
-.teal-card{background:linear-gradient(160deg,#f1f8f4 0%,#e5f2eb 100%)}
+/* card label: small caps, no ornament */
+.card-tag{display:inline-block!important;text-transform:uppercase;letter-spacing:.12em}
 
-/* eticheta cardului, cu linioară în față */
-.card-tag{display:inline-flex!important;align-items:center;gap:10px;text-transform:uppercase}
-.card-tag::before{content:"";width:22px;height:1px;background:currentColor;opacity:.55;flex:none}
+/* main score: flat dark panel */
+.score-feature{position:relative;overflow:hidden;border-radius:12px;background:var(--dark);box-shadow:none}
+.score-feature>b{letter-spacing:-.04em}
+.status-pill{display:inline-flex;align-items:center;gap:8px;background:transparent;border:1px solid rgba(184,232,207,.35)}
+.status-pill::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--mint)}
 
-/* scorul principal: card închis, cu strălucire și contur animat */
-.score-feature{
-  position:relative;isolation:isolate;overflow:hidden;border-radius:24px;
-  background:radial-gradient(120% 90% at 0% 0%,#1c5a55 0%,#103c3b 55%,#0c2f2e 100%);
-  box-shadow:0 24px 48px -24px rgba(12,47,46,.6);
-}
-.score-feature::before{opacity:.9}
-.score-feature::after{
-  content:"";position:absolute;right:-60px;bottom:-60px;width:240px;height:240px;border-radius:50%;
-  background:radial-gradient(circle,rgba(184,232,207,.22),transparent 70%);z-index:-1;
-}
-.score-feature>b{letter-spacing:-2px}
-.status-pill{display:inline-flex;align-items:center;gap:8px;background:rgba(184,232,207,.08);backdrop-filter:blur(6px)}
-.status-pill::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--mint);animation:st-pulse 2.4s ease-in-out infinite}
+/* indicator bars */
+.meter{border-radius:3px;overflow:hidden}
+.meter i{border-radius:3px;background:var(--green)!important;box-shadow:none;transition:width .6s var(--st-ease)}
+.indicator-row:hover{background:#f4f8f7}
 
-/* bare de progres ale indicatorilor */
-.meter{border-radius:99px;overflow:hidden}
-.meter i{border-radius:99px;background:linear-gradient(90deg,#0b6f60,#3fa58c)!important;box-shadow:0 0 10px rgba(63,165,140,.35);transition:width .9s var(--st-ease)}
-.indicator-row{transition:background-color .25s var(--st-ease)}
-.indicator-row:hover{background:linear-gradient(90deg,rgba(184,232,207,.18),transparent 80%)}
+/* ---------- Buttons ---------- */
+.button{border-radius:8px;transition:background-color .15s,border-color .15s,color .15s}
+.button:hover{transform:none;box-shadow:none}
+.button:active{transform:translateY(1px)}
+.button.small{min-height:36px;padding:7px 12px;font-size:13px}
 
-/* ---------- Butoane ---------- */
-.button{border-radius:999px;position:relative;transition:transform .3s var(--st-ease),background-color .3s var(--st-ease),box-shadow .3s var(--st-ease),color .3s}
-.button:hover{transform:translateY(-2px) scale(1.02);box-shadow:0 10px 24px -12px rgba(11,111,96,.55)}
-.button:active{transform:translateY(0) scale(.99)}
+/* ---------- Header: solid bar with a hairline, plain text menu with an underline marker ---------- */
+.site-header{position:sticky;top:0;z-index:50;background:var(--bg);transition:box-shadow .2s,min-height .2s,padding .2s}
+.site-header.is-scrolled{box-shadow:0 1px 0 var(--st-line);min-height:68px;padding-top:10px;padding-bottom:10px}
+.site-header nav{background:transparent;border:0;padding:0;gap:4px!important;box-shadow:none}
+.site-header nav>a{padding:8px 12px!important;border-radius:6px;border-bottom:0!important;position:relative;transition:color .15s,background-color .15s}
+.site-header nav>a:hover{background:#edf3f1;color:var(--ink)}
+.site-header nav>a[aria-current]{color:var(--green)!important;background:transparent}
+.site-header nav>a[aria-current]::after{content:"";position:absolute;left:12px;right:12px;bottom:0;height:2px;background:var(--green);border-radius:2px}
+.wordmark:hover .logo{transform:none}
 
-/* ---------- Antet: bară lipicioasă, cu sticlă mată și meniu tip pastilă ---------- */
-.site-header{position:sticky;top:0;z-index:50;transition:background-color .3s,box-shadow .3s,backdrop-filter .3s}
-.site-header.is-scrolled{
-  background:rgba(247,249,250,.78);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);
-  box-shadow:0 1px 0 #e1e9ea,0 10px 30px -20px rgba(16,60,59,.35);min-height:72px;padding-top:12px;padding-bottom:12px;
-}
-.site-header nav{background:rgba(255,255,255,.7);border:1px solid #e1e9ea;border-radius:999px;padding:5px;gap:2px!important;box-shadow:0 1px 2px rgba(16,60,59,.04)}
-.site-header nav a{padding:8px 14px!important;border-radius:999px;border-bottom:0!important;transition:background-color .25s,color .25s}
-.site-header nav a:hover{background:#eef5f2;color:var(--green)}
-.site-header nav a[aria-current]{background:var(--dark);color:var(--mint)!important}
-.logo{transition:transform .35s var(--st-ease)}
-.wordmark:hover .logo{transform:rotate(-6deg) scale(1.08)}
+/* language switch and search button (injected by lang.js / palette.js) */
+.sta-tools .lang-switch{border-radius:8px;border-color:var(--st-line);padding:2px}
+.sta-tools .lang-switch button{border-radius:6px;padding:6px 8px;color:var(--muted)}
+.sta-tools .lang-switch button[aria-pressed="true"]{background:var(--dark);color:#fff}
+.sta-tools .pal-btn{border-radius:8px;border-color:var(--st-line);padding:7px 10px}
+.sta-tools .pal-btn:hover{border-color:var(--st-line-strong);color:var(--ink)}
 
-/* ---------- Apariție la scroll (doar când JS e activ) ---------- */
-.st-js .st-reveal{opacity:0;transform:translateY(22px);filter:blur(8px);transition:opacity .8s var(--st-ease),transform .8s var(--st-ease),filter .8s var(--st-ease);transition-delay:var(--st-delay,0ms)}
-.st-js .st-reveal.st-in{opacity:1;transform:none;filter:none}
+/* ---------- Reveal on scroll (JS only): short fade, no blur ---------- */
+.st-js .st-reveal{opacity:0;transform:translateY(10px);transition:opacity .45s var(--st-ease),transform .45s var(--st-ease);transition-delay:var(--st-delay,0ms)}
+.st-js .st-reveal.st-in{opacity:1;transform:none}
 
 @media (max-width:760px){
-  .feature-card{padding:26px}
-  .site-header nav{border-radius:16px;flex-wrap:wrap}
+  .feature-card{padding:24px}
 }
 @media (prefers-reduced-motion:reduce){
-  .feature-card,.info-card,.analysis-card,.evidence-card,.fix-item,.chart-card,.panel,.button{transition:none}
-  .feature-card:hover,.info-card:hover,.evidence-card:hover,.fix-item:hover,.chart-card:hover,.button:hover{transform:none}
-  .feature-card::before,.info-card::before,.analysis-card::before,.evidence-card::before,.fix-item::before,.chart-card::before,.score-feature::before,.status-pill::before{animation:none}
-  .st-js .st-reveal{opacity:1;transform:none;filter:none;transition:none}
+  .feature-card,.info-card,.analysis-card,.evidence-card,.fix-item,.chart-card,.panel,.button,.route-grid>a,.report-notes>article{transition:none}
+  .st-js .st-reveal{opacity:1;transform:none;transition:none}
 }
-@media print{
-  .feature-card::before,.info-card::before,.analysis-card::before,.evidence-card::before,.fix-item::before,.chart-card::before,.score-feature::before{display:none}
-  .site-header{position:static}
-}
+@media print{.site-header{position:static;box-shadow:none}}
 
-/* ---------- Grilele de pe paginile de start, surse și analiză ---------- */
-.route-grid>a,.report-notes>article{
-  position:relative;isolation:isolate;border-radius:var(--st-radius);border:1px solid #e1e9ea;
-  background:linear-gradient(180deg,#ffffff 0%,#fbfdfc 100%);box-shadow:var(--st-shadow);
-  transition:transform .35s var(--st-ease),box-shadow .35s var(--st-ease),border-color .35s var(--st-ease);
-}
+/* ---------- Home, sources and analysis grids ---------- */
 .route-grid>a{padding:28px;display:flex;flex-direction:column}
 .report-notes>article{padding:24px}
-.route-grid>a::before,.report-notes>article::before{
-  content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1.5px;pointer-events:none;
-  background:var(--st-grad);background-size:300% 300%;
-  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;
-  opacity:0;transition:opacity .4s var(--st-ease);animation:st-gradient-shift 6s ease infinite;
-}
-.route-grid>a:hover,.report-notes>article:hover{transform:translateY(-4px);box-shadow:var(--st-shadow-hover);border-color:transparent}
-.route-grid>a:hover::before,.route-grid>a:focus-visible::before,.report-notes>article:hover::before{opacity:1}
-.route-grid>a>span{display:inline-flex!important;align-items:center;gap:10px;text-transform:uppercase;letter-spacing:1.4px;font-weight:700}
-.route-grid>a>span::before{content:"";width:22px;height:1px;background:currentColor;opacity:.55}
-.route-grid>a h3::after{content:" ↗";color:var(--green);display:inline-block;transition:transform .35s var(--st-ease)}
-.route-grid>a:hover h3::after{transform:translate(3px,-3px)}
+.route-grid>a>span{display:inline-block!important;text-transform:uppercase;letter-spacing:.12em;font-weight:700}
+.route-grid>a h3::after{content:" →";color:var(--green);display:inline-block;transition:transform .2s var(--st-ease)}
+.route-grid>a:hover h3::after{transform:translateX(3px)}
 
-/* constatările de pe fundal închis: carduri din sticlă */
+/* findings on the dark band: flat panels with a top rule */
 .finding-grid article{
-  position:relative;border:1px solid rgba(184,232,207,.16)!important;border-radius:var(--st-radius);
-  padding:30px!important;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));
-  backdrop-filter:blur(6px);transition:transform .35s var(--st-ease),border-color .35s,background-color .35s,box-shadow .35s;
+  border:0!important;border-top:2px solid var(--mint)!important;border-radius:0;padding:26px 4px 8px!important;
+  background:transparent;transition:none;
 }
-.finding-grid article:hover{transform:translateY(-4px);border-color:rgba(184,232,207,.45)!important;box-shadow:0 24px 40px -24px rgba(0,0,0,.55)}
-.finding-number{background:linear-gradient(90deg,#b8e8cf,#6fd0b0);-webkit-background-clip:text;background-clip:text;color:transparent!important}
-.finding-grid a::after{content:" →";display:inline-block;transition:transform .3s var(--st-ease)}
-.finding-grid article:hover a::after{transform:translateX(4px)}
+.finding-grid article:hover{transform:none;box-shadow:none}
+.finding-number{color:var(--mint)!important}
+.finding-grid a::after{content:" →";display:inline-block;transition:transform .2s var(--st-ease)}
+.finding-grid article:hover a::after{transform:translateX(3px)}
 
-@media (prefers-reduced-motion:reduce){
-  .route-grid>a,.report-notes>article,.finding-grid article{transition:none}
-  .route-grid>a:hover,.report-notes>article:hover,.finding-grid article:hover{transform:none}
-  .route-grid>a::before,.report-notes>article::before{animation:none}
-}
+/* key figures page */
+.kf-card{padding:28px}
+.kf-num{letter-spacing:-.03em}
+.kf-warn{border-radius:0 6px 6px 0}
 
 /* ancorele nu mai ajung sub antetul lipicios */
 html{scroll-padding-top:96px}
@@ -163,18 +118,54 @@ html{scroll-padding-top:96px}
 
 /* secțiunile noi din metodologie: rezultat mare și chenar de concluzie */
 .metric-big,.info-card p.metric-big,.rc-out p.metric-big{font-family:'Archivo','Public Sans',Arial,sans-serif;font-size:2rem;font-weight:800;line-height:1.1;margin:.6rem 0 0;color:#B4361B}
-.method-callout{margin-top:1.4rem;padding:1.1rem 1.3rem;border-left:4px solid var(--accent,#0C6A66);background:color-mix(in srgb,var(--accent,#0C6A66) 8%,var(--surface,#fff));border-radius:var(--st-radius,12px);line-height:1.55}
+.method-callout{margin-top:1.4rem;padding:1.1rem 1.3rem;border-left:4px solid var(--accent,#0C6A66);background:color-mix(in srgb,var(--accent,#0C6A66) 8%,var(--surface,#fff));border-radius:0 var(--st-radius,10px) var(--st-radius,10px) 0;line-height:1.55}
 .ua-page .lead-ua{font-size:1.15rem;line-height:1.6;max-width:60ch}
 /* grouped main menu (scripts/site_nav.py) */
 .site-header nav.main-nav{display:flex;align-items:center;flex-wrap:nowrap;gap:2px!important}
 .nav-group{position:relative}
-.nav-group summary{list-style:none;cursor:pointer;font-size:14px;color:var(--muted);padding:8px 14px;border-radius:999px;white-space:nowrap;transition:background-color .25s,color .25s;user-select:none}
+.nav-group summary{list-style:none;cursor:pointer;font-size:14px;color:var(--muted);padding:8px 12px;border-radius:6px;position:relative;white-space:nowrap;transition:background-color .25s,color .25s;user-select:none}
 .nav-group summary::-webkit-details-marker{display:none}
 .nav-group summary::after{content:"";display:inline-block;width:6px;height:6px;margin-left:7px;border-right:1.6px solid currentColor;border-bottom:1.6px solid currentColor;transform:translateY(-3px) rotate(45deg);transition:transform .2s}
 .nav-group[open] summary::after{transform:translateY(0) rotate(225deg)}
-.nav-group summary:hover,.nav-group[open] summary{background:#eef5f2;color:var(--green)}
-.nav-group summary.is-current{background:var(--dark);color:var(--mint)}
-.nav-menu{position:absolute;top:calc(100% + 8px);left:0;min-width:210px;background:#fff;border:1px solid #e1e9ea;border-radius:14px;box-shadow:0 12px 32px rgba(16,60,59,.14);padding:6px;display:grid;gap:2px;z-index:80}
-.site-header nav .nav-menu a{display:block;padding:9px 12px!important;border-radius:9px;font-size:14px;color:var(--ink,#10242a)}
-.site-header nav .nav-menu a[aria-current]{background:#e6f4ec;color:var(--green)!important}
-@media (max-width:900px){.site-header nav.main-nav{flex-wrap:wrap;border-radius:16px}.nav-menu{position:static;box-shadow:none;border:0;padding:2px 0 6px 10px;min-width:0}.nav-group[open]{width:100%}}
+.nav-group summary:hover,.nav-group[open] summary{background:#edf3f1;color:var(--ink)}
+.nav-group summary.is-current{color:var(--green)}
+.nav-group summary.is-current::before{content:"";position:absolute;left:12px;right:12px;bottom:0;height:2px;background:var(--green);border-radius:2px}
+.nav-menu{position:absolute;top:calc(100% + 8px);left:0;min-width:210px;background:#fff;border:1px solid var(--st-line);border-radius:10px;box-shadow:0 10px 28px -12px rgba(16,60,59,.22);padding:6px;display:grid;gap:2px;z-index:80}
+.site-header nav .nav-menu a{display:block;padding:9px 12px!important;border-radius:6px;font-size:14px;color:var(--ink,#10242a)}
+.site-header nav .nav-menu a:hover{background:#edf3f1}
+.site-header nav .nav-menu a[aria-current]{background:#eaf3ef;color:var(--green)!important;font-weight:600}
+@media (max-width:900px){.site-header nav.main-nav{flex-wrap:wrap}.nav-menu{position:static;box-shadow:none;border:0;padding:2px 0 6px 10px;min-width:0}.nav-group[open]{width:100%}}
+
+/* ---------- Interaction layer (reveal.js) ---------- */
+/* reading progress under the sticky header */
+.site-header{position:sticky}
+.st-progress{position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--green);transform:scaleX(0);transform-origin:0 50%;pointer-events:none;opacity:0;transition:opacity .2s}
+.site-header.is-scrolled .st-progress{opacity:1}
+/* pointer light on cards */
+.route-grid>a,.feature-card,.info-card,.kf-card,.fix-item,.chart-card{position:relative;isolation:isolate}
+.route-grid>a::after,.info-card::after,.kf-card::after,.fix-item::after,.chart-card::after,.feature-card::before{
+  content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;opacity:0;transition:opacity .25s var(--st-ease);
+  background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(11,111,96,.07),transparent 60%);
+}
+.route-grid>a:hover::after,.info-card:hover::after,.kf-card:hover::after,.fix-item:hover::after,.chart-card:hover::after,.feature-card:hover::before{opacity:1}
+/* menus open with a short drop */
+.nav-group[open] .nav-menu{animation:st-drop .16s var(--st-ease)}
+@keyframes st-drop{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+/* inline links: underline grows in from the left */
+main p a:not(.button),main li a:not(.button){text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat;transition:background-size .25s var(--st-ease)}
+main p a:not(.button):hover,main li a:not(.button):hover{background-size:0 1px;background-position:100% 100%}
+/* buttons: arrow nudge and a crisp press */
+.button:hover .arrow,.button:hover[data-arrow]::after{transform:translateX(3px)}
+.button:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+/* key-figure actions: the open panel slides in */
+.kf-report.open{display:block;animation:st-drop .2s var(--st-ease)}
+@media (prefers-reduced-motion:reduce){.nav-group[open] .nav-menu,.kf-report.open{animation:none}.st-progress{display:none}}
+@media print{.st-progress{display:none}}
+
+/* ---------- Narrow screens: nothing wider than the viewport ---------- */
+p code,li code{overflow-wrap:anywhere}
+@media (max-width:980px){.ev-layout{grid-template-columns:minmax(0,1fr)!important}}
+.lx-grid{grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr))!important}
+@media (max-width:520px){.lx-slider{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) 40px!important}.lx-card{padding:18px!important}}
+/* on phones the menu wraps to three rows: the header scrolls away instead of covering a quarter of the screen */
+@media (max-width:760px){.site-header{position:relative}.st-progress{display:none}html{scroll-padding-top:16px}.analysis-card,[id]{scroll-margin-top:16px}}
