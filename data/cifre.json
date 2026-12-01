@@ -6,105 +6,365 @@
    "id": "asylum-applications-2025",
    "title": "Asylum applications in Romania, 2025",
    "question": "How many people applied for asylum in Romania in 2025?",
-   "value": 1200, "period": "2025", "unit": "applications",
-   "source": {"name": "IGI, press release of 20.01.2026", "url": "https://igi.mai.gov.ro/1-200-de-cereri-de-azil-depuse-in-anul-2025/"},
-   "compare": [{"label": "Eurostat (migr_asyappctza), total applicants", "value": 1185, "period": "2025", "url": "https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctza/default/table"}],
+   "value": 1200,
+   "period": "2025",
+   "unit": "applications",
+   "source": {
+    "name": "IGI, press release of 20.01.2026",
+    "url": "https://igi.mai.gov.ro/1-200-de-cereri-de-azil-depuse-in-anul-2025/"
+   },
+   "compare": [
+    {
+     "label": "Eurostat (migr_asyappctza), total applicants",
+     "value": 1185,
+     "period": "2025",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctza/default/table"
+    }
+   ],
    "definition": "Applications for international protection lodged in the year. Eurostat counts persons and rounds to multiples of 5; a gap of 1.3% is within what rounding and Dublin cases explain.",
    "warning": "Do not add up the monthly open-data files on data.gov.ro to get this total: their asylum sheet counts mostly Ukrainian citizens, so the 12 files of 2025 add up to 37, not 1,200.",
-   "level": "caution", "component": "D5, D6",
+   "level": "caution",
+   "component": "D5, D6",
    "producer": "IGI",
-   "report": {"subject": "Fișierele lunare de pe data.gov.ro: precizați populația acoperită de foaia „CA”", "body": "Bună ziua,\n\nFoaia „CA” din fișierele lunare IGI de pe data.gov.ro (de exemplu octombrie 2026: 201 cereri) urmează, în cele mai multe luni, numărul cererilor depuse de cetățeni ucraineni raportat la Eurostat (200), nu totalul (360). Adunate, cele 12 fișiere din 2025 dau 37 de cereri, față de 1.200 anunțate în comunicatul din 20.01.2026.\n\nVă rugăm să precizați în titlul și în antetul foii ce populație acoperă sau să publicați totalul cererilor pe toate cetățeniile.\n\nMulțumim."}
+   "report": {
+    "subject": "Fișierele lunare de pe data.gov.ro: precizați populația acoperită de foaia „CA”",
+    "body": "Bună ziua,\n\nFoaia „CA” din fișierele lunare IGI de pe data.gov.ro (de exemplu octombrie 2026: 201 cereri) urmează, în cele mai multe luni, numărul cererilor depuse de cetățeni ucraineni raportat la Eurostat (200), nu totalul (360). Adunate, cele 12 fișiere din 2025 dau 37 de cereri, față de 1.200 anunțate în comunicatul din 20.01.2026.\n\nVă rugăm să precizați în titlul și în antetul foii ce populație acoperă sau să publicați totalul cererilor pe toate cetățeniile.\n\nMulțumim."
+   },
+   "i18n": {
+    "ro": {
+     "title": "Cereri de azil în România, 2025",
+     "question": "Câți oameni au cerut azil în România în 2025?",
+     "unit": "cereri",
+     "definition": "Cereri de protecție internațională depuse în cursul anului. Eurostat numără persoane și rotunjește la multipli de 5; o diferență de 1,3% e în limitele explicate de rotunjire și de cazurile Dublin.",
+     "warning": "Nu aduna fișierele lunare de date deschise de pe data.gov.ro ca să obții acest total: foaia lor de azil numără mai ales cetățeni ucraineni, așa că cele 12 fișiere din 2025 dau 37, nu 1.200."
+    },
+    "uk": {
+     "title": "Заяви про притулок у Румунії, 2025",
+     "question": "Скільки людей подали заяву про притулок у Румунії у 2025 році?",
+     "unit": "заяв",
+     "definition": "Заяви про міжнародний захист, подані протягом року. Eurostat рахує осіб і округлює до кратних 5; різниця 1,3% пояснюється округленням і дублінськими випадками.",
+     "warning": "Не підсумовуйте щомісячні відкриті файли на data.gov.ro, щоб отримати цю загальну кількість: їхня таблиця про притулок рахує переважно громадян України, тому 12 файлів за 2025 рік дають 37, а не 1 200."
+    }
+   }
   },
   {
    "id": "asylum-applications-month",
    "title": "Asylum applications in the latest month",
    "question": "How many people applied for asylum in Romania last month?",
-   "value": 360, "period": "October 2026", "unit": "applicants",
-   "source": {"name": "Eurostat, migr_asyappctzm (citizen=TOTAL)", "url": "https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctzm/default/table"},
-   "compare": [{"label": "IGI open data on data.gov.ro, sheet CA", "value": 201, "period": "October 2026", "url": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari"}, {"label": "Eurostat, Ukrainian citizens only", "value": 200, "period": "October 2026", "url": "https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctzm/default/table"}],
+   "value": 360,
+   "period": "October 2026",
+   "unit": "applicants",
+   "source": {
+    "name": "Eurostat, migr_asyappctzm (citizen=TOTAL)",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctzm/default/table"
+   },
+   "compare": [
+    {
+     "label": "IGI open data on data.gov.ro, sheet CA",
+     "value": 201,
+     "period": "October 2026",
+     "url": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari"
+    },
+    {
+     "label": "Eurostat, Ukrainian citizens only",
+     "value": 200,
+     "period": "October 2026",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctzm/default/table"
+    }
+   ],
    "definition": "Monthly first and subsequent applications, all citizenships. The national monthly file is the only structured national source.",
    "warning": "The national file gives 201, which matches Ukrainian applicants (200), not the total (360). Read as a total, it undercounts by 44%. This happened in 20 of 22 months tested (McNemar p_Holm = 0.0003).",
-   "level": "wrong-if-misread", "component": "D5 (population stated wrongly), coverage 38.5% in D2–D4",
+   "level": "wrong-if-misread",
+   "component": "D5 (population stated wrongly), coverage 38.5% in D2–D4",
    "producer": "IGI",
-   "report": {"subject": "Foaia „CA” din fișierul lunar IGI: populația acoperită nu este declarată", "body": "Bună ziua,\n\nPentru octombrie 2026, foaia „CA” a fișierului lunar IGI de pe data.gov.ro arată 201 cereri de azil. Eurostat raportează pentru aceeași lună 360 de solicitanți în total și 200 de cetățeni ucraineni. În 20 din ultimele 22 de luni, foaia urmează cererile cetățenilor ucraineni, fără ca fișierul să o spună.\n\nVă rugăm să adăugați o foaie de definiții (populația acoperită, flux sau stoc, rotunjire) sau să publicați totalul pe toate cetățeniile, cu defalcare pe cetățenie, sex și clase de vârstă standard.\n\nMulțumim."}
+   "report": {
+    "subject": "Foaia „CA” din fișierul lunar IGI: populația acoperită nu este declarată",
+    "body": "Bună ziua,\n\nPentru octombrie 2026, foaia „CA” a fișierului lunar IGI de pe data.gov.ro arată 201 cereri de azil. Eurostat raportează pentru aceeași lună 360 de solicitanți în total și 200 de cetățeni ucraineni. În 20 din ultimele 22 de luni, foaia urmează cererile cetățenilor ucraineni, fără ca fișierul să o spună.\n\nVă rugăm să adăugați o foaie de definiții (populația acoperită, flux sau stoc, rotunjire) sau să publicați totalul pe toate cetățeniile, cu defalcare pe cetățenie, sex și clase de vârstă standard.\n\nMulțumim."
+   },
+   "i18n": {
+    "ro": {
+     "title": "Cereri de azil în ultima lună",
+     "question": "Câți oameni au cerut azil în România luna trecută?",
+     "unit": "solicitanți",
+     "definition": "Cereri lunare, primele și ulterioare, toate cetățeniile. Fișierul lunar național este singura sursă națională structurată.",
+     "warning": "Fișierul național dă 201, cât au cerut cetățenii ucraineni (200), nu totalul (360). Citit ca total, subestimează cu 44%. Asta s-a întâmplat în 20 din 22 de luni testate (McNemar p_Holm = 0,0003)."
+    },
+    "uk": {
+     "title": "Заяви про притулок за останній місяць",
+     "question": "Скільки людей подали заяву про притулок у Румунії минулого місяця?",
+     "unit": "заявників",
+     "definition": "Щомісячні первинні та повторні заяви, усі громадянства. Щомісячний національний файл — єдине структуроване національне джерело.",
+     "warning": "Національний файл показує 201, що відповідає заявникам-громадянам України (200), а не загальній кількості (360). Якщо читати це як загальну кількість, маємо заниження на 44%. Так було у 20 із 22 перевірених місяців (McNemar p_Holm = 0,0003)."
+    }
+   }
   },
   {
    "id": "temporary-protection-stock",
    "title": "People with temporary protection in Romania",
    "question": "How many people have temporary protection in Romania now?",
-   "value": 226710, "period": "30 September 2026", "unit": "persons (stock)",
-   "source": {"name": "Eurostat, migr_asytpsm", "url": "https://ec.europa.eu/eurostat/databrowser/view/migr_asytpsm/default/table"},
-   "compare": [{"label": "IGI press release: “registered since the outbreak of the conflict”", "value": 223808, "period": "to 31 August 2026", "url": "https://igi.mai.gov.ro/peste-220-000-de-cetateni-ucraineni-beneficiaza-de-protectie-temporara-in-romania/"}, {"label": "IGI 2025 analysis: permits “issued or reissued since the start of the conflict”", "value": 201890, "period": "31 December 2025", "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/05/ANALIZA-IGI-PENTRU-ANUL-2025-SITE.pdf"}],
+   "value": 226710,
+   "period": "30 September 2026",
+   "unit": "persons (stock)",
+   "source": {
+    "name": "Eurostat, migr_asytpsm",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/migr_asytpsm/default/table"
+   },
+   "compare": [
+    {
+     "label": "IGI press release: “registered since the outbreak of the conflict”",
+     "value": 223808,
+     "period": "to 31 August 2026",
+     "url": "https://igi.mai.gov.ro/peste-220-000-de-cetateni-ucraineni-beneficiaza-de-protectie-temporara-in-romania/"
+    },
+    {
+     "label": "IGI 2025 analysis: permits “issued or reissued since the start of the conflict”",
+     "value": 201890,
+     "period": "31 December 2025",
+     "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/05/ANALIZA-IGI-PENTRU-ANUL-2025-SITE.pdf"
+    }
+   ],
    "definition": "Eurostat: persons holding temporary protection at the end of the month (a stock). IGI describes its figure as permits issued since 2022 (a cumulative count).",
    "warning": "The same number, 201,890, is a cumulative count in the IGI 2025 analysis and an end-of-year stock at Eurostat. In 2024 the two sources differ by 9.8% (162,147 vs 179,735) and no report explains why. The national monthly file counts permits issued in the month, not the stock.",
-   "level": "conflict", "component": "D5 (concept partial), D6",
+   "level": "conflict",
+   "component": "D5 (concept partial), D6",
    "producer": "IGI",
-   "report": {"subject": "Protecția temporară: precizați dacă cifra publicată este stoc sau cumul", "body": "Bună ziua,\n\nAnaliza IGI pentru 2025 descrie 201.890 drept permise „emise sau reemise de la începutul conflictului” (cumul), iar Eurostat publică aceeași valoare ca stoc la 31.12.2025. Pentru 2024, IGI raportează 162.147 față de 179.735 la Eurostat (−9,8%), fără explicație.\n\nVă rugăm să publicați stocul lunar ca date deschise, cu definiția declarată (stoc la sfârșitul lunii sau cumul), și să explicați diferența din 2024.\n\nMulțumim."}
+   "report": {
+    "subject": "Protecția temporară: precizați dacă cifra publicată este stoc sau cumul",
+    "body": "Bună ziua,\n\nAnaliza IGI pentru 2025 descrie 201.890 drept permise „emise sau reemise de la începutul conflictului” (cumul), iar Eurostat publică aceeași valoare ca stoc la 31.12.2025. Pentru 2024, IGI raportează 162.147 față de 179.735 la Eurostat (−9,8%), fără explicație.\n\nVă rugăm să publicați stocul lunar ca date deschise, cu definiția declarată (stoc la sfârșitul lunii sau cumul), și să explicați diferența din 2024.\n\nMulțumim."
+   },
+   "i18n": {
+    "ro": {
+     "title": "Persoane cu protecție temporară în România",
+     "question": "Câți oameni au protecție temporară în România acum?",
+     "unit": "persoane (stoc)",
+     "definition": "Eurostat: persoanele cu protecție temporară la sfârșitul lunii (un stoc). IGI își descrie cifra drept permise emise din 2022 (un cumul).",
+     "warning": "Aceeași cifră, 201.890, e un cumul în analiza IGI pentru 2025 și un stoc de sfârșit de an la Eurostat. În 2024 cele două surse diferă cu 9,8% (162.147 față de 179.735) și niciun raport nu explică de ce. Fișierul lunar național numără permisele emise în lună, nu stocul."
+    },
+    "uk": {
+     "title": "Особи з тимчасовим захистом у Румунії",
+     "question": "Скільки людей має тимчасовий захист у Румунії зараз?",
+     "unit": "осіб (чисельність на дату)",
+     "definition": "Eurostat: особи з тимчасовим захистом на кінець місяця (чисельність на дату). IGI описує свою цифру як дозволи, видані з 2022 року (накопичувальна кількість).",
+     "warning": "Та сама цифра, 201 890, є накопичувальною в аналізі IGI за 2025 рік і чисельністю на кінець року в Eurostat. У 2024 році два джерела розходяться на 9,8% (162 147 проти 179 735), і жоден звіт не пояснює чому. Щомісячний національний файл рахує дозволи, видані за місяць, а не чисельність."
+    }
+   }
   },
   {
    "id": "stateless-persons",
    "title": "Stateless persons in Romania",
    "question": "How many stateless persons live in Romania?",
-   "value": 293, "period": "2025", "unit": "persons",
-   "source": {"name": "Eurostat, migr_pop1ctz (citizen=STLS), data sent by INS", "url": "https://ec.europa.eu/eurostat/databrowser/view/migr_pop1ctz/default/table"},
-   "compare": [{"label": "INS, Census 2021, table 1.18 (self-declared)", "value": 61, "period": "1 December 2021", "url": "https://www.recensamantromania.ro/wp-content/uploads/2023/05/Tabel-1.18.xls"}, {"label": "UNHCR Refugee Data Finder", "value": 257, "period": "2025", "url": "https://www.unhcr.org/refugee-statistics/"}],
+   "value": 293,
+   "period": "2025",
+   "unit": "persons",
+   "source": {
+    "name": "Eurostat, migr_pop1ctz (citizen=STLS), data sent by INS",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/migr_pop1ctz/default/table"
+   },
+   "compare": [
+    {
+     "label": "INS, Census 2021, table 1.18 (self-declared)",
+     "value": 61,
+     "period": "1 December 2021",
+     "url": "https://www.recensamantromania.ro/wp-content/uploads/2023/05/Tabel-1.18.xls"
+    },
+    {
+     "label": "UNHCR Refugee Data Finder",
+     "value": 257,
+     "period": "2025",
+     "url": "https://www.unhcr.org/refugee-statistics/"
+    }
+   ],
    "definition": "Three official figures measure different things: a census self-declaration, the resident population by citizenship that INS sends to Eurostat, and UNHCR's estimate.",
    "warning": "The annual INS figure (293 for 2025) is sent to Eurostat but not published in Romania. The census says 61; IROSS warns that self-declaration undercounts statelessness. No publication explains the five-fold gap.",
-   "level": "conflict", "component": "D1, D3, D6",
+   "level": "conflict",
+   "component": "D1, D3, D6",
    "producer": "INS",
-   "report": {"subject": "Apatrizi: publicarea în TEMPO a cifrei anuale transmise la Eurostat", "body": "Bună ziua,\n\nINS transmite anual la Eurostat numărul persoanelor apatride din populația rezidentă (293 pentru 2025), dar cifra nu apare în TEMPO. Recensământul 2021 publică 61 de persoane apatride autodeclarate, iar UNHCR raportează 257 pentru 2025.\n\nVă rugăm să publicați în TEMPO cifra anuală, cu o notă care explică diferența față de recensământ, și să indicați licența de reutilizare a tabelelor recensământului.\n\nMulțumim."}
+   "report": {
+    "subject": "Apatrizi: publicarea în TEMPO a cifrei anuale transmise la Eurostat",
+    "body": "Bună ziua,\n\nINS transmite anual la Eurostat numărul persoanelor apatride din populația rezidentă (293 pentru 2025), dar cifra nu apare în TEMPO. Recensământul 2021 publică 61 de persoane apatride autodeclarate, iar UNHCR raportează 257 pentru 2025.\n\nVă rugăm să publicați în TEMPO cifra anuală, cu o notă care explică diferența față de recensământ, și să indicați licența de reutilizare a tabelelor recensământului.\n\nMulțumim."
+   },
+   "i18n": {
+    "ro": {
+     "title": "Persoane apatride în România",
+     "question": "Câte persoane apatride trăiesc în România?",
+     "unit": "persoane",
+     "definition": "Trei cifre oficiale măsoară lucruri diferite: autodeclararea la recensământ, populația rezidentă pe cetățenii transmisă de INS la Eurostat și estimarea UNHCR.",
+     "warning": "Cifra anuală INS (293 pentru 2025) e trimisă la Eurostat, dar nu e publicată în România. Recensământul spune 61; IROSS avertizează că autodeclararea subestimează apatridia. Nicio publicație nu explică diferența de cinci ori."
+    },
+    "uk": {
+     "title": "Особи без громадянства в Румунії",
+     "question": "Скільки осіб без громадянства живе в Румунії?",
+     "unit": "осіб",
+     "definition": "Три офіційні цифри вимірюють різне: самовизначення під час перепису, постійне населення за громадянством, яке INS передає до Eurostat, і оцінку УВКБ ООН.",
+     "warning": "Щорічна цифра INS (293 за 2025 рік) надсилається до Eurostat, але не публікується в Румунії. Перепис дає 61; IROSS попереджає, що самовизначення занижує безгромадянство. Жодна публікація не пояснює п'ятикратну різницю."
+    }
+   }
   },
   {
    "id": "positive-decisions-2024",
    "title": "Positive first-instance asylum decisions, 2024",
    "question": "How many asylum seekers received protection in Romania in 2024?",
-   "value": 724, "period": "2024", "unit": "positive decisions (242 refugee status, 482 subsidiary protection)",
-   "source": {"name": "IGI, Evaluation 2024 (PDF)", "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/04/Evaluare.pdf"},
-   "compare": [{"label": "Eurostat, migr_asydcfsta (TOTAL_POS)", "value": 745, "period": "2024", "url": "https://ec.europa.eu/eurostat/databrowser/view/migr_asydcfsta/default/table"}],
+   "value": 724,
+   "period": "2024",
+   "unit": "positive decisions (242 refugee status, 482 subsidiary protection)",
+   "source": {
+    "name": "IGI, Evaluation 2024 (PDF)",
+    "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/04/Evaluare.pdf"
+   },
+   "compare": [
+    {
+     "label": "Eurostat, migr_asydcfsta (TOTAL_POS)",
+     "value": 745,
+     "period": "2024",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/migr_asydcfsta/default/table"
+    }
+   ],
    "definition": "Decisions granting refugee status or subsidiary protection at first instance.",
    "warning": "Published nationally only once, as a PDF about 105 days after the year; the 2025 figures are not published in Romania. Eurostat has them quarterly (180 decisions in 2026-Q3). National and Eurostat 2024 figures differ by 2.8%.",
-   "level": "caution", "component": "D2, D3, D6",
+   "level": "caution",
+   "component": "D2, D3, D6",
    "producer": "IGI",
-   "report": {"subject": "Deciziile de primă instanță: publicare trimestrială ca date deschise", "body": "Bună ziua,\n\nDeciziile în primă instanță apar la nivel național doar în Evaluarea IGI pentru 2024 (PDF, 724 de decizii pozitive), iar pentru 2025 nu sunt publicate. Eurostat le primește trimestrial de la IGI.\n\nVă rugăm să publicați trimestrial pe data.gov.ro deciziile pe tip (statut de refugiat, protecție subsidiară, respingere), pe cetățenie, sex și clase de vârstă standard, cu licență deschisă.\n\nMulțumim."}
+   "report": {
+    "subject": "Deciziile de primă instanță: publicare trimestrială ca date deschise",
+    "body": "Bună ziua,\n\nDeciziile în primă instanță apar la nivel național doar în Evaluarea IGI pentru 2024 (PDF, 724 de decizii pozitive), iar pentru 2025 nu sunt publicate. Eurostat le primește trimestrial de la IGI.\n\nVă rugăm să publicați trimestrial pe data.gov.ro deciziile pe tip (statut de refugiat, protecție subsidiară, respingere), pe cetățenie, sex și clase de vârstă standard, cu licență deschisă.\n\nMulțumim."
+   },
+   "i18n": {
+    "ro": {
+     "title": "Decizii pozitive de azil în primă instanță, 2024",
+     "question": "Câți solicitanți de azil au primit protecție în România în 2024?",
+     "unit": "decizii pozitive (242 statut de refugiat, 482 protecție subsidiară)",
+     "definition": "Decizii de acordare a statutului de refugiat sau a protecției subsidiare, în primă instanță.",
+     "warning": "Publicate la nivel național o singură dată, ca PDF, la circa 105 zile după an; cifrele pentru 2025 nu sunt publicate în România. Eurostat le are trimestrial (180 de decizii în T3 2026). Cifrele naționale și Eurostat pentru 2024 diferă cu 2,8%."
+    },
+    "uk": {
+     "title": "Позитивні рішення першої інстанції щодо притулку, 2024",
+     "question": "Скільки шукачів притулку отримали захист у Румунії у 2024 році?",
+     "unit": "позитивних рішень (242 — статус біженця, 482 — додатковий захист)",
+     "definition": "Рішення першої інстанції про надання статусу біженця або додаткового захисту.",
+     "warning": "Опубліковано на національному рівні лише раз, у PDF, приблизно через 105 днів після кінця року; дані за 2025 рік у Румунії не опубліковані. Eurostat має їх щоквартально (180 рішень у 3-му кварталі 2026 року). Національні дані та дані Eurostat за 2024 рік відрізняються на 2,8%."
+    }
+   }
   },
   {
    "id": "pending-applications",
    "title": "Pending asylum applications",
    "question": "How many asylum applications are waiting for a decision in Romania?",
-   "value": 355, "period": "September 2026", "unit": "persons with a pending application",
-   "source": {"name": "Eurostat, migr_asypenctzm", "url": "https://ec.europa.eu/eurostat/databrowser/view/migr_asypenctzm/default/table"},
+   "value": 355,
+   "period": "September 2026",
+   "unit": "persons with a pending application",
+   "source": {
+    "name": "Eurostat, migr_asypenctzm",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/migr_asypenctzm/default/table"
+   },
    "compare": [],
    "definition": "Persons whose application is still under consideration at the end of the month (a stock).",
    "warning": "Produced in Romania (IGI sends it to Eurostat every month) but never published nationally: a Romanian user has to go to Eurostat to find it.",
-   "level": "missing-nationally", "component": "D1 (produced but not published)",
+   "level": "missing-nationally",
+   "component": "D1 (produced but not published)",
    "producer": "IGI",
-   "report": {"subject": "Cererile de azil în curs: publicare lunară ca date deschise", "body": "Bună ziua,\n\nNumărul cererilor de azil în curs de soluționare este transmis lunar la Eurostat (355 de persoane în septembrie 2026), dar nu este publicat în România.\n\nVă rugăm să îl adăugați în fișierul lunar de pe data.gov.ro, cu definiția (stoc la sfârșitul lunii).\n\nMulțumim."}
+   "report": {
+    "subject": "Cererile de azil în curs: publicare lunară ca date deschise",
+    "body": "Bună ziua,\n\nNumărul cererilor de azil în curs de soluționare este transmis lunar la Eurostat (355 de persoane în septembrie 2026), dar nu este publicat în România.\n\nVă rugăm să îl adăugați în fișierul lunar de pe data.gov.ro, cu definiția (stoc la sfârșitul lunii).\n\nMulțumim."
+   },
+   "i18n": {
+    "ro": {
+     "title": "Cereri de azil în curs",
+     "question": "Câte cereri de azil așteaptă o decizie în România?",
+     "unit": "persoane cu o cerere în curs",
+     "definition": "Persoanele a căror cerere e încă în analiză la sfârșitul lunii (un stoc).",
+     "warning": "Produsă în România (IGI o trimite lunar la Eurostat), dar niciodată publicată la nivel național: un utilizator din România trebuie să meargă la Eurostat ca s-o găsească."
+    },
+    "uk": {
+     "title": "Заяви про притулок на розгляді",
+     "question": "Скільки заяв про притулок очікують рішення в Румунії?",
+     "unit": "осіб із заявою на розгляді",
+     "definition": "Особи, чия заява ще розглядається на кінець місяця (чисельність на дату).",
+     "warning": "Дані створюються в Румунії (IGI щомісяця надсилає їх до Eurostat), але ніколи не публікуються на національному рівні: користувач у Румунії мусить шукати їх у Eurostat."
+    }
+   }
   },
   {
    "id": "protection-holders-stock",
    "title": "Refugees and subsidiary protection holders",
    "question": "How many refugees and people with subsidiary protection live in Romania?",
-   "value": 4594, "period": "2025", "unit": "valid residence permits (2,248 refugee status + 2,346 subsidiary protection)",
-   "source": {"name": "Eurostat, migr_resvalid (reasons RFG, SPROT)", "url": "https://ec.europa.eu/eurostat/databrowser/view/migr_resvalid/default/table"},
+   "value": 4594,
+   "period": "2025",
+   "unit": "valid residence permits (2,248 refugee status + 2,346 subsidiary protection)",
+   "source": {
+    "name": "Eurostat, migr_resvalid (reasons RFG, SPROT)",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/migr_resvalid/default/table"
+   },
    "compare": [],
    "definition": "Valid residence permits for people granted international protection at the end of the year. Permits are not persons.",
    "warning": "No national release of this stock exists (AIDA 2025 notes its absence from IGI reports). The Eurostat figure counts permits, not persons.",
-   "level": "missing-nationally", "component": "D1 (produced but not published)",
+   "level": "missing-nationally",
+   "component": "D1 (produced but not published)",
    "producer": "IGI",
-   "report": {"subject": "Stocul beneficiarilor de protecție internațională: publicare anuală", "body": "Bună ziua,\n\nNumărul persoanelor cu statut de refugiat sau protecție subsidiară nu este publicat în România; Eurostat are doar permisele valabile (2.248 + 2.346 în 2025).\n\nVă rugăm să publicați anual stocul de persoane, pe tip de protecție, cetățenie, sex și vârstă, ca date deschise.\n\nMulțumim."}
+   "report": {
+    "subject": "Stocul beneficiarilor de protecție internațională: publicare anuală",
+    "body": "Bună ziua,\n\nNumărul persoanelor cu statut de refugiat sau protecție subsidiară nu este publicat în România; Eurostat are doar permisele valabile (2.248 + 2.346 în 2025).\n\nVă rugăm să publicați anual stocul de persoane, pe tip de protecție, cetățenie, sex și vârstă, ca date deschise.\n\nMulțumim."
+   },
+   "i18n": {
+    "ro": {
+     "title": "Refugiați și beneficiari ai protecției subsidiare",
+     "question": "Câți refugiați și oameni cu protecție subsidiară trăiesc în România?",
+     "unit": "permise de ședere valabile (2.248 statut de refugiat + 2.346 protecție subsidiară)",
+     "definition": "Permisele de ședere valabile ale persoanelor cu protecție internațională la sfârșitul anului. Permisele nu sunt persoane.",
+     "warning": "Nu există nicio publicare națională a acestui stoc (AIDA 2025 notează lipsa lui din rapoartele IGI). Cifra Eurostat numără permise, nu persoane."
+    },
+    "uk": {
+     "title": "Біженці та особи з додатковим захистом",
+     "question": "Скільки біженців і осіб із додатковим захистом живе в Румунії?",
+     "unit": "чинних дозволів на проживання (2 248 — статус біженця + 2 346 — додатковий захист)",
+     "definition": "Чинні дозволи на проживання осіб з міжнародним захистом на кінець року. Дозволи — це не особи.",
+     "warning": "Національної публікації цих даних немає (AIDA 2025 зазначає їх відсутність у звітах IGI). Цифра Eurostat рахує дозволи, а не осіб."
+    }
+   }
   },
   {
    "id": "small-cells",
    "title": "Small cells in the national asylum file",
    "question": "Can individuals be identified in the published tables?",
-   "value": 34, "period": "the archived monthly files (test H5)", "unit": "of 42 non-zero cells contain 1–4 persons (81%, 95% CI 67–90%)",
-   "source": {"name": "IGI open data on data.gov.ro, sheet CA (Statonauts count, H5)", "url": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari"},
-   "compare": [{"label": "INS Census 2021 table 1.18: small cells suppressed with “*”", "value": 387, "period": "2021", "url": "https://www.recensamantromania.ro/wp-content/uploads/2023/05/Tabel-1.18.xls"}],
+   "value": 34,
+   "period": "the archived monthly files (test H5)",
+   "unit": "of 42 non-zero cells contain 1–4 persons (81%, 95% CI 67–90%)",
+   "source": {
+    "name": "IGI open data on data.gov.ro, sheet CA (Statonauts count, H5)",
+    "url": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari"
+   },
+   "compare": [
+    {
+     "label": "INS Census 2021 table 1.18: small cells suppressed with “*”",
+     "value": 387,
+     "period": "2021",
+     "url": "https://www.recensamantromania.ro/wp-content/uploads/2023/05/Tabel-1.18.xls"
+    }
+   ],
    "definition": "A cell of 1–4 persons in a table broken down by sex and age can point to an individual, especially in small groups.",
    "warning": "The national asylum sheet publishes these cells without rounding or suppression. Eurostat rounds to multiples of 5 and the census suppresses small cells. This is a do-no-harm flag, reported beside the score.",
-   "level": "protection", "component": "do-no-harm flag (beside D4)",
+   "level": "protection",
+   "component": "do-no-harm flag (beside D4)",
    "producer": "IGI",
-   "report": {"subject": "Protecția celulelor mici în fișierele lunare de azil", "body": "Bună ziua,\n\nÎn foaia „CA” a fișierelor lunare de pe data.gov.ro, 34 din 42 de celule nenule au între 1 și 4 persoane, publicate fără rotunjire sau suprimare. Eurostat rotunjește la multipli de 5, iar INS suprimă celulele mici din tabelele recensământului.\n\nVă rugăm să aplicați o regulă de protecție (rotunjire la 5 sau suprimare primară și secundară) înainte de a adăuga noi defalcări.\n\nMulțumim."}
+   "report": {
+    "subject": "Protecția celulelor mici în fișierele lunare de azil",
+    "body": "Bună ziua,\n\nÎn foaia „CA” a fișierelor lunare de pe data.gov.ro, 34 din 42 de celule nenule au între 1 și 4 persoane, publicate fără rotunjire sau suprimare. Eurostat rotunjește la multipli de 5, iar INS suprimă celulele mici din tabelele recensământului.\n\nVă rugăm să aplicați o regulă de protecție (rotunjire la 5 sau suprimare primară și secundară) înainte de a adăuga noi defalcări.\n\nMulțumim."
+   },
+   "i18n": {
+    "ro": {
+     "title": "Celule mici în fișierul național de azil",
+     "question": "Pot fi identificate persoane în tabelele publicate?",
+     "unit": "din 42 de celule nenule au 1–4 persoane (81%, IÎ 95% 67–90%)",
+     "definition": "O celulă cu 1–4 persoane într-un tabel defalcat pe sex și vârstă poate indica o persoană, mai ales în grupuri mici.",
+     "warning": "Foaia națională de azil publică aceste celule fără rotunjire sau suprimare. Eurostat rotunjește la multipli de 5, iar recensământul suprimă celulele mici. E un semnal „do no harm”, raportat lângă scor."
+    },
+    "uk": {
+     "title": "Малі клітинки в національному файлі про притулок",
+     "question": "Чи можна ідентифікувати людей в опублікованих таблицях?",
+     "unit": "із 42 ненульових клітинок містять 1–4 особи (81%, 95% ДІ 67–90%)",
+     "definition": "Клітинка з 1–4 особами в таблиці за статтю та віком може вказувати на конкретну людину, особливо в малих групах.",
+     "warning": "Національна таблиця про притулок публікує такі клітинки без округлення чи приховування. Eurostat округлює до кратних 5, а перепис приховує малі клітинки. Це попередження «не нашкодь», наведене поруч з оцінкою."
+    }
+   }
   }
  ]
 }

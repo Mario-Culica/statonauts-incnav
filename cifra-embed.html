@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Statonauts · key figure</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;background:transparent}
+body{font:14px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;color:#10242a}
+.c{border:1px solid #d3dee1;border-radius:12px;padding:16px 18px;background:#fff;max-width:420px}
+.q{font-size:11px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;color:#4f656c}
+.n{font-size:40px;font-weight:800;letter-spacing:-1.5px;color:#0c6a66;line-height:1.1;margin:6px 0 2px}
+.u{font-size:12.5px;color:#4f656c}
+.w{margin:10px 0;padding:8px 10px;border-left:3px solid #b4361b;background:#fbeeea;border-radius:0 6px 6px 0;font-size:12.5px;line-height:1.55}
+.w.caution{border-color:#c27c1a;background:#fdf6ec}.w.missing-nationally{border-color:#5b6f8c;background:#eef2f8}.w.protection{border-color:#6d3fa0;background:#f3eefa}
+.f{font-size:11.5px;color:#4f656c;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+a{color:#0c6a66}
+</style></head><body><div class="c" id="c">Loading…</div>
+<script>
+(async function () {
+  var p = new URLSearchParams(location.search), id = p.get('id'), lg = p.get('lang') || 'en';
+  var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+  var loc = { en: 'en-GB', ro: 'ro-RO', uk: 'uk-UA' }[lg] || 'en-GB';
+  var L = { en: ['Source', 'More context'], ro: ['Sursa', 'Mai mult context'], uk: ['Джерело', 'Більше контексту'] }[lg] || ['Source', 'More context'];
+  try {
+    var D = await (await fetch('data/cifre.json')).json(), f = D.figures.filter(function (x) { return x.id === id; })[0];
+    if (!f) throw new Error('unknown figure');
+    var t = function (k) { return (f.i18n && f.i18n[lg] && f.i18n[lg][k]) || f[k]; };
+    document.documentElement.lang = lg;
+    document.getElementById('c').innerHTML = '<div class="q">' + esc(t('question')) + '</div><div class="n">' + Number(f.value).toLocaleString(loc) + '</div><div class="u">' + esc(t('unit')) + ' · ' + esc(f.period) + '</div>' +
+      '<div class="w ' + esc(f.level) + '">' + esc(t('warning')) + '</div>' +
+      '<div class="f"><span>' + L[0] + ': <a href="' + esc(f.source.url) + '" target="_blank" rel="noopener noreferrer">' + esc(f.source.name) + '</a></span><a href="cifre.html' + (lg !== 'en' ? '?lang=' + lg : '') + '#' + esc(f.id) + '" target="_blank" rel="noopener">' + L[1] + ' · Statonauts</a></div>';
+  } catch (e) { document.getElementById('c').textContent = 'Figure not found.'; }
+})();
+</script></body></html>

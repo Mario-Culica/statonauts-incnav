@@ -1,47 +1,60 @@
 'use strict';
-/* Key figures: one card per figure, with source, definition, reading warning, permanent link, citation and a draft message to the producer. */
+/* Key figures: one card per figure, with source, definition, reading warning, permanent link, citation, an embed code
+   and a draft message to the producer. Texts follow the language chosen with lang.js (EN / RO / UA). */
 (async function () {
   var $ = function (s) { return document.querySelector(s); };
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
-  var fmt = function (n) { return Number(n).toLocaleString('en-GB'); };
-  var LEVEL = { caution: 'Read with care', 'wrong-if-misread': 'Easy to misread', conflict: 'Sources disagree', 'missing-nationally': 'Not published in Romania', protection: 'Protection risk' };
-  var toast = function (t) { var el = $('#kfToast'); el.textContent = t; el.classList.add('on'); setTimeout(function () { el.classList.remove('on'); }, 1800); };
-  var copy = function (t, msg) { (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(function () { toast(msg); }, function () { window.prompt('Copy:', t); }); };
+  var LG = window.STA_LANG || 'en';
+  var LOC = { en: 'en-GB', ro: 'ro-RO', uk: 'uk-UA' }[LG] || 'en-GB';
+  var fmt = function (n) { return Number(n).toLocaleString(LOC); };
+  var UI = {
+    en: { level: { caution: 'Read with care', 'wrong-if-misread': 'Easy to misread', conflict: 'Sources disagree', 'missing-nationally': 'Not published in Romania', protection: 'Protection risk' }, source: 'Source', src: 'source', def: 'Definition.', scored: 'Scored in', producer: 'producer', checked: 'checked', link: 'Copy link', cite: 'Copy citation', embed: 'Embed', report: 'Report to', draft: function (p) { return 'A draft message to ' + p + ', in Romanian, with the evidence and a concrete request. Send it through the producer\'s official contact channel; you can edit it first.'; }, subject: 'Subject', mail: 'Open in my email app', copymsg: 'Copy the message', of: function (n, t) { return n + ' of ' + t + ' figures'; }, copied: { link: 'Link copied', cite: 'Citation copied', msg: 'Message copied', embed: 'Embed code copied' }, embedHelp: 'Paste this code into any web page to show the figure with its warning and source:' },
+    ro: { level: { caution: 'Citește cu atenție', 'wrong-if-misread': 'Ușor de citit greșit', conflict: 'Sursele nu se potrivesc', 'missing-nationally': 'Nepublicat în România', protection: 'Risc de identificare' }, source: 'Sursa', src: 'sursa', def: 'Definiție.', scored: 'Notat în', producer: 'producător', checked: 'verificat', link: 'Copiază linkul', cite: 'Copiază citarea', embed: 'Integrează', report: 'Raportează la', draft: function (p) { return 'O ciornă de mesaj către ' + p + ', cu dovada și o cerere concretă. Trimite-o prin canalul oficial de contact al producătorului; o poți modifica înainte.'; }, subject: 'Subiect', mail: 'Deschide în aplicația de email', copymsg: 'Copiază mesajul', of: function (n, t) { return n + ' din ' + t + ' cifre'; }, copied: { link: 'Link copiat', cite: 'Citare copiată', msg: 'Mesaj copiat', embed: 'Cod de integrare copiat' }, embedHelp: 'Lipește acest cod în orice pagină web ca să arăți cifra cu avertismentul și sursa ei:' },
+    uk: { level: { caution: 'Читайте уважно', 'wrong-if-misread': 'Легко неправильно прочитати', conflict: 'Джерела не збігаються', 'missing-nationally': 'Не опубліковано в Румунії', protection: 'Ризик ідентифікації' }, source: 'Джерело', src: 'джерело', def: 'Визначення.', scored: 'Враховано в', producer: 'виробник', checked: 'перевірено', link: 'Копіювати посилання', cite: 'Копіювати цитування', embed: 'Вбудувати', report: 'Повідомити', draft: function (p) { return 'Чернетка повідомлення для ' + p + ' румунською мовою, з доказами та конкретним проханням. Надішліть її через офіційний канал зв\'язку виробника; її можна відредагувати.'; }, subject: 'Тема', mail: 'Відкрити в поштовій програмі', copymsg: 'Копіювати повідомлення', of: function (n, t) { return n + ' з ' + t + ' цифр'; }, copied: { link: 'Посилання скопійовано', cite: 'Цитування скопійовано', msg: 'Повідомлення скопійовано', embed: 'Код вбудовування скопійовано' }, embedHelp: 'Вставте цей код на будь-яку вебсторінку, щоб показати цифру з попередженням і джерелом:' }
+  }[LG] || null;
+  var U = UI || {};
+  var t = function (f, k) { return (f.i18n && f.i18n[LG] && f.i18n[LG][k]) || f[k]; };
+  var toast = function (m) { var el = $('#kfToast'); el.textContent = m; el.classList.add('on'); setTimeout(function () { el.classList.remove('on'); }, 1800); };
+  var copy = function (txt, msg) { (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(function () { toast(msg); }, function () { window.prompt('Copy:', txt); }); };
   var D;
   try { D = await (await fetch('data/cifre.json')).json(); } catch (e) { $('#kfList').textContent = 'The figures could not be loaded (open the site through the local server).'; return; }
-  var here = location.href.split('#')[0];
-  var cite = function (f) { return 'Statonauts (Team 4) (2026). ' + f.title + ': ' + fmt(f.value) + ' ' + f.unit + ', ' + f.period + '. Source: ' + f.source.name + ' (' + f.source.url + '). Accessed ' + D.accessed + '. ' + here + '#' + f.id; };
+  var here = location.href.split('#')[0].split('?')[0];
+  var site = here.replace(/cifre\.html$/, '');
+  var cite = function (f) { return 'Statonauts (Team 4) (2026). ' + f.title + ': ' + Number(f.value).toLocaleString('en-GB') + ' ' + f.unit + ', ' + f.period + '. Source: ' + f.source.name + ' (' + f.source.url + '). Accessed ' + D.accessed + '. ' + here + '#' + f.id; };
+  var embedCode = function (f) { return '<iframe src="' + site + 'cifra-embed.html?id=' + f.id + (LG !== 'en' ? '&lang=' + LG : '') + '" title="' + esc(t(f, 'title')) + '" width="420" height="300" style="border:0;max-width:100%" loading="lazy"></iframe>'; };
   function card(f) {
-    var cmp = (f.compare || []).map(function (c) { return '<div><b>' + fmt(c.value) + '</b><span>' + esc(c.label) + ' · ' + esc(c.period) + ' · <a href="' + esc(c.url) + '" target="_blank" rel="noopener noreferrer">source</a></span></div>'; }).join('');
-    return '<article class="kf-card" id="' + esc(f.id) + '" data-text="' + esc((f.title + ' ' + f.question + ' ' + f.definition + ' ' + f.warning).toLowerCase()) + '">' +
-      '<div class="kf-q">' + esc(f.question) + '</div><h2>' + esc(f.title) + '</h2>' +
-      '<div class="kf-main"><div class="kf-num">' + fmt(f.value) + '</div><div class="kf-unit">' + esc(f.unit) + ' · <b>' + esc(f.period) + '</b><br><span class="kf-src">Source: <a href="' + esc(f.source.url) + '" target="_blank" rel="noopener noreferrer">' + esc(f.source.name) + '</a></span></div></div>' +
+    var cmp = (f.compare || []).map(function (c) { return '<div><b>' + fmt(c.value) + '</b><span>' + esc(c.label) + ' · ' + esc(c.period) + ' · <a href="' + esc(c.url) + '" target="_blank" rel="noopener noreferrer">' + U.src + '</a></span></div>'; }).join('');
+    return '<article class="kf-card" id="' + esc(f.id) + '" data-text="' + esc((t(f, 'title') + ' ' + t(f, 'question') + ' ' + t(f, 'definition') + ' ' + t(f, 'warning') + ' ' + f.title).toLowerCase()) + '">' +
+      '<div class="kf-q">' + esc(t(f, 'question')) + '</div><h2>' + esc(t(f, 'title')) + '</h2>' +
+      '<div class="kf-main"><div class="kf-num">' + fmt(f.value) + '</div><div class="kf-unit">' + esc(t(f, 'unit')) + ' · <b>' + esc(f.period) + '</b><br><span class="kf-src">' + U.source + ': <a href="' + esc(f.source.url) + '" target="_blank" rel="noopener noreferrer">' + esc(f.source.name) + '</a></span></div></div>' +
       (cmp ? '<div class="kf-cmp">' + cmp + '</div>' : '') +
-      '<div class="kf-warn ' + esc(f.level) + '"><b>' + esc(LEVEL[f.level] || 'Note') + '</b>' + esc(f.warning) + '</div>' +
-      '<p class="kf-def"><b>Definition.</b> ' + esc(f.definition) + '</p>' +
-      '<div class="kf-meta">Scored in: ' + esc(f.component) + ' · producer: ' + esc(f.producer) + ' · checked ' + esc(D.accessed) + '</div>' +
-      '<div class="kf-actions"><button class="button secondary small" data-link="' + esc(f.id) + '">Copy link</button><button class="button secondary small" data-cite="' + esc(f.id) + '">Copy citation</button><button class="button small" data-report="' + esc(f.id) + '">Report to ' + esc(f.producer) + '</button></div>' +
-      '<div class="kf-report" id="rep-' + esc(f.id) + '"><p class="kf-def">A draft message to ' + esc(f.producer) + ', in Romanian, with the evidence and a concrete request. Send it through the producer\'s official contact channel; you can edit it first.</p>' +
-      '<label class="kf-def">Subject<input type="text" lang="ro" value="' + esc(f.report.subject) + '"></label><textarea lang="ro">' + esc(f.report.body) + '</textarea>' +
-      '<div class="kf-actions"><button class="button small" data-mail="' + esc(f.id) + '">Open in my email app</button><button class="button secondary small" data-copymsg="' + esc(f.id) + '">Copy the message</button></div></div></article>';
+      '<div class="kf-warn ' + esc(f.level) + '"><b>' + esc(U.level[f.level] || 'Note') + '</b>' + esc(t(f, 'warning')) + '</div>' +
+      '<p class="kf-def"><b>' + U.def + '</b> ' + esc(t(f, 'definition')) + '</p>' +
+      '<div class="kf-meta">' + U.scored + ': ' + esc(f.component) + ' · ' + U.producer + ': ' + esc(f.producer) + ' · ' + U.checked + ' ' + esc(D.accessed) + '</div>' +
+      '<div class="kf-actions"><button class="button secondary small" data-link="' + esc(f.id) + '">' + U.link + '</button><button class="button secondary small" data-cite="' + esc(f.id) + '">' + U.cite + '</button><button class="button secondary small" data-embed="' + esc(f.id) + '">' + U.embed + '</button><button class="button small" data-report="' + esc(f.id) + '">' + U.report + ' ' + esc(f.producer) + '</button></div>' +
+      '<div class="kf-report" id="emb-' + esc(f.id) + '"><p class="kf-def">' + U.embedHelp + '</p><textarea readonly style="min-height:90px">' + esc(embedCode(f)) + '</textarea></div>' +
+      '<div class="kf-report" id="rep-' + esc(f.id) + '"><p class="kf-def">' + esc(U.draft(f.producer)) + '</p>' +
+      '<label class="kf-def">' + U.subject + '<input type="text" lang="ro" value="' + esc(f.report.subject) + '"></label><textarea lang="ro">' + esc(f.report.body) + '</textarea>' +
+      '<div class="kf-actions"><button class="button small" data-mail="' + esc(f.id) + '">' + U.mail + '</button><button class="button secondary small" data-copymsg="' + esc(f.id) + '">' + U.copymsg + '</button></div></div></article>';
   }
   $('#kfList').innerHTML = D.figures.map(card).join('');
   var byId = {}; D.figures.forEach(function (f) { byId[f.id] = f; });
   var filter = function () {
     var q = $('#kfSearch').value.trim().toLowerCase(), n = 0;
     document.querySelectorAll('.kf-card').forEach(function (c) { var show = !q || c.dataset.text.indexOf(q) >= 0; c.hidden = !show; if (show) n++; });
-    $('#kfCount').textContent = n + ' of ' + D.figures.length + ' figures';
+    $('#kfCount').textContent = U.of(n, D.figures.length);
   };
   $('#kfSearch').addEventListener('input', filter); filter();
   document.addEventListener('click', function (e) {
-    var t = e.target.closest('button'); if (!t) return;
-    if (t.dataset.link) copy(here + '#' + t.dataset.link, 'Link copied');
-    else if (t.dataset.cite) copy(cite(byId[t.dataset.cite]), 'Citation copied');
-    else if (t.dataset.report) { var box = $('#rep-' + t.dataset.report); box.classList.toggle('open'); if (box.classList.contains('open')) box.querySelector('textarea').focus(); }
-    else if (t.dataset.mail || t.dataset.copymsg) {
-      var id = t.dataset.mail || t.dataset.copymsg, box2 = $('#rep-' + id), subj = box2.querySelector('input').value, body = box2.querySelector('textarea').value + '\n\n' + here + '#' + id;
-      if (t.dataset.mail) location.href = 'mailto:?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(body);
-      else copy(subj + '\n\n' + body, 'Message copied');
+    var b = e.target.closest('button'); if (!b) return;
+    if (b.dataset.link) copy(here + '#' + b.dataset.link, U.copied.link);
+    else if (b.dataset.cite) copy(cite(byId[b.dataset.cite]), U.copied.cite);
+    else if (b.dataset.embed) { var eb = $('#emb-' + b.dataset.embed); eb.classList.toggle('open'); if (eb.classList.contains('open')) copy(embedCode(byId[b.dataset.embed]), U.copied.embed); }
+    else if (b.dataset.report) { var box = $('#rep-' + b.dataset.report); box.classList.toggle('open'); if (box.classList.contains('open')) box.querySelector('textarea').focus(); }
+    else if (b.dataset.mail || b.dataset.copymsg) {
+      var id = b.dataset.mail || b.dataset.copymsg, box2 = $('#rep-' + id), subj = box2.querySelector('input').value, body = box2.querySelector('textarea').value + '\n\n' + here + '#' + id;
+      if (b.dataset.mail) location.href = 'mailto:?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(body);
+      else copy(subj + '\n\n' + body, U.copied.msg);
     }
   });
   if (location.hash) { var el = document.getElementById(location.hash.slice(1)); if (el) setTimeout(function () { el.scrollIntoView({ behavior: 'instant', block: 'start' }); }, 80); }

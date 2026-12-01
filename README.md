@@ -46,6 +46,7 @@ The app is in English. The navigation shows English page names, but the file nam
 |---|---|---|
 | Home | `index.html` | the project and quick access to the analyses |
 | Explorer | `explorator.html` | the channel diagnostic C1–C4, maps, the 31-country comparison, filters, CSV export |
+| (all pages) | `lang.js`, `palette.js` | EN / RO / UA switch in the header (full translation of Home, Key figures, Score a country, Observatory) and a quick search (Ctrl+K or "/") |
 | Key figures | `cifre.html` | the figures people ask for most, each with its source, definition, a reading warning, a permanent link, a ready citation and a draft message to the producer (IGI or INS) |
 | Daily observatory | `observator.html` | a GitHub job (`.github/workflows/observatory.yml`, daily) asks IGI's catalogue, Eurostat and UNHCR whether anything changed and publishes the changes, with an RSS feed (`observator/feed.xml`) |
 | Score a country | `evaluare.html` | the coding sheet as a form: fill it in or load a CSV, and D1–D7, I1–I3, the category and the bounds are computed as you type; download the sheet or the result |

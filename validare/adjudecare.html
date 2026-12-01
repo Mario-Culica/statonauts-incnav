@@ -21,7 +21,7 @@
 </section>
 <section class="panel" id="list" hidden></section>
 </main>
-<script>
+<script src="../lang.js" defer></script><script src="../palette.js" defer></script><script>
 (function () {
   const $ = s => document.querySelector(s), esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const MAIN = { A: 'raspuns', B: 'atribuire', D: 'verdict', E: 'cod', F: 'reusit' };

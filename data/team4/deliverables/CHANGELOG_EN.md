@@ -21,6 +21,12 @@
 - **Human-validation guides (English):** removed the Romanian button labels that no longer exist in the translated lab.
 - **Privacy:** personal fields of dataset maintainers removed from the archived Ukrainian and Serbian portal responses; `international.py` now redacts them on save.
 
+## 2026-12-01 · Three languages, embeddable figures, quick search
+- **EN / RO / UA language switch** on every page (`lang.js`, `data/lang/ro.json`, `data/lang/uk.json`; the choice is remembered, or set with `?lang=ro|uk`). Fully translated: Home, Key figures (including the figures' titles, questions, definitions and warnings in `data/cifre.json`), Score a country and the Daily observatory; elsewhere the menu and footer are translated and a note says the page is in English. It answers the project's own finding that none of the 7 national statistics is available in Ukrainian or English.
+- **Embed a key figure** (`cifra-embed.html?id=…`, "Embed" button on each card): a compact card with the value, the reading warning and the source, for NGO or newsroom websites, in the chosen language.
+- **Quick search** (`palette.js`): Ctrl+K, ⌘K or "/" opens a search over pages, tools and key figures, in the chosen language.
+- `observator/`: the first scheduled run on GitHub recorded that data.gov.ro does not answer GitHub's servers (HTTP 0), while it answers from Romania.
+
 ## 2026-12-01 · Key figures and the daily observatory
 Built after a short review of what users report about statistics portals (statistics.gov.scot user research, the UK Office for Statistics Regulation, the European Data Portal user analysis, a study of 41 national open-data portals): they cannot find the number with everyday words, they meet jargon, they cannot tell whether a figure is current and what it covers, and they have no way to report a problem to the producer.
 - **Key figures** (`cifre.html`, `data/cifre.json`, in the main navigation): eight figures for Romania (asylum applications in 2025 and in the latest month, temporary protection, stateless persons, positive decisions, pending applications, protection holders, small cells), each with its source, the competing official figures, the definition, a reading warning, a permanent link, a ready citation and a draft message to IGI or INS (in Romanian, opened in the user's email app or copied; nothing is sent automatically). Values from `cod/registru_surse.md` and the coherence checks.
