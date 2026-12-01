@@ -387,3 +387,40 @@ p code,li code{overflow-wrap:anywhere}
 .sv-org span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .rp-list li{border-radius:12px!important;grid-template-columns:34px minmax(0,1fr) auto!important}
 @media (max-width:700px){.rp-list li{grid-template-columns:34px minmax(0,1fr)!important}.rp-val{grid-column:2;text-align:left!important;white-space:normal!important}}
+
+/* ---------- Pilot: three countries on one scale; bars in the table ---------- */
+.page-intro.has-side>.pl-board,.page-intro.has-side>.mv-tree{grid-column:2;grid-row:1 / span 5;align-self:center}
+@media (max-width:1099px){.page-intro .pl-board,.page-intro .mv-tree{margin-top:28px}}
+.pl-board{padding:18px;border:1px solid var(--st-line);border-radius:12px;background:#fff;display:grid;gap:10px}
+.pl-board-h{font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.pl-row{display:grid;grid-template-columns:70px minmax(0,1fr) 44px;gap:10px;align-items:center;font-size:13.5px;font-weight:600}
+.pl-row b{text-align:right;font-family:Archivo,system-ui,sans-serif;font-size:17px;font-variant-numeric:tabular-nums}
+.pl-track{position:relative;height:10px;border-radius:5px;background:linear-gradient(90deg,#f3ddd5 0 25%,#f6eadc 25% 50%,#e2f1e9 50% 75%,#cfe9dc 75%)}
+.pl-track i{position:absolute;left:0;top:0;bottom:0;width:var(--w);border-radius:5px;background:var(--green)}
+.pl-row.is-ro .pl-track i{background:var(--warm)}
+.pl-axis{position:relative;height:14px;margin-left:80px;margin-right:54px;font-size:10.5px;color:var(--muted)}
+.pl-axis span{position:absolute;transform:translateX(-50%)}
+.pl-axis span:nth-child(1){left:0;transform:none}.pl-axis span:nth-child(2){left:25%}.pl-axis span:nth-child(3){left:50%}.pl-axis span:nth-child(4){left:75%}.pl-axis span:nth-child(5){right:0;transform:none}
+.pl-note{font-size:11.5px;color:var(--muted);margin:0}
+@media (prefers-reduced-motion:no-preference){.pl-track i{animation:kf-grow2 .9s var(--st-ease) both;transform-origin:left}}
+td.pl-cellbar{position:relative;font-variant-numeric:tabular-nums}
+td.pl-cellbar i{display:block;height:4px;margin-top:5px;margin-left:auto;width:min(100%,120px);border-radius:2px;background:linear-gradient(#9cc9b8,#9cc9b8) 0 0/var(--w) 100% no-repeat,#edf2f1}
+td.pl-cellbar.is-best{font-weight:700;color:var(--green)}
+td.pl-cellbar.is-best i{background:linear-gradient(var(--green),var(--green)) 0 0/var(--w) 100% no-repeat,#edf2f1}
+
+/* ---------- Methodology: the structure of the score ---------- */
+.mv-tree{padding:16px;border:1px solid var(--st-line);border-radius:12px;background:#fff;display:grid;gap:12px}
+.mv-root{display:grid;grid-template-columns:auto auto;justify-content:space-between;align-items:baseline;padding:10px 12px;border-radius:8px;background:var(--dark);color:#fff}
+.mv-root span{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mint)}
+.mv-root b{font-family:Archivo,system-ui,sans-serif;font-size:28px;letter-spacing:-.03em;font-variant-numeric:tabular-nums;grid-row:span 2;align-self:center}
+.mv-root small{font-size:11.5px;color:#b9d3cb}
+.mv-ind{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;position:relative}
+.mv-col{display:grid;gap:6px;align-content:start}
+.mv-i{padding:8px;border-radius:8px;background:#e6f1ec;display:grid;gap:1px}
+.mv-i small,.mv-d small{font-size:10px;font-weight:700;letter-spacing:.1em;color:var(--green)}
+.mv-i span{font-size:11.5px;font-weight:600;line-height:1.25}
+.mv-i b{font-family:Archivo,system-ui,sans-serif;font-size:19px;font-variant-numeric:tabular-nums;color:var(--green)}
+.mv-d{padding:7px 8px;border:1px solid var(--st-line);border-radius:8px;display:grid;grid-template-columns:auto 1fr;column-gap:6px;row-gap:3px;align-items:baseline}
+.mv-d span{font-size:11px;color:var(--muted);grid-column:1 / -1;order:3}
+.mv-d b{text-align:right;font-size:13px;font-variant-numeric:tabular-nums}
+.mv-d i{grid-column:1 / -1;order:4;height:4px;border-radius:2px;background:linear-gradient(var(--green),var(--green)) 0 0/var(--w) 100% no-repeat,#e4eceb}
