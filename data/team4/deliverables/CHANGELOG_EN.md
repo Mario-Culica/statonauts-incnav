@@ -21,6 +21,10 @@
 - **Human-validation guides (English):** removed the Romanian button labels that no longer exist in the translated lab.
 - **Privacy:** personal fields of dataset maintainers removed from the archived Ukrainian and Serbian portal responses; `international.py` now redacts them on save.
 
+## 2026-12-01 · A simpler menu
+- The main menu had 11 links in a row. It now has Home, four groups and one link: **Results** (Key figures, Statonauts Lab, Proposals), **Tools** (Score a country, Explorer, Daily observatory, IncNav-X), **Evidence** (Analysis, Sources, Reproduction), **Method** (Methodology, International pilot, For the jury) and **For refugees · UA** (the plain-language summary in Ukrainian and English, which was the confusing "UA · EN" link next to the language switch). Groups are `<details>` menus, so they work without JavaScript; on narrow screens they open in place.
+- One source for the menu: `scripts/site_nav.py` writes it into every page and `build_analysis.py` uses it for `analiza.html`. Menu labels are translated (RO, UA); `ua.html` is no longer marked "English only" in Ukrainian mode.
+
 ## 2026-12-01 · Three languages, embeddable figures, quick search
 - **EN / RO / UA language switch** on every page (`lang.js`, `data/lang/ro.json`, `data/lang/uk.json`; the choice is remembered, or set with `?lang=ro|uk`). Fully translated: Home, Key figures (including the figures' titles, questions, definitions and warnings in `data/cifre.json`), Score a country and the Daily observatory; elsewhere the menu and footer are translated and a note says the page is in English. It answers the project's own finding that none of the 7 national statistics is available in Ukrainian or English.
 - **Embed a key figure** (`cifra-embed.html?id=…`, "Embed" button on each card): a compact card with the value, the reading warning and the source, for NGO or newsroom websites, in the chosen language.

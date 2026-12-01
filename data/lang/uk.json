@@ -161,5 +161,10 @@
 "National annual totals against the reference (Eurostat in the EU, UNHCR elsewhere), same concept. ≤ 2% = 1 point, ≤ 5% = 0.5.": "Національні річні підсумки порівняно з еталоном (Eurostat у ЄС, УВКБ ООН деінде), те саме поняття. ≤ 2% = 1 бал, ≤ 5% = 0,5.",
 "RESULT ·": "РЕЗУЛЬТАТ ·",
 "Unknowns 0 → 1:": "Невідомі 0 → 1:",
-"Categories are IncNav conventions: very high ≥ 75, high 50–74.9, low 25–49.9, very low < 25. Not an official assessment.": "Категорії — умовності IncNav: дуже висока ≥ 75, висока 50–74,9, низька 25–49,9, дуже низька < 25. Це не офіційна оцінка."
+"Categories are IncNav conventions: very high ≥ 75, high 50–74.9, low 25–49.9, very low < 25. Not an official assessment.": "Категорії — умовності IncNav: дуже висока ≥ 75, висока 50–74,9, низька 25–49,9, дуже низька < 25. Це не офіційна оцінка.",
+"Results": "Результати",
+"Tools": "Інструменти",
+"Evidence": "Докази",
+"Method": "Метод",
+"For refugees · UA": "Для біженців · UA"
 }

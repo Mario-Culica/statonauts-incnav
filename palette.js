@@ -69,6 +69,9 @@
   function close() { box.hidden = true; }
   function start() {
     build();
+    document.addEventListener('click', function (e) { document.querySelectorAll('details.nav-group[open]').forEach(function (d) { if (!d.contains(e.target)) d.removeAttribute('open'); }); });
+    document.querySelectorAll('details.nav-group').forEach(function (d) { d.addEventListener('toggle', function () { if (d.open) document.querySelectorAll('details.nav-group[open]').forEach(function (o) { if (o !== d) o.removeAttribute('open'); }); }); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') document.querySelectorAll('details.nav-group[open]').forEach(function (d) { d.removeAttribute('open'); }); });
     document.addEventListener('keydown', function (e) {
       var typing = /^(INPUT|TEXTAREA|SELECT)$/.test((e.target || {}).nodeName || '');
       if ((e.key === 'k' || e.key === 'K') && (e.ctrlKey || e.metaKey)) { e.preventDefault(); box.hidden ? open() : close(); }

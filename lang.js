@@ -5,7 +5,7 @@
 (function () {
   'use strict';
   var LANGS = [['en', 'EN', 'English'], ['ro', 'RO', 'Română'], ['uk', 'UA', 'Українська']];
-  var FULL = ['', 'index.html', 'cifre.html', 'evaluare.html', 'observator.html'];
+  var FULL = ['', 'index.html', 'cifre.html', 'evaluare.html', 'observator.html', 'ua.html'];
   var page = (location.pathname.split('/').pop() || '').toLowerCase();
   var q = new URLSearchParams(location.search).get('lang');
   var cur = (q && /^(en|ro|uk)$/.test(q)) ? q : (localStorage.getItem('sta-lang') || 'en');

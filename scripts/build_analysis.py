@@ -3,6 +3,7 @@ No collection or statistical recomputation is performed by this presentation bui
 The page text is in English; JSON keys, CSV contents and data field names are reproduced verbatim.
 """
 from pathlib import Path
+import sys
 from html import escape as esc
 import json,math,csv,os,re
 ROOT=Path(os.environ['SITE_ROOT']) if os.environ.get('SITE_ROOT') else Path(__file__).resolve().parent.parent  # SITE_ROOT: site root (on Windows it may be given with the long-path prefix)
@@ -234,10 +235,9 @@ body+='''</div><div class="actions"><a class="button" href="data/team4/notebooks
 # Reuse the <head> of the established public shell (stylesheets, fonts) without regenerating the other pages.
 # Header navigation, footer and scripts are written here in English, so the page does not depend on the
 # language or the script list of laborator.html.
-NAV=('<nav aria-label="Main navigation"><a href="index.html">Home</a><a href="cifre.html">Key figures</a><a href="explorator.html">Explorer</a>'
- '<a href="laborator.html">Statonauts Lab</a><a href="evaluare.html">Score a country</a><a href="analiza.html" aria-current="page">Analysis</a>'
- '<a href="surse.html">Sources</a><a href="metodologie.html">Methodology</a><a href="politici.html">Proposals</a>'
- '<a href="incnavx.html">IncNav-X</a><a href="ua.html" lang="uk">UA · EN</a></nav>')
+sys.path.insert(0, str(ROOT / 'scripts'))
+from site_nav import nav_html  # noqa: E402
+NAV=nav_html('analiza.html')
 FOOTER=('<footer class="site-footer"><div><a class="wordmark" href="index.html">statonauts</a><p>Data that make people visible.</p></div>'
  '<div><span>UNHCR Datathon 2026 · Romania</span><p>Independent exploratory analysis. Snapshot: 24 November 2026.</p>'
  '<a href="data/provenance.json">File provenance</a><br><a href="juriu.html">For the jury</a> · <a href="reproducere.html">Reproduction</a> · <a href="observator.html">Daily observatory</a> · '
@@ -253,7 +253,7 @@ head=sub1(r'<html lang="[^"]*">','<html lang="en">',head)
 head=sub1(r'<title>.*?</title>','<title>Full analysis · Statonauts</title>',head)
 head=sub1(r'<meta name="description" content="[^"]*">','<meta name="description" content="Open data on refugees and stateless persons in Romania: the full Statonauts analysis, with methods, tests, charts, results and limits.">',head)
 head=sub1(r'<a class="skip" href="#content">[^<]*</a>','<a class="skip" href="#content">Skip to content</a>',head)
-head=sub1(r'<nav aria-label="[^"]*">.*?</nav>',NAV,head)
+head=sub1(r'<nav(?: class="main-nav")? aria-label="[^"]*">.*?</nav>',NAV,head)
 if 'analiza.css' not in head:head=sub1(r'<link rel="stylesheet" href="public.css">','<link rel="stylesheet" href="public.css"><link rel="stylesheet" href="analiza.css">',head)
 shell=head+'<main id="content">'+body+'</main>'+FOOTER+SCRIPTS+'</body></html>'
 (ROOT/'analiza.html').write_text(shell,encoding='utf-8')
