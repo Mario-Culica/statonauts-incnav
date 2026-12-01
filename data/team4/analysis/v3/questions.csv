@@ -1,0 +1,13 @@
+qid,question,statistic,breakdown,periodicity,egriss_anchor,task_outline_question
+Q01,How many people applied for asylum last year?,S1 asylum applications,total,annual,IRRS asylum seekers (flow),find
+Q02,How many applied for asylum in the latest month?,S1 asylum applications,total,monthly,IRRS asylum seekers (flow),how often
+Q03,Which citizenships do asylum applicants have?,S1 asylum applications,citizenship,monthly,IRRS asylum seekers (flow),how detailed
+Q04,How many asylum applicants are women and how many are children?,S1 asylum applications,sex and age,monthly,IRRS asylum seekers (flow); SDG 17.18,how detailed
+Q05,How many unaccompanied children applied for asylum?,S1 asylum applications,unaccompanied minors,annual,IRRS asylum seekers by age,how detailed
+Q06,How many asylum decisions were taken and how many were positive?,S2 first-instance decisions,outcome,quarterly,IRRS entry into protection status (flow),find
+Q07,How many asylum applications are still pending?,S3 pending applications,total,monthly,IRRS asylum seekers (stock),find
+Q08,How many refugees and other beneficiaries of international protection live in the country?,S4 international protection stock,total,annual,IRRS persons with a determined protection status (stock),find
+Q09,How many people have temporary protection now?,S5 temporary protection stock,total,monthly,IRRS persons admitted for temporary protection (stock),how often
+Q10,How many people with temporary protection are women and how many are children?,S5 temporary protection stock,sex and age,monthly,IRRS temporary protection (stock); SDG 17.18,how detailed
+Q11,Where in the country do refugees and people with temporary protection live?,S4 or S5,first administrative level,annual,IRRS; ODIN first administrative level; SDG 17.18 location,how detailed
+Q12,How many stateless persons live in the country?,S6 stateless persons,total,annual,IROSS stateless persons (stock),find

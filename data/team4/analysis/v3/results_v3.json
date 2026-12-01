@@ -1,0 +1,203 @@
+{
+ "version": "v3 draft (question-based), provisional codes",
+ "snapshot": "2026-11-24",
+ "questions": [
+  {
+   "qid": "Q01",
+   "question": "How many people applied for asylum last year?",
+   "statistic": "S1 asylum applications",
+   "breakdown": "total",
+   "periodicity": "annual",
+   "egriss_anchor": "IRRS asylum seekers (flow)",
+   "task_outline_question": "find"
+  },
+  {
+   "qid": "Q02",
+   "question": "How many applied for asylum in the latest month?",
+   "statistic": "S1 asylum applications",
+   "breakdown": "total",
+   "periodicity": "monthly",
+   "egriss_anchor": "IRRS asylum seekers (flow)",
+   "task_outline_question": "how often"
+  },
+  {
+   "qid": "Q03",
+   "question": "Which citizenships do asylum applicants have?",
+   "statistic": "S1 asylum applications",
+   "breakdown": "citizenship",
+   "periodicity": "monthly",
+   "egriss_anchor": "IRRS asylum seekers (flow)",
+   "task_outline_question": "how detailed"
+  },
+  {
+   "qid": "Q04",
+   "question": "How many asylum applicants are women and how many are children?",
+   "statistic": "S1 asylum applications",
+   "breakdown": "sex and age",
+   "periodicity": "monthly",
+   "egriss_anchor": "IRRS asylum seekers (flow); SDG 17.18",
+   "task_outline_question": "how detailed"
+  },
+  {
+   "qid": "Q05",
+   "question": "How many unaccompanied children applied for asylum?",
+   "statistic": "S1 asylum applications",
+   "breakdown": "unaccompanied minors",
+   "periodicity": "annual",
+   "egriss_anchor": "IRRS asylum seekers by age",
+   "task_outline_question": "how detailed"
+  },
+  {
+   "qid": "Q06",
+   "question": "How many asylum decisions were taken and how many were positive?",
+   "statistic": "S2 first-instance decisions",
+   "breakdown": "outcome",
+   "periodicity": "quarterly",
+   "egriss_anchor": "IRRS entry into protection status (flow)",
+   "task_outline_question": "find"
+  },
+  {
+   "qid": "Q07",
+   "question": "How many asylum applications are still pending?",
+   "statistic": "S3 pending applications",
+   "breakdown": "total",
+   "periodicity": "monthly",
+   "egriss_anchor": "IRRS asylum seekers (stock)",
+   "task_outline_question": "find"
+  },
+  {
+   "qid": "Q08",
+   "question": "How many refugees and other beneficiaries of international protection live in the country?",
+   "statistic": "S4 international protection stock",
+   "breakdown": "total",
+   "periodicity": "annual",
+   "egriss_anchor": "IRRS persons with a determined protection status (stock)",
+   "task_outline_question": "find"
+  },
+  {
+   "qid": "Q09",
+   "question": "How many people have temporary protection now?",
+   "statistic": "S5 temporary protection stock",
+   "breakdown": "total",
+   "periodicity": "monthly",
+   "egriss_anchor": "IRRS persons admitted for temporary protection (stock)",
+   "task_outline_question": "how often"
+  },
+  {
+   "qid": "Q10",
+   "question": "How many people with temporary protection are women and how many are children?",
+   "statistic": "S5 temporary protection stock",
+   "breakdown": "sex and age",
+   "periodicity": "monthly",
+   "egriss_anchor": "IRRS temporary protection (stock); SDG 17.18",
+   "task_outline_question": "how detailed"
+  },
+  {
+   "qid": "Q11",
+   "question": "Where in the country do refugees and people with temporary protection live?",
+   "statistic": "S4 or S5",
+   "breakdown": "first administrative level",
+   "periodicity": "annual",
+   "egriss_anchor": "IRRS; ODIN first administrative level; SDG 17.18 location",
+   "task_outline_question": "how detailed"
+  },
+  {
+   "qid": "Q12",
+   "question": "How many stateless persons live in the country?",
+   "statistic": "S6 stateless persons",
+   "breakdown": "total",
+   "periodicity": "annual",
+   "egriss_anchor": "IROSS stateless persons (stock)",
+   "task_outline_question": "find"
+  }
+ ],
+ "countries": {
+  "RO": {
+   "national": {
+    "score": 17.2,
+    "per_question": {
+     "Q01": 62.5,
+     "Q02": 31.2,
+     "Q03": 0.0,
+     "Q04": 31.2,
+     "Q05": 0.0,
+     "Q06": 12.5,
+     "Q07": 0.0,
+     "Q08": 0.0,
+     "Q09": 12.5,
+     "Q10": 37.5,
+     "Q11": 0.0,
+     "Q12": 18.8
+    },
+    "answered_in_full": 0,
+    "answered_at_least_partly": 7,
+    "check_profile": {
+     "A": 33.3,
+     "F": 29.2,
+     "O": 29.2,
+     "T": 37.5,
+     "D": 20.8
+    },
+    "sensitivity": {
+     "partial = 0.25": 9.2,
+     "partial = 0.75": 28.0,
+     "no gate (mean of 5 checks)": 30.0,
+     "without F": 17.4,
+     "without O": 18.1,
+     "without T": 15.3,
+     "without D": 18.1
+    },
+    "bootstrap_90": [
+     8.9,
+     26.6
+    ]
+   },
+   "international": {
+    "score": 90.6,
+    "per_question": {
+     "Q01": 100.0,
+     "Q02": 100.0,
+     "Q03": 100.0,
+     "Q04": 100.0,
+     "Q05": 100.0,
+     "Q06": 100.0,
+     "Q07": 100.0,
+     "Q08": 100.0,
+     "Q09": 100.0,
+     "Q10": 100.0,
+     "Q11": 0.0,
+     "Q12": 87.5
+    },
+    "answered_in_full": 10,
+    "answered_at_least_partly": 11,
+    "check_profile": {
+     "A": 91.7,
+     "F": 91.7,
+     "O": 91.7,
+     "T": 91.7,
+     "D": 87.5
+    },
+    "sensitivity": {
+     "partial = 0.25": 90.1,
+     "partial = 0.75": 91.1,
+     "no gate (mean of 5 checks)": 90.8,
+     "without F": 90.3,
+     "without O": 90.3,
+     "without T": 90.3,
+     "without D": 91.7
+    },
+    "bootstrap_90": [
+     75.0,
+     100.0
+    ]
+   },
+   "channel_gap": {
+    "points": 73.4,
+    "bootstrap_90": [
+     58.9,
+     86.5
+    ]
+   }
+  }
+ }
+}
