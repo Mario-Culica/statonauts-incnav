@@ -43,4 +43,17 @@
 <div class="jg-crit"><h2>Bonus: extension to other dimensions <small>max +5</small></h2>
 <div class="jg-row"><div class="jg-q">Which dimensions, which sources, how the method adapts, and why it is appropriate?</div><div class="jg-a">All five other dimensions: Data Use piloted on Romania; readouts with evidence for Meaningful Participation, Data Production (P1 40%, P2 20%), Governance (National Statistical Programme) and Financing (AMIF programme). <a href="data/team4/deliverables/5_BONUS_EXTENSION.md">Bonus file</a></div></div></div>
 <p class="footnote">Honest limits: human recoding by a second person is prepared in the app but not yet done; the open-data package with raw inputs is ready but not yet published; validation with a refugee organisation is proposed, not done.</p></section>
-</main><footer class="site-footer"><div><a class="wordmark" href="index.html">statonauts</a><p>Data that make people visible.</p></div><div><span>UNHCR Datathon 2026 · Romania</span><p>Independent exploratory analysis.</p><a href="data/provenance.json">File provenance</a><br><a href="juriu.html" lang="en">For the jury</a> · <a href="reproducere.html">Reproduction</a></div></footer><script src="lang.js" defer></script><script src="palette.js" defer></script><script src="reveal.js" defer></script><script src="data/asistent/judete.js" defer></script><script src="assistant.js" defer></script></body></html>
+</main><footer class="site-footer"><div><a class="wordmark" href="index.html">statonauts</a><p>Data that make people visible.</p></div><div><span>UNHCR Datathon 2026 · Romania</span><p>Independent exploratory analysis.</p><a href="data/provenance.json">File provenance</a><br><a href="juriu.html" lang="en">For the jury</a> · <a href="reproducere.html">Reproduction</a></div></footer><script src="lang.js" defer></script><script src="palette.js" defer></script><script>
+/* For the jury · the scoring sheet at a glance beside the title: the four criteria with their weights, each a link to its section. */
+(function () {
+  'use strict';
+  var crit = Array.prototype.slice.call(document.querySelectorAll('.jg-crit')), intro = document.querySelector('.page-intro');
+  if (!crit.length || !intro) return;
+  var rows = crit.map(function (c, i) { var h = c.querySelector('h2'), sm = h.querySelector('small'), w = sm ? sm.textContent.trim() : ''; c.id = c.id || 'criterion-' + (i + 1); return { id: c.id, t: h.firstChild.textContent.trim(), w: w, n: parseFloat(w) }; });
+  var main = rows.filter(function (r) { return /%$/.test(r.w); }), COL = ['#103c3b', '#0b6f60', '#3fa58c', '#9cc9b8'];
+  var box = document.createElement('nav'); box.className = 'jv-board'; box.setAttribute('aria-label', 'The scoring sheet');
+  box.innerHTML = '<div class="jv-h">The scoring sheet</div><div class="jv-stack" aria-hidden="true">' + main.map(function (r, i) { return '<i style="flex:' + r.n + ';background:' + COL[i % 4] + '"></i>'; }).join('') + '</div>' +
+    rows.map(function (r, i) { return '<a href="#' + r.id + '"><i style="background:' + (COL[i] || 'transparent') + '"></i><span>' + r.t + '</span><b>' + r.w + '</b></a>'; }).join('');
+  intro.classList.add('has-side'); intro.appendChild(box);
+})();
+</script><script src="reveal.js" defer></script><script src="data/asistent/judete.js" defer></script><script src="assistant.js" defer></script></body></html>

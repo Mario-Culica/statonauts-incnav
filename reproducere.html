@@ -71,6 +71,7 @@
       t(item(bad.length === 0, 'SHA-256 file fingerprints', 'Every imported file matches the register; modified files carry a note describing the change.', ok + ' / ' + P.files.length));
       files.textContent = (bad.length ? 'Do not match: ' + bad.join(', ') + '. ' : '') + (P.files.length - edited) + ' files identical to the team archive, ' + edited + ' modified and noted in data/provenance.json.';
       sum.textContent = pass === total ? 'All ' + total + ' checks passed.' : pass + ' of ' + total + ' checks passed.';
+      sum.classList.toggle('is-pass', pass === total); sum.classList.toggle('is-fail', pass !== total);
       status.textContent = 'Done · ' + new Date().toLocaleString('en-GB');
     } catch (err) {
       sum.textContent = 'The check could not run.'; status.textContent = 'Open the app through the local server (JSON files do not load directly from disk). ' + (err && err.message ? err.message : '');

@@ -2,7 +2,7 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 35.5.*
 
-## 2026-12-03 · Design: Key figures, Lab, Score a country, Observatory, Proposals, Explorer
+## 2026-12-03 · Design: Key figures, Lab, Score a country, Observatory, Proposals, Explorer, Jury, Sources, Reproduction
 
 - `cifre.html` (`cifre.js`): the 8 figures at a glance beside the title, with a colour per warning type; filter chips by warning type (with counts); each warning has an icon; where sources give the same unit, bars show this figure against the other sources, so a disagreement is visible at once.
 - `laborator.html` (`lab-viz.js`, new): three rings for I1–I3 beside the title and the score scale (categories, 90% interval, score) in the dark panel, both read from `rezultate_v2.json`; the score panel stays in view while the components scroll; every bar shows the 25 / 50 / 75 category thresholds.
@@ -10,6 +10,9 @@
 - `observator.html`: a status board beside the title (how many sources answer today, one line per source); the HTTP column shows a coloured label, with “no answer” when a source did not respond.
 - The score scale ticks sit exactly on the track ends on every page.
 - `politici.html`: each step of the path (35.5 → 86.3 → 92.7 → 100) has a bar and an arrow to the next; each proposal's Shapley contribution has a bar scaled to the largest one; the first column is wider.
+- `juriu.html`: the scoring sheet at a glance beside the title (the four criteria as a weighted bar, each a link to its section); weights shown as labels.
+- `surse.html` (`surse-viz.js`, new): the composition of the 333 evidence records beside the title (by status, as a bar and a legend that filters the list; the five largest sources).
+- `reproducere.html`: a pass or fail badge on the result; on phones the values wrap under the check instead of widening the page.
 - `explorator.html`: the language switch and search sit in the top bar instead of floating over the side menu, and the selected language is visible (the explorer did not define the brand colours; `modern.css` now does).
 - Checks: figures 0 problems, page errors 0 problems, properties 17/17, no horizontal overflow at 390 px.
 
