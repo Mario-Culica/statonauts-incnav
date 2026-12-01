@@ -7,13 +7,15 @@ Our method has three parts:
 
 None of these is specific to dissemination. Below is how each transfers, what we already tested, and which data sources we mapped. Our pilot dimension is **Data Dissemination**; this file covers the other five dimensions as an optional bonus:
 
-| Dimension | Status | Section |
-|---|---|---|
-| Data Use | piloted on Romania (H6) | 1 |
-| Meaningful Participation | readout with evidence | 2 |
-| Data Production | readout with an illustrative pilot (P1, P2) | 3 |
-| Governance and Standards | readout with evidence | 4 |
-| Data Financing | readout (feasibility) | 5 |
+| Dimension | Why we propose it | Status | Section |
+|---|---|---|---|
+| Data Use | Dissemination is only useful if published figures reach policy; our document corpus and rule-based extraction already exist | piloted on Romania (H6) | 1 |
+| Meaningful Participation | EGRISS asks that displaced persons take part in the data cycle; our pilot already found who sits on the relevant committees | readout with evidence | 2 |
+| Data Production | Our pilot showed statistics that are produced but not published (S3, S4), so the line between producing and releasing must be measurable | readout with an illustrative pilot | 3 |
+| Governance and Standards | The Romanian programme assigns IGI's statistics to Eurostat transmission, which explains the dissemination gap | readout with evidence | 4 |
+| Data Financing | Funding decides whether national releases can be sustained | readout (feasibility) | 5 |
+
+**No double counting.** The same piece of evidence may serve several dimensions, but each dimension scores it against its own question. "The National Statistical Programme plans only a press release for IGI's statistics" is a *mandate* fact under Governance; the missing national tables are a *release* fact under Dissemination. A fact is scored once per dimension, never twice within one.
 
 ## 1. Data Use (piloted)
 
@@ -24,6 +26,8 @@ None of these is specific to dissemination. Below is how each transfers, what we
 - **U2 Source traceability**: share of those statements that name a public source.
 - **U3 Official-statistics reliance**: share citing the national statistical system or Eurostat, rather than internal administrative counts.
 - **U4 Monitoring link**: share of action-plan targets that have a quantified indicator with a named data source.
+
+These statement-level measures describe *how well* statistics are used. The document-level ratio U (§6.1) answers the Background paper's factor, *whether* documents use them. Romania, four documents: **U2 = 3 of 24 statements (12.5%)**, **U3 = 2 of 24 (8.3%)**, all citing INS and none Eurostat. U1 and U4 are not computed: they need word counts per document and a coding of the action-plan targets, which we have not done.
 
 **Romania test (H6, corrected rule v2):**
 
@@ -67,7 +71,7 @@ The corrected rule (`analysis/data_use_rules.py`) matches the hand coding on tha
 **Evidence already collected:**
 - SEIS 2024 lists a national NGO (CNRR) among its producers (World Bank microdata catalogue, DDI metadata).
 - The RLO/CBO factsheet (November 2026) and the UNHCR Participatory Assessment 2025 document consultation.
-- **AMIF Monitoring Committee (member list v3, 2023):** UNHCR Romania is a full member, but no refugee-led or community-based organisation is, and neither is the national statistics office. This is a codable governance fact for a Participation indicator (formal seats held by representative organisations).
+- **AMIF Monitoring Committee (member list v3, 2023):** UNHCR Romania is a full member, but no refugee-led or community-based organisation is, and neither is the national statistics office. The committee is not a statistical process, so under the rule in §6.3 this fact is recorded under Governance, not in the Participation ratio.
 
 **Limit:** what is documented shows consultation more often than influence. A second test would need meeting records.
 
@@ -80,11 +84,9 @@ The corrected rule (`analysis/data_use_rules.py`) matches the hand coding on tha
 - The table-name search we ran on INS TEMPO (1,939 tables, 0 matches for asylum, refugee, protection or statelessness) is a direct, reproducible test.
 - The statistical test of H1 (an undocumented subpopulation) also applies to production. It shows the administrative source *can* separate Ukrainian applicants. That is a production capacity the dissemination does not reveal.
 
-**Proposed indicators:**
-- **P1, identifiability rate:** relevant sources that can identify the population directly or conditionally, divided by relevant sources;
-- **P2, direct identification rate:** sources that identify it by legal status, not by citizenship or country of birth, divided by relevant sources.
+**Proposed indicators:** the two ratios of §6.2, which follow the Background paper: **P-SURV** (censuses and household surveys) and **P-ADM** (administrative systems). Romania: P-ADM = 66.7% with proxies and 33.3% by legal status only; P-SURV is not reported because the survey questionnaires were not checked.
 
-**Illustrative Romania pilot (5 sources):**
+*First version, superseded by §6.2:* P1 (sources that can identify the population directly or conditionally) and P2 (sources that identify it by legal status). It counted INS TEMPO as a source, which §6.2 excludes, because a dissemination database is not a source.
 
 | Source | Identification | P1 | P2 |
 |---|---|---|---|
@@ -94,7 +96,7 @@ The corrected rule (`analysis/data_use_rules.py`) matches the hand coding on tha
 | Ministry of Education | indirect (citizenship) | no | no |
 | INS Tempo | none | no | no |
 
-P1 = 2 of 5 = 40%; P2 = 1 of 5 = 20%. The list must still be completed with INS surveys (labour force survey, EU-SILC) once their questionnaires are checked; we did not include what we did not verify.
+P1 = 2 of 5 = 40%; P2 = 1 of 5 = 20% (superseded; see §6.2). The list must still be completed with INS surveys (labour force survey, EU-SILC) once their questionnaires are checked; we did not include what we did not verify.
 
 **Data collected but not released (evidence for Production and Dissemination together):**
 - INS counts temporary protection holders in the resident population but does not publish how many (methodological note, 1.01.2025).
@@ -106,7 +108,7 @@ P1 = 2 of 5 = 40%; P2 = 1 of 5 = 20%. The list must still be completed with INS 
 
 **Sources:** SDG 17.18.2 (statistics law compliant with the Fundamental Principles); the Annual National Statistical Programme, approved each year by Government Decision; the statistics law (Law 226/2009); the European framework (Regulation (EC) 862/2007).
 
-**How the method transfers:** for each of the 13 basket statistics, code three items from the programme: is a producer named; is a national dissemination format stated (table, open data, calendar); is a release date set. Use the same 0–3 scale.
+**How the method transfers:** for each of the 6 core statistics (S1–S6; the 13 statistics of the channel diagnostic as an extended variant), code three items from the programme: is a producer named; is a national dissemination format stated (table, open data, calendar); is a release date set. Code each yes, partial or no, as in the dissemination coding sheet.
 
 **Romania evidence already verified:**
 - The 2025 Programme (Official Gazette no. 982 bis/24.10.2025, p. 281) has an IGI entry, “Statistics on migration and international protection”. Its objective is “collecting and transmitting data to EUROSTAT”, and its external beneficiary is Eurostat. For national dissemination it states only a press release.
@@ -120,7 +122,7 @@ P1 = 2 of 5 = 40%; P2 = 1 of 5 = 20%. The list must still be completed with INS 
 
 **Sources:** SDG 17.18.3 (national statistical plan fully funded and under implementation, PARIS21); the National AMIF Programme 2021–2027 and its annual performance reports; the National Statistical Programme, where a statistical work is listed.
 
-**How the method transfers:** the basket becomes a checklist: for each statistic, is there a funded line (in the statistical programme or in an EU-funded programme) and does the funded document cite a statistical source for its own figures?
+**How the method transfers:** the core statistics become a checklist: for each statistic, is there a funded line (in the statistical programme or in an EU-funded programme) and does the funded document cite a statistical source for its own figures?
 
 **Romania evidence already collected:** the National AMIF Programme 2021–2027 contains 8 statistical claims, none with a source (Data Use test above). Funding for migration and asylum statistics is not visible at the level of individual outputs.
 
@@ -197,8 +199,8 @@ Background paper factor: “proportion of relevant national statistical processe
 ## Why the approach transfers
 
 - **Same unit of evidence everywhere:** a source row with URL, date and status.
-- **Same coding scale everywhere:** 0–3 with written criteria, designed for two independent coders and κ (the second human coding is still pending).
-- **Same statistical toolkit:** exact tests and intervals suited to small n, Holm correction, and a Monte Carlo for weights and thresholds.
+- **Same coding logic everywhere:** yes, partial or no with written criteria and the evidence attached, unknown = 0.5 with bounds, designed for two independent coders and κ (the second human coding is still pending).
+- **Same statistical toolkit:** exact tests and intervals suited to small n, Holm correction, and a Monte Carlo with Sobol indices for weights and thresholds.
 - **Country-agnostic access:** CKAN portals, SDMX APIs and the UNHCR API exist in many countries. Only the list of national channels changes.
 
 ## Key assumptions

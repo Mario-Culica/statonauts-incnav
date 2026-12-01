@@ -2,6 +2,14 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 35.5.*
 
+## 2026-12-01 · Bonus extension reviewed (chapter 5)
+- `5_BONUS_EXTENSION.md`, no new data collected:
+  - Each proposed dimension now says why it is proposed; a no-double-counting rule added (one fact is scored once per dimension, against that dimension's question).
+  - Participation: the AMIF Monitoring Committee is recorded under Governance, as §6.3 already required (the two sections contradicted each other).
+  - Production: the §6.2 ratios (P-SURV, P-ADM) are the proposal; the first P1/P2 version, which counted INS TEMPO as a source, is marked as superseded.
+  - Data Use: the link between the document-level U and the statement-level U1–U4 explained; U2 = 3 of 24 (12.5%) and U3 = 2 of 24 (8.3%) stated, U1 and U4 marked as not computed.
+  - Governance and Financing coded on the 6 core statistics (the 13 of the channel diagnostic as an extended variant); "same 0–3 scale" replaced by the v2.2 coding logic and Sobol.
+
 ## 2026-12-01 · Replication documentation reviewed (chapter 4)
 - **New tool:** `analysis/v2/score_coding_sheet_v2.py` scores any country from a filled v2.2 coding sheet (CSV), without editing code, and reports the bounds for unknown values. On the filled Romania, Bulgaria and Poland sheet it reproduces `rezultate_v2.json` exactly (35.5, 43.0, 68.3, every component and both bounds). Test: `tests/test_score_coding_sheet_v2.py` (5 of 5 pass, including a perfect country = 100 and an empty one = 0).
 - `4_REPLICATION.md`: part B ("apply to another country") rewritten on v2.2; it described v1 (D3 capped at D1, one 30-day threshold, licence in D5, D6 with 0.25 points, D7 with "the NSO publishes"). Each step now gives the v2.2 formula, the coding-sheet columns and a Romania example. The structure line corrected (score = mean of the 3 indicators). Pipeline table completed with the v2.2 and other scripts; expected v2.2 results stated. Test table aligned (H4 deterministic bound, H7 Sobol on v2.2). The reference to an "Assess a country" app section, which does not exist in this app, removed.
