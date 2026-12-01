@@ -1,0 +1,81 @@
+/* Statonauts · dark theme. Turned on by theme.js (html[data-theme="dark"]); the choice is remembered.
+   It redefines the colour variables and gives every light surface a dark one. Charts drawn as images keep their colours. */
+html[data-theme="dark"]{
+  --bg:#0c1719;--surface:#13262a;--ink:#e2edeb;--muted:#9ab3b0;--line:#25393d;
+  --green:#4fbd9c;--dark:#081113;--mint:#b8e8cf;--warm:#e08a63;
+  --st-line:#25393d;--st-line-strong:#3a5558;
+  --sf:#13262a;--sf2:#183034;--sf3:#1d383d;
+  color-scheme:dark;background:var(--bg);color:var(--ink)
+}
+html[data-theme="dark"] body{background:var(--bg);color:var(--ink)}
+html[data-theme="dark"] :is(.feature-card,.info-card,.analysis-card,.evidence-card,.fix-item,.chart-card,.panel,.route-grid>a,.report-notes>article,.kf-card,.kf-index a,.kf-chips button,.lab-ring,.nav-menu,.pl-board,.sv-board,.jv-board,.mv-tree,.ob-board,.ev-tools,.ev-result,.ev-section,.lx-card,.ob-card,.pp-phase,.rp-list li,.jg-key>div,.pal-in,.subnav a,.simulation-result,.skip,.table-scroll,.sta-tools .lang-switch,.pal-btn,.button.secondary,.pl-card,.ua-page .info-card,.cv-layer,.method-table){background:var(--sf)!important;border-color:var(--line)!important;color:var(--ink)}
+html[data-theme="dark"] .teal-card{background:var(--sf2)!important}
+html[data-theme="dark"] :is(input,select,textarea){background:var(--sf2)!important;border-color:var(--line)!important;color:var(--ink)!important}
+html[data-theme="dark"] :is(table,th,td){border-color:var(--line)!important}
+html[data-theme="dark"] :is(thead th,th[scope="row"],tbody th,.pp-table tbody th){background:var(--sf2)!important;color:var(--ink)!important}
+html[data-theme="dark"] tbody tr:nth-child(even) td{background:rgba(255,255,255,.015)}
+html[data-theme="dark"] .site-header{background:var(--bg)}
+html[data-theme="dark"] .site-header.is-scrolled{box-shadow:0 1px 0 var(--line)}
+html[data-theme="dark"] :is(.site-header nav>a:hover,.nav-group summary:hover,.nav-group[open] summary,.site-header nav .nav-menu a:hover){background:var(--sf2);color:var(--ink)}
+html[data-theme="dark"] .site-header nav .nav-menu a{color:var(--ink)}
+html[data-theme="dark"] .site-header nav .nav-menu a[aria-current]{background:var(--sf3)}
+html[data-theme="dark"] .logo{background:#1b3a37}
+html[data-theme="dark"] .wordmark{color:var(--ink)}
+html[data-theme="dark"] :is(h1,h2,h3){color:var(--ink)}
+html[data-theme="dark"] :is(.page-intro h1 em,.hero-copy h1 em){color:var(--green)}
+html[data-theme="dark"] .landing-hero{background:#0f2a29}
+html[data-theme="dark"] .finding-band,html[data-theme="dark"] .dark-section{background:#0f2a29}
+html[data-theme="dark"] :is(.notice,.method-callout,.lang-note){background:#132b27!important;color:var(--ink)!important}
+html[data-theme="dark"] .kf-warn{background:#2a2215!important;color:var(--ink)}
+html[data-theme="dark"] .kf-warn:is(.wrong-if-misread,.conflict){background:#2d1914!important}
+html[data-theme="dark"] .kf-warn.missing-nationally{background:#18202c!important}
+html[data-theme="dark"] .kf-warn.protection{background:#221a2e!important}
+html[data-theme="dark"] .kf-cmp>div{background:var(--sf2)!important}
+html[data-theme="dark"] .kf-cmp>div.is-self{background:#163a33!important}
+html[data-theme="dark"] :is(.meter,.gb-row,.pp-meter,.pp-gbar,.lab-ring .tr){background:#22383b;stroke:#22383b}
+html[data-theme="dark"] .meter::after{background:linear-gradient(90deg,transparent calc(25% - .5px),var(--sf) calc(25% - .5px) calc(25% + .5px),transparent calc(25% + .5px) calc(50% - .5px),var(--sf) calc(50% - .5px) calc(50% + .5px),transparent calc(50% + .5px) calc(75% - .5px),var(--sf) calc(75% - .5px) calc(75% + .5px),transparent calc(75% + .5px))}
+html[data-theme="dark"] .ss-track{background:linear-gradient(90deg,#4a2a22 0 25%,#46381f 25% 50%,#1f3d33 50% 75%,#245041 75%)}
+html[data-theme="dark"] .ss-mark{background:#fff;box-shadow:0 0 0 2px var(--bg)}
+html[data-theme="dark"] .pl-track{background:linear-gradient(90deg,#4a2a22 0 25%,#46381f 25% 50%,#1f3d33 50% 75%,#245041 75%)}
+html[data-theme="dark"] :is(.kf-bar,.sv-org i,.mv-d i,td.pl-cellbar i){background-color:#22383b}
+html[data-theme="dark"] .mv-i{background:#163a33}
+html[data-theme="dark"] .mv-d{border-color:var(--line)}
+html[data-theme="dark"] .jg-crit h2 small{background:#163a33}
+html[data-theme="dark"] .kf-chips button[aria-pressed="true"],html[data-theme="dark"] .ev-seg .button[aria-pressed="true"]{background:var(--green)!important;color:#08201c!important}
+html[data-theme="dark"] .button:not(.secondary):not(.ghost):not(.mint){background:#1f7d6c;border-color:#1f7d6c}
+html[data-theme="dark"] .ev-cat[data-cat="low"]{background:#3a2c17;color:#f0c891}
+html[data-theme="dark"] .ev-cat[data-cat="very-low"]{background:#3d1f18;color:#f2a58e}
+html[data-theme="dark"] .ev-cat:is([data-cat="high"],[data-cat="very-high"]){background:#163a33;color:var(--mint)}
+html[data-theme="dark"] .ob-pill.is-ok{background:#163a33;color:var(--mint)}
+html[data-theme="dark"] .ob-pill.is-bad{background:#3d1f18;color:#f2a58e}
+html[data-theme="dark"] .ob-src{border-color:var(--line)}
+html[data-theme="dark"] .ob-src small{color:var(--mint)}
+html[data-theme="dark"] .ob-src.is-bad small{color:#f2a58e}
+html[data-theme="dark"] code{background:#1b2f33;color:#cfe3df}
+html[data-theme="dark"] a{color:#7fd3b9}
+html[data-theme="dark"] .button,html[data-theme="dark"] .button.secondary{color:var(--ink)}
+html[data-theme="dark"] .button.mint{color:#0b2a26}
+html[data-theme="dark"] img:not([src$=".svg"]){filter:brightness(.92)}
+html[data-theme="dark"] .analysis-card figure img,html[data-theme="dark"] .chart-card img{background:#fff;border-radius:6px}
+html[data-theme="dark"] .pal{background:rgba(0,0,0,.6)}
+html[data-theme="dark"] .pal-in li[aria-selected="true"]{background:var(--sf3)}
+html[data-theme="dark"] .kf-toast{background:var(--mint);color:#08201c}
+html[data-theme="dark"] .trust-strip b{color:var(--muted)}
+html[data-theme="dark"] .status-pill{border-color:rgba(184,232,207,.35)}
+/* theme switch */
+.sta-theme{display:grid;place-items:center;width:34px;height:32px;border:1px solid var(--st-line,#d9e3e3);border-radius:8px;background:#fff;color:var(--muted,#5b7074);cursor:pointer;flex-shrink:0;transition:border-color .15s,color .15s}
+.sta-theme:hover{color:var(--ink);border-color:var(--st-line-strong,#b9cbca)}
+.sta-theme svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+html[data-theme="dark"] .sta-theme{background:var(--sf);color:var(--mint)}
+html:not([data-theme="dark"]) .sta-theme .sun,html[data-theme="dark"] .sta-theme .moon{display:none}
+@media (prefers-reduced-motion:no-preference){html.sta-theme-anim,html.sta-theme-anim *{transition:background-color .3s,color .3s,border-color .3s!important}}
+html[data-theme="dark"] .map-callout{background:var(--sf2);color:var(--ink);box-shadow:0 20px 40px rgba(0,0,0,.4)}
+html[data-theme="dark"] .site-header nav>a:not([aria-current]),html[data-theme="dark"] .nav-group summary:not(.is-current){color:var(--muted)}
+html[data-theme="dark"] .sta-tools .lang-switch button[aria-pressed="true"]{background:var(--sf3)!important;color:var(--mint)!important}
+html[data-theme="dark"] .score-feature{background:#0f2a29}
+html[data-theme="dark"] .site-footer a{color:var(--muted)}
+html[data-theme="dark"] .report-sidebar a:is(.active,.is-active,[aria-current]){background:var(--sf3)!important;color:var(--mint)!important}
+html[data-theme="dark"] :is(.sta-toc-btn,.sta-toc ol,.sta-top,.sta-keys-in){background:var(--sf)!important;color:var(--ink);border-color:var(--line)}
+html[data-theme="dark"] .sta-toc a.on{background:var(--sf3)}
+html[data-theme="dark"] kbd{background:var(--sf2);border-color:#3a5558;color:var(--ink)}
+html[data-theme="dark"] .sta-keys dl>div{border-color:var(--line)}

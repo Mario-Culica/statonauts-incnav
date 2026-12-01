@@ -2,6 +2,14 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 35.5.*
 
+## 2026-12-03 (later) · New features: dark theme, page contents, shortcuts, figure images
+
+- **Dark theme** on every page (`theme.css`, switch in the header next to the language; the choice is remembered). The explorer keeps its own switch.
+- **“On this page”** (`product.js`): on long pages a list of the sections follows you and marks where you are (left margin on wide screens, a button on smaller ones); a **back-to-top** button appears after scrolling.
+- **Keyboard shortcuts**: `?` lists them; `T` switches the theme; `G` then `H` / `F` / `L` opens Home, Key figures or the Lab; `J` / `K` jumps to the next or previous section; `Ctrl K` and `/` search as before. In EN, RO and UA.
+- **Key figures as images**: each card has “Image (PNG)”, a 1200 × 675 picture with the question, the number, the period, the warning and the source, ready for a report or a post.
+- Checks: figures 0 problems, page errors 0 problems, properties 17/17, no horizontal overflow at 390 px on 13 pages.
+
 ## 2026-12-03 · Design: Key figures, Lab, Score a country, Observatory, Proposals, Explorer, Jury, Sources, Reproduction, Pilot, Methodology
 
 - `cifre.html` (`cifre.js`): the 8 figures at a glance beside the title, with a colour per warning type; filter chips by warning type (with counts); each warning has an icon; where sources give the same unit, bars show this figure against the other sources, so a disagreement is visible at once.
