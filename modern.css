@@ -2,6 +2,8 @@
    Quiet and precise, like a statistical bulletin: hairline borders, flat surfaces, tabular figures,
    one accent colour and no decorative motion. Loaded after public.css; it does not change page structure. */
 :root{
+  /* the same brand colours as public.css, for pages that do not load it (the explorer) */
+  --dark:#103c3b;--green:#0b6f60;--mint:#b8e8cf;--warm:#b45e3d;
   --st-radius:10px;
   --st-radius-sm:8px;
   --st-line:#d9e3e3;
@@ -71,7 +73,7 @@ p,li{text-wrap:pretty}
 /* language switch and search button (injected by lang.js / palette.js) */
 .sta-tools .lang-switch{border-radius:8px;border-color:var(--st-line);padding:2px}
 .sta-tools .lang-switch button{border-radius:6px;padding:6px 8px;color:var(--muted)}
-.sta-tools .lang-switch button[aria-pressed="true"]{background:var(--dark);color:#fff}
+.sta-tools .lang-switch button[aria-pressed="true"]{background:var(--dark,#103c3b);color:#fff}
 .sta-tools .pal-btn{border-radius:8px;border-color:var(--st-line);padding:7px 10px}
 .sta-tools .pal-btn:hover{border-color:var(--st-line-strong);color:var(--ink)}
 
@@ -334,3 +336,20 @@ p code,li code{overflow-wrap:anywhere}
   .ev-seg .button:nth-child(1){border-radius:8px 0 0 0;margin-left:0}.ev-seg .button:nth-child(2){border-radius:0 8px 0 0}
   .ev-seg .button:nth-child(3){border-radius:0 0 0 8px;margin-left:0}.ev-seg .button:nth-child(4){border-radius:0 0 8px 0}
 }
+
+/* ---------- Proposals: the path and the contributions ---------- */
+.pp-phases{margin-top:28px!important;gap:22px!important}
+.pp-phase{border-radius:12px!important;position:relative}
+.pp-phase .num{font-weight:800!important;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.pp-meter{height:6px;border-radius:3px;background:#e4eceb;overflow:hidden;margin:4px 0 6px}
+.pp-meter i{display:block;height:100%;border-radius:3px;background:var(--green);transform-origin:left;animation:kf-grow2 1s var(--st-ease) both}
+.pp-phase.base .pp-meter i{background:var(--warm)}
+@keyframes kf-grow2{from{transform:scaleX(0)}to{transform:none}}
+@media (prefers-reduced-motion:reduce){.pp-meter i{animation:none}}
+@media (min-width:1000px){
+  .pp-phase+.pp-phase::before{content:"→";position:absolute;left:-19px;top:64px;width:16px;text-align:center;color:var(--muted);font-size:15px}
+}
+.pp-table tbody th{min-width:210px}
+.pp-table td.gain{white-space:nowrap}
+.pp-gbar{display:block;margin-top:8px;height:6px;border-radius:3px;background:#e4eceb;overflow:hidden;min-width:90px}
+.pp-gbar i{display:block;height:100%;background:var(--green);border-radius:3px}

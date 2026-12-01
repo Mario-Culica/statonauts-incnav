@@ -22,11 +22,11 @@
     box.className = 'lang-switch'; box.setAttribute('role', 'group'); box.setAttribute('aria-label', 'Language');
     box.innerHTML = LANGS.map(function (l) { return '<button type="button" lang="' + l[0] + '" data-lang="' + l[0] + '" title="' + l[2] + '"' + (l[0] === cur ? ' aria-pressed="true"' : ' aria-pressed="false"') + '>' + l[1] + '</button>'; }).join('');
     box.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b || b.dataset.lang === cur) return; localStorage.setItem('sta-lang', b.dataset.lang); var u = new URL(location.href); u.searchParams.delete('lang'); location.replace(u.href); });
-    var header = document.querySelector('.site-header');
+    var header = document.querySelector('.site-header') || document.querySelector('.top-actions');
     var tools = document.createElement('div'); tools.className = 'sta-tools'; tools.appendChild(box);
     if (header) header.appendChild(tools); else { tools.classList.add('floating'); document.body.appendChild(tools); }
     var st = document.createElement('style');
-    st.textContent = '.sta-tools{display:inline-flex;gap:8px;align-items:center;margin-left:10px;flex-shrink:0}.sta-tools.floating{position:fixed;left:14px;bottom:14px;z-index:60}.lang-switch{display:inline-flex;gap:2px;padding:3px;border:1px solid var(--line,#d3dee1);border-radius:99px;background:#fff;flex-shrink:0}.lang-switch button{border:0;background:transparent;font:700 11.5px/1 inherit;letter-spacing:.5px;padding:6px 8px;border-radius:99px;cursor:pointer;color:#4f656c}.lang-switch button[aria-pressed="true"]{background:var(--green,#0c6a66);color:#fff}.lang-note{max-width:1230px;margin:14px auto 0;padding:10px 14px;border-radius:8px;background:#eef6f2;font-size:13.5px;color:#10242a;width:calc(100% - 12%)}';
+    st.textContent = '.sta-tools{display:inline-flex;gap:8px;align-items:center;margin-left:10px;flex-shrink:0}.sta-tools.floating{position:fixed;left:14px;bottom:14px;z-index:60}.lang-switch{display:inline-flex;gap:2px;padding:3px;border:1px solid var(--line,#d3dee1);border-radius:99px;background:#fff;flex-shrink:0}.lang-switch button{border:0;background:transparent;font:700 11.5px/1 inherit;letter-spacing:.5px;padding:6px 8px;border-radius:99px;cursor:pointer;color:#4f656c}.lang-switch button[aria-pressed="true"]{background:#103c3b;color:#fff}.lang-note{max-width:1230px;margin:14px auto 0;padding:10px 14px;border-radius:8px;background:#eef6f2;font-size:13.5px;color:#10242a;width:calc(100% - 12%)}';
     document.head.appendChild(st);
   }
 
