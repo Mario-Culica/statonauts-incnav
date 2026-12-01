@@ -9,6 +9,8 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 V2 = os.path.join(ROOT, "data", "team4", "analysis", "v2")
 sys.path.insert(0, V2)
+if os.name == "nt":  # Windows: paths over 260 characters need the \\?\ form
+    V2 = "\\\\?\\" + os.path.abspath(V2)
 from score_coding_sheet_v2 import CORE, FIND5, META6, score_country  # noqa: E402
 
 rows = list(csv.DictReader(open(os.path.join(V2, "coding_sheet_v2_RO_BG_PL_ai_assisted.csv"), encoding="utf-8-sig")))

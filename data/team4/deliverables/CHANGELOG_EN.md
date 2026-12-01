@@ -2,6 +2,13 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 35.5.*
 
+## 2026-12-02 (later) · Third check of the UNHCR pages and the IGI press releases; AUD-34 corrected
+- **AUD-34 corrected:** the July 2024 break in the UNHCR “recorded” series does have a published reason, in the “Population Movement Trends” dashboard on the Romania page (data.unhcr.org/en/dataviz/399): since Schengen accession for air and sea travel, the number of refugees present can no longer be calculated from border crossings. The note gives no date and is not linked to the series. Corrected in `AUDIT_REPORT.md` and on the methodology page.
+- **IGI press releases of 14.09 and 28.10.2026** (asylum applications Jan–Aug 935 and Jan–Sep 1,369) are now in the source text of the RO S1 full-population release. They are year-to-date totals, so, as for the January release, they add no monthly period: **the score stays 35.5** (an earlier estimate of +0.2 counted them under a looser rule and was wrong).
+- **RO S6 licence:** the INS website declares reuse under the open government licence, but the census website that hosts table 1.18 declares none; the code stays unknown, with the new evidence in its source text.
+- **Source register (`cod/registru_surse.md`):** new section with the UNHCR temporary-protection breakdowns by age, sex and top non-Ukrainian nationalities (from IGI data, not published nationally), the Border Police movement figures, the regional table, and the PDFs not read yet.
+- **Bug fixed:** `metodologie_v2.py` could not open the coding sheet on Windows when the path is longer than 260 characters and silently used the embedded codes; it now reads the sheet (0 codes differ; `rezultate_v2.json` byte-identical). `tests/test_score_coding_sheet_v2.py` had the same path problem on Windows and now passes there too (5 of 5).
+
 ## 2026-12-02 · Errors on every page; county names linked to the sources
 - **New check:** `scripts/check_pages_errors.py` loads the 25 pages of the site, clicks every county on the explorer map (48 shapes) and every IncNav-X tab (15), and reports JavaScript errors, console errors and failed requests. Result: 0 problems.
 - **Fixed:** the missing site icon (`favicon.ico`, a 404 on the first page loaded) and the adjudication page, which asked for a saved adjudication that does not exist yet; it now checks the file list first.

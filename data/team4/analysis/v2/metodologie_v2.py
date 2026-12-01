@@ -93,7 +93,7 @@ RO = {
         "S1": {"p": 1, "f": 1, "lic": 1, "lag": 14, "reg": 1.0, "t": tim(14, 1.0), "d4": {"sex": "yes", "age": "partial", "cit": "no", "loc": "no", "dis": "no"},
                "cov": round(1122 / 2915, 3),  # sheet CA covers 1,122 of 2,915 applications (Eurostat), Nov 2024–Oct 2026 (results.json, series_asylum)
                "full": {"f": 0, "lic": 0, "lag": 20, "reg": 0, "d4": {"sex": "no", "age": "no", "cit": "no", "loc": "no", "dis": "no"},
-                        "sursa": "comunicatul IGI din 20.01.2026: 1.200 de cereri în 2025 (total, fără serie lunară, fără defalcări; site „Copyright”)"},
+                        "sursa": "comunicatele IGI din 20.01.2026 (1.200 de cereri în 2025), 14.09.2026 (935 în ian.–aug. 2026, din care 466 ale ucrainenilor) și 28.10.2026 (1.369 în ian.–sep. 2026): totaluri anuale sau cumulate de la începutul anului, fără serie lunară, fără defalcări; site „Copyright”. Ca la comunicatul din ianuarie, totalurile cumulate nu se numără ca perioade lunare (regularitate 0); întârzierea mediană 20 de zile (20, 14, 28)"},
                "sursa": "data.gov.ro, foaia CA (CC-BY-4.0 în catalogul CKAN); întârziere mediană 14 zile, 24/24 luni; acoperă doar 38,5% din cereri; analiza IGI 2025 nu dă cererile pe cetățenii"},
         "S2": {"p": 1, "f": 0, "lic": 0, "lag": 105, "reg": 1 / 8, "t": tim(105, 1 / 8), "d4": {"sex": "no", "age": "no", "cit": "no", "loc": "no", "dis": "no"},
                "sursa": "doar Evaluarea IGI 2024 (PDF creat pe 15.04.2025, ≈105 zile după anul de referință; 1 publicare din 8 trimestre așteptate); decizii doar pe tip; site „Copyright © DGCTI”, fără licență deschisă"},
@@ -104,7 +104,7 @@ RO = {
                         "sursa": "stocul apare doar în Evaluarea IGI 2024 (162.147, PDF din 15.04.2025); analiza 2025 (21.05.2026) dă doar cumulul 201.890"},
                "sursa": "data.gov.ro, foaia PT (CC-BY-4.0): permise emise lunar, nu stocul; cetățenia nu se aplică"},
         "S6": {"p": 1, "f": 1, "lic": U, "lag": None, "reg": 0, "t": 0.0, "d4": {"sex": "yes", "age": "no", "cit": "n/a", "loc": "yes", "dis": "no"},
-               "sursa": "recensământul 2021, tabelul 1.18 (pe sexe și județe); nicio publicare națională în fereastră (Eurostat primește anual cifra de la INS); licența site-ului INS neverificată"},
+               "sursa": "recensământul 2021, tabelul 1.18 (pe sexe și județe); nicio publicare națională în fereastră (Eurostat primește anual cifra de la INS); licența neconfirmată: site-ul INS (insse.ro/cms/ro/content/copyrightro-0) permite reutilizarea „conform licenței pentru o guvernare deschisă”, dar site-ul recensământului, unde e tabelul, nu declară nicio licență (verificat pe 01.12.2026); rămâne necunoscut"},
     },
     "meta": {"pop": "no", "concept": "partial", "period": "yes", "producer": "yes", "date": "yes", "method": "no"},
     "meta_corectitudine": "pop testat și greșit (H1: foaia CA are doar ucraineni, titlul nu spune); concept parțial (H2: „cumulat” prezentat ca beneficiari); celelalte elemente nu au un test de corectitudine",
@@ -164,6 +164,9 @@ TARI = {"RO": RO, "BG": BG, "PL": PL}
 # the change is printed. Regenerate the sheet from coduri_v2.json with export_fisa_codare_v2.py only to start a new sheet.
 def apply_sheet(tari, path):
     import csv
+    # Windows: a path over 260 characters needs the \\?\ form, or the sheet is taken as missing
+    if os.name == "nt" and not path.startswith("\\\\?\\"):
+        path = "\\\\?\\" + os.path.abspath(path)
     if not os.path.exists(path):
         print("coding sheet not found, embedded codes used:", path)
         return []
