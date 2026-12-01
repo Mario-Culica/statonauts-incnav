@@ -21,6 +21,13 @@
 - **Human-validation guides (English):** removed the Romanian button labels that no longer exist in the translated lab.
 - **Privacy:** personal fields of dataset maintainers removed from the archived Ukrainian and Serbian portal responses; `international.py` now redacts them on save.
 
+## 2026-12-01 · Code review: Python 3.9 fix, cross-platform checks, continuous integration
+- **Bug:** `scripts/build_analysis.py` used an f-string valid only from Python 3.12 (PEP 701), although the documents require Python ≥ 3.9. Fixed; every Python file now compiles on 3.9, and the rebuilt `analiza.html` is byte-identical.
+- **Cross-platform browser checks:** `scripts/check_pages_errors.py` and `tests/test_v2_proprietati.py`, like `verify_app_figures.py`, take `VERIFY_BROWSER` (Edge by default; Chrome or Chromium on macOS and Linux).
+- **Continuous integration:** `.github/workflows/checks.yml` (GitHub Actions, every push and pull request; no raw data needed). Python 3.9 and 3.12 on Ubuntu 24.04: all files compile, the v2.2 scores are recomputed and must equal the committed files, coding-sheet scorer, IncNav-X tests. Node 20: `tests/team4.test.cjs`, run for the first time. Chromium: app figures, page errors, v2.2 properties. All 4 jobs pass.
+- **Node test fixed:** the SHA-256 test hashed raw bytes, while the register and `reproducere.html` normalise CRLF to LF in text files; the test now uses the same rule (it failed on CSV files saved on Windows).
+- `REPRODUCIBILITY_REPORT.md`, `README.md` and `4_REPLICATION.md`: the "not tested on Linux / Python 3.9 / Node" statements replaced by what CI and the macOS run now cover; the full pipeline with raw data remains tested on Windows only.
+
 ## 2026-12-01 · App reviewed against the revised chapters
 - Checked first: all 20 pages pass `scripts/verify_app_figures.py` (v2.2 values, no unlabelled older value, no page error) and no internal link is broken.
 - `politici.html`: the proposals table showed v1 gains; it now shows the v2.2 Shapley contribution of the interventions in each proposal (`incnav_x/results/twin.json`; values add up to 64.5 = 100 − 35.5), with a table of all 20 interventions.

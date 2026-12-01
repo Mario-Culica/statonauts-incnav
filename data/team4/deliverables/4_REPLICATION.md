@@ -143,4 +143,4 @@ Holm correction is applied across the family of 8 tests (H1 is post-hoc): `analy
 - Eurostat revises data, so values may differ from ours after 24.11.2026.
 - Some national websites block automated access (403/502). Log each failure with a timestamp and retry from a browser.
 - Partial codes and the correctness of metadata need judgement. Use two coders and report κ.
-- Tested on Windows 11 with Python 3.12 only (`REPRODUCIBILITY_REPORT.md`).
+- The full pipeline with raw data was tested on Windows 11 with Python 3.12. Everything that needs no raw data runs in CI on Linux (Python 3.9 and 3.12, Node, Chromium) and was run on macOS (Python 3.9); see `REPRODUCIBILITY_REPORT.md`.

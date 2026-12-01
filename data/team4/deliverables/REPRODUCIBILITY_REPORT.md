@@ -17,6 +17,8 @@ Everything below was executed, not planned. Step-by-step log of the full run: `a
 | **IncNav-X, clean copy** | `python scripts/e2e_incnavx.py`: copies the inputs to a short temporary path without any IncNav-X results, runs `integrate.py` in full and the tests | exit 0, identical results for RO, BG and PL, identical integration, 35/35 tests (`incnav_x/results/e2e.json`) |
 | Errors on every page | `python scripts/check_pages_errors.py` (local server on port 8770) | 25 pages, 48 map counties and 15 IncNav-X tabs: no JavaScript error, no console error, no failed request |
 | Figures shown in the app | `python scripts/verify_app_figures.py` (local server on port 8770) | 20 pages: every headline figure matches `rezultate_v2.json`; no older value shown without a version label; no page errors |
+| **Continuous integration, Linux** | `.github/workflows/checks.yml` (GitHub Actions, every push and pull request): Ubuntu 24.04 with Python 3.9 and 3.12; Node 20; Chromium | all 4 jobs pass (1 Dec 2026): every Python file compiles; the v2.2 scores are recomputed and identical to the committed files; coding-sheet scorer 5/5; IncNav-X 35/35; `node --test tests/team4.test.cjs` 5/5, including the SHA-256 register; app figures, page errors and v2.2 properties 17/17 in Chromium |
+| macOS (local) | Python 3.9.6, Chrome (`VERIFY_BROWSER=chrome`) | every Python file compiles; `metodologie_v2.py` reproduces `rezultate_v2.json` byte for byte; IncNav-X 35/35; coding-sheet scorer 5/5; page errors 0; app figures 0 problems; properties 17/17 |
 | English charts | the 28 analysis charts were regenerated with English labels in an isolated copy | the 30 JSON and CSV results written by the scripts were byte-identical to the repository's |
 | Validation metrics | `analysis/validare/calculeaza_validare.py` on a throw-away test file | Cohen κ 0.7528 and weighted κ 0.7343 identical to scikit-learn; test file deleted |
 
@@ -28,8 +30,7 @@ Everything below was executed, not planned. Step-by-step log of the full run: `a
 
 ## 3. Not tested (stated, not hidden)
 
-- Linux / macOS and Python versions other than 3.12.
-- `node tests/team4.test.cjs`: Node.js is not installed on the test machine. The same checks run in the browser on `audit.html` and `reproducere.html`.
+- The full pipeline with the raw data (`run_all.sh`) on Linux or macOS: CI runs everything that needs no raw data (v2.2 scores, tests, every page), but the raw-data snapshot is not in the repository.
 - Reproduction by a person outside the team (the colleague handover in `FOR_COLLEAGUE_EN.md` is the first such test).
 - The 3 UNHCR documents in the NLP corpus were first received from the UNHCR team; all three are also public on data.unhcr.org (documents 99537, 119560, 124993; identical SHA-256, checked 29.11.2026), so anyone can reproduce the full 116-document corpus.
 
