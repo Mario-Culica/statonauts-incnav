@@ -17,7 +17,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parent.parent
 BASE = "http://localhost:8770/"
 V2 = json.loads((ROOT / "data/team4/analysis/v2/rezultate_v2.json").read_text(encoding="utf-8"))
-PAGES = ["index.html", "explorator.html", "laborator.html", "analiza.html", "surse.html", "metodologie.html",
+PAGES = ["index.html", "explorator.html", "laborator.html", "evaluare.html", "fisa.html?tara=RO", "fisa.html?tara=BG", "fisa.html?tara=PL", "analiza.html", "surse.html", "metodologie.html",
          "politici.html", "incnavx.html", "pilot.html", "reproducere.html", "audit.html", "juriu.html",
          "recodare.html", "ua.html", "validare/utilizatori.html", "validare/index.html",
          "mentor/indicatori_explicati.html", "mentor/intalnire_mentor.html",
@@ -38,6 +38,10 @@ REQUIRE = {
     "laborator.html": [("RO score", f1(ro["scor"]))] + comps + chan + [("RO interval", EXPECT["RO interval"])],
     "metodologie.html": [("RO score", f1(ro["scor"]))] + chan,
     "politici.html": [(f"Shapley #{x['interventie']}", f"+{x['Shapley_S']:.2f}") for x in TW if x["Shapley_S"]],
+    "evaluare.html": [("RO score", f1(ro["scor"]))] + comps,
+    "fisa.html?tara=RO": [("RO score", f1(ro["scor"])), ("RO interval", EXPECT["RO interval"])] + comps,
+    "fisa.html?tara=BG": [("BG score", f1(V2["tari"]["BG"]["scor"]))] + [(k, f1(v)) for k, v in V2["tari"]["BG"]["componente"].items()],
+    "fisa.html?tara=PL": [("PL score", f1(V2["tari"]["PL"]["scor"]))] + [(k, f1(v)) for k, v in V2["tari"]["PL"]["componente"].items()],
     "juriu.html": [("RO score", f1(ro["scor"])), ("RO interval", EXPECT["RO interval"]), ("P(>=50)", f"{ro['P_peste_50']:.2f}")],
 }
 LABEL = re.compile(r"v1|v2\b|v2\.1|baseline|histor|earlier|previous|before|old|was |withdrawn|archiv|record", re.I)

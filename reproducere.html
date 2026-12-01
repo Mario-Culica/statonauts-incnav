@@ -9,13 +9,14 @@
 .rp-sum{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(22px,2.6vw,32px);margin:0 0 16px}
 .rp-bar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:0 0 18px}
 #rpFiles{margin-top:10px;font-size:14px;color:var(--muted,#5b7074)}
-</style></head><body><a class="skip" href="#content">Skip to content</a><header class="site-header"><a class="wordmark" href="index.html"><span class="logo" aria-hidden="true">s·</span>statonauts</a><nav aria-label="Main navigation"><a href="index.html" >Home</a><a href="explorator.html" >Explorer</a><a href="laborator.html" >Statonauts Lab</a><a href="analiza.html">Analysis</a><a href="surse.html" >Sources</a><a href="metodologie.html" >Methodology</a><a href="politici.html" >Proposals</a><a href="incnavx.html">IncNav-X</a><a href="ua.html" lang="uk">UA · EN</a></nav></header><main id="content">
+</style></head><body><a class="skip" href="#content">Skip to content</a><header class="site-header"><a class="wordmark" href="index.html"><span class="logo" aria-hidden="true">s·</span>statonauts</a><nav aria-label="Main navigation"><a href="index.html" >Home</a><a href="explorator.html" >Explorer</a><a href="laborator.html" >Statonauts Lab</a><a href="evaluare.html">Score a country</a><a href="analiza.html">Analysis</a><a href="surse.html" >Sources</a><a href="metodologie.html" >Methodology</a><a href="politici.html" >Proposals</a><a href="incnavx.html">IncNav-X</a><a href="ua.html" lang="uk">UA · EN</a></nav></header><main id="content">
 <section class="page-intro"><div class="overline">REPRODUCTION · NO INSTALLATION</div><h1>Don't take our word for it.<br><em>Redo the calculation here.</em></h1><p>The page reads the project's published files and recomputes, in your browser, the score (the 3 indicators and the 7 components D1–D7), the Monte Carlo simulation, the effect of the interventions and the SHA-256 fingerprints of the files. Nothing in the results is typed by hand: every figure below is calculated now. The primary result is methodology v2.2 (Romania 35.5); the checks marked “v1 baseline” reproduce the earlier version (49.8), kept for comparison.</p></section>
 <section class="page-section"><div class="rp-bar"><button class="button" id="rpRun">Run the check</button><span id="rpStatus" role="status">Starts automatically on opening.</span></div><p class="rp-sum" id="rpSum" aria-live="polite"></p><ol class="rp-list" id="rpList"></ol><p id="rpFiles"></p>
 <p class="footnote">What runs: <code>team4-engine-v2.js</code> (methodology v2.2, on <code>data/team4/analysis/v2/coduri_v2.json</code>, compared with <code>rezultate_v2.json</code>), <code>team4-engine.js</code> (the v1 baseline app engine, on <code>data/team4/analysis/out/results.json</code>), <code>scripts/sensibilitate_plafon_odin.js</code> (v1 baseline, 20,000 simulations, seed 2026) and the register <code>data/provenance.json</code>. Text-file fingerprints are computed with LF line endings, as in git. The same calculation from the command line: <code>node tests/team4.test.cjs</code> and <code>bash data/team4/run_all.sh</code> (see <a href="data/team4/DATE_BRUTE.md">DATE_BRUTE.md</a>).</p></section>
 </main><footer class="site-footer"><div><a class="wordmark" href="index.html">statonauts</a><p>Data that make people visible.</p></div><div><span>UNHCR Datathon 2026 · Romania</span><p>Independent exploratory analysis.</p><a href="data/provenance.json">File provenance</a><br><a href="juriu.html" lang="en">For the jury</a> · <a href="reproducere.html">Reproduction</a> · <a href="audit.html">Audit</a> · <a href="pilot.html">International pilot</a> · <a href="validare/">Human validation</a></div></footer>
 <script src="team4-engine.js"></script>
 <script src="team4-engine-v2.js"></script>
+<script src="team4-sheet-scorer.js"></script>
 <script src="scripts/sensibilitate_plafon_odin.js"></script>
 <script>
 (function () {
@@ -35,7 +36,12 @@
     for (var i = 0; i < a.length; i++) { if (a[i] === 13 && a[i + 1] === 10) continue; out[j++] = a[i]; }
     return out.slice(0, j).buffer;
   }
+  var running = false;
   async function go() {
+    if (running) return; running = true; document.getElementById('rpRun').disabled = true;
+    try { await goOnce(); } finally { running = false; document.getElementById('rpRun').disabled = false; }
+  }
+  async function goOnce() {
     list.innerHTML = ''; sum.textContent = ''; files.textContent = ''; status.textContent = 'Calculating…';
     var pass = 0, total = 0; var t = function (ok) { total++; if (ok) pass++; };
     try {
@@ -74,28 +80,10 @@
       t(item(mono, 'v2.2: publishing more never lowers the score', 'A new statistic, PDF only, with no licence, breakdowns or timeliness: v2.2 rises (Romania, Bulgaria); the variant on published statistics only would fall for Bulgaria (which is why it is not adopted).', 'RO ' + fmt(E2.score(C2.tari.RO).score) + ' → ' + fmt(E2.score(bare).score) + ' · BG conditional ' + fmt(E2.score(C2.tari.BG, { conditional: true }).score) + ' → ' + fmt(E2.score(bareBG, { conditional: true }).score)));
       // the coding sheet (CSV) alone gives the same scores: what an analyst in another country fills in
       var sheet = await (await fetch('data/team4/analysis/v2/coding_sheet_v2_RO_BG_PL_ai_assisted.csv', { cache: 'no-store' })).text();
-      var parseCsv = function (txt) { var rows = [], row = [], f = '', q = false; txt = txt.replace(/^﻿/, ''); for (var i = 0; i < txt.length; i++) { var ch = txt[i]; if (q) { if (ch === '"') { if (txt[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += ch; } else if (ch === '"') q = true; else if (ch === ',') { row.push(f); f = ''; } else if (ch === '\n' || ch === '\r') { if (ch === '\r' && txt[i + 1] === '\n') i++; row.push(f); rows.push(row); row = []; f = ''; } else f += ch; } if (f || row.length) { row.push(f); rows.push(row); } var h = rows.shift(); return rows.filter(function (r) { return r.length > 1; }).map(function (r) { var o = {}; h.forEach(function (k, j) { o[k] = r[j] || ''; }); return o; }); };
-      var SR = parseCsv(sheet), rh = function (x) { return Math.floor(x * 10 + 0.5 + 1e-9) / 10; }, num = function (v) { return v === '' || v == null ? null : +v; };
-      var TRI = { yes: 1, protected: 1, partial: 0.5, no: 0, unknown: 0.5 }, PRAG = { monthly: 30, quarterly: 45, annual: 90 }, DIMS = ['sex', 'age', 'citizenship', 'location', 'disability'];
-      var fromSheet = function (c, u) {
-        var rows = SR.filter(function (r) { return r.country === c; }), st = {}, full = {}, code = {}, d6 = 0;
-        rows.forEach(function (r) { if (r.record_type === 'statistic') st[r.item] = r; else if (r.record_type === 'full_release') full[r.item] = r; else if (r.record_type === 'metadata' || r.record_type === 'findability') code[r.item] = r.code.trim(); else if (r.record_type === 'd6_slot') { if (r.status === 'checked') { var d = Math.abs((num(r.national_value) - num(r.reference_value)) / num(r.reference_value) * 100); d6 += d <= 2 ? 1 : d <= 5 ? 0.5 : 0; } else if (r.status === 'not_checked') d6 += u; } });
-        var items = ['S1', 'S2', 'S3', 'S4', 'S5', 'S6'], N = 6, pub = items.filter(function (k) { return num(st[k].published) === 1; });
-        var val = function (r, f) { var v = num(r[f]); return v == null ? u : v; };
-        var lag = function (d, D) { return d <= D ? 1 : d <= 2 * D ? 2 / 3 : d <= 3 * D ? 1 / 3 : 0; };
-        var tim = function (r) { var l = num(r.lag_days), g = num(r.regularity_share); if (l == null && g === 0) return 0; if (l == null || g == null) return u; return 0.5 * lag(l, PRAG[r.periodicity]) + 0.5 * g; };
-        var brk = function (r) { var a = DIMS.filter(function (d) { return r[d].trim() !== 'n/a'; }); return a.length ? a.reduce(function (s, d) { return s + TRI[r[d].trim() || 'unknown']; }, 0) / a.length : 0; };
-        var cov = function (k) { var v = num(st[k].coverage_share); return v == null ? 1 : v; };
-        var credit = function (k, q) { var b = cov(k) * q(st[k]); return full[k] ? Math.max(b, q(full[k])) : b; };
-        var sum = function (q) { return pub.reduce(function (s, k) { return s + credit(k, q); }, 0); };
-        var D = { D1: 100 * pub.reduce(function (s, k) { return s + Math.max(cov(k), full[k] ? 1 : 0); }, 0) / N, D2: 100 * sum(function (r) { return (val(r, 'structured') + val(r, 'open_licence')) / 2; }) / N, D3: 100 * sum(tim) / N, D4: 100 * sum(brk) / N,
-          D5: 100 * ['pop', 'concept', 'period', 'producer', 'date', 'method'].reduce(function (s, m) { return s + TRI[code[m]]; }, 0) / 6, D6: 100 * d6 / 6, D7: 100 * ['link', 'portal', 'calendar', 'stable_site', 'stable_portal'].reduce(function (s, m) { return s + TRI[code[m]]; }, 0) / 5 };
-        Object.keys(D).forEach(function (k) { D[k] = rh(D[k]); });
-        var I = [rh((D.D1 + D.D7) / 2), rh((D.D2 + D.D5 + D.D6) / 3), rh((D.D3 + D.D4) / 2)];
-        return { D: D, score: rh((I[0] + I[1] + I[2]) / 3) };
-      };
+      var SR = Team4Sheet.parseCsv(sheet);
+      var fromSheet = function (c, u) { var x = Team4Sheet.score(SR.filter(function (r) { return r.country === c; }), u); return { D: x.components, score: x.score }; };
       var sheetOk = ['RO', 'BG', 'PL'].every(function (c) { var x = fromSheet(c, 0.5); return x.score === R2.tari[c].scor && Object.keys(x.D).every(function (k) { return x.D[k] === R2.tari[c].componente[k]; }) && fromSheet(c, 0).score === R2.tari[c].limite_necunoscute['necunoscut = 0'] && fromSheet(c, 1).score === R2.tari[c].limite_necunoscute['necunoscut = 1']; });
-      t(item(sheetOk, 'v2.2 from the coding sheet alone', 'The filled CSV that any analyst can produce (coding_sheet_v2_RO_BG_PL_ai_assisted.csv) gives the same components, scores and bounds as metodologie_v2.py; score_coding_sheet_v2.py does the same in Python.', 'RO ' + fmt(fromSheet('RO', 0.5).score) + ' · BG ' + fmt(fromSheet('BG', 0.5).score) + ' · PL ' + fmt(fromSheet('PL', 0.5).score)));
+      t(item(sheetOk, 'v2.2 from the coding sheet alone', 'The filled CSV that any analyst can produce (coding_sheet_v2_RO_BG_PL_ai_assisted.csv) gives the same components, scores and bounds as metodologie_v2.py; the same scorer (team4-sheet-scorer.js) runs the “Score a country” page; score_coding_sheet_v2.py does the same in Python.', 'RO ' + fmt(fromSheet('RO', 0.5).score) + ' · BG ' + fmt(fromSheet('BG', 0.5).score) + ' · PL ' + fmt(fromSheet('PL', 0.5).score)));
       status.textContent = 'Checking the file fingerprints…';
       var P = await (await fetch('data/provenance.json', { cache: 'no-store' })).json(), ok = 0, bad = [];
       for (var i = 0; i < P.files.length; i++) {

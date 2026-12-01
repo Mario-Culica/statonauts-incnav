@@ -46,6 +46,8 @@ The app is in English. The navigation shows English page names, but the file nam
 |---|---|---|
 | Home | `index.html` | the project and quick access to the analyses |
 | Explorer | `explorator.html` | the channel diagnostic C1–C4, maps, the 31-country comparison, filters, CSV export |
+| Score a country | `evaluare.html` | the coding sheet as a form: fill it in or load a CSV, and D1–D7, I1–I3, the category and the bounds are computed as you type; download the sheet or the result |
+| Country sheet | `fisa.html?tara=RO` (BG, PL) | a one-page printable sheet per country, read from the result files |
 | Statonauts Lab | `laborator.html` | the dimension score, the 3 indicators and their components, monthly series, the intervention simulator |
 | Analysis | `analiza.html` | the full analysis: coding sheet, sensitivity, coherence checks, tests with Holm correction, recommendations, withdrawn conclusions, limits, the embedded notebook |
 | Sources | `surse.html` | search and filters over the 333 records of the evidence inventory |
