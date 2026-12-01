@@ -83,3 +83,10 @@ html[data-theme="dark"] .gl-tip,html[data-theme="dark"] .sta-new{background:#e2e
 html[data-theme="dark"] :is(.dl-card,.dl-copy){background:var(--sf)!important;border-color:var(--line)!important;color:var(--ink)}
 html[data-theme="dark"] .dl-type{background:#163a33}
 html[data-theme="dark"] .dl-pill{background:var(--sf2)}
+html[data-theme="dark"] .h3-stage{background:radial-gradient(120% 90% at 60% 30%,#16302f 0%,#0f2324 60%,#0b1a1c 100%)}
+html[data-theme="dark"] :is(.h3-panel,.h3-card){background:rgba(19,38,42,.86);border-color:var(--line)}
+html[data-theme="dark"] .h3-layers button{background:var(--sf2);border-color:var(--line);color:var(--ink)}
+html[data-theme="dark"] .h3-layers button[aria-pressed="true"]{background:var(--green);color:#08201c}
+html[data-theme="dark"] .h3-gap{background:repeating-linear-gradient(135deg,#1a2f33 0 6px,#213a3e 6px 7px)}
+html[data-theme="dark"] :is(.h3-find input,.h3-tools .button.secondary){background:rgba(19,38,42,.9)!important}
+html[data-theme="dark"] .h3-caption{background:#e2edeb;color:#10242a}

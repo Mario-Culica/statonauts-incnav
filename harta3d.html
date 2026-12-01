@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Romania in 3D · Statonauts</title><meta name="description" content="An immersive 3D map of Romania: each county rises with the official figure of the chosen layer, and counties with no published figure stay flat, so the gaps are visible."><meta name="theme-color" content="#103c3b"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="public.css"><link rel="stylesheet" href="modern.css"><link rel="stylesheet" href="theme.css"><link rel="stylesheet" href="assistant.css">
+</head><body><a class="skip" href="#content">Skip to content</a><header class="site-header"><a class="wordmark" href="index.html"><span class="logo" aria-hidden="true">s·</span>statonauts</a><nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><details class="nav-group"><summary>Results</summary><div class="nav-menu"><a href="cifre.html">Key figures</a><a href="laborator.html">Statonauts Lab</a><a href="politici.html">Proposals</a></div></details><details class="nav-group"><summary class="is-current">Tools</summary><div class="nav-menu"><a href="harta3d.html" aria-current="page">Romania in 3D</a><a href="evaluare.html">Score a country</a><a href="explorator.html">Explorer</a><a href="observator.html">Daily observatory</a><a href="incnavx.html">IncNav-X</a></div></details><details class="nav-group"><summary>Evidence</summary><div class="nav-menu"><a href="analiza.html">Analysis</a><a href="surse.html">Sources</a><a href="reproducere.html">Reproduction</a><a href="downloads.html">Open data downloads</a></div></details><details class="nav-group"><summary>Method</summary><div class="nav-menu"><a href="metodologie.html">Methodology</a><a href="pilot.html">International pilot</a><a href="juriu.html">For the jury</a></div></details><a href="ua.html">For refugees · UA</a></nav></header><main id="content" class="h3-page">
+<section class="h3-stage" aria-label="3D map of Romania">
+  <div class="h3-head"><div class="overline">ROMANIA IN 3D · 42 COUNTIES</div><h1>Where the data<br><em>rise, and where they don't.</em></h1></div>
+  <canvas id="h3Canvas" tabindex="0" aria-label="3D map of Romania. Drag to turn, Shift and drag to tilt, scroll to zoom, click a county to fly to it. Arrow keys turn and tilt, plus and minus zoom, 0 resets."></canvas>
+  <p id="h3Status" class="h3-status">Loading the map…</p>
+  <div class="h3-panel">
+    <div class="h3-k">What rises</div>
+    <div class="h3-layers" role="group" aria-label="Layer">
+      <button type="button" data-layer="pt">Temporary protection permits</button>
+      <button type="button" data-layer="ct">Employment contracts</button>
+      <button type="button" data-layer="an">Registered with ANOFM</button>
+      <button type="button" data-layer="ce">IGI centres</button>
+    </div>
+    <h2 id="h3Title" class="h3-title"></h2>
+    <p id="h3Meta" class="h3-meta"></p>
+    <p id="h3Gap" class="h3-gap"></p>
+    <p id="h3Note" class="h3-note"></p>
+    <div class="h3-k">Highest counties</div>
+    <ol id="h3Rank" class="h3-rank"></ol>
+  </div>
+  <div class="h3-tools">
+    <label class="h3-find"><span class="sr-only">Find a county</span><input id="h3Search" list="h3Counties" placeholder="Fly to a county…"><datalist id="h3Counties"></datalist></label>
+    <button type="button" id="h3Tour" class="button small">▶ Guided tour</button>
+    <button type="button" id="h3Spin" class="button secondary small" aria-pressed="true">Rotate</button>
+    <button type="button" id="h3Home" class="button secondary small">Reset view</button>
+  </div>
+  <div id="h3Card" class="h3-card" hidden></div>
+  <div id="h3Caption" class="h3-caption" role="status" hidden></div>
+  <p class="h3-hint">Drag to turn · Shift + drag to tilt · scroll to zoom · click a county</p>
+</section>
+<section class="page-section h3-about"><div class="section-title"><div><div class="overline">HOW TO READ IT</div><h2>Height is the figure. Flat grey is a gap.</h2></div><p>The height grows with the square root of the value, so large counties do not hide the small ones. A county that stays flat and grey has no official figure for that layer: the data exist somewhere, but they are not published for the public. The figures are copied from the <a href="explorator.html#harta">explorer map</a>, where each layer cites its source; the permits show where they were issued, not where people live now.</p></div></section>
+</main><footer class="site-footer"><div><a class="wordmark" href="index.html">statonauts</a><p>Data that make people visible.</p></div><div><span>UNHCR Datathon 2026 · Romania</span><p>Independent exploratory analysis.</p><a href="data/provenance.json">File provenance</a><br><a href="juriu.html" lang="en">For the jury</a> · <a href="reproducere.html">Reproduction</a> · <a href="audit.html">Audit</a> · <a href="pilot.html">International pilot</a> · <a href="validare/">Human validation</a></div></footer>
+<script src="lang.js" defer></script><script src="palette.js" defer></script><script src="product.js" defer></script><script src="glossary.js" defer></script><script src="harta3d.js" defer></script><script src="data/asistent/judete.js" defer></script><script src="assistant.js" defer></script></body></html>

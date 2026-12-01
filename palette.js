@@ -15,6 +15,7 @@
     ['laborator.html', 'Statonauts Lab: the score, the 3 indicators, the simulator', 'Laboratorul: scorul, cei 3 indicatori, simulatorul', 'Лабораторія: оцінка, 3 індикатори, симулятор', 'score indicators simulator weights'],
     ['laborator.html#instrumente', 'Move the indicator weights', 'Mută ponderile indicatorilor', 'Змінити ваги індикаторів', 'weights sliders uncertainty sobol'],
     ['laborator.html#instrumente', 'Is there newer data? Live Eurostat check', 'Există date mai noi? Verificare live Eurostat', 'Чи є новіші дані? Перевірка Eurostat', 'live eurostat fresh update'],
+    ['harta3d.html', 'Romania in 3D: the county map', 'România în 3D: harta județelor', 'Румунія в 3D: карта повітів', 'map 3d counties judete harta'],
     ['evaluare.html', 'Score a country', 'Evaluează o țară', 'Оцінити країну', 'coding sheet csv replicate new country'],
     ['fisa.html?tara=RO', 'Printable country sheet: Romania', 'Fișă de țară de printat: România', 'Картка країни для друку: Румунія', 'print pdf romania'],
     ['fisa.html?tara=BG', 'Printable country sheet: Bulgaria', 'Fișă de țară de printat: Bulgaria', 'Картка країни для друку: Болгарія', 'print pdf bulgaria'],
