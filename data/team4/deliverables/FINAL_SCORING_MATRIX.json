@@ -1,7 +1,7 @@
 {
   "source": "UNHCR Datathon 2026 - Counted in, official scoring sheet",
   "checked": "2026-11-28",
-  "note": "Weights per criterion only; questions are not weighted. Assessment ranges are team judgement, not official scores.",
+  "note": "Weights per criterion only; questions are not weighted. Assessment ranges are team judgement, not official scores. Current method: v2.2 (1 Dec 2026), Romania 35.5 (90% interval 19.2-51.4), Bulgaria 43.0, Poland 68.3; values from analysis/v2/rezultate_v2.json. Score statements updated to v2.2 on 2026-12-01; v1 figures (Romania 49.8) are the baseline. Evidence checked on 2026-11-28.",
   "status_codes": {
     "met": "direct evidence",
     "partial": "met with stated limitations",
@@ -65,7 +65,10 @@
           "status": "partial",
           "human": true,
           "evidence": [
+            "CODEBOOK.md#0",
+            "CODEBOOK.md#2b",
             "CODEBOOK.md#2",
+            "analysis/v2/coding_sheet_v2_blank.csv",
             "recodare/"
           ],
           "weakness": "two-coder test not done",
@@ -89,8 +92,8 @@
           "evidence": [
             "CODEBOOK.md#3"
           ],
-          "weakness": "thresholds are conventions",
-          "action": "stated"
+          "weakness": "categories 25/50/75 are conventions; v2.2: Romania low, P(>=50) = 0.07 (v1 sat on the threshold)",
+          "action": "stated in deck and card"
         },
         {
           "id": "2.4",
@@ -101,32 +104,32 @@
             "CODEBOOK.md#4",
             "team4-engine.js"
           ],
-          "weakness": "IRIS not applicable",
+          "weakness": "IRIS (IDPs): S7 rule in v2.2, not applicable to Romania, Bulgaria or Poland",
           "action": null
         },
         {
           "id": "2.5",
-          "status": "partial",
+          "status": "met",
           "human": false,
           "evidence": [
             "AUDIT_REPORT.md",
             "OUTSTANDING_VALIDATION.md",
-            "audit.html"
+            "analysis/v2/rezultate_v2.json"
           ],
-          "weakness": "unknown scored 0 after retry",
-          "action": "codebook L1"
+          "weakness": "v2.2: unknown = 0.5, bounds 35.1-36.0 (one unknown: S6 licence); v1 bounds were 48.7-51.0",
+          "action": null
         },
         {
           "id": "2.6",
-          "status": "partial",
+          "status": "met",
           "human": false,
           "evidence": [
             "3_FULL_ANALYSIS_EN.md#H5",
             "AUDIT_REPORT.md#AUD-09",
             "analysis/input/redactare_termeni_sha256.txt"
           ],
-          "weakness": "no protected code",
-          "action": "codebook L2"
+          "weakness": "protected code implemented (codebook L2); no Romanian code affected",
+          "action": null
         },
         {
           "id": "2.7",
@@ -177,7 +180,7 @@
             "ONBOARDING_NEW_COUNTRY.md",
             "analysis/comparatie_tari.py"
           ],
-          "weakness": "Bulgaria and Poland codings are AI-assisted, not yet human-checked",
+          "weakness": "Bulgaria and Poland codings are AI-assisted, not yet human-checked (v2.2: 43.0 and 68.3 vs Romania 35.5; v1 baseline 53.4 and 76.5 vs 49.8)",
           "action": "human check of pilot cells"
         },
         {
@@ -189,7 +192,7 @@
             "reproducere.html",
             "audit.html"
           ],
-          "weakness": "Linux untested",
+          "weakness": "Linux and Python 3.9 not tested",
           "action": null
         }
       ]
@@ -213,7 +216,7 @@
           "human": true,
           "evidence": [
             "deck/",
-            "REPETITIE.md",
+            "deck/REPETITIE.md",
             "1_DIMENSION_CARD.pdf"
           ],
           "weakness": "not rehearsed with timer",

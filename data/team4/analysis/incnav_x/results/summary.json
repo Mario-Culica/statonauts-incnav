@@ -1,0 +1,1087 @@
+{
+ "versiune": "IncNav-X prototip · 01.12.2026 · scorul principal rămâne v2.2 (România 35,5)",
+ "statusuri": {
+  "empirical": "calculat din dovezi reale arhivate",
+  "ai_assisted": "codat sau etichetat cu asistență AI; neverificat de oameni",
+  "preliminary": "preliminar (Bulgaria, Polonia)",
+  "simulated": "scenariu simulat pe codurile reale; nu e un efect cauzal demonstrat",
+  "synthetic": "țară sau date de test construite controlat; nu sunt date",
+  "hypothetical": "parametri ipotetici (de ex. costuri normalizate); nu sunt valori reale",
+  "pending_validation": "așteaptă validare umană sau experiment cu utilizatori",
+  "human_validated": "validat de doi oameni independenți (încă niciun rezultat nu are această etichetă)",
+  "historical": "rezultat dintr-o versiune metodologică anterioară, păstrat"
+ },
+ "teza": "Statisticile publicate nu înseamnă, automat, incluziune statistică efectivă.",
+ "tari": {
+  "RO": {
+   "S_v2.2": 35.5,
+   "U_model": 0.7,
+   "SII": 79.0,
+   "SII_limite": [
+    79.0,
+    79.0
+   ],
+   "gap": {
+    "disponibilitate_nominala": 66.7,
+    "acoperire_ajustata": 66.7,
+    "acces_efectiv_model (până la reutilizare)": 16.8,
+    "interpretat_corect_model": 0.7,
+    "decalaj_total": 66.0,
+    "P_conditionat": {
+     "A disponibil": 0.66,
+     "Cov acoperă populația": 0.7238,
+     "F găsibil": 0.5,
+     "Acc accesibil": 0.8366,
+     "R reutilizabil": 0.8415,
+     "T la zi": 0.1635,
+     "C interpretat corect": 0.25
+    },
+    "blocaj_dominant": "T la zi",
+    "status": "model pe coduri; probabilitățile nu sunt calibrate pe utilizatori (pending_validation)"
+   }
+  },
+  "BG": {
+   "S_v2.2": 43.0,
+   "U_model": 5.3,
+   "SII": 78.2,
+   "SII_limite": [
+    78.2,
+    78.2
+   ],
+   "gap": {
+    "disponibilitate_nominala": 50.0,
+    "acoperire_ajustata": 50.0,
+    "acces_efectiv_model (până la reutilizare)": 14.4,
+    "interpretat_corect_model": 5.3,
+    "decalaj_total": 44.7,
+    "P_conditionat": {
+     "A disponibil": 0.495,
+     "Cov acoperă populația": 0.82,
+     "F găsibil": 0.5,
+     "Acc accesibil": 0.878,
+     "R reutilizabil": 0.8056,
+     "T la zi": 0.7392,
+     "C interpretat corect": 0.5
+    },
+    "blocaj_dominant": "A disponibil",
+    "status": "model pe coduri; probabilitățile nu sunt calibrate pe utilizatori (pending_validation)"
+   }
+  },
+  "PL": {
+   "S_v2.2": 68.3,
+   "U_model": 18.5,
+   "SII": 62.0,
+   "SII_limite": [
+    62.0,
+    82.0
+   ],
+   "gap": {
+    "disponibilitate_nominala": 83.3,
+    "acoperire_ajustata": 83.3,
+    "acces_efectiv_model (până la reutilizare)": 46.8,
+    "interpretat_corect_model": 18.5,
+    "decalaj_total": 64.9,
+    "P_conditionat": {
+     "A disponibil": 0.83,
+     "Cov acoperă populația": 0.8434,
+     "F găsibil": 0.8,
+     "Acc accesibil": 0.9,
+     "R reutilizabil": 0.9286,
+     "T la zi": 0.5262,
+     "C interpretat corect": 0.75
+    },
+    "blocaj_dominant": "T la zi",
+    "status": "model pe coduri; probabilitățile nu sunt calibrate pe utilizatori (pending_validation)"
+   }
+  }
+ },
+ "kg": {
+  "afirmatii": 295,
+  "relatii": 1965,
+  "alerte": 31,
+  "validare": {
+   "nota": "Setul de dezvoltare: etichetele de referință vin din auditul de coerență al echipei și din Analiza IGI 2025 (37 de cereri UA), deci regulile au fost scrise cunoscând aceste cazuri. Nu e un test independent. Testul independent: perechile Bulgariei și Poloniei (mai jos) și eșantionul pentru validare umană (sarcina K din laborator).",
+   "KG": {
+    "TP": 24,
+    "FP": 1,
+    "FN": 0,
+    "TN": 10,
+    "precizie": 0.96,
+    "recall": 1.0,
+    "F1": 0.98,
+    "rata_alarme_false": 0.091,
+    "tip_corect_din_problemele_reale": "24 din 24"
+   },
+   "baseline_numeric": {
+    "TP": 23,
+    "FP": 2,
+    "FN": 1,
+    "TN": 9,
+    "precizie": 0.92,
+    "recall": 0.9583333333333334,
+    "F1": 0.939,
+    "rata_alarme_false": 0.182,
+    "tip_corect_din_problemele_reale": "1 din 24"
+   },
+   "tari_noi_BG_PL": {
+    "perechi": 10,
+    "alarme_false_KG": 0,
+    "alarme_false_baseline": 0,
+    "detalii": [
+     {
+      "tara": "BG",
+      "loc": "S1 2024",
+      "KG": "coherent",
+      "baseline_numeric": "coherent"
+     },
+     {
+      "tara": "BG",
+      "loc": "S1 2025",
+      "KG": "coherent",
+      "baseline_numeric": "coherent"
+     },
+     {
+      "tara": "BG",
+      "loc": "S2 2024",
+      "KG": "coherent",
+      "baseline_numeric": "coherent"
+     },
+     {
+      "tara": "BG",
+      "loc": "S2 2025",
+      "KG": "coherent",
+      "baseline_numeric": "coherent"
+     },
+     {
+      "tara": "BG",
+      "loc": "S5 2025",
+      "KG": "coherent",
+      "baseline_numeric": "coherent"
+     },
+     {
+      "tara": "PL",
+      "loc": "S1 2024",
+      "KG": "coherent",
+      "baseline_numeric": "coherent"
+     },
+     {
+      "tara": "PL",
+      "loc": "S1 2025",
+      "KG": "coherent",
+      "baseline_numeric": "coherent"
+     },
+     {
+      "tara": "PL",
+      "loc": "S2 2024",
+      "KG": "coherent",
+      "baseline_numeric": "coherent"
+     },
+     {
+      "tara": "PL",
+      "loc": "S2 2025",
+      "KG": "coherent",
+      "baseline_numeric": "coherent"
+     },
+     {
+      "tara": "PL",
+      "loc": "S5 2025",
+      "KG": "coherent",
+      "baseline_numeric": "coherent"
+     }
+    ]
+   },
+   "pe_componente": {
+    "1_extragerea_afirmatiilor": {
+     "sursa": "N6 (40 de cifre etichetate de un analist; al doilea codor AI-assisted)",
+     "precizie_valoare": 0.85,
+     "IC95": [
+      0.709,
+      0.929
+     ],
+     "precizie_an": 0.933,
+     "recall": "nemăsurat încă (sarcina R din laborator)"
+    },
+    "2_clasificarea_conceptelor (stoc/flux/cumulat)": {
+     "corecte": 8,
+     "din": 8,
+     "nota": "referința: verdictele documentate ale auditului de coerență; set mic"
+    },
+    "3_stabilirea_comparabilitatii": {
+     "corecte": 13,
+     "din": 13,
+     "nota": "comparabil vs necomparabil, pe cele 13 verificări de coerență"
+    },
+    "4_detectarea_neconcordantelor": "vezi KG / baseline_numeric (mai sus)"
+   }
+  }
+ },
+ "observator": {
+  "robust_z": {
+   "detectat": false,
+   "intarziere_luni": null,
+   "alarme_false": 0
+  },
+  "cusum": {
+   "detectat": false,
+   "intarziere_luni": null,
+   "alarme_false": 1
+  },
+  "apartenenta": {
+   "detectat": true,
+   "intarziere_luni": 0,
+   "alarme_false": 0
+  }
+ },
+ "retrieval": {
+  "RO": {
+   "MRR": 0.5,
+   "nDCG@10_mediu": 0.833,
+   "succes@10 (foarte relevant)": 0.5
+  },
+  "PL": {
+   "MRR": 0.083,
+   "nDCG@10_mediu": 0.159,
+   "succes@10 (foarte relevant)": 0.33
+  }
+ },
+ "adversarial": {
+  "vulnerabilitati": [],
+  "cunoscute": [
+   "A08: D2 nu testează parsabilitatea (licență deschisă pe fișiere care nu se citesc fără intervenție manuală); diagnosticul D2 pe elemente o arată, scorul nu",
+   "A12: scorul static nu vede o schimbare temporară de definiție; o vede observatorul",
+   "A15: publicarea excesivă crește scorul; riscul de confidențialitate e un semnal separat, nu o penalizare"
+  ],
+  "baseline_pacalite": [
+   "A01 → volum (fișiere)",
+   "A02 → volum (fișiere)",
+   "A03 → volum (fișiere)",
+   "A04 → actualitate (data metadatelor)",
+   "A05 → doar disponibilitate",
+   "A05 → doar format",
+   "A05 → v2.1 (fără acoperire)",
+   "A06 → v2.1 (fără acoperire)",
+   "A07 → metadate prezente",
+   "A09 → doar format",
+   "A09 → v2.1 (fără acoperire)"
+  ]
+ },
+ "twin": {
+  "optim_buget": {
+   "redus": {
+    "S": {
+     "plan": [
+      3,
+      4,
+      5,
+      13
+     ],
+     "S": 65.1,
+     "U": 5.8,
+     "risc": 18.2,
+     "cost": 4.0
+    },
+    "U": {
+     "plan": [
+      1,
+      5,
+      6,
+      10
+     ],
+     "S": 54.2,
+     "U": 20.2,
+     "risc": 9.1,
+     "cost": 4.0
+    }
+   },
+   "mediu": {
+    "S": {
+     "plan": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      15
+     ],
+     "S": 79.4,
+     "U": 13.9,
+     "risc": 45.5,
+     "cost": 8.0
+    },
+    "U": {
+     "plan": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      10,
+      13
+     ],
+     "S": 77.8,
+     "U": 52.6,
+     "risc": 18.2,
+     "cost": 8.0
+    }
+   },
+   "ridicat": {
+    "S": {
+     "plan": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      18
+     ],
+     "S": 94.6,
+     "U": 79.0,
+     "risc": 72.7,
+     "cost": 16.0
+    },
+    "U": {
+     "plan": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      13,
+      15,
+      16,
+      19
+     ],
+     "S": 91.1,
+     "U": 87.0,
+     "risc": 72.7,
+     "cost": 16.0
+    }
+   }
+  },
+  "top_shapley_U": [
+   {
+    "interventie": 1,
+    "nume": "Definiții și populație declarate corect (IGI)",
+    "tip": "diseminare",
+    "Shapley_S": 2.78,
+    "Shapley_U": 27.11,
+    "Shapley_risc": 0.0,
+    "cost_ipotetic": 1.0
+   },
+   {
+    "interventie": 10,
+    "nume": "Apatrizii: licență și publicare la zi (INS)",
+    "tip": "diseminare",
+    "Shapley_S": 3.24,
+    "Shapley_U": 6.65,
+    "Shapley_risc": 0.0,
+    "cost_ipotetic": 1.0
+   },
+   {
+    "interventie": 3,
+    "nume": "Publicarea stocului de beneficiari de protecție internațională (IGI)",
+    "tip": "diseminare",
+    "Shapley_S": 8.79,
+    "Shapley_U": 6.61,
+    "Shapley_risc": 0.0,
+    "cost_ipotetic": 1.0
+   },
+   {
+    "interventie": 4,
+    "nume": "Publicarea cererilor în curs (IGI)",
+    "tip": "diseminare",
+    "Shapley_S": 8.79,
+    "Shapley_U": 6.61,
+    "Shapley_risc": 0.0,
+    "cost_ipotetic": 1.0
+   },
+   {
+    "interventie": 6,
+    "nume": "Linkuri directe către fișiere (IGI)",
+    "tip": "diseminare",
+    "Shapley_S": 3.33,
+    "Shapley_U": 6.48,
+    "Shapley_risc": 0.0,
+    "cost_ipotetic": 1.0
+   }
+  ]
+ },
+ "integrare": {
+  "probleme": {
+   "P1 foaia CA = doar ucraineni, nedeclarat": {
+    "v2.2 (D1–D7)": true,
+    "Knowledge Graph": true,
+    "Invisibility": true,
+    "Observatory": false,
+    "User Retrieval": "sarcină pregătită (U05), rezultat empiric în așteptare",
+    "Adversarial": "scenariu sintetic A05/A12 (explică de ce un indice static ratează problema; nu e o detecție)",
+    "Digital Twin": false
+   },
+   "P2 schimbare temporară de acoperire (iul.–aug. 2026)": {
+    "v2.2 (D1–D7)": false,
+    "Knowledge Graph": true,
+    "Invisibility": false,
+    "Observatory": true,
+    "User Retrieval": "sarcină pregătită (U11), rezultat empiric în așteptare",
+    "Adversarial": "scenariu sintetic A05/A12 (explică de ce un indice static ratează problema; nu e o detecție)",
+    "Digital Twin": false
+   },
+   "P3 protecția temporară: cumulat prezentat ca stoc": {
+    "v2.2 (D1–D7)": true,
+    "Knowledge Graph": true,
+    "Invisibility": true,
+    "Observatory": false,
+    "User Retrieval": "sarcină pregătită (U06), rezultat empiric în așteptare",
+    "Adversarial": false,
+    "Digital Twin": false
+   },
+   "P4 fișierul PT numără permise (flux), nu stocul": {
+    "v2.2 (D1–D7)": true,
+    "Knowledge Graph": true,
+    "Invisibility": false,
+    "Observatory": false,
+    "User Retrieval": false,
+    "Adversarial": false,
+    "Digital Twin": false
+   },
+   "P5 apatrizi: 61 (recensământ) vs 297 (INS→Eurostat)": {
+    "v2.2 (D1–D7)": false,
+    "Knowledge Graph": true,
+    "Invisibility": true,
+    "Observatory": false,
+    "User Retrieval": "sarcină pregătită (U03), rezultat empiric în așteptare",
+    "Adversarial": false,
+    "Digital Twin": false
+   },
+   "P6 decizii publicate o dată în 8 trimestre, PDF": {
+    "v2.2 (D1–D7)": true,
+    "Knowledge Graph": false,
+    "Invisibility": true,
+    "Observatory": false,
+    "User Retrieval": false,
+    "Adversarial": false,
+    "Digital Twin": true
+   },
+   "P7 S3 și S4 produse, dar nepublicate": {
+    "v2.2 (D1–D7)": true,
+    "Knowledge Graph": false,
+    "Invisibility": true,
+    "Observatory": false,
+    "User Retrieval": "sarcină pregătită (U02), rezultat empiric în așteptare",
+    "Adversarial": false,
+    "Digital Twin": true
+   },
+   "P8 celule mici neprotejate (81% din celulele nenule)": {
+    "v2.2 (D1–D7)": "semnalul H5 (în afara scorului, analiza existentă)",
+    "Knowledge Graph": false,
+    "Invisibility": false,
+    "Observatory": false,
+    "User Retrieval": false,
+    "Adversarial": "scenariu sintetic A15",
+    "Digital Twin": true
+   },
+   "P9 nicio statistică în ucraineană sau engleză": {
+    "v2.2 (D1–D7)": false,
+    "Knowledge Graph": false,
+    "Invisibility": true,
+    "Observatory": false,
+    "User Retrieval": "profil de utilizator modelat",
+    "Adversarial": false,
+    "Digital Twin": true
+   },
+   "P10 căutarea pe portal nu găsește S3, S4, S6": {
+    "v2.2 (D1–D7)": true,
+    "Knowledge Graph": false,
+    "Invisibility": true,
+    "Observatory": false,
+    "User Retrieval": true,
+    "Adversarial": false,
+    "Digital Twin": false
+   },
+   "P11 fișiere structurate, dar neparsabile fără intervenție": {
+    "v2.2 (D1–D7)": false,
+    "Knowledge Graph": false,
+    "Invisibility": false,
+    "Observatory": false,
+    "User Retrieval": false,
+    "Adversarial": true,
+    "Digital Twin": false
+   },
+   "P12 protecție temporară 2024: IGI vs Eurostat, −9,8%": {
+    "v2.2 (D1–D7)": true,
+    "Knowledge Graph": true,
+    "Invisibility": false,
+    "Observatory": false,
+    "User Retrieval": "sarcină pregătită (U10), rezultat empiric în așteptare",
+    "Adversarial": false,
+    "Digital Twin": false
+   }
+  },
+  "ablatii": {
+   "v2.2 (D1–D7)": {
+    "probleme_detectate": 7,
+    "pierdute_fara_modul": []
+   },
+   "Knowledge Graph": {
+    "probleme_detectate": 6,
+    "pierdute_fara_modul": []
+   },
+   "Invisibility": {
+    "probleme_detectate": 7,
+    "pierdute_fara_modul": []
+   },
+   "Observatory": {
+    "probleme_detectate": 1,
+    "pierdute_fara_modul": []
+   },
+   "User Retrieval": {
+    "probleme_detectate": 1,
+    "pierdute_fara_modul": []
+   },
+   "Adversarial": {
+    "probleme_detectate": 1,
+    "pierdute_fara_modul": [
+     "P11 fișiere structurate, dar neparsabile fără intervenție"
+    ]
+   },
+   "Digital Twin": {
+    "probleme_detectate": 4,
+    "pierdute_fara_modul": [
+     "P8 celule mici neprotejate (81% din celulele nenule)"
+    ]
+   }
+  },
+  "detectate_de_sistemul_integrat": 12,
+  "din": 12,
+  "detectate_doar_cu_v2.2": 7,
+  "castig_peste_v2.2_pe_modul": {
+   "Knowledge Graph": [
+    "P2 schimbare temporară de acoperire (iul.–aug. 2026)",
+    "P5 apatrizi: 61 (recensământ) vs 297 (INS→Eurostat)"
+   ],
+   "Invisibility": [
+    "P5 apatrizi: 61 (recensământ) vs 297 (INS→Eurostat)",
+    "P9 nicio statistică în ucraineană sau engleză"
+   ],
+   "Observatory": [
+    "P2 schimbare temporară de acoperire (iul.–aug. 2026)"
+   ],
+   "User Retrieval": [],
+   "Adversarial": [
+    "P11 fișiere structurate, dar neparsabile fără intervenție"
+   ],
+   "Digital Twin": [
+    "P8 celule mici neprotejate (81% din celulele nenule)",
+    "P9 nicio statistică în ucraineană sau engleză"
+   ]
+  },
+  "citire": "Modulele se suprapun intenționat (o problemă e văzută de două metode diferite), deci eliminarea unuia singur pierde puțin. Câștigul real e peste indicele static: v2.2 vede 7 din 12 probleme; fiecare modul nou adaugă probleme pe care indicele nu le vede.",
+  "nota": "detecție = modulul semnalează problema din propriile rezultate (verificat automat din fișierele results/); „sarcină pregătită” nu contează ca detecție"
+ },
+ "timpi_s": {
+  "observatory": 0.0,
+  "knowledge_graph": 0.0,
+  "invisibility": 30.8,
+  "retrieval": 0.0,
+  "adversarial": 4.3,
+  "benchmarks": 2.1,
+  "observatory_ext": 1.9,
+  "validation_items": 0.0,
+  "validation_items_ext": 0.0
+ },
+ "legaturi_module_indicatori": {
+  "Observatory": {
+   "etape": [
+    "A disponibil",
+    "T la zi"
+   ],
+   "D": [
+    "D1",
+    "D3",
+    "D7"
+   ],
+   "produce": "dovezi versionate, schimbări, alerte"
+  },
+  "Knowledge Graph": {
+   "etape": [
+    "Cov acoperă populația",
+    "C interpretat corect"
+   ],
+   "D": [
+    "D5",
+    "D6"
+   ],
+   "produce": "concepte, comparabilitate, contradicții"
+  },
+  "Invisibility": {
+   "etape": "toate",
+   "D": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D7"
+   ],
+   "produce": "unde și de ce o nevoie de informație e blocată"
+  },
+  "User Retrieval": {
+   "etape": [
+    "F găsibil",
+    "Acc accesibil",
+    "C interpretat corect"
+   ],
+   "D": [
+    "D7"
+   ],
+   "produce": "măsurarea empirică a etapelor (calibrarea lui U)"
+  },
+  "Adversarial": {
+   "etape": "—",
+   "D": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "D7"
+   ],
+   "produce": "unde scorul și accesul diverg; vulnerabilități"
+  },
+  "Digital Twin": {
+   "etape": "toate",
+   "D": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "D7"
+   ],
+   "produce": "planuri de intervenție după acces, scor, risc, cost"
+  }
+ },
+ "benchmark_3_seturi": {
+  "dezvoltare (România, semințe 1–3)": {
+   "IncNav-X (cu referință)": {
+    "precizie": 1.0,
+    "recall": 0.738,
+    "F1": 0.849,
+    "rata_alarme_false": 0.0
+   },
+   "IncNav-X fără referință externă": {
+    "precizie": 0.5,
+    "recall": 1.0,
+    "F1": 0.667,
+    "rata_alarme_false": 1.0
+   },
+   "baseline: comparare numerică": {
+    "precizie": 0.746,
+    "recall": 0.733,
+    "F1": 0.739,
+    "rata_alarme_false": 0.25
+   }
+  },
+  "validare (Bulgaria, semințe 4–6)": {
+   "IncNav-X (cu referință)": {
+    "precizie": 1.0,
+    "recall": 0.954,
+    "F1": 0.977,
+    "rata_alarme_false": 0.0
+   },
+   "IncNav-X fără referință externă": {
+    "precizie": 0.463,
+    "recall": 0.258,
+    "F1": 0.332,
+    "rata_alarme_false": 0.3
+   },
+   "baseline: comparare numerică": {
+    "precizie": 0.738,
+    "recall": 0.704,
+    "F1": 0.721,
+    "rata_alarme_false": 0.25
+   }
+  },
+  "test final (Polonia, semințe 7–9, reguli înghețate)": {
+   "IncNav-X (cu referință)": {
+    "precizie": 1.0,
+    "recall": 0.883,
+    "F1": 0.938,
+    "rata_alarme_false": 0.0
+   },
+   "IncNav-X fără referință externă": {
+    "precizie": 0.5,
+    "recall": 1.0,
+    "F1": 0.667,
+    "rata_alarme_false": 1.0
+   },
+   "baseline: comparare numerică": {
+    "precizie": 0.717,
+    "recall": 0.633,
+    "F1": 0.673,
+    "rata_alarme_false": 0.25
+   }
+  }
+ },
+ "twin_ext": {
+  "verificarea_aproximarii": {
+   "exact (enumerare)": {
+    "plan": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     10,
+     13
+    ],
+    "S": 77.8,
+    "U": 52.6,
+    "risc": 18.2,
+    "cost": 8.0
+   },
+   "cautare_locala": {
+    "plan": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     10,
+     13
+    ],
+    "U": 52.6,
+    "cost": 8.0,
+    "S": 77.8
+   },
+   "diferenta_U": 0.0
+  },
+  "optim_26_parghii": {
+   "redus": {
+    "plan": [
+     1,
+     5,
+     7,
+     10
+    ],
+    "U": 20.2,
+    "cost": 4.0,
+    "S": 54.2
+   },
+   "mediu": {
+    "plan": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     10,
+     13
+    ],
+    "U": 52.6,
+    "cost": 8.0,
+    "S": 77.8
+   },
+   "ridicat": {
+    "plan": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11,
+     13,
+     15,
+     19,
+     26
+    ],
+    "U": 96.0,
+    "cost": 14.5,
+    "S": 90.0
+   }
+  },
+  "constrangeri": {
+   "capacitate IGI ≤ 4 intervenții": {
+    "plan": [
+     1,
+     3,
+     5,
+     7,
+     10,
+     17
+    ],
+    "U": 27.9,
+    "cost": 7.0,
+    "S": 62.3
+   },
+   "timp: ≤ 12 luni de lucru pe instituție": {
+    "plan": [
+     1,
+     3,
+     5,
+     7,
+     10,
+     17
+    ],
+    "U": 27.9,
+    "cost": 7.0,
+    "S": 62.3
+   },
+   "ambele": {
+    "plan": [
+     1,
+     3,
+     5,
+     7,
+     10,
+     17
+    ],
+    "U": 27.9,
+    "cost": 7.0,
+    "S": 62.3
+   }
+  },
+  "cost_de_oportunitate": {
+   "planul_optim_dupa_scor": {
+    "U": 13.9,
+    "U_pierdut_fata_de_optimul_dupa_acces": 38.7,
+    "la_acelasi_buget": 8.0
+   },
+   "pe_interventie (U pierdut dacă bugetul ei mergea la cea mai bună alternativă)": {
+    "1": 0.0,
+    "2": 23.51,
+    "3": 21.92,
+    "4": 21.93,
+    "5": 21.99,
+    "6": 22.3,
+    "7": 21.74,
+    "8": 28.99,
+    "9": 55.11,
+    "10": 21.67,
+    "11": 25.62,
+    "12": 115.96,
+    "13": 22.56,
+    "14": 28.99,
+    "15": 26.42,
+    "16": 57.34,
+    "17": 57.39,
+    "18": 28.99,
+    "19": 26.76,
+    "20": 43.48,
+    "21": 43.48,
+    "22": 14.49,
+    "23": 28.88,
+    "24": 43.34,
+    "25": 57.98,
+    "26": 10.97
+   }
+  },
+  "scenarii_suplimentare": {
+   "fără șoc": {
+    "S": 77.8,
+    "U": 52.6
+   },
+   "creștere bruscă a cererilor (+30 de zile întârziere, ipotetic)": {
+    "S": 77.4,
+    "U": 51.3
+   },
+   "modificare legislativă: o statistică nouă obligatorie": {
+    "S": 71.4,
+    "U": 44.9
+   }
+  },
+  "planul_optim_U_e_mai_bun_in": 1.0
+ },
+ "observator_ext": {
+  "verificari_eurostat": {
+   "eurostat-asy-RO": {
+    "ultima_perioada": "2026-10",
+    "asteptata_cel_putin": "2026-09",
+    "perioada_lipsa": false,
+    "observatii": 2,
+    "continut_schimbat_intre_observatii": false
+   },
+   "eurostat-tp-RO": {
+    "ultima_perioada": "2026-10",
+    "asteptata_cel_putin": "2026-09",
+    "perioada_lipsa": false,
+    "observatii": 2,
+    "continut_schimbat_intre_observatii": false
+   }
+  },
+  "detectori_suplimentari": {
+   "EWMA": {
+    "semnalate": [
+     "2025-08"
+    ],
+    "detectat": false,
+    "intarziere_luni": null,
+    "alarme_false": 1
+   },
+   "BOCPD": {
+    "semnalate": [],
+    "detectat": false,
+    "intarziere_luni": null,
+    "alarme_false": 0
+   },
+   "Isolation Forest (din ml.py)": {
+    "semnalate": [
+     "2026-07"
+    ],
+    "detectat": true,
+    "intarziere_luni": 0,
+    "alarme_false": 0
+   },
+   "concluzie": "detectorii generici se compară cu regula de apartenență (observatory.json); îi păstrăm doar dacă aduc un câștig demonstrat"
+  },
+  "reproducere_istorica": {
+   "data": "2026-11-30",
+   "instantaneu": "2026-11-30",
+   "hash_uri_intacte": true,
+   "scoruri": {
+    "RO": 35.5,
+    "BG": 43.0,
+    "PL": 68.3
+   },
+   "observatii_disponibile_la_data": 14
+  }
+ },
+ "international": {
+  "UKR": {
+   "tara": "Ucraina",
+   "portal": "data.gov.ua (CKAN)",
+   "limba": "ucraineană",
+   "referinta_UNHCR": {
+    "year": 2025,
+    "refugees": 2370,
+    "asylum_seekers": 443,
+    "stateless": 9795,
+    "idps": 3712000,
+    "ooc": 640380
+   },
+   "cautare": {
+    "IDP (S7)": {
+     "interogare": "ВПО",
+     "rezultate": 10,
+     "rang_primul_relevant": 1,
+     "top3": [
+      "Кількість населення з врахуванням ВПО у громадах",
+      "Інформація про кількість та облік ВПО по м. Білгороду-Дністровському",
+      "Рейтинговий список взятих на облік для отримання тимчасового житла ВПО"
+     ]
+    },
+    "refugiați (S4)": {
+     "interogare": "біженці",
+     "rezultate": 0,
+     "rang_primul_relevant": null,
+     "top3": []
+    },
+    "solicitanți de azil (S1)": {
+     "interogare": "шукачі притулку",
+     "rezultate": 0,
+     "rang_primul_relevant": null,
+     "top3": []
+    },
+    "apatrizi (S6)": {
+     "interogare": "особи без громадянства",
+     "rezultate": 10,
+     "rang_primul_relevant": 1,
+     "top3": [
+      "Перелік організацій та установ, що залучають до своєї діяльності іноземців та осіб без громадянства для провадження волонтерської діяльності на території України",
+      "Інформація про організації та установи, що залучають до своєї діяльності волонтерів, зокрема іноземців та осіб без громадянства для провадження волонтерської діяльності на території України",
+      "Інформація про структуру та чисельність апарату Виконачого комітету Кропивницької міської ради, її виконавчих органів (без статусу юридичної особи)"
+     ]
+    }
+   },
+   "succes@10": 0.5,
+   "MRR": 0.5,
+   "S7_aplicabil": true,
+   "periodicitate_implicita": "anual (fără Eurostat: ciclul de raportare UNHCR), prag 90 de zile"
+  },
+  "SRB": {
+   "tara": "Serbia",
+   "portal": "data.gov.rs (uDATA)",
+   "limba": "sârbă",
+   "referinta_UNHCR": {
+    "year": 2025,
+    "refugees": 40863,
+    "asylum_seekers": 134,
+    "stateless": 1556,
+    "idps": 209453,
+    "ooc": 1299
+   },
+   "cautare": {
+    "refugiați (S4)": {
+     "interogare": "izbeglice",
+     "rezultate": 0,
+     "rang_primul_relevant": null,
+     "top3": []
+    },
+    "solicitanți de azil (S1)": {
+     "interogare": "azil",
+     "rezultate": 0,
+     "rang_primul_relevant": null,
+     "top3": []
+    },
+    "IDP (S7)": {
+     "interogare": "raseljena lica",
+     "rezultate": 0,
+     "rang_primul_relevant": null,
+     "top3": []
+    },
+    "apatrizi (S6)": {
+     "interogare": "lica bez državljanstva",
+     "rezultate": 0,
+     "rang_primul_relevant": null,
+     "top3": []
+    }
+   },
+   "succes@10": 0.0,
+   "MRR": 0.0,
+   "S7_aplicabil": true,
+   "periodicitate_implicita": "anual (fără Eurostat: ciclul de raportare UNHCR), prag 90 de zile"
+  },
+  "MDA": {
+   "tara": "Republica Moldova",
+   "portal": "data.gov.md",
+   "limba": "română",
+   "referinta_UNHCR": {
+    "year": 2025,
+    "refugees": 149324,
+    "asylum_seekers": 594,
+    "stateless": 3422,
+    "idps": "0",
+    "ooc": "0"
+   },
+   "cautare": "API-ul portalului nu a răspuns cu JSON la protocol (a întors o pagină HTML); nemăsurat, nu ghicit",
+   "S7_aplicabil": false,
+   "periodicitate_implicita": "anual (fără Eurostat: ciclul de raportare UNHCR), prag 90 de zile"
+  }
+ }
+}

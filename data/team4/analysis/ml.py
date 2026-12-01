@@ -75,13 +75,13 @@ R["M1"]["sensibilitate_penalizare"] = {f"{p:.1f}": [S.index[b] for b in rpt.Pelt
 fig, ax = plt.subplots(2, 1, figsize=(11, 5.2), sharex=True)
 x = np.arange(n)
 ax[0].plot(x, S.es_total, color=PAL[0], label="Eurostat total"); ax[0].plot(x, S.es_ua, color=PAL[2], ls="--", label="Eurostat UA")
-ax[0].plot(x, S.igi_ca, color=PAL[1], lw=2.2, marker="o", ms=3, label="IGI foaia CA"); ax[0].legend(frameon=False, ncol=3)
-ax[0].set_title("M1. Detectare automată a schimbării de acoperire (PELT)")
+ax[0].plot(x, S.igi_ca, color=PAL[1], lw=2.2, marker="o", ms=3, label="IGI CA sheet"); ax[0].legend(frameon=False, ncol=3)
+ax[0].set_title("M1. Automatic detection of the coverage change (PELT)")
 ax[1].plot(x, sig[:, 0], color=PAL[2], label="log IGI − log UA"); ax[1].plot(x, sig[:, 1], color=PAL[0], label="log IGI − log total")
 for b in bk[:-1]:
     for a in ax:
         a.axvline(b - .5, color=PAL[7], lw=1.5, ls="--")
-ax[1].axhline(0, color="#8a959b", lw=1); ax[1].legend(frameon=False); ax[1].set_ylabel("distanță log")
+ax[1].axhline(0, color="#8a959b", lw=1); ax[1].legend(frameon=False); ax[1].set_ylabel("log distance")
 ax[1].set_xticks(x[::3]); ax[1].set_xticklabels(S.index[::3])
 save(fig, "M1_changepoint_acoperire.png")
 
@@ -121,9 +121,9 @@ top8 = M.sum(axis=1).nlargest(8).index
 for i, c in enumerate(top8):
     ax.plot(pd.to_datetime(M.columns), M.loc[c].values, color=PAL[i], lw=1.4, label=c)
 fl = flags[flags.citizen.isin(top8)]
-ax.scatter(pd.to_datetime(fl.month), fl.value, s=90, facecolors="none", edgecolors="#132029", lw=1.8, zorder=5, label="alertă (IF ∧ MAD)")
-ax.set_title(f"M2. Anomalii detectate automat: {len(flags_out)} alerte în {len(F):,} celule cetățenie × lună"); ax.legend(frameon=False, ncol=5, fontsize=8)
-ax.set_ylabel("cereri / lună")
+ax.scatter(pd.to_datetime(fl.month), fl.value, s=90, facecolors="none", edgecolors="#132029", lw=1.8, zorder=5, label="alert (IF ∧ MAD)")
+ax.set_title(f"M2. Automatically detected anomalies: {len(flags_out)} alerts in {len(F):,} citizenship × month cells"); ax.legend(frameon=False, ncol=5, fontsize=8)
+ax.set_ylabel("applications / month")
 save(fig, "M2_anomalii.png")
 
 # =========================================================================== M3 clusterizare țări (raportare PT)
@@ -196,10 +196,10 @@ for i, t in enumerate(C.index):
     ax[0].annotate(t, Z[i], xytext=(4, 3), textcoords="offset points", fontsize=8, fontweight="bold" if t == "RO" else "normal")
 ax[0].scatter(*Z[ro_i], s=220, facecolors="none", edgecolors="#132029", lw=2)
 ax[0].set_xlabel(f"PC1 ({pca.explained_variance_ratio_[0]:.0%})"); ax[0].set_ylabel(f"PC2 ({pca.explained_variance_ratio_[1]:.0%})")
-ax[0].set_title(f"M3. 31 de țări după dinamica stocului PT (k={kbest}, silhouette={sil[kbest]:.2f})"); ax[0].legend(frameon=False, fontsize=8)
+ax[0].set_title(f"M3. 31 countries by TP stock dynamics (k={kbest}, silhouette={sil[kbest]:.2f})"); ax[0].legend(frameon=False, fontsize=8)
 Lk = linkage(Xc, "ward")
 dendrogram(Lk, labels=C.index.tolist(), ax=ax[1], color_threshold=None, leaf_font_size=8)
-ax[1].set_title("Clusterizare ierarhică (Ward)"); ax[1].grid(False)
+ax[1].set_title("Hierarchical clustering (Ward)"); ax[1].grid(False)
 for lbl in ax[1].get_xticklabels():
     if lbl.get_text() == "RO":
         lbl.set_color(PAL[1]); lbl.set_fontweight("bold")
@@ -222,7 +222,7 @@ for s_ in seg4:
     ax.hlines(s_["media_lunara"], pd.to_datetime(s_["de_la"]), pd.to_datetime(s_["pana_la"]), color=PAL[1], lw=2.5)
 for b in bk4[:-1]:
     ax.axvline(pd.to_datetime(tot.index[b]), color=PAL[7], ls="--", lw=1.2)
-ax.set_yscale("log"); ax.set_ylabel("cereri / lună (log)"); ax.set_title(f"M4. Regimuri în cererile de azil (PELT): {len(seg4)} segmente")
+ax.set_yscale("log"); ax.set_ylabel("applications / month (log)"); ax.set_title(f"M4. Regimes in asylum applications (PELT): {len(seg4)} segments")
 save(fig, "M4_regimuri_cereri.png")
 
 json.dump(R, open(f"{OUT}/ml_rezultate.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1, default=float)

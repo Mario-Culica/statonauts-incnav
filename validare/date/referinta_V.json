@@ -1,0 +1,434 @@
+{
+ "V-RO-S1-cov": {
+  "cod_ai": "o parte din populație (de ex. doar o cetățenie)",
+  "nota_ai": "data.gov.ro, foaia CA (CC-BY-4.0 în catalogul CKAN); întârziere mediană 14 zile, 24/24 luni; acoperă doar 38,5% din cereri; analiza IGI 2025 nu dă cererile pe cetățenii"
+ },
+ "V-RO-S1-lic": {
+  "cod_ai": "da, licență deschisă declarată",
+  "nota_ai": "data.gov.ro, foaia CA (CC-BY-4.0 în catalogul CKAN); întârziere mediană 14 zile, 24/24 luni; acoperă doar 38,5% din cereri; analiza IGI 2025 nu dă cererile pe cetățenii"
+ },
+ "V-RO-S1-sex": {
+  "cod_ai": "da (1)",
+  "nota_ai": "data.gov.ro, foaia CA (CC-BY-4.0 în catalogul CKAN); întârziere mediană 14 zile, 24/24 luni; acoperă doar 38,5% din cereri; analiza IGI 2025 nu dă cererile pe cetățenii"
+ },
+ "V-RO-S1-age": {
+  "cod_ai": "parțial (0,5)",
+  "nota_ai": "data.gov.ro, foaia CA (CC-BY-4.0 în catalogul CKAN); întârziere mediană 14 zile, 24/24 luni; acoperă doar 38,5% din cereri; analiza IGI 2025 nu dă cererile pe cetățenii"
+ },
+ "V-RO-S1-cit": {
+  "cod_ai": "nu (0)",
+  "nota_ai": "data.gov.ro, foaia CA (CC-BY-4.0 în catalogul CKAN); întârziere mediană 14 zile, 24/24 luni; acoperă doar 38,5% din cereri; analiza IGI 2025 nu dă cererile pe cetățenii"
+ },
+ "V-RO-S1-loc": {
+  "cod_ai": "nu (0)",
+  "nota_ai": "data.gov.ro, foaia CA (CC-BY-4.0 în catalogul CKAN); întârziere mediană 14 zile, 24/24 luni; acoperă doar 38,5% din cereri; analiza IGI 2025 nu dă cererile pe cetățenii"
+ },
+ "V-RO-S1-dis": {
+  "cod_ai": "nu (0)",
+  "nota_ai": "data.gov.ro, foaia CA (CC-BY-4.0 în catalogul CKAN); întârziere mediană 14 zile, 24/24 luni; acoperă doar 38,5% din cereri; analiza IGI 2025 nu dă cererile pe cetățenii"
+ },
+ "V-RO-S1-lag": {
+  "cod_ai": "≤ 30 de zile",
+  "nota_ai": "data.gov.ro, foaia CA (CC-BY-4.0 în catalogul CKAN); întârziere mediană 14 zile, 24/24 luni; acoperă doar 38,5% din cereri; analiza IGI 2025 nu dă cererile pe cetățenii"
+ },
+ "V-RO-S1-reg": {
+  "cod_ai": "toate perioadele",
+  "nota_ai": "data.gov.ro, foaia CA (CC-BY-4.0 în catalogul CKAN); întârziere mediană 14 zile, 24/24 luni; acoperă doar 38,5% din cereri; analiza IGI 2025 nu dă cererile pe cetățenii"
+ },
+ "V-RO-S2-cov": {
+  "cod_ai": "toată populația statisticii",
+  "nota_ai": "doar Evaluarea IGI 2024 (PDF creat pe 15.04.2025, ≈105 zile după anul de referință; 1 publicare din 8 trimestre așteptate); decizii doar pe tip; site „Copyright © DGCTI”, fără licență deschisă"
+ },
+ "V-RO-S2-lic": {
+  "cod_ai": "nu, nicio licență deschisă",
+  "nota_ai": "doar Evaluarea IGI 2024 (PDF creat pe 15.04.2025, ≈105 zile după anul de referință; 1 publicare din 8 trimestre așteptate); decizii doar pe tip; site „Copyright © DGCTI”, fără licență deschisă"
+ },
+ "V-RO-S2-sex": {
+  "cod_ai": "nu (0)",
+  "nota_ai": "doar Evaluarea IGI 2024 (PDF creat pe 15.04.2025, ≈105 zile după anul de referință; 1 publicare din 8 trimestre așteptate); decizii doar pe tip; site „Copyright © DGCTI”, fără licență deschisă"
+ },
+ "V-RO-S2-age": {
+  "cod_ai": "nu (0)",
+  "nota_ai": "doar Evaluarea IGI 2024 (PDF creat pe 15.04.2025, ≈105 zile după anul de referință; 1 publicare din 8 trimestre așteptate); decizii doar pe tip; site „Copyright © DGCTI”, fără licență deschisă"
+ },
+ "V-RO-S2-cit": {
+  "cod_ai": "nu (0)",
+  "nota_ai": "doar Evaluarea IGI 2024 (PDF creat pe 15.04.2025, ≈105 zile după anul de referință; 1 publicare din 8 trimestre așteptate); decizii doar pe tip; site „Copyright © DGCTI”, fără licență deschisă"
+ },
+ "V-RO-S2-loc": {
+  "cod_ai": "nu (0)",
+  "nota_ai": "doar Evaluarea IGI 2024 (PDF creat pe 15.04.2025, ≈105 zile după anul de referință; 1 publicare din 8 trimestre așteptate); decizii doar pe tip; site „Copyright © DGCTI”, fără licență deschisă"
+ },
+ "V-RO-S2-dis": {
+  "cod_ai": "nu (0)",
+  "nota_ai": "doar Evaluarea IGI 2024 (PDF creat pe 15.04.2025, ≈105 zile după anul de referință; 1 publicare din 8 trimestre așteptate); decizii doar pe tip; site „Copyright © DGCTI”, fără licență deschisă"
+ },
+ "V-RO-S2-lag": {
+  "cod_ai": "91–135 de zile",
+  "nota_ai": "doar Evaluarea IGI 2024 (PDF creat pe 15.04.2025, ≈105 zile după anul de referință; 1 publicare din 8 trimestre așteptate); decizii doar pe tip; site „Copyright © DGCTI”, fără licență deschisă"
+ },
+ "V-RO-S2-reg": {
+  "cod_ai": "sub un sfert",
+  "nota_ai": "doar Evaluarea IGI 2024 (PDF creat pe 15.04.2025, ≈105 zile după anul de referință; 1 publicare din 8 trimestre așteptate); decizii doar pe tip; site „Copyright © DGCTI”, fără licență deschisă"
+ },
+ "V-RO-S5-cov": {
+  "cod_ai": "alt concept (de ex. flux în loc de stoc)",
+  "nota_ai": "data.gov.ro, foaia PT (CC-BY-4.0): permise emise lunar, nu stocul; cetățenia nu se aplică"
+ },
+ "V-RO-S5-lic": {
+  "cod_ai": "da, licență deschisă declarată",
+  "nota_ai": "data.gov.ro, foaia PT (CC-BY-4.0): permise emise lunar, nu stocul; cetățenia nu se aplică"
+ },
+ "V-RO-S5-sex": {
+  "cod_ai": "da (1)",
+  "nota_ai": "data.gov.ro, foaia PT (CC-BY-4.0): permise emise lunar, nu stocul; cetățenia nu se aplică"
+ },
+ "V-RO-S5-age": {
+  "cod_ai": "parțial (0,5)",
+  "nota_ai": "data.gov.ro, foaia PT (CC-BY-4.0): permise emise lunar, nu stocul; cetățenia nu se aplică"
+ },
+ "V-RO-S5-cit": {
+  "cod_ai": "nu se aplică",
+  "nota_ai": "data.gov.ro, foaia PT (CC-BY-4.0): permise emise lunar, nu stocul; cetățenia nu se aplică"
+ },
+ "V-RO-S5-loc": {
+  "cod_ai": "nu (0)",
+  "nota_ai": "data.gov.ro, foaia PT (CC-BY-4.0): permise emise lunar, nu stocul; cetățenia nu se aplică"
+ },
+ "V-RO-S5-dis": {
+  "cod_ai": "nu (0)",
+  "nota_ai": "data.gov.ro, foaia PT (CC-BY-4.0): permise emise lunar, nu stocul; cetățenia nu se aplică"
+ },
+ "V-RO-S5-lag": {
+  "cod_ai": "≤ 30 de zile",
+  "nota_ai": "data.gov.ro, foaia PT (CC-BY-4.0): permise emise lunar, nu stocul; cetățenia nu se aplică"
+ },
+ "V-RO-S5-reg": {
+  "cod_ai": "toate perioadele",
+  "nota_ai": "data.gov.ro, foaia PT (CC-BY-4.0): permise emise lunar, nu stocul; cetățenia nu se aplică"
+ },
+ "V-RO-S6-cov": {
+  "cod_ai": "toată populația statisticii",
+  "nota_ai": "recensământul 2021, tabelul 1.18 (pe sexe și județe); nicio publicare națională în fereastră (Eurostat primește anual cifra de la INS); licența site-ului INS neverificată"
+ },
+ "V-RO-S6-lic": {
+  "cod_ai": "necunoscut",
+  "nota_ai": "recensământul 2021, tabelul 1.18 (pe sexe și județe); nicio publicare națională în fereastră (Eurostat primește anual cifra de la INS); licența site-ului INS neverificată"
+ },
+ "V-RO-S6-sex": {
+  "cod_ai": "da (1)",
+  "nota_ai": "recensământul 2021, tabelul 1.18 (pe sexe și județe); nicio publicare națională în fereastră (Eurostat primește anual cifra de la INS); licența site-ului INS neverificată"
+ },
+ "V-RO-S6-age": {
+  "cod_ai": "nu (0)",
+  "nota_ai": "recensământul 2021, tabelul 1.18 (pe sexe și județe); nicio publicare națională în fereastră (Eurostat primește anual cifra de la INS); licența site-ului INS neverificată"
+ },
+ "V-RO-S6-cit": {
+  "cod_ai": "nu se aplică",
+  "nota_ai": "recensământul 2021, tabelul 1.18 (pe sexe și județe); nicio publicare națională în fereastră (Eurostat primește anual cifra de la INS); licența site-ului INS neverificată"
+ },
+ "V-RO-S6-loc": {
+  "cod_ai": "da (1)",
+  "nota_ai": "recensământul 2021, tabelul 1.18 (pe sexe și județe); nicio publicare națională în fereastră (Eurostat primește anual cifra de la INS); licența site-ului INS neverificată"
+ },
+ "V-RO-S6-dis": {
+  "cod_ai": "nu (0)",
+  "nota_ai": "recensământul 2021, tabelul 1.18 (pe sexe și județe); nicio publicare națională în fereastră (Eurostat primește anual cifra de la INS); licența site-ului INS neverificată"
+ },
+ "V-RO-S6-lag": {
+  "cod_ai": "nicio publicare în fereastră",
+  "nota_ai": "recensământul 2021, tabelul 1.18 (pe sexe și județe); nicio publicare națională în fereastră (Eurostat primește anual cifra de la INS); licența site-ului INS neverificată"
+ },
+ "V-RO-S6-reg": {
+  "cod_ai": "niciuna",
+  "nota_ai": "recensământul 2021, tabelul 1.18 (pe sexe și județe); nicio publicare națională în fereastră (Eurostat primește anual cifra de la INS); licența site-ului INS neverificată"
+ },
+ "V-BG-S1-cov": {
+  "cod_ai": "toată populația statisticii",
+  "nota_ai": "ДАБ, XLSX lunar; fără licență pe pagină sau în fișiere; clase de vârstă Eurostat"
+ },
+ "V-BG-S1-lic": {
+  "cod_ai": "nu, nicio licență deschisă",
+  "nota_ai": "ДАБ, XLSX lunar; fără licență pe pagină sau în fișiere; clase de vârstă Eurostat"
+ },
+ "V-BG-S1-sex": {
+  "cod_ai": "da (1)",
+  "nota_ai": "ДАБ, XLSX lunar; fără licență pe pagină sau în fișiere; clase de vârstă Eurostat"
+ },
+ "V-BG-S1-age": {
+  "cod_ai": "da (1)",
+  "nota_ai": "ДАБ, XLSX lunar; fără licență pe pagină sau în fișiere; clase de vârstă Eurostat"
+ },
+ "V-BG-S1-cit": {
+  "cod_ai": "da (1)",
+  "nota_ai": "ДАБ, XLSX lunar; fără licență pe pagină sau în fișiere; clase de vârstă Eurostat"
+ },
+ "V-BG-S1-loc": {
+  "cod_ai": "nu (0)",
+  "nota_ai": "ДАБ, XLSX lunar; fără licență pe pagină sau în fișiere; clase de vârstă Eurostat"
+ },
+ "V-BG-S1-dis": {
+  "cod_ai": "nu (0)",
+  "nota_ai": "ДАБ, XLSX lunar; fără licență pe pagină sau în fișiere; clase de vârstă Eurostat"
+ },
+ "V-BG-S1-lag": {
+  "cod_ai": "≤ 30 de zile",
+  "nota_ai": "ДАБ, XLSX lunar; fără licență pe pagină sau în fișiere; clase de vârstă Eurostat"
+ },
+ "V-BG-S1-reg": {
+  "cod_ai": "cel puțin trei sferturi",
+  "nota_ai": "ДАБ, XLSX lunar; fără licență pe pagină sau în fișiere; clase de vârstă Eurostat"
+ },
+ "V-BG-S2-cov": {
+  "cod_ai": "toată populația statisticii",
+  "nota_ai": "ДАБ, XLSX lunar cu decizii pe tip, cetățenie, sex, vârstă; toate trimestrele acoperite"
+ },
+ "V-BG-S2-lic": {
+  "cod_ai": "nu, nicio licență deschisă",
+  "nota_ai": "ДАБ, XLSX lunar cu decizii pe tip, cetățenie, sex, vârstă; toate trimestrele acoperite"
+ },
+ "V-BG-S2-sex": {
+  "cod_ai": "da (1)",
+  "nota_ai": "ДАБ, XLSX lunar cu decizii pe tip, cetățenie, sex, vârstă; toate trimestrele acoperite"
+ },
+ "V-BG-S2-age": {
+  "cod_ai": "da (1)",
+  "nota_ai": "ДАБ, XLSX lunar cu decizii pe tip, cetățenie, sex, vârstă; toate trimestrele acoperite"
+ },
+ "V-BG-S2-cit": {
+  "cod_ai": "da (1)",
+  "nota_ai": "ДАБ, XLSX lunar cu decizii pe tip, cetățenie, sex, vârstă; toate trimestrele acoperite"
+ },
+ "V-BG-S2-loc": {
+  "cod_ai": "nu (0)",
+  "nota_ai": "ДАБ, XLSX lunar cu decizii pe tip, cetățenie, sex, vârstă; toate trimestrele acoperite"
+ },
+ "V-BG-S2-dis": {
+  "cod_ai": "nu (0)",
+  "nota_ai": "ДАБ, XLSX lunar cu decizii pe tip, cetățenie, sex, vârstă; toate trimestrele acoperite"
+ },
+ "V-BG-S2-lag": {
+  "cod_ai": "≤ 45 de zile",
+  "nota_ai": "ДАБ, XLSX lunar cu decizii pe tip, cetățenie, sex, vârstă; toate trimestrele acoperite"
+ },
+ "V-BG-S2-reg": {
+  "cod_ai": "toate perioadele",
+  "nota_ai": "ДАБ, XLSX lunar cu decizii pe tip, cetățenie, sex, vârstă; toate trimestrele acoperite"
+ },
+ "V-BG-S6-cov": {
+  "cod_ai": "toată populația statisticii",
+  "nota_ai": "NSI, recensământul 2021, doar text PDF (539)"
+ },
+ "V-BG-S6-lic": {
+  "cod_ai": "nu, nicio licență deschisă",
+  "nota_ai": "NSI, recensământul 2021, doar text PDF (539)"
+ },
+ "V-BG-S6-sex": {
+  "cod_ai": "nu (0)",
+  "nota_ai": "NSI, recensământul 2021, doar text PDF (539)"
+ },
+ "V-BG-S6-age": {
+  "cod_ai": "nu (0)",
+  "nota_ai": "NSI, recensământul 2021, doar text PDF (539)"
+ },
+ "V-BG-S6-cit": {
+  "cod_ai": "nu se aplică",
+  "nota_ai": "NSI, recensământul 2021, doar text PDF (539)"
+ },
+ "V-BG-S6-loc": {
+  "cod_ai": "nu (0)",
+  "nota_ai": "NSI, recensământul 2021, doar text PDF (539)"
+ },
+ "V-BG-S6-dis": {
+  "cod_ai": "nu (0)",
+  "nota_ai": "NSI, recensământul 2021, doar text PDF (539)"
+ },
+ "V-BG-S6-lag": {
+  "cod_ai": "nicio publicare în fereastră",
+  "nota_ai": "NSI, recensământul 2021, doar text PDF (539)"
+ },
+ "V-BG-S6-reg": {
+  "cod_ai": "niciuna",
+  "nota_ai": "NSI, recensământul 2021, doar text PDF (539)"
+ },
+ "V-PL-S1-cov": {
+  "cod_ai": "toată populația statisticii",
+  "nota_ai": "UdSC XLSX anual și lunar; pe dane.gov.pl un set (Poliția de Frontieră) cu CC0; tabelele de azil fără clase de vârstă"
+ },
+ "V-PL-S1-lic": {
+  "cod_ai": "da, licență deschisă declarată",
+  "nota_ai": "UdSC XLSX anual și lunar; pe dane.gov.pl un set (Poliția de Frontieră) cu CC0; tabelele de azil fără clase de vârstă"
+ },
+ "V-PL-S1-sex": {
+  "cod_ai": "da (1)",
+  "nota_ai": "UdSC XLSX anual și lunar; pe dane.gov.pl un set (Poliția de Frontieră) cu CC0; tabelele de azil fără clase de vârstă"
+ },
+ "V-PL-S1-age": {
+  "cod_ai": "nu (0)",
+  "nota_ai": "UdSC XLSX anual și lunar; pe dane.gov.pl un set (Poliția de Frontieră) cu CC0; tabelele de azil fără clase de vârstă"
+ },
+ "V-PL-S1-cit": {
+  "cod_ai": "da (1)",
+  "nota_ai": "UdSC XLSX anual și lunar; pe dane.gov.pl un set (Poliția de Frontieră) cu CC0; tabelele de azil fără clase de vârstă"
+ },
+ "V-PL-S1-loc": {
+  "cod_ai": "nu (0)",
+  "nota_ai": "UdSC XLSX anual și lunar; pe dane.gov.pl un set (Poliția de Frontieră) cu CC0; tabelele de azil fără clase de vârstă"
+ },
+ "V-PL-S1-dis": {
+  "cod_ai": "nu (0)",
+  "nota_ai": "UdSC XLSX anual și lunar; pe dane.gov.pl un set (Poliția de Frontieră) cu CC0; tabelele de azil fără clase de vârstă"
+ },
+ "V-PL-S1-lag": {
+  "cod_ai": "≤ 30 de zile",
+  "nota_ai": "UdSC XLSX anual și lunar; pe dane.gov.pl un set (Poliția de Frontieră) cu CC0; tabelele de azil fără clase de vârstă"
+ },
+ "V-PL-S1-reg": {
+  "cod_ai": "între un sfert și trei sferturi",
+  "nota_ai": "UdSC XLSX anual și lunar; pe dane.gov.pl un set (Poliția de Frontieră) cu CC0; tabelele de azil fără clase de vârstă"
+ },
+ "V-PL-S2-cov": {
+  "cod_ai": "toată populația statisticii",
+  "nota_ai": "UdSC XLSX pe gov.pl, fără licență declarată (CC0 doar pe dane.gov.pl); 7 din 8 trimestre"
+ },
+ "V-PL-S2-lic": {
+  "cod_ai": "nu, nicio licență deschisă",
+  "nota_ai": "UdSC XLSX pe gov.pl, fără licență declarată (CC0 doar pe dane.gov.pl); 7 din 8 trimestre"
+ },
+ "V-PL-S2-sex": {
+  "cod_ai": "da (1)",
+  "nota_ai": "UdSC XLSX pe gov.pl, fără licență declarată (CC0 doar pe dane.gov.pl); 7 din 8 trimestre"
+ },
+ "V-PL-S2-age": {
+  "cod_ai": "nu (0)",
+  "nota_ai": "UdSC XLSX pe gov.pl, fără licență declarată (CC0 doar pe dane.gov.pl); 7 din 8 trimestre"
+ },
+ "V-PL-S2-cit": {
+  "cod_ai": "da (1)",
+  "nota_ai": "UdSC XLSX pe gov.pl, fără licență declarată (CC0 doar pe dane.gov.pl); 7 din 8 trimestre"
+ },
+ "V-PL-S2-loc": {
+  "cod_ai": "nu (0)",
+  "nota_ai": "UdSC XLSX pe gov.pl, fără licență declarată (CC0 doar pe dane.gov.pl); 7 din 8 trimestre"
+ },
+ "V-PL-S2-dis": {
+  "cod_ai": "nu (0)",
+  "nota_ai": "UdSC XLSX pe gov.pl, fără licență declarată (CC0 doar pe dane.gov.pl); 7 din 8 trimestre"
+ },
+ "V-PL-S2-lag": {
+  "cod_ai": "≤ 45 de zile",
+  "nota_ai": "UdSC XLSX pe gov.pl, fără licență declarată (CC0 doar pe dane.gov.pl); 7 din 8 trimestre"
+ },
+ "V-PL-S2-reg": {
+  "cod_ai": "cel puțin trei sferturi",
+  "nota_ai": "UdSC XLSX pe gov.pl, fără licență declarată (CC0 doar pe dane.gov.pl); 7 din 8 trimestre"
+ },
+ "V-PL-S4-cov": {
+  "cod_ai": "toată populația statisticii",
+  "nota_ai": "UdSC, stocul documentelor valabile la 01.01.2026, pe cetățenie; actualitatea nemăsurată"
+ },
+ "V-PL-S4-lic": {
+  "cod_ai": "nu, nicio licență deschisă",
+  "nota_ai": "UdSC, stocul documentelor valabile la 01.01.2026, pe cetățenie; actualitatea nemăsurată"
+ },
+ "V-PL-S4-sex": {
+  "cod_ai": "nu (0)",
+  "nota_ai": "UdSC, stocul documentelor valabile la 01.01.2026, pe cetățenie; actualitatea nemăsurată"
+ },
+ "V-PL-S4-age": {
+  "cod_ai": "nu (0)",
+  "nota_ai": "UdSC, stocul documentelor valabile la 01.01.2026, pe cetățenie; actualitatea nemăsurată"
+ },
+ "V-PL-S4-cit": {
+  "cod_ai": "da (1)",
+  "nota_ai": "UdSC, stocul documentelor valabile la 01.01.2026, pe cetățenie; actualitatea nemăsurată"
+ },
+ "V-PL-S4-loc": {
+  "cod_ai": "nu (0)",
+  "nota_ai": "UdSC, stocul documentelor valabile la 01.01.2026, pe cetățenie; actualitatea nemăsurată"
+ },
+ "V-PL-S4-dis": {
+  "cod_ai": "nu (0)",
+  "nota_ai": "UdSC, stocul documentelor valabile la 01.01.2026, pe cetățenie; actualitatea nemăsurată"
+ },
+ "V-PL-S4-lag": {
+  "cod_ai": "necunoscut",
+  "nota_ai": "UdSC, stocul documentelor valabile la 01.01.2026, pe cetățenie; actualitatea nemăsurată"
+ },
+ "V-PL-S4-reg": {
+  "cod_ai": "necunoscut",
+  "nota_ai": "UdSC, stocul documentelor valabile la 01.01.2026, pe cetățenie; actualitatea nemăsurată"
+ },
+ "V-PL-S5-cov": {
+  "cod_ai": "toată populația statisticii",
+  "nota_ai": "dane.gov.pl, lunar, pe powiat, sex și an de naștere, CC0; actualitatea nemăsurată"
+ },
+ "V-PL-S5-lic": {
+  "cod_ai": "da, licență deschisă declarată",
+  "nota_ai": "dane.gov.pl, lunar, pe powiat, sex și an de naștere, CC0; actualitatea nemăsurată"
+ },
+ "V-PL-S5-sex": {
+  "cod_ai": "da (1)",
+  "nota_ai": "dane.gov.pl, lunar, pe powiat, sex și an de naștere, CC0; actualitatea nemăsurată"
+ },
+ "V-PL-S5-age": {
+  "cod_ai": "da (1)",
+  "nota_ai": "dane.gov.pl, lunar, pe powiat, sex și an de naștere, CC0; actualitatea nemăsurată"
+ },
+ "V-PL-S5-cit": {
+  "cod_ai": "nu se aplică",
+  "nota_ai": "dane.gov.pl, lunar, pe powiat, sex și an de naștere, CC0; actualitatea nemăsurată"
+ },
+ "V-PL-S5-loc": {
+  "cod_ai": "da (1)",
+  "nota_ai": "dane.gov.pl, lunar, pe powiat, sex și an de naștere, CC0; actualitatea nemăsurată"
+ },
+ "V-PL-S5-dis": {
+  "cod_ai": "nu (0)",
+  "nota_ai": "dane.gov.pl, lunar, pe powiat, sex și an de naștere, CC0; actualitatea nemăsurată"
+ },
+ "V-PL-S5-lag": {
+  "cod_ai": "necunoscut",
+  "nota_ai": "dane.gov.pl, lunar, pe powiat, sex și an de naștere, CC0; actualitatea nemăsurată"
+ },
+ "V-PL-S5-reg": {
+  "cod_ai": "necunoscut",
+  "nota_ai": "dane.gov.pl, lunar, pe powiat, sex și an de naștere, CC0; actualitatea nemăsurată"
+ },
+ "V-PL-S6-cov": {
+  "cod_ai": "toată populația statisticii",
+  "nota_ai": "GUS, recensământul 2021, XLSX (sex, vârstă, voievodat); licența neverificată"
+ },
+ "V-PL-S6-lic": {
+  "cod_ai": "necunoscut",
+  "nota_ai": "GUS, recensământul 2021, XLSX (sex, vârstă, voievodat); licența neverificată"
+ },
+ "V-PL-S6-sex": {
+  "cod_ai": "da (1)",
+  "nota_ai": "GUS, recensământul 2021, XLSX (sex, vârstă, voievodat); licența neverificată"
+ },
+ "V-PL-S6-age": {
+  "cod_ai": "da (1)",
+  "nota_ai": "GUS, recensământul 2021, XLSX (sex, vârstă, voievodat); licența neverificată"
+ },
+ "V-PL-S6-cit": {
+  "cod_ai": "nu se aplică",
+  "nota_ai": "GUS, recensământul 2021, XLSX (sex, vârstă, voievodat); licența neverificată"
+ },
+ "V-PL-S6-loc": {
+  "cod_ai": "da (1)",
+  "nota_ai": "GUS, recensământul 2021, XLSX (sex, vârstă, voievodat); licența neverificată"
+ },
+ "V-PL-S6-dis": {
+  "cod_ai": "nu (0)",
+  "nota_ai": "GUS, recensământul 2021, XLSX (sex, vârstă, voievodat); licența neverificată"
+ },
+ "V-PL-S6-lag": {
+  "cod_ai": "nicio publicare în fereastră",
+  "nota_ai": "GUS, recensământul 2021, XLSX (sex, vârstă, voievodat); licența neverificată"
+ },
+ "V-PL-S6-reg": {
+  "cod_ai": "niciuna",
+  "nota_ai": "GUS, recensământul 2021, XLSX (sex, vârstă, voievodat); licența neverificată"
+ }
+}

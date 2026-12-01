@@ -1,0 +1,377 @@
+{
+ "nota": "Benchmark independent (set de test): alte țări (Bulgaria, Polonia), alte semințe, trei niveluri de zgomot și scenarii noi.",
+ "detectori_inghetati": "aceleași reguli și praguri ca benchmark_injectii.py; regula lunară v2.2 aleasă pe setul de dezvoltare",
+ "rezultate": {
+  "noi, regula lunară v2.1": {
+   "zgomot 0.5%": {
+    "precizie": 1.0,
+    "recall": 0.98,
+    "F1": 0.99,
+    "alarme_false": 0.0,
+    "pe_tip": {
+     "subpopulatie": 1.0,
+     "schimbare_temporara_definitie": 1.0,
+     "stoc_flux_cumul": 1.0,
+     "stoc_flux_cumul (greu)": 1.0,
+     "amestec_first_time": 0.83,
+     "fisier_perioada_partiala": 1.0,
+     "intarziere": 1.0,
+     "metadate_gresite": 1.0,
+     "link_nefunctional": 1.0,
+     "eroare_numerica": 0.97,
+     "curat": 0.0,
+     "curat_tp": 0.0,
+     "rotunjire_legitima": 0.0,
+     "revizie_legitima": 0.0,
+     "soc_real_ambele_serii": 0.0
+    }
+   },
+   "zgomot 1.5%": {
+    "precizie": 0.964,
+    "recall": 0.993,
+    "F1": 0.979,
+    "alarme_false": 0.073,
+    "pe_tip": {
+     "subpopulatie": 1.0,
+     "schimbare_temporara_definitie": 1.0,
+     "stoc_flux_cumul": 1.0,
+     "stoc_flux_cumul (greu)": 1.0,
+     "amestec_first_time": 1.0,
+     "fisier_perioada_partiala": 1.0,
+     "intarziere": 1.0,
+     "metadate_gresite": 1.0,
+     "link_nefunctional": 1.0,
+     "eroare_numerica": 0.93,
+     "curat": 0.03,
+     "curat_tp": 0.03,
+     "rotunjire_legitima": 0.0,
+     "revizie_legitima": 0.27,
+     "soc_real_ambele_serii": 0.03
+    }
+   },
+   "zgomot 3.0%": {
+    "precizie": 0.704,
+    "recall": 1.0,
+    "F1": 0.826,
+    "alarme_false": 0.84,
+    "pe_tip": {
+     "subpopulatie": 1.0,
+     "schimbare_temporara_definitie": 1.0,
+     "stoc_flux_cumul": 1.0,
+     "stoc_flux_cumul (greu)": 1.0,
+     "amestec_first_time": 1.0,
+     "fisier_perioada_partiala": 1.0,
+     "intarziere": 1.0,
+     "metadate_gresite": 1.0,
+     "link_nefunctional": 1.0,
+     "eroare_numerica": 1.0,
+     "curat": 0.83,
+     "curat_tp": 0.83,
+     "rotunjire_legitima": 0.87,
+     "revizie_legitima": 0.97,
+     "soc_real_ambele_serii": 0.7
+    }
+   }
+  },
+  "noi, regula lunară v2.2": {
+   "zgomot 0.5%": {
+    "precizie": 1.0,
+    "recall": 0.973,
+    "F1": 0.986,
+    "alarme_false": 0.0,
+    "pe_tip": {
+     "subpopulatie": 1.0,
+     "schimbare_temporara_definitie": 1.0,
+     "stoc_flux_cumul": 1.0,
+     "stoc_flux_cumul (greu)": 1.0,
+     "amestec_first_time": 0.77,
+     "fisier_perioada_partiala": 1.0,
+     "intarziere": 1.0,
+     "metadate_gresite": 1.0,
+     "link_nefunctional": 1.0,
+     "eroare_numerica": 0.97,
+     "curat": 0.0,
+     "curat_tp": 0.0,
+     "rotunjire_legitima": 0.0,
+     "revizie_legitima": 0.0,
+     "soc_real_ambele_serii": 0.0
+    }
+   },
+   "zgomot 1.5%": {
+    "precizie": 1.0,
+    "recall": 0.977,
+    "F1": 0.988,
+    "alarme_false": 0.0,
+    "pe_tip": {
+     "subpopulatie": 1.0,
+     "schimbare_temporara_definitie": 1.0,
+     "stoc_flux_cumul": 1.0,
+     "stoc_flux_cumul (greu)": 1.0,
+     "amestec_first_time": 0.83,
+     "fisier_perioada_partiala": 1.0,
+     "intarziere": 1.0,
+     "metadate_gresite": 1.0,
+     "link_nefunctional": 1.0,
+     "eroare_numerica": 0.93,
+     "curat": 0.0,
+     "curat_tp": 0.0,
+     "rotunjire_legitima": 0.0,
+     "revizie_legitima": 0.0,
+     "soc_real_ambele_serii": 0.0
+    }
+   },
+   "zgomot 3.0%": {
+    "precizie": 0.977,
+    "recall": 0.99,
+    "F1": 0.983,
+    "alarme_false": 0.047,
+    "pe_tip": {
+     "subpopulatie": 1.0,
+     "schimbare_temporara_definitie": 1.0,
+     "stoc_flux_cumul": 1.0,
+     "stoc_flux_cumul (greu)": 1.0,
+     "amestec_first_time": 0.9,
+     "fisier_perioada_partiala": 1.0,
+     "intarziere": 1.0,
+     "metadate_gresite": 1.0,
+     "link_nefunctional": 1.0,
+     "eroare_numerica": 1.0,
+     "curat": 0.0,
+     "curat_tp": 0.13,
+     "rotunjire_legitima": 0.0,
+     "revizie_legitima": 0.1,
+     "soc_real_ambele_serii": 0.0
+    }
+   }
+  },
+  "doar disponibilitate": {
+   "zgomot 0.5%": {
+    "precizie": 1.0,
+    "recall": 0.1,
+    "F1": 0.182,
+    "alarme_false": 0.0,
+    "pe_tip": {
+     "subpopulatie": 0.0,
+     "schimbare_temporara_definitie": 0.0,
+     "stoc_flux_cumul": 0.0,
+     "stoc_flux_cumul (greu)": 0.0,
+     "amestec_first_time": 0.0,
+     "fisier_perioada_partiala": 0.0,
+     "intarziere": 0.0,
+     "metadate_gresite": 0.0,
+     "link_nefunctional": 1.0,
+     "eroare_numerica": 0.0,
+     "curat": 0.0,
+     "curat_tp": 0.0,
+     "rotunjire_legitima": 0.0,
+     "revizie_legitima": 0.0,
+     "soc_real_ambele_serii": 0.0
+    }
+   },
+   "zgomot 1.5%": {
+    "precizie": 1.0,
+    "recall": 0.1,
+    "F1": 0.182,
+    "alarme_false": 0.0,
+    "pe_tip": {
+     "subpopulatie": 0.0,
+     "schimbare_temporara_definitie": 0.0,
+     "stoc_flux_cumul": 0.0,
+     "stoc_flux_cumul (greu)": 0.0,
+     "amestec_first_time": 0.0,
+     "fisier_perioada_partiala": 0.0,
+     "intarziere": 0.0,
+     "metadate_gresite": 0.0,
+     "link_nefunctional": 1.0,
+     "eroare_numerica": 0.0,
+     "curat": 0.0,
+     "curat_tp": 0.0,
+     "rotunjire_legitima": 0.0,
+     "revizie_legitima": 0.0,
+     "soc_real_ambele_serii": 0.0
+    }
+   },
+   "zgomot 3.0%": {
+    "precizie": 1.0,
+    "recall": 0.1,
+    "F1": 0.182,
+    "alarme_false": 0.0,
+    "pe_tip": {
+     "subpopulatie": 0.0,
+     "schimbare_temporara_definitie": 0.0,
+     "stoc_flux_cumul": 0.0,
+     "stoc_flux_cumul (greu)": 0.0,
+     "amestec_first_time": 0.0,
+     "fisier_perioada_partiala": 0.0,
+     "intarziere": 0.0,
+     "metadate_gresite": 0.0,
+     "link_nefunctional": 1.0,
+     "eroare_numerica": 0.0,
+     "curat": 0.0,
+     "curat_tp": 0.0,
+     "rotunjire_legitima": 0.0,
+     "revizie_legitima": 0.0,
+     "soc_real_ambele_serii": 0.0
+    }
+   }
+  },
+  "doar actualitate": {
+   "zgomot 0.5%": {
+    "precizie": 1.0,
+    "recall": 0.2,
+    "F1": 0.333,
+    "alarme_false": 0.0,
+    "pe_tip": {
+     "subpopulatie": 0.0,
+     "schimbare_temporara_definitie": 0.0,
+     "stoc_flux_cumul": 0.0,
+     "stoc_flux_cumul (greu)": 0.0,
+     "amestec_first_time": 0.0,
+     "fisier_perioada_partiala": 1.0,
+     "intarziere": 1.0,
+     "metadate_gresite": 0.0,
+     "link_nefunctional": 0.0,
+     "eroare_numerica": 0.0,
+     "curat": 0.0,
+     "curat_tp": 0.0,
+     "rotunjire_legitima": 0.0,
+     "revizie_legitima": 0.0,
+     "soc_real_ambele_serii": 0.0
+    }
+   },
+   "zgomot 1.5%": {
+    "precizie": 1.0,
+    "recall": 0.2,
+    "F1": 0.333,
+    "alarme_false": 0.0,
+    "pe_tip": {
+     "subpopulatie": 0.0,
+     "schimbare_temporara_definitie": 0.0,
+     "stoc_flux_cumul": 0.0,
+     "stoc_flux_cumul (greu)": 0.0,
+     "amestec_first_time": 0.0,
+     "fisier_perioada_partiala": 1.0,
+     "intarziere": 1.0,
+     "metadate_gresite": 0.0,
+     "link_nefunctional": 0.0,
+     "eroare_numerica": 0.0,
+     "curat": 0.0,
+     "curat_tp": 0.0,
+     "rotunjire_legitima": 0.0,
+     "revizie_legitima": 0.0,
+     "soc_real_ambele_serii": 0.0
+    }
+   },
+   "zgomot 3.0%": {
+    "precizie": 1.0,
+    "recall": 0.2,
+    "F1": 0.333,
+    "alarme_false": 0.0,
+    "pe_tip": {
+     "subpopulatie": 0.0,
+     "schimbare_temporara_definitie": 0.0,
+     "stoc_flux_cumul": 0.0,
+     "stoc_flux_cumul (greu)": 0.0,
+     "amestec_first_time": 0.0,
+     "fisier_perioada_partiala": 1.0,
+     "intarziere": 1.0,
+     "metadate_gresite": 0.0,
+     "link_nefunctional": 0.0,
+     "eroare_numerica": 0.0,
+     "curat": 0.0,
+     "curat_tp": 0.0,
+     "rotunjire_legitima": 0.0,
+     "revizie_legitima": 0.0,
+     "soc_real_ambele_serii": 0.0
+    }
+   }
+  },
+  "doar volum": {
+   "zgomot 0.5%": {
+    "precizie": 1.0,
+    "recall": 0.1,
+    "F1": 0.182,
+    "alarme_false": 0.0,
+    "pe_tip": {
+     "subpopulatie": 0.0,
+     "schimbare_temporara_definitie": 0.0,
+     "stoc_flux_cumul": 0.0,
+     "stoc_flux_cumul (greu)": 0.0,
+     "amestec_first_time": 0.0,
+     "fisier_perioada_partiala": 1.0,
+     "intarziere": 0.0,
+     "metadate_gresite": 0.0,
+     "link_nefunctional": 0.0,
+     "eroare_numerica": 0.0,
+     "curat": 0.0,
+     "curat_tp": 0.0,
+     "rotunjire_legitima": 0.0,
+     "revizie_legitima": 0.0,
+     "soc_real_ambele_serii": 0.0
+    }
+   },
+   "zgomot 1.5%": {
+    "precizie": 1.0,
+    "recall": 0.1,
+    "F1": 0.182,
+    "alarme_false": 0.0,
+    "pe_tip": {
+     "subpopulatie": 0.0,
+     "schimbare_temporara_definitie": 0.0,
+     "stoc_flux_cumul": 0.0,
+     "stoc_flux_cumul (greu)": 0.0,
+     "amestec_first_time": 0.0,
+     "fisier_perioada_partiala": 1.0,
+     "intarziere": 0.0,
+     "metadate_gresite": 0.0,
+     "link_nefunctional": 0.0,
+     "eroare_numerica": 0.0,
+     "curat": 0.0,
+     "curat_tp": 0.0,
+     "rotunjire_legitima": 0.0,
+     "revizie_legitima": 0.0,
+     "soc_real_ambele_serii": 0.0
+    }
+   },
+   "zgomot 3.0%": {
+    "precizie": 1.0,
+    "recall": 0.1,
+    "F1": 0.182,
+    "alarme_false": 0.0,
+    "pe_tip": {
+     "subpopulatie": 0.0,
+     "schimbare_temporara_definitie": 0.0,
+     "stoc_flux_cumul": 0.0,
+     "stoc_flux_cumul (greu)": 0.0,
+     "amestec_first_time": 0.0,
+     "fisier_perioada_partiala": 1.0,
+     "intarziere": 0.0,
+     "metadate_gresite": 0.0,
+     "link_nefunctional": 0.0,
+     "eroare_numerica": 0.0,
+     "curat": 0.0,
+     "curat_tp": 0.0,
+     "rotunjire_legitima": 0.0,
+     "revizie_legitima": 0.0,
+     "soc_real_ambele_serii": 0.0
+    }
+   }
+  }
+ },
+ "analiza_alarme_false_set_dezvoltare": {
+  "descriere": "300 de publicări rotunjite legitim, cu zgomot 1,5%, România: câte luni depășesc toleranța lunară",
+  "luni_semnalate": {
+   "v2.1": {
+    "luni_mici_sub_50": 0,
+    "luni_mari": 101
+   },
+   "v2.2": {
+    "luni_mici_sub_50": 0,
+    "luni_mari": 0
+   }
+  },
+  "luni_sub_50_in_serie": 1,
+  "din": 58,
+  "concluzie": "Ipoteza inițială (luni cu valori mici) e falsă: seria României nu are luni sub 50. Cauza e testarea multiplă: regula lunară aplică câte un test pe fiecare din cele 58 de luni; o depășire rară pe lună (≈ 0,6%) face ca circa 30% din fișierele curate să aibă cel puțin o lună semnalată. Regula anuală nu are problema. Regula v2.2 (dublul limitei de rotunjire și 10%) a fost aleasă aici, pe setul de dezvoltare, apoi evaluată o dată pe setul de test."
+ }
+}

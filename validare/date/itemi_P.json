@@ -1,0 +1,1018 @@
+[
+ {
+  "id": "P-BG-S1-a",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S1 Cereri de azil (flux)",
+  "canal": "NSI · recensământ",
+  "url_canal": "https://census2021.bg/публикации/",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "P-BG-S1-b",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S1 Cereri de azil (flux)",
+  "canal": "ДАБ (Agenția de Stat pentru Refugiați) · site",
+  "url_canal": "https://aref.government.bg/актуална-информация/актуална-информация",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ],
+  "fisier_local": "data/team4/pilot/BG/sar/C-Monthly-Applications-2026_10.xlsx"
+ },
+ {
+  "id": "P-BG-S1-c",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S1 Cereri de azil (flux)",
+  "canal": "data.egov.bg · portal",
+  "url_canal": "https://data.egov.bg",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "P-BG-S2-a",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S2 Decizii în primă instanță",
+  "canal": "NSI · recensământ",
+  "url_canal": "https://census2021.bg/публикации/",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "P-BG-S2-b",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S2 Decizii în primă instanță",
+  "canal": "ДАБ (Agenția de Stat pentru Refugiați) · site",
+  "url_canal": "https://aref.government.bg/актуална-информация/актуална-информация",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ],
+  "fisier_local": "data/team4/pilot/BG/sar/C-Monthly-Decisions-2026_10.xlsx"
+ },
+ {
+  "id": "P-BG-S2-c",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S2 Decizii în primă instanță",
+  "canal": "data.egov.bg · portal",
+  "url_canal": "https://data.egov.bg",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "P-BG-S3-a",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S3 Cereri în curs de soluționare (stoc)",
+  "canal": "NSI · recensământ",
+  "url_canal": "https://census2021.bg/публикации/",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "P-BG-S3-b",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S3 Cereri în curs de soluționare (stoc)",
+  "canal": "ДАБ (Agenția de Stat pentru Refugiați) · site",
+  "url_canal": "https://aref.government.bg/актуална-информация/актуална-информация",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ],
+  "fisier_local": "data/team4/pilot/BG/sar/pagina_statistici.html"
+ },
+ {
+  "id": "P-BG-S3-c",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S3 Cereri în curs de soluționare (stoc)",
+  "canal": "data.egov.bg · portal",
+  "url_canal": "https://data.egov.bg",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "P-BG-S4-a",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S4 Beneficiari de protecție internațională (stoc)",
+  "canal": "NSI · recensământ",
+  "url_canal": "https://census2021.bg/публикации/",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "P-BG-S4-b",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S4 Beneficiari de protecție internațională (stoc)",
+  "canal": "ДАБ (Agenția de Stat pentru Refugiați) · site",
+  "url_canal": "https://aref.government.bg/актуална-информация/актуална-информация",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ],
+  "fisier_local": "data/team4/pilot/BG/sar/pagina_statistici.html"
+ },
+ {
+  "id": "P-BG-S4-c",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S4 Beneficiari de protecție internațională (stoc)",
+  "canal": "data.egov.bg · portal",
+  "url_canal": "https://data.egov.bg",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "P-BG-S5-a",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S5 Protecție temporară (stoc)",
+  "canal": "NSI · recensământ",
+  "url_canal": "https://census2021.bg/публикации/",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "P-BG-S5-b",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S5 Protecție temporară (stoc)",
+  "canal": "ДАБ (Agenția de Stat pentru Refugiați) · site",
+  "url_canal": "https://aref.government.bg/актуална-информация/актуална-информация",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ],
+  "fisier_local": "data/team4/pilot/BG/sar/TPD_BG_0.pdf"
+ },
+ {
+  "id": "P-BG-S5-c",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S5 Protecție temporară (stoc)",
+  "canal": "data.egov.bg · portal",
+  "url_canal": "https://data.egov.bg",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "P-BG-S6-a",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S6 Apatrizi (stoc)",
+  "canal": "NSI · recensământ",
+  "url_canal": "https://census2021.bg/публикации/",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ],
+  "fisier_local": "data/team4/pilot/BG/nsi/StatBook_Census2021.pdf",
+  "pagina": 34
+ },
+ {
+  "id": "P-BG-S6-b",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S6 Apatrizi (stoc)",
+  "canal": "ДАБ (Agenția de Stat pentru Refugiați) · site",
+  "url_canal": "https://aref.government.bg/актуална-информация/актуална-информация",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ],
+  "fisier_local": "data/team4/pilot/BG/sar/pagina_statistici.html"
+ },
+ {
+  "id": "P-BG-S6-c",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S6 Apatrizi (stoc)",
+  "canal": "data.egov.bg · portal",
+  "url_canal": "https://data.egov.bg",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "P-BG-D4-sex",
+  "sarcina": "P",
+  "tip": "element",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "componenta": "D4",
+  "element": "Sex",
+  "canale": "NSI · recensământ · ДАБ (Agenția de Stat pentru Refugiați) · site · data.egov.bg · portal",
+  "url_canal": "https://aref.government.bg/актуална-информация/актуална-информация",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "P-BG-D7-portal",
+  "sarcina": "P",
+  "tip": "element",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "componenta": "D7",
+  "element": "Seturile apar pe portalul național de date deschise",
+  "canale": "NSI · recensământ · ДАБ (Agenția de Stat pentru Refugiați) · site · data.egov.bg · portal",
+  "url_canal": "https://aref.government.bg/актуална-информация/актуална-информация",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "P-BG-D5-date",
+  "sarcina": "P",
+  "tip": "element",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "componenta": "D5",
+  "element": "Data publicării",
+  "canale": "NSI · recensământ · ДАБ (Agenția de Stat pentru Refugiați) · site · data.egov.bg · portal",
+  "url_canal": "https://aref.government.bg/актуална-информация/актуална-информация",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "P-BG-D4-cit",
+  "sarcina": "P",
+  "tip": "element",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "componenta": "D4",
+  "element": "Cetățenie / țară de origine",
+  "canale": "NSI · recensământ · ДАБ (Agenția de Stat pentru Refugiați) · site · data.egov.bg · portal",
+  "url_canal": "https://aref.government.bg/актуална-информация/актуална-информация",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "P-BG-D7-stable_site",
+  "sarcina": "P",
+  "tip": "element",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "componenta": "D7",
+  "element": "Acces stabil la site-ul instituției (verificări repetate)",
+  "canale": "NSI · recensământ · ДАБ (Agenția de Stat pentru Refugiați) · site · data.egov.bg · portal",
+  "url_canal": "https://aref.government.bg/актуална-информация/актуална-информация",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "P-BG-D7-stable_portal",
+  "sarcina": "P",
+  "tip": "element",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "componenta": "D7",
+  "element": "Acces stabil la portalul de date deschise",
+  "canale": "NSI · recensământ · ДАБ (Agenția de Stat pentru Refugiați) · site · data.egov.bg · portal",
+  "url_canal": "https://aref.government.bg/актуална-информация/актуална-информация",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "P-BG-D5-concept",
+  "sarcina": "P",
+  "tip": "element",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "componenta": "D5",
+  "element": "Conceptul (flux sau stoc) și unitatea",
+  "canale": "NSI · recensământ · ДАБ (Agenția de Stat pentru Refugiați) · site · data.egov.bg · portal",
+  "url_canal": "https://aref.government.bg/актуална-информация/актуална-информация",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "P-PL-S1-a",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S1 Cereri de azil (flux)",
+  "canal": "GUS · recensământ",
+  "url_canal": "https://stat.gov.pl/spisy-powszechne/nsp-2021/nsp-2021-wyniki-ostateczne/",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "P-PL-S1-b",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S1 Cereri de azil (flux)",
+  "canal": "UdSC (Oficiul pentru Străini) · gov.pl și migracje.gov.pl",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ],
+  "fisier_local": "data/team4/pilot/PL/udsc/Zestawienie_roczne_2025.xlsx"
+ },
+ {
+  "id": "P-PL-S1-c",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S1 Cereri de azil (flux)",
+  "canal": "dane.gov.pl · portal",
+  "url_canal": "https://dane.gov.pl",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ],
+  "fisier_local": "data/team4/pilot/PL/portal/ds372_res.json"
+ },
+ {
+  "id": "P-PL-S2-a",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S2 Decizii în primă instanță",
+  "canal": "GUS · recensământ",
+  "url_canal": "https://stat.gov.pl/spisy-powszechne/nsp-2021/nsp-2021-wyniki-ostateczne/",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "P-PL-S2-b",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S2 Decizii în primă instanță",
+  "canal": "UdSC (Oficiul pentru Străini) · gov.pl și migracje.gov.pl",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ],
+  "fisier_local": "data/team4/pilot/PL/udsc/Zestawienie_roczne_2025.xlsx"
+ },
+ {
+  "id": "P-PL-S2-c",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S2 Decizii în primă instanță",
+  "canal": "dane.gov.pl · portal",
+  "url_canal": "https://dane.gov.pl",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "P-PL-S3-a",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S3 Cereri în curs de soluționare (stoc)",
+  "canal": "GUS · recensământ",
+  "url_canal": "https://stat.gov.pl/spisy-powszechne/nsp-2021/nsp-2021-wyniki-ostateczne/",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "P-PL-S3-b",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S3 Cereri în curs de soluționare (stoc)",
+  "canal": "UdSC (Oficiul pentru Străini) · gov.pl și migracje.gov.pl",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ],
+  "fisier_local": "data/team4/pilot/PL/udsc/mies2026/UdSC_202609.xlsx"
+ },
+ {
+  "id": "P-PL-S3-c",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S3 Cereri în curs de soluționare (stoc)",
+  "canal": "dane.gov.pl · portal",
+  "url_canal": "https://dane.gov.pl",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "P-PL-S4-a",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S4 Beneficiari de protecție internațională (stoc)",
+  "canal": "GUS · recensământ",
+  "url_canal": "https://stat.gov.pl/spisy-powszechne/nsp-2021/nsp-2021-wyniki-ostateczne/",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "P-PL-S4-b",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S4 Beneficiari de protecție internațională (stoc)",
+  "canal": "UdSC (Oficiul pentru Străini) · gov.pl și migracje.gov.pl",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ],
+  "fisier_local": "data/team4/pilot/PL/udsc/Zestawienie_roczne_2025.xlsx"
+ },
+ {
+  "id": "P-PL-S4-c",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S4 Beneficiari de protecție internațională (stoc)",
+  "canal": "dane.gov.pl · portal",
+  "url_canal": "https://dane.gov.pl",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "P-PL-S5-a",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S5 Protecție temporară (stoc)",
+  "canal": "GUS · recensământ",
+  "url_canal": "https://stat.gov.pl/spisy-powszechne/nsp-2021/nsp-2021-wyniki-ostateczne/",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "P-PL-S5-b",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S5 Protecție temporară (stoc)",
+  "canal": "UdSC (Oficiul pentru Străini) · gov.pl și migracje.gov.pl",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ],
+  "fisier_local": "data/team4/pilot/PL/udsc/Zestawienie_roczne_2025.xlsx"
+ },
+ {
+  "id": "P-PL-S5-c",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S5 Protecție temporară (stoc)",
+  "canal": "dane.gov.pl · portal",
+  "url_canal": "https://dane.gov.pl",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ],
+  "fisier_local": "data/team4/pilot/PL/portal/STATYSTYKI_POWIAT_UKR_20261116.xlsx"
+ },
+ {
+  "id": "P-PL-S6-a",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S6 Apatrizi (stoc)",
+  "canal": "GUS · recensământ",
+  "url_canal": "https://stat.gov.pl/spisy-powszechne/nsp-2021/nsp-2021-wyniki-ostateczne/",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ],
+  "fisier_local": "data/team4/pilot/PL/gus/nsp2021_aneks.xlsx"
+ },
+ {
+  "id": "P-PL-S6-b",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S6 Apatrizi (stoc)",
+  "canal": "UdSC (Oficiul pentru Străini) · gov.pl și migracje.gov.pl",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "P-PL-S6-c",
+  "sarcina": "P",
+  "tip": "statistica_canal",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S6 Apatrizi (stoc)",
+  "canal": "dane.gov.pl · portal",
+  "url_canal": "https://dane.gov.pl",
+  "optiuni": [
+   "0 nepublicat",
+   "1 doar PDF sau pagină web",
+   "2 structurat, dar parțial",
+   "3 structurat și complet",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "P-PL-D5-date",
+  "sarcina": "P",
+  "tip": "element",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "componenta": "D5",
+  "element": "Data publicării",
+  "canale": "GUS · recensământ · UdSC (Oficiul pentru Străini) · gov.pl și migracje.gov.pl · dane.gov.pl · portal",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "P-PL-D5-pop",
+  "sarcina": "P",
+  "tip": "element",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "componenta": "D5",
+  "element": "Definiția populației acoperite",
+  "canale": "GUS · recensământ · UdSC (Oficiul pentru Străini) · gov.pl și migracje.gov.pl · dane.gov.pl · portal",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "P-PL-D5-concept",
+  "sarcina": "P",
+  "tip": "element",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "componenta": "D5",
+  "element": "Conceptul (flux sau stoc) și unitatea",
+  "canale": "GUS · recensământ · UdSC (Oficiul pentru Străini) · gov.pl și migracje.gov.pl · dane.gov.pl · portal",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "P-PL-D5-licence",
+  "sarcina": "P",
+  "tip": "element",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "componenta": "D5",
+  "element": "Licența deschisă",
+  "canale": "GUS · recensământ · UdSC (Oficiul pentru Străini) · gov.pl și migracje.gov.pl · dane.gov.pl · portal",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "P-PL-D4-sex",
+  "sarcina": "P",
+  "tip": "element",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "componenta": "D4",
+  "element": "Sex",
+  "canale": "GUS · recensământ · UdSC (Oficiul pentru Străini) · gov.pl și migracje.gov.pl · dane.gov.pl · portal",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "P-PL-D4-age",
+  "sarcina": "P",
+  "tip": "element",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "componenta": "D4",
+  "element": "Vârstă pe clase standard",
+  "canale": "GUS · recensământ · UdSC (Oficiul pentru Străini) · gov.pl și migracje.gov.pl · dane.gov.pl · portal",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "id": "P-PL-D5-period",
+  "sarcina": "P",
+  "tip": "element",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "componenta": "D5",
+  "element": "Perioada de referință",
+  "canale": "GUS · recensământ · UdSC (Oficiul pentru Străini) · gov.pl și migracje.gov.pl · dane.gov.pl · portal",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "necunoscut",
+   "nu se aplică",
+   "temporar inaccesibil"
+  ]
+ }
+]

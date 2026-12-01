@@ -1,0 +1,254 @@
+# Changelog
+
+*English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 35.5.*
+
+## 2026-12-01 (latest update) · Method documents brought to v2.2; English versions
+- **The documents that describe the current method are now on v2.2**, in English and in Romanian. All values come from `analysis/v2/rezultate_v2.json`, `analysis/v2/coduri_v2.json` and `analysis/incnav_x/results/` (`twin.json`, `international.json`). No new figure was computed.
+  - `1b_DIMENSION_CARD_EXTENDED.md` / `ro/1b_FISA_DIMENSIUNII_EXTINSA.md` and `2b_METHODOLOGICAL_RATIONALE_EXTENDED.md` / `ro/2b_JUSTIFICARE_METODOLOGICA_EXTINSA.md`: rewritten on v2.2 (coverage rule, 30/45/90 thresholds, S7 rule, mean of the 3 indicators); v1, v2 and v2.1 stay in a history paragraph; the “historical result (v1)” label removed.
+  - `CODEBOOK.md` / `ro/CODEBOOK.md`: §2 labelled as the v1 baseline; new §2b, the v2.2 worked Romania example, component by component (35.5).
+  - `PILOT_INTERNATIONAL.md` (EN and RO): new §3b, the v2.2 D1–D7 and I1–I3 table for RO, BG, PL; the v1 table stays as the baseline.
+  - `JURY_DEFENCE.md` / `ro/APARAREA_IN_FATA_JURIULUI.md`, sections A–F: answers that state scores moved to v2.2; the interventions (#21, #22, #47) on the v2.2 path 35.5 → 86.3 (12) → 92.7 (14) → 100 (18); #51 with the v2.2 Shapley values from `twin.json`; #52 with the paired differences.
+  - `FINAL_SCORING_MATRIX.md` / `ro/MATRICEA_CONFORMITATE_SCOR.md` and `POINT_LOSS_REGISTER.md` / `ro/REGISTRU_RISCURI_PUNCTAJ.md`: current-score statements moved to v2.2.
+  - `3_FULL_ANALYSIS_EN.md` / `ro/3_PILOTUL_ROMANIEI_ANALIZA_COMPLETA.md`: §1, §6b-bis and §6c labelled v1; the v2.2 path and v2.2 Shapley values added to §6c.
+- **New English versions** (the Romanian originals stay unchanged): `INCNAVX_EN.md`, `INCNAVX_RESEARCH_EN.md`, `3b_STATISTICAL_ANALYSIS_EN.md`, `analysis/robustete/ROBUSTNESS_VARIANTS_EN.md`, `HUMAN_TASKS_START_HERE_EN.md`, `START_HERE_HUMAN_VALIDATION_EN.md`, `CHANGELOG_EN.md`, `analysis/incnav_x/API_EN.md`.
+- **Unchanged (historical records):** `TEST_EXECUTION_REPORT.md`, `AUDIT_REPORT.md` and their Romanian versions, `VARIANTE_RECENZENT.md`. No annotation in `validare/adnotari/` was touched.
+
+## 2026-12-01 (afternoon) · IncNav-X, second version: the gaps from the original prompt, 1 to 21
+- **Theory:**
+  - the task space now has the period (time series), geography, the level of technical skills, the “student” profile and the confidentiality requirement;
+  - we added the multi-state representation (where tasks get blocked) and the formal map modules ↔ stages ↔ D1–D7.
+- **Knowledge Graph:**
+  - new fields: publication date, methodology, version;
+  - new relations: equivalentTo, derivedFrom, revisedBy, hasPopulation;
+  - new rules: R7 (temporal mismatch), R10 (revisions or conflicts), R11 (equivalence);
+  - UNHCR figures enter from the observatory register: pending cases differ from Eurostat by −34% to +18%, and IGI does not publish them;
+  - validation is split by component (extraction, concepts, comparability, inconsistencies).
+- **Invisibility:** the period; the population map; comparison with v2.1 (Spearman −0.80); sensitivity and stability; the utility of alternative aggregates, measured on Eurostat data.
+- **Adversarial:**
+  - negative control N6;
+  - the three-set benchmark (development RO, validation BG, test PL) with Wilson CIs, miss rate, delay and localisation;
+  - **the procedural deviation is declared**, and the first run is kept;
+  - proofs for U and SII; tests of compensability, extreme cases and stability.
+- **Retrieval:** time to correct interpretation, download, reproduction, distributions, learning effect, barriers; new fields in the User Testing Lab.
+- **Digital Twin:**
+  - the institutional system (flows, bottlenecks), built from the KG;
+  - levers P21–P26, including P26, machine-readable files, from vulnerability A08;
+  - Shapley by permutations, with the approximation checked on the exact case (difference 0);
+  - capacity and time constraints, opportunity cost, new scenarios, distributions;
+  - tables for Bulgaria and Poland.
+- **Observatory:**
+  - SDMX, IGI website, PDF, XLSX (sheets and headers), INS and link-checking connectors;
+  - configuration and incremental runs, a log;
+  - missing periods and revisions;
+  - EWMA, BOCPD, Isolation Forest in walk-forward;
+  - snapshots and reproduction at a past date;
+  - the post-intervention loop (`verify_plan`), demonstrated synthetically.
+- **International:** non-EU screening (Ukraine, Serbia, Moldova) with UNHCR and archived searches in the national language.
+- **Lab:** tasks X (21), Z (18), M (6); the page, table and link for K; new exercises; Gwet's AC2.
+- **App:** evaluation by country, benchmark and international sections, a simulator for three countries with scenarios A and B, bottlenecks and dependencies, a presentation mode; an accessibility check, with two labels fixed; the offline demo `incnavx_offline.html`.
+- **Code:** `API.md` generated automatically, `requirements.txt` with pinned versions, `INCNAV_RAW` for the raw data, the end-to-end test on a clean copy, sensitivity for the new modules.
+- **Documents:** `INCNAVX.md` rewritten (phases with acceptance criteria, the grid by sub-criterion, the register of limitations, 12 reviewers); `INCNAVX_RESEARCH.md` with verified sources; `deck/INCNAVX_PITCH.md` (the short version, the demos, hard questions).
+- **Tests:** 35 of 35 (IncNav-X), 17 of 17 (v2.2 properties).
+
+## 2026-12-01 (morning) · IncNav-X: prototype of the six modules (extension; the headline score stays v2.2, 35.5)
+- **New code** in `data/team4/analysis/incnav_x/`, with a shared core (`core.py`): the score comes from the functions in `metodologie_v2.py`, loaded, not copied. The modules, with their main results:
+  - **Knowledge Graph:** 276 real claims, 1,430 relations, 26 alerts; JSON-LD (PROV-O, SKOS, DCAT) and SHACL. The problem type is correct in 24 of 24 cases (numeric comparison: 1 of 24), on the development set; 0 false alarms on Bulgaria and Poland.
+  - **Invisibility Index:** 10 types, masks for applicability, confidentiality and unknown. SII: RO 76.3%, BG 74.0%, PL 55.3%. Persons not covered, where a denominator exists: 61.5% of asylum applications; 100% of the temporary-protection stock.
+  - **Adversarial Audit:** 15 attacks and 5 negative controls, on the real state and an intermediate state. v2.2 holds; v2.1 and the baselines fail. Documented vulnerabilities: parsability (D2), a temporary change of definition, excessive publication.
+  - **User Retrieval:** 14 tasks with an answer key from the evidence; automatic search evaluation (RO MRR 0.50, nDCG@10 0.83); User Testing Lab (`validare/utilizatori.html`). No participants yet.
+  - **Digital Twin** (scenario simulator): exact enumeration of 2^18 plans, exact Shapley values, Banzhaf interactions, dependencies, Pareto, shocks, hypothetical costs. At the same budget, the access-optimal plan gives U 47.4 against 13.9 for the score-optimal plan.
+  - **Observatory:** CKAN, Eurostat and UNHCR connectors, with a temporal register. Walk-forward: the membership rule sees the CA sheet change in the month of publication, without false alarms; robust z and CUSUM fail.
+- **Corrections found along the way** (and documented):
+  - the coverage change of the CA sheet is temporary (Jul–Aug 2026), not permanent;
+  - the first form of the SII saturated;
+  - the adversarial criterion was degenerate at U ≈ 0;
+  - U did not recompute timeliness;
+  - synthetic attacks are not counted as detections in the ablation.
+- **Integration** (`integrate.py`): 12 of 12 real problems detected, against 7 of 12 for v2.2 alone; the “remove one” and “add one” ablations.
+- **Human validation:**
+  - new lab tasks: K (35), I (30), O (3), Q (14), with separate exercises;
+  - `calculeaza_validare.py` computes agreement for them;
+  - the steps are in `START_HERE_HUMAN_VALIDATION.md`.
+- **Tests:** `tests/test_incnavx.py`, 23 of 23.
+- **App:** `incnavx.html`, with 10 sections and a link in the navigation; an annex slide in the deck (EN, RO), which does not change the pitch time.
+- **Documents:** `INCNAVX.md` (theory, formulas, results, validation by level, the grid, limits, simulated reviewers) and `INCNAVX_RESEARCH.md` (literature, originality, hypotheses, the paper).
+
+## 2026-12-01 (night) · Methodology v2.2: population coverage, thresholds by periodicity, IDPs, independent validation
+- **Release coverage.** A structured release is credited only for the share of the statistic's population that it covers. A separate full release (for example a PDF press release) is credited on its own properties: credit = max(coverage × quality, quality of the full release).
+  - Romania: the CA sheet covers 38.5% of applications (1,122 of 2,915), and the PT sheet counts permits issued, not the stock (coverage 0).
+  - The adversarial scenario that found the problem: perfect files for 2% of the population came out “high” in v2.1. In v2.2 they give 29.0.
+- **Lag thresholds by periodicity:** 30/45/90 days for monthly, quarterly and annual data. For non-EU countries, the periodicity from the national statistical programme is used, otherwise annual.
+- **S7 (internally displaced persons):** added only where there are IDPs; the denominator becomes 7, and the score on the core of 6 is reported separately.
+- **v2.2 results:** Romania 35.5 (19.2–51.4; P(≥ 50) = 0.07), Bulgaria 43.0, Poland 68.3 (unchanged). The path: 86.3 after 12 proposals, 92.7 after 14, 100 after 18. v1, v2 and v2.1 stay documented (`METHODOLOGY_AUDIT_V2_1_arhiva.md`).
+- **Differences between countries on common scenarios:** Poland above both (P = 1.00); Romania − Bulgaria −7.5 (−14.8 to 3.0), so we do not rank them.
+- **D6 decomposed:** published, semantically comparable, checked, numeric coherence. The hierarchical rule is explained in audit §2.1; no defect enters two components.
+- **Independent benchmark** (`benchmark_independent.py`): Bulgaria and Poland, 3 seeds, 3 noise levels, new scenarios, frozen rules.
+  - The 27% false alarms came from multiple testing over 58 months, not from small months.
+  - The v2.2 monthly rule was chosen on the development set. On the test set: F1 0.98–0.99, false alarms 0–0.05.
+- **Portal search protocol** (`cautare_portaluri.py`, diagnostic, not in the score):
+  - RO MRR 0.50, PL 0.08, identical results on repeat, raw JSON archived;
+  - BG cannot be measured (403).
+- **Analytical proofs** of the properties, with counterexamples. Property tests: 17 of 17 pass.
+- **Confidentiality:** a contextual risk flag with 4 factors; the threshold of 5 is a convention, not a universal standard.
+- **Lab:**
+  - the “Next unanswered” button and key N;
+  - remaining items and estimated minutes in the progress bar.
+- **Jury guide §5:** an adversarial assessment of each official sub-criterion (reason, evidence, remedy), without claiming the maximum for any category.
+
+## 2026-12-01 (evening) · The simulator on v2.1, with 18 proposals
+- **The simulator and the assistant** now compute with the v2.1 engine. Interventions are always applied in the same order. Python and the app round the same way (half up).
+- **Four new proposals** cover the gaps left after the 14:
+  - all tables by sex and by Eurostat age classes;
+  - pending cases and protection stocks by citizenship;
+  - stateless persons by age;
+  - decisions reconciled with Eurostat for 2024 and 2025.
+
+  For S2, S3 and S5 the data already exist at Eurostat, by citizenship, sex and age. The protection stock (S4, `migr_resvalid`) has no sex and age, so it would be a new tabulation. The age of stateless persons is not in our extract.
+- **The path:** 85.8 after 12 proposals, 92.7 after 14, 100 after 18.
+
+## 2026-12-01 · Methodology v2.1, property tests, global sensitivity, the benchmark
+- **D6 on 6 fixed slots** (S1, S2, S5 × 2024, 2025).
+  - Not published or not comparable = 0; not checked by us = unknown.
+  - Duplicates are counted once.
+  - Before, a country with few checks could be advantaged. Romania: D6 50.0 → 33.3.
+- **Unknown = 0.5** (the midpoint), not the mean of the measured elements. The property test found 39 violations of monotonicity in 600 test countries with the old rule.
+- **v2.1 results:** Romania 43.7 (32.4–54.1; P(≥ 50) = 0.18), Bulgaria 43.0, Poland 68.3. The policy path: 85.8 after 12 proposals and 92.7 after 14. v1 and v2 stay documented.
+- **New files:**
+  - `tests/test_v2_proprietati.py`: 12 of 12 tests pass;
+  - `analysis/v2/benchmark_injectii.py`: problems injected into real Eurostat series, with hard cases, noise, negative controls and the variant without an external reference;
+  - Sobol global sensitivity and aggregations with limited compensation, in `metodologie_v2.py`;
+  - the status taxonomy (produced but not published, not produced, and so on) and the D1/D2 diagnostics, with the test on the real files.
+- **The lab:**
+  - on each item: the criterion assessed, the passage with its page, the explanation of each option;
+  - Eurostat exercises with the answer shown immediately (task V).
+- **`calculeaza_validare.py`:**
+  - confusion matrices, P/R/F1 by class, the Wilson precision of each sample;
+  - the v2 score recomputed for each annotator: “unknown” stays unknown, it does not take the AI code.
+- **Documents:** `METHODOLOGY_AUDIT_V2.md` rewritten: the correspondence matrix, the original contributions, the remaining work by type A–D, the risk register, the self-assessment by category and the adversarial simulations (marked as simulations).
+- **No annotation** was filled in by AI; the test profiles were deleted, and `A.json` stayed untouched.
+
+## 2026-11-30 (evening) · The final methodological audit: methodology v2 becomes primary
+- **New rule: one defect, one component.**
+  - D2 = format + licence; completeness leaves D2.
+  - D3 and D4 are measured per statistic. D3 uses the Eurostat legal periodicity, and the cap D3 ≤ D1 disappears.
+  - D5 scores presence and correctness; the licence moves to D2.
+  - D6 = comparable core (S1, S2, S5, 2024–2025, same concept); the 13-check audit stays a diagnostic.
+  - D7 is institution-neutral.
+  - The score = the mean of the 3 indicators.
+- **The denominator stays 6** (as in ODIN), for monotonicity. The variant on published statistics can lower the score when something new is published (52.9 → 51.2).
+- **v2 results:** Romania 45.7 (33.2–55.3; P(≥ 50) = 0.30), Bulgaria 44.0, Poland 69.8. v1 (49.8; 53.4; 76.5) stays the baseline everywhere.
+  - The v2 policy path: 86.7 after 12 proposals, 93.1 after 14.
+- **Checks from the archived evidence:**
+  - the IGI 2024 evaluation: a PDF from 15.04.2025, decisions by type only;
+  - the IGI website: “Copyright © DGCTI”, no open licence;
+  - the IGI 2025 analysis: no asylum applications by citizenship;
+  - census table 1.18: stateless persons by county.
+- **Not adopted:**
+  - MRR and Recall@k, because there is no reproducible measurement;
+  - effective accessibility in the score; it stays a diagnostic.
+- **New files:**
+  - `analysis/v2/metodologie_v2.py`, `coduri_v2.json`, `rezultate_v2.json`;
+  - `team4-engine-v2.js`;
+  - `METHODOLOGY_AUDIT_V2.md`, with the check against the official grid;
+  - task V in the lab (96 items, `pregateste_v2.py`).
+- **What needs a person:** task V (the v2 codes), the INS and GUS licences, the timeliness of S4 and S5 in Poland. No validation is complete.
+
+## 2026-11-30 · The review, second round
+- D6: the stateless check (census vs UNHCR) compares different concepts; we also report the benchmark on the two asylum checks only (RO 75, BG 100, PL 100; scores 54.0 · 55.2 · 79.3; same order). The RO–BG tie on the 3-check benchmark comes only from the stateless check.
+- D3: the headline score is written explicitly as the optimistic end of the interval 45.1–49.8.
+- SPI: all categorical statements “general capacity does not predict dissemination” were removed (extended card, rationale, analysis, the full RO and EN documents, the Methodology page).
+- NLP: new lab task R (30 whole pages, chosen by vocabulary strata, independently of the extractor, seed 20261130); recall is computed in `calculeaza_validare.py`. No page is annotated yet.
+- D2: the licence check (D2c). Romania: S1 and S5 have CC-BY-4.0 on data.gov.ro (from the CKAN catalogue), S6 (the INS table) not verified; Bulgaria and Poland only at country level.
+- Deleted a validation report left over from a test with trial annotators (`validare/rezultate/`, it had not been committed).
+
+## 2026-11-29 (night) · Response to the STATON_2 review
+- **Human validation (items 1–3):** new lab task P (checking Bulgaria and Poland, 50 items, archived evidence served locally, the AI code shown only after locking); E references completed for D4, D5, D7; a passage from A that overlapped the earlier NLP validation was removed, and the exclusion rule went into `pregateste_validare.py`; the “essential” workload (E + P + A) is the default; `calculeaza_validare.py` reports human vs AI coding by country. The guide `HUMAN_TASKS_START_HERE.md` splits the remaining work into automatic, my annotation, the second person and external evidence. No annotation was filled in by AI.
+- **Robustness (items 4–9):** `analysis/robustete/variante_recenzent.py` → per-statistic D3* (33.3–66.7; score 45.1–49.8), D2 split (50 / 0), D6 with coverage and a common benchmark, institution-neutral D7, five aggregation rules (same order PL > BG > RO), the D4 statistic × breakdown matrix. The headline score stays 49.8. A finding sent to the human check: census table 1.18 gives stateless persons by county.
+- **Inconsistencies (items 10–11):** p_Holm 0.0003 everywhere; H1 marked post-hoc (app, analysis, notebook); fixed, equal cut-offs, not quartiles; the D3 change separated from the grouping into 3 indicators; Python 3.12.10; wording limited on seasonality, on the rounding warning and on sex/age; the SPI comparison is no longer presented as discriminant validity; the universe of the language diagnostic explained (7 of 13); the recommendations separate new production (disability only) from disseminating existing data; a single Monte Carlo upper bound in headlines, 58.8. Earlier versions stay in the audit history.
+- **Bonus (item 12):** formulas for three Background-paper factors (Data Use, Data Production, Participation), with denominator, eligibility, coding examples and application only where we have evidence.
+- **Jury (items 14–15):** the compliance matrix has a “Changes after the review” section; the defence has 10 new questions (53–62).
+
+## 2026-11-29 (evening) · Interoperability layers and data flows
+- Methodology, section “The data are produced for Eurostat”: the diagnostic on layers T · S · O · L (the hypothesis in S. Fierăscu's course, 27.11.2026, was T · L; the evidence from Romania shows S · O) and the interactive map of the 16 documented data flows (3 structured ones to Eurostat and UNHCR; 6 to the public in Romania, 3 of them incomplete; 1 internal, unpublished).
+- Proposals: the column “Layer · possible ally” (the National Working Group on Data, a CIVITAS-type shared taxonomy, a Living Lab with refugee-led organisations), worded as a proposal, not a commitment.
+
+## 2026-11-29 (noon) · Sources: all public
+- The 3 UNHCR documents in the NLP corpus (the GBV plan, the RLO/CBO factsheet, Building Bridges) are public on data.unhcr.org (99537, 124993, 119560); downloaded and compared: SHA-256 identical to the copies received. No figure changes. Links: `analysis/input/documente_unhcr_publice.csv`; automatic download: `analysis/input/descarca_documente_unhcr.py`.
+- The app's test table aligned with the audit (H2 exploratory, H4 bound ±24, H5 descriptive); the H4 chart redrawn with the deterministic bound (`H4_limita_determinista.png`).
+
+## 2026-11-29 · The pilot in the documents, limits L1 and L2
+- The card and the rationale (1 page each, PDFs rebuilt) mention the pilot: Bulgaria 53.4, Poland 76.5 (preliminary). Text shortened to stay on one page; fingerprints updated in `data/provenance.json`.
+- The slide “Any country, any year” (RO and EN): the pilot card. The jury page and the page footers: links to the pilot and to the validation lab.
+- L1: bounds for temporarily inaccessible elements (Romania 48.7–51.0; the score stays 49.8). L2: the “protected” code in the engine (it does not change Romania). `audit.html` 25/25.
+
+## 2026-11-28 (evening) · International pilot and the H1 figure
+- Pilot on Bulgaria and Poland with the unchanged codebook (`analysis/pilot/pilot_tari.json`, `pilot.html`, `PILOT_INTERNATIONAL.md`): 53.4 and 76.5 (Romania 49.8). Coding **AI-assisted, preliminary**, to be checked by a person. 57 official files downloaded, with SHA-256 in `manifest_dovezi.csv`; the Eurostat and UNHCR references in `analysis/pilot/input/`.
+- Template for a new country: `ONBOARDING_NEW_COUNTRY.md`.
+- `audit.html`: 2 new tests for the pilot (23/23).
+- The “trust” slide (RO and EN): the 3-month table replaced by the chart of the 22 months IGI vs Eurostat (total and Ukrainians), generated by `scripts/build_fig_h1.py`. The speaker notes now say “July and August 2026”.
+- The scoring matrix, the register, the jury questions and the README updated.
+
+## 2026-11-28 (afternoon) · Final stage: human validation and defence
+- Human Validation Lab (`validare/`, `run_annotation.sh`, `HUMAN_TASKS_START_HERE.md`): tasks A–G, two blind annotators, locked answers, adjudication, local saving; a locked sample (seed 20261128, split by document).
+- `calculeaza_validare.py`: Cohen's kappa (also weighted), Krippendorff's alpha, Gwet's AC1, bootstrap by document; checked against scikit-learn.
+- `audit.html`: 6 hypothetical systems (21/21 tests).
+- New documents: `CODEBOOK.md`, `FINAL_SCORING_MATRIX.md` (+ JSON), `JURY_DEFENCE.md` (52 questions), `POINT_LOSS_REGISTER.md` (with simulated adversarial reviews and an institutional plan), `REPRODUCIBILITY_REPORT.md`.
+- The results did not change: the score stays 49.8.
+
+## 2026-11-28 (night) · A second inspection of the UNHCR links
+- The same “recorded” series for BG, CZ, HU, PL, SK (audit A12): jumps > 20% in one month in 5 of 6 countries.
+- Extracts with source, page and SHA-256: “Transitioning from temporary protection” (Romania: 80,504 of 183,516 would stay, 44%, a scenario) and “Lives on hold #7” (Romania: 46% / 29% / 9% / 17%). Used in proposal 2, the methodology, the documents, the register and the assistant (a new question on intentions).
+- The UNHCR portal series “Refugees from Ukraine recorded in Romania” (JSON) archived and compared with Eurostat (audit A11): an unflagged break in July 2024 (AUD-34).
+- The SEIS 2025 dashboard (Romania) read page by page: employment, disability (Washington Group), children's education, information channels (Telegram 67%, official websites 12%).
+- Added to the source register, the methodology, proposal 8, the RO/EN documents and the assistant (a new question on SEIS).
+
+## 2026-11-28 (evening) · The simulator reaches 100
+- Two new interventions in the engine (publication only): 13. first-instance decisions as open data (closes D2: 83.3 → 100); 14. reconciling the annual asylum totals with Eurostat (closes D6: 96.2 → 100). All 14 give 100; the first 12 stay at 97.1.
+- The plan phases (variant A, the publication steps in phase 1): 49.8 → 88.8 → 97.1 → 100. Proposal 2 (+16.7, with the decisions) and proposal 3 (+11.8, with the reconciliation).
+- The simulator in the Lab shows which component is still missing to reach 100 and which interventions reach it.
+- Updated: policies, assistant, jury, README, the RO/EN presentation, the RO/EN documents, the card (1, 1b), the analyses, 4_REPLICATION, reproducere.html, audit.js, tests/team4.test.cjs.
+
+## 2026-11-28 · Scientific audit (see AUDIT_REPORT.md)
+
+**Preserved first:** all outputs, notebooks, the evidence inventory and the deliverables as they were on 27.11.2026 are in `data/team4/_legacy/2026-11-27_inainte_de_audit/`.
+
+### Execution
+- Installed Python 3.12.10 and the pinned requirements; ran all 13 steps of `run_all.sh` on the archived snapshot (exit 0), twice, with identical results.
+- Added `analysis/requirements-lock-py312-windows.txt` (exact environment).
+- `run_all.sh`: UTF-8 mode, `bin/` or `Scripts/` venv layout, kernel registration, `python -m nbconvert`, new audit step.
+
+### Regenerated from scripts (values changed)
+- `analysis/out/results.json`: `sensitivity` now holds the capped run (49.8, [39.7; 58.9], P(high) 0.501); the older manual block `sensitivity_capped_odin` is kept with a note.
+- `analysis/statistica/rezultate.json` and figures: H7 with the capped D3 (P 0.506; D2 ρ −0.585; D3 ρ 0.382).
+- `analiza.html`, `analysis/app/index.html`, `notebooks/IncNav_Dissemination_Romania.{ipynb,html}`: rebuilt; only corrected values and floating-point noise differ.
+- `data/provenance.json`: 53 regenerated files re-fingerprinted; previous hashes kept in `sha256_inainte_de_audit`.
+
+### Code changes (original logic kept)
+- `analysis/nlp.py`: automatic redaction of any topic made of personal names (hashed list `analysis/input/redactare_termeni_sha256.txt`).
+- `analysis/build_notebook.py`: rounding bound ±24; “stock-to-cumulative-grants ratio”; H2 wording.
+- `analysis/app/template.html`: p_Holm values, temporary H1 exception, ±24.
+- `scripts/build_analysis.py`: H7 narrative.
+- `reproducere.html`: the “without cap” check reads `sensitivity.d3_cap_odin`; 11/11 checks pass.
+
+### New
+- `analysis/audit_v2.py` (A1–A10): change-point models for H1; joint test, HAC and diagnostics for H2; batch bootstrap for H3; synthetic privacy–utility experiment; uncertainty decomposition; Kitagawa decomposition; Little's-law check; ML sensitivity; NMF stability; Python–JS consistency.
+- `audit.html` + `analysis/audit/audit.js` + `scripts/run_audit.sh`: browser audit with 15 property tests, H1 monthly table, D3 variants, exact Shapley values, Pareto frontier (hypothetical effort), synthetic error-injection benchmark.
+- `analysis/audit/verifica_surse.py`, `compara_reproducere.py`, `actualizeaza_provenance.py`.
+- Reports: AUDIT_REPORT, TEST_EXECUTION_REPORT, OUTSTANDING_VALIDATION, FINAL_REVIEW, AUDIT_TASKS.
+
+### Text corrections
+- H1: one-sided p labelled; p_Holm 3.0·10⁻⁴; temporary exception (Jul–Aug 2026) instead of a permanent switch; post-hoc status.
+- H2: joint test, HAC; “≈419 exits a month” replaced by the net difference; beta-binomial for “never falls”; “retention” renamed.
+- H3: p_Holm 0.077 (was 0.051); batch-level test; non-significance not read as equality.
+- H4: deterministic bound ±24 (was ±30); z-test kept as historical.
+- H5: descriptive; binomial against 0 labelled uninformative.
+- H7: capped results; D3 no longer dominant.
+- E5: composition explains about 78% of the rise in the crude recognition rate, not all of it.
+- Eurostat metadata does state rounding to 5; “6 core statistics” are an operational selection, not an official EGRISS list; GSBPM is a frame, not a one-to-one map; 13 (not 11) coherence checks; NLP validation limits.
+
+## 2026-11-27 · Indicators regrouped
+- D1–D7 grouped into 3 indicators (I1 D1+D7, I2 D2+D5+D6, I3 D3+D4); score unchanged at 49.8; C1–C5 presented as one diagnostic (channel + language).
+- ANOFM updated to the 31.10.2026 report; map layer “Contracte de muncă (Guvern)” (“Employment contracts (Government)”) for all 42 counties.
+
+## 2026-11-26 · ODIN cap
+- D3 capped at D1 (ODIN rule): score 54.6 → 49.8.

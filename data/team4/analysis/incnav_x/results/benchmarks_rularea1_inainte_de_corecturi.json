@@ -1,0 +1,814 @@
+{
+ "status": "simulated: defecte injectate în serii Eurostat reale; seriile naționale sunt sintetice",
+ "regulile_sha": "7567a4194a6fd4ee",
+ "seturi": {
+  "dezvoltare (România, semințe 1–3)": {
+   "IncNav-X (cu referință)": {
+    "cazuri": 480,
+    "precizie": 0.747,
+    "IC95_precizie": [
+     0.688,
+     0.798
+    ],
+    "recall": 0.738,
+    "IC95_recall": [
+     0.678,
+     0.789
+    ],
+    "F1": 0.742,
+    "rata_alarme_false": 0.25,
+    "rata_ratari": 0.263,
+    "intarziere_detectie_luni (schimbare temporară)": 35,
+    "eroare_localizare_luni": {
+     "mediana": 35,
+     "maxim": 53,
+     "exacte": 0,
+     "din": 60
+    },
+    "pe_tip": {
+     "subpopulatie_nedeclarata": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": 1.0
+     },
+     "schimbare_temporara_definitie": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": 0.0
+     },
+     "cumulat_ca_stoc": {
+      "rata_semnalare": 0.0,
+      "IC95": [
+       -0.0,
+       0.06
+      ],
+      "tip_corect": 0.0
+     },
+     "eroare_numerica": {
+      "rata_semnalare": 0.95,
+      "IC95": [
+       0.863,
+       0.983
+      ],
+      "tip_corect": 0.933
+     },
+     "rotunjire_legitima": {
+      "rata_semnalare": 0.0,
+      "IC95": [
+       -0.0,
+       0.06
+      ],
+      "tip_corect": null
+     },
+     "revizie_documentata": {
+      "rata_semnalare": 0.0,
+      "IC95": [
+       -0.0,
+       0.06
+      ],
+      "tip_corect": null
+     },
+     "schimbare_metodologica_explicata": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": null
+     },
+     "soc_real_ambele_serii": {
+      "rata_semnalare": 0.0,
+      "IC95": [
+       -0.0,
+       0.06
+      ],
+      "tip_corect": null
+     }
+    }
+   },
+   "IncNav-X fără referință externă": {
+    "cazuri": 480,
+    "precizie": 0.5,
+    "IC95_precizie": [
+     0.455,
+     0.545
+    ],
+    "recall": 1.0,
+    "IC95_recall": [
+     0.984,
+     1.0
+    ],
+    "F1": 0.667,
+    "rata_alarme_false": 1.0,
+    "rata_ratari": 0.0,
+    "intarziere_detectie_luni (schimbare temporară)": 34,
+    "eroare_localizare_luni": {
+     "mediana": 34,
+     "maxim": 52,
+     "exacte": 0,
+     "din": 60
+    },
+    "pe_tip": {
+     "subpopulatie_nedeclarata": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": 0.0
+     },
+     "schimbare_temporara_definitie": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": 0.0
+     },
+     "cumulat_ca_stoc": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": 0.0
+     },
+     "eroare_numerica": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": 0.0
+     },
+     "rotunjire_legitima": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": null
+     },
+     "revizie_documentata": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": null
+     },
+     "schimbare_metodologica_explicata": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": null
+     },
+     "soc_real_ambele_serii": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": null
+     }
+    }
+   },
+   "baseline: comparare numerică": {
+    "cazuri": 480,
+    "precizie": 0.746,
+    "IC95_precizie": [
+     0.687,
+     0.797
+    ],
+    "recall": 0.733,
+    "IC95_recall": [
+     0.674,
+     0.785
+    ],
+    "F1": 0.739,
+    "rata_alarme_false": 0.25,
+    "rata_ratari": 0.267,
+    "intarziere_detectie_luni (schimbare temporară)": 35,
+    "eroare_localizare_luni": {
+     "mediana": 35,
+     "maxim": 53,
+     "exacte": 0,
+     "din": 60
+    },
+    "pe_tip": {
+     "subpopulatie_nedeclarata": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": 0.0
+     },
+     "schimbare_temporara_definitie": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": 0.0
+     },
+     "cumulat_ca_stoc": {
+      "rata_semnalare": 0.0,
+      "IC95": [
+       -0.0,
+       0.06
+      ],
+      "tip_corect": 0.0
+     },
+     "eroare_numerica": {
+      "rata_semnalare": 0.933,
+      "IC95": [
+       0.841,
+       0.974
+      ],
+      "tip_corect": 0.0
+     },
+     "rotunjire_legitima": {
+      "rata_semnalare": 0.0,
+      "IC95": [
+       -0.0,
+       0.06
+      ],
+      "tip_corect": null
+     },
+     "revizie_documentata": {
+      "rata_semnalare": 0.0,
+      "IC95": [
+       -0.0,
+       0.06
+      ],
+      "tip_corect": null
+     },
+     "schimbare_metodologica_explicata": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": null
+     },
+     "soc_real_ambele_serii": {
+      "rata_semnalare": 0.0,
+      "IC95": [
+       -0.0,
+       0.06
+      ],
+      "tip_corect": null
+     }
+    }
+   }
+  },
+  "validare (Bulgaria, semințe 4–6)": {
+   "IncNav-X (cu referință)": {
+    "cazuri": 480,
+    "precizie": 0.738,
+    "IC95_precizie": [
+     0.677,
+     0.791
+    ],
+    "recall": 0.704,
+    "IC95_recall": [
+     0.644,
+     0.758
+    ],
+    "F1": 0.721,
+    "rata_alarme_false": 0.25,
+    "rata_ratari": 0.296,
+    "intarziere_detectie_luni (schimbare temporară)": 12,
+    "eroare_localizare_luni": {
+     "mediana": 12,
+     "maxim": 17,
+     "exacte": 0,
+     "din": 60
+    },
+    "pe_tip": {
+     "subpopulatie_nedeclarata": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": 1.0
+     },
+     "schimbare_temporara_definitie": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": 0.0
+     },
+     "cumulat_ca_stoc": {
+      "rata_semnalare": 0.0,
+      "IC95": [
+       -0.0,
+       0.06
+      ],
+      "tip_corect": 0.0
+     },
+     "eroare_numerica": {
+      "rata_semnalare": 0.817,
+      "IC95": [
+       0.701,
+       0.894
+      ],
+      "tip_corect": 0.817
+     },
+     "rotunjire_legitima": {
+      "rata_semnalare": 0.0,
+      "IC95": [
+       -0.0,
+       0.06
+      ],
+      "tip_corect": null
+     },
+     "revizie_documentata": {
+      "rata_semnalare": 0.0,
+      "IC95": [
+       -0.0,
+       0.06
+      ],
+      "tip_corect": null
+     },
+     "schimbare_metodologica_explicata": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": null
+     },
+     "soc_real_ambele_serii": {
+      "rata_semnalare": 0.0,
+      "IC95": [
+       -0.0,
+       0.06
+      ],
+      "tip_corect": null
+     }
+    }
+   },
+   "IncNav-X fără referință externă": {
+    "cazuri": 480,
+    "precizie": 0.463,
+    "IC95_precizie": [
+     0.38,
+     0.547
+    ],
+    "recall": 0.258,
+    "IC95_recall": [
+     0.207,
+     0.317
+    ],
+    "F1": 0.332,
+    "rata_alarme_false": 0.3,
+    "rata_ratari": 0.742,
+    "intarziere_detectie_luni (schimbare temporară)": 2,
+    "eroare_localizare_luni": {
+     "mediana": 2,
+     "maxim": 3,
+     "exacte": 30,
+     "din": 60
+    },
+    "pe_tip": {
+     "subpopulatie_nedeclarata": {
+      "rata_semnalare": 0.0,
+      "IC95": [
+       -0.0,
+       0.06
+      ],
+      "tip_corect": 0.0
+     },
+     "schimbare_temporara_definitie": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": 0.0
+     },
+     "cumulat_ca_stoc": {
+      "rata_semnalare": 0.0,
+      "IC95": [
+       -0.0,
+       0.06
+      ],
+      "tip_corect": 0.0
+     },
+     "eroare_numerica": {
+      "rata_semnalare": 0.033,
+      "IC95": [
+       0.009,
+       0.114
+      ],
+      "tip_corect": 0.0
+     },
+     "rotunjire_legitima": {
+      "rata_semnalare": 0.0,
+      "IC95": [
+       -0.0,
+       0.06
+      ],
+      "tip_corect": null
+     },
+     "revizie_documentata": {
+      "rata_semnalare": 0.0,
+      "IC95": [
+       -0.0,
+       0.06
+      ],
+      "tip_corect": null
+     },
+     "schimbare_metodologica_explicata": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": null
+     },
+     "soc_real_ambele_serii": {
+      "rata_semnalare": 0.2,
+      "IC95": [
+       0.118,
+       0.318
+      ],
+      "tip_corect": null
+     }
+    }
+   },
+   "baseline: comparare numerică": {
+    "cazuri": 480,
+    "precizie": 0.738,
+    "IC95_precizie": [
+     0.677,
+     0.791
+    ],
+    "recall": 0.704,
+    "IC95_recall": [
+     0.644,
+     0.758
+    ],
+    "F1": 0.721,
+    "rata_alarme_false": 0.25,
+    "rata_ratari": 0.296,
+    "intarziere_detectie_luni (schimbare temporară)": 12,
+    "eroare_localizare_luni": {
+     "mediana": 12,
+     "maxim": 17,
+     "exacte": 0,
+     "din": 60
+    },
+    "pe_tip": {
+     "subpopulatie_nedeclarata": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": 0.0
+     },
+     "schimbare_temporara_definitie": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": 0.0
+     },
+     "cumulat_ca_stoc": {
+      "rata_semnalare": 0.0,
+      "IC95": [
+       -0.0,
+       0.06
+      ],
+      "tip_corect": 0.0
+     },
+     "eroare_numerica": {
+      "rata_semnalare": 0.817,
+      "IC95": [
+       0.701,
+       0.894
+      ],
+      "tip_corect": 0.0
+     },
+     "rotunjire_legitima": {
+      "rata_semnalare": 0.0,
+      "IC95": [
+       -0.0,
+       0.06
+      ],
+      "tip_corect": null
+     },
+     "revizie_documentata": {
+      "rata_semnalare": 0.0,
+      "IC95": [
+       -0.0,
+       0.06
+      ],
+      "tip_corect": null
+     },
+     "schimbare_metodologica_explicata": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": null
+     },
+     "soc_real_ambele_serii": {
+      "rata_semnalare": 0.0,
+      "IC95": [
+       -0.0,
+       0.06
+      ],
+      "tip_corect": null
+     }
+    }
+   }
+  },
+  "test final (Polonia, semințe 7–9, reguli înghețate)": {
+   "IncNav-X (cu referință)": {
+    "cazuri": 480,
+    "precizie": 0.717,
+    "IC95_precizie": [
+     0.653,
+     0.773
+    ],
+    "recall": 0.633,
+    "IC95_recall": [
+     0.571,
+     0.692
+    ],
+    "F1": 0.673,
+    "rata_alarme_false": 0.25,
+    "rata_ratari": 0.367,
+    "intarziere_detectie_luni (schimbare temporară)": 11,
+    "eroare_localizare_luni": {
+     "mediana": 11,
+     "maxim": 17,
+     "exacte": 0,
+     "din": 60
+    },
+    "pe_tip": {
+     "subpopulatie_nedeclarata": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": 1.0
+     },
+     "schimbare_temporara_definitie": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": 0.0
+     },
+     "cumulat_ca_stoc": {
+      "rata_semnalare": 0.0,
+      "IC95": [
+       -0.0,
+       0.06
+      ],
+      "tip_corect": 0.0
+     },
+     "eroare_numerica": {
+      "rata_semnalare": 0.533,
+      "IC95": [
+       0.409,
+       0.654
+      ],
+      "tip_corect": 0.533
+     },
+     "rotunjire_legitima": {
+      "rata_semnalare": 0.0,
+      "IC95": [
+       -0.0,
+       0.06
+      ],
+      "tip_corect": null
+     },
+     "revizie_documentata": {
+      "rata_semnalare": 0.0,
+      "IC95": [
+       -0.0,
+       0.06
+      ],
+      "tip_corect": null
+     },
+     "schimbare_metodologica_explicata": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": null
+     },
+     "soc_real_ambele_serii": {
+      "rata_semnalare": 0.0,
+      "IC95": [
+       -0.0,
+       0.06
+      ],
+      "tip_corect": null
+     }
+    }
+   },
+   "IncNav-X fără referință externă": {
+    "cazuri": 480,
+    "precizie": 0.5,
+    "IC95_precizie": [
+     0.455,
+     0.545
+    ],
+    "recall": 1.0,
+    "IC95_recall": [
+     0.984,
+     1.0
+    ],
+    "F1": 0.667,
+    "rata_alarme_false": 1.0,
+    "rata_ratari": 0.0,
+    "intarziere_detectie_luni (schimbare temporară)": 10,
+    "eroare_localizare_luni": {
+     "mediana": 10,
+     "maxim": 14,
+     "exacte": 0,
+     "din": 60
+    },
+    "pe_tip": {
+     "subpopulatie_nedeclarata": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": 0.0
+     },
+     "schimbare_temporara_definitie": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": 0.0
+     },
+     "cumulat_ca_stoc": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": 0.0
+     },
+     "eroare_numerica": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": 0.0
+     },
+     "rotunjire_legitima": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": null
+     },
+     "revizie_documentata": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": null
+     },
+     "schimbare_metodologica_explicata": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": null
+     },
+     "soc_real_ambele_serii": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": null
+     }
+    }
+   },
+   "baseline: comparare numerică": {
+    "cazuri": 480,
+    "precizie": 0.717,
+    "IC95_precizie": [
+     0.653,
+     0.773
+    ],
+    "recall": 0.633,
+    "IC95_recall": [
+     0.571,
+     0.692
+    ],
+    "F1": 0.673,
+    "rata_alarme_false": 0.25,
+    "rata_ratari": 0.367,
+    "intarziere_detectie_luni (schimbare temporară)": 11,
+    "eroare_localizare_luni": {
+     "mediana": 11,
+     "maxim": 17,
+     "exacte": 0,
+     "din": 60
+    },
+    "pe_tip": {
+     "subpopulatie_nedeclarata": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": 0.0
+     },
+     "schimbare_temporara_definitie": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": 0.0
+     },
+     "cumulat_ca_stoc": {
+      "rata_semnalare": 0.0,
+      "IC95": [
+       -0.0,
+       0.06
+      ],
+      "tip_corect": 0.0
+     },
+     "eroare_numerica": {
+      "rata_semnalare": 0.533,
+      "IC95": [
+       0.409,
+       0.654
+      ],
+      "tip_corect": 0.0
+     },
+     "rotunjire_legitima": {
+      "rata_semnalare": 0.0,
+      "IC95": [
+       -0.0,
+       0.06
+      ],
+      "tip_corect": null
+     },
+     "revizie_documentata": {
+      "rata_semnalare": 0.0,
+      "IC95": [
+       -0.0,
+       0.06
+      ],
+      "tip_corect": null
+     },
+     "schimbare_metodologica_explicata": {
+      "rata_semnalare": 1.0,
+      "IC95": [
+       0.94,
+       1.0
+      ],
+      "tip_corect": null
+     },
+     "soc_real_ambele_serii": {
+      "rata_semnalare": 0.0,
+      "IC95": [
+       -0.0,
+       0.06
+      ],
+      "tip_corect": null
+     }
+    }
+   }
+  }
+ },
+ "nota": "Regulile au fost scrise și ajustate doar pe setul de dezvoltare (România). Setul de validare (Bulgaria) a fost rulat o dată, fără ajustări; setul de test (Polonia) o dată, cu regulile înghețate (regulile_sha). Fluxul de protecție temporară al României e aproximat din creșterile stocului."
+}

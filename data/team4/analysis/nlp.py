@@ -48,6 +48,11 @@ GROUPS = [
     ("Evaluări & sondaje", "Surse_complementare/Lot3_evaluari_si_sondaje/*.pdf"),
     ("UE (EUAA, CE)", "Surse_complementare/*.pdf"),
 ]
+# chart labels only (group names stay Romanian in the CSV/JSON outputs)
+GRP_EN = {"IGI · buletine": "IGI · bulletins", "IGI · analize anuale": "IGI · annual analyses", "IGI · comunicate": "IGI · press releases",
+          "Strategii naționale": "National strategies", "ANOFM / Educație": "ANOFM / Education", "AIDA (ECRE)": "AIDA (ECRE)",
+          "UNHCR · rapoarte": "UNHCR · reports", "UNHCR · RRP/SEIS": "UNHCR · RRP/SEIS", "UNHCR · grupuri de lucru": "UNHCR · working groups",
+          "UNHCR · primite echipă": "UNHCR · received by the team", "Evaluări & sondaje": "Assessments & surveys", "UE (EUAA, CE)": "EU (EUAA, EC)"}
 RO_SW = {"și", "în", "de", "la", "cu", "pentru", "care", "din", "sunt", "fost", "privind", "acest", "această", "au", "nu", "pe", "prin"}
 EN_SW = {"the", "and", "of", "to", "in", "for", "with", "is", "are", "was", "were", "by", "on", "this", "that", "from"}
 docs, pages = [], []
@@ -180,15 +185,15 @@ R["N3"] = {"comparabile": int(len(comp)), "verdicte": comp.verdict.value_counts(
 fig, ax = plt.subplots(1, 2, figsize=(12, 4.4))
 for metric, col, a in (("cereri_azil", "#2a78d6", ax[0]), ("beneficiari_PT", "#eb6834", ax[1])):
     sub = C[(C.metric == metric) & C.an.notna() & ~C.partial_sau_cumul & ~C.posibil_subtotal]
-    a.scatter(sub.an + np.random.default_rng(SEED).uniform(-.18, .18, len(sub)), sub.valoare, s=26, color=col, alpha=.75, label="cifră extrasă din documente")
+    a.scatter(sub.an + np.random.default_rng(SEED).uniform(-.18, .18, len(sub)), sub.valoare, s=26, color=col, alpha=.75, label="figure extracted from documents")
     if metric == "cereri_azil":
-        a.plot(sorted(es), [es[y] for y in sorted(es)], "k_", ms=26, mew=2.5, label="Eurostat (total anual)")
+        a.plot(sorted(es), [es[y] for y in sorted(es)], "k_", ms=26, mew=2.5, label="Eurostat (annual total)")
     else:
         for y, (lo, hi) in tp_range.items():
             a.vlines(y, lo, hi, color="k", lw=4, alpha=.5)
-        a.plot([], [], color="k", lw=4, alpha=.5, label="Eurostat: interval stoc în an")
+        a.plot([], [], color="k", lw=4, alpha=.5, label="Eurostat: stock range within the year")
     a.set_yscale("log"); a.set_xticks(range(2016, 2027, 2) if metric == "cereri_azil" else range(2022, 2027)); a.legend(frameon=False, fontsize=8)
-ax[0].set_title("N3. Cereri de azil: cifre din documente vs Eurostat"); ax[1].set_title("Beneficiari PT: cifre din documente vs Eurostat")
+ax[0].set_title("N3. Asylum applications: figures in documents vs Eurostat"); ax[1].set_title("TP beneficiaries: figures in documents vs Eurostat")
 fig.savefig(f"{OUT}/N3_audit_coerenta.png"); plt.close(fig)
 
 # ------------------------------------------------------------------ N4 amprenta citărilor
@@ -210,13 +215,13 @@ R["N4"] = {"mentiuni_per_10k_cuvinte": CT.round(2).to_dict("index"),
            "documente_total": len(D)}
 fig, ax = plt.subplots(figsize=(9, 5))
 im = ax.imshow(np.log1p(CT.values), cmap="Blues", aspect="auto")
-ax.set_xticks(range(CT.shape[1])); ax.set_xticklabels(CT.columns, rotation=30, ha="right")
-ax.set_yticks(range(CT.shape[0])); ax.set_yticklabels(CT.index)
+ax.set_xticks(range(CT.shape[1])); ax.set_xticklabels([{"INS (stat. națională)": "INS (national statistics)"}.get(c, c) for c in CT.columns], rotation=30, ha="right")
+ax.set_yticks(range(CT.shape[0])); ax.set_yticklabels([GRP_EN.get(g, g) for g in CT.index])
 for i in range(CT.shape[0]):
     for j in range(CT.shape[1]):
         v = CT.values[i, j]
         ax.text(j, i, f"{v:.1f}" if v else "0", ha="center", va="center", fontsize=8, color="white" if np.log1p(v) > np.log1p(CT.values).max() * .6 else "#132029")
-ax.set_title("N4. Cine e citat: mențiuni la 10.000 de cuvinte, pe tip de document")
+ax.set_title("N4. Who is cited: mentions per 10,000 words, by document type")
 fig.savefig(f"{OUT}/N4_amprenta_citari.png"); plt.close(fig)
 
 # ------------------------------------------------------------------ N5 topic modeling
@@ -246,9 +251,9 @@ for lang, stop in (("ro", RO_STOP), ("en", "english")):
                         "mix_pe_grup": mix.round(3).to_dict("index")}
     fig, ax = plt.subplots(figsize=(11, .45 * len(mix) + 2.2))
     im = ax.imshow(mix.values, cmap="Oranges", aspect="auto", vmin=0)
-    ax.set_yticks(range(len(mix))); ax.set_yticklabels(mix.index)
-    ax.set_xticks(range(k)); ax.set_xticklabels([f"{t}\n" + "\n".join(w[:3]) for t, w in tops.items()], fontsize=7.5)
-    ax.set_title(f"N5. Topicuri NMF ({'documente în română' if lang == 'ro' else 'documente în engleză'}) – pondere medie pe tip de document")
+    ax.set_yticks(range(len(mix))); ax.set_yticklabels([GRP_EN.get(g, g) for g in mix.index])
+    ax.set_xticks(range(k)); ax.set_xticklabels([f"{t}\n" + ("[redacted:\npersonal\nnames]" if w[0].startswith("[redactat") else "\n".join(w[:3])) for t, w in tops.items()], fontsize=7.5)
+    ax.set_title(f"N5. NMF topics ({'Romanian-language documents' if lang == 'ro' else 'English-language documents'}) – mean share by document type")
     plt.colorbar(im, ax=ax, fraction=.02)
     fig.savefig(f"{OUT}/N5_topicuri_{lang}.png"); plt.close(fig)
 R["N5"] = topics_out

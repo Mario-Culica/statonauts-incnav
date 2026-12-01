@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ro">
+<html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Human Validation Lab · Statonauts</title>
@@ -7,40 +7,40 @@
 </head>
 <body>
 <header class="top">
-  <div class="brand"><b>IncNav Human Validation Lab</b><span>Statonauts · validare umană independentă</span></div>
+  <div class="brand"><b>IncNav Human Validation Lab</b><span>Statonauts · independent human validation</span></div>
   <div class="who" id="who"></div>
-  <div class="save" id="saveState" aria-live="polite">nesalvat</div>
+  <div class="save" id="saveState" aria-live="polite">not saved</div>
 </header>
 
 <main id="app">
   <section id="start" class="panel">
-    <h1>Cine adnotează?</h1>
-    <p class="lead">Fiecare om lucrează pe profilul lui. Nu vezi răspunsurile celuilalt adnotator, predicțiile modelului sau scorul echipei până nu blochezi toate răspunsurile unei sarcini.</p>
+    <h1>Who is annotating?</h1>
+    <p class="lead">Each person works in their own profile. You do not see the other annotator's answers, the model's predictions or the team's score until you have locked all the answers of a task.</p>
     <div class="row">
-      <button class="big" data-who="A">Adnotatorul A</button>
-      <button class="big" data-who="B">Adnotatorul B</button>
-      <label class="inline">alt nume <input id="otherWho" maxlength="20" pattern="[A-Za-z0-9_-]+" placeholder="ex. C"></label><button id="otherGo">Pornește</button>
+      <button class="big" data-who="A">Annotator A</button>
+      <button class="big" data-who="B">Annotator B</button>
+      <label class="inline">other name <input id="otherWho" maxlength="20" pattern="[A-Za-z0-9_-]+" placeholder="e.g. C"></label><button id="otherGo">Start</button>
     </div>
-    <h2>Volumul de lucru</h2>
+    <h2>Workload</h2>
     <div class="row" id="workloads"></div>
-    <p class="note">Recomandat pentru concurs: <b>„recomandat”</b>. Dacă ai puțin timp, începe cu <b>„minim”</b>: prioritizează codarea D1–D7 (sarcina E), cea mai importantă pentru validitatea scorului.</p>
+    <p class="note">Start with <b>“essential”</b>: D1–D7 coding (E), checking the pilot (P) and NLP validation (A) are the three critical validations. <b>“Recommended”</b> adds the others and can be done over several sessions; everything is saved after each item.</p>
   </section>
 
   <section id="tasks" class="panel" hidden>
-    <h1>Sarcini</h1>
+    <h1>Tasks</h1>
     <div id="taskList" class="tasklist"></div>
     <div class="row">
-      <button id="exportBtn">Exportă adnotările (JSON)</button>
-      <button id="exportCsv">Exportă CSV</button>
-      <label class="filebtn">Importă o copie <input type="file" id="importFile" accept=".json"></label>
-      <a class="btnlink" href="adjudecare.html">Adjudecare (după ce A și B au terminat)</a>
-      <button id="switchWho" class="ghost">Schimbă adnotatorul</button>
+      <button id="exportBtn">Export the annotations (JSON)</button>
+      <button id="exportCsv">Export CSV</button>
+      <label class="filebtn">Import a copy <input type="file" id="importFile" accept=".json"></label>
+      <a class="btnlink" href="adjudecare.html">Adjudication (after A and B have finished)</a>
+      <button id="switchWho" class="ghost">Change annotator</button>
     </div>
   </section>
 
   <section id="item" class="panel" hidden>
     <div class="itemhead">
-      <button id="backTasks" class="ghost">← Sarcini</button>
+      <button id="backTasks" class="ghost">← Tasks</button>
       <div id="crumb"></div>
       <div class="prog"><div id="progBar"></div></div>
       <span id="progTxt"></span>
@@ -49,21 +49,22 @@
     <div id="evidence" class="evidence"></div>
     <form id="form" class="form" autocomplete="off"></form>
     <div class="actions">
-      <button id="prev" title="Alt+←">← Anterior</button>
-      <button id="skip" title="S">Sari peste</button>
-      <label class="inline"><input type="checkbox" id="uncertain"> nesigur (U)</label>
-      <label class="inline"><input type="checkbox" id="flagGuide"> instrucțiunile sunt neclare</label>
-      <button id="submit" class="primary" title="Enter">Trimite și blochează →</button>
+      <button id="prev" title="Alt+←">← Previous</button>
+      <button id="skip" title="S">Skip</button>
+      <button id="nextOpen" title="N">Next unanswered →</button>
+      <label class="inline"><input type="checkbox" id="uncertain"> unsure (U)</label>
+      <label class="inline"><input type="checkbox" id="flagGuide"> the instructions are unclear</label>
+      <button id="submit" class="primary" title="Enter">Submit and lock →</button>
     </div>
-    <textarea id="notes" placeholder="Note (opțional): de ce ai ales așa, ce e ambiguu" rows="2"></textarea>
-    <p class="keys">Taste: <kbd>1</kbd>–<kbd>7</kbd> alegi opțiunea principală · <kbd>Enter</kbd> trimiți · <kbd>S</kbd> sari · <kbd>U</kbd> nesigur · <kbd>Alt</kbd>+<kbd>←</kbd>/<kbd>→</kbd> navighezi. Clic pe un număr din text îl copiază în câmpul „valoare”.</p>
+    <textarea id="notes" placeholder="Notes (optional): why you chose this, what is ambiguous" rows="2" aria-label="Notes"></textarea>
+    <p class="keys">Keys: <kbd>1</kbd>–<kbd>7</kbd> choose the main option · <kbd>Enter</kbd> submit · <kbd>S</kbd> skip · <kbd>U</kbd> unsure · <kbd>Alt</kbd>+<kbd>←</kbd>/<kbd>→</kbd> navigate. Clicking a number in the text copies it into the “value” field.</p>
   </section>
 
   <section id="compare" class="panel" hidden>
-    <h1>Comparație după blocare</h1>
-    <p class="lead">Toate răspunsurile sarcinii sunt blocate. Acum poți vedea ce a dat modelul sau echipa. Răspunsurile tale nu se mai pot schimba; diferențele merg la adjudecare.</p>
+    <h1>Comparison after locking</h1>
+    <p class="lead">All the answers of the task are locked. You can now see what the model or the team gave. Your answers can no longer be changed; differences go to adjudication.</p>
     <div id="compareBody"></div>
-    <button id="compareBack" class="ghost">← Sarcini</button>
+    <button id="compareBack" class="ghost">← Tasks</button>
   </section>
 </main>
 <script src="lab.js"></script>

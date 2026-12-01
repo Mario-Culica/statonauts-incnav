@@ -1,4 +1,4 @@
-/* Statonaut AI Assistant · v2 – widget fix, stânga jos, pe toate paginile */
+/* Statonaut AI Assistant · v2 – fixed widget on every page */
 .sta{--sta-dark:#103c3b;--sta-deep:#0c2f2e;--sta-green:#0b6f60;--sta-mid:#3fa58c;--sta-mint:#b8e8cf;--sta-ink:#193738;--sta-muted:#5b7074;--sta-line:#e3ebec;--sta-warm:#b45e3d;
   --sta-grad:linear-gradient(120deg,#0b6f60 0%,#3fa58c 30%,#b8e8cf 50%,#3fa58c 70%,#0b6f60 100%);
   --sta-ease:cubic-bezier(.22,.7,.2,1);
@@ -18,7 +18,7 @@
 @keyframes sta-gauge{from{stroke-dasharray:0 200}}
 @keyframes sta-hl{0%{box-shadow:0 0 0 0 rgba(63,165,140,.0)}15%{box-shadow:0 0 0 6px rgba(63,165,140,.35),0 0 40px rgba(63,165,140,.35)}100%{box-shadow:0 0 0 0 rgba(63,165,140,0)}}
 
-/* ---------- butonul ---------- */
+/* ---------- launch button ---------- */
 .sta-launch{position:relative;display:flex;align-items:center;gap:12px;padding:7px 20px 7px 7px;border:0;border-radius:999px;cursor:pointer;
   background:rgba(255,255,255,.88);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);
   box-shadow:0 2px 4px rgba(16,60,59,.08),0 18px 40px -18px rgba(16,60,59,.5);color:var(--sta-ink);font:inherit;text-align:left;
@@ -34,7 +34,7 @@
 .sta-online{position:absolute;left:41px;top:6px;width:11px;height:11px;border-radius:50%;background:#3fbf8f;border:2px solid #fff;animation:sta-pulse 2.4s infinite}
 .sta.is-open .sta-launch{opacity:0;pointer-events:none;transform:translateY(10px) scale(.95)}
 
-/* ---------- fața ---------- */
+/* ---------- face ---------- */
 .sta-face{position:relative;flex:none;width:44px;height:44px;border-radius:50%;padding:2px;background:var(--sta-grad);background-size:300% 300%;animation:sta-shift 5s ease infinite}
 .sta-face svg{width:100%;height:100%;border-radius:50%}
 .sta-face .sta-pupil{transition:transform .15s ease-out}
@@ -46,7 +46,7 @@
 .sta-face.think .sta-ant{animation:sta-ant .7s ease-in-out infinite}
 .sta-face.big{width:46px;height:46px}
 
-/* ---------- panoul ---------- */
+/* ---------- panel ---------- */
 .sta-panel{position:absolute;right:0;bottom:0;transform-origin:100% 100%;width:min(420px,calc(100vw - 32px));height:min(660px,calc(100vh - 44px));display:flex;flex-direction:column;
   border-radius:28px;background:rgba(250,252,251,.95);backdrop-filter:blur(20px) saturate(1.3);-webkit-backdrop-filter:blur(20px) saturate(1.3);
   box-shadow:0 2px 6px rgba(16,60,59,.08),0 44px 90px -30px rgba(16,60,59,.6);overflow:hidden;animation:sta-pop .5s var(--sta-ease)}
@@ -69,7 +69,7 @@
 .sta-reset:hover{transform:rotate(-120deg)}
 .sta-ic:focus-visible,.sta-chip:focus-visible,.sta-topic:focus-visible,.sta-follow button:focus-visible{outline:3px solid #4a9a86;outline-offset:2px}
 
-/* ---------- jurnalul ---------- */
+/* ---------- message log ---------- */
 .sta-log{flex:1;overflow-y:auto;padding:18px 16px 10px;display:flex;flex-direction:column;gap:12px;scroll-behavior:smooth;
   background:linear-gradient(180deg,rgba(234,244,239,.55),rgba(250,252,251,0) 120px)}
 .sta-log::-webkit-scrollbar{width:6px}.sta-log::-webkit-scrollbar-thumb{background:#cfdedb;border-radius:9px}
@@ -100,7 +100,7 @@
 .sta-typing{display:inline-flex;gap:4px;padding:4px 2px}.sta-typing i{width:6px;height:6px;border-radius:50%;background:var(--sta-green);animation:sta-dot 1.1s infinite}
 .sta-typing i:nth-child(2){animation-delay:.15s}.sta-typing i:nth-child(3){animation-delay:.3s}
 
-/* ---------- ecranul de început ---------- */
+/* ---------- welcome screen ---------- */
 .sta-welcome{animation:sta-msg .45s var(--sta-ease)}
 .sta-hello{margin:2px 2px 14px;font-size:14px;line-height:1.55;color:var(--sta-ink)}
 .sta-hello b{font-family:Archivo,system-ui,sans-serif;font-size:20px;letter-spacing:-.4px;display:block;color:var(--sta-dark);margin-bottom:2px}
@@ -116,7 +116,7 @@
 .sta-topic b{font-family:Archivo,system-ui,sans-serif;font-size:13.5px;letter-spacing:-.2px}
 .sta-topic small{font-size:11px;color:var(--sta-muted);line-height:1.35}
 
-/* ---------- grafice în răspuns ---------- */
+/* ---------- charts in answers ---------- */
 .sta-bars{display:grid;gap:7px;margin:10px 0 2px}
 .sta-bar{display:grid;grid-template-columns:minmax(92px,40%) 1fr auto;align-items:center;gap:9px;font-size:11.5px}
 .sta-bar-l{color:var(--sta-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -163,7 +163,7 @@ a.sta-srcc:hover{border-color:#a9d3c3;background:#fff;transform:translateX(2px)}
 .sta-srcc b{font-size:12px;font-weight:600;color:var(--sta-ink)!important;line-height:1.4}
 .sta-srcc span{font-size:10.5px;color:var(--sta-muted)}
 
-/* ---------- sugestii și câmpul de scris ---------- */
+/* ---------- suggestions and input field ---------- */
 .sta-chips{display:flex;gap:7px;overflow-x:auto;padding:8px 16px 10px;scrollbar-width:none;border-top:1px solid rgba(227,235,236,.7);
   -webkit-mask:linear-gradient(90deg,#000 85%,transparent);mask:linear-gradient(90deg,#000 85%,transparent)}
 .sta-chips::-webkit-scrollbar{display:none}
@@ -179,11 +179,11 @@ a.sta-srcc:hover{border-color:#a9d3c3;background:#fff;transform:translateX(2px)}
 .sta-foot{font-size:10.5px;color:var(--sta-muted);text-align:center;padding:0 12px 11px}
 .sta-foot kbd{font:inherit;font-size:10px;font-weight:700;padding:0 5px;border-radius:5px;border:1px solid var(--sta-line);background:#fff}
 
-/* evidențierea elementului spre care trimite asistentul */
+/* highlight of the element the assistant points to */
 .sta-hl{animation:sta-hl 2.6s ease-out;border-radius:inherit;outline:2px solid rgba(63,165,140,.65);outline-offset:6px;transition:outline-color 2.6s}
 
-/* poziție: dreapta jos, ca de obicei */
-/* meniul lateral din Explorator e în stânga, deci nu se suprapune */
+/* position: bottom right, as usual */
+/* the Explorer side menu is on the left, so they do not overlap */
 
 @media (max-width:560px){
   .sta{right:14px;bottom:14px}
@@ -198,7 +198,7 @@ a.sta-srcc:hover{border-color:#a9d3c3;background:#fff;transform:translateX(2px)}
 }
 @media print{.sta{display:none}}
 
-/* ================= v3: limbă, voce, tur ================= */
+/* ================= v3: language, voice, tour ================= */
 .sta-lang{position:relative;z-index:1;display:flex;padding:3px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(184,232,207,.25)}
 .sta-lang button{font:inherit;font-size:10.5px;font-weight:700;letter-spacing:.6px;padding:4px 8px;border:0;border-radius:999px;background:transparent;color:#cfe6dc;cursor:pointer;transition:background .2s,color .2s}
 .sta-lang button.on{background:var(--sta-mint);color:var(--sta-dark)}
@@ -228,7 +228,7 @@ a.sta-srcc:hover{border-color:#a9d3c3;background:#fff;transform:translateX(2px)}
 .sta-tourbtn small{font-size:11px;color:#c8dcd7}
 .sta-face.tiny{width:26px;height:26px;padding:1.5px}
 
-/* turul ghidat */
+/* guided tour */
 .sta-touring body{scroll-behavior:smooth}
 .sta-spot{position:relative;z-index:2147482990!important;border-radius:inherit;box-shadow:0 0 0 4px rgba(63,165,140,.9),0 0 0 9999px rgba(8,30,29,.55)!important;transition:box-shadow .5s var(--sta-ease)}
 .sta-tour{position:fixed;right:22px;bottom:22px;z-index:2147483001;width:min(380px,calc(100vw - 32px));padding:18px 18px 16px;border-radius:24px;color:var(--sta-ink,#193738);

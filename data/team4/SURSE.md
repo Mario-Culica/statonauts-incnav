@@ -1,15 +1,17 @@
-# UNHCR Datathon 2026 — echipa 4: inventarul surselor
+# UNHCR Datathon 2026 — Team 4: the inventory of sources
 
-Data accesării este **24.11.2026** (ora României). Momentele erorilor sunt notate în UTC.
+The access date is **24.11.2026** (Romanian time). The times of errors are given in UTC.
 
-**Inventarul complet de dovezi, cu câte un rând pe produs, se află în [`_evidenta/inventar_dovezi.csv`](_evidenta/inventar_dovezi.csv) (320 rânduri).** Îl poți regenera cu `python3 _evidenta/build_inventar.py`.
+**The full evidence inventory, with one row per product, is in [`_evidenta/inventar_dovezi.csv`](_evidenta/inventar_dovezi.csv) (333 rows).** You can rebuild it with `python3 _evidenta/build_inventar.py`.
 
-Câmpuri: issue_number, issue_year, issue_year_source, publication_date, publication_date_source, upload_date, upload_date_source, file_creation_date, access_date, original_format, original_html_saved, converted_pdf, conversion_method, http_status, access_error_timestamp, machine_readable_data, statistical_content_relevant, evidence_status.
+Fields: issue_number, issue_year, issue_year_source, publication_date, publication_date_source, upload_date, upload_date_source, file_creation_date, access_date, original_format, original_html_saved, converted_pdf, conversion_method, http_status, access_error_timestamp, machine_readable_data, statistical_content_relevant, evidence_status.
 
-Reguli de completare:
-- Anul ediției se ia **numai din textul documentului**, niciodată din calea URL.
-- Dacă o dată nu poate fi verificată, câmpul primește `UNKNOWN`.
-- Pentru comunicate, **HTML-ul original este dovada principală**. PDF-ul generat e doar o copie de lucru.
+Filling rules:
+- The issue year is taken **only from the text of the document**, never from the URL path.
+- If a date cannot be verified, the field gets `UNKNOWN`.
+- For press releases, **the original HTML is the main evidence**. The generated PDF is only a working copy.
+
+Folder and file names are in Romanian, as in the data package. They are kept unchanged because the scripts use them.
 
 ---
 
@@ -17,152 +19,152 @@ Reguli de completare:
 
 ### Eurostat — `eurostat_RO/`
 
-| Fișier | Set de date | Perioadă (RO) |
+| File | Dataset | Period (RO) |
 |---|---|---|
-| `migr_asyappctzm_RO_linear.csv` | Solicitanți de azil, lunar | 2022-01 → 2026-10 |
-| `migr_asytpsm_RO_linear.csv` | Beneficiari ai protecției temporare, lunar | 2022-03 → 2026-09 |
-| `migr_asypenctzm_RO_linear.csv` | Cereri în curs de soluționare, lunar | 2022-01 → 2026-09 |
-| `migr_asydcfstq_RO_linear.csv` | Decizii în primă instanță, trimestrial | 2022-T1 → 2026-T3 |
+| `migr_asyappctzm_RO_linear.csv` | Asylum applicants, monthly | 2022-01 → 2026-10 |
+| `migr_asytpsm_RO_linear.csv` | Beneficiaries of temporary protection, monthly | 2022-03 → 2026-09 |
+| `migr_asypenctzm_RO_linear.csv` | Pending applications, monthly | 2022-01 → 2026-09 |
+| `migr_asydcfstq_RO_linear.csv` | First-instance decisions, quarterly | 2022-T1 → 2026-T3 |
 
-Toate sunt în format SDMX-CSV, obținut prin API-ul SDMX 2.1, cu toate dimensiunile și cu coloanele `OBS_FLAG`/`CONF_STATUS`.
+All are in SDMX-CSV format, obtained through the SDMX 2.1 API, with all dimensions and with the `OBS_FLAG`/`CONF_STATUS` columns.
 
-Metadatele sunt în `metadata/`:
-- SIMS România (azil) și tabelele de calitate pentru RO;
-- ESMS pentru azil și pentru protecția temporară, cu anexe;
-- note de subsol.
+The metadata are in `metadata/`:
+- SIMS Romania (asylum) and the quality tables for RO;
+- ESMS for asylum and for temporary protection, with annexes;
+- footnotes.
 
-În `API_doc/` este documentația API.
+The API documentation is in `API_doc/`.
 
 ### IGI — `IGI/`
 
-**`1_Buletin_Migratia_si_Azilul/` (edițiile 64–78)**
+**`1_Buletin_Migratia_si_Azilul/` (the Migration and Asylum Bulletin, issues 64–78)**
 
-Anul ediției este cel scris pe copertă:
+The issue year is the one printed on the cover:
 
-| Nr. | Anul ediției | Încărcat (calea URL) | Creat (metadate PDF) |
+| No. | Issue year | Uploaded (URL path) | Created (PDF metadata) |
 |---|---|---|---|
 | 64 | 2021 | 2021-11 | 2021-11-08 |
 | 65 | **2021** | 2022-02 | 2021-12-22 |
 | 66 | 2022 | 2022-08 | 2022-08-31 |
 | 67, 68, 69 | 2023 | 2023-04, 2023-06, 2023-09 | 2023-03-07, 2023-06-12, 2023-09-18 |
-| 70, 71, 72 | **2024** | **2025-04** (toate) | 2024-07-03, 2024-11-25, 2024-12-23 |
+| 70, 71, 72 | **2024** | **2025-04** (all) | 2024-07-03, 2024-11-25, 2024-12-23 |
 | 73, 74, 75, 76 | 2025 | 2025-05, 2025-08, 2025-12, 2026-01 | 2025-05-19, 2025-08-19, 2025-12-08, 2026-01-14 |
 | 77, 78 | 2026 | 2026-05, 2026-10 | 2026-05-22, 2026-09-24 |
 
-- Edițiile din 2024 **au fost realizate**, dar au fost încărcate pe site abia în aprilie 2025. Pentru anul 2022 există o singură ediție (nr. 66).
-- Pe pagina arhivei nu apare data publicării, deci `publication_date = UNKNOWN`.
-- Buletinele conțin articole despre azil. Analiza automată nu a găsit tabele statistice, așa că relevanța statistică este marcată `TO_VERIFY`. Nu am verificat frecvența oficială declarată a buletinului.
+- The 2024 issues **were produced**, but were uploaded to the site only in April 2025. For 2022 there is a single issue (no. 66).
+- The archive page shows no publication date, so `publication_date = UNKNOWN`.
+- The bulletins contain articles about asylum. The automated analysis found no statistical tables, so the statistical relevance is marked `TO_VERIFY`. We did not check the bulletin's officially declared frequency.
 
-**`2_Analize_anuale/`**
-- Analizele activității pentru 2022, 2023, **2024** (`Evaluare.pdf`) și 2025. Datele de încărcare provin din API-ul media al site-ului IGI.
-- Arhiva evaluărilor (`/evaluari/`) a returnat **502**: `pagina_evaluari_EROARE_502.html`, la 2026-11-23T22:35:03Z.
+**`2_Analize_anuale/` (annual reviews)**
+- The activity reviews for 2022, 2023, **2024** (`Evaluare.pdf`) and 2025. The upload dates come from the media API of the IGI site.
+- The archive of reviews (`/evaluari/`) returned **502**: `pagina_evaluari_EROARE_502.html`, at 2026-11-23T22:35:03Z.
 
-**`3_Comunicate/`**: 5 comunicate. Data publicării e cea afișată pe pagină, iar HTML-ul original e în `html_original/`.
+**`3_Comunicate/` (press releases)**: 5 press releases. The publication date is the one shown on the page. The original HTML is in `html_original/`.
 
-**`4_Statistici_arhiva/`**: pagina „Statistici” conține doar 3 PDF-uri din 2010–2011.
+**`4_Statistici_arhiva/` (statistics archive)**: the “Statistici” page contains only 3 PDFs from 2010–2011.
 
-**`5_data_gov_ro_XLSX/` — corecție importantă: IGI publică date structurate, dar pe data.gov.ro, nu pe site-ul propriu**
-- Sunt 144 de seturi de date, toate XLSX. Printre ele există o serie lunară, „LUNA … – PROTECȚIE TEMPORARĂ ȘI SOLICITĂRI AZIL”, care ajunge până în octombrie 2026.
-- Pagina IGI „Statistici” nu trimite către aceste seturi.
-- Setul pentru decembrie 2025 are o resursă goală, fără URL, pe lângă fișierul valid. E un defect minor de catalog: datele există.
-- Jurnalul descărcărilor, cu status HTTP și timestamp, este `_jurnal_descarcare.csv`.
+**`5_data_gov_ro_XLSX/` — important correction: IGI does publish structured data, but on data.gov.ro, not on its own site**
+- There are 144 datasets, all XLSX. Among them is a monthly series, “LUNA … – PROTECȚIE TEMPORARĂ ȘI SOLICITĂRI AZIL” (month … – temporary protection and asylum applications), which runs to October 2026.
+- The IGI “Statistici” page does not link to these datasets.
+- The December 2025 dataset has an empty resource, with no URL, next to the valid file. This is a minor catalogue defect: the data exist.
+- The download log, with HTTP status and timestamp, is `_jurnal_descarcare.csv`.
 
-**Erori 502 pe IGI**
+**502 errors on IGI**
 
-| Moment (UTC) | Ce s-a întâmplat |
+| Time (UTC) | What happened |
 |---|---|
-| 2026-11-23T22:18–22:20 | Descărcările prin curl au reușit (200). |
-| ~22:20 | Browserul automat a primit 502. |
-| 22:31:49 | Toate PDF-urile IGI au răspuns 502 la re-verificare. |
+| 2026-11-23T22:18–22:20 | Downloads with curl succeeded (200). |
+| ~22:20 | The automated browser received 502. |
+| 22:31:49 | All IGI PDFs returned 502 on the re-check. |
 
-Concluzia corectă este o problemă de acces tehnic **observată**, nu o indisponibilitate permanentă.
+The correct conclusion is an **observed** technical access problem, not a permanent unavailability.
 
 ### INS TEMPO — `INS_TEMPO/`
 
-- Am salvat metadatele pentru 11 tabele relevante.
-- **Valorile nu au fost obținute automat.** Adresa `https://statistici.insse.ro/tempo-online/` nu funcționează, dar **interfața merge la `http://statistici.insse.ro:8077/tempo-online/`**. Pașii de export sunt în `tabele_relevante_migratie.md`.
+- We saved the metadata for 11 relevant tables.
+- **The values were not obtained automatically.** The address `https://statistici.insse.ro/tempo-online/` does not work, but **the interface works at `http://statistici.insse.ro:8077/tempo-online/`**. The export steps are in `tabele_relevante_migratie.md`.
 
 ### UNHCR — `UNHCR/`
 
-- **`rapoarte/`**: Situation Updates din 9, 16 și 23 noiembrie 2026, Funding Update din octombrie 2026 și RRP 2025–2026, capitolul România.
-- **`rapoarte_primite_de_la_echipa/`**: GBV SWG Action Plan, Donor Meet-up din 28.11.2025 și RLO/CBO Factsheet din noiembrie 2026.
-- **`Refugee_Data_Finder/`**: refugiați, solicitanți de azil și apatrizi, plus cereri și decizii, pentru 2016–2026 și pe țări de origine. Valorile pentru 2026 sunt probabil intermediare.
-- **`date/`**: date din widgetul pentru situația Ucraina. Pentru România, valoarea înseamnă **treceri ale frontierei**, nu refugiați.
-- **Nu am obținut** arhiva rapoartelor săptămânale 2025–2026: căutarea UNHCR blochează clienții automați.
+- **`rapoarte/`** (reports): the Situation Updates of 9, 16 and 23 November 2026, the Funding Update of October 2026 and the RRP 2025–2026, Romania chapter.
+- **`rapoarte_primite_de_la_echipa/`** (reports received from the team): the GBV SWG Action Plan, the Donor Meet-up of 28.11.2025 and the RLO/CBO Factsheet of November 2026.
+- **`Refugee_Data_Finder/`**: refugees, asylum seekers and stateless persons, plus applications and decisions, for 2016–2026 and by country of origin. The 2026 values are probably provisional.
+- **`date/`** (data): data from the widget for the Ukraine situation. For Romania, the value means **border crossings**, not refugees.
+- **Not obtained:** the archive of weekly reports for 2025–2026. The UNHCR search blocks automated clients.
 
-### Alte fișiere primite de la echipă
+### Other files received from the team
 
-`_fisiere_primite/2016-2024 data.zip` conține 2016, 2017, 2018, 2020, 2022 și 2024 în format .xlsx. Nu l-am dezarhivat și nici nu l-am analizat.
+`_fisiere_primite/2016-2024 data.zip` contains 2016, 2017, 2018, 2020, 2022 and 2024 in .xlsx format. We did not unzip or analyse it.
 
 ---
 
 ## DATA_USE — `DATA_USE/`
 
-**`Strategii_nationale/`**
-- SNI 2026–2030 (Anexa 1, PDF original);
-- SNI 2021–2024: HG 884/2021, Strategia și Planul de acțiune, de pe legislatie.just.ro, convertite în PDF.
+**`Strategii_nationale/` (national strategies)**
+- SNI 2026–2030 (the national immigration strategy, Annex 1, original PDF);
+- SNI 2021–2024: Government Decision (HG) 884/2021, the Strategy and the Action Plan, from legislatie.just.ro, converted to PDF.
 
-**`Programul_National_AMIF/`**: **nu am obținut documentele.** fed.mai.gov.ro a returnat 502 (la 22:32:16Z și 22:35:02Z), iar răspunsurile de eroare sunt salvate ca dovadă.
+**`Programul_National_AMIF/` (the AMIF national programme)**: **documents not obtained.** fed.mai.gov.ro returned 502 (at 22:32:16Z and 22:35:02Z). The error responses are saved as evidence.
 
 **`UNHCR/`**
-- RRP 2025–2026 România;
-- SEIS România 2024 și 2025, rapoarte finale.
+- RRP 2025–2026 Romania;
+- SEIS Romania 2024 and 2025, final reports.
 
-**`AIDA/`**: rapoartele de țară și cele despre protecția temporară, pentru 2022, 2023, 2024 și 2025.
+**`AIDA/`**: the country reports and the reports on temporary protection, for 2022, 2023, 2024 and 2025.
 
-**`Integrare_ANOFM_Educatie/`**
-- ANOFM: încadrarea în muncă a cetățenilor ucraineni la 31.10.2026;
-- Ministerul Educației: Starea învățământului preuniversitar 2024–2025.
+**`Integrare_ANOFM_Educatie/` (integration: ANOFM and education)**
+- ANOFM: employment of Ukrainian citizens at 31.10.2026;
+- Ministry of Education: the state of pre-university education 2024–2025.
 
-⚠️ În aceste două surse, cetățenia ucraineană nu înseamnă automat statut de refugiat sau protecție temporară după definițiile EGRISS.
+⚠️ In these two sources, Ukrainian citizenship does not automatically mean refugee status or temporary protection under the EGRISS definitions.
 
-**`../Surse_complementare/`**
-- EUAA Asylum Report 2026, varianta completă și rezumatul;
-- toolkit-ul CE pentru apatridie în România;
-- pagina AIDA cu statistici;
-- **58 de documente** din grupurile de lucru UNHCR România: Inter-Sector (370), IM (363) și Protection (358). Lista lor e în `UNHCR_working_groups_documente_listate_accesat_2026-11-24.csv`.
-- **Nu am obținut:**
+**`../Surse_complementare/` (complementary sources)**
+- the EUAA Asylum Report 2026, full version and summary;
+- the European Commission toolkit on statelessness in Romania;
+- the AIDA statistics page;
+- **58 documents** from the UNHCR Romania working groups: Inter-Sector (370), IM (363) and Protection (358). Their list is in `UNHCR_working_groups_documente_listate_accesat_2026-11-24.csv`.
+- **Not obtained:**
   - IOM DTM (403);
-  - capitolul OECD (Cloudflare);
-  - pagina UNESCO (fără răspuns);
-  - dashboardurile UNHCR 412 și 418, care sunt interactive și nu au export descărcat.
+  - the OECD chapter (Cloudflare);
+  - the UNESCO page (no response);
+  - the UNHCR dashboards 412 and 418, which are interactive and have no downloaded export.
 
-**`../Surse_complementare/Lot3_evaluari_si_sondaje/`**
+**`../Surse_complementare/Lot3_evaluari_si_sondaje/` (batch 3: assessments and surveys)**
 - UNHCR Participatory Assessment 2025;
 - UNHCR & REACH MSNA 2022;
 - UNICEF:
   - Shock-responsive Social Protection;
   - Social Cohesion 2023;
   - Inclusion, Learning and Resilience;
-- FRA „Fleeing Ukraine”, în EN și RO, plus chestionarul pentru adulți;
-- **World Bank SEIS 2024**: fișa din catalog și metadatele DDI/JSON. Microdatele propriu-zise cer acceptarea termenilor pe portal, deci trebuie descărcate manual.
-- **Nu am obținut:**
+- FRA “Fleeing Ukraine”, in EN and RO, plus the adult questionnaire;
+- **World Bank SEIS 2024**: the catalogue entry and the DDI/JSON metadata. The microdata themselves require accepting the terms on the portal, so they must be downloaded by hand.
+- **Not obtained:**
   - UNHCR Prioritization Survey 2024 (403);
   - UNHCR Annual Overview 2024 (403);
-  - Comitetul de Monitorizare FAMI (502).
+  - the AMIF (FAMI) Monitoring Committee (502).
 
 ---
 
-## Cadre metodologice
+## Methodological frameworks
 
-| Folder | Conținut |
+| Folder | Contents |
 |---|---|
-| `EGRISS/` | IRRS complet și rezumat, IRIS, IROSS |
-| `Cadre_metodologice/ODIN/` | Ghidurile de metodologie 2024/25 și 2020/21. Profilul României nu a fost exportat, pentru că site-ul e o aplicație JavaScript; de luat din secțiunea „Data” a site-ului ODIN. |
-| `Cadre_metodologice/WorldBank_SPI/` | Scorurile SPI ale României pentru 2016–2024 (API Banca Mondială) și articolul metodologic Dang et al. 2023 |
-| `Cadre_metodologice/Statelessness_Index_RO/` | Chestionarul pentru România 2024 și pagina de țară |
-| GSBPM | **Nu am obținut documentul:** UNECE are protecție anti-bot. Notă: în GSBPM v5.1 diseminarea este **faza 7**, nu 5.2. |
+| `EGRISS/` | IRRS, full and summary; IRIS; IROSS |
+| `Cadre_metodologice/ODIN/` | The methodology guides 2024/25 and 2020/21. The Romania profile was not exported, because the site is a JavaScript application; take it from the “Data” section of the ODIN site. |
+| `Cadre_metodologice/WorldBank_SPI/` | Romania's SPI scores for 2016–2024 (World Bank API) and the methodology paper Dang et al. 2023 |
+| `Cadre_metodologice/Statelessness_Index_RO/` | The Romania 2024 questionnaire and the country page |
+| GSBPM | **Document not obtained:** UNECE has anti-bot protection. Note: in GSBPM v5.1, dissemination is **phase 7**, not 5.2. |
 
 ---
 
-## De făcut manual
+## To do by hand
 
-1. **TEMPO**: exportă tabelele de la `http://statistici.insse.ro:8077/tempo-online/`. Lista e în `INS_TEMPO/tabele_relevante_migratie.md`.
-2. **UNHCR**: descarcă rapoartele săptămânale 2025–2026. Ajunge câte unul pe lună.
-3. **IGI**: încearcă din nou https://igi.mai.gov.ro/evaluari/. Dacă tot dă eroare, notează ora.
-4. **Programul Național AMIF**: încearcă din nou https://fed.mai.gov.ro/despre/pn-2021-2027/ și pagina v6.0.
-5. **GSBPM v5.1, OECD, IOM DTM, UNESCO**: descarcă-le din browser.
-6. **ODIN**: exportă profilul României (Data → Romania → XLSX).
-7. **UNHCR**: deschide în browser cele două PDF-uri directe, Prioritization Survey 2024 și Annual Overview 2024. Linkurile sunt în inventar.
-8. **World Bank SEIS 2024**: din „Get Microdata”, acceptă termenii și descarcă microdatele, dacă echipa le folosește.
-9. **FAMI**: încearcă din nou pagina Comitetului de Monitorizare.
+1. **TEMPO**: export the tables from `http://statistici.insse.ro:8077/tempo-online/`. The list is in `INS_TEMPO/tabele_relevante_migratie.md`.
+2. **UNHCR**: download the weekly reports for 2025–2026. One per month is enough.
+3. **IGI**: try https://igi.mai.gov.ro/evaluari/ again. If it still fails, note the time.
+4. **AMIF national programme**: try https://fed.mai.gov.ro/despre/pn-2021-2027/ and the v6.0 page again.
+5. **GSBPM v5.1, OECD, IOM DTM, UNESCO**: download them from a browser.
+6. **ODIN**: export the Romania profile (Data → Romania → XLSX).
+7. **UNHCR**: open the two direct PDFs in a browser: the Prioritization Survey 2024 and the Annual Overview 2024. The links are in the inventory.
+8. **World Bank SEIS 2024**: under “Get Microdata”, accept the terms and download the microdata, if the team uses them.
+9. **AMIF (FAMI)**: try the Monitoring Committee page again.

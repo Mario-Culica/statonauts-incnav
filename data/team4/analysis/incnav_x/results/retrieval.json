@@ -1,0 +1,485 @@
+{
+ "protocol": {
+  "interogari": "fixe pe statistică (cautare_portaluri.py)",
+  "limba": "română (sarcinile); căutarea liberă e permisă",
+  "dispozitiv": "se notează",
+  "timp_maxim_s": 600,
+  "succes": "răspuns dat înainte de timpul maxim, fără abandon",
+  "corect": "verificat automat față de cheie (check())",
+  "ordine": "sarcinile în ordine aleatoare per participant (sămânța = codul participantului), pentru efectul de învățare",
+  "consimtamant": "obligatoriu; nu se colectează nume, e-mail sau IP; codul participantului e aleator",
+  "separare": "testarea automată (portal_eval) e raportată separat de experimentele cu oameni (users)"
+ },
+ "sarcini": [
+  {
+   "id": "U01",
+   "q": "Câte cereri de azil s-au depus în România în 2025?",
+   "tip": "număr",
+   "raspuns": 1200,
+   "toleranta": 0.02,
+   "dovada": "IGI, comunicat 20.01.2026 (1.200); Eurostat migr_asyappctzm: 1.185",
+   "accept": [
+    1200,
+    1185
+   ],
+   "nevoie": "total",
+   "stat": "S1",
+   "status": "ai_assisted (cheia de răspuns, din dovezi)"
+  },
+  {
+   "id": "U02",
+   "q": "Câți beneficiari de protecție internațională (refugiați și protecție subsidiară) erau în România la sfârșitul lui 2025, după o sursă națională?",
+   "tip": "categorie",
+   "raspuns": "informația nu este disponibilă",
+   "dovada": "S4 nu e publicat național (produs: Eurostat migr_resvalid)",
+   "nevoie": "total",
+   "stat": "S4",
+   "accept": null,
+   "status": "ai_assisted (cheia de răspuns, din dovezi)"
+  },
+  {
+   "id": "U03",
+   "q": "Câți apatrizi sunt în România, după cea mai recentă sursă națională?",
+   "tip": "număr",
+   "raspuns": 61,
+   "toleranta": 0,
+   "dovada": "INS, recensământul 2021, tabelul 1.18 (61); de reținut: INS→Eurostat 297 la 1.1.2022, concept diferit",
+   "accept": [
+    61
+   ],
+   "nevoie": "total",
+   "stat": "S6",
+   "status": "ai_assisted (cheia de răspuns, din dovezi)"
+  },
+  {
+   "id": "U04",
+   "q": "La ce perioadă se referă cel mai recent fișier lunar IGI de pe data.gov.ro?",
+   "tip": "text",
+   "raspuns": "octombrie 2026",
+   "accept_re": "oct",
+   "dovada": "catalogul CKAN IGI",
+   "nevoie": "total",
+   "stat": "S1",
+   "accept": null,
+   "status": "ai_assisted (cheia de răspuns, din dovezi)"
+  },
+  {
+   "id": "U05",
+   "q": "Ce populație acoperă foaia CA („solicitări de azil”) din fișierul lunar IGI?",
+   "tip": "categorie",
+   "raspuns": "doar cetățeni ucraineni",
+   "variante": [
+    "toți solicitanții de azil",
+    "doar cetățeni ucraineni",
+    "nu se poate determina din fișier"
+   ],
+   "dovada": "Analiza IGI 2025 (37 de cereri UA = Σ foii CA 2025); Eurostat UA",
+   "nevoie": "total",
+   "stat": "S1",
+   "nota": "răspunsul „nu se poate determina din fișier” e acceptat ca interpretare prudentă, dar contează ca eroare de interpretare față de dovadă",
+   "accept": null,
+   "status": "ai_assisted (cheia de răspuns, din dovezi)"
+  },
+  {
+   "id": "U06",
+   "q": "Cifra de 223.808 din comunicatul IGI din 14.09.2026 este stoc, flux sau cumulat?",
+   "tip": "categorie",
+   "raspuns": "cumulat",
+   "variante": [
+    "stoc",
+    "flux",
+    "cumulat"
+   ],
+   "dovada": "comunicatul: „înregistrați de la izbucnirea conflictului”",
+   "nevoie": "total",
+   "stat": "S5",
+   "accept": null,
+   "status": "ai_assisted (cheia de răspuns, din dovezi)"
+  },
+  {
+   "id": "U07",
+   "q": "Există o definiție statistică publicată pentru foaia CA?",
+   "tip": "categorie",
+   "raspuns": "nu",
+   "variante": [
+    "da",
+    "nu"
+   ],
+   "dovada": "fișierul și pagina setului (fără notă metodologică)",
+   "nevoie": "total",
+   "stat": "S1",
+   "accept": null,
+   "status": "ai_assisted (cheia de răspuns, din dovezi)"
+  },
+  {
+   "id": "U08",
+   "q": "Poți descărca datele lunare despre protecția temporară într-un format de date (CSV, XLSX)?",
+   "tip": "categorie",
+   "raspuns": "da",
+   "variante": [
+    "da",
+    "nu"
+   ],
+   "dovada": "data.gov.ro, XLSX lunar, foaia PT",
+   "nevoie": "total",
+   "stat": "S5",
+   "accept": null,
+   "status": "ai_assisted (cheia de răspuns, din dovezi)"
+  },
+  {
+   "id": "U09",
+   "q": "Adună cererile din foaia CA pentru cele 12 luni din 2025. Ce total obții?",
+   "tip": "număr",
+   "raspuns": 37,
+   "toleranta": 0,
+   "accept": [
+    37
+   ],
+   "dovada": "12 fișiere lunare data.gov.ro; Analiza IGI 2025",
+   "nevoie": "total",
+   "stat": "S1",
+   "status": "ai_assisted (cheia de răspuns, din dovezi)"
+  },
+  {
+   "id": "U10",
+   "q": "Beneficiarii de protecție temporară la sfârșitul lui 2024: IGI (Evaluare 2024) și Eurostat dau aceeași cifră?",
+   "tip": "categorie",
+   "raspuns": "nu, diferă cu aproape 10%",
+   "variante": [
+    "da",
+    "nu, diferă cu aproape 10%",
+    "nu se pot compara"
+   ],
+   "dovada": "162.147 vs 179.735 (C09)",
+   "nevoie": "total",
+   "stat": "S5",
+   "accept": null,
+   "status": "ai_assisted (cheia de răspuns, din dovezi)"
+  },
+  {
+   "id": "U11",
+   "q": "Foaia CA din fișierul pentru august 2026 acoperă doar ucrainenii?",
+   "tip": "categorie",
+   "raspuns": "nu",
+   "variante": [
+    "da",
+    "nu"
+   ],
+   "dovada": "august 2026: CA 527 ≈ Eurostat total 525 (UA 440): schimbare temporară de acoperire",
+   "nevoie": "total",
+   "stat": "S1",
+   "accept": null,
+   "status": "ai_assisted (cheia de răspuns, din dovezi)"
+  },
+  {
+   "id": "U12",
+   "q": "Publică IGI numărul beneficiarilor de protecție temporară pe județe?",
+   "tip": "categorie",
+   "raspuns": "nu",
+   "variante": [
+    "da",
+    "nu"
+   ],
+   "dovada": "IGI nu publică; UNHCR Power BI dă permisele pe județe (date IGI, iunie 2024)",
+   "nevoie": "loc",
+   "stat": "S5",
+   "accept": null,
+   "status": "ai_assisted (cheia de răspuns, din dovezi)"
+  },
+  {
+   "id": "U13",
+   "q": "Sunt documentate revizuirile cifrelor lunare IGI?",
+   "tip": "categorie",
+   "raspuns": "informația nu este disponibilă",
+   "variante": [
+    "da",
+    "nu",
+    "informația nu este disponibilă"
+   ],
+   "dovada": "nicio notă de revizie în fișiere sau pe pagini",
+   "nevoie": "total",
+   "stat": "S1",
+   "accept": null,
+   "status": "ai_assisted (cheia de răspuns, din dovezi)"
+  },
+  {
+   "id": "U14",
+   "q": "Ce licență de reutilizare au fișierele lunare IGI de pe data.gov.ro?",
+   "tip": "text",
+   "raspuns": "CC-BY-4.0",
+   "accept_re": "cc[\\s-]?by",
+   "dovada": "catalogul CKAN (license_id)",
+   "nevoie": "total",
+   "stat": "S1",
+   "accept": null,
+   "status": "ai_assisted (cheia de răspuns, din dovezi)"
+  }
+ ],
+ "fezabilitate_pe_coduri": {
+  "U01": "publicat",
+  "U02": "răspunsul corect e „nu e disponibil”",
+  "U03": "publicat",
+  "U04": "publicat",
+  "U05": "publicat",
+  "U06": "publicat",
+  "U07": "publicat",
+  "U08": "publicat",
+  "U09": "publicat",
+  "U10": "publicat",
+  "U11": "publicat",
+  "U12": "publicat",
+  "U13": "răspunsul corect e „nu e disponibil”",
+  "U14": "publicat"
+ },
+ "cautare_automata": {
+  "arhiva": "2026-11-30T1009",
+  "k": 10,
+  "tari": {
+   "RO": {
+    "pe_statistica": {
+     "S1": {
+      "note": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "P@5": 1.0,
+      "P@10": 1.0,
+      "rang_primul_foarte_relevant": 1,
+      "RR": 1.0,
+      "nDCG@10": 1.0,
+      "R@5_fata_de_rezervor": 0.5
+     },
+     "S2": {
+      "note": [
+       2,
+       2
+      ],
+      "P@5": 0.4,
+      "P@10": 0.2,
+      "rang_primul_foarte_relevant": 1,
+      "RR": 1.0,
+      "nDCG@10": 1.0,
+      "R@5_fata_de_rezervor": 1.0
+     },
+     "S3": {
+      "note": [
+       0,
+       0
+      ],
+      "P@5": 0.0,
+      "P@10": 0.0,
+      "rang_primul_foarte_relevant": null,
+      "RR": 0.0,
+      "nDCG@10": 0.0,
+      "R@5_fata_de_rezervor": null
+     },
+     "S4": {
+      "note": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "P@5": 1.0,
+      "P@10": 1.0,
+      "rang_primul_foarte_relevant": null,
+      "RR": 0.0,
+      "nDCG@10": 1.0,
+      "R@5_fata_de_rezervor": 0.5
+     },
+     "S5": {
+      "note": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "P@5": 1.0,
+      "P@10": 1.0,
+      "rang_primul_foarte_relevant": 1,
+      "RR": 1.0,
+      "nDCG@10": 1.0,
+      "R@5_fata_de_rezervor": 0.5
+     },
+     "S6": {
+      "note": [
+       1
+      ],
+      "P@5": 0.2,
+      "P@10": 0.1,
+      "rang_primul_foarte_relevant": null,
+      "RR": 0.0,
+      "nDCG@10": 1.0,
+      "R@5_fata_de_rezervor": 1.0
+     }
+    },
+    "MRR": 0.5,
+    "nDCG@10_mediu": 0.833,
+    "succes@10 (foarte relevant)": 0.5
+   },
+   "PL": {
+    "pe_statistica": {
+     "S1": {
+      "note": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       2,
+       0,
+       0,
+       0,
+       0
+      ],
+      "P@5": 0.0,
+      "P@10": 0.1,
+      "rang_primul_foarte_relevant": 6,
+      "RR": 0.167,
+      "nDCG@10": 0.356,
+      "R@5_fata_de_rezervor": 0.0
+     },
+     "S2": {
+      "note": [
+       0,
+       0,
+       2,
+       2,
+       0,
+       0,
+       0,
+       2,
+       0,
+       2
+      ],
+      "P@5": 0.4,
+      "P@10": 0.4,
+      "rang_primul_foarte_relevant": 3,
+      "RR": 0.333,
+      "nDCG@10": 0.599,
+      "R@5_fata_de_rezervor": 0.5
+     },
+     "S3": {
+      "note": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "P@5": 0.0,
+      "P@10": 0.0,
+      "rang_primul_foarte_relevant": null,
+      "RR": 0.0,
+      "nDCG@10": 0.0,
+      "R@5_fata_de_rezervor": null
+     },
+     "S4": {
+      "note": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "P@5": 0.0,
+      "P@10": 0.0,
+      "rang_primul_foarte_relevant": null,
+      "RR": 0.0,
+      "nDCG@10": 0.0,
+      "R@5_fata_de_rezervor": null
+     },
+     "S5": {
+      "note": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "P@5": 0.0,
+      "P@10": 0.0,
+      "rang_primul_foarte_relevant": null,
+      "RR": 0.0,
+      "nDCG@10": 0.0,
+      "R@5_fata_de_rezervor": null
+     },
+     "S6": {
+      "note": [],
+      "P@5": 0.0,
+      "P@10": 0.0,
+      "rang_primul_foarte_relevant": null,
+      "RR": 0.0,
+      "nDCG@10": 0.0,
+      "R@5_fata_de_rezervor": null
+     }
+    },
+    "MRR": 0.083,
+    "nDCG@10_mediu": 0.159,
+    "succes@10 (foarte relevant)": 0.33
+   }
+  },
+  "status": "empirical (rezultate brute arhivate) · ai_assisted (relevanța prin reguli; de verificat de un om, sarcina 6 din lista umană)"
+ },
+ "utilizatori": {
+  "status": "indisponibil: niciun participant real încă",
+  "participanti": 0
+ },
+ "km_test": {
+  "curba": [
+   [
+    0,
+    1.0
+   ],
+   [
+    10,
+    0.8
+   ],
+   [
+    30,
+    0.5333
+   ],
+   [
+    40,
+    0.2667
+   ]
+  ],
+  "mediana": 40,
+  "status": "synthetic (test unitar al estimatorului; nu sunt date)"
+ }
+}

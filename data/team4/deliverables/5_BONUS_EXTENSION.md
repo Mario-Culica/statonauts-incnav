@@ -126,10 +126,78 @@ P1 = 2 of 5 = 40%; P2 = 1 of 5 = 20%. The list must still be completed with INS 
 
 **Limit:** budgets are rarely published per statistic, so this readout is a feasibility check, not a score.
 
+## 6. Formulas for the Background paper's illustrative factors (added 29.11.2026)
+
+The Background paper (p. 2) lists illustrative factors for each dimension. Below, three of them become formulas with a numerator, a denominator, eligibility rules, coding examples and, where our evidence allows it, an application to Romania. **Where we lack the evidence, we give no number.**
+
+### 6.1 Data Use: share of policy documents that use statistics substantively
+
+Background paper factor: “proportion of relevant national policy and planning documents that substantively reference or use statistics on forcibly displaced and stateless populations”.
+
+**Formula:** U = (eligible documents with at least one substantive statistical use) ÷ (eligible documents) × 100.
+
+- **Eligible:** national policy, planning or programming documents adopted or in force during the reference window whose subject includes asylum, migration, integration, temporary protection or statelessness. Excluded: press releases, project reports by non-state actors, and documents published only in draft.
+- **Substantive use:** a number, rate or trend about the population that is used to justify, target or monitor an action (for example a baseline, a target or a needs estimate). A mention of the population without a figure does not count. Neither does a responsibility field such as *“Responsabil: MAI prin IGI”*, which was the v1 error.
+- **Strict variant U+:** the same rule, but the statement must also name its source.
+- **Coding examples:** “In 2025, 1,200 asylum applications were lodged (IGI)” = substantive, with source. “Romania hosts refugees from Ukraine” = not substantive. An action-plan row with a target and no figure = not substantive.
+
+**Romania application (4 documents, rule v2):** 3 of 4 documents contain at least one statistical statement, so U = 75%. Only the 2026–2030 Strategy names a source for any of them, so U+ = 25%. **Caveat:** rule v2 was tuned on the same 50 sentences it was checked on, and the second coding was AI-assisted. These are illustrations until the fresh human sample (lab task A) is coded.
+
+### 6.2 Data Production: share of sources that allow identification
+
+Background paper factors: “proportion of major national censuses and household surveys in which forcibly displaced and stateless populations can be appropriately identified” and “proportion of relevant national administrative data systems that enable the statistical identification…”. We keep them as **two separate ratios**, as the paper does.
+
+**Formulas:**
+- P-SURV = Σ identification score over major censuses and household surveys ÷ number of those operations × 100;
+- P-ADM = Σ identification score over relevant administrative systems ÷ number of those systems × 100.
+
+**Score per source:**
+- 1 = direct identification by legal status, following EGRISS (IRRS, IROSS);
+- 0.5 = conditional identification through a proxy (citizenship, country of birth, a reason for migration);
+- 0 = no identification.
+
+**Eligible sources:**
+- the latest census;
+- the national household surveys of the official programme (labour force survey, EU-SILC, household budget survey);
+- administrative systems that record these persons: asylum and residence registers, employment services, education and civil registration.
+
+Dissemination databases such as TEMPO are not sources and are excluded. This differs from our earlier P1/P2 table, which included TEMPO.
+
+**Coding examples:**
+- IGI registers record the legal status (1).
+- The 2021 Census records citizenship and country of birth, but not protection status (0.5).
+- ANOFM and the Ministry of Education identify Ukrainians by citizenship only (0.5 as a proxy). Under EGRISS they do **not** count as refugee statistics without a status variable, so P-ADM is reported both with and without proxies.
+
+**Romania application:**
+- P-SURV = 0.5 of 1 verified operation. The labour force survey and EU-SILC questionnaires were not checked, so **P-SURV is incomplete and not reported as a measurement**.
+- P-ADM, over the 3 verified systems (IGI, ANOFM, Ministry of Education): (1 + 0.5 + 0.5) ÷ 3 = 66.7% with proxies, 1 ÷ 3 = 33.3% by legal status only.
+
+### 6.3 Meaningful Participation: share of statistical operations with formal consultation
+
+Background paper factor: “proportion of relevant national statistical processes, including the preparation or review of the NSDS, in which organizations representing forcibly displaced and stateless populations are formally consulted”.
+
+**Formula:** M = (eligible processes with documented formal consultation of a representative organisation) ÷ (eligible processes) × 100.
+
+- **Eligible processes:**
+  - the preparation or review of the national statistical strategy or the annual National Statistical Programme;
+  - the latest census;
+  - national surveys that cover these populations;
+  - official administrative-statistics outputs on them.
+
+  Operations led by international agencies (for example SEIS) are recorded but kept outside the national ratio.
+- **Formal consultation:** a written record (minutes, a consultation report, a list of respondents, terms of reference) showing that a refugee-led or community-based organisation, or an organisation mandated to represent these persons, was invited and responded. A general public consultation counts only if such an organisation is listed among respondents.
+- **Representative organisation:** led by or accountable to displaced or stateless persons (for example the RLOs and CBOs in the UNHCR factsheet). A service NGO such as CNRR counts in a separate “civil society” variant, not in the main ratio.
+
+**Coding examples:**
+- SEIS 2024 lists CNRR among its producers: an internationally led operation, civil-society variant only.
+- The AMIF Monitoring Committee has no refugee-led member, but it is not a statistical process. It is recorded under Governance, not here.
+
+**Romania application:** **not computed.** We did not collect consultation records for national statistical processes (programme preparation, census 2021). The next step is to request them from INS and the ministries, with the eligible list above as the denominator.
+
 ## Why the approach transfers
 
 - **Same unit of evidence everywhere:** a source row with URL, date and status.
-- **Same coding scale everywhere:** 0–3 with written criteria, two coders, κ.
+- **Same coding scale everywhere:** 0–3 with written criteria, designed for two independent coders and κ (the second human coding is still pending).
 - **Same statistical toolkit:** exact tests and intervals suited to small n, Holm correction, and a Monte Carlo for weights and thresholds.
 - **Country-agnostic access:** CKAN portals, SDMX APIs and the UNHCR API exist in many countries. Only the list of national channels changes.
 

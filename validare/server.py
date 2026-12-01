@@ -31,7 +31,10 @@ class H(SimpleHTTPRequestHandler):
         # Dovezile arhivate (instantaneul din 24.11.2026) nu sunt în git. Dacă nu sunt dezarhivate în data/team4/,
         # le căutăm în dosarul indicat de INCNAV_RAW (implicit ~/stw, unde le ține echipa). Nimic nu se copiază în proiect.
         rel = urlparse(path).path
-        if not os.path.exists(p) and rel.startswith("/data/team4/"):
+        # the existence check also needs the long-path form, or a project file over 260 characters
+        # would be taken as missing and replaced by an older archived copy
+        exists = os.path.exists("\\\\?\\" + os.path.abspath(p) if os.name == "nt" else p)
+        if not exists and rel.startswith("/data/team4/"):
             from urllib.parse import unquote
             alt = os.path.join(RAW, *unquote(rel[len("/data/team4/"):]).split("/"))
             if os.path.exists("\\\\?\\" + os.path.abspath(alt) if os.name == "nt" else alt):

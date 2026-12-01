@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>User Testing Lab · IncNav-X</title>
+<link rel="stylesheet" href="lab.css">
+<style>
+  .ut{max-width:860px;margin:24px auto;padding:0 16px}
+  .ut .card{background:#fff;border:1px solid #d8e0e2;border-radius:10px;padding:20px;margin:14px 0}
+  .ut label{display:block;margin:10px 0 4px;font-weight:600}
+  .ut input[type=text],.ut textarea,.ut select{width:100%;padding:8px;border:1px solid #b9c6c9;border-radius:6px;font:inherit}
+  .ut .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  .ut button{padding:9px 16px;border-radius:6px;border:1px solid #0b6e69;background:#0b6e69;color:#fff;font:inherit;cursor:pointer}
+  .ut button.sec{background:#fff;color:#0b6e69}
+  .ut .timer{font:700 28px/1 system-ui;color:#0b6e69}
+  .ut .muted{color:#5b6b6f;font-size:.92em}
+  .ut .opt{display:inline-block;margin:4px 8px 4px 0}
+</style>
+</head>
+<body>
+<header class="top"><div class="brand"><b>User Testing Lab</b><span>IncNav-X · how easily a person finds the statistic they need</span></div><div class="save" id="saveState" aria-live="polite">not saved</div></header>
+<main class="ut">
+  <section class="card" id="consent">
+    <h1>Before you start</h1>
+    <p>The test measures <b>how easy it is to find official statistics</b>, not your knowledge. You get a few tasks, search the internet as you normally would and write down what you found.</p>
+    <ul class="muted">
+      <li>We do not ask for your name, e-mail or any other personal data. You get a random code.</li>
+      <li>Only the following is recorded: the time taken, your answer, the source you found, the steps you describe, the difficulties and your confidence.</li>
+      <li>You can stop at any time. The data are saved locally and, if the server is running, in <code>validare/adnotari/</code>.</li>
+    </ul>
+    <label for="profil">What describes you best (optional)?</label>
+    <select id="profil"><option value="">prefer not to say</option><option value="cercetător">researcher</option><option value="student">student</option><option value="decident public">public decision-maker</option><option value="jurnalist">journalist</option><option value="ONG">NGO</option><option value="fără competențe tehnice">no technical skills</option><option value="persoană strămutată">displaced person</option><option value="nu vorbesc româna">I do not speak Romanian</option><option value="am nevoi de accesibilitate">I have accessibility needs</option></select>
+    <label><input type="checkbox" id="isTest"> This is a trial run (not included in the results)</label>
+    <label><input type="checkbox" id="ok"> I agree to take part under these conditions</label>
+    <div class="row" style="margin-top:12px"><button id="go" disabled>Start</button><span class="muted" id="codeTxt"></span></div>
+  </section>
+  <section class="card" id="task" hidden>
+    <div class="row" style="justify-content:space-between"><span class="muted" id="prog"></span><span class="timer" id="clock">0:00</span></div>
+    <h2 id="q"></h2>
+    <p class="muted">Search wherever you like. If the information does not exist, choose or write “the information is not available”: it may be the correct answer. Maximum time: 10 minutes.</p>
+    <div id="opts"></div>
+    <label for="ans">Your answer</label><input type="text" id="ans" autocomplete="off">
+    <label for="src">Where you found it (link or document name)</label><input type="text" id="src" autocomplete="off">
+    <div class="row"><label style="margin:0"><input type="checkbox" id="dl"> I downloaded a data file</label><label style="margin:0"><input type="checkbox" id="rep"> I recomputed a total from the file</label><label style="margin:0"><input type="checkbox" id="help"> I asked for help</label></div>
+    <div class="row"><label style="margin:0" for="clicks">Pages opened or clicks (approximately)</label><input type="number" id="clicks" min="0" value="0" style="width:90px"></div>
+    <label for="steps">The steps you took (briefly)</label><textarea id="steps" rows="2"></textarea>
+    <label for="diff">What was difficult?</label><textarea id="diff" rows="2"></textarea>
+    <label>How sure are you of your answer? (1 = not at all, 5 = very)</label>
+    <div id="conf"></div>
+    <div class="row" style="margin-top:14px"><button id="submit">Submit the answer</button><button class="sec" id="abandon">Give up on this task</button></div>
+  </section>
+  <section class="card" id="done" hidden>
+    <h2>Thank you!</h2><p>Your answers are saved. Your code: <b id="codeEnd"></b>.</p>
+    <div class="row"><button id="export">Download the answers (anonymised JSON)</button></div>
+  </section>
+</main>
+<script>
+(function () {
+  'use strict';
+  const $ = s => document.querySelector(s);
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  /* English wording of the tasks in date/sarcini_utilizatori.json (by task id). The answer options keep their original values,
+     which are what the answer key checks; a chosen option is recorded with its original value. */
+  const QEN = {
+    U01: 'How many asylum applications were lodged in Romania in 2025?',
+    U02: 'How many beneficiaries of international protection (refugees and subsidiary protection) were in Romania at the end of 2025, according to a national source?',
+    U03: 'How many stateless persons are there in Romania, according to the most recent national source?',
+    U04: 'Which period does the most recent monthly IGI file on data.gov.ro refer to?',
+    U05: 'Which population does the CA sheet (“solicitări de azil”, asylum requests) in the monthly IGI file cover?',
+    U06: 'Is the figure of 223,808 in the IGI press release of 14.09.2026 a stock, a flow or a cumulative total?',
+    U07: 'Is there a published statistical definition for the CA sheet?',
+    U08: 'Can you download the monthly temporary protection data in a data format (CSV, XLSX)?',
+    U09: 'Add up the applications in the CA sheet for the 12 months of 2025. What total do you get?',
+    U10: 'Temporary protection beneficiaries at the end of 2024: do IGI (Evaluation 2024) and Eurostat give the same figure?',
+    U11: 'Does the CA sheet in the August 2026 file cover only Ukrainians?',
+    U12: 'Does IGI publish the number of temporary protection beneficiaries by county?',
+    U13: 'Are revisions to the monthly IGI figures documented?',
+    U14: 'What reuse licence do the monthly IGI files on data.gov.ro have?'
+  };
+  const VEN = { 'toți solicitanții de azil': 'all asylum seekers', 'doar cetățeni ucraineni': 'Ukrainian citizens only', 'nu se poate determina din fișier': 'cannot be determined from the file',
+    'stoc': 'stock', 'flux': 'flow', 'cumulat': 'cumulative', 'da': 'yes', 'nu': 'no', 'nu, diferă cu aproape 10%': 'no, they differ by almost 10%', 'nu se pot compara': 'they cannot be compared',
+    'informația nu este disponibilă': 'the information is not available' };
+  const ven = v => VEN[v] || v;
+  const code = 'p' + Math.random().toString(36).slice(2, 8);
+  let tasks = [], order = [], i = 0, t0 = 0, tick = null, conf = 0, choices = [];
+  const S = { cod: code, profil: '', consimtamant: false, test: false, inceput: new Date().toISOString(), raspunsuri: [] };
+  $('#codeTxt').textContent = 'your code: ' + code;
+  $('#ok').addEventListener('change', e => { $('#go').disabled = !e.target.checked; });
+  function seeded(seed) { let h = 0; for (const c of seed) h = (h * 31 + c.charCodeAt(0)) >>> 0; return () => ((h = (h * 1103515245 + 12345) >>> 0) / 4294967296); }
+  async function save() {
+    try { localStorage.setItem('ut-' + code, JSON.stringify(S)); } catch (e) {}
+    try { const r = await fetch('/api/save', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ adnotator: 'utilizator_' + code, date: S }) });
+      $('#saveState').textContent = r.ok ? 'saved on the server' : 'saved in the browser'; } catch (e) { $('#saveState').textContent = 'saved in the browser'; }
+  }
+  function show() {
+    if (i >= order.length) { clearInterval(tick); $('#task').hidden = true; $('#done').hidden = false; $('#codeEnd').textContent = code; save(); return; }
+    const t = tasks[order[i]]; $('#prog').textContent = 'Task ' + (i + 1) + ' of ' + order.length; $('#q').textContent = QEN[t.id] || t.q;
+    choices = (t.variante || []).concat(t.tip === 'categorie' && !(t.variante || []).includes('informația nu este disponibilă') ? ['informația nu este disponibilă'] : []);
+    $('#opts').innerHTML = choices.map(v => '<label class="opt"><input type="radio" name="o" value="' + esc(v) + '"> ' + esc(ven(v)) + '</label>').join('');
+    document.querySelectorAll('[name=o]').forEach(r => r.addEventListener('change', e => { $('#ans').value = ven(e.target.value); }));
+    ['#ans', '#src', '#steps', '#diff'].forEach(s => { $(s).value = ''; }); $('#clicks').value = 0; ['#dl', '#rep', '#help'].forEach(x => { $(x).checked = false; }); conf = 0; renderConf();
+    t0 = Date.now(); clearInterval(tick); tick = setInterval(() => { const s = Math.round((Date.now() - t0) / 1000); $('#clock').textContent = Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); if (s >= 600) record(true, 'timp maxim'); }, 500);
+  }
+  function renderConf() { $('#conf').innerHTML = [1, 2, 3, 4, 5].map(n => '<label class="opt"><input type="radio" name="c" value="' + n + '"' + (n === conf ? ' checked' : '') + '> ' + n + '</label>').join('');
+    document.querySelectorAll('[name=c]').forEach(r => r.addEventListener('change', e => { conf = +e.target.value; })); }
+  // a chosen option is stored with its original value (what the answer key checks); free text is stored as typed
+  const canon = a => { const hit = choices.find(v => ven(v) === a || v === a); return hit != null ? hit : a; };
+  function record(abandon, why) {
+    const t = tasks[order[i]];
+    S.raspunsuri.push({ sarcina: t.id, raspuns: abandon ? null : canon($('#ans').value.trim()), sursa: $('#src').value.trim(), pasi: $('#steps').value.trim(), dificultati: $('#diff').value.trim() || (why || ''),
+      clicuri: +$('#clicks').value || 0, incredere: conf, descarcat: $('#dl').checked, reprodus: $('#rep').checked, ajutor: $('#help').checked, secunde: Math.round((Date.now() - t0) / 1000), abandon: !!abandon, ordine: i });
+    i++; save(); show();
+  }
+  $('#submit').addEventListener('click', () => { if (!$('#ans').value.trim()) { alert('Write an answer or press “Give up”.'); return; } record(false); });
+  $('#abandon').addEventListener('click', () => record(true, 'abandon'));
+  $('#export').addEventListener('click', () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(S, null, 1)], { type: 'application/json' })); a.download = 'utilizator_' + code + '.json'; a.click(); });
+  $('#go').addEventListener('click', async () => {
+    S.consimtamant = true; S.profil = $('#profil').value; S.test = $('#isTest').checked;
+    tasks = await (await fetch('date/sarcini_utilizatori.json', { cache: 'no-store' })).json();
+    const rnd = seeded(code); order = tasks.map((_, k) => k).sort(() => rnd() - .5);  // random order per participant (learning effect)
+    $('#consent').hidden = true; $('#task').hidden = false; show();
+  });
+})();
+</script>
+</body>
+</html>

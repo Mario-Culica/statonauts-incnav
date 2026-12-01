@@ -1,11 +1,12 @@
 /*
- * Acordul dintre codarea echipei și recodarea independentă a unui al doilea om.
+ * Agreement between the team's coding and an independent recoding by a second person.
  *
- * Rulare:  node recodare/kappa_recodare.js recodare/fisa_recodare_D1-D7.csv
- * Compară coloana „level” (0–3) cu codarea echipei din
- * data/team4/analysis/input/coding_sheet_core_statistics.csv, pe aceleași perechi statistică × canal național.
- * Raportează: acordul exact, kappa Cohen, kappa ponderat pătratic și lista dezacordurilor.
- * Nu are dependențe; merge cu orice Node.js recent.
+ * Run:  node recodare/kappa_recodare.js recodare/fisa_recodare_D1-D7.csv
+ * Compares the "level" column (0–3) with the team's coding in
+ * data/team4/analysis/input/coding_sheet_core_statistics.csv, on the same statistic × national channel pairs.
+ * Reports: exact agreement, Cohen's kappa, quadratic-weighted kappa and the list of disagreements.
+ * The output JSON keys are kept as they are (other scripts read them).
+ * No dependencies; works with any recent Node.js.
  */
 'use strict';
 const fs = require('fs'), path = require('path');
@@ -46,12 +47,12 @@ rec.forEach(r => {
   if (!t) return;
   if (r.level === '' || isNaN(+r.level)) { missing.push(key(r)); return; }
   const a = +t.level, b = +r.level;
-  if (a < 0 || a > 3 || b < 0 || b > 3) throw new Error('Nivel în afara scalei 0–3 la ' + key(r));
+  if (a < 0 || a > 3 || b < 0 || b > 3) throw new Error('Level outside the 0–3 scale at ' + key(r));
   pairs.push([a, b]);
-  if (a !== b) diff.push(`${r.stat_id} ${r.statistic} · ${r.channel}: echipa ${a}, recodare ${b}${r.note ? ' (' + r.note + ')' : ''}`);
+  if (a !== b) diff.push(`${r.stat_id} ${r.statistic} · ${r.channel}: team ${a}, recoding ${b}${r.note ? ' (' + r.note + ')' : ''}`);
 });
 
-if (!pairs.length) { console.log('Fișa de recodare nu are încă niveluri completate (coloana „level”).'); process.exit(0); }
+if (!pairs.length) { console.log('The recoding sheet has no levels filled in yet (the "level" column).'); process.exit(0); }
 const exact = pairs.filter(([a, b]) => a === b).length / pairs.length;
 const out = {
   perechi_comparate: pairs.length,
@@ -62,4 +63,4 @@ const out = {
   dezacorduri: diff
 };
 console.log(JSON.stringify(out, null, 2));
-console.log('\nCitire: kappa peste 0,8 = acord foarte bun; 0,6–0,8 = bun; 0,4–0,6 = moderat. Dezacordurile se discută și se trec, cu decizia, în documentație.');
+console.log('\nReading: kappa above 0.8 = very good agreement; 0.6–0.8 = good; 0.4–0.6 = moderate. Disagreements are discussed and recorded, with the decision, in the documentation.');

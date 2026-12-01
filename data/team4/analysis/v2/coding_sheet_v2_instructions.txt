@@ -1,0 +1,16 @@
+Statonauts · IncNav Data Dissemination · coding sheet v2.2 (1 Dec 2026)
+One row per statistic, metadata element, findability element and D6 slot. Score with analysis/v2/metodologie_v2.py or team4-engine-v2.js.
+The filled RO/BG/PL file is AI-assisted and preliminary: it has not been checked by two independent people.
+
+- status: applicable statistics: published | partly_published | suppressed_by_rule | produced_not_published | not_produced | not_published_production_unverified | temporarily_inaccessible | insufficient_evidence | not_applicable
+- published: 1 if any national public release exists for the statistic's population, else 0
+- coverage_share: v2.2: share of the statistic's population covered by the structured release (1 = all; e.g. 0.385 if the file covers only one citizenship; 0 if it counts another concept, such as permits issued instead of the stock). A separate full-population release (e.g. a PDF press release) is coded on its own row, record_type = full_release
+- structured: 1 if a CSV, XLSX or API release exists, 0 if only PDF or web text
+- open_licence: 1 open licence declared (CC BY, CC0, OGL), 0 none ('Copyright' = 0), blank = unknown
+- periodicity: required periodicity; lag thresholds are D, 2D, 3D days with D = 30 monthly, 45 quarterly, 90 annual. Outside the EU: the national statistical programme, otherwise annual
+- lag_days: days from end of reference period to the latest release; blank = unknown
+- regularity_share: share of required periods (EU: S1, S3, S5 monthly; S2 quarterly; S4, S6, S7 annual) with a national release, Nov 2024–Oct 2026
+- S7: add only where the country has IDPs (UNHCR or IDMC); the denominator becomes 7 and the core-6 score is reported for comparability
+- breakdowns: yes | partial (non-standard age classes) | no | n/a | protected | unknown
+- metadata code: yes (present and correct) | partial | no (missing or wrong)
+- d6: national and reference annual totals, same concept; or 'not_published' / 'not_comparable' / 'not_checked'

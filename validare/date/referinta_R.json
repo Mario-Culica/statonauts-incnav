@@ -1,0 +1,129 @@
+{
+ "R-114-p105": {
+  "afirmatii_extrase_de_model": [],
+  "nota": "nlp.py extrage doar cereri de azil și beneficiari de protecție temporară"
+ },
+ "R-031-p018": {
+  "afirmatii_extrase_de_model": [],
+  "nota": "nlp.py extrage doar cereri de azil și beneficiari de protecție temporară"
+ },
+ "R-034-p013": {
+  "afirmatii_extrase_de_model": [],
+  "nota": "nlp.py extrage doar cereri de azil și beneficiari de protecție temporară"
+ },
+ "R-031-p121": {
+  "afirmatii_extrase_de_model": [],
+  "nota": "nlp.py extrage doar cereri de azil și beneficiari de protecție temporară"
+ },
+ "R-033-p123": {
+  "afirmatii_extrase_de_model": [],
+  "nota": "nlp.py extrage doar cereri de azil și beneficiari de protecție temporară"
+ },
+ "R-036-p022": {
+  "afirmatii_extrase_de_model": [],
+  "nota": "nlp.py extrage doar cereri de azil și beneficiari de protecție temporară"
+ },
+ "R-114-p056": {
+  "afirmatii_extrase_de_model": [],
+  "nota": "nlp.py extrage doar cereri de azil și beneficiari de protecție temporară"
+ },
+ "R-033-p218": {
+  "afirmatii_extrase_de_model": [],
+  "nota": "nlp.py extrage doar cereri de azil și beneficiari de protecție temporară"
+ },
+ "R-045-p063": {
+  "afirmatii_extrase_de_model": [],
+  "nota": "nlp.py extrage doar cereri de azil și beneficiari de protecție temporară"
+ },
+ "R-025-p012": {
+  "afirmatii_extrase_de_model": [],
+  "nota": "nlp.py extrage doar cereri de azil și beneficiari de protecție temporară"
+ },
+ "R-072-p062": {
+  "afirmatii_extrase_de_model": [],
+  "nota": "nlp.py extrage doar cereri de azil și beneficiari de protecție temporară"
+ },
+ "R-017-p017": {
+  "afirmatii_extrase_de_model": [
+   {
+    "metric": "cereri_azil",
+    "valoare": "8147",
+    "an": "",
+    "propozitie": "Înregistrare cereri 2821 1955 1231 871 528 368 342 297 272 234 1238 BGD SYR PAK NPL LKA IND IRQ EGY SOM ETH Altele Cereri de azil înregistrate după țara de origine 8147 1914 91 5 Legala Ilegala Minor nascut in Romania n/a"
+   }
+  ],
+  "nota": "nlp.py extrage doar cereri de azil și beneficiari de protecție temporară"
+ },
+ "R-036-p040": {
+  "afirmatii_extrase_de_model": [],
+  "nota": "nlp.py extrage doar cereri de azil și beneficiari de protecție temporară"
+ },
+ "R-044-p030": {
+  "afirmatii_extrase_de_model": [],
+  "nota": "nlp.py extrage doar cereri de azil și beneficiari de protecție temporară"
+ },
+ "R-032-p017": {
+  "afirmatii_extrase_de_model": [],
+  "nota": "nlp.py extrage doar cereri de azil și beneficiari de protecție temporară"
+ },
+ "R-090-p009": {
+  "afirmatii_extrase_de_model": [],
+  "nota": "nlp.py extrage doar cereri de azil și beneficiari de protecție temporară"
+ },
+ "R-114-p030": {
+  "afirmatii_extrase_de_model": [],
+  "nota": "nlp.py extrage doar cereri de azil și beneficiari de protecție temporară"
+ },
+ "R-032-p119": {
+  "afirmatii_extrase_de_model": [],
+  "nota": "nlp.py extrage doar cereri de azil și beneficiari de protecție temporară"
+ },
+ "R-060-p006": {
+  "afirmatii_extrase_de_model": [],
+  "nota": "nlp.py extrage doar cereri de azil și beneficiari de protecție temporară"
+ },
+ "R-032-p013": {
+  "afirmatii_extrase_de_model": [],
+  "nota": "nlp.py extrage doar cereri de azil și beneficiari de protecție temporară"
+ },
+ "R-045-p021": {
+  "afirmatii_extrase_de_model": [],
+  "nota": "nlp.py extrage doar cereri de azil și beneficiari de protecție temporară"
+ },
+ "R-072-p011": {
+  "afirmatii_extrase_de_model": [],
+  "nota": "nlp.py extrage doar cereri de azil și beneficiari de protecție temporară"
+ },
+ "R-072-p010": {
+  "afirmatii_extrase_de_model": [],
+  "nota": "nlp.py extrage doar cereri de azil și beneficiari de protecție temporară"
+ },
+ "R-014-p042": {
+  "afirmatii_extrase_de_model": [],
+  "nota": "nlp.py extrage doar cereri de azil și beneficiari de protecție temporară"
+ },
+ "R-068-p088": {
+  "afirmatii_extrase_de_model": [],
+  "nota": "nlp.py extrage doar cereri de azil și beneficiari de protecție temporară"
+ },
+ "R-029-p051": {
+  "afirmatii_extrase_de_model": [],
+  "nota": "nlp.py extrage doar cereri de azil și beneficiari de protecție temporară"
+ },
+ "R-111-p023": {
+  "afirmatii_extrase_de_model": [],
+  "nota": "nlp.py extrage doar cereri de azil și beneficiari de protecție temporară"
+ },
+ "R-014-p030": {
+  "afirmatii_extrase_de_model": [],
+  "nota": "nlp.py extrage doar cereri de azil și beneficiari de protecție temporară"
+ },
+ "R-045-p069": {
+  "afirmatii_extrase_de_model": [],
+  "nota": "nlp.py extrage doar cereri de azil și beneficiari de protecție temporară"
+ },
+ "R-013-p055": {
+  "afirmatii_extrase_de_model": [],
+  "nota": "nlp.py extrage doar cereri de azil și beneficiari de protecție temporară"
+ }
+}

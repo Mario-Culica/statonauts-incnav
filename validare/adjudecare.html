@@ -1,21 +1,21 @@
 <!doctype html>
-<html lang="ro">
+<html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Adjudecare · Validation Lab</title>
+<title>Adjudication · Validation Lab</title>
 <link rel="stylesheet" href="lab.css">
 </head>
 <body>
-<header class="top"><div class="brand"><b>Adjudecare</b><span>se folosește doar după ce ambii adnotatori și-au blocat răspunsurile</span></div><div class="save" id="saveState">nesalvat</div></header>
+<header class="top"><div class="brand"><b>Adjudication</b><span>use only after both annotators have locked their answers</span></div><div class="save" id="saveState">not saved</div></header>
 <main>
 <section class="panel">
-  <h1>Dezacordurile dintre doi adnotatori</h1>
-  <p class="lead">Răspunsurile originale ale lui A și B rămân neschimbate în fișierele lor. Decizia de adjudecare și motivul se salvează separat, în <code>validare/adnotari/adjudecare.json</code>, împreună cu versiunea ghidului.</p>
+  <h1>Disagreements between two annotators</h1>
+  <p class="lead">The original answers of A and B stay unchanged in their files. The adjudication decision and its reason are saved separately, in <code>validare/adnotari/adjudecare.json</code>, together with the guide version.</p>
   <div class="row">
     <label class="inline">A <select id="fa"></select></label>
     <label class="inline">B <select id="fb"></select></label>
-    <label class="filebtn">sau încarcă fișierele exportate <input type="file" id="files" accept=".json" multiple></label>
-    <button id="go" class="primary">Arată dezacordurile</button>
+    <label class="filebtn">or load the exported files <input type="file" id="files" accept=".json" multiple></label>
+    <button id="go" class="primary">Show the disagreements</button>
   </div>
   <p id="summary"></p>
 </section>
@@ -25,29 +25,33 @@
 (function () {
   const $ = s => document.querySelector(s), esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const MAIN = { A: 'raspuns', B: 'atribuire', D: 'verdict', E: 'cod', F: 'reusit' };
+  // stored values stay as they were (they are compared and saved); only what is shown is translated
+  const SHOW = { '(lipsă)': '(missing)', '(sărit)': '(skipped)', '(nesigur)': '(unsure)', 'niciuna': 'none' };
+  const CAUSES = [['ghid ambiguu', 'ambiguous guide'], ['eroare de citire', 'reading error'], ['sursă greu de găsit', 'source hard to find'], ['interpretare diferită a categoriei', 'different interpretation of the category'], ['caz limită real', 'genuine borderline case'], ['altul', 'other']];
   let A = null, B = null, ADJ = { tip: 'adjudecare', creat: new Date().toISOString(), decizii: {} };
   async function list() { try { const r = await fetch('/api/list'); const L = await r.json(); for (const id of ['fa', 'fb']) $('#' + id).innerHTML = L.filter(f => f !== 'adjudecare.json').map(f => `<option>${esc(f)}</option>`).join(''); if (L.length > 1) $('#fb').selectedIndex = 1; } catch (e) { } try { const r = await fetch('/api/load?adnotator=adjudecare'); if (r.ok) ADJ = await r.json(); } catch (e) { } }
   async function load(f) { const r = await fetch('/api/load?adnotator=' + encodeURIComponent(f.replace(/\.json$/, ''))); return r.json(); }
-  function mainVal(a, t) { if (!a) return '(lipsă)'; if (a.sarit) return '(sărit)'; const v = a.v || {}; if (MAIN[t]) return v[MAIN[t]] || (a.nesigur ? '(nesigur)' : ''); if (t === 'C') return v.niciuna ? 'niciuna' : (v.afirmatii || []).map(o => [o.valoare, o.an, o.populatie].join('/')).join(' | '); if (t === 'G') return ['celule_mici', 'suprimate', 'rotunjite', 'risc_complementar'].map(k => k + ':' + (v[k] || '?')).join(' '); return JSON.stringify(v); }
+  function mainVal(a, t) { if (!a) return '(lipsă)'; if (a.sarit) return '(sărit)'; const v = a.v || {}; if (MAIN[t]) return v[MAIN[t]] || (a.nesigur ? '(nesigur)' : ''); if (t === 'C' || t === 'R') return v.niciuna ? 'niciuna' : (v.afirmatii || []).map(o => [o.valoare, o.an, o.populatie].join('/')).join(' | '); if (t === 'G') return ['celule_mici', 'suprimate', 'rotunjite', 'risc_complementar'].map(k => k + ':' + (v[k] || '?')).join(' '); return JSON.stringify(v); }
+  const shown = s => SHOW[s] || s;
   function show() {
     const ids = [...new Set([...Object.keys(A.raspunsuri), ...Object.keys(B.raspunsuri)])].filter(id => { const a = A.raspunsuri[id] || B.raspunsuri[id]; return a && a.set !== 'antrenament'; });
     const dis = ids.filter(id => { const a = A.raspunsuri[id], b = B.raspunsuri[id]; const t = (a || b).sarcina; return mainVal(a, t) !== mainVal(b, t); });
-    $('#summary').innerHTML = `Itemi comuni: <b>${ids.length}</b> · acord pe răspunsul principal: <b>${ids.length - dis.length}</b> · dezacorduri: <b>${dis.length}</b> · deja adjudecate: <b>${dis.filter(id => ADJ.decizii[id]).length}</b>`;
+    $('#summary').innerHTML = `Items in common: <b>${ids.length}</b> · agreement on the main answer: <b>${ids.length - dis.length}</b> · disagreements: <b>${dis.length}</b> · already adjudicated: <b>${dis.filter(id => ADJ.decizii[id]).length}</b>`;
     $('#list').hidden = false;
     $('#list').innerHTML = dis.map(id => { const a = A.raspunsuri[id], b = B.raspunsuri[id], t = (a || b).sarcina, d = ADJ.decizii[id] || {};
-      return `<div class="evidence" data-id="${esc(id)}"><div class="meta">${esc(id)} · sarcina ${t}</div>
-        <div class="grid2"><div><b>${esc(A.adnotator)}:</b> ${esc(mainVal(a, t))}<br><small>${esc(a && a.note || '')}</small></div><div><b>${esc(B.adnotator)}:</b> ${esc(mainVal(b, t))}<br><small>${esc(b && b.note || '')}</small></div></div>
-        <div class="grid2"><label>decizia de adjudecare <input data-k="decizie" value="${esc(d.decizie || '')}" placeholder="valoarea finală"></label><label>motivul <input data-k="motiv" value="${esc(d.motiv || '')}" placeholder="de ce"></label><label>cauza dezacordului <select data-k="cauza"><option></option>${['ghid ambiguu', 'eroare de citire', 'sursă greu de găsit', 'interpretare diferită a categoriei', 'caz limită real', 'altul'].map(c => `<option ${d.cauza === c ? 'selected' : ''}>${c}</option>`).join('')}</select></label></div>
-        <button class="primary" data-save>Salvează decizia</button></div>`; }).join('') || '<p>Niciun dezacord pe răspunsul principal.</p>';
+      return `<div class="evidence" data-id="${esc(id)}"><div class="meta">${esc(id)} · task ${t}</div>
+        <div class="grid2"><div><b>${esc(A.adnotator)}:</b> ${esc(shown(mainVal(a, t)))}<br><small>${esc(a && a.note || '')}</small></div><div><b>${esc(B.adnotator)}:</b> ${esc(shown(mainVal(b, t)))}<br><small>${esc(b && b.note || '')}</small></div></div>
+        <div class="grid2"><label>adjudication decision <input data-k="decizie" value="${esc(d.decizie || '')}" placeholder="the final value"></label><label>reason <input data-k="motiv" value="${esc(d.motiv || '')}" placeholder="why"></label><label>cause of the disagreement <select data-k="cauza"><option></option>${CAUSES.map(([v, l]) => `<option value="${esc(v)}" ${d.cauza === v ? 'selected' : ''}>${l}</option>`).join('')}</select></label></div>
+        <button class="primary" data-save>Save the decision</button></div>`; }).join('') || '<p>No disagreement on the main answer.</p>';
   }
   $('#list').addEventListener('click', async e => { if (!e.target.matches('[data-save]')) return; const box = e.target.closest('[data-id]'), o = {};
-    box.querySelectorAll('[data-k]').forEach(el => o[el.dataset.k] = el.value.trim()); if (!o.decizie || !o.motiv) { alert('Completează decizia și motivul.'); return; }
+    box.querySelectorAll('[data-k]').forEach(el => o[el.dataset.k] = el.value.trim()); if (!o.decizie || !o.motiv) { alert('Fill in the decision and the reason.'); return; }
     const t = (A.raspunsuri[box.dataset.id] || B.raspunsuri[box.dataset.id]).sarcina;
     ADJ.decizii[box.dataset.id] = { ...o, sarcina: t, original_A: mainVal(A.raspunsuri[box.dataset.id], t), original_B: mainVal(B.raspunsuri[box.dataset.id], t), adnotatori: [A.adnotator, B.adnotator], versiune_ghid: 'ghid-v1', t: new Date().toISOString() };
-    try { const r = await fetch('/api/save', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ adnotator: 'adjudecare', date: ADJ }) }); $('#saveState').textContent = r.ok ? 'salvat' : 'eroare'; } catch (er) { $('#saveState').textContent = 'salvare indisponibilă: pornește run_annotation.sh'; }
+    try { const r = await fetch('/api/save', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ adnotator: 'adjudecare', date: ADJ }) }); $('#saveState').textContent = r.ok ? 'saved' : 'error'; } catch (er) { $('#saveState').textContent = 'saving unavailable: start run_annotation.sh'; }
     show(); });
-  $('#go').addEventListener('click', async () => { if (!A || !B) { A = await load($('#fa').value); B = await load($('#fb').value); } if (A.adnotator === B.adnotator) { alert('Alege doi adnotatori diferiți.'); A = B = null; return; } show(); });
-  $('#files').addEventListener('change', async e => { const fs = [...e.target.files]; if (fs.length !== 2) { alert('Alege exact două fișiere.'); return; } [A, B] = await Promise.all(fs.map(f => f.text().then(JSON.parse))); show(); });
+  $('#go').addEventListener('click', async () => { if (!A || !B) { A = await load($('#fa').value); B = await load($('#fb').value); } if (A.adnotator === B.adnotator) { alert('Choose two different annotators.'); A = B = null; return; } show(); });
+  $('#files').addEventListener('change', async e => { const fs = [...e.target.files]; if (fs.length !== 2) { alert('Choose exactly two files.'); return; } [A, B] = await Promise.all(fs.map(f => f.text().then(JSON.parse))); show(); });
   list();
 })();
 </script>

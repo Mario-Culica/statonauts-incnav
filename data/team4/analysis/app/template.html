@@ -291,7 +291,7 @@ footer{max-width:1240px;margin:3rem auto 0}
     <div class="eyebrow">In one minute</div>
     <ol class="brief-list">
       <li><b>What we built.</b> Seven indicators for the IncNav <i>Data Dissemination</i> dimension, each with a numerator, denominator and scoring rule. We tested them on every public source for Romania (<span id="b-inv"></span> evidence records) and ran their automatable parts on 31 European countries.</li>
-      <li><b>Romania scores <span id="b-score"></span>/100: “<span id="b-cat"></span>”, with P(high or above) = <span id="b-p"></span>.</b> The data are fast and regular once found. They are weak on open formats, breakdowns and findability, and parts are mislabelled.</li>
+      <li><b>Methodology v2.2 (primary, 1 Dec 2026): Romania scores <span id="b-v22"></span>/100, “<span id="b-v22-cat"></span>”</b> (90% interval <span id="b-v22-ci"></span>; I1 <span id="b-v22-i1"></span>, I2 <span id="b-v22-i2"></span>, I3 <span id="b-v22-i3"></span>). Bulgaria <span id="b-v22-bg"></span>, Poland <span id="b-v22-pl"></span>. <b>The rest of this page runs the v1 engine: v1 baseline <span id="b-score"></span>/100, “<span id="b-cat"></span>”, with P(high or above) = <span id="b-p"></span>.</b> Earlier versions: v2 45.7, v2.1 43.7. The data are fast and regular once found. They are weak on open formats, breakdowns and findability, and parts are mislabelled.</li>
       <li><b>The finding that matters most.</b> The national open-data file on asylum silently counts only Ukrainians: read as a total, it undercounts October 2026 by <span id="b-under"></span>. A change-point algorithm finds the undocumented switch on its own.</li>
       <li><b>Why IncNav is needed.</b> General statistical capacity does not predict this. Across Europe, our score is unrelated to the World Bank's data-services pillar (ρ = <span id="b-rho"></span>), so IncNav sees what existing indices cannot.</li>
     </ol>
@@ -353,7 +353,7 @@ footer{max-width:1240px;margin:3rem auto 0}
     <div class="cap"><h3>Asylum applications per month, Romania, 2025–2026</h3><span class="note">Eurostat values are rounded to the nearest 5</span></div>
     <div class="legend" id="lg-trap"></div>
     <div id="ch-trap"></div>
-    <div class="src">IGI: data.gov.ro monthly XLSX, sheet CA · Eurostat: migr_asyappctzm (citizen=TOTAL and UA, sex=T, age=TOTAL, applicant=TOTAL) · IGI, Analiza 2025, p. “Protecția temporară”</div>
+    <div class="src">IGI: data.gov.ro monthly XLSX, sheet CA · Eurostat: migr_asyappctzm (citizen=TOTAL and UA, sex=T, age=TOTAL, applicant=TOTAL) · IGI, Analiza 2025, p. “Protecția temporară” (Temporary protection)</div>
   </div>
   <p class="finding">A user reading the October 2026 file would report <b>201</b> asylum applications. The national total sent to Eurostat is <b>360</b>, so the file undercounts by <b id="undercount"></b>. Until July 2026 the gap was even larger: in 2025 the files sum to <b>37</b> while 1,185 applications were lodged.</p>
 </section>
@@ -398,7 +398,7 @@ footer{max-width:1240px;margin:3rem auto 0}
     </div>
   </div>
   <div class="exhibit">
-    <div class="cap"><h3>IGI bulletin “Migrație și Azil”: when a file was made vs when it went online</h3><span class="note">Edition year read from each cover, not from the URL</span></div>
+    <div class="cap"><h3>IGI bulletin “Migrație și Azil” (Migration and Asylum): when a file was made vs when it went online</h3><span class="note">Edition year read from each cover, not from the URL</span></div>
     <div class="legend" id="lg-bul"></div>
     <div id="ch-bul"></div>
     <div class="src">PDF creation date (file metadata) · upload month (wp-content path) · analysis/out/igi_bulletins_timeline.csv</div>
@@ -503,7 +503,7 @@ footer{max-width:1240px;margin:3rem auto 0}
     <div class="vstamp gap" aria-label="Verdict: Weak"><b>Weak</b><span>MRR 0.38<br>0 citations of the portal</span></div>
     <div class="eyebrow">Exhibit 8 · Findability &amp; accessibility (D7, D2)</div>
     <h2>Searching the way users search</h2>
-    <div class="prose"><p>We ran twelve searches a journalist or researcher would type into the national portal and recorded where the first IGI dataset with asylum or temporary-protection statistics appears. The mean reciprocal rank (MRR) is <strong id="mrr"></strong>, where 1 would mean the right dataset always comes first. The word users reach for, <em>refugiați</em>, returns 482 results but no IGI statistics in the top 50, because operational datasets on transit centres crowd them out.</p>
+    <div class="prose"><p>We ran twelve searches a journalist or researcher would type into the national portal and recorded where the first IGI dataset with asylum or temporary-protection statistics appears. The mean reciprocal rank (MRR) is <strong id="mrr"></strong>, where 1 would mean the right dataset always comes first. The word users reach for, <em>refugiați</em> (“refugees”), returns 482 results but no IGI statistics in the top 50, because operational datasets on transit centres crowd them out.</p>
     <p>We also checked the technical accessibility of 53 PDF publications. National PDFs are no worse than international ones: 95% are tagged for screen readers and all declare a language. They rarely carry a title in their metadata, which hurts search.</p></div>
   </div>
   <div class="two">
@@ -598,7 +598,7 @@ footer{max-width:1240px;margin:3rem auto 0}
     <div class="vstamp conf" aria-label="Verdict: Tested"><b>Tested</b><span>5 supported<br>3 withdrawn</span></div>
     <div class="eyebrow">Exhibit 12 · Statistical tests</div>
     <h2>Every claim on this page, tested</h2>
-    <div class="prose"><p>Eight confirmatory tests use exact or non-parametric methods suited to small samples, with a Holm correction for multiple testing. Three of our own early claims did not survive, and we say so: the temporary-protection series is <strong>not</strong> a pure cumulative count, publication did <strong>not</strong> become measurably faster after 2024, and the drop in source attribution between the two national strategies was an artefact of our text rule, caught by second coding.</p></div>
+    <div class="prose"><p>Eight tests (one of them, H1, post-hoc) use exact or non-parametric methods suited to small samples, with a Holm correction for multiple testing. Three of our own early claims did not survive, and we say so: the temporary-protection series is <strong>not</strong> a pure cumulative count, publication did <strong>not</strong> become measurably faster after 2024, and the drop in source attribution between the two national strategies was an artefact of our text rule, caught by second coding.</p></div>
   </div>
   <div class="exhibit">
     <div class="scroll-x"><table id="tb-tests"></table></div>
@@ -610,7 +610,7 @@ footer{max-width:1240px;margin:3rem auto 0}
   <div class="chapter-head">
     <div class="eyebrow">13 · Results &amp; scoring lab</div>
     <h2>Seven indicators, one profile, and how robust it is</h2>
-    <div class="prose"><p>Each indicator is scored from 0 to 100 and placed in one of IncNav's four non-ranking categories: very low (under 25), low (25–49), high (50–74), very high (75+). The whiskers show the range from a 20,000-draw Monte Carlo that varies weights, category thresholds and every judgement call in the coding.</p></div>
+    <div class="prose"><p>Each indicator is scored from 0 to 100 and placed in one of IncNav's four non-ranking categories: very low (under 25), low (25–49), high (50–74), very high (75+). The whiskers show the range from a 20,000-draw Monte Carlo that varies weights, category thresholds and every judgement call in the coding.</p><p><b>All scores in this section are the v1 baseline</b> (mean of the seven indicators). The primary result uses methodology v2.2: Romania 35.5 (90% interval 19.2–51.4), from three indicators (I1 58.4, I2 36.8, I3 11.4); see data/team4/analysis/v2/rezultate_v2.json.</p></div>
   </div>
   <div class="exhibit">
     <div class="cap"><h3>Romania pilot: indicator scores with uncertainty (5th–95th percentile)</h3></div>
@@ -622,7 +622,7 @@ footer{max-width:1240px;margin:3rem auto 0}
     <div class="lab">
       <div class="sliders" id="sliders"></div>
       <div style="display:grid;gap:1rem;align-content:start">
-        <div class="verdict"><div class="eyebrow">Dimension score (weighted mean)</div><div class="score" id="lab-score">–</div><div class="cat" id="lab-cat">–</div><div class="note" id="lab-note"></div></div>
+        <div class="verdict"><div class="eyebrow">Dimension score, v1 baseline (weighted mean)</div><div class="score" id="lab-score">–</div><div class="cat" id="lab-cat">–</div><div class="note" id="lab-note"></div></div>
         <div class="btns">
           <button type="button" id="p-equal" aria-pressed="true">Equal weights</button>
           <button type="button" id="p-access">Users first (D1, D2, D5)</button>
@@ -643,7 +643,7 @@ footer{max-width:1240px;margin:3rem auto 0}
   <div class="chapter-head">
     <div class="eyebrow">★ Recommendations · Romania</div>
     <h2>What Romania could fix first, ranked by score gain</h2>
-    <div class="prose"><p>Each fix is applied to Romania's actual inputs and re-scored with the same engine as the assessment tool below. The gain is in points on the 0–100 dimension score. Most of the top fixes cost little: they are documentation and links, not new data collection.</p></div>
+    <div class="prose"><p>Each fix is applied to Romania's actual inputs and re-scored with the same engine as the assessment tool below. The gain is in points on the 0–100 v1 baseline dimension score. Most of the top fixes cost little: they are documentation and links, not new data collection.</p></div>
   </div>
   <div class="exhibit">
     <div class="scroll-x"><table class="recs" id="tb-recs"></table></div>
@@ -772,7 +772,7 @@ footer{max-width:1240px;margin:3rem auto 0}
       <pre>python3 analysis/pipeline.py      # computes D1–D7, checks, Monte Carlo
 python3 analysis/build_app.py     # rebuilds this page from the results
 python3 _evidenta/build_inventar.py  # 320-row evidence inventory</pre>
-      <p class="note">Python 3.9, numpy, PyMuPDF. Outputs go to analysis/out/*.csv. Each evidence row records its URL, access date, HTTP status and how it was saved.</p>
+      <p class="note">Python 3.12.10 (the only version tested), numpy, PyMuPDF. Outputs go to analysis/out/*.csv. Each evidence row records its URL, access date, HTTP status and how it was saved.</p>
       <h3 style="margin-top:.6rem">Anchors</h3>
       <p class="note">ODIN (coverage &amp; openness elements), World Bank SPI pillar 2 (data services), GSBPM phase 7 (Disseminate), EGRISS IRRS/IROSS (population concepts and breakdowns). IncNav adds the displacement lens: whether these populations can be told apart, and whether the published definition matches the figure.</p>
     </div>
@@ -871,7 +871,7 @@ const under = Math.round((1 - oct.igi_ca / oct.es_total) * 100);
 $("#undercount").textContent = under + "%";
 $("#tiles").innerHTML = [
   [`${natPub} of 6`, "core EGRISS statistics published by a national institution", "coding sheet, D1"],
-  [`${D.indicators[1].score.toFixed(0)}/100`, "open, machine-readable format (D2), the weakest result", "partial series count half"],
+  [`${D.indicators[1].score.toFixed(0)}/100`, "open, machine-readable format (D2, v1 baseline), the weakest v1 result", "partial series count half"],
   [`−${under}%`, "undercount if the national open-data file is read as the total (Oct 2026)", "IGI XLSX vs Eurostat"],
   ["3 sources, 3 numbers", "for asylum applications in 2024: IGI 2,467 · Eurostat 2,400 · UNHCR 2,664", "gap beyond rounding, H4"],
 ].map(([b, l, s]) => `<div class="tile"><div class="big">${b}</div><div class="lbl">${l}</div><div class="src">${s}</div></div>`).join("");
@@ -1140,11 +1140,11 @@ const EN = {
   }
   update();
   const S = D.sensitivity, cs = S.category_share;
-  $("#robust").innerHTML = `With equal weights the dimension scores <b>${S.dimension_mean_equal_weights}</b>, on the line between <b>low</b> and <b>high</b>. Across 20,000 draws the score stays between <b>${S.p05}</b> and <b>${S.p95}</b> (90% range): low in ${Math.round(cs.Low * 100)}% of draws, high in ${Math.round(cs.High * 100)}%. The profile tells more than the average: Romania is fast and regular once data are found (D3), but weak on open formats (D2), breakdowns (D4) and findability (D7).`;
+  $("#robust").innerHTML = `With equal weights the v1 baseline dimension score is <b>${S.dimension_mean_equal_weights}</b>, on the line between <b>low</b> and <b>high</b>. Across 20,000 draws the score stays between <b>${S.p05}</b> and <b>${S.p95}</b> (90% range): low in ${Math.round(cs.Low * 100)}% of draws, high in ${Math.round(cs.High * 100)}%. The profile tells more than the average: Romania is fast and regular once data are found (D3), but weak on open formats (D2), breakdowns (D4) and findability (D7).`;
 })();
 
 /* ---------- 8. cards ---------- */
-$("#cards").innerHTML = IND.map(d0 => { const e = EN[d0.code]; return `<article class="icard"><div class="top"><span class="code">${d0.code}</span><span class="pill">${d0.score.toFixed(0)} · ${d0.category}</span></div><h3>${e[0]}</h3><p class="note" style="color:var(--ink-2)">${e[1]}</p><dl><dt>Numerator</dt><dd>${e[2]}</dd><dt>Denominator</dt><dd>${e[3]}</dd><dt>Rule</dt><dd>${e[4]}</dd><dt>Romania</dt><dd>${(D.ind_en || {})[d0.code] || ""}</dd></dl></article>`; }).join("");
+$("#cards").innerHTML = IND.map(d0 => { const e = EN[d0.code]; return `<article class="icard"><div class="top"><span class="code">${d0.code}</span><span class="pill">v1 baseline · ${d0.score.toFixed(0)} · ${d0.category}</span></div><h3>${e[0]}</h3><p class="note" style="color:var(--ink-2)">${e[1]}</p><dl><dt>Numerator</dt><dd>${e[2]}</dd><dt>Denominator</dt><dd>${e[3]}</dd><dt>Rule</dt><dd>${e[4]}</dd><dt>Romania</dt><dd>${(D.ind_en || {})[d0.code] || ""}</dd></dl></article>`; }).join("");
 
 /* ---------- 9. data use ---------- */
 (function () {
@@ -1514,6 +1514,15 @@ $("#cards").innerHTML = IND.map(d0 => { const e = EN[d0.code]; return `<article 
 (function () {
   const S = D.sensitivity, V = D.validitate;
   $("#b-score").textContent = S.dimension_mean_equal_weights.toFixed(1);
+  if (D.v22) {
+    const C = D.v22.countries, ro = C.RO;
+    $("#b-v22").textContent = ro.score.toFixed(1);
+    $("#b-v22-cat").textContent = catOf(ro.score).toLowerCase();
+    $("#b-v22-ci").textContent = `${ro.mc90[0].toFixed(1)}–${ro.mc90[1].toFixed(1)}`;
+    ["I1", "I2", "I3"].forEach(k => { $("#b-v22-" + k.toLowerCase()).textContent = ro.indicators[k].toFixed(1); });
+    $("#b-v22-bg").textContent = C.BG.score.toFixed(1);
+    $("#b-v22-pl").textContent = C.PL.score.toFixed(1);
+  }
   $("#b-inv").textContent = Object.values(D.inventory).reduce((a, b) => a + b, 0);
   $("#b-cat").textContent = catOf(S.dimension_mean_equal_weights);
   $("#b-p").textContent = (S.category_share.High + S.category_share["Very high"]).toFixed(2);
@@ -1600,7 +1609,7 @@ $("#cards").innerHTML = IND.map(d0 => { const e = EN[d0.code]; return `<article 
       $("#hv-" + k).textContent = x == null ? "n/a" : Math.round(x);
     });
     $("#sc-now").setAttribute("aria-pressed", String(which === "now")); $("#sc-fix").setAttribute("aria-pressed", String(which === "fix"));
-    $("#sc-note").textContent = which === "now" ? "Romania today, from published evidence" : `If Romania applied all 12 fixes in “Fix first”: +${(fix.dim - now.dim).toFixed(1)} points`;
+    $("#sc-note").textContent = which === "now" ? "v1 baseline: Romania today, from published evidence (v2.2 primary score in the summary below)" : `v1 baseline: if Romania applied all 12 fixes in “Fix first”: +${(fix.dim - now.dim).toFixed(1)} points`;
   }
   $("#sc-now").addEventListener("click", () => show(now, "now"));
   $("#sc-fix").addEventListener("click", () => show(fix, "fix"));
@@ -1634,26 +1643,28 @@ $("#cards").innerHTML = IND.map(d0 => { const e = EN[d0.code]; return `<article 
 /* ---------- evidence explorer ---------- */
 (function () {
   const tb = $("#ev-tb"), sum = $("#ev-sum"), more = $("#ev-more");
-  let ALL = [], shown = 50;
+  let ALL = [], shown = 50, TR = {};
+  /* The inventory stays Romanian (evidence.json); descriptive fields are shown in English from data/i18n_en.json. Titles are official names and stay as published. */
+  const T = s => Object.prototype.hasOwnProperty.call(TR, s) ? TR[s] : s, isRo = s => /[ăâîșțşţĂÂÎȘȚ]|\b(privind|si|pentru|statistici|cereri|raport|anuar|buletin)\b/i.test(s || "");
   const stClass = s => /VERIFIED|RECEIVED/.test(s) ? "ok" : /NOT_OBTAINED/.test(s) ? "bad" : "mid";
-  const stLabel = s => ({ VERIFIED_FILE: "verified file", "VERIFIED_FILE (la reîncercare)": "verified on retry", NOT_OBTAINED: "not obtained", METADATA_ONLY: "metadata only", RECEIVED_FROM_TEAM: "received from team", PAGE_ONLY: "page only", PARTIAL: "partial" })[s] || s;
+  const stLabel = s => ({ VERIFIED_FILE: "verified file", "VERIFIED_FILE (la reîncercare)": "verified on retry", NOT_OBTAINED: "not obtained", METADATA_ONLY: "metadata only", RECEIVED_FROM_TEAM: "received from team", PAGE_ONLY: "page only", PARTIAL: "partial" })[s] || T(s);
   const dimLabel = d => ({ DISSEMINATION: "Dissemination evidence", DATA_USE: "Data Use / Participation", METHOD: "Method & frameworks" })[d] || d;
   function opts(id, vals, lab) { $(id).insertAdjacentHTML("beforeend", vals.map(v => `<option value="${v}">${lab ? lab(v) : v}</option>`).join("")); }
   function render() {
     const q = $("#ev-q").value.trim().toLowerCase(), o = $("#ev-org").value, st = $("#ev-st").value, dm = $("#ev-dim").value;
     const F = ALL.filter(r => (!o || r.org === o) && (!st || r.evidence_status === st) && (!dm || r.dimension === dm) &&
-      (!q || (r.product_title + " " + r.source_org + " " + r.notes + " " + r.http_status + " " + r.original_format).toLowerCase().includes(q)));
+      (!q || (r.product_title + " " + r.source_org + " " + T(r.source_org) + " " + r.notes + " " + T(r.notes) + " " + r.http_status + " " + T(r.http_status) + " " + r.original_format + " " + T(r.original_format)).toLowerCase().includes(q)));
     sum.textContent = `Showing ${Math.min(shown, F.length)} of ${F.length} matching records (${ALL.length} in total)`;
-    tb.innerHTML = `<tr><th>ID</th><th>Source</th><th>Publisher</th><th>Format</th><th>HTTP</th><th>Status</th><th>Note (as recorded)</th></tr>` + F.slice(0, shown).map(r => {
+    tb.innerHTML = `<tr><th>ID</th><th>Source</th><th>Publisher</th><th>Format</th><th>HTTP</th><th>Status</th><th>Note (translated)</th></tr>` + F.slice(0, shown).map(r => {
       const t = r.product_title.replace(/</g, "&lt;"), link = /^https?:/.test(r.url) ? `<a href="${r.url}" target="_blank" rel="noopener">${t}</a>` : t;
-      return `<tr><td class="mono">${r.id}</td><td class="t">${link}</td><td>${r.source_org}</td><td class="mono" title="${r.original_format}">${r.original_format.split(" ")[0]}</td><td class="mono" title="${r.http_status.replace(/"/g, "&quot;")}">${r.http_status.replace(/</g, "&lt;")}</td><td><span class="st ${stClass(r.evidence_status)}">${stLabel(r.evidence_status)}</span></td><td style="color:var(--ink-3)">${(r.notes || "").replace(/</g, "&lt;").slice(0, 160)}</td></tr>`;
+      return `<tr><td class="mono">${r.id}</td><td class="t"${isRo(r.product_title) ? ' lang="ro"' : ""}>${link}</td><td>${T(r.source_org)}</td><td class="mono" title="${T(r.original_format)}">${r.original_format.split(" ")[0]}</td><td class="mono" title="${T(r.http_status).replace(/"/g, "&quot;")}">${T(r.http_status).replace(/</g, "&lt;")}</td><td><span class="st ${stClass(r.evidence_status)}">${stLabel(r.evidence_status)}</span></td><td style="color:var(--ink-3)">${T(r.notes || "").replace(/</g, "&lt;").slice(0, 160)}</td></tr>`;
     }).join("");
     more.hidden = F.length <= shown;
   }
-  fetch("evidence.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
+  fetch("../../../i18n_en.json").then(r => r.ok ? r.json() : {}).catch(() => ({})).then(t => { TR = t || {}; return fetch("evidence.json"); }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
     ALL = d.map(r => ({ ...r, org: r.source_org.split(/ \(| –/)[0] }));
     const orgs = [...new Set(ALL.map(r => r.org))].sort((a, b) => ALL.filter(r => r.org === b).length - ALL.filter(r => r.org === a).length).slice(0, 14);
-    opts("#ev-org", orgs); opts("#ev-st", [...new Set(ALL.map(r => r.evidence_status))], stLabel); opts("#ev-dim", [...new Set(ALL.map(r => r.dimension))], dimLabel);
+    opts("#ev-org", orgs, T); opts("#ev-st", [...new Set(ALL.map(r => r.evidence_status))], stLabel); opts("#ev-dim", [...new Set(ALL.map(r => r.dimension))], dimLabel);
     ["#ev-q", "#ev-org", "#ev-st", "#ev-dim"].forEach(id => $(id).addEventListener("input", () => { shown = 50; render(); }));
     more.addEventListener("click", () => { shown += 50; render(); });
     render();

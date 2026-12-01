@@ -1,0 +1,16 @@
+{
+ "frecventa_ore": {
+  "ckan-igi": 24,
+  "eurostat-asy-RO": 24,
+  "eurostat-tp-RO": 24,
+  "unhcr-RO": 168,
+  "sdmx-asy": 168,
+  "igi-site": 24,
+  "igi-pdf-evaluare": 168,
+  "igi-xlsx-ultimul": 24,
+  "ins-recensamant": 720,
+  "linkuri": 168
+ },
+ "pauza_intre_cereri_s": 3,
+ "reincercari": 3
+}

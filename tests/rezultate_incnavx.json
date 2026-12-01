@@ -1,0 +1,181 @@
+{
+ "teste": [
+  {
+   "test": "The shared engine gives exactly the published v2.2 scores (RO, BG, PL)",
+   "trecut": true,
+   "detaliu": "{'RO': 35.5, 'BG': 43.0, 'PL': 68.3}"
+  },
+  {
+   "test": "The path of the 18 interventions is identical to metodologie_v2.py",
+   "trecut": true,
+   "detaliu": ""
+  },
+  {
+   "test": "U in [0, 100] (300 states)",
+   "trecut": true,
+   "detaliu": "0"
+  },
+  {
+   "test": "U monotone: one more intervention never lowers effective access (300 states)",
+   "trecut": true,
+   "detaliu": "0 counterexamples"
+  },
+  {
+   "test": "SII in [0, 100]",
+   "trecut": true,
+   "detaliu": "0"
+  },
+  {
+   "test": "Justified suppression does not raise granularity invisibility",
+   "trecut": true,
+   "detaliu": "(0.484, 0.452)"
+  },
+  {
+   "test": "\"Perfect\" country (synthetic): with all interventions, translation and machine-readable files, U = 100; without machine-readable files, U < 100",
+   "trecut": true,
+   "detaliu": "(88.0, 100.0)"
+  },
+  {
+   "test": "KG: every claim conforms to the shape (SHACL, checked in Python)",
+   "trecut": true,
+   "detaliu": "[]"
+  },
+  {
+   "test": "KG: 0 false alarms on the Bulgaria and Poland pairs (countries not used when writing the rules)",
+   "trecut": true,
+   "detaliu": ""
+  },
+  {
+   "test": "KG: aggregation, monthly sum 2025 = reported annual figure (37)",
+   "trecut": true,
+   "detaliu": ""
+  },
+  {
+   "test": "KG: the definition change of the CA sheet is found (2026-07 and 2026-09)",
+   "trecut": true,
+   "detaliu": ""
+  },
+  {
+   "test": "KG: every alert has evidence and alternative explanations",
+   "trecut": true,
+   "detaliu": ""
+  },
+  {
+   "test": "Observatory: walk-forward with no information from the future",
+   "trecut": true,
+   "detaliu": ""
+  },
+  {
+   "test": "Observatory: the coverage change is detected in the month of release, with no false alarms",
+   "trecut": true,
+   "detaliu": ""
+  },
+  {
+   "test": "Retrieval: automatic answer checking",
+   "trecut": true,
+   "detaliu": ""
+  },
+  {
+   "test": "Kaplan-Meier (synthetic): S(10) = 0.8, S(30) = 0.533, censoring respected",
+   "trecut": true,
+   "detaliu": ""
+  },
+  {
+   "test": "Twin: empty plan = 35.5 and all 18 = 100",
+   "trecut": true,
+   "detaliu": ""
+  },
+  {
+   "test": "Shapley: efficiency (sum of phi = v(N) - v(empty)) for S",
+   "trecut": true,
+   "detaliu": "(64.48, np.float64(64.5))"
+  },
+  {
+   "test": "Shapley: efficiency for U (18 interventions + translation)",
+   "trecut": true,
+   "detaliu": "(87.31, np.float64(87.31))"
+  },
+  {
+   "test": "Twin: the U-optimal plan has U >= the S-optimal plan, at the same budget",
+   "trecut": true,
+   "detaliu": "{'S': {'plan': [2, 3, 4, 5, 6, 7, 13, 15], 'S': 79.4, 'U': 13.9, 'risc': 45.5, 'cost': 8.0}, 'U': {'plan': [1, 3, 4, 5, 6, 7, 10, 13], 'S': 77.8, 'U': 52.6, 'risc': 18.2, 'cost': 8.0}}"
+  },
+  {
+   "test": "Twin: the cost-U Pareto frontier is monotone",
+   "trecut": true,
+   "detaliu": ""
+  },
+  {
+   "test": "Benchmark, 3 sets: precision 1.0 and 0 false alarms on the negative controls, on every set (with reference)",
+   "trecut": true,
+   "detaliu": ""
+  },
+  {
+   "test": "Benchmark: the temporary change is located exactly on the test set",
+   "trecut": true,
+   "detaliu": ""
+  },
+  {
+   "test": "Extended twin: local search finds the exact optimum on the 20-lever problem",
+   "trecut": true,
+   "detaliu": ""
+  },
+  {
+   "test": "Extended twin: the access-optimal plan is better in every draw of the \"partial\" value",
+   "trecut": true,
+   "detaliu": ""
+  },
+  {
+   "test": "Observatory: reproduction at a historical date checks the snapshot hashes",
+   "trecut": true,
+   "detaliu": ""
+  },
+  {
+   "test": "Observatory: the post-intervention loop recognises P3 and P5 (synthetic demonstration)",
+   "trecut": true,
+   "detaliu": ""
+  },
+  {
+   "test": "KG: the new relations exist (equivalentTo, derivedFrom, hasPopulation, revisedBy)",
+   "trecut": true,
+   "detaliu": "{'aggregatesTo': 1, 'comparableWith': 8, 'contradicts': 16, 'derivedFrom': 115, 'duplicates': 2, 'equivalentTo': 2, 'hasConfidentialityRule': 115, 'hasDefinition': 295, 'hasEvidence': 295, 'hasPopulation': 295, 'hasReferencePeriod': 295, 'incompatibleWith': 7, 'producedBy': 192, 'publishedBy': 295, "
+  },
+  {
+   "test": "Multistate model: the final states sum to 1",
+   "trecut": true,
+   "detaliu": ""
+  },
+  {
+   "test": "Stability under irrelevant changes (producer, number of files): S and U unchanged",
+   "trecut": true,
+   "detaliu": ""
+  },
+  {
+   "test": "Extreme case (synthetic): nothing published, no metadata or findability -> S = 0 and U = 0",
+   "trecut": true,
+   "detaliu": "0.0"
+  },
+  {
+   "test": "Documented residual: no statistics, but with channel metadata and findability, S > 0 (D5, D7 at channel level), while U = 0",
+   "trecut": true,
+   "detaliu": "18.5"
+  },
+  {
+   "test": "Compensability: with no findability at all, S stays high (compensatory), U falls to 0 (non-compensatory)",
+   "trecut": true,
+   "detaliu": "(83.3, 0.0)"
+  },
+  {
+   "test": "Integration: the integrated system detects at least everything v2.2 detects",
+   "trecut": true,
+   "detaliu": ""
+  },
+  {
+   "test": "Status labels: no result marked \"human_validated\"",
+   "trecut": true,
+   "detaliu": ""
+  }
+ ],
+ "trecute": 35,
+ "total": 35
+}

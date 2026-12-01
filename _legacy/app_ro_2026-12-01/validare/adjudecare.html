@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Adjudecare · Validation Lab</title>
+<link rel="stylesheet" href="lab.css">
+</head>
+<body>
+<header class="top"><div class="brand"><b>Adjudecare</b><span>se folosește doar după ce ambii adnotatori și-au blocat răspunsurile</span></div><div class="save" id="saveState">nesalvat</div></header>
+<main>
+<section class="panel">
+  <h1>Dezacordurile dintre doi adnotatori</h1>
+  <p class="lead">Răspunsurile originale ale lui A și B rămân neschimbate în fișierele lor. Decizia de adjudecare și motivul se salvează separat, în <code>validare/adnotari/adjudecare.json</code>, împreună cu versiunea ghidului.</p>
+  <div class="row">
+    <label class="inline">A <select id="fa"></select></label>
+    <label class="inline">B <select id="fb"></select></label>
+    <label class="filebtn">sau încarcă fișierele exportate <input type="file" id="files" accept=".json" multiple></label>
+    <button id="go" class="primary">Arată dezacordurile</button>
+  </div>
+  <p id="summary"></p>
+</section>
+<section class="panel" id="list" hidden></section>
+</main>
+<script>
+(function () {
+  const $ = s => document.querySelector(s), esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const MAIN = { A: 'raspuns', B: 'atribuire', D: 'verdict', E: 'cod', F: 'reusit' };
+  let A = null, B = null, ADJ = { tip: 'adjudecare', creat: new Date().toISOString(), decizii: {} };
+  async function list() { try { const r = await fetch('/api/list'); const L = await r.json(); for (const id of ['fa', 'fb']) $('#' + id).innerHTML = L.filter(f => f !== 'adjudecare.json').map(f => `<option>${esc(f)}</option>`).join(''); if (L.length > 1) $('#fb').selectedIndex = 1; } catch (e) { } try { const r = await fetch('/api/load?adnotator=adjudecare'); if (r.ok) ADJ = await r.json(); } catch (e) { } }
+  async function load(f) { const r = await fetch('/api/load?adnotator=' + encodeURIComponent(f.replace(/\.json$/, ''))); return r.json(); }
+  function mainVal(a, t) { if (!a) return '(lipsă)'; if (a.sarit) return '(sărit)'; const v = a.v || {}; if (MAIN[t]) return v[MAIN[t]] || (a.nesigur ? '(nesigur)' : ''); if (t === 'C' || t === 'R') return v.niciuna ? 'niciuna' : (v.afirmatii || []).map(o => [o.valoare, o.an, o.populatie].join('/')).join(' | '); if (t === 'G') return ['celule_mici', 'suprimate', 'rotunjite', 'risc_complementar'].map(k => k + ':' + (v[k] || '?')).join(' '); return JSON.stringify(v); }
+  function show() {
+    const ids = [...new Set([...Object.keys(A.raspunsuri), ...Object.keys(B.raspunsuri)])].filter(id => { const a = A.raspunsuri[id] || B.raspunsuri[id]; return a && a.set !== 'antrenament'; });
+    const dis = ids.filter(id => { const a = A.raspunsuri[id], b = B.raspunsuri[id]; const t = (a || b).sarcina; return mainVal(a, t) !== mainVal(b, t); });
+    $('#summary').innerHTML = `Itemi comuni: <b>${ids.length}</b> · acord pe răspunsul principal: <b>${ids.length - dis.length}</b> · dezacorduri: <b>${dis.length}</b> · deja adjudecate: <b>${dis.filter(id => ADJ.decizii[id]).length}</b>`;
+    $('#list').hidden = false;
+    $('#list').innerHTML = dis.map(id => { const a = A.raspunsuri[id], b = B.raspunsuri[id], t = (a || b).sarcina, d = ADJ.decizii[id] || {};
+      return `<div class="evidence" data-id="${esc(id)}"><div class="meta">${esc(id)} · sarcina ${t}</div>
+        <div class="grid2"><div><b>${esc(A.adnotator)}:</b> ${esc(mainVal(a, t))}<br><small>${esc(a && a.note || '')}</small></div><div><b>${esc(B.adnotator)}:</b> ${esc(mainVal(b, t))}<br><small>${esc(b && b.note || '')}</small></div></div>
+        <div class="grid2"><label>decizia de adjudecare <input data-k="decizie" value="${esc(d.decizie || '')}" placeholder="valoarea finală"></label><label>motivul <input data-k="motiv" value="${esc(d.motiv || '')}" placeholder="de ce"></label><label>cauza dezacordului <select data-k="cauza"><option></option>${['ghid ambiguu', 'eroare de citire', 'sursă greu de găsit', 'interpretare diferită a categoriei', 'caz limită real', 'altul'].map(c => `<option ${d.cauza === c ? 'selected' : ''}>${c}</option>`).join('')}</select></label></div>
+        <button class="primary" data-save>Salvează decizia</button></div>`; }).join('') || '<p>Niciun dezacord pe răspunsul principal.</p>';
+  }
+  $('#list').addEventListener('click', async e => { if (!e.target.matches('[data-save]')) return; const box = e.target.closest('[data-id]'), o = {};
+    box.querySelectorAll('[data-k]').forEach(el => o[el.dataset.k] = el.value.trim()); if (!o.decizie || !o.motiv) { alert('Completează decizia și motivul.'); return; }
+    const t = (A.raspunsuri[box.dataset.id] || B.raspunsuri[box.dataset.id]).sarcina;
+    ADJ.decizii[box.dataset.id] = { ...o, sarcina: t, original_A: mainVal(A.raspunsuri[box.dataset.id], t), original_B: mainVal(B.raspunsuri[box.dataset.id], t), adnotatori: [A.adnotator, B.adnotator], versiune_ghid: 'ghid-v1', t: new Date().toISOString() };
+    try { const r = await fetch('/api/save', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ adnotator: 'adjudecare', date: ADJ }) }); $('#saveState').textContent = r.ok ? 'salvat' : 'eroare'; } catch (er) { $('#saveState').textContent = 'salvare indisponibilă: pornește run_annotation.sh'; }
+    show(); });
+  $('#go').addEventListener('click', async () => { if (!A || !B) { A = await load($('#fa').value); B = await load($('#fb').value); } if (A.adnotator === B.adnotator) { alert('Alege doi adnotatori diferiți.'); A = B = null; return; } show(); });
+  $('#files').addEventListener('change', async e => { const fs = [...e.target.files]; if (fs.length !== 2) { alert('Alege exact două fișiere.'); return; } [A, B] = await Promise.all(fs.map(f => f.text().then(JSON.parse))); show(); });
+  list();
+})();
+</script>
+</body>
+</html>

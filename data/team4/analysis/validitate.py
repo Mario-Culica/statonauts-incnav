@@ -85,19 +85,21 @@ R["RO"] = {"compozit": float(D.loc["RO", "compozit"]), "SPI_OVRL": float(D.loc["
 R["tari_SPI_peste_90_si_compozit_sub_25"] = D[(D["IQ.SPI.OVRL"] >= 90) & (D.compozit < 25)].index.tolist()
 json.dump(R, open(f"{OUT}/validitate_rezultate.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
-fig, ax = plt.subplots(1, 2, figsize=(12, 4.6), gridspec_kw={"width_ratios": [1.3, 1]})
+fig, ax = plt.subplots(1, 2, figsize=(12, 4.6), gridspec_kw={"width_ratios": [1.3, 1], "wspace": .5})
 ax[0].scatter(D["IQ.SPI.PIL2"], D.compozit, s=50, color="#2a78d6", alpha=.8, zorder=3)
 for c, r in D.iterrows():
     ax[0].annotate(c, (r["IQ.SPI.PIL2"], r.compozit), xytext=(4, 3), textcoords="offset points", fontsize=8,
                    fontweight="bold" if c == "RO" else "normal", color="#eb6834" if c == "RO" else "#132029")
 xx = np.linspace(D["IQ.SPI.PIL2"].min(), D["IQ.SPI.PIL2"].max(), 10)
 ax[0].plot(xx, np.polyval(fit, xx), color="#8a959b", ls="--")
-ax[0].set_xlabel(f"World Bank SPI – pilonul 2, servicii de date ({an_spi})"); ax[0].set_ylabel("scor IncNav automat de diseminare FDP (0–100)")
+ax[0].set_xlabel(f"World Bank SPI – pillar 2, data services ({an_spi})"); ax[0].set_ylabel("automatic IncNav FDP dissemination score (0–100)")
 c2 = res["IQ.SPI.PIL2"]
-ax[0].set_title(f"V1. Validitate convergentă: ρ = {c2['rho']:.2f} [{c2['CI95_bootstrap'][0]:.2f}; {c2['CI95_bootstrap'][1]:.2f}]")
-labs = [res[k]["eticheta"].split(" (")[0].replace("SPI ", "") for k in res]
+ax[0].set_title(f"V1. Convergent validity: ρ = {c2['rho']:.2f} [{c2['CI95_bootstrap'][0]:.2f}, {c2['CI95_bootstrap'][1]:.2f}]")
+LAB_EN = {"IQ.SPI.PIL2": "pillar 2 – data services", "IQ.SPI.OVRL": "overall", "IQ.SPI.PIL3": "pillar 3 – data products",
+          "IQ.SPI.PIL4": "pillar 4 – data sources", "IQ.SPI.PIL1": "pillar 1 – data use"}  # chart labels only (JSON keeps "eticheta")
+labs = [LAB_EN[k] for k in res]
 rv = [res[k]["rho"] for k in res]; lo = [res[k]["rho"] - res[k]["CI95_bootstrap"][0] for k in res]; hi = [res[k]["CI95_bootstrap"][1] - res[k]["rho"] for k in res]
 ax[1].barh(labs, rv, xerr=[lo, hi], color=["#2a78d6", "#6da7ec", "#6da7ec", "#eb6834", "#6da7ec"], height=.55, capsize=3)
-ax[1].axvline(0, color="#8a959b"); ax[1].set_xlabel("ρ Spearman cu scorul IncNav (IC 95% bootstrap)"); ax[1].set_title("Convergent vs discriminant")
+ax[1].axvline(0, color="#8a959b"); ax[1].set_xlabel("Spearman ρ with IncNav score\n(95% bootstrap CI)"); ax[1].set_title("Convergent vs discriminant")
 fig.savefig(f"{OUT}/V1_validitate_SPI.png"); plt.close(fig)
 print(json.dumps(R, ensure_ascii=False, indent=1)[:2500])

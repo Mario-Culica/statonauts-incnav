@@ -10,6 +10,8 @@ These tasks cannot be completed by software. None of them has been simulated or 
 | NLP claim extraction and audit decision (current rules) | 40-case sample coded on an earlier rule version by one analyst and an AI-assisted second pass | a fresh stratified sample on the **current** rules, coded by two humans | protocol below |
 | Data Use rule v2 (statistical claims, source attribution) | v2 rule tuned on the same 24 statements it is evaluated on | a new sample of statements from documents not used for tuning | protocol below |
 
+**Recall (added 29.11.2026):** the fresh NLP sample (lab task A) starts from extracted sentences, so it measures mainly precision. Lab task R samples 30 whole pages independently of the extractor (three vocabulary strata, inclusion probabilities stored per page). Coders list every statistical claim on the page. `calculeaza_validare.py` then reports recall on the extractor's two target quantities (asylum applications, temporary-protection beneficiaries), weighted and unweighted, plus coder agreement on the number of claims per page. Not run yet.
+
 ### Protocol for a fresh NLP annotation (prepared, not run)
 
 1. **Sample.** Rerun `analysis/nlp.py`; draw 60 claims from `nlp/N2_N3_afirmatii_extrase_si_verificate.csv`, stratified by verdict (all 10 comparable claims, 25 “not comparable”, 25 at random), seed 20261128.

@@ -13,7 +13,7 @@ unzip statonauts_date_brute_2026-11-24.zip   # open-data package, published sepa
 bash descarca_surse.sh                       # public PDFs and pages, checked against the manifest
 bash run_all.sh                              # rebuilds every number, table, figure and the app
 ```
-Requires Python ≥ 3.9. The first run creates `analysis/.venv` with the pinned packages in `analysis/requirements.txt`: numpy 2.0.2, scipy 1.13.1, statsmodels 0.14.6, matplotlib 3.9.4, PyMuPDF 1.26.5. Random seeds are fixed (2026).
+Requires Python 3.12 (the only version tested; 3.9 is untested, see AUD-22). The first run creates `analysis/.venv` with the pinned packages in `analysis/requirements.txt`: numpy 2.0.2, scipy 1.13.1, statsmodels 0.14.6, matplotlib 3.9.4, PyMuPDF 1.26.5. Random seeds are fixed (2026).
 
 | Step | Script | Output |
 |---|---|---|
@@ -127,7 +127,9 @@ Log the HTTP status and a timestamp for every failed access.
 ### Step 9: score and stress-test
 - Compute each indicator on 0–100, then the profile and the equal-weight mean.
 - Run the Monte Carlo in `analysis/pipeline.py` §9: Dirichlet weights, thresholds ±5, partial codes ±0.25, with D3 ≤ D1 in every draw. Report P(category) rather than a single category whenever the probability is below 0.8.
-- Expected Romania result: **49.8** (90% interval 39.7–58.8, P(high or above) ≈ 0.50). Without the cap it would be 54.6.
+- **Coding sheets v2.2:** `analysis/v2/coding_sheet_v2_blank.csv` (any new country), `coding_sheet_v2_RO_BG_PL_ai_assisted.csv` (filled; AI-assisted, preliminary) and `coding_sheet_v2_instructions.txt`; regenerate with `python analysis/v2/export_fisa_codare_v2.py analysis/v2/coduri_v2.json analysis/v2`.
+- **Methodology v2 (primary):** `python analysis/v2/metodologie_v2.py` → `analysis/v2/rezultate_v2.json`. Expected (v2.2): Romania **35.5** (90% interval 19.2–51.4, P(≥ 50) = 0.07), Bulgaria 43.0, Poland 68.3; the policy path is 86.3 after 12 proposals, 92.7 after 14 and 100 after 18. `reproducere.html` recomputes v2 in the browser from `analysis/v2/coduri_v2.json` and checks it against the Python output.
+- Expected Romania result under the v1 baseline: **49.8** (90% interval 39.7–58.8, P(high or above) ≈ 0.50). Without the cap it would be 54.6.
 - **Check without Python:** `node scripts/sensibilitate_plafon_odin.js` runs the same Monte Carlo, with and without the cap. `node tests/team4.test.cjs` checks the app engine (49.8; 100 with all 14 fixes and 97.1 with the first 12; D3 ≤ D1 in all 16,384 fix combinations).
 - The executed notebook in `notebooks/` was regenerated on 28.11.2026 and shows 49.8 (54.6 appears only as the uncapped variant).
 
@@ -145,7 +147,7 @@ The interactive app (*Assess a country* section) implements steps 3–9 for manu
 | H6 data use | rule v2 (`analysis/data_use_rules.py`); validation by Cohen's κ on a hand-coded sample | v1 withdrawn (κ = 0); validate v2 on a fresh sample |
 | H7 sensitivity | Dirichlet Monte Carlo, Spearman ρ | Global sensitivity of the weights |
 
-Holm correction is applied across the 8 confirmatory tests: `analysis/statistica/teste_primare_holm.csv`.
+Holm correction is applied across the family of 8 tests (H1 is post-hoc): `analysis/statistica/teste_primare_holm.csv`.
 
 ## D. Known limits for replication
 

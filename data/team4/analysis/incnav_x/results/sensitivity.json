@@ -1,0 +1,104 @@
+{
+ "status": "simulated (variații ale parametrilor pe datele reale)",
+ "KG_praguri": {
+  "1.5% / 3%": {
+   "alerte": 31,
+   "F1": 0.98,
+   "rata_alarme_false": 0.091
+  },
+  "2% / 5%": {
+   "alerte": 31,
+   "F1": 0.98,
+   "rata_alarme_false": 0.091
+  },
+  "3% / 7%": {
+   "alerte": 31,
+   "F1": 0.98,
+   "rata_alarme_false": 0.091
+  }
+ },
+ "observator_parametri": {
+  "încălzire 4 luni, prag 5": {
+   "detectat": true,
+   "intarziere": 0,
+   "alarme_false": 0
+  },
+  "încălzire 4 luni, prag 10": {
+   "detectat": true,
+   "intarziere": 0,
+   "alarme_false": 0
+  },
+  "încălzire 4 luni, prag 20": {
+   "detectat": true,
+   "intarziere": 0,
+   "alarme_false": 0
+  },
+  "încălzire 6 luni, prag 5": {
+   "detectat": true,
+   "intarziere": 0,
+   "alarme_false": 0
+  },
+  "încălzire 6 luni, prag 10": {
+   "detectat": true,
+   "intarziere": 0,
+   "alarme_false": 0
+  },
+  "încălzire 6 luni, prag 20": {
+   "detectat": true,
+   "intarziere": 0,
+   "alarme_false": 0
+  },
+  "încălzire 8 luni, prag 5": {
+   "detectat": true,
+   "intarziere": 0,
+   "alarme_false": 0
+  },
+  "încălzire 8 luni, prag 10": {
+   "detectat": true,
+   "intarziere": 0,
+   "alarme_false": 0
+  },
+  "încălzire 8 luni, prag 20": {
+   "detectat": true,
+   "intarziere": 0,
+   "alarme_false": 0
+  }
+ },
+ "U_valoarea_partial": {
+  "U_pe_tara": {
+   "0.35": {
+    "RO": 0.45,
+    "BG": 3.49,
+    "PL": 15.38
+   },
+   "0.5": {
+    "RO": 0.69,
+    "BG": 5.31,
+    "PL": 18.47
+   },
+   "0.65": {
+    "RO": 0.95,
+    "BG": 7.31,
+    "PL": 21.84
+   }
+  },
+  "ordinea_tarilor_stabila": true,
+  "ordinea": {
+   "0.35": [
+    "RO",
+    "BG",
+    "PL"
+   ],
+   "0.5": [
+    "RO",
+    "BG",
+    "PL"
+   ],
+   "0.65": [
+    "RO",
+    "BG",
+    "PL"
+   ]
+  }
+ }
+}

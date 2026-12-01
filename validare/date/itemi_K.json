@@ -1,0 +1,686 @@
+[
+ {
+  "id": "K-EX-1",
+  "sarcina": "K",
+  "set": "antrenament",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Eurostat: 12.360 cereri de azil în România în 2022 (Σ lunar). IGI, Analiza 2023: 12.369 cereri în 2022. Ce relație e între ele?",
+  "context": "Același concept (cereri de azil, total anual), aceeași țară și același an.",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "raspuns_exercitiu": "coerente (același concept, diferență mică)",
+  "explicatie_exercitiu": "Diferența e 0,1%, sub pragul de 2%: coerente."
+ },
+ {
+  "id": "K-EX-2",
+  "sarcina": "K",
+  "set": "antrenament",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "IGI, Analiza 2025: 201.890 de permise de protecție temporară „emise de la începutul conflictului”. Eurostat: 201.890 de beneficiari (stoc) la sfârșitul lui 2025. Ce relație e între ele?",
+  "context": "Aceeași cifră, două etichete: „cumulat de la început” și „stoc la o dată”.",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "raspuns_exercitiu": "conflict de concept (aceeași cifră, etichete diferite)",
+  "explicatie_exercitiu": "Aceeași valoare, concepte diferite: conflict de concept."
+ },
+ {
+  "id": "K-EX-3",
+  "sarcina": "K",
+  "set": "antrenament",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Recensământul 2021: 61 de apatrizi. UNHCR: 316 apatrizi la sfârșitul lui 2021. Ce relație e între ele?",
+  "context": "Recensământul folosește autodeclararea; UNHCR, evidența administrativă.",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "raspuns_exercitiu": "necomparabile (concepte diferite, documentate)",
+  "explicatie_exercitiu": "Concepte diferite, documentate: nu se compară numeric."
+ },
+ {
+  "id": "K-001",
+  "sarcina": "K",
+  "set": "final",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Cifra 1: 1 · data.gov.ro, foaia CA · perioada 2026-05 · eticheta publicării: „Cereri de azil, toate cetățeniile (flux lunar)”. Cifra 2: 55 · migr_asyappctzm, TOTAL · perioada 2026-05. Ce relație e între ele?",
+  "context": "Unde se vede: CA-2026-05: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2026-05: Eurostat migr_asyappctzm, TOTAL",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari",
+  "tabel_sau_pagina": "CA-2026-05: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2026-05: Eurostat migr_asyappctzm, TOTAL"
+ },
+ {
+  "id": "K-002",
+  "sarcina": "K",
+  "set": "final",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Cifra 1: 935 · IGI – comunicat 14.09.2026 · perioada 2026-01/2026-08 · eticheta publicării: „Cereri de azil, total anual”. Cifra 2: 935 · Σ lunar migr_asyappctzm · perioada 2026-01/2026-08. Ce relație e între ele?",
+  "context": "Unde se vede: C05-nat: IGI – comunicat 14.09.2026 · C05-ref: Σ lunar migr_asyappctzm",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "url_canal": null,
+  "tabel_sau_pagina": "C05-nat: IGI – comunicat 14.09.2026 · C05-ref: Σ lunar migr_asyappctzm"
+ },
+ {
+  "id": "K-003",
+  "sarcina": "K",
+  "set": "final",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Cifra 1: 162.147 · IGI – Evaluare 2024 · perioada 2024-12 · eticheta publicării: „Beneficiari de protecție temporară, stoc la sfârșitul perioadei”. Cifra 2: 179.735 · migr_asytpsm stoc dec 2024 · perioada 2024-12. Ce relație e între ele?",
+  "context": "Diferență neexplicată în metadatele publicate · Unde se vede: C09-nat: IGI – Evaluare 2024 · C09-ref: migr_asytpsm stoc dec 2024",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "url_canal": null,
+  "tabel_sau_pagina": "C09-nat: IGI – Evaluare 2024 · C09-ref: migr_asytpsm stoc dec 2024"
+ },
+ {
+  "id": "K-004",
+  "sarcina": "K",
+  "set": "final",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Cifra 1: 61 · INS – Recensământul 2021, tabel 1.18 (cetățenie autodeclarată) · perioada 2021-12 · eticheta publicării: „Apatrizi, autodeclarați la recensământ”. Cifra 2: 316 · UNHCR RDF – stateless, sfârșit 2021 · perioada 2021-12. Ce relație e între ele?",
+  "context": "Concepte diferite: autodeclarare la recensământ vs evidență administrativă; diferență de 5,2× nedocumentată în metadatele recensământului · Unde se vede: C12-nat: INS – Recensământul 2021, tabel 1.18 (cetățenie autodeclarată) · C12-ref: UNHCR RDF – stateless, sfârșit 2021",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "url_canal": null,
+  "tabel_sau_pagina": "C12-nat: INS – Recensământul 2021, tabel 1.18 (cetățenie autodeclarată) · C12-ref: UNHCR RDF – stateless, sfârșit 2021"
+ },
+ {
+  "id": "K-005",
+  "sarcina": "K",
+  "set": "final",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Cifra 1: 3 · data.gov.ro, foaia CA · perioada 2025-01 · eticheta publicării: „Cereri de azil, toate cetățeniile (flux lunar)”. Cifra 2: 115 · migr_asyappctzm, TOTAL · perioada 2025-01. Ce relație e între ele?",
+  "context": "Unde se vede: CA-2025-01: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2025-01: Eurostat migr_asyappctzm, TOTAL",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari",
+  "tabel_sau_pagina": "CA-2025-01: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2025-01: Eurostat migr_asyappctzm, TOTAL"
+ },
+ {
+  "id": "K-006",
+  "sarcina": "K",
+  "set": "final",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Cifra 1: 10.157 · IGI – Analiza 2023 · perioada 2023 · eticheta publicării: „Cereri de azil, total anual”. Cifra 2: 10.100 · Σ lunar migr_asyappctzm · perioada 2023. Ce relație e între ele?",
+  "context": "Unde se vede: C02-nat: IGI – Analiza 2023 · C02-ref: Σ lunar migr_asyappctzm",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "url_canal": null,
+  "tabel_sau_pagina": "C02-nat: IGI – Analiza 2023 · C02-ref: Σ lunar migr_asyappctzm"
+ },
+ {
+  "id": "K-007",
+  "sarcina": "K",
+  "set": "final",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Cifra 1: 146.020 · IGI – Analiza 2023 · perioada 2023-12 · eticheta publicării: „Beneficiari de protecție temporară, stoc la sfârșitul perioadei”. Cifra 2: 145.850 · migr_asytpsm stoc dec 2023 · perioada 2023-12. Ce relație e între ele?",
+  "context": "Unde se vede: C08-nat: IGI – Analiza 2023 · C08-ref: migr_asytpsm stoc dec 2023",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "url_canal": null,
+  "tabel_sau_pagina": "C08-nat: IGI – Analiza 2023 · C08-ref: migr_asytpsm stoc dec 2023"
+ },
+ {
+  "id": "K-008",
+  "sarcina": "K",
+  "set": "final",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Cifra 1: 6 · data.gov.ro, foaia CA · perioada 2025-07 · eticheta publicării: „Cereri de azil, toate cetățeniile (flux lunar)”. Cifra 2: 90 · migr_asyappctzm, TOTAL · perioada 2025-07. Ce relație e între ele?",
+  "context": "Unde se vede: CA-2025-07: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2025-07: Eurostat migr_asyappctzm, TOTAL",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari",
+  "tabel_sau_pagina": "CA-2025-07: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2025-07: Eurostat migr_asyappctzm, TOTAL"
+ },
+ {
+  "id": "K-009",
+  "sarcina": "K",
+  "set": "final",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Cifra 1: 303 · data.gov.ro, foaia CA · perioada 2026-09 · eticheta publicării: „Cereri de azil, toate cetățeniile (flux lunar)”. Cifra 2: 435 · migr_asyappctzm, TOTAL · perioada 2026-09. Ce relație e între ele?",
+  "context": "Unde se vede: CA-2026-09: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2026-09: Eurostat migr_asyappctzm, TOTAL",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari",
+  "tabel_sau_pagina": "CA-2026-09: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2026-09: Eurostat migr_asyappctzm, TOTAL"
+ },
+ {
+  "id": "K-010",
+  "sarcina": "K",
+  "set": "final",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Cifra 1: 5 · data.gov.ro, foaia CA · perioada 2026-04 · eticheta publicării: „Cereri de azil, toate cetățeniile (flux lunar)”. Cifra 2: 55 · migr_asyappctzm, TOTAL · perioada 2026-04. Ce relație e între ele?",
+  "context": "Unde se vede: CA-2026-04: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2026-04: Eurostat migr_asyappctzm, TOTAL",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari",
+  "tabel_sau_pagina": "CA-2026-04: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2026-04: Eurostat migr_asyappctzm, TOTAL"
+ },
+ {
+  "id": "K-011",
+  "sarcina": "K",
+  "set": "final",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Cifra 1: 1 · data.gov.ro, foaia CA · perioada 2025-11 · eticheta publicării: „Cereri de azil, toate cetățeniile (flux lunar)”. Cifra 2: 55 · migr_asyappctzm, TOTAL · perioada 2025-11. Ce relație e între ele?",
+  "context": "Unde se vede: CA-2025-11: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2025-11: Eurostat migr_asyappctzm, TOTAL",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari",
+  "tabel_sau_pagina": "CA-2025-11: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2025-11: Eurostat migr_asyappctzm, TOTAL"
+ },
+ {
+  "id": "K-012",
+  "sarcina": "K",
+  "set": "final",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Cifra 1: 12.369 · IGI – Analiza 2023 (grafic multianual) · perioada 2022 · eticheta publicării: „Cereri de azil, total anual”. Cifra 2: 12.360 · Σ lunar migr_asyappctzm · perioada 2022. Ce relație e între ele?",
+  "context": "Unde se vede: C01-nat: IGI – Analiza 2023 (grafic multianual) · C01-ref: Σ lunar migr_asyappctzm",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "url_canal": null,
+  "tabel_sau_pagina": "C01-nat: IGI – Analiza 2023 (grafic multianual) · C01-ref: Σ lunar migr_asyappctzm"
+ },
+ {
+  "id": "K-013",
+  "sarcina": "K",
+  "set": "final",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Cifra 1: 3 · data.gov.ro, foaia CA · perioada 2026-02 · eticheta publicării: „Cereri de azil, toate cetățeniile (flux lunar)”. Cifra 2: 50 · migr_asyappctzm, TOTAL · perioada 2026-02. Ce relație e între ele?",
+  "context": "Unde se vede: CA-2026-02: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2026-02: Eurostat migr_asyappctzm, TOTAL",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari",
+  "tabel_sau_pagina": "CA-2026-02: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2026-02: Eurostat migr_asyappctzm, TOTAL"
+ },
+ {
+  "id": "K-014",
+  "sarcina": "K",
+  "set": "final",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Cifra 1: 1.200 · IGI – comunicat 20.01.2026 · perioada 2025 · eticheta publicării: „Cereri de azil, total anual”. Cifra 2: 1.185 · Σ lunar migr_asyappctzm · perioada 2025. Ce relație e între ele?",
+  "context": "Unde se vede: C04-nat: IGI – comunicat 20.01.2026 · C04-ref: Σ lunar migr_asyappctzm",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "url_canal": null,
+  "tabel_sau_pagina": "C04-nat: IGI – comunicat 20.01.2026 · C04-ref: Σ lunar migr_asyappctzm"
+ },
+ {
+  "id": "K-015",
+  "sarcina": "K",
+  "set": "final",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Cifra 1: 1 · data.gov.ro, foaia CA · perioada 2025-10 · eticheta publicării: „Cereri de azil, toate cetățeniile (flux lunar)”. Cifra 2: 105 · migr_asyappctzm, TOTAL · perioada 2025-10. Ce relație e între ele?",
+  "context": "Unde se vede: CA-2025-10: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2025-10: Eurostat migr_asyappctzm, TOTAL",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari",
+  "tabel_sau_pagina": "CA-2025-10: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2025-10: Eurostat migr_asyappctzm, TOTAL"
+ },
+ {
+  "id": "K-016",
+  "sarcina": "K",
+  "set": "final",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Cifra 1: 3 · data.gov.ro, foaia CA · perioada 2026-03 · eticheta publicării: „Cereri de azil, toate cetățeniile (flux lunar)”. Cifra 2: 70 · migr_asyappctzm, TOTAL · perioada 2026-03. Ce relație e între ele?",
+  "context": "Unde se vede: CA-2026-03: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2026-03: Eurostat migr_asyappctzm, TOTAL",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari",
+  "tabel_sau_pagina": "CA-2026-03: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2026-03: Eurostat migr_asyappctzm, TOTAL"
+ },
+ {
+  "id": "K-017",
+  "sarcina": "K",
+  "set": "final",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Cifra 1: 2.467 · IGI – Evaluare 2024 · perioada 2024 · eticheta publicării: „Cereri de azil, total anual”. Cifra 2: 2.400 · Σ lunar migr_asyappctzm · perioada 2024. Ce relație e între ele?",
+  "context": "Eurostat RO exclude persoanele în procedură Dublin (metadate ESMS) – explicație parțială · Unde se vede: C03-nat: IGI – Evaluare 2024 · C03-ref: Σ lunar migr_asyappctzm",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "url_canal": null,
+  "tabel_sau_pagina": "C03-nat: IGI – Evaluare 2024 · C03-ref: Σ lunar migr_asyappctzm"
+ },
+ {
+  "id": "K-018",
+  "sarcina": "K",
+  "set": "final",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Cifra 1: 6 · data.gov.ro, foaia CA · perioada 2026-06 · eticheta publicării: „Cereri de azil, toate cetățeniile (flux lunar)”. Cifra 2: 70 · migr_asyappctzm, TOTAL · perioada 2026-06. Ce relație e între ele?",
+  "context": "Unde se vede: CA-2026-06: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2026-06: Eurostat migr_asyappctzm, TOTAL",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari",
+  "tabel_sau_pagina": "CA-2026-06: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2026-06: Eurostat migr_asyappctzm, TOTAL"
+ },
+ {
+  "id": "K-019",
+  "sarcina": "K",
+  "set": "final",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Cifra 1: 4 · data.gov.ro, foaia CA · perioada 2025-04 · eticheta publicării: „Cereri de azil, toate cetățeniile (flux lunar)”. Cifra 2: 95 · migr_asyappctzm, TOTAL · perioada 2025-04. Ce relație e între ele?",
+  "context": "Unde se vede: CA-2025-04: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2025-04: Eurostat migr_asyappctzm, TOTAL",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari",
+  "tabel_sau_pagina": "CA-2025-04: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2025-04: Eurostat migr_asyappctzm, TOTAL"
+ },
+ {
+  "id": "K-020",
+  "sarcina": "K",
+  "set": "final",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Cifra 1: 5 · data.gov.ro, foaia CA · perioada 2025-02 · eticheta publicării: „Cereri de azil, toate cetățeniile (flux lunar)”. Cifra 2: 70 · migr_asyappctzm, TOTAL · perioada 2025-02. Ce relație e între ele?",
+  "context": "Unde se vede: CA-2025-02: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2025-02: Eurostat migr_asyappctzm, TOTAL",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari",
+  "tabel_sau_pagina": "CA-2025-02: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2025-02: Eurostat migr_asyappctzm, TOTAL"
+ },
+ {
+  "id": "K-021",
+  "sarcina": "K",
+  "set": "final",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Cifra 1: 201 · IGI – data.gov.ro · perioada 2026-10 · eticheta publicării: „Cereri de azil, toate cetățeniile (flux lunar)”. Cifra 2: 360 · migr_asyappctzm – TOTAL · perioada 2026-10. Ce relație e între ele?",
+  "context": "vs Eurostat UA = 200; aceeași problemă de definiție · Unde se vede: C07-nat: IGI – data.gov.ro · C07-ref: migr_asyappctzm – TOTAL",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "url_canal": null,
+  "tabel_sau_pagina": "C07-nat: IGI – data.gov.ro · C07-ref: migr_asyappctzm – TOTAL"
+ },
+ {
+  "id": "K-022",
+  "sarcina": "K",
+  "set": "final",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Cifra 1: 201.890 · IGI – Analiza 2025 („permise emise/re-emise de la începutul conflictului”) · perioada 2025-12 · eticheta publicării: „Permise de protecție temporară emise de la începutul conflictului (cumulat)”. Cifra 2: 201.890 · migr_asytpsm stoc la sfârșitul lui dec 2025 · perioada 2025-12. Ce relație e între ele?",
+  "context": "Valori identice, dar IGI descrie cifra drept cumulat de la 2022, Eurostat drept stoc la final de lună – conflict de concept · Unde se vede: C10-nat: IGI – Analiza 2025 („permise emise/re-emise de la începutul conflictului”) · C10-ref: migr_asytpsm stoc la sfârșitul lui dec 2025",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "url_canal": null,
+  "tabel_sau_pagina": "C10-nat: IGI – Analiza 2025 („permise emise/re-emise de la începutul conflictului”) · C10-ref: migr_asytpsm stoc la sfârșitul lui dec 2025"
+ },
+ {
+  "id": "K-023",
+  "sarcina": "K",
+  "set": "final",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Cifra 1: 201 · data.gov.ro, foaia CA · perioada 2026-10 · eticheta publicării: „Cereri de azil, toate cetățeniile (flux lunar)”. Cifra 2: 360 · migr_asyappctzm, TOTAL · perioada 2026-10. Ce relație e între ele?",
+  "context": "Unde se vede: CA-2026-10: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2026-10: Eurostat migr_asyappctzm, TOTAL",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari",
+  "tabel_sau_pagina": "CA-2026-10: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2026-10: Eurostat migr_asyappctzm, TOTAL"
+ },
+ {
+  "id": "K-024",
+  "sarcina": "K",
+  "set": "final",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Cifra 1: 3 · data.gov.ro, foaia CA · perioada 2025-03 · eticheta publicării: „Cereri de azil, toate cetățeniile (flux lunar)”. Cifra 2: 130 · migr_asyappctzm, TOTAL · perioada 2025-03. Ce relație e între ele?",
+  "context": "Unde se vede: CA-2025-03: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2025-03: Eurostat migr_asyappctzm, TOTAL",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari",
+  "tabel_sau_pagina": "CA-2025-03: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2025-03: Eurostat migr_asyappctzm, TOTAL"
+ },
+ {
+  "id": "K-025",
+  "sarcina": "K",
+  "set": "final",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Cifra 1: 1 · data.gov.ro, foaia CA · perioada 2025-06 · eticheta publicării: „Cereri de azil, toate cetățeniile (flux lunar)”. Cifra 2: 135 · migr_asyappctzm, TOTAL · perioada 2025-06. Ce relație e între ele?",
+  "context": "Unde se vede: CA-2025-06: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2025-06: Eurostat migr_asyappctzm, TOTAL",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari",
+  "tabel_sau_pagina": "CA-2025-06: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2025-06: Eurostat migr_asyappctzm, TOTAL"
+ },
+ {
+  "id": "K-026",
+  "sarcina": "K",
+  "set": "final",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Cifra 1: 527 · data.gov.ro, foaia CA · perioada 2026-08 · eticheta publicării: „Cereri de azil, toate cetățeniile (flux lunar)”. Cifra 2: 525 · migr_asyappctzm, TOTAL · perioada 2026-08. Ce relație e între ele?",
+  "context": "Unde se vede: CA-2026-08: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2026-08: Eurostat migr_asyappctzm, TOTAL",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari",
+  "tabel_sau_pagina": "CA-2026-08: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2026-08: Eurostat migr_asyappctzm, TOTAL"
+ },
+ {
+  "id": "K-027",
+  "sarcina": "K",
+  "set": "final",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Cifra 1: 61 · INS – Recensământul 2021, tabel 1.18 · perioada 2021-12/2022-01 · eticheta publicării: „Apatrizi, autodeclarați la recensământ”. Cifra 2: 297 · Eurostat migr_pop1ctz (STLS), date transmise de INS · perioada 2021-12/2022-01. Ce relație e între ele?",
+  "context": "Același producător (INS), două cifre de ~4,9× diferență la o lună distanță; concepte nedocumentate în ambele publicații · Unde se vede: C13-nat: INS – Recensământul 2021, tabel 1.18 · C13-ref: Eurostat migr_pop1ctz (STLS), date transmise de INS",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "url_canal": null,
+  "tabel_sau_pagina": "C13-nat: INS – Recensământul 2021, tabel 1.18 · C13-ref: Eurostat migr_pop1ctz (STLS), date transmise de INS"
+ },
+ {
+  "id": "K-028",
+  "sarcina": "K",
+  "set": "final",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Cifra 1: 1 · data.gov.ro, foaia CA · perioada 2025-09 · eticheta publicării: „Cereri de azil, toate cetățeniile (flux lunar)”. Cifra 2: 80 · migr_asyappctzm, TOTAL · perioada 2025-09. Ce relație e între ele?",
+  "context": "Unde se vede: CA-2025-09: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2025-09: Eurostat migr_asyappctzm, TOTAL",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari",
+  "tabel_sau_pagina": "CA-2025-09: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2025-09: Eurostat migr_asyappctzm, TOTAL"
+ },
+ {
+  "id": "K-029",
+  "sarcina": "K",
+  "set": "final",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Cifra 1: 2 · data.gov.ro, foaia CA · perioada 2025-08 · eticheta publicării: „Cereri de azil, toate cetățeniile (flux lunar)”. Cifra 2: 55 · migr_asyappctzm, TOTAL · perioada 2025-08. Ce relație e între ele?",
+  "context": "Unde se vede: CA-2025-08: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2025-08: Eurostat migr_asyappctzm, TOTAL",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari",
+  "tabel_sau_pagina": "CA-2025-08: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2025-08: Eurostat migr_asyappctzm, TOTAL"
+ },
+ {
+  "id": "K-030",
+  "sarcina": "K",
+  "set": "final",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Cifra 1: 37 · IGI – data.gov.ro, Σ 12 fișiere lunare · perioada 2025 · eticheta publicării: „Cereri de azil, total anual”. Cifra 2: 1.185 · Σ lunar migr_asyappctzm – TOTAL · perioada 2025. Ce relație e între ele?",
+  "context": "Foaia CA = doar cetățeni ucraineni (confirmat de Analiza IGI 2025: 37 cereri UA); vs Eurostat UA = 35. Definiția lipsește din fișier · Unde se vede: C06-nat: IGI – data.gov.ro, Σ 12 fișiere lunare · C06-ref: Σ lunar migr_asyappctzm – TOTAL",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "url_canal": null,
+  "tabel_sau_pagina": "C06-nat: IGI – data.gov.ro, Σ 12 fișiere lunare · C06-ref: Σ lunar migr_asyappctzm – TOTAL"
+ },
+ {
+  "id": "K-031",
+  "sarcina": "K",
+  "set": "final",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Cifra 1: 5 · data.gov.ro, foaia CA · perioada 2026-01 · eticheta publicării: „Cereri de azil, toate cetățeniile (flux lunar)”. Cifra 2: 80 · migr_asyappctzm, TOTAL · perioada 2026-01. Ce relație e între ele?",
+  "context": "Unde se vede: CA-2026-01: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2026-01: Eurostat migr_asyappctzm, TOTAL",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari",
+  "tabel_sau_pagina": "CA-2026-01: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2026-01: Eurostat migr_asyappctzm, TOTAL"
+ },
+ {
+  "id": "K-032",
+  "sarcina": "K",
+  "set": "final",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Cifra 1: 6 · data.gov.ro, foaia CA · perioada 2025-05 · eticheta publicării: „Cereri de azil, toate cetățeniile (flux lunar)”. Cifra 2: 150 · migr_asyappctzm, TOTAL · perioada 2025-05. Ce relație e între ele?",
+  "context": "Unde se vede: CA-2025-05: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2025-05: Eurostat migr_asyappctzm, TOTAL",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari",
+  "tabel_sau_pagina": "CA-2025-05: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2025-05: Eurostat migr_asyappctzm, TOTAL"
+ },
+ {
+  "id": "K-033",
+  "sarcina": "K",
+  "set": "final",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Cifra 1: 4 · data.gov.ro, foaia CA · perioada 2025-12 · eticheta publicării: „Cereri de azil, toate cetățeniile (flux lunar)”. Cifra 2: 105 · migr_asyappctzm, TOTAL · perioada 2025-12. Ce relație e între ele?",
+  "context": "Unde se vede: CA-2025-12: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2025-12: Eurostat migr_asyappctzm, TOTAL",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari",
+  "tabel_sau_pagina": "CA-2025-12: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2025-12: Eurostat migr_asyappctzm, TOTAL"
+ },
+ {
+  "id": "K-034",
+  "sarcina": "K",
+  "set": "final",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Cifra 1: 223.808 · IGI – comunicat 14.09.2026 („înregistrați de la izbucnirea conflictului”) · perioada 2026-08/09 · eticheta publicării: „Beneficiari de protecție temporară, stoc la sfârșitul perioadei”. Cifra 2: 222.825 · migr_asytpsm stoc aug 2026 · perioada 2026-08/09. Ce relație e între ele?",
+  "context": "Cumulat vs stoc – concepte diferite, titlul comunicatului sugerează stoc · Unde se vede: C11-nat: IGI – comunicat 14.09.2026 („înregistrați de la izbucnirea conflictului”) · C11-ref: migr_asytpsm stoc aug 2026",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "url_canal": null,
+  "tabel_sau_pagina": "C11-nat: IGI – comunicat 14.09.2026 („înregistrați de la izbucnirea conflictului”) · C11-ref: migr_asytpsm stoc aug 2026"
+ },
+ {
+  "id": "K-035",
+  "sarcina": "K",
+  "set": "final",
+  "criteriu": "KG · relația dintre două cifre",
+  "element": "Cifra 1: 31 · data.gov.ro, foaia CA · perioada 2026-07 · eticheta publicării: „Cereri de azil, toate cetățeniile (flux lunar)”. Cifra 2: 30 · migr_asyappctzm, TOTAL · perioada 2026-07. Ce relație e între ele?",
+  "context": "Unde se vede: CA-2026-07: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2026-07: Eurostat migr_asyappctzm, TOTAL",
+  "optiuni": [
+   "coerente (același concept, diferență mică)",
+   "contradicție (același concept, diferență > 5%)",
+   "conflict de concept (aceeași cifră, etichete diferite)",
+   "subpopulație nedeclarată",
+   "necomparabile (concepte diferite, documentate)",
+   "dovezi insuficiente"
+  ],
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari",
+  "tabel_sau_pagina": "CA-2026-07: XLSX lunar IGI, foaia CA, coloana totalului (data.gov.ro) · ES-T-2026-07: Eurostat migr_asyappctzm, TOTAL"
+ }
+]

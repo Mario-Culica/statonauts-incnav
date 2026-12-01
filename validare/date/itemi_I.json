@@ -1,0 +1,454 @@
+[
+ {
+  "id": "I-EX-1",
+  "sarcina": "I",
+  "set": "antrenament",
+  "criteriu": "Invizibilitate · statistică × motiv",
+  "element": "S4 (beneficiari de protecție internațională, stoc) · tipul „2 publicare”: e invizibilă din acest motiv?",
+  "context": "Eurostat are stocul (migr_resvalid), transmis de IGI; nicio sursă națională nu îl publică.",
+  "optiuni": [
+   "da, invizibilă din acest motiv",
+   "parțial",
+   "nu",
+   "dovezi insuficiente"
+  ],
+  "raspuns_exercitiu": "da, invizibilă din acest motiv",
+  "explicatie_exercitiu": "Statistica e produsă, dar nepublicată național: invizibilitate de publicare."
+ },
+ {
+  "id": "I-EX-2",
+  "sarcina": "I",
+  "set": "antrenament",
+  "criteriu": "Invizibilitate · statistică × motiv",
+  "element": "S6 (apatrizi) · tipul „7 temporală”: e invizibilă din acest motiv?",
+  "context": "Singura sursă națională e recensământul din 2021.",
+  "optiuni": [
+   "da, invizibilă din acest motiv",
+   "parțial",
+   "nu",
+   "dovezi insuficiente"
+  ],
+  "raspuns_exercitiu": "da, invizibilă din acest motiv",
+  "explicatie_exercitiu": "O cifră o dată la zece ani e prea veche pentru majoritatea nevoilor."
+ },
+ {
+  "id": "I-001",
+  "sarcina": "I",
+  "set": "final",
+  "criteriu": "Invizibilitate · statistică × motiv",
+  "element": "S1 (solicitanți de azil (cereri, flux)) · tipul „3 acoperire”: e statistica invizibilă din acest motiv, pentru utilizatorii ei?",
+  "context": "Deficitul calculat automat nu se arată până la blocare. Răspunde din sursele publice (data.gov.ro, igi.mai.gov.ro, INS).",
+  "optiuni": [
+   "da, invizibilă din acest motiv",
+   "parțial",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "I-002",
+  "sarcina": "I",
+  "set": "final",
+  "criteriu": "Invizibilitate · statistică × motiv",
+  "element": "S6 (apatrizi (stoc)) · tipul „3 acoperire”: e statistica invizibilă din acest motiv, pentru utilizatorii ei?",
+  "context": "Deficitul calculat automat nu se arată până la blocare. Răspunde din sursele publice (data.gov.ro, igi.mai.gov.ro, INS).",
+  "optiuni": [
+   "da, invizibilă din acest motiv",
+   "parțial",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "I-003",
+  "sarcina": "I",
+  "set": "final",
+  "criteriu": "Invizibilitate · statistică × motiv",
+  "element": "S2 (decizii în primă instanță) · tipul „4 semantică”: e statistica invizibilă din acest motiv, pentru utilizatorii ei?",
+  "context": "Deficitul calculat automat nu se arată până la blocare. Răspunde din sursele publice (data.gov.ro, igi.mai.gov.ro, INS).",
+  "optiuni": [
+   "da, invizibilă din acest motiv",
+   "parțial",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "I-004",
+  "sarcina": "I",
+  "set": "final",
+  "criteriu": "Invizibilitate · statistică × motiv",
+  "element": "S6 (apatrizi (stoc)) · tipul „9 reutilizare”: e statistica invizibilă din acest motiv, pentru utilizatorii ei?",
+  "context": "Deficitul calculat automat nu se arată până la blocare. Răspunde din sursele publice (data.gov.ro, igi.mai.gov.ro, INS).",
+  "optiuni": [
+   "da, invizibilă din acest motiv",
+   "parțial",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "I-005",
+  "sarcina": "I",
+  "set": "final",
+  "criteriu": "Invizibilitate · statistică × motiv",
+  "element": "S6 (apatrizi (stoc)) · tipul „2 publicare”: e statistica invizibilă din acest motiv, pentru utilizatorii ei?",
+  "context": "Deficitul calculat automat nu se arată până la blocare. Răspunde din sursele publice (data.gov.ro, igi.mai.gov.ro, INS).",
+  "optiuni": [
+   "da, invizibilă din acest motiv",
+   "parțial",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "I-006",
+  "sarcina": "I",
+  "set": "final",
+  "criteriu": "Invizibilitate · statistică × motiv",
+  "element": "S5 (beneficiari de protecție temporară (stoc)) · tipul „3 acoperire”: e statistica invizibilă din acest motiv, pentru utilizatorii ei?",
+  "context": "Deficitul calculat automat nu se arată până la blocare. Răspunde din sursele publice (data.gov.ro, igi.mai.gov.ro, INS).",
+  "optiuni": [
+   "da, invizibilă din acest motiv",
+   "parțial",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "I-007",
+  "sarcina": "I",
+  "set": "final",
+  "criteriu": "Invizibilitate · statistică × motiv",
+  "element": "S1 (solicitanți de azil (cereri, flux)) · tipul „4 semantică”: e statistica invizibilă din acest motiv, pentru utilizatorii ei?",
+  "context": "Deficitul calculat automat nu se arată până la blocare. Răspunde din sursele publice (data.gov.ro, igi.mai.gov.ro, INS).",
+  "optiuni": [
+   "da, invizibilă din acest motiv",
+   "parțial",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "I-008",
+  "sarcina": "I",
+  "set": "final",
+  "criteriu": "Invizibilitate · statistică × motiv",
+  "element": "S3 (solicitanți de azil (cereri în curs, stoc)) · tipul „4 semantică”: e statistica invizibilă din acest motiv, pentru utilizatorii ei?",
+  "context": "Deficitul calculat automat nu se arată până la blocare. Răspunde din sursele publice (data.gov.ro, igi.mai.gov.ro, INS).",
+  "optiuni": [
+   "da, invizibilă din acest motiv",
+   "parțial",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "I-009",
+  "sarcina": "I",
+  "set": "final",
+  "criteriu": "Invizibilitate · statistică × motiv",
+  "element": "S2 (decizii în primă instanță) · tipul „3 acoperire”: e statistica invizibilă din acest motiv, pentru utilizatorii ei?",
+  "context": "Deficitul calculat automat nu se arată până la blocare. Răspunde din sursele publice (data.gov.ro, igi.mai.gov.ro, INS).",
+  "optiuni": [
+   "da, invizibilă din acest motiv",
+   "parțial",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "I-010",
+  "sarcina": "I",
+  "set": "final",
+  "criteriu": "Invizibilitate · statistică × motiv",
+  "element": "S1 (solicitanți de azil (cereri, flux)) · tipul „2 publicare”: e statistica invizibilă din acest motiv, pentru utilizatorii ei?",
+  "context": "Deficitul calculat automat nu se arată până la blocare. Răspunde din sursele publice (data.gov.ro, igi.mai.gov.ro, INS).",
+  "optiuni": [
+   "da, invizibilă din acest motiv",
+   "parțial",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "I-011",
+  "sarcina": "I",
+  "set": "final",
+  "criteriu": "Invizibilitate · statistică × motiv",
+  "element": "S2 (decizii în primă instanță) · tipul „2 publicare”: e statistica invizibilă din acest motiv, pentru utilizatorii ei?",
+  "context": "Deficitul calculat automat nu se arată până la blocare. Răspunde din sursele publice (data.gov.ro, igi.mai.gov.ro, INS).",
+  "optiuni": [
+   "da, invizibilă din acest motiv",
+   "parțial",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "I-012",
+  "sarcina": "I",
+  "set": "final",
+  "criteriu": "Invizibilitate · statistică × motiv",
+  "element": "S3 (solicitanți de azil (cereri în curs, stoc)) · tipul „5 descoperire”: e statistica invizibilă din acest motiv, pentru utilizatorii ei?",
+  "context": "Deficitul calculat automat nu se arată până la blocare. Răspunde din sursele publice (data.gov.ro, igi.mai.gov.ro, INS).",
+  "optiuni": [
+   "da, invizibilă din acest motiv",
+   "parțial",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "I-013",
+  "sarcina": "I",
+  "set": "final",
+  "criteriu": "Invizibilitate · statistică × motiv",
+  "element": "S4 (beneficiari de protecție internațională (stoc)) · tipul „2 publicare”: e statistica invizibilă din acest motiv, pentru utilizatorii ei?",
+  "context": "Deficitul calculat automat nu se arată până la blocare. Răspunde din sursele publice (data.gov.ro, igi.mai.gov.ro, INS).",
+  "optiuni": [
+   "da, invizibilă din acest motiv",
+   "parțial",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "I-014",
+  "sarcina": "I",
+  "set": "final",
+  "criteriu": "Invizibilitate · statistică × motiv",
+  "element": "S3 (solicitanți de azil (cereri în curs, stoc)) · tipul „2 publicare”: e statistica invizibilă din acest motiv, pentru utilizatorii ei?",
+  "context": "Deficitul calculat automat nu se arată până la blocare. Răspunde din sursele publice (data.gov.ro, igi.mai.gov.ro, INS).",
+  "optiuni": [
+   "da, invizibilă din acest motiv",
+   "parțial",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "I-015",
+  "sarcina": "I",
+  "set": "final",
+  "criteriu": "Invizibilitate · statistică × motiv",
+  "element": "S2 (decizii în primă instanță) · tipul „9 reutilizare”: e statistica invizibilă din acest motiv, pentru utilizatorii ei?",
+  "context": "Deficitul calculat automat nu se arată până la blocare. Răspunde din sursele publice (data.gov.ro, igi.mai.gov.ro, INS).",
+  "optiuni": [
+   "da, invizibilă din acest motiv",
+   "parțial",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "I-016",
+  "sarcina": "I",
+  "set": "final",
+  "criteriu": "Invizibilitate · statistică × motiv",
+  "element": "S1 (solicitanți de azil (cereri, flux)) · tipul „7 temporală”: e statistica invizibilă din acest motiv, pentru utilizatorii ei?",
+  "context": "Deficitul calculat automat nu se arată până la blocare. Răspunde din sursele publice (data.gov.ro, igi.mai.gov.ro, INS).",
+  "optiuni": [
+   "da, invizibilă din acest motiv",
+   "parțial",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "I-017",
+  "sarcina": "I",
+  "set": "final",
+  "criteriu": "Invizibilitate · statistică × motiv",
+  "element": "S6 (apatrizi (stoc)) · tipul „7 temporală”: e statistica invizibilă din acest motiv, pentru utilizatorii ei?",
+  "context": "Deficitul calculat automat nu se arată până la blocare. Răspunde din sursele publice (data.gov.ro, igi.mai.gov.ro, INS).",
+  "optiuni": [
+   "da, invizibilă din acest motiv",
+   "parțial",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "I-018",
+  "sarcina": "I",
+  "set": "final",
+  "criteriu": "Invizibilitate · statistică × motiv",
+  "element": "S4 (beneficiari de protecție internațională (stoc)) · tipul „5 descoperire”: e statistica invizibilă din acest motiv, pentru utilizatorii ei?",
+  "context": "Deficitul calculat automat nu se arată până la blocare. Răspunde din sursele publice (data.gov.ro, igi.mai.gov.ro, INS).",
+  "optiuni": [
+   "da, invizibilă din acest motiv",
+   "parțial",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "I-019",
+  "sarcina": "I",
+  "set": "final",
+  "criteriu": "Invizibilitate · statistică × motiv",
+  "element": "S5 (beneficiari de protecție temporară (stoc)) · tipul „10 interpretare”: e statistica invizibilă din acest motiv, pentru utilizatorii ei?",
+  "context": "Deficitul calculat automat nu se arată până la blocare. Răspunde din sursele publice (data.gov.ro, igi.mai.gov.ro, INS).",
+  "optiuni": [
+   "da, invizibilă din acest motiv",
+   "parțial",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "I-020",
+  "sarcina": "I",
+  "set": "final",
+  "criteriu": "Invizibilitate · statistică × motiv",
+  "element": "S2 (decizii în primă instanță) · tipul „10 interpretare”: e statistica invizibilă din acest motiv, pentru utilizatorii ei?",
+  "context": "Deficitul calculat automat nu se arată până la blocare. Răspunde din sursele publice (data.gov.ro, igi.mai.gov.ro, INS).",
+  "optiuni": [
+   "da, invizibilă din acest motiv",
+   "parțial",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "I-021",
+  "sarcina": "I",
+  "set": "final",
+  "criteriu": "Invizibilitate · statistică × motiv",
+  "element": "S6 (apatrizi (stoc)) · tipul „8 granularitate”: e statistica invizibilă din acest motiv, pentru utilizatorii ei?",
+  "context": "Deficitul calculat automat nu se arată până la blocare. Răspunde din sursele publice (data.gov.ro, igi.mai.gov.ro, INS).",
+  "optiuni": [
+   "da, invizibilă din acest motiv",
+   "parțial",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "I-022",
+  "sarcina": "I",
+  "set": "final",
+  "criteriu": "Invizibilitate · statistică × motiv",
+  "element": "S3 (solicitanți de azil (cereri în curs, stoc)) · tipul „9 reutilizare”: e statistica invizibilă din acest motiv, pentru utilizatorii ei?",
+  "context": "Deficitul calculat automat nu se arată până la blocare. Răspunde din sursele publice (data.gov.ro, igi.mai.gov.ro, INS).",
+  "optiuni": [
+   "da, invizibilă din acest motiv",
+   "parțial",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "I-023",
+  "sarcina": "I",
+  "set": "final",
+  "criteriu": "Invizibilitate · statistică × motiv",
+  "element": "S5 (beneficiari de protecție temporară (stoc)) · tipul „7 temporală”: e statistica invizibilă din acest motiv, pentru utilizatorii ei?",
+  "context": "Deficitul calculat automat nu se arată până la blocare. Răspunde din sursele publice (data.gov.ro, igi.mai.gov.ro, INS).",
+  "optiuni": [
+   "da, invizibilă din acest motiv",
+   "parțial",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "I-024",
+  "sarcina": "I",
+  "set": "final",
+  "criteriu": "Invizibilitate · statistică × motiv",
+  "element": "S3 (solicitanți de azil (cereri în curs, stoc)) · tipul „8 granularitate”: e statistica invizibilă din acest motiv, pentru utilizatorii ei?",
+  "context": "Deficitul calculat automat nu se arată până la blocare. Răspunde din sursele publice (data.gov.ro, igi.mai.gov.ro, INS).",
+  "optiuni": [
+   "da, invizibilă din acest motiv",
+   "parțial",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "I-025",
+  "sarcina": "I",
+  "set": "final",
+  "criteriu": "Invizibilitate · statistică × motiv",
+  "element": "S4 (beneficiari de protecție internațională (stoc)) · tipul „10 interpretare”: e statistica invizibilă din acest motiv, pentru utilizatorii ei?",
+  "context": "Deficitul calculat automat nu se arată până la blocare. Răspunde din sursele publice (data.gov.ro, igi.mai.gov.ro, INS).",
+  "optiuni": [
+   "da, invizibilă din acest motiv",
+   "parțial",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "I-026",
+  "sarcina": "I",
+  "set": "final",
+  "criteriu": "Invizibilitate · statistică × motiv",
+  "element": "S2 (decizii în primă instanță) · tipul „7 temporală”: e statistica invizibilă din acest motiv, pentru utilizatorii ei?",
+  "context": "Deficitul calculat automat nu se arată până la blocare. Răspunde din sursele publice (data.gov.ro, igi.mai.gov.ro, INS).",
+  "optiuni": [
+   "da, invizibilă din acest motiv",
+   "parțial",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "I-027",
+  "sarcina": "I",
+  "set": "final",
+  "criteriu": "Invizibilitate · statistică × motiv",
+  "element": "S5 (beneficiari de protecție temporară (stoc)) · tipul „2 publicare”: e statistica invizibilă din acest motiv, pentru utilizatorii ei?",
+  "context": "Deficitul calculat automat nu se arată până la blocare. Răspunde din sursele publice (data.gov.ro, igi.mai.gov.ro, INS).",
+  "optiuni": [
+   "da, invizibilă din acest motiv",
+   "parțial",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "I-028",
+  "sarcina": "I",
+  "set": "final",
+  "criteriu": "Invizibilitate · statistică × motiv",
+  "element": "S4 (beneficiari de protecție internațională (stoc)) · tipul „3 acoperire”: e statistica invizibilă din acest motiv, pentru utilizatorii ei?",
+  "context": "Deficitul calculat automat nu se arată până la blocare. Răspunde din sursele publice (data.gov.ro, igi.mai.gov.ro, INS).",
+  "optiuni": [
+   "da, invizibilă din acest motiv",
+   "parțial",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "I-029",
+  "sarcina": "I",
+  "set": "final",
+  "criteriu": "Invizibilitate · statistică × motiv",
+  "element": "S3 (solicitanți de azil (cereri în curs, stoc)) · tipul „3 acoperire”: e statistica invizibilă din acest motiv, pentru utilizatorii ei?",
+  "context": "Deficitul calculat automat nu se arată până la blocare. Răspunde din sursele publice (data.gov.ro, igi.mai.gov.ro, INS).",
+  "optiuni": [
+   "da, invizibilă din acest motiv",
+   "parțial",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "I-030",
+  "sarcina": "I",
+  "set": "final",
+  "criteriu": "Invizibilitate · statistică × motiv",
+  "element": "S5 (beneficiari de protecție temporară (stoc)) · tipul „6 accesibilitate”: e statistica invizibilă din acest motiv, pentru utilizatorii ei?",
+  "context": "Deficitul calculat automat nu se arată până la blocare. Răspunde din sursele publice (data.gov.ro, igi.mai.gov.ro, INS).",
+  "optiuni": [
+   "da, invizibilă din acest motiv",
+   "parțial",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ }
+]

@@ -1,6 +1,6 @@
-"""Construiește aplicația (analysis/app/index.html) din analysis/out/results.json.
+"""Builds the app (analysis/app/index.html) from analysis/out/results.json.
 
-Rulare: python3 analysis/build_app.py   (după analysis/pipeline.py)
+Run: python3 analysis/build_app.py   (after analysis/pipeline.py)
 """
 import json, os
 
@@ -8,7 +8,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 R = json.load(open("analysis/out/results.json", encoding="utf-8"))
 
-# Notele de dovezi din coding sheet, în engleză pentru juriu (aceeași informație ca în CSV).
+# Evidence notes from the coding sheet, in English for the jury (same information as in the CSV).
 NOTES = {
     "S1": {"INS_census": "Census 2021 has no protection-status variable.", "INS_TEMPO": "No TEMPO table on asylum (search of all table names).",
            "IGI_web": "Press release 20.01.2026: 1,200 applications in 2025; Analiza 2025: 1,199.",
@@ -45,7 +45,7 @@ import csv as _csv
 R["stats"] = json.load(open("analysis/statistica/rezultate.json", encoding="utf-8"))
 R["h2_countries"] = [{k: r[k] for k in ("tara", "pondere_scaderi", "raport_stoc_cumul", "scaderi", "tranzitii")}
                      for r in _csv.DictReader(open("analysis/statistica/H2_tari_stoc_vs_cumul.csv", encoding="utf-8"))]
-# ---- rezultate din analizele extinse (EDA, ML, NLP, țări, accesibilitate) ----
+# ---- results of the extended analyses (EDA, ML, NLP, countries, accessibility) ----
 R["eda"] = json.load(open("analysis/eda/eda_rezultate.json", encoding="utf-8"))
 R["ml"] = json.load(open("analysis/ml/ml_rezultate.json", encoding="utf-8"))
 R["nlp"] = json.load(open("analysis/nlp/nlp_rezultate.json", encoding="utf-8"))
@@ -84,7 +84,13 @@ R["stats"]["H2_tari"] = R.get("h2_countries", [])
 R["validitate"] = json.load(open("analysis/validitate/validitate_rezultate.json", encoding="utf-8"))
 R["validitate_tari"] = [{k: r[k] for k in ("tara", "compozit", "IQ.SPI.OVRL", "IQ.SPI.PIL2", "NSO_publica")}
                         for r in _csv.DictReader(open("analysis/validitate/V1_tari_incnav_vs_SPI.csv", encoding="utf-8"))]
-# exploratorul de dovezi: fișier separat (servit lângă pagină, încărcat cu fetch)
+# ---- methodology v2.2 (primary) headline, read from analysis/v2/rezultate_v2.json ----
+# The rest of the app runs the v1 engine; its scores are shown as the "v1 baseline".
+_v2 = json.load(open("analysis/v2/rezultate_v2.json", encoding="utf-8"))
+R["v22"] = {"countries": {c: {"score": t["scor"], "indicators": t["indicatori"], "mc90": t["monte_carlo_90"],
+                              "p_above_50": t["P_peste_50"], "baseline_v1": t["baseline_v1"]}
+                          for c, t in _v2["tari"].items()}}
+# evidence explorer: separate file (served next to the page, loaded with fetch)
 _ev = []
 for r in _csv.DictReader(open("_evidenta/inventar_dovezi.csv", encoding="utf-8-sig")):
     _ev.append({k: r.get(k, "") for k in ("id", "dimension", "source_org", "product_title", "product_type", "url", "original_format",

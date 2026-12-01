@@ -1,0 +1,12 @@
+{
+ "integrate_exit": 0,
+ "tests": "35 din 35 teste trec",
+ "identical_results_per_country": {
+  "RO": true,
+  "BG": true,
+  "PL": true
+ },
+ "identical_integration": true,
+ "seconds": 429,
+ "error": ""
+}

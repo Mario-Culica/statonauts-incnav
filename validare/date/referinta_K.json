@@ -1,0 +1,282 @@
+{
+ "K-001": {
+  "cod_ai": "subpopulație nedeclarată",
+  "eticheta_echipei": "subpopulație nedeclarată",
+  "perechea": [
+   "CA-2026-05",
+   "ES-T-2026-05"
+  ]
+ },
+ "K-002": {
+  "cod_ai": "coerente (același concept, diferență mică)",
+  "eticheta_echipei": "coerente (același concept, diferență mică)",
+  "perechea": [
+   "C05-nat",
+   "C05-ref"
+  ]
+ },
+ "K-003": {
+  "cod_ai": "contradicție (același concept, diferență > 5%)",
+  "eticheta_echipei": "contradicție (același concept, diferență > 5%)",
+  "perechea": [
+   "C09-nat",
+   "C09-ref"
+  ]
+ },
+ "K-004": {
+  "cod_ai": "necomparabile (concepte diferite, documentate)",
+  "eticheta_echipei": "necomparabile (concepte diferite, documentate)",
+  "perechea": [
+   "C12-nat",
+   "C12-ref"
+  ]
+ },
+ "K-005": {
+  "cod_ai": "subpopulație nedeclarată",
+  "eticheta_echipei": "subpopulație nedeclarată",
+  "perechea": [
+   "CA-2025-01",
+   "ES-T-2025-01"
+  ]
+ },
+ "K-006": {
+  "cod_ai": "coerente (același concept, diferență mică)",
+  "eticheta_echipei": "coerente (același concept, diferență mică)",
+  "perechea": [
+   "C02-nat",
+   "C02-ref"
+  ]
+ },
+ "K-007": {
+  "cod_ai": "coerente (același concept, diferență mică)",
+  "eticheta_echipei": "coerente (același concept, diferență mică)",
+  "perechea": [
+   "C08-nat",
+   "C08-ref"
+  ]
+ },
+ "K-008": {
+  "cod_ai": "subpopulație nedeclarată",
+  "eticheta_echipei": "subpopulație nedeclarată",
+  "perechea": [
+   "CA-2025-07",
+   "ES-T-2025-07"
+  ]
+ },
+ "K-009": {
+  "cod_ai": "subpopulație nedeclarată",
+  "eticheta_echipei": "subpopulație nedeclarată",
+  "perechea": [
+   "CA-2026-09",
+   "ES-T-2026-09"
+  ]
+ },
+ "K-010": {
+  "cod_ai": "subpopulație nedeclarată",
+  "eticheta_echipei": "subpopulație nedeclarată",
+  "perechea": [
+   "CA-2026-04",
+   "ES-T-2026-04"
+  ]
+ },
+ "K-011": {
+  "cod_ai": "subpopulație nedeclarată",
+  "eticheta_echipei": "subpopulație nedeclarată",
+  "perechea": [
+   "CA-2025-11",
+   "ES-T-2025-11"
+  ]
+ },
+ "K-012": {
+  "cod_ai": "coerente (același concept, diferență mică)",
+  "eticheta_echipei": "coerente (același concept, diferență mică)",
+  "perechea": [
+   "C01-nat",
+   "C01-ref"
+  ]
+ },
+ "K-013": {
+  "cod_ai": "subpopulație nedeclarată",
+  "eticheta_echipei": "subpopulație nedeclarată",
+  "perechea": [
+   "CA-2026-02",
+   "ES-T-2026-02"
+  ]
+ },
+ "K-014": {
+  "cod_ai": "coerente (același concept, diferență mică)",
+  "eticheta_echipei": "coerente (același concept, diferență mică)",
+  "perechea": [
+   "C04-nat",
+   "C04-ref"
+  ]
+ },
+ "K-015": {
+  "cod_ai": "subpopulație nedeclarată",
+  "eticheta_echipei": "subpopulație nedeclarată",
+  "perechea": [
+   "CA-2025-10",
+   "ES-T-2025-10"
+  ]
+ },
+ "K-016": {
+  "cod_ai": "subpopulație nedeclarată",
+  "eticheta_echipei": "subpopulație nedeclarată",
+  "perechea": [
+   "CA-2026-03",
+   "ES-T-2026-03"
+  ]
+ },
+ "K-017": {
+  "cod_ai": "coerente (același concept, diferență mică)",
+  "eticheta_echipei": "coerente (același concept, diferență mică)",
+  "perechea": [
+   "C03-nat",
+   "C03-ref"
+  ]
+ },
+ "K-018": {
+  "cod_ai": "subpopulație nedeclarată",
+  "eticheta_echipei": "subpopulație nedeclarată",
+  "perechea": [
+   "CA-2026-06",
+   "ES-T-2026-06"
+  ]
+ },
+ "K-019": {
+  "cod_ai": "subpopulație nedeclarată",
+  "eticheta_echipei": "subpopulație nedeclarată",
+  "perechea": [
+   "CA-2025-04",
+   "ES-T-2025-04"
+  ]
+ },
+ "K-020": {
+  "cod_ai": "subpopulație nedeclarată",
+  "eticheta_echipei": "subpopulație nedeclarată",
+  "perechea": [
+   "CA-2025-02",
+   "ES-T-2025-02"
+  ]
+ },
+ "K-021": {
+  "cod_ai": "subpopulație nedeclarată",
+  "eticheta_echipei": "subpopulație nedeclarată",
+  "perechea": [
+   "C07-nat",
+   "C07-ref"
+  ]
+ },
+ "K-022": {
+  "cod_ai": "conflict de concept (aceeași cifră, etichete diferite)",
+  "eticheta_echipei": "conflict de concept (aceeași cifră, etichete diferite)",
+  "perechea": [
+   "C10-nat",
+   "C10-ref"
+  ]
+ },
+ "K-023": {
+  "cod_ai": "subpopulație nedeclarată",
+  "eticheta_echipei": "subpopulație nedeclarată",
+  "perechea": [
+   "CA-2026-10",
+   "ES-T-2026-10"
+  ]
+ },
+ "K-024": {
+  "cod_ai": "subpopulație nedeclarată",
+  "eticheta_echipei": "subpopulație nedeclarată",
+  "perechea": [
+   "CA-2025-03",
+   "ES-T-2025-03"
+  ]
+ },
+ "K-025": {
+  "cod_ai": "subpopulație nedeclarată",
+  "eticheta_echipei": "subpopulație nedeclarată",
+  "perechea": [
+   "CA-2025-06",
+   "ES-T-2025-06"
+  ]
+ },
+ "K-026": {
+  "cod_ai": "coerente (același concept, diferență mică)",
+  "eticheta_echipei": "coerente (același concept, diferență mică)",
+  "perechea": [
+   "CA-2026-08",
+   "ES-T-2026-08"
+  ]
+ },
+ "K-027": {
+  "cod_ai": "necomparabile (concepte diferite, documentate)",
+  "eticheta_echipei": "necomparabile (concepte diferite, documentate)",
+  "perechea": [
+   "C13-nat",
+   "C13-ref"
+  ]
+ },
+ "K-028": {
+  "cod_ai": "subpopulație nedeclarată",
+  "eticheta_echipei": "subpopulație nedeclarată",
+  "perechea": [
+   "CA-2025-09",
+   "ES-T-2025-09"
+  ]
+ },
+ "K-029": {
+  "cod_ai": "subpopulație nedeclarată",
+  "eticheta_echipei": "subpopulație nedeclarată",
+  "perechea": [
+   "CA-2025-08",
+   "ES-T-2025-08"
+  ]
+ },
+ "K-030": {
+  "cod_ai": "subpopulație nedeclarată",
+  "eticheta_echipei": "subpopulație nedeclarată",
+  "perechea": [
+   "C06-nat",
+   "C06-ref"
+  ]
+ },
+ "K-031": {
+  "cod_ai": "subpopulație nedeclarată",
+  "eticheta_echipei": "subpopulație nedeclarată",
+  "perechea": [
+   "CA-2026-01",
+   "ES-T-2026-01"
+  ]
+ },
+ "K-032": {
+  "cod_ai": "subpopulație nedeclarată",
+  "eticheta_echipei": "subpopulație nedeclarată",
+  "perechea": [
+   "CA-2025-05",
+   "ES-T-2025-05"
+  ]
+ },
+ "K-033": {
+  "cod_ai": "subpopulație nedeclarată",
+  "eticheta_echipei": "subpopulație nedeclarată",
+  "perechea": [
+   "CA-2025-12",
+   "ES-T-2025-12"
+  ]
+ },
+ "K-034": {
+  "cod_ai": "conflict de concept (aceeași cifră, etichete diferite)",
+  "eticheta_echipei": "necomparabile (concepte diferite, documentate)",
+  "perechea": [
+   "C11-nat",
+   "C11-ref"
+  ]
+ },
+ "K-035": {
+  "cod_ai": "coerente (același concept, diferență mică)",
+  "eticheta_echipei": "coerente (același concept, diferență mică)",
+  "perechea": [
+   "CA-2026-07",
+   "ES-T-2026-07"
+  ]
+ }
+}

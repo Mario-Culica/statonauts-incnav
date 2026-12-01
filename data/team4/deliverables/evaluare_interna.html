@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ro"><head><meta charset="utf-8"><title>Statonauts · Evaluare internă după grila de jurizare</title>
+<html lang="en"><head><meta charset="utf-8"><title>Statonauts · Internal assessment against the jury scoring sheet</title>
 <style>
 @page{size:A4;margin:16mm 15mm 16mm 15mm}
 *{box-sizing:border-box}
@@ -22,140 +22,141 @@ tr.tot td{font-weight:800;border-top:2px solid #10242A}
 .foot{margin-top:16px;color:#4F656C;font-size:8.6pt;border-top:1px solid #D3DEE1;padding-top:6px}
 b.k{color:#B4361B}
 </style></head><body>
-<h1>Evaluare internă după grila de jurizare</h1>
-<p class="sub">Statonauts · UNHCR Datathon 2026 · IncNav Data Dissemination · pilot România · 29.11.2026</p>
-<p class="note"><b>Ce este acest document:</b> o estimare internă, făcută din perspectiva unui evaluator exigent, pentru echipă. Nu e o predicție și nu e scorul oficial; juriul poate nota diferit. Grila oficială dă ponderi doar pe criterii (25 / 35 / 20 / 20, bonus până la +5), nu pe întrebările din interiorul lor.</p>
+<h1>Internal assessment against the jury scoring sheet</h1>
+<p class="sub">Statonauts · UNHCR Datathon 2026 · IncNav Data Dissemination · Romania pilot · 29.11.2026</p>
+<p class="note"><b>What this document is:</b> an internal estimate, made from the perspective of a demanding assessor, for the team. It is not a prediction and not the official score; the jury may score differently. The official sheet gives weights only to the criteria (25 / 35 / 20 / 20, bonus up to +5), not to the questions within them.</p>
+<p class="note"><b>Dated 29.11.2026, before methodology v2.</b> The scores quoted below (49.8, interval 39.7–58.8, Bulgaria 53.4, Poland 76.5, the path from 49.8 to 100) are the <b>v1 baseline</b>. The current primary result is methodology v2.2 (1 Dec 2026): Romania 35.5 (90% interval 19.2–51.4; I1 58.4, I2 36.8, I3 11.4), Bulgaria 43.0, Poland 68.3; path 35.5 → 86.3 (12 proposals) → 92.7 (14) → 100 (18). Earlier versions: v1 49.8, v2 45.7, v2.1 43.7.</p>
 
-<h2>Pe scurt</h2>
+<h2>In brief</h2>
 <table>
-<tr><th>Criteriu</th><th class="n">Maxim</th><th class="n">Nota acum</th><th class="n">Cu ce mai e de făcut</th></tr>
-<tr><td>1. Validitate conceptuală</td><td class="n">25</td><td class="n">21</td><td class="n">22–23</td></tr>
-<tr><td>2. Robustețe metodologică</td><td class="n">35</td><td class="n">29</td><td class="n">31–32</td></tr>
-<tr><td>3. Reproductibilitate și scalabilitate</td><td class="n">20</td><td class="n">18</td><td class="n">19</td></tr>
-<tr><td>4. Claritate și prezentare</td><td class="n">20</td><td class="n">16</td><td class="n">18</td></tr>
-<tr><td>Bonus: extindere la alte dimensiuni</td><td class="n">5</td><td class="n">3,5</td><td class="n">4</td></tr>
+<tr><th>Criterion</th><th class="n">Maximum</th><th class="n">Score now</th><th class="n">With what remains to be done</th></tr>
+<tr><td>1. Conceptual validity</td><td class="n">25</td><td class="n">21</td><td class="n">22–23</td></tr>
+<tr><td>2. Methodological robustness</td><td class="n">35</td><td class="n">29</td><td class="n">31–32</td></tr>
+<tr><td>3. Reproducibility and scalability</td><td class="n">20</td><td class="n">18</td><td class="n">19</td></tr>
+<tr><td>4. Clarity and presentation</td><td class="n">20</td><td class="n">16</td><td class="n">18</td></tr>
+<tr><td>Bonus: extension to other dimensions</td><td class="n">5</td><td class="n">3.5</td><td class="n">4</td></tr>
 <tr class="tot"><td>Total</td><td class="n">105</td><td class="n">≈ 87</td><td class="n">≈ 94–96</td></tr>
 </table>
 
 <div class="crit">
-<h2>1. Validitate conceptuală <span class="sc">21 / 25</span></h2>
-<h3>Ce avem</h3>
+<h2>1. Conceptual validity <span class="sc">21 / 25</span></h2>
+<h3>What we have</h3>
 <ul>
-<li>Măsurăm exact definiția dimensiunii din documentul oficial (Background paper, p. 2): publicare la timp, accesibilă, documentată, defalcată și cu protecția datelor. Legătura e explicată punct cu punct în <code>CODEBOOK.md</code>.</li>
-<li>Cele 6 statistici sunt alese pe conceptele EGRISS, pentru populațiile vizate: refugiați, solicitanți de azil, protecție temporară, apatrizi.</li>
-<li>Granița cu celelalte dimensiuni IncNav e explicită: un arbore de decizie separă „Producție” de „Diseminare”.</li>
-<li>Testele pe sisteme ipotetice arată că indicatorii reacționează logic (de exemplu, dacă nu se publică nimic, scorul e 0).</li>
+<li>We measure exactly the definition of the dimension in the official document (Background paper, p. 2): timely, accessible, documented, disaggregated release, with data protection. The link is explained point by point in <code>CODEBOOK.md</code>.</li>
+<li>The 6 statistics are chosen on EGRISS concepts, for the populations concerned: refugees, asylum seekers, temporary protection, stateless persons.</li>
+<li>The boundary with the other IncNav dimensions is explicit: a decision tree separates “Production” from “Dissemination”.</li>
+<li>Tests on hypothetical systems show that the indicators respond logically (for example, if nothing is published, the score is 0).</li>
 </ul>
-<h3>Ce lipsește</h3>
+<h3>What is missing</h3>
 <ul>
-<li>Nu a confirmat nimeni din afară că alegerea celor 6 statistici e potrivită.</li>
-<li>D1 (disponibilitatea) se apropie de dimensiunea „Producție”. E explicat în documente, dar nu și în prezentare.</li>
+<li>No one outside the team has confirmed that the choice of the 6 statistics is appropriate.</li>
+<li>D1 (availability) comes close to the “Production” dimension. This is explained in the documents, but not in the presentation.</li>
 </ul>
-<h3>Cum creștem</h3>
+<h3>How we improve</h3>
 <ul>
-<li>O părere scurtă de la mentoră sau de la un expert EGRISS despre lista de statistici (+1).</li>
-<li>O propoziție în prezentare: „datele sunt produse, merg la Eurostat, deci penalizăm publicarea, nu producția”.</li>
-</ul>
-</div>
-
-<div class="crit">
-<h2>2. Robustețe metodologică <span class="sc">29 / 35</span></h2>
-<p>E criteriul cu cea mai mare pondere. Aici câștigăm sau pierdem cele mai multe puncte.</p>
-<h3>Ce avem</h3>
-<ul>
-<li>Definiții, numărători și reguli de codare scrise pentru fiecare componentă.</li>
-<li>Fiecare prag e etichetat ca standard, convenție sau judecată: nimic nu e prezentat drept „calibrat”.</li>
-<li>Standardele sunt aplicate corect: conceptele IRRS, IROSS §338 și plafonul ODIN (fișa ODD 17.18.1).</li>
-<li>Incertitudinea e raportată: intervalul 39,7–58,8 și o probabilitate de circa 50% să fim „ridicat”.</li>
-<li>Auditul propriu a găsit 34 de probleme; afirmațiile prea puternice au fost retrase.</li>
-<li>„Nepublicat” e separat de 0 peste tot; celulele mici sunt semnalate („do no harm”).</li>
-<li>Surse alternative (UNHCR, SEIS, DGASPC, ANOFM) și o verificare automată a coerenței textelor oficiale.</li>
-</ul>
-<h3>Ce lipsește</h3>
-<ul>
-<li><b class="k">Nu avem încă a doua codare umană.</b> Codarea României a făcut-o o singură persoană, iar trecerea a doua a fost asistată de AI. Un juriu atent va întreba „ar obține altcineva același scor?” și acum nu putem răspunde.</li>
-<li>Extragerea automată din texte nu e validată de oameni.</li>
-<li>Două limite sunt doar declarate, nu rezolvate: celulele „necunoscut” sunt trecute ca 0, iar nu avem un cod pentru suprimarea justificată a celulelor mici.</li>
-</ul>
-<h3>Cum creștem</h3>
-<ul>
-<li><b>A doua codare umană</b> (sarcina E din laboratorul de validare, 35–55 de minute): +2. E cel mai mare câștig rămas.</li>
-<li>Sarcinile A–D din laborator, pentru validarea extragerii din texte: +1.</li>
-<li>Cele două limite implementate ca analiză de sensibilitate (interval minim–maxim pentru celulele necunoscute și un cod „protejat”), fără a schimba scorul principal de 49,8.</li>
+<li>A short opinion from the mentor or an EGRISS expert on the list of statistics (+1).</li>
+<li>One sentence in the presentation: “the data are produced and go to Eurostat, so we penalise publication, not production”.</li>
 </ul>
 </div>
 
 <div class="crit">
-<h2>3. Reproductibilitate și scalabilitate <span class="sc">18 / 20</span></h2>
-<h3>Ce avem</h3>
+<h2>2. Methodological robustness <span class="sc">29 / 35</span></h2>
+<p>This is the criterion with the largest weight. This is where we gain or lose the most points.</p>
+<h3>What we have</h3>
 <ul>
-<li>Testat de la zero: clonă nouă, arhiva din Release, o singură comandă. Rezultatul e identic.</li>
-<li>Fiecare cifră are o sursă; fiecare fișier are amprentă SHA-256.</li>
-<li>Testele automate trec 23 din 23 (pagina de audit) și 11 din 11 (pagina de reproducere).</li>
-<li>Pilot pe Bulgaria (53,4) și Polonia (76,5) cu metoda neschimbată, plus un șablon pas cu pas pentru o țară nouă.</li>
-<li>Verificare automată pe 31 de țări UE/SEE.</li>
+<li>Definitions, numerators and coding rules written for each component.</li>
+<li>Each threshold is labelled as a standard, a convention or a judgement: nothing is presented as “calibrated”.</li>
+<li>The standards are applied correctly: the IRRS concepts, IROSS §338 and the ODIN cap (SDG 17.18.1 metadata sheet).</li>
+<li>Uncertainty is reported: the interval 39.7–58.8 and a probability of about 50% of being “high” (v1 baseline; v2.2: 19.2–51.4, “high” or above in 7% of simulations).</li>
+<li>Our own audit found 34 problems; over-strong claims were withdrawn.</li>
+<li>“Not published” is kept separate from 0 everywhere; small cells are flagged (“do no harm”).</li>
+<li>Alternative sources (UNHCR, SEIS, DGASPC, ANOFM) and an automatic coherence check of the official texts.</li>
 </ul>
-<h3>Ce lipsește</h3>
+<h3>What is missing</h3>
 <ul>
-<li>Codarea pilotului e asistată de AI și preliminară.</li>
-<li>Nu am testat pe Linux și nici pe alte versiuni de Python.</li>
+<li><b class="k">We do not yet have the second human coding.</b> Romania was coded by a single person, and the second pass was AI-assisted. A careful jury will ask “would someone else get the same score?”, and right now we cannot answer.</li>
+<li>The automatic extraction from texts is not validated by people.</li>
+<li>Two limits are only declared, not resolved: “unknown” cells are entered as 0, and we have no code for justified suppression of small cells.</li>
 </ul>
-<h3>Cum creștem</h3>
-<ul><li>Verificarea pilotului de către un om (40–60 de minute): +1. Atunci criteriul e aproape maxim.</li></ul>
-</div>
-
-<div class="crit">
-<h2>4. Claritate și prezentare <span class="sc">16 / 20</span></h2>
-<h3>Ce avem</h3>
+<h3>How we improve</h3>
 <ul>
-<li>Prezentare RO/EN cu 17 slide-uri, timpi și note pentru vorbitor.</li>
-<li>Poveste clară: un scor, un diagnostic, o constatare centrală (fișierul IGI) și un drum de la 49,8 la 100.</li>
-<li>Graficul IGI vs Eurostat pe 22 de luni e acum pe slide.</li>
-<li>Fișa și justificarea au câte o pagină fiecare.</li>
-<li>Videoclip de prezentare a aplicației, cu narațiune și subtitrare în română.</li>
-</ul>
-<h3>Ce lipsește</h3>
-<ul>
-<li><b class="k">Prezentarea n-a fost repetată cu cronometrul.</b> 17 slide-uri în 15 minute e strâns, iar depășirea timpului se penalizează direct la „comunicat clar în timpul disponibil”.</li>
-<li>Pilotul nu apare încă nici în fișa de o pagină, nici în prezentare.</li>
-<li>E mult material, iar juriul se poate pierde în el.</li>
-</ul>
-<h3>Cum creștem</h3>
-<ul>
-<li><b>Repetiția cronometrată</b> (+1). Dacă iese peste 14 minute, tăiem 2–3 slide-uri.</li>
-<li>Pilotul în fișă, în justificare și pe slide-ul „Orice țară”, plus legături spre pilot din meniul site-ului (+1).</li>
-<li>Videoclipul și în engleză, pentru juriu.</li>
+<li><b>The second human coding</b> (task E in the validation lab, 35–55 minutes): +2. This is the largest remaining gain.</li>
+<li>Tasks A–D in the lab, to validate the extraction from texts: +1.</li>
+<li>The two limits implemented as a sensitivity analysis (a minimum–maximum interval for unknown cells and a “protected” code), without changing the main score of 49.8 (v1 baseline).</li>
 </ul>
 </div>
 
 <div class="crit">
-<h2>Bonus · extindere la alte dimensiuni <span class="sc">3,5 / 5</span></h2>
-<h3>Ce avem</h3>
+<h2>3. Reproducibility and scalability <span class="sc">18 / 20</span></h2>
+<h3>What we have</h3>
 <ul>
-<li>Indicatorul „Data Use” testat pe documente: 3 din 4 strategii naționale folosesc statistici despre aceste populații.</li>
-<li>Scurte evaluări pentru „Participare”, „Producție”, „Guvernanță” și „Finanțare”, cu sursele și limitele lor.</li>
+<li>Tested from scratch: a fresh clone, the Release archive, a single command. The result is identical.</li>
+<li>Every figure has a source; every file has a SHA-256 fingerprint.</li>
+<li>The automated tests pass 23 of 23 (audit page) and 11 of 11 (reproduction page), counts at 29.11.2026.</li>
+<li>Pilot on Bulgaria (53.4) and Poland (76.5) (v1 baseline; v2.2: 43.0 and 68.3) with the method unchanged, plus a step-by-step template for a new country.</li>
+<li>Automatic check on 31 EU/EEA countries.</li>
 </ul>
-<h3>Ce lipsește</h3>
-<ul><li>„Data Use” nu e validat de oameni (sarcina B din laborator).</li></ul>
-<h3>Cum creștem</h3>
-<ul><li>Sarcina B, aproximativ 15 minute (+0,5).</li></ul>
+<h3>What is missing</h3>
+<ul>
+<li>The pilot coding is AI-assisted and preliminary.</li>
+<li>We have not tested on Linux or on other Python versions.</li>
+</ul>
+<h3>How we improve</h3>
+<ul><li>A person checks the pilot (40–60 minutes): +1. The criterion is then close to the maximum.</li></ul>
+</div>
+
+<div class="crit">
+<h2>4. Clarity and presentation <span class="sc">16 / 20</span></h2>
+<h3>What we have</h3>
+<ul>
+<li>A RO/EN presentation with 17 slides, timings and speaker notes.</li>
+<li>A clear story: one score, one diagnostic, one central finding (the IGI file) and a path from 49.8 to 100 (v1 baseline; v2.2: from 35.5 to 100).</li>
+<li>The 22-month IGI vs Eurostat chart is now on a slide.</li>
+<li>The card and the rationale are one page each.</li>
+<li>A video presenting the app, with narration and Romanian subtitles.</li>
+</ul>
+<h3>What is missing</h3>
+<ul>
+<li><b class="k">The presentation has not been rehearsed against the clock.</b> 17 slides in 15 minutes is tight, and running over time is penalised directly under “communicated clearly within the time available”.</li>
+<li>The pilot does not yet appear in the one-page card or in the presentation.</li>
+<li>There is a lot of material, and the jury may get lost in it.</li>
+</ul>
+<h3>How we improve</h3>
+<ul>
+<li><b>The timed rehearsal</b> (+1). If it runs over 14 minutes, we cut 2–3 slides.</li>
+<li>The pilot in the card, in the rationale and on the “Any country” slide, plus links to the pilot from the site menu (+1).</li>
+<li>The video in English too, for the jury.</li>
+</ul>
+</div>
+
+<div class="crit">
+<h2>Bonus · extension to other dimensions <span class="sc">3.5 / 5</span></h2>
+<h3>What we have</h3>
+<ul>
+<li>The “Data Use” indicator tested on documents: 3 of 4 national strategies use statistics on these populations.</li>
+<li>Short assessments for “Participation”, “Production”, “Governance” and “Financing”, with their sources and limits.</li>
+</ul>
+<h3>What is missing</h3>
+<ul><li>“Data Use” is not validated by people (task B in the lab).</li></ul>
+<h3>How we improve</h3>
+<ul><li>Task B, about 15 minutes (+0.5).</li></ul>
 </div>
 
 <div class="box crit">
-<h3 style="margin-top:0">Concluzie și plan</h3>
-<p style="margin:4px 0">Tot ce se putea face din documente și cod e făcut. Cele 7–9 puncte rămase țin în mare parte de <b>oameni</b>:</p>
+<h3 style="margin-top:0">Conclusion and plan</h3>
+<p style="margin:4px 0">Everything that could be done from documents and code is done. The remaining 7–9 points depend mostly on <b>people</b>:</p>
 <table style="margin:4px 0 2px">
-<tr><th>Sarcină</th><th>Cine</th><th class="n">Timp</th><th class="n">Câștig estimat</th></tr>
-<tr><td>A doua codare a României (laborator, sarcina E)</td><td>un coleg</td><td class="n">35–55 min</td><td class="n">+2</td></tr>
-<tr><td>Validarea extragerii din texte (sarcinile A–D)</td><td>tu și un coleg</td><td class="n">≈ 40 min</td><td class="n">+1</td></tr>
-<tr><td>Verificarea pilotului Bulgaria–Polonia</td><td>oricine din echipă</td><td class="n">40–60 min</td><td class="n">+1</td></tr>
-<tr><td>Repetiția cronometrată a prezentării</td><td>toată echipa</td><td class="n">≈ 1 oră</td><td class="n">+1</td></tr>
-<tr><td>Validarea „Data Use” (sarcina B)</td><td>un coleg</td><td class="n">≈ 15 min</td><td class="n">+0,5</td></tr>
-<tr><td>Expert pentru lista de statistici</td><td>mentora</td><td class="n">—</td><td class="n">+1</td></tr>
-<tr><td>Pilotul în fișă, justificare și prezentare; cele două limite ca sensibilitate</td><td>Claude (automat)</td><td class="n">—</td><td class="n">+1–2</td></tr>
+<tr><th>Task</th><th>Who</th><th class="n">Time</th><th class="n">Estimated gain</th></tr>
+<tr><td>The second coding of Romania (lab, task E)</td><td>a colleague</td><td class="n">35–55 min</td><td class="n">+2</td></tr>
+<tr><td>Validating the extraction from texts (tasks A–D)</td><td>you and a colleague</td><td class="n">≈ 40 min</td><td class="n">+1</td></tr>
+<tr><td>Checking the Bulgaria–Poland pilot</td><td>anyone on the team</td><td class="n">40–60 min</td><td class="n">+1</td></tr>
+<tr><td>The timed rehearsal of the presentation</td><td>the whole team</td><td class="n">≈ 1 hour</td><td class="n">+1</td></tr>
+<tr><td>Validating “Data Use” (task B)</td><td>a colleague</td><td class="n">≈ 15 min</td><td class="n">+0.5</td></tr>
+<tr><td>An expert on the list of statistics</td><td>the mentor</td><td class="n">—</td><td class="n">+1</td></tr>
+<tr><td>The pilot in the card, rationale and presentation; the two limits as sensitivity</td><td>Claude (automated)</td><td class="n">—</td><td class="n">+1–2</td></tr>
 </table>
-<p style="margin:6px 0 0">Pornirea laboratorului de validare: <code>bash run_annotation.sh</code>, apoi <code>http://localhost:8770/validare/</code>. Instrucțiunile complete sunt în <code>HUMAN_TASKS_START_HERE.md</code>.</p>
+<p style="margin:6px 0 0">Starting the validation lab: <code>bash run_annotation.sh</code>, then <code>http://localhost:8770/validare/</code>. The full instructions are in <code>HUMAN_TASKS_START_HERE.md</code>.</p>
 </div>
 
-<p class="foot">Documente de sprijin în repository: <code>data/team4/deliverables/FINAL_SCORING_MATRIX.md</code> (dovezile pe fiecare întrebare din grilă), <code>POINT_LOSS_REGISTER.md</code>, <code>JURY_DEFENCE.md</code>, <code>PILOT_INTERNATIONAL.md</code>. Estimare internă a echipei, nu scor oficial.</p>
+<p class="foot">Supporting documents in the repository: <code>data/team4/deliverables/FINAL_SCORING_MATRIX.md</code> (the evidence for each question on the sheet), <code>POINT_LOSS_REGISTER.md</code>, <code>JURY_DEFENCE.md</code>, <code>PILOT_INTERNATIONAL.md</code>. The team's internal estimate, not an official score.</p>
 </body></html>

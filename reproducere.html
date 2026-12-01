@@ -1,4 +1,4 @@
-<!doctype html><html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Reproducere · Statonauts</title><meta name="description" content="Reface în browser scorul României (3 indicatori, 7 componente), simularea Monte Carlo și verificarea amprentelor SHA-256, fără nicio instalare."><meta name="theme-color" content="#103c3b"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="public.css"><link rel="stylesheet" href="modern.css"><link rel="stylesheet" href="assistant.css">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Reproduction · Statonauts</title><meta name="description" content="Recomputes Romania's score in the browser (methodology v2.2 primary, and the v1 baseline with 3 indicators and 7 components), the Monte Carlo simulation and the SHA-256 fingerprint check, with no installation."><meta name="theme-color" content="#103c3b"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="public.css"><link rel="stylesheet" href="modern.css"><link rel="stylesheet" href="assistant.css">
 <style>
 .rp-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .rp-list li{display:grid;grid-template-columns:34px 1fr auto;gap:12px;align-items:start;background:var(--surface,#fff);border:1px solid var(--line,#dce5e6);border-radius:16px;padding:14px 16px}
@@ -9,19 +9,20 @@
 .rp-sum{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(22px,2.6vw,32px);margin:0 0 16px}
 .rp-bar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:0 0 18px}
 #rpFiles{margin-top:10px;font-size:14px;color:var(--muted,#5b7074)}
-</style></head><body><a class="skip" href="#content">Sari la conținut</a><header class="site-header"><a class="wordmark" href="index.html"><span class="logo" aria-hidden="true">s·</span>statonauts</a><nav aria-label="Navigare principală"><a href="index.html" >Acasă</a><a href="explorator.html" >Explorator</a><a href="laborator.html" >Laborator Statonauts</a><a href="analiza.html">Analiza completă</a><a href="surse.html" >Surse</a><a href="metodologie.html" >Metodologie</a><a href="politici.html" >Propuneri</a><a href="ua.html" lang="uk">UA · EN</a></nav></header><main id="content">
-<section class="page-intro"><div class="overline">REPRODUCERE · FĂRĂ INSTALARE</div><h1>Nu ne crede pe cuvânt.<br><em>Refă calculul aici.</em></h1><p>Pagina citește fișierele publicate din proiect și refă, în browserul tău, scorul (cei 3 indicatori și cele 7 componente D1–D7), simularea Monte Carlo, efectul celor 12 intervenții și amprentele SHA-256 ale fișierelor. Nimic nu e scris de mână în rezultate: fiecare cifră de mai jos e calculată acum.</p></section>
-<section class="page-section"><div class="rp-bar"><button class="button" id="rpRun">Rulează verificarea</button><span id="rpStatus" role="status">Pornește automat la deschidere.</span></div><p class="rp-sum" id="rpSum" aria-live="polite"></p><ol class="rp-list" id="rpList"></ol><p id="rpFiles"></p>
-<p class="footnote">Ce rulează: <code>team4-engine.js</code> (motorul aplicației, pe <code>data/team4/analysis/out/results.json</code>), <code>scripts/sensibilitate_plafon_odin.js</code> (20.000 de simulări, sămânța 2026) și registrul <code>data/provenance.json</code>. Amprentele fișierelor text se calculează cu sfârșit de linie LF, ca în git. Același calcul, din linie de comandă: <code>node tests/team4.test.cjs</code> și <code>bash data/team4/run_all.sh</code> (vezi <a href="data/team4/DATE_BRUTE.md">DATE_BRUTE.md</a>).</p></section>
-</main><footer class="site-footer"><div><a class="wordmark" href="index.html">statonauts</a><p>Date care fac oamenii vizibili.</p></div><div><span>UNHCR Datathon 2026 · România</span><p>Analiză exploratorie independentă.</p><a href="data/provenance.json">Proveniența fișierelor</a><br><a href="juriu.html" lang="en">For the jury</a> · <a href="reproducere.html">Reproducere</a> · <a href="audit.html">Audit</a> · <a href="pilot.html">Pilot internațional</a> · <a href="validare/">Validare umană</a></div></footer>
+</style></head><body><a class="skip" href="#content">Skip to content</a><header class="site-header"><a class="wordmark" href="index.html"><span class="logo" aria-hidden="true">s·</span>statonauts</a><nav aria-label="Main navigation"><a href="index.html" >Home</a><a href="explorator.html" >Explorer</a><a href="laborator.html" >Statonauts Lab</a><a href="analiza.html">Analysis</a><a href="surse.html" >Sources</a><a href="metodologie.html" >Methodology</a><a href="politici.html" >Proposals</a><a href="incnavx.html">IncNav-X</a><a href="ua.html" lang="uk">UA · EN</a></nav></header><main id="content">
+<section class="page-intro"><div class="overline">REPRODUCTION · NO INSTALLATION</div><h1>Don't take our word for it.<br><em>Redo the calculation here.</em></h1><p>The page reads the project's published files and recomputes, in your browser, the score (the 3 indicators and the 7 components D1–D7), the Monte Carlo simulation, the effect of the interventions and the SHA-256 fingerprints of the files. Nothing in the results is typed by hand: every figure below is calculated now. The primary result is methodology v2.2 (Romania 35.5); the checks marked “v1 baseline” reproduce the earlier version (49.8), kept for comparison.</p></section>
+<section class="page-section"><div class="rp-bar"><button class="button" id="rpRun">Run the check</button><span id="rpStatus" role="status">Starts automatically on opening.</span></div><p class="rp-sum" id="rpSum" aria-live="polite"></p><ol class="rp-list" id="rpList"></ol><p id="rpFiles"></p>
+<p class="footnote">What runs: <code>team4-engine-v2.js</code> (methodology v2.2, on <code>data/team4/analysis/v2/coduri_v2.json</code>, compared with <code>rezultate_v2.json</code>), <code>team4-engine.js</code> (the v1 baseline app engine, on <code>data/team4/analysis/out/results.json</code>), <code>scripts/sensibilitate_plafon_odin.js</code> (v1 baseline, 20,000 simulations, seed 2026) and the register <code>data/provenance.json</code>. Text-file fingerprints are computed with LF line endings, as in git. The same calculation from the command line: <code>node tests/team4.test.cjs</code> and <code>bash data/team4/run_all.sh</code> (see <a href="data/team4/DATE_BRUTE.md">DATE_BRUTE.md</a>).</p></section>
+</main><footer class="site-footer"><div><a class="wordmark" href="index.html">statonauts</a><p>Data that make people visible.</p></div><div><span>UNHCR Datathon 2026 · Romania</span><p>Independent exploratory analysis.</p><a href="data/provenance.json">File provenance</a><br><a href="juriu.html" lang="en">For the jury</a> · <a href="reproducere.html">Reproduction</a> · <a href="audit.html">Audit</a> · <a href="pilot.html">International pilot</a> · <a href="validare/">Human validation</a></div></footer>
 <script src="team4-engine.js"></script>
+<script src="team4-engine-v2.js"></script>
 <script src="scripts/sensibilitate_plafon_odin.js"></script>
 <script>
 (function () {
   'use strict';
   var list = document.getElementById('rpList'), sum = document.getElementById('rpSum'), status = document.getElementById('rpStatus'), files = document.getElementById('rpFiles');
   var TEXT = ['.csv', '.md', '.json', '.py', '.txt', '.html', '.htm', '.ipynb', '.sh', '.js', '.css', '.xml', '.svg'];
-  var fmt = function (x) { return String(x).replace('.', ','); };
+  var fmt = function (x) { return String(x); };
   function item(ok, title, detail, value) {
     var li = document.createElement('li'); li.className = ok === null ? '' : ok ? 'rp-ok' : 'rp-bad';
     li.innerHTML = '<span class="rp-ic" aria-hidden="true">' + (ok === null ? '…' : ok ? '✓' : '✗') + '</span><div><b></b><small></small></div><span class="rp-val"></span>';
@@ -35,7 +36,7 @@
     return out.slice(0, j).buffer;
   }
   async function go() {
-    list.innerHTML = ''; sum.textContent = ''; files.textContent = ''; status.textContent = 'Se calculează…';
+    list.innerHTML = ''; sum.textContent = ''; files.textContent = ''; status.textContent = 'Calculating…';
     var pass = 0, total = 0; var t = function (ok) { total++; if (ok) pass++; };
     try {
       var D = await (await fetch('data/team4/analysis/out/results.json', { cache: 'no-store' })).json();
@@ -44,25 +45,34 @@
       var okInd = Object.keys(exp).every(function (k) { return ind[k] === exp[k]; });
       var expG = { I1: 58.4, I2: 45.2, I3: 48.4 }, gr = r.groups || {};
       var okG = Object.keys(expG).every(function (k) { return gr[k] === expG[k]; });
-      t(item(okG, 'Cei 3 indicatori, din componentele lor', 'I1 = media D1, D7 · I2 = media D2, D5, D6 · I3 = media D3, D4. Scorul rămâne media celor 7 componente.', Object.keys(expG).map(function (k) { return k + ' ' + fmt(gr[k]); }).join(' · ')));
-      t(item(okInd, 'Componentele D1–D7, din fișa de codare', 'Motorul aplicației recalculează fiecare indicator din results.json.', Object.keys(exp).map(function (k) { return k + ' ' + fmt(ind[k]); }).join(' · ')));
-      t(item(r.d3raw === 100 && ind.D3 === 66.7, 'Plafonul ODIN pe D3', 'Actualitatea calculată (100) e plafonată la disponibilitate (D1).', 'calculat ' + fmt(r.d3raw) + ' → ' + fmt(ind.D3)));
-      var dim = +r.dim.toFixed(1); t(item(dim === 49.8, 'Scorul dimensiunii', 'Media cu ponderi egale a celor 7 componente ale celor 3 indicatori.', fmt(dim) + ' / 100'));
+      t(item(okG, 'v1 baseline · The 3 indicators, from their components', 'I1 = mean of D1, D7 · I2 = mean of D2, D5, D6 · I3 = mean of D3, D4. In v1 the score stays the mean of the 7 components.', Object.keys(expG).map(function (k) { return k + ' ' + fmt(gr[k]); }).join(' · ')));
+      t(item(okInd, 'v1 baseline · Components D1–D7, from the coding sheet', 'The app engine recalculates each indicator from results.json.', Object.keys(exp).map(function (k) { return k + ' ' + fmt(ind[k]); }).join(' · ')));
+      t(item(r.d3raw === 100 && ind.D3 === 66.7, 'v1 baseline · The ODIN cap on D3', 'The calculated timeliness (100) is capped at availability (D1).', 'calculated ' + fmt(r.d3raw) + ' → ' + fmt(ind.D3)));
+      var dim = +r.dim.toFixed(1); t(item(dim === 49.8, 'v1 baseline · Dimension score', 'Equal-weight mean of the 7 components of the 3 indicators (v2.2 primary: 35.5, checked below).', fmt(dim) + ' / 100'));
       var vals = Object.keys(ind).map(function (k) { return k === 'D3' ? r.d3raw : ind[k]; }), unc = Math.round(vals.reduce(function (a, b) { return a + b; }, 0) / vals.length * 10) / 10;
       var uncRef = (D.sensitivity.d3_cap_odin && D.sensitivity.d3_cap_odin.dimension_without_cap != null) ? D.sensitivity.d3_cap_odin.dimension_without_cap : D.sensitivity.dimension_mean_equal_weights;
-      t(item(unc === uncRef, 'Fără plafon, reproduce arhiva echipei', 'Rezultatul original al pipeline-ului Python, înainte de plafon (câmpul d3_cap_odin din results.json, regenerat la auditul din 28.11.2026).', fmt(unc) + ' = ' + fmt(uncRef)));
+      t(item(unc === uncRef, 'v1 baseline · Without the cap, reproduces the team archive', 'The original result of the Python pipeline, before the cap (the d3_cap_odin field in results.json, regenerated at the 28.11.2026 audit).', fmt(unc) + ' = ' + fmt(uncRef)));
       var cohCsv = await (await fetch('data/team4/analysis/out/coherence_checks.csv', { cache: 'no-store' })).text();
       var pts = cohCsv.trim().split(/\r?\n/).slice(1).map(function (l) { var c = l.match(/(".*?"|[^,]*)(,|$)/g).map(function (x) { return x.replace(/,$/, ''); }); return +c[8]; });
       var sameCoh = pts.length === COH.length && pts.every(function (p, i) { return p === COH[i]; });
-      t(item(sameCoh && Math.abs(D1 - ind.D1) < 0.05, 'Intrările simulării = datele publicate', 'Punctele celor 13 verificări de coerență și D1 din script corespund fișierelor.', pts.length + ' verificări, D1 ' + fmt(D1.toFixed(1))));
+      t(item(sameCoh && Math.abs(D1 - ind.D1) < 0.05, 'v1 baseline · Simulation inputs = published data', 'The points of the 13 coherence checks and D1 in the script match the files.', pts.length + ' checks, D1 ' + fmt(D1.toFixed(1))));
       var mc = rezultat.cu_plafon_ODIN.monte_carlo, ph = +(mc.categorii['ridicat'] + mc.categorii['foarte ridicat']).toFixed(2);
-      t(item(mc.p05 === 39.7 && mc.p95 === 58.8, 'Monte Carlo, 20.000 de simulări', 'Ponderi Dirichlet, praguri ±5, coduri parțiale ±0,25, sămânța 2026.', 'interval 90%: ' + fmt(mc.p05) + '–' + fmt(mc.p95)));
-      t(item(ph >= 0.45 && ph <= 0.55, 'Categoria e la limită', 'Proporția simulărilor în care România iese „ridicat” sau mai bine.', 'P = ' + fmt(ph)));
+      t(item(mc.p05 === 39.7 && mc.p95 === 58.8, 'v1 baseline · Monte Carlo, 20,000 simulations', 'Dirichlet weights, thresholds ±5, partial codes ±0.25, seed 2026.', '90% interval: ' + fmt(mc.p05) + '–' + fmt(mc.p95)));
+      t(item(ph >= 0.45 && ph <= 0.55, 'v1 baseline · The category is borderline', 'The share of simulations in which Romania comes out “high” or better.', 'P = ' + fmt(ph)));
       var st = E.romania(); E.fixes.forEach(function (f) { f[3](st); }); var all = +E.score(st).dim.toFixed(1);
-      t(item(all === 100, 'Toate cele ' + E.fixes.length + ' intervenții', 'Aplicate împreună pe datele României, cu același motor (primele 12 dau 97,1; ultimele două închid golurile din D2 și D6).', '49,8 → ' + fmt(all)));
+      t(item(all === 100, 'v1 baseline · All ' + E.fixes.length + ' interventions', 'Applied together to Romania\'s data, with the same engine (the first 12 give 97.1; the last two close the gaps in D2 and D6).', '49.8 → ' + fmt(all)));
       var good = true; for (var m = 0; m < Math.pow(2, E.fixes.length); m++) { var s = E.romania(); E.fixes.forEach(function (f, i) { if (m & (1 << i)) f[3](s); }); var x = E.score(s); if (!(x.dim >= 49.8 && x.dim <= 100) || x.ind.D3 > x.ind.D1) { good = false; break; } }
-      t(item(good, 'Toate cele ' + Math.pow(2, E.fixes.length).toLocaleString('ro-RO') + ' de combinații de intervenții', 'Fiecare combinație dă un scor între 49,8 și 100, cu D3 ≤ D1.', good ? 'valide' : 'eroare'));
-      status.textContent = 'Se verifică amprentele fișierelor…';
+      t(item(good, 'v1 baseline · All ' + Math.pow(2, E.fixes.length).toLocaleString('en-GB') + ' combinations of interventions', 'Every combination gives a score between 49.8 and 100, with D3 ≤ D1.', good ? 'valid' : 'error'));
+      // methodology v2.2 (primary): recalculated in the browser from the published codes and compared with the Python output
+      var C2 = await (await fetch('data/team4/analysis/v2/coduri_v2.json', { cache: 'no-store' })).json();
+      var R2 = await (await fetch('data/team4/analysis/v2/rezultate_v2.json', { cache: 'no-store' })).json(), E2 = createTeam4EngineV2();
+      var same = ['RO', 'BG', 'PL'].every(function (c) { return E2.score(C2.tari[c]).score === R2.tari[c].scor && E2.score(C2.tari[c], { fill: 0 }).score === R2.tari[c].limite_necunoscute['necunoscut = 0'] && E2.score(C2.tari[c], { fill: 1 }).score === R2.tari[c].limite_necunoscute['necunoscut = 1']; });
+      t(item(same, 'Methodology v2.2 (primary)', 'The score, with the bounds for unknown values, recalculated in the browser for Romania, Bulgaria and Poland; identical to metodologie_v2.py.', 'RO ' + fmt(E2.score(C2.tari.RO).score) + ' · BG ' + fmt(E2.score(C2.tari.BG).score) + ' · PL ' + fmt(E2.score(C2.tari.PL).score)));
+      var bare = JSON.parse(JSON.stringify(C2.tari.RO)); bare.statistici.S3 = { p: 1, f: 0, lic: 0, t: 0, d4: { sex: 'no', age: 'no', cit: 'no', loc: 'no', dis: 'no' } };
+      var bareBG = JSON.parse(JSON.stringify(C2.tari.BG)); bareBG.statistici.S3 = bare.statistici.S3;
+      var mono = E2.score(bare).score >= E2.score(C2.tari.RO).score && E2.score(bareBG).score >= E2.score(C2.tari.BG).score && E2.score(bareBG, { conditional: true }).score < E2.score(C2.tari.BG, { conditional: true }).score;
+      t(item(mono, 'v2.2: publishing more never lowers the score', 'A new statistic, PDF only, with no licence, breakdowns or timeliness: v2.2 rises (Romania, Bulgaria); the variant on published statistics only would fall for Bulgaria (which is why it is not adopted).', 'RO ' + fmt(E2.score(C2.tari.RO).score) + ' → ' + fmt(E2.score(bare).score) + ' · BG conditional ' + fmt(E2.score(C2.tari.BG, { conditional: true }).score) + ' → ' + fmt(E2.score(bareBG, { conditional: true }).score)));
+      status.textContent = 'Checking the file fingerprints…';
       var P = await (await fetch('data/provenance.json', { cache: 'no-store' })).json(), ok = 0, bad = [];
       for (var i = 0; i < P.files.length; i++) {
         var e = P.files[i];
@@ -70,15 +80,15 @@
         catch (err) { bad.push(e.site_path); }
       }
       var edited = P.files.filter(function (f) { return !f.archive_match; }).length;
-      t(item(bad.length === 0, 'Amprentele SHA-256 ale fișierelor', 'Fiecare fișier importat se potrivește cu registrul; cele modificate au o notă cu modificarea.', ok + ' / ' + P.files.length));
-      files.textContent = (bad.length ? 'Nu se potrivesc: ' + bad.join(', ') + '. ' : '') + (P.files.length - edited) + ' fișiere identice cu arhiva echipei, ' + edited + ' modificate și notate în data/provenance.json.';
-      sum.textContent = pass === total ? 'Toate cele ' + total + ' verificări au trecut.' : pass + ' din ' + total + ' verificări au trecut.';
-      status.textContent = 'Gata · ' + new Date().toLocaleString('ro-RO');
+      t(item(bad.length === 0, 'SHA-256 file fingerprints', 'Every imported file matches the register; modified files carry a note describing the change.', ok + ' / ' + P.files.length));
+      files.textContent = (bad.length ? 'Do not match: ' + bad.join(', ') + '. ' : '') + (P.files.length - edited) + ' files identical to the team archive, ' + edited + ' modified and noted in data/provenance.json.';
+      sum.textContent = pass === total ? 'All ' + total + ' checks passed.' : pass + ' of ' + total + ' checks passed.';
+      status.textContent = 'Done · ' + new Date().toLocaleString('en-GB');
     } catch (err) {
-      sum.textContent = 'Verificarea nu a putut rula.'; status.textContent = 'Deschide aplicația prin serverul local (fișierele JSON nu se încarcă direct de pe disc). ' + (err && err.message ? err.message : '');
+      sum.textContent = 'The check could not run.'; status.textContent = 'Open the app through the local server (JSON files do not load directly from disk). ' + (err && err.message ? err.message : '');
     }
   }
   document.getElementById('rpRun').addEventListener('click', go);
-  if (window.crypto && crypto.subtle) go(); else status.textContent = 'Browserul nu permite calculul SHA-256 aici; deschide pagina prin localhost.';
+  if (window.crypto && crypto.subtle) go(); else status.textContent = 'The browser does not allow the SHA-256 calculation here; open the page through localhost.';
 })();
 </script><script src="reveal.js" defer></script><script src="data/asistent/judete.js" defer></script><script src="assistant.js" defer></script></body></html>

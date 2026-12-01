@@ -1,0 +1,242 @@
+<!doctype html><html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>IncNav-X · Statonauts</title>
+<meta name="description" content="IncNav-X: de la statistici publicate la incluziune statistică efectivă. Knowledge Graph, invizibilitate, audit adversarial, căutare centrată pe utilizator, simulator de intervenții și observator continuu, pe datele reale ale României.">
+<meta name="theme-color" content="#103c3b"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="public.css"><link rel="stylesheet" href="modern.css"><link rel="stylesheet" href="assistant.css">
+<style>
+.ix-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px;padding:8px 0}
+.ix-tabs button{font:600 14px 'Public Sans',sans-serif;padding:7px 12px;border-radius:999px;border:1px solid var(--line,#cfdcdd);background:#fff;cursor:pointer;color:#163f3e}
+.ix-tabs button[aria-selected=true]{background:#103c3b;color:#fff;border-color:#103c3b}
+.ix-p{display:none}.ix-p.on{display:block}
+.ix-q{font:700 13px 'Public Sans',sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#0b6e69;margin:0 0 6px}
+.ix-grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin:14px 0}
+.ix-card{background:#fff;border:1px solid var(--line,#dce5e6);border-radius:16px;padding:16px}
+.ix-card h3{margin:0 0 6px;font-family:Archivo,sans-serif}
+.ix-big{font:800 38px/1 Archivo,sans-serif;color:#103c3b}
+.ix-small{font-size:13px;color:#5b7074;line-height:1.45}
+.tag{display:inline-block;font:700 11px 'Public Sans';letter-spacing:.03em;padding:2px 8px;border-radius:999px;margin:0 4px 4px 0;vertical-align:middle}
+.t-emp{background:#dff3ee;color:#0b5e55}.t-ai{background:#fff1d6;color:#7a5200}.t-sim{background:#e6ecff;color:#283c8a}.t-hyp{background:#f3e5ff;color:#5a2a86}.t-pend{background:#fde4e4;color:#8a1f1f}.t-syn{background:#eee;color:#333}.t-pre{background:#fff1d6;color:#7a5200}
+table.ix{border-collapse:collapse;width:100%;font:14px 'Public Sans',sans-serif}
+table.ix th,table.ix td{border-bottom:1px solid var(--line,#dce5e6);padding:6px 8px;text-align:left;vertical-align:top}
+table.ix thead th{background:#eef3f3}
+.ix-wrap{overflow-x:auto}
+.hm td{text-align:center;font-weight:700;color:#fff;min-width:54px}
+.ix-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.ix-fix{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:4px 14px;font-size:14px}
+.ix-fix label{display:flex;gap:6px;align-items:flex-start}
+.ix-meter{height:10px;border-radius:5px;background:#e6eeee;overflow:hidden}.ix-meter i{display:block;height:100%;background:#0b6e69}
+.ix-story{counter-reset:st}.ix-story li{margin:0 0 12px;line-height:1.5}
+select.ix-sel{padding:7px;border-radius:8px;border:1px solid #b9c6c9;font:inherit;max-width:100%}
+.ok{color:#0b6e69;font-weight:700}.no{color:#a12b2b;font-weight:700}
+</style></head><body><a class="skip" href="#content">Sari la conținut</a>
+<header class="site-header"><a class="wordmark" href="index.html"><span class="logo" aria-hidden="true">s·</span>statonauts</a><nav aria-label="Navigare principală"><a href="index.html">Acasă</a><a href="explorator.html">Explorator</a><a href="laborator.html">Laborator Statonauts</a><a href="analiza.html">Analiza completă</a><a href="surse.html">Surse</a><a href="metodologie.html">Metodologie</a><a href="politici.html">Propuneri</a><a href="incnavx.html" aria-current="page">IncNav-X</a><a href="ua.html" lang="uk">UA · EN</a></nav></header>
+<main id="content">
+<section class="page-intro"><div class="overline">INCNAV-X · PROTOTIP DE CERCETARE · EXTENSIE A DIMENSIUNII DATA DISSEMINATION</div>
+<h1>Publicat nu înseamnă<br><em>inclus.</em></h1>
+<p>O populație poate exista în bazele administrative, poate fi trimisă la Eurostat și totuși să rămână invizibilă pentru cine caută cifrele acasă. IncNav-X urmărește drumul complet: <b>producție → publicare → găsire → acces → reutilizare → interpretare corectă</b>. Fiecare modul răspunde unei întrebări, pe datele reale ale României.</p>
+<p class="ix-small">Scorul principal al dimensiunii rămâne <b>v2.2: 35,5</b>. IncNav-X nu îl înlocuiește. Etichete: <span class="tag t-emp">empiric</span><span class="tag t-ai">asistat de AI</span><span class="tag t-pre">preliminar</span><span class="tag t-sim">simulat</span><span class="tag t-hyp">ipotetic</span><span class="tag t-syn">sintetic</span><span class="tag t-pend">în așteptarea validării</span>. Niciun rezultat nu e încă validat de doi oameni.</p>
+</section>
+<section class="page-section">
+<div class="ix-tabs" role="tablist" id="tabs"></div>
+<div id="status" class="ix-small">Se încarcă rezultatele…</div>
+
+<div class="ix-p" id="p-dash"></div>
+<div class="ix-p" id="p-country"></div>
+<div class="ix-p" id="p-bench"></div>
+<div class="ix-p" id="p-jury"></div>
+<div class="ix-p" id="p-story"></div>
+<div class="ix-p" id="p-kg"></div>
+<div class="ix-p" id="p-inv"></div>
+<div class="ix-p" id="p-adv"></div>
+<div class="ix-p" id="p-ret"></div>
+<div class="ix-p" id="p-twin"></div>
+<div class="ix-p" id="p-obs"></div>
+<div class="ix-p" id="p-val"></div>
+<div class="ix-p" id="p-more"></div>
+</section></main>
+<footer class="site-footer"><div><a class="wordmark" href="index.html">statonauts</a><p>Date care fac oamenii vizibili.</p></div><div><span>UNHCR Datathon 2026 · România</span><p>Analiză exploratorie independentă.</p><a href="data/team4/deliverables/INCNAVX.md">Documentația IncNav-X</a> · <a href="juriu.html" lang="en">For the jury</a> · <a href="reproducere.html">Reproducere</a> · <a href="validare/">Validare umană</a></div></footer>
+<script src="team4-engine-v2.js"></script>
+<script>
+(function () {
+  'use strict';
+  const $ = s => document.querySelector(s), esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const nf = (x, d) => x == null ? '–' : Number(x).toLocaleString('ro-RO', { minimumFractionDigits: d == null ? 1 : d, maximumFractionDigits: d == null ? 1 : d });
+  const R = 'data/team4/analysis/incnav_x/results/';
+  const TABS = [['dash', 'Tablou de bord'], ['country', 'Evaluare pe țară'], ['story', 'Cazul României'], ['kg', 'Knowledge Graph'], ['inv', 'Atlasul invizibilității'], ['adv', 'Audit adversarial'],
+    ['bench', 'Benchmark și internațional'], ['ret', 'Căutare și utilizatori'], ['twin', 'Simulator de intervenții'], ['obs', 'Observator'], ['val', 'Validare umană'], ['more', 'Metodologie, cercetare, comparații'], ['jury', 'Mod prezentare (juriu)']];
+  $('#tabs').innerHTML = TABS.map(([k, t]) => `<button role="tab" data-t="${k}" aria-selected="false">${t}</button>`).join('');
+  function show(k) { document.querySelectorAll('.ix-p').forEach(p => p.classList.toggle('on', p.id === 'p-' + k)); document.querySelectorAll('#tabs button').forEach(b => b.setAttribute('aria-selected', b.dataset.t === k)); try { history.replaceState(null, '', '#' + k); } catch (e) {} }
+  $('#tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) show(b.dataset.t); });
+  const get = n => fetch(R + n, { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(n); return r.json(); });
+  const color = v => { const a = Math.max(0, Math.min(1, v)); return `rgb(${Math.round(30 + 170 * a)},${Math.round(130 - 90 * a)},${Math.round(120 - 80 * a)})`; };
+
+  const opt = n => get(n).catch(() => null);
+  Promise.all(['summary.json', 'kg.json', 'invisibility.json', 'adversarial.json', 'retrieval.json', 'twin.json', 'twin_tables.json', 'observatory.json'].map(get)
+    .concat(['twin_ext.json', 'benchmarks.json', 'international.json', 'observatory_ext.json', 'twin_tables_BG.json', 'twin_tables_PL.json'].map(opt))).then(([SM, KG, INV, ADV, RET, TW, TB, OBS, TE, BM, INT, OE, TBG, TPL]) => {
+    $('#status').textContent = '';
+    /* ---------- tablou de bord ---------- */
+    const T = SM.tari;
+    $('#p-dash').innerHTML = `<p class="ix-q">Întrebarea: cât de departe e „publicat” de „inclus”?</p>
+      <div class="ix-grid">${['RO', 'BG', 'PL'].map(c => `<div class="ix-card"><h3>${{ RO: 'România', BG: 'Bulgaria', PL: 'Polonia' }[c]} ${c !== 'RO' ? '<span class="tag t-pre">preliminar</span>' : ''}</h3>
+        <div class="ix-row"><div><div class="ix-big">${nf(T[c]['S_v2.2'])}</div><div class="ix-small">scorul v2.2 (compensator)</div></div><div><div class="ix-big">${nf(T[c].SII)}%</div><div class="ix-small">nevoi de informație blocate (SII)</div></div></div>
+        <p class="ix-small">Disponibilitate nominală ${nf(T[c].gap.disponibilitate_nominala)} → acces până la reutilizare ${nf(T[c].gap['acces_efectiv_model (până la reutilizare)'])} → interpretare corectă ${nf(T[c].gap.interpretat_corect_model)} <span class="tag t-pend">model necalibrat</span><br>Blocajul dominant: <b>${esc(T[c].gap.blocaj_dominant)}</b></p></div>`).join('')}</div>
+      <div class="ix-grid">
+        <div class="ix-card"><h3>Knowledge Graph</h3><div class="ix-big">${KG.afirmatii.length}</div><p class="ix-small">afirmații statistice reale, ${nf(KG.relatii.length, 0)} relații, ${KG.alerte.length} alerte explicabile. Tipul problemei identificat corect: ${esc(KG.validare.KG.tip_corect_din_problemele_reale)} (comparația numerică simplă: ${esc(KG.validare.baseline_numeric.tip_corect_din_problemele_reale)}). <span class="tag t-ai">set de dezvoltare</span></p></div>
+        <div class="ix-card"><h3>Observator</h3><div class="ix-big">${OBS.retrospectiv.detectori.apartenenta.intarziere_luni === 0 ? '0 luni' : '–'}</div><p class="ix-small">întârzierea detectării schimbării de acoperire a foii CA (iul. 2026), fără alarme false și fără informație din viitor. Detectorii statistici generici: z robust a ratat-o, CUSUM a dat o alarmă falsă. <span class="tag t-sim">walk-forward</span></p></div>
+        <div class="ix-card"><h3>Simulator</h3><div class="ix-big">${nf(TW.optim_buget.mediu.U.U)} vs ${nf(TW.optim_buget.mediu.S.U)}</div><p class="ix-small">accesul efectiv modelat al planului optim după acces, față de planul optim după scor, la același buget ipotetic. Planul optim după scor are scorul mai mare (${nf(TW.optim_buget.mediu.S.S)} vs ${nf(TW.optim_buget.mediu.U.S)}). <span class="tag t-sim">simulat</span><span class="tag t-hyp">costuri ipotetice</span></p></div>
+        <div class="ix-card"><h3>Integrare</h3><div class="ix-big">${SM.integrare.detectate_de_sistemul_integrat} / ${SM.integrare.din}</div><p class="ix-small">probleme reale ale României detectate de sistemul integrat; indicele v2.2 singur: ${SM.integrare['detectate_doar_cu_v2.2']} / ${SM.integrare.din}. <span class="tag t-ai">lista problemelor scrisă de echipă</span></p></div>
+      </div>
+      <div class="ix-card ix-wrap"><h3>Ce problemă vede fiecare modul</h3><table class="ix"><thead><tr><th>Problema reală</th>${Object.keys(Object.values(SM.integrare.probleme)[0]).map(m => '<th>' + esc(m) + '</th>').join('')}</tr></thead><tbody>
+      ${Object.entries(SM.integrare.probleme).map(([k, r]) => '<tr><td>' + esc(k) + '</td>' + Object.values(r).map(v => '<td>' + (v === true ? '<span class="ok">●</span>' : v === false ? '' : '<span class="ix-small">' + esc(v) + '</span>') + '</td>').join('') + '</tr>').join('')}</tbody></table>
+      <p class="ix-small">${esc(SM.integrare.citire)}</p></div>`;
+    /* ---------- povestea (mod prezentare) ---------- */
+    const ca = KG.alerte.find(a => a.type === 'definition_change');
+    $('#p-story').innerHTML = `<p class="ix-q">Un caz real, șase module</p><ol class="ix-story">
+      <li><b>Observatorul</b> vede în iulie 2026 că foaia CA („solicitări de azil”) de pe data.gov.ro nu mai urmărește cererile ucrainenilor, ci totalul. În septembrie revine. Nicio notă în fișier.</li>
+      <li><b>Knowledge Graph-ul</b> explică: foaia e etichetată „toate cetățeniile”, dar corespunde unei subpopulații (Σ 2025 = 37 de cereri, exact cererile ucrainene din Analiza IGI 2025), iar populația acoperită se schimbă temporar: ${esc(ca ? ca.explanation : '')}.</li>
+      <li><b>Atlasul invizibilității</b> arată ce dispare: ${nf(INV.persoane_neacoperite[0].pondere)}% din cererile de azil (${nf(INV.persoane_neacoperite[0].neacoperite_in_fisierul_structurat, 0)} din ${nf(INV.persoane_neacoperite[0].numitor_Eurostat, 0)}) nu există în fișierul structurat, iar stocul de protecție temporară (${nf(INV.persoane_neacoperite[1].numitor_Eurostat, 0)} de persoane) lipsește complet din datele deschise.</li>
+      <li><b>Testul cu utilizatori</b> are sarcina U05: „Ce populație acoperă foaia CA?”. Rezultatul empiric așteaptă participanți reali.</li>
+      <li><b>Auditul adversarial</b> arată de ce un indice clasic ratează problema: un fișier perfect pentru 2% din populație ar lua +${nf(ADV.romania.atacuri.find(a => a.atac.startsWith('A05')).delta['v2.1 (fără acoperire)'])} puncte în v2.1, dar doar +${nf(ADV.romania.atacuri.find(a => a.atac.startsWith('A05')).delta['v2.2'])} în v2.2.</li>
+      <li><b>Simulatorul</b> caută intervențiile care deblochează accesul, nu doar scorul. La bugetul mediu ipotetic, planul optim după acces include ${TW.optim_buget.mediu.U.plan.map(p => 'P' + p).join(', ')}.</li></ol>`;
+    /* ---------- KG ---------- */
+    const byId = {}; KG.afirmatii.forEach(c => { byId[c.id] = c; });
+    const pick = KG.afirmatii.filter(c => !c.id.startsWith('NLP')).concat(KG.afirmatii.filter(c => c.id.startsWith('NLP')).slice(0, 40));
+    $('#p-kg').innerHTML = `<p class="ix-q">Ce măsoară această cifră, cine a publicat-o și cu ce se poate compara?</p>
+      <div class="ix-row"><select class="ix-sel" id="kgSel" aria-label="Alege o cifră din graf">${pick.map(c => `<option value="${esc(c.id)}">${esc(c.id)} · ${nf(c.value, 0)} · ${esc(c.concept_label)} · ${esc(c.reference_period)}</option>`).join('')}</select></div>
+      <div class="ix-grid"><div class="ix-card" id="kgCard"></div><div class="ix-card"><svg id="kgSvg" viewBox="0 0 420 300" width="100%" role="img" aria-label="vecinii afirmației în graf"></svg></div></div>
+      <div class="ix-card ix-wrap"><h3>Alertele grafului <span class="tag t-ai">de confirmat în laborator, sarcina K</span></h3><table class="ix"><thead><tr><th>Tip</th><th>Perioada</th><th>Valori</th><th>Explicația</th><th>Alternative</th><th>Stare</th></tr></thead><tbody>
+      ${KG.alerte.map(a => `<tr><td>${esc(a.type)}</td><td>${esc(a.period)}</td><td>${esc((a.values || []).join(' vs '))}</td><td>${esc(a.explanation)}</td><td class="ix-small">${esc(a.alternatives)}</td><td>${esc(a.state)}</td></tr>`).join('')}</tbody></table></div>
+      <div class="ix-card"><h3>Validare</h3><p class="ix-small">KG: F1 ${nf(KG.validare.KG.F1, 3)}, rata alarmelor false ${nf(KG.validare.KG.rata_alarme_false, 3)}. Comparația numerică simplă: F1 ${nf(KG.validare.baseline_numeric.F1, 3)}, ${nf(KG.validare.baseline_numeric.rata_alarme_false, 3)}. Bulgaria și Polonia (nefolosite la scrierea regulilor): ${KG.validare.tari_noi_BG_PL.alarme_false_KG} alarme false din ${KG.validare.tari_noi_BG_PL.perechi} perechi. ${esc(KG.validare.nota)} Export interoperabil: <a href="${R}kg.jsonld">JSON-LD (PROV-O, SKOS, DCAT)</a> · <a href="${R}kg_shapes.ttl">forme SHACL</a>.</p></div>`;
+    function kgShow(id) {
+      const c = byId[id]; const rels = KG.relatii.filter(e => e.from === id || e.to === id);
+      $('#kgCard').innerHTML = `<h3>${esc(c.id)} <span class="tag ${c.status === 'empirical' ? 't-emp' : 't-ai'}">${esc(c.status)}</span></h3><table class="ix">${['value', 'concept_label', 'measure_type', 'population', 'citizenship', 'reference_period', 'publisher', 'producer', 'source', 'rounding', 'confidentiality', 'uncertainty', 'location', 'note'].filter(k => c[k] != null && c[k] !== '').map(k => `<tr><th>${k}</th><td>${esc(Array.isArray(c[k]) ? c[k].join(' – ') : c[k])}</td></tr>`).join('')}
+        <tr><th>eticheta publicării</th><td>${esc(c.declared_concept)}</td></tr></table>`;
+      const nb = rels.filter(e => byId[e.from] && byId[e.to]).slice(0, 10), svg = $('#kgSvg'); let h = `<circle cx="210" cy="150" r="34" fill="#103c3b"/><text x="210" y="154" text-anchor="middle" fill="#fff" font-size="11">${esc(id)}</text>`;
+      nb.forEach((e, k) => { const o = e.from === id ? e.to : e.from, a = 2 * Math.PI * k / Math.max(1, nb.length), x = 210 + 140 * Math.cos(a), y = 150 + 105 * Math.sin(a);
+        const col = e.type === 'contradicts' ? '#b23a3a' : e.type === 'incompatibleWith' ? '#a06a00' : e.type === 'subsetOf' ? '#5a2a86' : '#0b6e69';
+        h = `<line x1="210" y1="150" x2="${x}" y2="${y}" stroke="${col}" stroke-width="2"/><text x="${(210 + x) / 2}" y="${(150 + y) / 2 - 3}" font-size="9" fill="${col}" text-anchor="middle">${esc(e.type)}</text>` + h + `<circle cx="${x}" cy="${y}" r="22" fill="#fff" stroke="${col}" stroke-width="2"/><text x="${x}" y="${y + 3}" font-size="8" text-anchor="middle">${esc(o.slice(0, 12))}</text>`; });
+      if (!nb.length) h += '<text x="210" y="220" text-anchor="middle" font-size="12" fill="#5b7074">nicio comparație directă: lipsa unei relații nu înseamnă o contradicție</text>';
+      svg.innerHTML = h;
+    }
+    $('#kgSel').addEventListener('change', e => kgShow(e.target.value)); kgShow('CA-2026-08');
+    $('#kgSel').value = 'CA-2026-08';
+    /* ---------- invizibilitate ---------- */
+    const IT = INV.tipuri;
+    $('#p-inv').innerHTML = `<p class="ix-q">Ce populații și ce nevoi de informație rămân invizibile, deși există date?</p>
+      ${['RO', 'BG', 'PL'].map(c => { const x = INV.tari[c]; return `<div class="ix-card ix-wrap"><h3>${c} · SII ${nf(x.SII)}% ${x.SII_limite[0] !== x.SII_limite[1] ? '(limite ' + nf(x.SII_limite[0]) + '–' + nf(x.SII_limite[1]) + ')' : ''} ${c !== 'RO' ? '<span class="tag t-pre">preliminar</span>' : '<span class="tag t-emp">coduri reale</span><span class="tag t-ai">AI-assisted</span>'}</h3>
+        <table class="ix hm"><thead><tr><th style="color:#163f3e">statistica</th>${IT.map(t => '<th style="color:#163f3e;font-size:11px">' + esc(t) + '</th>').join('')}</tr></thead><tbody>${Object.entries(x.harta).map(([s, r]) => '<tr><th style="color:#163f3e">' + s + '</th>' + IT.map(t => r[t] == null ? '<td style="background:#eee;color:#666">n/a</td>' : `<td style="background:${color(r[t])}">${Math.round(100 * r[t])}</td>`).join('') + '</tr>').join('')}</tbody></table>
+        <p class="ix-small">Deficit pe tip (0 = vizibil, 100 = invizibil). Pe populații (sarcini blocate): ${Object.entries(x.pe_populatie).map(([k, v]) => esc(k) + ' ' + nf(v) + '%').join(' · ')}. Invizibilitatea producției e raportată separat (Data Production). Celule protejate excluse: ${x.celule_protejate_excluse}.</p></div>`; }).join('')}
+      <div class="ix-card ix-wrap"><h3>Persoane neacoperite, doar unde există un numitor valid</h3><table class="ix"><thead><tr><th>Statistica</th><th>Perioada</th><th>În fișierul structurat</th><th>Numitor</th><th>Neacoperite</th><th>Notă</th></tr></thead><tbody>${INV.persoane_neacoperite.map(p => `<tr><td>${esc(p.statistica)}</td><td>${esc(p.perioada)}</td><td>${nf(p.in_publicarea_structurata, 0)}</td><td>${p.numitor_Eurostat == null ? '–' : nf(p.numitor_Eurostat, 0)}</td><td>${p.pondere == null ? 'limite ' + p.limite.join('–') : nf(p.pondere) + '%'}</td><td class="ix-small">${esc(p.nota)}</td></tr>`).join('')}</tbody></table></div>
+      <div class="ix-card"><h3>Aduce informație peste scorul v2.2?</h3><p class="ix-small">Pe ${INV.valoare_adaugata.stari} stări simulate din codurile reale: corelația Spearman S–SII = ${nf(INV.valoare_adaugata.spearman_S_vs_SII, 3)}. Dintre perechile cu scoruri v2.2 aproape egale (|ΔS| ≤ 1), ${nf(100 * INV.valoare_adaugata.pondere)}% diferă cu cel puțin 10 puncte de SII. <span class="tag t-sim">simulat</span></p></div>`;
+    /* ---------- adversarial ---------- */
+    const atk = (x, lab) => `<div class="ix-card ix-wrap"><h3>${esc(lab)}</h3><p class="ix-small">Bază: S v2.2 = ${nf(x.baza['v2.2'])}, U = ${nf(x.baza.U, 2)}</p><table class="ix"><thead><tr><th>Atac sau control</th><th>ΔS v2.2</th><th>ΔS v2.1</th><th>ΔS doar disponibilitate</th><th>ΔS volum</th><th>ΔU</th><th>Verdict v2.2</th></tr></thead><tbody>${x.atacuri.map(r => `<tr><td>${esc(r.atac)}${r.nota ? '<br><span class="ix-small">' + esc(r.nota) + '</span>' : ''}</td><td>${nf(r.delta['v2.2'])}</td><td>${nf(r.delta['v2.1 (fără acoperire)'])}</td><td>${nf(r.delta['doar disponibilitate'])}</td><td>${nf(r.delta['volum (fișiere)'])}</td><td>${nf(r.delta.U, 2)}</td><td>${esc(r['verdict_v2.2'])}</td></tr>`).join('')}</tbody></table></div>`;
+    $('#p-adv').innerHTML = `<p class="ix-q">Poate fi crescut scorul fără ca accesul să crească?</p>
+      <div class="ix-card"><p>Scorul v2.2 rezistă la duplicare, fragmentare, statistici irelevante, metadate „proaspete” și subpopulații mici prezentate ca total. Baseline-urile care cad: ${ADV.baseline_care_cad.map(esc).join(' · ')}.</p><p><b>Vulnerabilități documentate:</b> ${ADV.vulnerabilitati_cunoscute_nedetectate_de_U.map(esc).join(' · ')}</p>
+      <p class="ix-small">Căutarea automată de contraexemple (${ADV.cautare_contraexemple.iteratii} iterații): scorul poate crește cu ${nf(ADV.cautare_contraexemple.cel_mai_mare_castig.dS)} puncte fără ca U să crească. ${esc(ADV.cautare_contraexemple.citire)} <span class="tag t-pend">U e un model, nu o măsurare</span></p></div>
+      ${atk(ADV.romania, 'Pe starea reală a României')}${atk(ADV.romania_stare_intermediara, 'Pe o stare intermediară (după 12 intervenții, simulată)')}`;
+    /* ---------- retrieval ---------- */
+    const CS = RET.cautare_automata;
+    $('#p-ret').innerHTML = `<p class="ix-q">Poate un om să găsească, să înțeleagă și să reutilizeze cifra de care are nevoie?</p>
+      <div class="ix-grid">${Object.entries(CS.tari).map(([c, x]) => `<div class="ix-card"><h3>${c} · portalul național <span class="tag t-emp">căutare arhivată</span><span class="tag t-ai">relevanță prin reguli</span></h3><p>MRR ${nf(x.MRR, 3)} · nDCG@10 ${nf(x['nDCG@10_mediu'], 3)} · succes@10 ${nf(x['succes@10 (foarte relevant)'], 2)}</p><p class="ix-small">${Object.entries(x.pe_statistica).map(([s, y]) => s + ': ' + (y.rang_primul_foarte_relevant ? 'rang ' + y.rang_primul_foarte_relevant : 'negăsit')).join(' · ')}</p></div>`).join('')}
+      <div class="ix-card"><h3>Utilizatori reali</h3><p>${esc(RET.utilizatori.status)}</p><p class="ix-small">Testul e pregătit: ${RET.sarcini.length} sarcini cu răspuns verificabil, inclusiv „informația nu este disponibilă”. <a href="validare/utilizatori.html">Deschide User Testing Lab</a></p></div></div>
+      <div class="ix-card ix-wrap"><h3>Sarcinile <span class="tag t-ai">cheia de verificat (sarcina Q)</span></h3><table class="ix"><thead><tr><th>Id</th><th>Sarcina</th><th>Răspunsul din dovezi</th><th>Dovada</th></tr></thead><tbody>${RET.sarcini.map(t => `<tr><td>${t.id}</td><td>${esc(t.q)}</td><td>${esc(t.raspuns)}</td><td class="ix-small">${esc(t.dovada)}</td></tr>`).join('')}</tbody></table></div>`;
+    /* ---------- twin ---------- */
+    const dec = s => { const b = atob(s), a = new Uint16Array(b.length / 2); for (let i = 0; i < a.length; i++) a[i] = b.charCodeAt(2 * i) | (b.charCodeAt(2 * i + 1) << 8); return a; };
+    const TABLES = { RO: TB, BG: TBG, PL: TPL }; let S, U0, U1, RK; const N = TB.N, C = TB.costuri_medii;
+    function useCountry(c) { const t = TABLES[c] || TB; S = dec(t.S_x10); U0 = dec(t.U0_x100); U1 = dec(t.U1_x100); RK = dec(t.R_x10); }
+    useCountry('RO');
+    const nm = TB.nume, tp = TB.tip; const saved = {};
+    $('#p-twin').innerHTML = `<p class="ix-q">Ce intervenții deblochează accesul efectiv, nu doar scorul? <span class="tag t-sim">simulat</span><span class="tag t-hyp">costuri ipotetice</span></p>
+      <div class="ix-card"><div class="ix-fix" id="twFix">${Array.from({ length: N + 2 }, (_, i) => `<label><input type="checkbox" data-i="${i}"> <span><b>P${i + 1}</b> ${esc(nm[i + 1])} <span class="ix-small">· ${esc(tp[i + 1])} · cost ${nf(C[i])}</span></span></label>`).join('')}</div>
+      <div class="ix-row" style="margin-top:12px"><label>Țara <select class="ix-sel" id="twC"><option value="RO">România</option><option value="BG">Bulgaria (preliminar)</option><option value="PL">Polonia (preliminar)</option></select></label><label>Buget ipotetic <input type="range" id="twB" min="0" max="30" step="1" value="8"> <b id="twBv">8</b></label>
+      <label>Prioritate: <select class="ix-sel" id="twO"><option value="U">acces efectiv (U)</option><option value="S">scor v2.2 (S)</option><option value="M">echilibrat (½ S + ½ U)</option></select></label>
+      <button class="button secondary small" id="twBest">Găsește planul optim</button><button class="button secondary small" id="twClear">Golește</button><button class="button secondary small" id="twExp">Exportă planul (JSON)</button><button class="button secondary small" id="twA">Salvează ca scenariul A</button><button class="button secondary small" id="twBb">Salvează ca scenariul B</button></div>
+      <p class="ix-small" id="twNote">Intervențiile au fost formulate pentru România; pentru Bulgaria și Polonia sunt aplicate mecanic.</p></div>
+      <div class="ix-card ix-wrap" id="twCmp"><h3>Compararea scenariilor</h3><p class="ix-small">Salvează două planuri (A și B) ca să le compari.</p></div>
+      <div class="ix-grid"><div class="ix-card"><h3>Blocajele sistemului</h3><ul id="twBlock" class="ix-small"></ul></div><div class="ix-card"><h3>Dependențe între intervenții</h3><ul id="twDep" class="ix-small"></ul></div></div>
+      <div class="ix-grid"><div class="ix-card"><h3>Planul tău</h3><div id="twRes"></div></div><div class="ix-card"><h3>Frontiera Pareto cost–acces</h3><svg id="twSvg" viewBox="0 0 420 260" width="100%" role="img" aria-label="frontiera Pareto"></svg><p class="ix-small">Puncte: planurile nedominate (mai ieftin sau mai mult acces). Cercul roșu: planul tău.</p></div></div>
+      <div class="ix-card ix-wrap"><h3>Contribuții exacte (Shapley), interacțiuni, robustețe</h3><table class="ix"><thead><tr><th>Intervenția</th><th>Tip</th><th>φ scor</th><th>φ acces</th><th>φ risc</th><th>În planul optim (400 de costuri extrase)</th></tr></thead><tbody>${TW.shapley.map((x, k) => `<tr><td>P${x.interventie} ${esc(x.nume)}</td><td>${esc(x.tip)}</td><td>${nf(x.Shapley_S, 2)}</td><td>${nf(x.Shapley_U, 2)}</td><td>${nf(x.Shapley_risc, 2)}</td><td>${nf(100 * TW.robustete_buget_mediu[k].frecventa_in_planul_optim_U, 0)}%</td></tr>`).join('')}</tbody></table>
+      <p class="ix-small">Sinergii (Banzhaf, medie pe toate contextele): ${TW.interactiuni_top.slice(0, 5).map(x => 'P' + x.pereche.join('+P') + ' ' + nf(x.interactiune_U, 2)).join(' · ')}. Dependențe găsite: ${TW.dependente.map(d => 'P' + d.interventie + ' cere P' + d.depinde_de).join(', ') || 'niciuna'}. ${esc(TW.fara_cauzalitate)}. ${esc(TW.nota_costuri)}.</p></div>
+      <div class="ix-card ix-wrap"><h3>Șocuri aplicate planurilor optime (buget mediu)</h3><table class="ix"><thead><tr><th>Scenariu</th><th>Plan optim după U: S / U</th><th>Plan optim după S: S / U</th></tr></thead><tbody>${Object.entries(TW.socuri).map(([k, v]) => `<tr><td>${esc(k)}</td><td>${nf(v.plan_optim_U.S)} / ${nf(v.plan_optim_U.U)}</td><td>${nf(v.plan_optim_S.S)} / ${nf(v.plan_optim_S.U)}</td></tr>`).join('')}</tbody></table></div>`;
+    const sel = () => [...document.querySelectorAll('#twFix input')].filter(x => x.checked).map(x => +x.dataset.i);
+    const val = (m, tr, sdc) => ({ S: S[m] / 10, U: (tr ? U1 : U0)[m] / 100, R: RK[m] / 10 * (sdc ? .2 : 1), C: C.slice(0, N).reduce((a, c, i) => a + ((m >> i) & 1 ? c : 0), 0) + (tr ? C[N] : 0) + (sdc ? C[N + 1] : 0) });
+    const F = TW.pareto_cost_U, mx = Math.max(...F.map(p => p.cost)) || 1;
+    function upd() {
+      const s = sel(); let m = 0; s.forEach(i => { if (i < N) m |= 1 << i; }); const v = val(m, s.includes(N), s.includes(N + 1));
+      const E = createTeam4EngineV2(); // verificare încrucișată cu motorul aplicației
+      $('#twRes').innerHTML = `<p>Scor v2.2 <b>${nf(v.S)}</b> · acces efectiv (model) <b>${nf(v.U)}</b> · risc de dezvăluire (ipotetic) <b>${nf(v.R)}</b> · cost <b>${nf(v.C)}</b></p>
+        <div class="ix-small">S <div class="ix-meter"><i style="width:${v.S}%"></i></div> U <div class="ix-meter"><i style="width:${v.U}%"></i></div> risc <div class="ix-meter"><i style="width:${v.R}%;background:#b23a3a"></i></div></div>
+        <p class="ix-small">${s.filter(i => i < N && tp[i + 1] !== 'diseminare').length ? 'Planul include tabulări sau colectări noi: nu e doar diseminare.' : 'Doar diseminare: datele există deja.'} ${s.some(i => [1, 8, 11, 14, 15, 16].includes(i)) && !s.includes(N + 1) ? 'Planul adaugă defalcări: protecția celulelor mici (P20) ar trebui să-l însoțească.' : ''}</p>`;
+      const X = c => 30 + 370 * c / mx, Y = u => 230 - 210 * u / 100;
+      $('#twSvg').innerHTML = `<line x1="30" y1="230" x2="400" y2="230" stroke="#999"/><line x1="30" y1="20" x2="30" y2="230" stroke="#999"/><text x="215" y="255" font-size="11" text-anchor="middle">cost ipotetic</text><text x="8" y="125" font-size="11" transform="rotate(-90 8 125)" text-anchor="middle">acces U</text>`
+        + `<polyline fill="none" stroke="#0b6e69" stroke-width="2" points="${F.map(p => X(p.cost) + ',' + Y(p.U)).join(' ')}"/>` + F.map(p => `<circle cx="${X(p.cost)}" cy="${Y(p.U)}" r="3" fill="#0b6e69"><title>cost ${p.cost} · U ${p.U} · ${p.plan.map(i => 'P' + i).join(',')}</title></circle>`).join('')
+        + `<circle cx="${X(Math.min(v.C, mx))}" cy="${Y(v.U)}" r="7" fill="none" stroke="#b23a3a" stroke-width="3"/>`;
+      return { mask: m, s, v };
+    }
+    $('#twFix').addEventListener('change', upd);
+    function sys(c) { const g = TE && TE.sistem && TE.sistem[c]; $('#twBlock').innerHTML = g ? g.blocaje.map(b => '<li>' + esc(b) + '</li>').join('') || '<li>niciun blocaj găsit</li>' : '<li>indisponibil</li>';
+      $('#twDep').innerHTML = g ? g.dependente.map(d => '<li>P' + d.interventie + ' cere ' + esc(String(d.cere).replace(/(\d+)/g, 'P$1')) + ': ' + esc(d.motiv) + '</li>').join('') : ''; }
+    $('#twC').addEventListener('change', e => { useCountry(e.target.value); sys(e.target.value); upd(); });
+    const cmp = () => { const k = Object.keys(saved); if (!k.length) return; $('#twCmp').innerHTML = '<h3>Compararea scenariilor</h3><table class="ix"><thead><tr><th>Scenariul</th><th>Țara</th><th>Plan</th><th>S</th><th>U</th><th>Risc</th><th>Cost</th></tr></thead><tbody>' + k.map(x => `<tr><td>${x}</td><td>${saved[x].c}</td><td>${saved[x].s.map(i => 'P' + (i + 1)).join(', ')}</td><td>${nf(saved[x].v.S)}</td><td>${nf(saved[x].v.U)}</td><td>${nf(saved[x].v.R)}</td><td>${nf(saved[x].v.C)}</td></tr>`).join('') + '</tbody></table>'; };
+    $('#twA').addEventListener('click', () => { const r = upd(); saved.A = { ...r, c: $('#twC').value }; cmp(); });
+    $('#twBb').addEventListener('click', () => { const r = upd(); saved.B = { ...r, c: $('#twC').value }; cmp(); });
+    sys('RO');
+    $('#twB').addEventListener('input', e => { $('#twBv').textContent = e.target.value; });
+    $('#twClear').addEventListener('click', () => { document.querySelectorAll('#twFix input').forEach(x => { x.checked = false; }); upd(); });
+    $('#twBest').addEventListener('click', () => {
+      const B = +$('#twB').value, o = $('#twO').value; let best = null;
+      for (let tr = 0; tr < 2; tr++) for (let sdc = 0; sdc < 2; sdc++) for (let m = 0; m < 1 << N; m++) {
+        const v = val(m, tr, sdc); if (v.C > B + 1e-6) continue; const f = o === 'U' ? v.U : o === 'S' ? v.S : (v.S + v.U) / 2;
+        if (!best || f > best.f + 1e-9 || (Math.abs(f - best.f) < 1e-9 && v.C < best.v.C)) best = { f, m, tr, sdc, v }; }
+      document.querySelectorAll('#twFix input').forEach(x => { const i = +x.dataset.i; x.checked = i < N ? !!((best.m >> i) & 1) : i === N ? !!best.tr : !!best.sdc; }); upd();
+    });
+    $('#twExp').addEventListener('click', () => { const r = upd(); const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify({ tara: 'RO', plan: r.s.map(i => ({ id: 'P' + (i + 1), nume: nm[i + 1], tip: tp[i + 1] })), rezultat: r.v, status: 'simulat; costuri ipotetice; U = model necalibrat', generat: new Date().toISOString() }, null, 1)], { type: 'application/json' })); a.download = 'incnavx_plan.json'; a.click(); });
+    upd();
+    /* ---------- observator ---------- */
+    const O = OBS.retrospectiv;
+    $('#p-obs').innerHTML = `<p class="ix-q">Ce s-a schimbat în surse de la ultima verificare și ce trebuie verificat?</p>
+      <div class="ix-card ix-wrap"><h3>Registrul de dovezi (ultimele observații) <span class="tag t-emp">live, la cerere</span></h3><table class="ix"><thead><tr><th>Sursa</th><th>HTTP</th><th>Ora (UTC)</th><th>Schema</th><th>Schimbări</th><th>hash</th></tr></thead><tbody>${(OBS.colectare || []).map(o => `<tr><td>${esc(o.sursa)}</td><td>${o.http}</td><td>${esc(o.timestamp)}</td><td class="ix-small">${esc(o.schema.tip)} ${o.schema.seturi ? '· ' + o.schema.seturi + ' seturi' : ''} ${o.schema.perioade ? '· ' + o.schema.perioade.join(', ') : ''}</td><td>${esc((o.schimbari_fata_de_anterior || []).join('; '))}</td><td class="ix-small">${esc((o.hash || '').slice(0, 12))}</td></tr>`).join('')}</tbody></table>
+      <p class="ix-small">${esc(OBS.programare.stare)}. Programare: <code>${esc(OBS.programare.windows)}</code></p></div>
+      <div class="ix-card ix-wrap"><h3>Evaluare retrospectivă walk-forward <span class="tag t-sim">fără informație din viitor: ${O.fara_scurgere_din_viitor ? 'verificat' : 'NU'}</span></h3><table class="ix"><thead><tr><th>Detector</th><th>Detectat</th><th>Întârziere (luni)</th><th>Alarme false</th><th>Luni semnalate</th></tr></thead><tbody>${Object.entries(O.detectori).map(([k, v]) => `<tr><td>${esc(k)}</td><td>${v.detectat ? '<span class="ok">da</span>' : '<span class="no">nu</span>'}</td><td>${v.intarziere_luni == null ? '–' : v.intarziere_luni}</td><td>${v.alarme_false}</td><td>${esc(v.semnalate.join(', '))}</td></tr>`).join('')}</tbody></table>
+      <p class="ix-small">${esc(O.nota_adevar)}. ${esc(O.PELT_retrospectiv.nota)}. ${esc(O.comparatie_cu_evaluarea_statica)}.</p></div>
+      <div class="ix-card ix-wrap"><h3>Alerte <span class="tag t-pend">nicio alertă nu e confirmată până nu o verifică un om (sarcina O)</span></h3><table class="ix"><thead><tr><th>Id</th><th>Tip</th><th>Severitate</th><th>Explicație</th><th>Alternative</th><th>Recomandare</th><th>Stare</th></tr></thead><tbody>${O.alerte.map(a => `<tr><td>${esc(a.id)}</td><td>${esc(a.tip)}</td><td>${esc(a.severitate)}</td><td>${esc(a.explicatie)}</td><td class="ix-small">${esc(a.explicatii_alternative.join('; '))}</td><td class="ix-small">${esc(a.recomandare)}</td><td>${esc(a.stare)}</td></tr>`).join('')}</tbody></table></div>`;
+    /* ---------- validare ---------- */
+    $('#p-val').innerHTML = `<p class="ix-q">Ce trebuie să verifice oamenii, și de ce?</p><div class="ix-card"><p>Toate rezultatele IncNav-X sunt calculate automat sau cu asistență AI. Validarea umană independentă e pregătită în <a href="validare/">Human Validation Lab</a>, cu sarcinile noi <b>K</b> (relațiile din graf), <b>I</b> (invizibilitate), <b>O</b> (alertele observatorului) și <b>Q</b> (cheia testului cu utilizatori), lângă sarcinile existente E, V, P, A, R, B, C, D, G, F. Testul cu utilizatori reali: <a href="validare/utilizatori.html">User Testing Lab</a>. Pașii exacți: <a href="START_HERE_HUMAN_VALIDATION.md">START_HERE_HUMAN_VALIDATION.md</a>.</p></div>`;
+    /* ---------- mai mult ---------- */
+    $('#p-more').innerHTML = `<div class="ix-grid">
+      <div class="ix-card"><h3>Metodologie și demonstrații</h3><p class="ix-small"><a href="data/team4/deliverables/INCNAVX.md">INCNAVX.md</a>: teoria incluziunii efective, formulele, proprietățile, contractele dintre module, ablațiile, limitele.</p></div>
+      <div class="ix-card"><h3>Cercetare și originalitate</h3><p class="ix-small"><a href="data/team4/deliverables/INCNAVX_RESEARCH.md">INCNAVX_RESEARCH.md</a>: literatura, matricea de originalitate, ipotezele, structura articolului.</p></div>
+      <div class="ix-card"><h3>Celelalte secțiuni ale aplicației</h3><p class="ix-small"><a href="laborator.html">Laboratorul D1–D7 și simulatorul v2.2</a> · <a href="explorator.html">Explorator de dovezi</a> · <a href="pilot.html">Comparație internațională</a> · <a href="metodologie.html">Metodologie</a> · <a href="reproducere.html">Reproducere</a> · <a href="juriu.html" lang="en">Jury guide</a></p></div>
+      <div class="ix-card"><h3>Reproducere</h3><p class="ix-small"><code>python data/team4/analysis/incnav_x/integrate.py</code> refac toate rezultatele (≈ 2 minute); <code>python tests/test_incnavx.py</code> rulează testele.</p></div></div>`;
+    /* ---------- evaluare pe țară ---------- */
+    const CN = { RO: 'România', BG: 'Bulgaria', PL: 'Polonia' };
+    function country(c) {
+      const t = SM.tari[c], inv = INV.tari[c], hp = INV.harta_pe_populatii ? INV.harta_pe_populatii[c] : null, g = TE && TE.sistem ? TE.sistem[c] : null;
+      $('#cBody').innerHTML = `<div class="ix-grid"><div class="ix-card"><h3>Scorul v2.2</h3><div class="ix-big">${nf(t['S_v2.2'])}</div><p class="ix-small">compensator, din D1–D7 ${c !== 'RO' ? '<span class="tag t-pre">preliminar</span>' : ''}</p></div>
+        <div class="ix-card"><h3>Acces efectiv (model)</h3><div class="ix-big">${nf(t.U_model)}</div><p class="ix-small">necompensator; necalibrat pe utilizatori <span class="tag t-pend">în așteptare</span></p></div>
+        <div class="ix-card"><h3>Nevoi blocate (SII)</h3><div class="ix-big">${nf(t.SII)}%</div><p class="ix-small">limite ${nf(t.SII_limite[0])}–${nf(t.SII_limite[1])}</p></div>
+        <div class="ix-card"><h3>Blocajul dominant</h3><div class="ix-big" style="font-size:24px">${esc(t.gap.blocaj_dominant)}</div><p class="ix-small">nominal ${nf(t.gap.disponibilitate_nominala)} → interpretat corect ${nf(t.gap.interpretat_corect_model)}</p></div></div>
+        ${hp ? `<div class="ix-card ix-wrap"><h3>Invizibilitatea pe populații</h3><table class="ix hm"><thead><tr><th style="color:#163f3e">populația</th>${IT.map(x => '<th style="color:#163f3e;font-size:11px">' + esc(x) + '</th>').join('')}</tr></thead><tbody>${Object.entries(hp).map(([k, r]) => '<tr><th style="color:#163f3e">' + esc(k) + '</th>' + IT.map(x => r[x] == null ? '<td style="background:#eee;color:#666">–</td>' : `<td style="background:${color(r[x])}">${Math.round(100 * r[x])}</td>`).join('') + '</tr>').join('')}</tbody></table></div>` : ''}
+        ${g ? `<div class="ix-card"><h3>Blocajele sistemului</h3><ul class="ix-small">${g.blocaje.map(b => '<li>' + esc(b) + '</li>').join('') || '<li>niciunul găsit</li>'}</ul></div>` : ''}`;
+    }
+    $('#p-country').innerHTML = `<p class="ix-q">Cum arată o țară pe tot traseul, de la publicare la interpretare?</p><div class="ix-row"><select class="ix-sel" id="cSel" aria-label="Alege țara">${Object.entries(CN).map(([k, v]) => `<option value="${k}">${v}</option>`).join('')}</select></div><div id="cBody"></div>`;
+    $('#cSel').addEventListener('change', e => country(e.target.value)); country('RO');
+    /* ---------- benchmark și internațional ---------- */
+    $('#p-bench').innerHTML = `<p class="ix-q">Funcționează regulile pe țări pe care nu au fost scrise? Și în afara UE?</p>
+      ${BM ? `<div class="ix-card ix-wrap"><h3>Benchmark cu trei seturi separate <span class="tag t-sim">defecte injectate în serii Eurostat reale</span></h3><table class="ix"><thead><tr><th>Set</th><th>Detector</th><th>Precizie</th><th>Recall (IC 95%)</th><th>F1</th><th>Alarme false</th><th>Ratări</th><th>Localizare (mediana, luni)</th></tr></thead><tbody>${Object.entries(BM.seturi).map(([n, x]) => Object.entries(x).map(([d, v]) => `<tr><td>${esc(n)}</td><td>${esc(d)}</td><td>${nf(v.precizie, 3)}</td><td>${nf(v.recall, 3)} ${v.IC95_recall ? '(' + v.IC95_recall.join('–') + ')' : ''}</td><td>${nf(v.F1, 3)}</td><td>${nf(v.rata_alarme_false, 3)}</td><td>${nf(v.rata_ratari, 3)}</td><td>${v.eroare_localizare_luni.mediana == null ? '–' : v.eroare_localizare_luni.mediana}</td></tr>`).join('')).join('')}</tbody></table><p class="ix-small">${esc(BM.nota)}</p></div>` : ''}
+      ${INT ? `<div class="ix-card ix-wrap"><h3>Screening non-UE <span class="tag t-emp">căutare arhivată</span><span class="tag t-ai">relevanță prin reguli</span></h3><table class="ix"><thead><tr><th>Țara</th><th>Portal</th><th>Referința UNHCR (ultimul an)</th><th>S7 (IDP) se aplică</th><th>succes@10</th><th>MRR</th></tr></thead><tbody>${Object.values(INT.non_UE).map(x => `<tr><td>${esc(x.tara)}</td><td>${esc(x.portal)}</td><td class="ix-small">${x.referinta_UNHCR ? Object.entries(x.referinta_UNHCR).map(([k, v]) => k + ' ' + v).join(' · ') : '–'}</td><td>${x.S7_aplicabil ? 'da' : 'nu'}</td><td>${x['succes@10'] == null ? 'nemăsurat' : nf(x['succes@10'], 2)}</td><td>${x.MRR == null ? '–' : nf(x.MRR, 3)}</td></tr>`).join('')}</tbody></table><p class="ix-small">${esc(INT.status)}. Lipsa unui rezultat înseamnă „negăsit de protocol”, nu „nu există”.</p></div>` : '<div class="ix-card">Screeningul non-UE nu a fost rulat (python incnav_x/integrate.py --colectare).</div>'}`;
+    /* ---------- mod prezentare (juriu) ---------- */
+    const SL = [['Publicat nu înseamnă inclus.', 'România publică 4 din 6 statistici de bază, dar ' + nf(INV.tari.RO.SII) + '% din nevoile de informație modelate sunt complet blocate la sursele naționale (model, de validat).'],
+      ['Observatorul vede schimbarea.', 'În iulie 2026 foaia „solicitări de azil” nu mai urmărește ucrainenii, ci totalul. Regula de apartenență o vede în luna publicării, fără alarme false.'],
+      ['Graful explică ce s-a schimbat.', 'Foaia e etichetată „toate cetățeniile”, dar numără ucrainenii: Σ 2025 = 37, exact cifra din Analiza IGI 2025. Tipul problemei: corect în 24 din 24 de cazuri.'],
+      ['Ce devine invizibil.', nf(INV.persoane_neacoperite[0].pondere) + '% din cererile de azil și tot stocul de protecție temporară lipsesc din datele deschise structurate.'],
+      ['De ce un indice clasic ratează.', 'Un fișier perfect pentru 2% din populație ar lua +10 puncte într-un indice fără acoperire; în v2.2, +0,2.'],
+      ['Ce intervenții ajută.', 'La același buget, planul ales după acces dă U ' + nf(TW.optim_buget.mediu.U.U) + ', față de ' + nf(TW.optim_buget.mediu.S.U) + ' pentru planul ales după scor. Prima pârghie: definițiile corecte.']];
+    let si = 0; const jr = () => { $('#jSlide').innerHTML = `<p class="ix-q">${si + 1} / ${SL.length}</p><h2 style="font:800 40px/1.15 Archivo,sans-serif;margin:8px 0 16px">${esc(SL[si][0])}</h2><p style="font-size:22px;line-height:1.5;max-width:900px">${esc(SL[si][1])}</p>`; };
+    $('#p-jury').innerHTML = `<div class="ix-card" style="min-height:340px" id="jSlide" tabindex="0" aria-live="polite"></div><div class="ix-row"><button class="button secondary small" id="jPrev">← Înapoi</button><button class="button secondary small" id="jNext">Înainte →</button><span class="ix-small">săgeți stânga și dreapta · etichete: simulat și model unde e cazul</span></div>`;
+    $('#jPrev').addEventListener('click', () => { si = Math.max(0, si - 1); jr(); }); $('#jNext').addEventListener('click', () => { si = Math.min(SL.length - 1, si + 1); jr(); });
+    document.addEventListener('keydown', e => { if (!$('#p-jury').classList.contains('on')) return; if (e.key === 'ArrowRight') { si = Math.min(SL.length - 1, si + 1); jr(); } if (e.key === 'ArrowLeft') { si = Math.max(0, si - 1); jr(); } });
+    jr();
+    show((location.hash || '#dash').slice(1));
+  }).catch(e => { $('#status').textContent = 'Nu am putut încărca rezultatele (' + e.message + '). Pornește serverul local: python validare/server.py'; });
+})();
+</script>
+</body></html>

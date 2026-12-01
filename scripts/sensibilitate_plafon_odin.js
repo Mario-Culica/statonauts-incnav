@@ -1,21 +1,22 @@
 /*
- * Sensibilitatea scorului D1–D7 cu D3 plafonat la D1 (regula ODIN, fișa ODD 17.18.1).
+ * Sensitivity of the D1–D7 score (v1 baseline) with D3 capped at D1 (ODIN rule, SDG 17.18.1 metadata sheet).
  *
- * Reface procedura Monte Carlo din data/team4/analysis/pipeline.py (secțiunea 9):
- * 20.000 de extrageri, ponderi Dirichlet(1,...,1), coduri parțiale variate uniform ±0,25,
- * pragul de întârziere ±15 zile, pragurile categoriilor ±5. Singura diferență: D3 = min(D3, D1).
- * Generatorul de numere aleatoare nu e cel din NumPy, deci valorile pot diferi cu ±0,1–0,2.
- * Fără plafon, scriptul reproduce rezultatul original (41,4–69,2 față de 41,5–69,2 în pipeline).
+ * Redoes the Monte Carlo procedure of data/team4/analysis/pipeline.py (section 9):
+ * 20,000 draws, Dirichlet(1,...,1) weights, partial codes varied uniformly ±0.25,
+ * lag threshold ±15 days, category thresholds ±5. The only difference: D3 = min(D3, D1).
+ * The random number generator is not NumPy's, so values may differ by ±0.1–0.2.
+ * Without the cap, the script reproduces the original result (41.4–69.2 vs 41.5–69.2 in the pipeline).
+ * The category keys below ('foarte scăzut' … 'foarte ridicat' = very low … very high) are data keys read by other pages.
  *
- * Rulare: node scripts/sensibilitate_plafon_odin.js
+ * Run: node scripts/sensibilitate_plafon_odin.js
  */
 'use strict';
 function mulberry32(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 
-// Intrările României, din data/team4/analysis/out/indicator_scores.csv și coherence_checks.csv
-const D1 = 100 * 4 / 6;                     // 4 din 6 statistici de bază publicate național
-const COH = [1, 1, 0.5, 1, 1, 0.25, 0.25, 1, 0, 0, 0, 0, 0]; // punctele celor 13 verificări D6
-const LAG = 14, REG = 1;                    // întârziere mediană (zile), regularitate pe 24 de luni
+// Romania's inputs, from data/team4/analysis/out/indicator_scores.csv and coherence_checks.csv
+const D1 = 100 * 4 / 6;                     // 4 of 6 core statistics published nationally
+const COH = [1, 1, 0.5, 1, 1, 0.25, 0.25, 1, 0, 0, 0, 0, 0]; // the points of the 13 D6 checks
+const LAG = 14, REG = 1;                    // median lag (days), regularity over 24 months
 
 function run(cap, seed = 2026, N = 20000) {
   const R = mulberry32(seed), U = (a, b) => a + (b - a) * R();
@@ -43,7 +44,7 @@ function run(cap, seed = 2026, N = 20000) {
   return { p05: q(.05), p50: q(.5), p95: q(.95), categorii: Object.fromEntries(Object.entries(cats).map(([k, v]) => [k, +(v / N).toFixed(3)])) };
 }
 
-// Variantele de agregare din tabelul de sensibilitate
+// The aggregation variants of the sensitivity table (keys are data labels: equal weights, users first, core only, quality first, ODIN-type, geometric mean, without Dn)
 function agregari(v) {
   const m = a => a.reduce((x, y) => x + y, 0) / a.length;
   const w = (ws) => v.reduce((a, x, i) => a + x * ws[i], 0) / ws.reduce((a, b) => a + b, 0);

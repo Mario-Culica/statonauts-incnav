@@ -44,3 +44,5 @@ table.g{border-collapse:collapse;margin:6px 0;font-size:14px}table.g td,table.g 
 .cmp td,.cmp th{border-bottom:1px solid var(--line);padding:4px 6px;text-align:left;font-size:13px}.cmp{border-collapse:collapse;width:100%}
 .diff{color:var(--warn);font-weight:700}
 @media (max-width:600px){main{padding:8px}.panel{padding:14px}.prog{width:100px}}
+
+.crit{font-size:.9rem;color:#0C6A66;margin:0 0 .5rem}.pasaj{margin:.6rem 0;padding:.6rem .8rem;border-left:4px solid #4FC2B8;background:#F2F7F6;font-size:.95rem}.opthelp{margin-top:.5rem;font-size:.85rem;color:#4F656C}.opthelp dt{font-weight:600;margin-top:.3rem}.opthelp dd{margin:0 0 0 .8rem}

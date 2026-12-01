@@ -1,0 +1,74 @@
+{
+ "Z-RO-S1": {
+  "cod_ai": "produsă (există la Eurostat sau într-o sursă oficială)",
+  "stare_ai": "publicat"
+ },
+ "Z-RO-S2": {
+  "cod_ai": "produsă (există la Eurostat sau într-o sursă oficială)",
+  "stare_ai": "publicat"
+ },
+ "Z-RO-S3": {
+  "cod_ai": "produsă (există la Eurostat sau într-o sursă oficială)",
+  "stare_ai": "produs_nepublicat"
+ },
+ "Z-RO-S4": {
+  "cod_ai": "produsă (există la Eurostat sau într-o sursă oficială)",
+  "stare_ai": "produs_nepublicat"
+ },
+ "Z-RO-S5": {
+  "cod_ai": "produsă (există la Eurostat sau într-o sursă oficială)",
+  "stare_ai": "publicat"
+ },
+ "Z-RO-S6": {
+  "cod_ai": "produsă (există la Eurostat sau într-o sursă oficială)",
+  "stare_ai": "publicat"
+ },
+ "Z-BG-S1": {
+  "cod_ai": "produsă (există la Eurostat sau într-o sursă oficială)",
+  "stare_ai": "publicat"
+ },
+ "Z-BG-S2": {
+  "cod_ai": "produsă (există la Eurostat sau într-o sursă oficială)",
+  "stare_ai": "publicat"
+ },
+ "Z-BG-S3": {
+  "cod_ai": "produsă (există la Eurostat sau într-o sursă oficială)",
+  "stare_ai": "produs_nepublicat"
+ },
+ "Z-BG-S4": {
+  "cod_ai": "dovezi insuficiente",
+  "stare_ai": "nepublicat_productie_neverificata"
+ },
+ "Z-BG-S5": {
+  "cod_ai": "dovezi insuficiente",
+  "stare_ai": "nepublicat_productie_neverificata"
+ },
+ "Z-BG-S6": {
+  "cod_ai": "produsă (există la Eurostat sau într-o sursă oficială)",
+  "stare_ai": "publicat"
+ },
+ "Z-PL-S1": {
+  "cod_ai": "produsă (există la Eurostat sau într-o sursă oficială)",
+  "stare_ai": "publicat"
+ },
+ "Z-PL-S2": {
+  "cod_ai": "produsă (există la Eurostat sau într-o sursă oficială)",
+  "stare_ai": "publicat"
+ },
+ "Z-PL-S3": {
+  "cod_ai": "produsă (există la Eurostat sau într-o sursă oficială)",
+  "stare_ai": "produs_nepublicat"
+ },
+ "Z-PL-S4": {
+  "cod_ai": "produsă (există la Eurostat sau într-o sursă oficială)",
+  "stare_ai": "publicat"
+ },
+ "Z-PL-S5": {
+  "cod_ai": "produsă (există la Eurostat sau într-o sursă oficială)",
+  "stare_ai": "publicat"
+ },
+ "Z-PL-S6": {
+  "cod_ai": "produsă (există la Eurostat sau într-o sursă oficială)",
+  "stare_ai": "publicat"
+ }
+}

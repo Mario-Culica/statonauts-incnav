@@ -100,5 +100,62 @@
  "elemente": {
   "D4": {},
   "nota": "Codurile echipei pentru D4/D5/D7 sunt în team4-engine.js (romania()); comparația se face după blocare."
- }
+ },
+ "elemente_cod": {
+  "E-D4-sex": {
+   "cod_echipa": "da (1)"
+  },
+  "E-D4-age": {
+   "cod_echipa": "parțial (0,5)"
+  },
+  "E-D4-cit": {
+   "cod_echipa": "nu (0)"
+  },
+  "E-D4-loc": {
+   "cod_echipa": "nu (0)"
+  },
+  "E-D4-dis": {
+   "cod_echipa": "nu (0)"
+  },
+  "E-D5-pop": {
+   "cod_echipa": "nu (0)"
+  },
+  "E-D5-concept": {
+   "cod_echipa": "parțial (0,5)"
+  },
+  "E-D5-period": {
+   "cod_echipa": "da (1)"
+  },
+  "E-D5-producer": {
+   "cod_echipa": "da (1)"
+  },
+  "E-D5-date": {
+   "cod_echipa": "da (1)"
+  },
+  "E-D5-licence": {
+   "cod_echipa": "da (1)"
+  },
+  "E-D5-method": {
+   "cod_echipa": "nu (0)"
+  },
+  "E-D7-link": {
+   "cod_echipa": "nu (0)"
+  },
+  "E-D7-portal": {
+   "cod_echipa": "da (1)"
+  },
+  "E-D7-nso": {
+   "cod_echipa": "parțial (0,5)"
+  },
+  "E-D7-calendar": {
+   "cod_echipa": "nu (0)"
+  },
+  "E-D7-stable_site": {
+   "cod_echipa": "parțial (0,5)"
+  },
+  "E-D7-stable_portal": {
+   "cod_echipa": "da (1)"
+  }
+ },
+ "elemente_nota": "Codurile echipei pentru D4, D5 și D7, aceleași ca în team4-engine.js (romania()). Comparația se face doar după blocarea răspunsurilor."
 }

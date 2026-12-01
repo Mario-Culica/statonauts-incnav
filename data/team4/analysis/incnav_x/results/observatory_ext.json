@@ -1,0 +1,67 @@
+{
+ "verificari_eurostat": {
+  "eurostat-asy-RO": {
+   "ultima_perioada": "2026-10",
+   "asteptata_cel_putin": "2026-09",
+   "perioada_lipsa": false,
+   "observatii": 2,
+   "continut_schimbat_intre_observatii": false
+  },
+  "eurostat-tp-RO": {
+   "ultima_perioada": "2026-10",
+   "asteptata_cel_putin": "2026-09",
+   "perioada_lipsa": false,
+   "observatii": 2,
+   "continut_schimbat_intre_observatii": false
+  }
+ },
+ "detectori_suplimentari": {
+  "EWMA": {
+   "semnalate": [
+    "2025-08"
+   ],
+   "detectat": false,
+   "intarziere_luni": null,
+   "alarme_false": 1
+  },
+  "BOCPD": {
+   "semnalate": [],
+   "detectat": false,
+   "intarziere_luni": null,
+   "alarme_false": 0
+  },
+  "Isolation Forest (din ml.py)": {
+   "semnalate": [
+    "2026-07"
+   ],
+   "detectat": true,
+   "intarziere_luni": 0,
+   "alarme_false": 0
+  },
+  "concluzie": "detectorii generici se compară cu regula de apartenență (observatory.json); îi păstrăm doar dacă aduc un câștig demonstrat"
+ },
+ "instantaneu": "results\\snapshots\\2026-11-30",
+ "reproducere_istorica": {
+  "data": "2026-11-30",
+  "instantaneu": "2026-11-30",
+  "hash_uri_intacte": true,
+  "scoruri": {
+   "RO": 35.5,
+   "BG": 43.0,
+   "PL": 68.3
+  },
+  "observatii_disponibile_la_data": 14
+ },
+ "bucla_dupa_interventie (demonstrație sintetică)": {
+  "interventii": {
+   "3": "verificat: efectul se vede în date",
+   "5": "verificat: efectul se vede în date",
+   "7": "nu se vede încă"
+  },
+  "S_inainte": 35.5,
+  "S_dupa": 52.3,
+  "U_inainte": 0.7,
+  "U_dupa": 3.4
+ },
+ "status": "conectori live (la cerere) · detectori: simulated walk-forward · bucla: demonstrație pe date sintetice"
+}

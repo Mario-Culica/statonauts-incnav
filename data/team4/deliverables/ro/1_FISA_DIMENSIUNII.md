@@ -1,0 +1,36 @@
+# Fișa dimensiunii · IncNav Data Dissemination · Statonauts (Team 4)
+
+**Numele indicatorului:** Diseminarea statisticilor despre persoanele strămutate forțat și apatride. **Un singur scor, din 3 indicatori:** I1 Disponibilitate și găsire, I2 Format deschis și documentat, I3 Actualitate și detaliu, cu 7 componente (D1–D7). **Un diagnostic** în afara scorului arată de unde vin lipsurile: canalul (C1–C4, național vs internațional) și limba (C5).
+
+**La ce întrebare răspunde:** Poate un utilizator din țară să găsească statisticile oficiale despre aceste populații, să le deschidă și să le reutilizeze, să le aibă la timp, la detaliul necesar, și să le citească corect?
+
+**Ce măsoară:** cum publică sistemul statistic național 6 statistici de bază (o selecție operațională inspirată de IRRS și IROSS, nu o listă oficială EGRISS): cereri de azil, decizii în primă instanță, cereri în curs, stocul de protecție internațională, protecția temporară, apatrizii. Canalele naționale: institutul de statistică, instituția producătoare, portalul de date deschise; Eurostat și UNHCR sunt referința. Persoanele strămutate intern (S7) intră unde există; nu în România.
+
+**Fundament și valoare adăugată:** ODIN (elementele de deschidere, scala 0–100, nepublicat = 0 peste tot), SPI pilonul 2, GSBPM faza 7, EGRISS IRRS/IROSS, periodicitățile cerute (Reg. 862/2007, 2020/851). Adaugă acoperirea pe grupurile EGRISS, verificarea că metadatele sunt *corecte*, nu doar prezente (D5), și un semnal de protecție pentru celulele mici. I1 și I2 urmează indicatorii ilustrativi din Background paper; I3 răspunde întrebărilor din Task Outline „cât de des” și „cât de detaliat”.
+
+**Surse de date:** INS Tempo, recensământul 2021, IGI și data.gov.ro, ANOFM, Ministerul Educației, Eurostat, API-ul UNHCR; numai surse publice, registru de dovezi cu 333 de înregistrări.
+
+**Scorare (metodologia v2.2, 1 dec. 2026; păstrate: v1 49,8, v2 45,7, v2.1 43,7):** un defect se notează într-o singură componentă. Numitorul e de 6 statistici, deci a publica mai mult nu scade niciodată scorul. Fiecare publicare primește credit pentru partea din populație pe care o acoperă. Necunoscut ≠ 0: ia valoarea 0,5, cu limitele raportate. Scorul dimensiunii = media celor 3 indicatori. Categorii: foarte ridicat ≥ 75, ridicat 50–74,9, scăzut 25–49,9, foarte scăzut < 25.
+
+| Indicator · componentă | Numărător / numitor | România |
+|---|---|---|
+| **I1 Disponibilitate și găsire** | media D1, D7 | **58,4** |
+| D1 Disponibilitate | statistici cu o publicare națională / 6 | 66,7 |
+| D7 Găsibilitate | 5 elemente: linkuri, portal, calendar, site stabil, portal stabil (neutru instituțional) | 50,0 |
+| **I2 Format deschis și documentat** | media D2, D5, D6 | **36,8** |
+| D2 Format și licență | Σ acoperire × (structurat + licență deschisă) / 2 / 6 | 18,9 |
+| D5 Metadate | 6 elemente, fiecare prezent *și* corect: populație, concept, perioadă, producător, dată, metodă | 58,3 |
+| D6 Coerență | 6 locuri fixe, S1, S2, S5 × 2024–25, față de Eurostat (≤ 2% = 1, ≤ 5% = 0,5; nepublicat sau necomparabil = 0) | 33,3 |
+| **I3 Actualitate și detaliu** | media D3, D4 | **11,4** |
+| D3 Actualitate | Σ acoperire × (0,5 întârziere + 0,5 regularitate), praguri pe periodicitate (30/45/90 de zile) / 6 | 12,5 |
+| D4 Dezagregare | Σ acoperire × ponderea defalcărilor aplicabile (sex, vârstă, cetățenie, localizare, dizabilitate) / 6, plus semnalul de risc pentru celulele mici | 10,3 + semnal |
+
+**Limite:** codurile v2 pe statistică au fost extrase cu asistență AI din fișierele arhivate; verificarea de doi oameni e pregătită, nu făcută. Licența tabelului INS din recensământ e neverificată (limite 35,1–36,0). Valabil la 24 nov.–1 dec. 2026. Detalii: `METHODOLOGY_AUDIT_V2.md`.
+
+**Rezultatul României (test exploratoriu al metodei, nu o evaluare IncNav oficială sau un clasament): 35,5 din 100, „scăzut”** (interval 90%: 19,2–51,4; „ridicat” sau mai bine în 7% din 20.000 de simulări). **Încredere: medie.**
+
+- **Ce îl trage în jos:** deciziile sunt publicate o dată în 8 trimestre cerute, ca PDF, la circa 105 zile după an. Apatrizii apar doar în recensământul din 2021. Fișierul structurat de azil acoperă 38,5% din solicitanți; cel de protecție temporară numără permise, nu stocul.
+- **Dovezi-cheie:** fișierul deschis de azil acoperă doar ucrainenii, fără să o spună; protecția temporară e „cumulat” la IGI și „stoc” la Eurostat; apatrizi: 61 (recensământ) față de 297 (INS către Eurostat).
+- **Diagnostic:** canalul național 48, cel internațional 66; 0 din 7 statistici publicate național (din 13 în diagnostic) în ucraineană sau engleză.
+- **Test de transferabilitate (preliminar, asistat de AI):** Bulgaria 43,0, Polonia 68,3; Polonia e peste ambele, România și Bulgaria nu se ordonează (diferența −7,5, interval 90%: −14,8 până la 3,0).
+- **Calea de politici:** 18 propuneri, fiecare cu cine acționează: 35,5 → 86,3 (12) → 92,7 (14) → 100 (18).

@@ -1,0 +1,86 @@
+[
+ {
+  "id": "M-01",
+  "sarcina": "M",
+  "set": "final",
+  "criteriu": "Meaningful Participation (extensie; nu se calculează în scor)",
+  "element": "SNI 2026–2030 (Strategia națională privind imigrația): descrie documentul o consultare cu persoane strămutate sau cu organizații conduse de ele (RLO), la pregătirea datelor sau a politicii?",
+  "context": "Fișierul: data/team4/_evidenta (vezi registrul de dovezi). Un ONG de servicii (de ex. CNRR) contează doar „parțial”.",
+  "optiuni": [
+   "da, consultare documentată cu persoane strămutate sau RLO",
+   "parțial (doar ONG-uri de servicii sau o mențiune generală)",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "M-02",
+  "sarcina": "M",
+  "set": "final",
+  "criteriu": "Meaningful Participation (extensie; nu se calculează în scor)",
+  "element": "SNI 2021–2024: descrie documentul o consultare cu persoane strămutate sau cu organizații conduse de ele (RLO), la pregătirea datelor sau a politicii?",
+  "context": "Fișierul: registrul de dovezi. Un ONG de servicii (de ex. CNRR) contează doar „parțial”.",
+  "optiuni": [
+   "da, consultare documentată cu persoane strămutate sau RLO",
+   "parțial (doar ONG-uri de servicii sau o mențiune generală)",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "M-03",
+  "sarcina": "M",
+  "set": "final",
+  "criteriu": "Meaningful Participation (extensie; nu se calculează în scor)",
+  "element": "PN AMIF 2021–2027 (v2.0): descrie documentul o consultare cu persoane strămutate sau cu organizații conduse de ele (RLO), la pregătirea datelor sau a politicii?",
+  "context": "Fișierul: registrul de dovezi. Un ONG de servicii (de ex. CNRR) contează doar „parțial”.",
+  "optiuni": [
+   "da, consultare documentată cu persoane strămutate sau RLO",
+   "parțial (doar ONG-uri de servicii sau o mențiune generală)",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "M-04",
+  "sarcina": "M",
+  "set": "final",
+  "criteriu": "Meaningful Participation (extensie; nu se calculează în scor)",
+  "element": "AMIF, raportul de performanță 2024: descrie documentul o consultare cu persoane strămutate sau cu organizații conduse de ele (RLO), la pregătirea datelor sau a politicii?",
+  "context": "Fișierul: registrul de dovezi. Un ONG de servicii (de ex. CNRR) contează doar „parțial”.",
+  "optiuni": [
+   "da, consultare documentată cu persoane strămutate sau RLO",
+   "parțial (doar ONG-uri de servicii sau o mențiune generală)",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "M-05",
+  "sarcina": "M",
+  "set": "final",
+  "criteriu": "Meaningful Participation (extensie; nu se calculează în scor)",
+  "element": "UNHCR, factsheet RLO/CBO România (noiembrie 2026): descrie documentul o consultare cu persoane strămutate sau cu organizații conduse de ele (RLO), la pregătirea datelor sau a politicii?",
+  "context": "Fișierul: registrul de dovezi. Un ONG de servicii (de ex. CNRR) contează doar „parțial”.",
+  "optiuni": [
+   "da, consultare documentată cu persoane strămutate sau RLO",
+   "parțial (doar ONG-uri de servicii sau o mențiune generală)",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "M-06",
+  "sarcina": "M",
+  "set": "final",
+  "criteriu": "Meaningful Participation (extensie; nu se calculează în scor)",
+  "element": "UNHCR Participatory Assessment 2025: descrie documentul o consultare cu persoane strămutate sau cu organizații conduse de ele (RLO), la pregătirea datelor sau a politicii?",
+  "context": "Fișierul: registrul de dovezi. Un ONG de servicii (de ex. CNRR) contează doar „parțial”.",
+  "optiuni": [
+   "da, consultare documentată cu persoane strămutate sau RLO",
+   "parțial (doar ONG-uri de servicii sau o mențiune generală)",
+   "nu",
+   "dovezi insuficiente"
+  ]
+ }
+]

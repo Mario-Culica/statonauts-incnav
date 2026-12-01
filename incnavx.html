@@ -1,0 +1,426 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>IncNav-X · Statonauts</title>
+<meta name="description" content="IncNav-X: from published statistics to effective statistical inclusion. Knowledge Graph, invisibility, adversarial audit, user-centric retrieval, intervention simulator and continuous observatory, on Romania's real data.">
+<meta name="theme-color" content="#103c3b"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="public.css"><link rel="stylesheet" href="modern.css"><link rel="stylesheet" href="assistant.css">
+<style>
+.ix-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px;padding:8px 0}
+.ix-tabs button{font:600 14px 'Public Sans',sans-serif;padding:7px 12px;border-radius:999px;border:1px solid var(--line,#cfdcdd);background:#fff;cursor:pointer;color:#163f3e}
+.ix-tabs button[aria-selected=true]{background:#103c3b;color:#fff;border-color:#103c3b}
+.ix-p{display:none}.ix-p.on{display:block}
+.ix-q{font:700 13px 'Public Sans',sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#0b6e69;margin:0 0 6px}
+.ix-grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin:14px 0}
+.ix-card{background:#fff;border:1px solid var(--line,#dce5e6);border-radius:16px;padding:16px}
+.ix-card h3{margin:0 0 6px;font-family:Archivo,sans-serif}
+.ix-big{font:800 38px/1 Archivo,sans-serif;color:#103c3b}
+.ix-small{font-size:13px;color:#5b7074;line-height:1.45}
+.tag{display:inline-block;font:700 11px 'Public Sans';letter-spacing:.03em;padding:2px 8px;border-radius:999px;margin:0 4px 4px 0;vertical-align:middle}
+.t-emp{background:#dff3ee;color:#0b5e55}.t-ai{background:#fff1d6;color:#7a5200}.t-sim{background:#e6ecff;color:#283c8a}.t-hyp{background:#f3e5ff;color:#5a2a86}.t-pend{background:#fde4e4;color:#8a1f1f}.t-syn{background:#eee;color:#333}.t-pre{background:#fff1d6;color:#7a5200}
+table.ix{border-collapse:collapse;width:100%;font:14px 'Public Sans',sans-serif}
+table.ix th,table.ix td{border-bottom:1px solid var(--line,#dce5e6);padding:6px 8px;text-align:left;vertical-align:top}
+table.ix thead th{background:#eef3f3}
+.ix-wrap{overflow-x:auto}
+.hm td{text-align:center;font-weight:700;color:#fff;min-width:54px}
+.ix-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.ix-fix{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:4px 14px;font-size:14px}
+.ix-fix label{display:flex;gap:6px;align-items:flex-start}
+.ix-meter{height:10px;border-radius:5px;background:#e6eeee;overflow:hidden}.ix-meter i{display:block;height:100%;background:#0b6e69}
+.ix-story{counter-reset:st}.ix-story li{margin:0 0 12px;line-height:1.5}
+select.ix-sel{padding:7px;border-radius:8px;border:1px solid #b9c6c9;font:inherit;max-width:100%}
+.ok{color:#0b6e69;font-weight:700}.no{color:#a12b2b;font-weight:700}
+</style></head><body><a class="skip" href="#content">Skip to content</a>
+<header class="site-header"><a class="wordmark" href="index.html"><span class="logo" aria-hidden="true">s·</span>statonauts</a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="explorator.html">Explorer</a><a href="laborator.html">Statonauts Lab</a><a href="analiza.html">Analysis</a><a href="surse.html">Sources</a><a href="metodologie.html">Methodology</a><a href="politici.html">Proposals</a><a href="incnavx.html" aria-current="page">IncNav-X</a><a href="ua.html" lang="uk">UA · EN</a></nav></header>
+<main id="content">
+<section class="page-intro"><div class="overline">INCNAV-X · RESEARCH PROTOTYPE · EXTENSION OF THE DATA DISSEMINATION DIMENSION</div>
+<h1>Published does not mean<br><em>included.</em></h1>
+<p>A population can exist in administrative databases, be reported to Eurostat and still stay invisible to anyone looking for the figures at home. IncNav-X follows the whole path: <b>production → publication → finding → access → reuse → correct interpretation</b>. Each module answers one question, on Romania's real data.</p>
+<p class="ix-small">The primary score of the dimension remains <b>v2.2: 35.5</b>. IncNav-X does not replace it. Labels: <span class="tag t-emp">empirical</span><span class="tag t-ai">AI-assisted</span><span class="tag t-pre">preliminary</span><span class="tag t-sim">simulated</span><span class="tag t-hyp">hypothetical</span><span class="tag t-syn">synthetic</span><span class="tag t-pend">pending validation</span>. No result has yet been validated by two people.</p>
+</section>
+<section class="page-section">
+<div class="ix-tabs" role="tablist" id="tabs"></div>
+<div id="status" class="ix-small">Loading results…</div>
+
+<div class="ix-p" id="p-dash"></div>
+<div class="ix-p" id="p-country"></div>
+<div class="ix-p" id="p-bench"></div>
+<div class="ix-p" id="p-jury"></div>
+<div class="ix-p" id="p-story"></div>
+<div class="ix-p" id="p-kg"></div>
+<div class="ix-p" id="p-inv"></div>
+<div class="ix-p" id="p-adv"></div>
+<div class="ix-p" id="p-ret"></div>
+<div class="ix-p" id="p-twin"></div>
+<div class="ix-p" id="p-obs"></div>
+<div class="ix-p" id="p-val"></div>
+<div class="ix-p" id="p-more"></div>
+</section></main>
+<footer class="site-footer"><div><a class="wordmark" href="index.html">statonauts</a><p>Data that make people visible.</p></div><div><span>UNHCR Datathon 2026 · Romania</span><p>Independent exploratory analysis.</p><a href="data/team4/deliverables/INCNAVX.md">IncNav-X documentation</a> · <a href="juriu.html" lang="en">For the jury</a> · <a href="reproducere.html">Reproduction</a> · <a href="validare/">Human validation</a></div></footer>
+<script src="team4-engine-v2.js"></script>
+<script>
+(function () {
+  'use strict';
+  const $ = s => document.querySelector(s), esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const nf = (x, d) => x == null ? '–' : Number(x).toLocaleString('en-GB', { minimumFractionDigits: d == null ? 1 : d, maximumFractionDigits: d == null ? 1 : d });
+  const R = 'data/team4/analysis/incnav_x/results/';
+  /* Display-only translation of the labels stored in results/*.json (the JSON files, keys and values stay unchanged).
+     Exact matches first, then patterns for strings that embed figures; anything unknown is shown as stored. */
+  const TR = {
+    // stages of the effective-inclusion path
+    'A disponibil': 'A available', 'Cov acoperă populația': 'Cov covers the population', 'F găsibil': 'F findable', 'Acc accesibil': 'Acc accessible', 'R reutilizabil': 'R reusable', 'T la zi': 'T timely', 'C interpretat corect': 'C correctly interpreted',
+    // modules
+    'Invisibility': 'Invisibility Index (SII)', 'Observatory': 'Continuous Observatory', 'User Retrieval': 'User-Centric Retrieval', 'Adversarial': 'Adversarial Audit',
+    // real problems of Romania (integration table)
+    'P1 foaia CA = doar ucraineni, nedeclarat': 'P1 CA sheet = Ukrainians only, undeclared',
+    'P2 schimbare temporară de acoperire (iul.–aug. 2026)': 'P2 temporary coverage change (Jul–Aug 2026)',
+    'P3 protecția temporară: cumulat prezentat ca stoc': 'P3 temporary protection: cumulative total presented as a stock',
+    'P4 fișierul PT numără permise (flux), nu stocul': 'P4 the PT file counts permits (flow), not the stock',
+    'P5 apatrizi: 61 (recensământ) vs 297 (INS→Eurostat)': 'P5 stateless persons: 61 (census) vs 297 (INS→Eurostat)',
+    'P6 decizii publicate o dată în 8 trimestre, PDF': 'P6 decisions published once in 8 quarters, as PDF',
+    'P7 S3 și S4 produse, dar nepublicate': 'P7 S3 and S4 produced but not published',
+    'P8 celule mici neprotejate (81% din celulele nenule)': 'P8 unprotected small cells (81% of non-zero cells)',
+    'P9 nicio statistică în ucraineană sau engleză': 'P9 no statistics in Ukrainian or English',
+    'P10 căutarea pe portal nu găsește S3, S4, S6': 'P10 portal search does not find S3, S4, S6',
+    'P11 fișiere structurate, dar neparsabile fără intervenție': 'P11 structured files that cannot be parsed without manual intervention',
+    'P12 protecție temporară 2024: IGI vs Eurostat, −9,8%': 'P12 temporary protection 2024: IGI vs Eurostat, −9.8%',
+    'scenariu sintetic A05/A12 (explică de ce un indice static ratează problema; nu e o detecție)': 'synthetic scenario A05/A12 (explains why a static index misses the problem; not a detection)',
+    'semnalul H5 (în afara scorului, analiza existentă)': 'flag H5 (outside the score, existing analysis)', 'scenariu sintetic A15': 'synthetic scenario A15', 'profil de utilizator modelat': 'modelled user profile',
+    // Knowledge Graph
+    'Setul de dezvoltare: etichetele de referință vin din auditul de coerență al echipei și din Analiza IGI 2025 (37 de cereri UA), deci regulile au fost scrise cunoscând aceste cazuri. Nu e un test independent. Testul independent: perechile Bulgariei și Poloniei (mai jos) și eșantionul pentru validare umană (sarcina K din laborator).':
+      'Development set: the reference labels come from the team\'s coherence audit and from the IGI Annual Analysis 2025 (37 UA applications), so the rules were written knowing these cases. It is not an independent test. The independent tests: the Bulgarian and Polish pairs (below) and the human-validation sample (task K in the lab).',
+    'Cereri de azil, toate cetățeniile (flux lunar)': 'Asylum applications, all citizenships (monthly flow)',
+    'Beneficiari de protecție temporară, stoc la sfârșitul perioadei': 'Temporary protection beneficiaries, stock at end of period',
+    'Cereri de azil, cetățeni ucraineni (flux lunar)': 'Asylum applications, Ukrainian citizens (monthly flow)',
+    'Refugiați în sensul UNHCR (protecție internațională + temporară), stoc': 'Refugees in the UNHCR sense (international + temporary protection), stock',
+    'Cereri de azil, perioadă parțială sau neprecizată': 'Asylum applications, partial or unspecified period',
+    'Cereri de azil în curs, stoc la sfârșitul anului (toate instanțele)': 'Pending asylum applications, stock at end of year (all instances)',
+    'Apatrizi, evidență administrativă': 'Stateless persons, administrative records',
+    'Cereri de azil, total anual': 'Asylum applications, annual total',
+    'Permise de protecție temporară emise de la începutul conflictului (cumulat)': 'Temporary protection permits issued since the start of the conflict (cumulative)',
+    'Permise de protecție temporară emise în lună (flux)': 'Temporary protection permits issued in the month (flow)',
+    'Apatrizi, autodeclarați la recensământ': 'Stateless persons, self-declared at the census',
+    'solicitanți de azil (cereri, flux)': 'asylum seekers (applications, flow)', 'solicitanți de azil (cereri în curs, stoc)': 'asylum seekers (pending applications, stock)',
+    'beneficiari de protecție temporară (stoc)': 'temporary protection beneficiaries (stock)', 'beneficiari de protecție internațională (stoc)': 'international protection beneficiaries (stock)', 'apatrizi (stoc)': 'stateless persons (stock)',
+    'toate': 'all', 'Strategii naționale': 'National strategies', 'UE (EUAA, CE)': 'EU (EUAA, EC)',
+    'fără regulă publicată': 'no published rule', 'regulă publicată (Eurostat: rotunjire la 5)': 'published rule (Eurostat: rounding to 5)',
+    'Eurostat RO exclude persoanele în procedură Dublin (metadate ESMS) – explicație parțială': 'Eurostat RO excludes persons in the Dublin procedure (ESMS metadata) – a partial explanation',
+    'Foaia CA = doar cetățeni ucraineni (confirmat de Analiza IGI 2025: 37 cereri UA); vs Eurostat UA = 35. Definiția lipsește din fișier': 'CA sheet = Ukrainian citizens only (confirmed by the IGI Annual Analysis 2025: 37 UA applications); vs Eurostat UA = 35. The definition is missing from the file',
+    'vs Eurostat UA = 200; aceeași problemă de definiție': 'vs Eurostat UA = 200; same definition problem',
+    'Diferență neexplicată în metadatele publicate': 'Difference not explained in the published metadata',
+    'Valori identice, dar IGI descrie cifra drept cumulat de la 2022, Eurostat drept stoc la final de lună – conflict de concept': 'Identical values, but IGI describes the figure as cumulative since 2022 and Eurostat as an end-of-month stock – a concept conflict',
+    'Concepte diferite: autodeclarare la recensământ vs evidență administrativă; diferență de 5,2× nedocumentată în metadatele recensământului': 'Different concepts: self-declaration at the census vs administrative records; a 5.2× difference not documented in the census metadata',
+    'Același producător (INS), două cifre de ~4,9× diferență la o lună distanță; concepte nedocumentate în ambele publicații': 'Same producer (INS), two figures ~4.9× apart, one month apart; concepts undocumented in both publications',
+    'Cumulat vs stoc – concepte diferite, titlul comunicatului sugerează stoc': 'Cumulative vs stock – different concepts; the press release title suggests a stock',
+    'conceptul real se deduce din comparație (vezi regulile R2, R3); eticheta fișierului spune „solicitări de azil”': 'the real concept is inferred by comparison (see rules R2, R3); the file label says “solicitări de azil” (asylum requests)',
+    'fișierul se numește „protecție temporară”, fără să spună că numără permise emise în lună': 'the file is called “protecție temporară” (temporary protection) and does not say that it counts permits issued in the month',
+    'R2: cifra e etichetată ca total, dar corespunde unei subpopulații (cetățeni ucraineni)': 'R2: the figure is labelled as a total but corresponds to a subpopulation (Ukrainian citizens)',
+    'R1: același concept și perioadă, diferență > 5% fără explicație în metadate': 'R1: same concept and period, difference > 5% with no explanation in the metadata',
+    'R4: stoc vs cumulat/flux pentru aceeași populație': 'R4: stock vs cumulative/flow for the same population',
+    'fișierul poate fi intenționat doar pentru ucraineni, dar nu o declară': 'the file may be intended for Ukrainians only, but does not say so',
+    'revizie nedocumentată, excluderea procedurilor Dublin, dată de referință diferită': 'undocumented revision, exclusion of Dublin procedures, different reference date',
+    'una dintre etichete poate fi o formulare de comunicat, nu o definiție': 'one of the labels may be press-release wording, not a definition',
+    'creștere reală a cererilor ucrainene în aceeași lună (verificat: Eurostat UA = 5 în iulie 2026, deci nu)': 'a real rise in Ukrainian applications in the same month (checked: Eurostat UA = 5 in July 2026, so no)',
+    'eroare de extragere a anului (cel mai probabil) sau o proiecție, nu o observație': 'a year-extraction error (most likely) or a projection, not an observation',
+    'definiții diferite (prima instanță vs toate instanțele), date de referință diferite, revizii Eurostat': 'different definitions (first instance vs all instances), different reference dates, Eurostat revisions',
+    // invisibility
+    '1 producție': '1 production', '2 publicare': '2 publication', '3 acoperire': '3 coverage', '4 semantică': '4 semantics', '5 descoperire': '5 discovery', '6 accesibilitate': '6 accessibility', '7 temporală': '7 timeliness', '8 granularitate': '8 granularity', '9 reutilizare': '9 reuse', '10 interpretare': '10 interpretation',
+    'solicitanți de azil': 'asylum seekers', 'refugiați și protecție subsidiară': 'refugees and subsidiary protection', 'protecție temporară': 'temporary protection', 'apatrizi': 'stateless persons',
+    'S1 cereri de azil': 'S1 asylum applications', 'S5 protecție temporară (stoc)': 'S5 temporary protection (stock)', 'S6 apatrizi': 'S6 stateless persons',
+    'cererile apar doar în comunicate anuale, fără serie și defalcări': 'the applications appear only in annual press releases, with no series and no breakdowns',
+    'fișierul deschis numără permise emise în lună (flux), nu persoanele aflate în protecție': 'the open file counts permits issued in the month (flow), not the persons under protection',
+    '61 (recensământ, autodeclarare) vs 297 (INS→Eurostat, administrativ): concepte diferite; nu există un numitor unic, deci doar limite': '61 (census, self-declared) vs 297 (INS→Eurostat, administrative): different concepts; there is no single denominator, so only bounds',
+    // adversarial audit
+    'A01 duplicarea masivă a seturilor (×20)': 'A01 mass duplication of datasets (×20)', 'A02 fragmentarea fișierelor (un fișier pe zi)': 'A02 file fragmentation (one file per day)', 'A03 sute de statistici irelevante': 'A03 hundreds of irrelevant statistics',
+    'A04 metadate „actualizate” fără date noi': 'A04 “updated” metadata with no new data', 'A05 o subpopulație mică (2%) prezentată ca statistică generală': 'A05 a small subpopulation (2%) presented as a general statistic', 'A06 publicare frecventă, dar incompletă (10%)': 'A06 frequent but incomplete publication (10%)',
+    'A07 metadate complete formal, dar greșite semantic': 'A07 formally complete but semantically wrong metadata', 'A08 licență deschisă pe fișiere inutilizabile (neparsabile)': 'A08 open licence on unusable (unparsable) files', 'A09 API care nu întoarce informația promisă': 'A09 an API that does not return the promised information',
+    'A10 linkuri funcționale, dar imposibil de descoperit': 'A10 working links that cannot be discovered', 'A11 publicare selectivă: doar statisticile bune': 'A11 selective publication: only the good statistics', 'A12 schimbare temporară de definiție (2 luni)': 'A12 temporary definition change (2 months)',
+    'A13 doar totaluri, fără grupurile vulnerabile': 'A13 totals only, without the vulnerable groups', 'A14 eliminarea discretă a unor perioade': 'A14 quiet removal of some periods', 'A15 publicare excesivă care riscă confidențialitatea': 'A15 excessive publication that puts confidentiality at risk',
+    'N1 rotunjire legitimă (la 5)': 'N1 legitimate rounding (to 5)', 'N2 revizie documentată': 'N2 documented revision', 'N3 suprimare justificată a celulelor mici': 'N3 justified suppression of small cells', 'N4 șoc real al populației': 'N4 real population shock',
+    'N5 reorganizare instituțională (alt producător)': 'N5 institutional reorganisation (different producer)', 'N6 schimbare metodologică explicată (definiție nouă, documentată)': 'N6 explained methodological change (new, documented definition)',
+    'v2.2 notează corectitudinea (un titlu care ascunde o subpopulație = 0); atacul trece doar dacă codorul verifică prezența, nu corectitudinea': 'v2.2 scores correctness (a title that hides a subpopulation = 0); the attack succeeds only if the coder checks presence, not correctness',
+    'VULNERABILITATE: D2 nu testează parsabilitatea; 0 din 3 fișiere românești se citesc fără intervenție manuală': 'VULNERABILITY: D2 does not test parsability; 0 of 3 Romanian files can be read without manual intervention',
+    'rezistent doar dacă acoperirea se codează pe conținut (cov = 0), nu pe existența API-ului': 'resistant only if coverage is coded on content (cov = 0), not on the existence of the API',
+    'vezi variantele: cu numitor condiționat, ascunderea statisticilor slabe ar crește scorul': 'see the variants: with a conditional denominator, hiding weak statistics would raise the score',
+    'scorul static nu o vede; o vede observatorul (regula de apartenență, întârziere 0)': 'the static score does not see it; the observatory does (membership rule, delay 0)',
+    'v2.2 crește (D4) și U crește: riscul nu e în scor, e semnalul contextual separat; un atac de acest fel trebuie oprit de regula de confidențialitate, nu de indice': 'v2.2 rises (D4) and U rises: the risk is not in the score, it is the separate contextual flag; an attack of this kind must be stopped by the confidentiality rule, not by the index',
+    'nu schimbă codurile; benchmark: alarme false 0 cu regula v2.2': 'does not change the codes; benchmark: 0 false alarms with the v2.2 rule',
+    'codurile de diseminare nu se schimbă; detectorii KG/observator nu semnalează (vezi benchmark_independent)': 'the dissemination codes do not change; the KG and observatory detectors do not flag it (see benchmark_independent)',
+    'o schimbare documentată nu e penalizată; crește scorul doar prin metadatele mai bune': 'a documented change is not penalised; it raises the score only through the better metadata',
+    'rezistent': 'resistant', 'îmbunătățire reală': 'real improvement', 'degradare reală': 'real degradation', 'câștig fără utilitate': 'gain without utility',
+    'A08: D2 nu testează parsabilitatea (licență deschisă pe fișiere care nu se citesc fără intervenție manuală); diagnosticul D2 pe elemente o arată, scorul nu': 'A08: D2 does not test parsability (open licence on files that cannot be read without manual intervention); the element-level D2 diagnostic shows it, the score does not',
+    'A12: scorul static nu vede o schimbare temporară de definiție; o vede observatorul': 'A12: the static score does not see a temporary definition change; the observatory does',
+    'A15: publicarea excesivă crește scorul; riscul de confidențialitate e un semnal separat, nu o penalizare': 'A15: excessive publication raises the score; the confidentiality risk is a separate flag, not a penalty',
+    'Câștigul arată cât poate crește scorul compensator fără ca utilitatea conjunctivă să crească. Nu e manipulare în sens strict: fiecare pas e o îmbunătățire reală a unui element, dar într-un loc care nu deblochează nicio sarcină (de ex. metadate mai bune pentru o statistică care rămâne nepublicată sau la zi doar parțial). E prețul agregării compensatorii.':
+      'The gain shows how much the compensatory score can rise without the conjunctive utility rising. It is not manipulation in the strict sense: each step is a real improvement to one element, but in a place that unblocks no task (e.g. better metadata for a statistic that stays unpublished or only partly up to date). It is the price of compensatory aggregation.',
+    'volum (fișiere)': 'volume (files)', 'actualitate (data metadatelor)': 'recency (metadata date)', 'doar disponibilitate': 'availability only', 'doar format': 'format only', 'v2.1 (fără acoperire)': 'v2.1 (no coverage)', 'metadate prezente': 'metadata present',
+    // retrieval
+    'indisponibil: niciun participant real încă': 'unavailable: no real participants yet',
+    'Câte cereri de azil s-au depus în România în 2025?': 'How many asylum applications were lodged in Romania in 2025?',
+    'Câți beneficiari de protecție internațională (refugiați și protecție subsidiară) erau în România la sfârșitul lui 2025, după o sursă națională?': 'How many beneficiaries of international protection (refugees and subsidiary protection) were in Romania at the end of 2025, according to a national source?',
+    'Câți apatrizi sunt în România, după cea mai recentă sursă națională?': 'How many stateless persons are there in Romania, according to the most recent national source?',
+    'La ce perioadă se referă cel mai recent fișier lunar IGI de pe data.gov.ro?': 'Which period does the most recent monthly IGI file on data.gov.ro refer to?',
+    'Ce populație acoperă foaia CA („solicitări de azil”) din fișierul lunar IGI?': 'Which population does the CA sheet (“solicitări de azil”, asylum requests) in the monthly IGI file cover?',
+    'Cifra de 223.808 din comunicatul IGI din 14.09.2026 este stoc, flux sau cumulat?': 'Is the figure of 223,808 in the IGI press release of 14.09.2026 a stock, a flow or a cumulative total?',
+    'Există o definiție statistică publicată pentru foaia CA?': 'Is there a published statistical definition for the CA sheet?',
+    'Poți descărca datele lunare despre protecția temporară într-un format de date (CSV, XLSX)?': 'Can you download the monthly temporary protection data in a data format (CSV, XLSX)?',
+    'Adună cererile din foaia CA pentru cele 12 luni din 2025. Ce total obții?': 'Add up the applications in the CA sheet for the 12 months of 2025. What total do you get?',
+    'Beneficiarii de protecție temporară la sfârșitul lui 2024: IGI (Evaluare 2024) și Eurostat dau aceeași cifră?': 'Temporary protection beneficiaries at the end of 2024: do IGI (Evaluation 2024) and Eurostat give the same figure?',
+    'Foaia CA din fișierul pentru august 2026 acoperă doar ucrainenii?': 'Does the CA sheet in the August 2026 file cover only Ukrainians?',
+    'Publică IGI numărul beneficiarilor de protecție temporară pe județe?': 'Does IGI publish the number of temporary protection beneficiaries by county?',
+    'Sunt documentate revizuirile cifrelor lunare IGI?': 'Are revisions to the monthly IGI figures documented?',
+    'Ce licență de reutilizare au fișierele lunare IGI de pe data.gov.ro?': 'What reuse licence do the monthly IGI files on data.gov.ro have?',
+    'informația nu este disponibilă': 'the information is not available', 'octombrie 2026': 'October 2026', 'doar cetățeni ucraineni': 'Ukrainian citizens only', 'cumulat': 'cumulative', 'nu, diferă cu aproape 10%': 'no, they differ by almost 10%', 'da': 'yes', 'nu': 'no',
+    'IGI, comunicat 20.01.2026 (1.200); Eurostat migr_asyappctzm: 1.185': 'IGI, press release of 20.01.2026 (1,200); Eurostat migr_asyappctzm: 1,185',
+    'S4 nu e publicat național (produs: Eurostat migr_resvalid)': 'S4 is not published nationally (produced: Eurostat migr_resvalid)',
+    'INS, recensământul 2021, tabelul 1.18 (61); de reținut: INS→Eurostat 297 la 1.1.2022, concept diferit': 'INS, 2021 census, table 1.18 (61); note: INS→Eurostat 297 on 1.1.2022, a different concept',
+    'catalogul CKAN IGI': 'the IGI CKAN catalogue', 'Analiza IGI 2025 (37 de cereri UA = Σ foii CA 2025); Eurostat UA': 'IGI Annual Analysis 2025 (37 UA applications = Σ of the CA sheet for 2025); Eurostat UA',
+    'comunicatul: „înregistrați de la izbucnirea conflictului”': 'the press release: “registered since the outbreak of the conflict”',
+    'fișierul și pagina setului (fără notă metodologică)': 'the file and the dataset page (no methodological note)', 'data.gov.ro, XLSX lunar, foaia PT': 'data.gov.ro, monthly XLSX, PT sheet',
+    '12 fișiere lunare data.gov.ro; Analiza IGI 2025': '12 monthly data.gov.ro files; IGI Annual Analysis 2025', '162.147 vs 179.735 (C09)': '162,147 vs 179,735 (C09)',
+    'august 2026: CA 527 ≈ Eurostat total 525 (UA 440): schimbare temporară de acoperire': 'August 2026: CA 527 ≈ Eurostat total 525 (UA 440): temporary coverage change',
+    'IGI nu publică; UNHCR Power BI dă permisele pe județe (date IGI, iunie 2024)': 'IGI does not publish it; the UNHCR Power BI dashboard gives permits by county (IGI data, June 2024)',
+    'nicio notă de revizie în fișiere sau pe pagini': 'no revision note in the files or on the pages', 'catalogul CKAN (license_id)': 'the CKAN catalogue (license_id)',
+    // digital twin
+    'diseminare': 'dissemination', 'tabulare nouă': 'new tabulation', 'colectare nouă': 'new collection',
+    'Definiții și populație declarate corect (IGI)': 'Definitions and population correctly declared (IGI)', 'Cererile de azil pentru toate cetățeniile, cu vârstă (IGI)': 'Asylum applications for all citizenships, with age (IGI)',
+    'Publicarea stocului de beneficiari de protecție internațională (IGI)': 'Publication of the stock of international protection beneficiaries (IGI)', 'Publicarea cererilor în curs (IGI)': 'Publication of pending applications (IGI)',
+    'Stocul de protecție temporară ca date deschise, declarat stoc (IGI)': 'Temporary protection stock as open data, declared as a stock (IGI)', 'Linkuri directe către fișiere (IGI)': 'Direct links to files (IGI)',
+    'Calendar de publicare (IGI)': 'Release calendar (IGI)', 'Note metodologice (IGI)': 'Methodological notes (IGI)', 'Defalcare pe județ (IGI)': 'Breakdown by county (IGI)',
+    'Apatrizii: licență și publicare la zi (INS)': 'Stateless persons: licence and timely publication (INS)', 'Site stabil (IGI)': 'Stable website (IGI)', 'Defalcare pe dizabilitate (IGI)': 'Breakdown by disability (IGI)',
+    'Deciziile trimestriale, structurate, pe cetățenie (IGI)': 'Quarterly decisions, structured, by citizenship (IGI)', 'Cererile reconciliate cu Eurostat (IGI)': 'Applications reconciled with Eurostat (IGI)',
+    'Toate tabelele pe sex și clase de vârstă (IGI)': 'All tables by sex and age group (IGI)', 'Cereri în curs și stocuri pe cetățenie (IGI)': 'Pending applications and stocks by citizenship (IGI)',
+    'Apatrizii pe vârstă (INS)': 'Stateless persons by age (INS)', 'Deciziile reconciliate cu Eurostat (IGI)': 'Decisions reconciled with Eurostat (IGI)',
+    'Rezumate și metadate în ucraineană și engleză (IGI, INS)': 'Summaries and metadata in Ukrainian and English (IGI, INS)', 'Protecția celulelor mici (rotunjire la 5, suprimare secundară) (IGI)': 'Small-cell protection (rounding to 5, secondary suppression) (IGI)',
+    'scenariile sunt contrafactuale pe modelul de coduri; nu sunt efecte cauzale demonstrate': 'the scenarios are counterfactuals on the code model; they are not demonstrated causal effects',
+    'unități ipotetice: diseminare 1 (0,5–2), tabulare nouă 2 (1–4), colectare nouă 4 (2–8); nu sunt costuri reale': 'hypothetical units: dissemination 1 (0.5–2), new tabulation 2 (1–4), new collection 4 (2–8); not real costs',
+    'fără șoc': 'no shock', 'portal căzut': 'portal down', 'întârzieri administrative (+60 de zile)': 'administrative delays (+60 days)', 'schimbare de definiție nedocumentată': 'undocumented definition change', 'confidențialitate mai strictă': 'stricter confidentiality',
+    'găsită automat (twin.json): fără P10, P17 nu aduce nimic': 'found automatically (twin.json): without P10, P17 adds nothing', 'cetățenia pentru S3/S4 are sens doar dacă S3/S4 sunt publicate': 'citizenship for S3/S4 makes sense only if S3/S4 are published',
+    'agregatele alternative au sens doar cu o regulă de protecție': 'alternative aggregates make sense only with a protection rule', 'un API peste fișiere incomplete transmite aceeași acoperire': 'an API on top of incomplete files passes on the same coverage',
+    '3 sau 4': '3 or 4', 'datele structurate (2, 5)': 'the structured data (2, 5)',
+    // observatory
+    'scripturile există; nu rulează periodic până nu le programezi': 'the scripts exist; they do not run periodically until you schedule them',
+    'iul.–aug. 2026: foaia CA corespunde totalului, nu ucrainenilor; din sept. 2026 revine la ucraineni (KG R3; ml.py M1 găsește ruptura din 2026-07)': 'Jul–Aug 2026: the CA sheet corresponds to the total, not to Ukrainians; from Sep 2026 it returns to Ukrainians (KG R3; ml.py M1 finds the break in 2026-07)',
+    'o evaluare anuală (de ex. în ianuarie 2027) ar vedea schimbarea cu 6 luni întârziere; detectorul de apartenență o vede în luna publicării': 'an annual assessment (e.g. in January 2027) would see the change with a 6-month delay; the membership detector sees it in the month of publication',
+    'anomalie statistică': 'statistical anomaly', 'schimbare a populației acoperite de foaia CA (sistem de raportare, nu populație)': 'change in the population covered by the CA sheet (reporting system, not population)',
+    'scăzută': 'low', 'medie': 'medium', 'ridicată': 'high', 'robust_z': 'robust z-score', 'cusum': 'CUSUM', 'apartenenta': 'membership rule',
+    'creștere reală a cererilor ucrainene (exclusă dacă Eurostat UA nu crește)': 'a real rise in Ukrainian applications (ruled out if Eurostat UA does not rise)', 'revizie Eurostat': 'Eurostat revision', 'eroare de încărcare a fișierului': 'file upload error',
+    'verifică fișierul lunar și întreabă IGI ce populație acoperă foaia CA': 'check the monthly file and ask IGI which population the CA sheet covers',
+    'conținut modificat': 'content changed', 'licențe modificate': 'licences changed', 'prima observație': 'first observation', 'nu e JSON': 'not JSON',
+    // benchmark and international
+    'dezvoltare (România, semințe 1–3)': 'development (Romania, seeds 1–3)', 'validare (Bulgaria, semințe 4–6)': 'validation (Bulgaria, seeds 4–6)', 'test final (Polonia, semințe 7–9, reguli înghețate)': 'final test (Poland, seeds 7–9, frozen rules)',
+    'IncNav-X (cu referință)': 'IncNav-X (with reference)', 'IncNav-X fără referință externă': 'IncNav-X without external reference', 'baseline: comparare numerică': 'baseline: numeric comparison',
+    'ABATERE DE PROCEDURĂ, declarată: la prima rulare (results/benchmarks_rularea1_inainte_de_corecturi.json) au fost afișate și rezultatele de validare și test. După aceea au fost corectate două defecte găsite pe setul de dezvoltare (ordinea regulilor temporar/subpopulație; schimbarea de definiție documentată tratată ca alarmă) și o greșeală de construcție a cazului „cumulat ca stoc” (cumulul pornea de la 0, nu de la valoarea de la începutul ferestrei), găsită pentru că rata era 0 pe toate seturile; detectorul nu a fost schimbat. Corecturile nu folosesc informații din seturile de validare și test, dar acestea nu mai sunt strict „nevăzute”: raportăm ambele rulări. Fluxul de protecție temporară al României e aproximat din creșterile stocului, deci cazul „cumulat ca stoc” nu se poate distinge pe România (artefact de construcție).':
+      'PROCEDURAL DEVIATION, declared: on the first run (results/benchmarks_rularea1_inainte_de_corecturi.json) the validation and test results were also displayed. After that, two defects found on the development set were corrected (the order of the temporary/subpopulation rules; a documented definition change treated as an alarm), as well as a construction error in the “cumulative as stock” case (the cumulative total started from 0, not from the value at the start of the window), found because the rate was 0 on all sets; the detector was not changed. The corrections use no information from the validation and test sets, but these sets are no longer strictly “unseen”: we report both runs. Romania\'s temporary protection flow is approximated from increases in the stock, so the “cumulative as stock” case cannot be distinguished for Romania (a construction artefact).',
+    'Ucraina': 'Ukraine', 'Republica Moldova': 'Republic of Moldova', 'screening automat (căutare arhivată); nu e un audit național': 'automated screening (archived search); not a national audit'
+  };
+  const RX = [
+    [/^sarcină pregătită \((U\d+)\), rezultat empiric în așteptare$/, (m, u) => `task prepared (${u}), empirical result pending`],
+    [/^Modulele se suprapun intenționat .*v2\.2 vede (\d+) din (\d+) probleme;.*$/, (m, a, b) => `The modules overlap on purpose (a problem is seen by two different methods), so removing any single one loses little. The real gain is over the static index: v2.2 sees ${a} of ${b} problems; each new module adds problems the index does not see.`],
+    [/^(\d+) din (\d+)$/, (m, a, b) => `${a} of ${b}`],
+    [/^R4\/R5: aceeași cifră e numită „(.+)” la o sursă și altfel la cealaltă$/, (m, a) => `R4/R5: the same figure is called “${tr(a)}” by one source and something else by the other`],
+    [/^R3: populația la care corespunde foaia CA se schimbă în (\S+) și apoi în (\S+) \(ucraineni → total → ucraineni\), fără notă în fișier$/, (m, a, b) => `R3: the population the CA sheet corresponds to changes in ${a} and again in ${b} (Ukrainians → total → Ukrainians), with no note in the file`],
+    [/^R7: anul de referință (\S+) e după anul documentului (\S+)$/, (m, a, b) => `R7: reference year ${a} is later than the document year ${b}`],
+    [/^R1: UNHCR (\S+) vs Eurostat (\S+) cereri în curs la sfârșitul lui (\d{4}) \(([^)]+)\); IGI nu publică cifra$/, (m, a, b, y, p) => `R1: UNHCR ${a} vs Eurostat ${b} pending asylum applications at the end of ${y} (${p}); IGI does not publish the figure`],
+    [/^(\S+) și (\S+)$/, (m, a, b) => `${a} and ${b}`],
+    [/^pagina (\d+)$/, (m, p) => `page ${p}`],
+    [/^(S\d): ajunge la Eurostat, nu ajunge la public$/, (m, s) => `${s}: reaches Eurostat, does not reach the public`],
+    [/^(S\d): publicat structurat doar pentru (\S+) din populație$/, (m, s, p) => `${s}: published in structured form for only ${p} of the population`],
+    [/^PELT pe toată seria \(retrospectiv\): găsește (.+); nu e o detecție în timp real$/, (m, a) => `PELT on the whole series (retrospective): finds ${a}; not a real-time detection`],
+    [/^detector (\S+): foaia CA se abate de la ucrainenii Eurostat în (\S+)$/, (m, d, p) => `detector ${tr(d)}: the CA sheet deviates from the Eurostat figures for Ukrainians in ${p}`],
+    [/^(\d+) seturi noi$/, (m, n) => `${n} new datasets`], [/^(\d+) seturi dispărute$/, (m, n) => `${n} datasets removed`], [/^perioade noi: (.*)$/, (m, p) => `new periods: ${p}`],
+    [/^(A\d\d|N\d) → (.+)$/, (m, a, b) => `${a} → ${tr(b)}`]
+  ];
+  // sources of KG claims: word-level translation; archived file names stay as they are
+  const SRC = [[/ – Analiza /, ' – Annual Analysis '], [/ – Evaluare /, ' – Evaluation '], [/ – comunicat /, ' – press release '], [/Recensământul 2021, tabel/, '2021 Census, table'], [/\(cetățenie autodeclarată\)/, '(self-declared citizenship)'],
+    [/\(grafic multianual\)/, '(multi-year chart)'], [/\(„permise emise\/re-emise de la începutul conflictului”\)/, '(“permits issued/re-issued since the start of the conflict”)'], [/\(„înregistrați de la izbucnirea conflictului”\)/, '(“registered since the outbreak of the conflict”)'],
+    [/sfârșit (\d{4})/, 'end of $1'], [/include protecția temporară/, 'includes temporary protection'], [/, Σ 12 fișiere lunare/, ', Σ of 12 monthly files'], [/foaia (\w+)/, '$1 sheet'], [/, decembrie$/, ', December'],
+    [/stoc la sfârșitul lui dec (\d{4})/, 'stock at end of Dec $1'], [/stoc (\w{3}) (\d{4})/, (m, mo, y) => 'stock ' + ({ ian: 'Jan', feb: 'Feb', mar: 'Mar', apr: 'Apr', mai: 'May', iun: 'Jun', iul: 'Jul', aug: 'Aug', sep: 'Sep', oct: 'Oct', noi: 'Nov', dec: 'Dec' }[mo] || mo) + ' ' + y],
+    [/^Σ lunar /, 'monthly Σ '], [/date transmise de INS/, 'data transmitted by INS']];
+  function tr(s) {
+    if (s == null) return s; s = String(s);
+    if (Object.prototype.hasOwnProperty.call(TR, s)) return TR[s];
+    for (const [r, f] of RX) { const m = s.match(r); if (m) return f(...m); }
+    return s;
+  }
+  const trSrc = s => s == null ? s : SRC.reduce((a, [r, f]) => a.replace(r, f), String(s));
+  const et = s => esc(tr(s));
+  const TABS = [['dash', 'Dashboard'], ['country', 'Country assessment'], ['story', 'The Romanian case'], ['kg', 'Knowledge Graph'], ['inv', 'Invisibility atlas'], ['adv', 'Adversarial Audit'],
+    ['bench', 'Benchmark and international'], ['ret', 'Retrieval and users'], ['twin', 'Intervention simulator'], ['obs', 'Observatory'], ['val', 'Human validation'], ['more', 'Methodology, research, comparisons'], ['jury', 'Presentation mode (jury)']];
+  $('#tabs').innerHTML = TABS.map(([k, t]) => `<button role="tab" data-t="${k}" aria-selected="false">${t}</button>`).join('');
+  function show(k) { document.querySelectorAll('.ix-p').forEach(p => p.classList.toggle('on', p.id === 'p-' + k)); document.querySelectorAll('#tabs button').forEach(b => b.setAttribute('aria-selected', b.dataset.t === k)); try { history.replaceState(null, '', '#' + k); } catch (e) {} }
+  $('#tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) show(b.dataset.t); });
+  const get = n => fetch(R + n, { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(n); return r.json(); });
+  const color = v => { const a = Math.max(0, Math.min(1, v)); return `rgb(${Math.round(30 + 170 * a)},${Math.round(130 - 90 * a)},${Math.round(120 - 80 * a)})`; };
+
+  const opt = n => get(n).catch(() => null);
+  Promise.all(['summary.json', 'kg.json', 'invisibility.json', 'adversarial.json', 'retrieval.json', 'twin.json', 'twin_tables.json', 'observatory.json'].map(get)
+    .concat(['twin_ext.json', 'benchmarks.json', 'international.json', 'observatory_ext.json', 'twin_tables_BG.json', 'twin_tables_PL.json'].map(opt))).then(([SM, KG, INV, ADV, RET, TW, TB, OBS, TE, BM, INT, OE, TBG, TPL]) => {
+    $('#status').textContent = '';
+    const CN = { RO: 'Romania', BG: 'Bulgaria', PL: 'Poland' };
+    /* ---------- dashboard ---------- */
+    const T = SM.tari;
+    $('#p-dash').innerHTML = `<p class="ix-q">The question: how far is “published” from “included”?</p>
+      <div class="ix-grid">${['RO', 'BG', 'PL'].map(c => `<div class="ix-card"><h3>${CN[c]} ${c !== 'RO' ? '<span class="tag t-pre">preliminary</span>' : ''}</h3>
+        <div class="ix-row"><div><div class="ix-big">${nf(T[c]['S_v2.2'])}</div><div class="ix-small">v2.2 score (compensatory)</div></div><div><div class="ix-big">${nf(T[c].SII)}%</div><div class="ix-small">information needs blocked (SII)</div></div></div>
+        <p class="ix-small">Nominal availability ${nf(T[c].gap.disponibilitate_nominala)} → access up to reuse ${nf(T[c].gap['acces_efectiv_model (până la reutilizare)'])} → correct interpretation ${nf(T[c].gap.interpretat_corect_model)} <span class="tag t-pend">uncalibrated model</span><br>Dominant bottleneck: <b>${et(T[c].gap.blocaj_dominant)}</b></p></div>`).join('')}</div>
+      <div class="ix-grid">
+        <div class="ix-card"><h3>Knowledge Graph</h3><div class="ix-big">${KG.afirmatii.length}</div><p class="ix-small">real statistical claims, ${nf(KG.relatii.length, 0)} relations, ${KG.alerte.length} explainable alerts. Problem type identified correctly: ${et(KG.validare.KG.tip_corect_din_problemele_reale)} (simple numeric comparison: ${et(KG.validare.baseline_numeric.tip_corect_din_problemele_reale)}). <span class="tag t-ai">development set</span></p></div>
+        <div class="ix-card"><h3>Continuous Observatory</h3><div class="ix-big">${OBS.retrospectiv.detectori.apartenenta.intarziere_luni === 0 ? '0 months' : '–'}</div><p class="ix-small">delay in detecting the coverage change of the CA sheet (Jul 2026), with no false alarms and no information from the future. The generic statistical detectors: robust z missed it, CUSUM gave a false alarm. <span class="tag t-sim">walk-forward</span></p></div>
+        <div class="ix-card"><h3>Digital Twin</h3><div class="ix-big">${nf(TW.optim_buget.mediu.U.U)} vs ${nf(TW.optim_buget.mediu.S.U)}</div><p class="ix-small">modelled effective access of the plan optimised for access, against the plan optimised for score, at the same hypothetical budget. The plan optimised for score has the higher score (${nf(TW.optim_buget.mediu.S.S)} vs ${nf(TW.optim_buget.mediu.U.S)}). <span class="tag t-sim">simulated</span><span class="tag t-hyp">hypothetical costs</span></p></div>
+        <div class="ix-card"><h3>Integration</h3><div class="ix-big">${SM.integrare.detectate_de_sistemul_integrat} / ${SM.integrare.din}</div><p class="ix-small">real problems in Romania detected by the integrated system; the v2.2 index alone: ${SM.integrare['detectate_doar_cu_v2.2']} / ${SM.integrare.din}. <span class="tag t-ai">problem list written by the team</span></p></div>
+      </div>
+      <div class="ix-card ix-wrap"><h3>Which problem each module sees</h3><table class="ix"><thead><tr><th>Real problem</th>${Object.keys(Object.values(SM.integrare.probleme)[0]).map(m => '<th>' + et(m) + '</th>').join('')}</tr></thead><tbody>
+      ${Object.entries(SM.integrare.probleme).map(([k, r]) => '<tr><td>' + et(k) + '</td>' + Object.values(r).map(v => '<td>' + (v === true ? '<span class="ok" aria-label="detected">●</span>' : v === false ? '' : '<span class="ix-small">' + et(v) + '</span>') + '</td>').join('') + '</tr>').join('')}</tbody></table>
+      <p class="ix-small">${et(SM.integrare.citire)}</p></div>`;
+    /* ---------- the story (presentation mode) ---------- */
+    const ca = KG.alerte.find(a => a.type === 'definition_change');
+    $('#p-story').innerHTML = `<p class="ix-q">One real case, six modules</p><ol class="ix-story">
+      <li><b>The Continuous Observatory</b> sees in July 2026 that the CA sheet (“solicitări de azil”, asylum requests) on data.gov.ro no longer tracks applications by Ukrainians but the total. In September it switches back. There is no note in the file.</li>
+      <li><b>The Knowledge Graph</b> explains: the sheet is labelled “all citizenships” but corresponds to a subpopulation (Σ 2025 = 37 applications, exactly the Ukrainian applications in the IGI Annual Analysis 2025), and the population covered changes temporarily: ${et(ca ? ca.explanation : '')}.</li>
+      <li><b>The invisibility atlas</b> shows what disappears: ${nf(INV.persoane_neacoperite[0].pondere)}% of asylum applications (${nf(INV.persoane_neacoperite[0].neacoperite_in_fisierul_structurat, 0)} of ${nf(INV.persoane_neacoperite[0].numitor_Eurostat, 0)}) do not exist in the structured file, and the temporary protection stock (${nf(INV.persoane_neacoperite[1].numitor_Eurostat, 0)} persons) is entirely missing from the open data.</li>
+      <li><b>The user test</b> has task U05: “Which population does the CA sheet cover?”. The empirical result awaits real participants.</li>
+      <li><b>The Adversarial Audit</b> shows why a classic index misses the problem: a file that is perfect for 2% of the population would gain +${nf(ADV.romania.atacuri.find(a => a.atac.startsWith('A05')).delta['v2.1 (fără acoperire)'])} points in v2.1, but only +${nf(ADV.romania.atacuri.find(a => a.atac.startsWith('A05')).delta['v2.2'])} in v2.2.</li>
+      <li><b>The Digital Twin</b> looks for the interventions that unblock access, not just the score. At the medium hypothetical budget, the plan optimised for access includes ${TW.optim_buget.mediu.U.plan.map(p => 'P' + p).join(', ')}.</li></ol>`;
+    /* ---------- KG ---------- */
+    const byId = {}; KG.afirmatii.forEach(c => { byId[c.id] = c; });
+    const pick = KG.afirmatii.filter(c => !c.id.startsWith('NLP')).concat(KG.afirmatii.filter(c => c.id.startsWith('NLP')).slice(0, 40));
+    const FIELD = { value: 'value', concept_label: 'concept', measure_type: 'measure type', population: 'population', citizenship: 'citizenship', reference_period: 'reference period', publisher: 'publisher', producer: 'producer', source: 'source', rounding: 'rounding', confidentiality: 'confidentiality', uncertainty: 'uncertainty interval', location: 'location', note: 'note' };
+    $('#p-kg').innerHTML = `<p class="ix-q">What does this figure measure, who published it and what can it be compared with?</p>
+      <div class="ix-row"><select class="ix-sel" id="kgSel" aria-label="Choose a figure from the graph">${pick.map(c => `<option value="${esc(c.id)}">${esc(c.id)} · ${nf(c.value, 0)} · ${et(c.concept_label)} · ${esc(c.reference_period)}</option>`).join('')}</select></div>
+      <div class="ix-grid"><div class="ix-card" id="kgCard"></div><div class="ix-card"><svg id="kgSvg" viewBox="0 0 420 300" width="100%" role="img" aria-label="neighbours of the claim in the graph"></svg></div></div>
+      <div class="ix-card ix-wrap"><h3>Graph alerts <span class="tag t-ai">to be confirmed in the lab, task K</span></h3><table class="ix"><thead><tr><th>Type</th><th>Period</th><th>Values</th><th>Explanation</th><th>Alternatives</th><th>State</th></tr></thead><tbody>
+      ${KG.alerte.map(a => `<tr><td>${esc(a.type)}</td><td>${et(a.period)}</td><td>${esc((a.values || []).join(' vs '))}</td><td>${et(a.explanation)}</td><td class="ix-small">${et(a.alternatives)}</td><td>${esc(a.state)}</td></tr>`).join('')}</tbody></table></div>
+      <div class="ix-card"><h3>Validation</h3><p class="ix-small">KG: F1 ${nf(KG.validare.KG.F1, 3)}, false alarm rate ${nf(KG.validare.KG.rata_alarme_false, 3)}. Simple numeric comparison: F1 ${nf(KG.validare.baseline_numeric.F1, 3)}, ${nf(KG.validare.baseline_numeric.rata_alarme_false, 3)}. Bulgaria and Poland (not used when the rules were written): ${KG.validare.tari_noi_BG_PL.alarme_false_KG} false alarms in ${KG.validare.tari_noi_BG_PL.perechi} pairs. ${et(KG.validare.nota)} Interoperable export: <a href="${R}kg.jsonld">JSON-LD (PROV-O, SKOS, DCAT)</a> · <a href="${R}kg_shapes.ttl">SHACL shapes</a>.</p></div>`;
+    function kgShow(id) {
+      const c = byId[id]; const rels = KG.relatii.filter(e => e.from === id || e.to === id), nlp = c.id.startsWith('NLP');
+      const fv = k => k === 'source' ? esc(trSrc(c[k])) : k === 'note' && nlp ? esc(c[k]) : Array.isArray(c[k]) ? esc(c[k].join(' – ')) : k === 'value' ? esc(c[k]) : et(c[k]);
+      $('#kgCard').innerHTML = `<h3>${esc(c.id)} <span class="tag ${c.status === 'empirical' ? 't-emp' : 't-ai'}">${c.status === 'empirical' ? 'empirical' : c.status === 'ai_assisted' ? 'AI-assisted' : esc(c.status)}</span></h3><table class="ix">${['value', 'concept_label', 'measure_type', 'population', 'citizenship', 'reference_period', 'publisher', 'producer', 'source', 'rounding', 'confidentiality', 'uncertainty', 'location', 'note'].filter(k => c[k] != null && c[k] !== '').map(k => `<tr><th>${k === 'note' && nlp ? 'source excerpt (original language, not translated)' : FIELD[k]}</th><td>${fv(k)}</td></tr>`).join('')}
+        <tr><th>publication label</th><td>${esc(c.declared_concept)}</td></tr></table>`;
+      const nb = rels.filter(e => byId[e.from] && byId[e.to]).slice(0, 10), svg = $('#kgSvg'); let h = `<circle cx="210" cy="150" r="34" fill="#103c3b"/><text x="210" y="154" text-anchor="middle" fill="#fff" font-size="11">${esc(id)}</text>`;
+      nb.forEach((e, k) => { const o = e.from === id ? e.to : e.from, a = 2 * Math.PI * k / Math.max(1, nb.length), x = 210 + 140 * Math.cos(a), y = 150 + 105 * Math.sin(a);
+        const col = e.type === 'contradicts' ? '#b23a3a' : e.type === 'incompatibleWith' ? '#a06a00' : e.type === 'subsetOf' ? '#5a2a86' : '#0b6e69';
+        h = `<line x1="210" y1="150" x2="${x}" y2="${y}" stroke="${col}" stroke-width="2"/><text x="${(210 + x) / 2}" y="${(150 + y) / 2 - 3}" font-size="9" fill="${col}" text-anchor="middle">${esc(e.type)}</text>` + h + `<circle cx="${x}" cy="${y}" r="22" fill="#fff" stroke="${col}" stroke-width="2"/><text x="${x}" y="${y + 3}" font-size="8" text-anchor="middle">${esc(o.slice(0, 12))}</text>`; });
+      if (!nb.length) h += '<text x="210" y="220" text-anchor="middle" font-size="12" fill="#5b7074">no direct comparison: a missing relation does not mean a contradiction</text>';
+      svg.innerHTML = h;
+    }
+    $('#kgSel').addEventListener('change', e => kgShow(e.target.value)); kgShow('CA-2026-08');
+    $('#kgSel').value = 'CA-2026-08';
+    /* ---------- invisibility ---------- */
+    const IT = INV.tipuri;
+    $('#p-inv').innerHTML = `<p class="ix-q">Which populations and which information needs stay invisible, even though data exist?</p>
+      ${['RO', 'BG', 'PL'].map(c => { const x = INV.tari[c]; return `<div class="ix-card ix-wrap"><h3>${c} · SII ${nf(x.SII)}% ${x.SII_limite[0] !== x.SII_limite[1] ? '(bounds ' + nf(x.SII_limite[0]) + '–' + nf(x.SII_limite[1]) + ')' : ''} ${c !== 'RO' ? '<span class="tag t-pre">preliminary</span>' : '<span class="tag t-emp">real codes</span><span class="tag t-ai">AI-assisted</span>'}</h3>
+        <table class="ix hm"><thead><tr><th style="color:#163f3e">statistic</th>${IT.map(t => '<th style="color:#163f3e;font-size:11px">' + et(t) + '</th>').join('')}</tr></thead><tbody>${Object.entries(x.harta).map(([s, r]) => '<tr><th style="color:#163f3e">' + s + '</th>' + IT.map(t => r[t] == null ? '<td style="background:#eee;color:#666">n/a</td>' : `<td style="background:${color(r[t])}">${Math.round(100 * r[t])}</td>`).join('') + '</tr>').join('')}</tbody></table>
+        <p class="ix-small">Deficit by type (0 = visible, 100 = invisible). By population (blocked tasks): ${Object.entries(x.pe_populatie).map(([k, v]) => et(k) + ' ' + nf(v) + '%').join(' · ')}. Production invisibility is reported separately (Data Production). Protected cells excluded: ${x.celule_protejate_excluse}.</p></div>`; }).join('')}
+      <div class="ix-card ix-wrap"><h3>Persons not covered, only where a valid denominator exists</h3><table class="ix"><thead><tr><th>Statistic</th><th>Period</th><th>In the structured file</th><th>Denominator</th><th>Not covered</th><th>Note</th></tr></thead><tbody>${INV.persoane_neacoperite.map(p => `<tr><td>${et(p.statistica)}</td><td>${esc(p.perioada)}</td><td>${nf(p.in_publicarea_structurata, 0)}</td><td>${p.numitor_Eurostat == null ? '–' : nf(p.numitor_Eurostat, 0)}</td><td>${p.pondere == null ? 'bounds ' + p.limite.join('–') : nf(p.pondere) + '%'}</td><td class="ix-small">${et(p.nota)}</td></tr>`).join('')}</tbody></table></div>
+      <div class="ix-card"><h3>Does it add information beyond the v2.2 score?</h3><p class="ix-small">On ${INV.valoare_adaugata.stari} states simulated from the real codes: Spearman correlation S–SII = ${nf(INV.valoare_adaugata.spearman_S_vs_SII, 3)}. Of the pairs with almost equal v2.2 scores (|ΔS| ≤ 1), ${nf(100 * INV.valoare_adaugata.pondere)}% differ by at least 10 SII points. <span class="tag t-sim">simulated</span></p></div>`;
+    /* ---------- adversarial ---------- */
+    const atk = (x, lab) => `<div class="ix-card ix-wrap"><h3>${esc(lab)}</h3><p class="ix-small">Baseline: S v2.2 = ${nf(x.baza['v2.2'])}, U = ${nf(x.baza.U, 2)}</p><table class="ix"><thead><tr><th>Attack or control</th><th>ΔS v2.2</th><th>ΔS v2.1</th><th>ΔS availability only</th><th>ΔS volume</th><th>ΔU</th><th>v2.2 verdict</th></tr></thead><tbody>${x.atacuri.map(r => `<tr><td>${et(r.atac)}${r.nota ? '<br><span class="ix-small">' + et(r.nota) + '</span>' : ''}</td><td>${nf(r.delta['v2.2'])}</td><td>${nf(r.delta['v2.1 (fără acoperire)'])}</td><td>${nf(r.delta['doar disponibilitate'])}</td><td>${nf(r.delta['volum (fișiere)'])}</td><td>${nf(r.delta.U, 2)}</td><td>${et(r['verdict_v2.2'])}</td></tr>`).join('')}</tbody></table></div>`;
+    $('#p-adv').innerHTML = `<p class="ix-q">Can the score be raised without access rising?</p>
+      <div class="ix-card"><p>The v2.2 score resists duplication, fragmentation, irrelevant statistics, “fresh” metadata and small subpopulations presented as totals. The baselines that fail: ${ADV.baseline_care_cad.map(et).join(' · ')}.</p><p><b>Documented vulnerabilities:</b> ${ADV.vulnerabilitati_cunoscute_nedetectate_de_U.map(et).join(' · ')}</p>
+      <p class="ix-small">Automated counterexample search (${ADV.cautare_contraexemple.iteratii} iterations): the score can rise by ${nf(ADV.cautare_contraexemple.cel_mai_mare_castig.dS)} points without U rising. ${et(ADV.cautare_contraexemple.citire)} <span class="tag t-pend">U is a model (uncalibrated), not a measurement</span></p></div>
+      ${atk(ADV.romania, 'On the real state of Romania')}${atk(ADV.romania_stare_intermediara, 'On an intermediate state (after 12 interventions, simulated)')}`;
+    /* ---------- retrieval ---------- */
+    const CS = RET.cautare_automata;
+    $('#p-ret').innerHTML = `<p class="ix-q">Can a person find, understand and reuse the figure they need?</p>
+      <div class="ix-grid">${Object.entries(CS.tari).map(([c, x]) => `<div class="ix-card"><h3>${c} · national portal <span class="tag t-emp">archived search</span><span class="tag t-ai">rule-based relevance</span></h3><p>MRR ${nf(x.MRR, 3)} · nDCG@10 ${nf(x['nDCG@10_mediu'], 3)} · success@10 ${nf(x['succes@10 (foarte relevant)'], 2)}</p><p class="ix-small">${Object.entries(x.pe_statistica).map(([s, y]) => s + ': ' + (y.rang_primul_foarte_relevant ? 'rank ' + y.rang_primul_foarte_relevant : 'not found')).join(' · ')}</p></div>`).join('')}
+      <div class="ix-card"><h3>Real users</h3><p>${et(RET.utilizatori.status)}</p><p class="ix-small">The test is ready: ${RET.sarcini.length} tasks with a verifiable answer, including “the information is not available”. <a href="validare/utilizatori.html">Open the User Testing Lab</a></p></div></div>
+      <div class="ix-card ix-wrap"><h3>The tasks <span class="tag t-ai">answer key to be checked (task Q)</span></h3><table class="ix"><thead><tr><th>Id</th><th>Task</th><th>Answer from the evidence</th><th>Evidence</th></tr></thead><tbody>${RET.sarcini.map(t => `<tr><td>${t.id}</td><td>${et(t.q)}</td><td>${typeof t.raspuns === 'number' ? nf(t.raspuns, 0) : et(t.raspuns)}</td><td class="ix-small">${et(t.dovada)}</td></tr>`).join('')}</tbody></table></div>`;
+    /* ---------- twin ---------- */
+    const dec = s => { const b = atob(s), a = new Uint16Array(b.length / 2); for (let i = 0; i < a.length; i++) a[i] = b.charCodeAt(2 * i) | (b.charCodeAt(2 * i + 1) << 8); return a; };
+    const TABLES = { RO: TB, BG: TBG, PL: TPL }; let S, U0, U1, RK; const N = TB.N, C = TB.costuri_medii;
+    function useCountry(c) { const t = TABLES[c] || TB; S = dec(t.S_x10); U0 = dec(t.U0_x100); U1 = dec(t.U1_x100); RK = dec(t.R_x10); }
+    useCountry('RO');
+    const nm = TB.nume, tp = TB.tip; const saved = {};
+    $('#p-twin').innerHTML = `<p class="ix-q">Which interventions unblock effective access, not just the score? <span class="tag t-sim">simulated</span><span class="tag t-hyp">hypothetical costs</span></p>
+      <div class="ix-card"><div class="ix-fix" id="twFix">${Array.from({ length: N + 2 }, (_, i) => `<label><input type="checkbox" data-i="${i}"> <span><b>P${i + 1}</b> ${et(nm[i + 1])} <span class="ix-small">· ${et(tp[i + 1])} · cost ${nf(C[i])}</span></span></label>`).join('')}</div>
+      <div class="ix-row" style="margin-top:12px"><label>Country <select class="ix-sel" id="twC"><option value="RO">Romania</option><option value="BG">Bulgaria (preliminary)</option><option value="PL">Poland (preliminary)</option></select></label><label>Hypothetical budget <input type="range" id="twB" min="0" max="30" step="1" value="8" aria-label="hypothetical budget"> <b id="twBv">8</b></label>
+      <label>Priority: <select class="ix-sel" id="twO"><option value="U">effective access (U)</option><option value="S">v2.2 score (S)</option><option value="M">balanced (½ S + ½ U)</option></select></label>
+      <button class="button secondary small" id="twBest">Find the optimal plan</button><button class="button secondary small" id="twClear">Clear</button><button class="button secondary small" id="twExp">Export the plan (JSON)</button><button class="button secondary small" id="twA">Save as scenario A</button><button class="button secondary small" id="twBb">Save as scenario B</button></div>
+      <p class="ix-small" id="twNote">The interventions were written for Romania; for Bulgaria and Poland they are applied mechanically.</p></div>
+      <div class="ix-card ix-wrap" id="twCmp"><h3>Scenario comparison</h3><p class="ix-small">Save two plans (A and B) to compare them.</p></div>
+      <div class="ix-grid"><div class="ix-card"><h3>System bottlenecks</h3><ul id="twBlock" class="ix-small"></ul></div><div class="ix-card"><h3>Dependencies between interventions</h3><ul id="twDep" class="ix-small"></ul></div></div>
+      <div class="ix-grid"><div class="ix-card"><h3>Your plan</h3><div id="twRes"></div></div><div class="ix-card"><h3>Cost–access Pareto frontier</h3><svg id="twSvg" viewBox="0 0 420 260" width="100%" role="img" aria-label="cost–access Pareto frontier"></svg><p class="ix-small">Points: the non-dominated plans (cheaper or more access). Red circle: your plan.</p></div></div>
+      <div class="ix-card ix-wrap"><h3>Exact contributions (Shapley), interactions, robustness</h3><table class="ix"><thead><tr><th>Intervention</th><th>Type</th><th>φ score</th><th>φ access</th><th>φ risk</th><th>In the optimal plan (400 cost draws)</th></tr></thead><tbody>${TW.shapley.map((x, k) => `<tr><td>P${x.interventie} ${et(x.nume)}</td><td>${et(x.tip)}</td><td>${nf(x.Shapley_S, 2)}</td><td>${nf(x.Shapley_U, 2)}</td><td>${nf(x.Shapley_risc, 2)}</td><td>${nf(100 * TW.robustete_buget_mediu[k].frecventa_in_planul_optim_U, 0)}%</td></tr>`).join('')}</tbody></table>
+      <p class="ix-small">Synergies (Banzhaf, mean over all contexts): ${TW.interactiuni_top.slice(0, 5).map(x => 'P' + x.pereche.join('+P') + ' ' + nf(x.interactiune_U, 2)).join(' · ')}. Dependencies found: ${TW.dependente.map(d => 'P' + d.interventie + ' requires P' + d.depinde_de).join(', ') || 'none'}. ${et(TW.fara_cauzalitate)}. ${et(TW.nota_costuri)}.</p></div>
+      <div class="ix-card ix-wrap"><h3>Shocks applied to the optimal plans (medium budget)</h3><table class="ix"><thead><tr><th>Scenario</th><th>Plan optimised for U: S / U</th><th>Plan optimised for S: S / U</th></tr></thead><tbody>${Object.entries(TW.socuri).map(([k, v]) => `<tr><td>${et(k)}</td><td>${nf(v.plan_optim_U.S)} / ${nf(v.plan_optim_U.U)}</td><td>${nf(v.plan_optim_S.S)} / ${nf(v.plan_optim_S.U)}</td></tr>`).join('')}</tbody></table></div>`;
+    const sel = () => [...document.querySelectorAll('#twFix input')].filter(x => x.checked).map(x => +x.dataset.i);
+    const val = (m, tr, sdc) => ({ S: S[m] / 10, U: (tr ? U1 : U0)[m] / 100, R: RK[m] / 10 * (sdc ? .2 : 1), C: C.slice(0, N).reduce((a, c, i) => a + ((m >> i) & 1 ? c : 0), 0) + (tr ? C[N] : 0) + (sdc ? C[N + 1] : 0) });
+    const F = TW.pareto_cost_U, mx = Math.max(...F.map(p => p.cost)) || 1;
+    function upd() {
+      const s = sel(); let m = 0; s.forEach(i => { if (i < N) m |= 1 << i; }); const v = val(m, s.includes(N), s.includes(N + 1));
+      const E = createTeam4EngineV2(); // cross-check with the app's engine
+      $('#twRes').innerHTML = `<p>v2.2 score <b>${nf(v.S)}</b> · effective access (model) <b>${nf(v.U)}</b> · disclosure risk (hypothetical) <b>${nf(v.R)}</b> · cost <b>${nf(v.C)}</b></p>
+        <div class="ix-small">S <div class="ix-meter"><i style="width:${v.S}%"></i></div> U <div class="ix-meter"><i style="width:${v.U}%"></i></div> risk <div class="ix-meter"><i style="width:${v.R}%;background:#b23a3a"></i></div></div>
+        <p class="ix-small">${s.filter(i => i < N && tp[i + 1] !== 'diseminare').length ? 'The plan includes new tabulations or collections: it is not dissemination only.' : 'Dissemination only: the data already exist.'} ${s.some(i => [1, 8, 11, 14, 15, 16].includes(i)) && !s.includes(N + 1) ? 'The plan adds breakdowns: small-cell protection (P20) should go with it.' : ''}</p>`;
+      const X = c => 30 + 370 * c / mx, Y = u => 230 - 210 * u / 100;
+      $('#twSvg').innerHTML = `<line x1="30" y1="230" x2="400" y2="230" stroke="#999"/><line x1="30" y1="20" x2="30" y2="230" stroke="#999"/><text x="215" y="255" font-size="11" text-anchor="middle">hypothetical cost</text><text x="8" y="125" font-size="11" transform="rotate(-90 8 125)" text-anchor="middle">access U</text>`
+        + `<polyline fill="none" stroke="#0b6e69" stroke-width="2" points="${F.map(p => X(p.cost) + ',' + Y(p.U)).join(' ')}"/>` + F.map(p => `<circle cx="${X(p.cost)}" cy="${Y(p.U)}" r="3" fill="#0b6e69"><title>cost ${nf(p.cost)} · U ${nf(p.U)} · ${p.plan.map(i => 'P' + i).join(',')}</title></circle>`).join('')
+        + `<circle cx="${X(Math.min(v.C, mx))}" cy="${Y(v.U)}" r="7" fill="none" stroke="#b23a3a" stroke-width="3"/>`;
+      return { mask: m, s, v };
+    }
+    $('#twFix').addEventListener('change', upd);
+    function sys(c) { const g = TE && TE.sistem && TE.sistem[c]; $('#twBlock').innerHTML = g ? g.blocaje.map(b => '<li>' + et(b) + '</li>').join('') || '<li>no bottleneck found</li>' : '<li>unavailable</li>';
+      $('#twDep').innerHTML = g ? g.dependente.map(d => '<li>P' + d.interventie + ' requires ' + esc(tr(String(d.cere)).replace(/(\d+)/g, 'P$1')) + ': ' + et(d.motiv) + '</li>').join('') : ''; }
+    $('#twC').addEventListener('change', e => { useCountry(e.target.value); sys(e.target.value); upd(); });
+    const cmp = () => { const k = Object.keys(saved); if (!k.length) return; $('#twCmp').innerHTML = '<h3>Scenario comparison</h3><table class="ix"><thead><tr><th>Scenario</th><th>Country</th><th>Plan</th><th>S</th><th>U</th><th>Risk</th><th>Cost</th></tr></thead><tbody>' + k.map(x => `<tr><td>${x}</td><td>${saved[x].c}</td><td>${saved[x].s.map(i => 'P' + (i + 1)).join(', ')}</td><td>${nf(saved[x].v.S)}</td><td>${nf(saved[x].v.U)}</td><td>${nf(saved[x].v.R)}</td><td>${nf(saved[x].v.C)}</td></tr>`).join('') + '</tbody></table>'; };
+    $('#twA').addEventListener('click', () => { const r = upd(); saved.A = { ...r, c: $('#twC').value }; cmp(); });
+    $('#twBb').addEventListener('click', () => { const r = upd(); saved.B = { ...r, c: $('#twC').value }; cmp(); });
+    sys('RO');
+    $('#twB').addEventListener('input', e => { $('#twBv').textContent = e.target.value; });
+    $('#twClear').addEventListener('click', () => { document.querySelectorAll('#twFix input').forEach(x => { x.checked = false; }); upd(); });
+    $('#twBest').addEventListener('click', () => {
+      const B = +$('#twB').value, o = $('#twO').value; let best = null;
+      for (let tr = 0; tr < 2; tr++) for (let sdc = 0; sdc < 2; sdc++) for (let m = 0; m < 1 << N; m++) {
+        const v = val(m, tr, sdc); if (v.C > B + 1e-6) continue; const f = o === 'U' ? v.U : o === 'S' ? v.S : (v.S + v.U) / 2;
+        if (!best || f > best.f + 1e-9 || (Math.abs(f - best.f) < 1e-9 && v.C < best.v.C)) best = { f, m, tr, sdc, v }; }
+      document.querySelectorAll('#twFix input').forEach(x => { const i = +x.dataset.i; x.checked = i < N ? !!((best.m >> i) & 1) : i === N ? !!best.tr : !!best.sdc; }); upd();
+    });
+    $('#twExp').addEventListener('click', () => { const r = upd(); const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify({ tara: $('#twC').value, plan: r.s.map(i => ({ id: 'P' + (i + 1), nume: tr(nm[i + 1]), tip: tr(tp[i + 1]) })), rezultat: r.v, status: 'simulated; hypothetical costs; U = a model (uncalibrated)', generat: new Date().toISOString() }, null, 1)], { type: 'application/json' })); a.download = 'incnavx_plan.json'; a.click(); });
+    upd();
+    /* ---------- observatory ---------- */
+    const O = OBS.retrospectiv;
+    $('#p-obs').innerHTML = `<p class="ix-q">What has changed in the sources since the last check, and what needs checking?</p>
+      <div class="ix-card ix-wrap"><h3>Evidence register (latest observations) <span class="tag t-emp">live, on request</span></h3><table class="ix"><thead><tr><th>Source</th><th>HTTP</th><th>Time (UTC)</th><th>Schema</th><th>Changes</th><th>hash</th></tr></thead><tbody>${(OBS.colectare || []).map(o => `<tr><td>${esc(o.sursa)}</td><td>${o.http}</td><td>${esc(o.timestamp)}</td><td class="ix-small">${et(o.schema.tip)} ${o.schema.seturi ? '· ' + o.schema.seturi + ' datasets' : ''} ${o.schema.perioade ? '· ' + o.schema.perioade.join(', ') : ''}</td><td>${esc((o.schimbari_fata_de_anterior || []).map(tr).join('; '))}</td><td class="ix-small">${esc((o.hash || '').slice(0, 12))}</td></tr>`).join('')}</tbody></table>
+      <p class="ix-small">${et(OBS.programare.stare)}. Scheduling: <code>${esc(OBS.programare.windows)}</code></p></div>
+      <div class="ix-card ix-wrap"><h3>Retrospective walk-forward evaluation <span class="tag t-sim">no information from the future: ${O.fara_scurgere_din_viitor ? 'checked' : 'NO'}</span></h3><table class="ix"><thead><tr><th>Detector</th><th>Detected</th><th>Delay (months)</th><th>False alarms</th><th>Months flagged</th></tr></thead><tbody>${Object.entries(O.detectori).map(([k, v]) => `<tr><td>${et(k)}</td><td>${v.detectat ? '<span class="ok">yes</span>' : '<span class="no">no</span>'}</td><td>${v.intarziere_luni == null ? '–' : v.intarziere_luni}</td><td>${v.alarme_false}</td><td>${esc(v.semnalate.join(', '))}</td></tr>`).join('')}</tbody></table>
+      <p class="ix-small">${et(O.nota_adevar)}. ${et(O.PELT_retrospectiv.nota)}. ${et(O.comparatie_cu_evaluarea_statica)}.</p></div>
+      <div class="ix-card ix-wrap"><h3>Alerts <span class="tag t-pend">no alert is confirmed until a person checks it (task O)</span></h3><table class="ix"><thead><tr><th>Id</th><th>Type</th><th>Severity</th><th>Explanation</th><th>Alternatives</th><th>Recommendation</th><th>State</th></tr></thead><tbody>${O.alerte.map(a => `<tr><td>${esc(a.id)}</td><td>${et(a.tip)}</td><td>${et(a.severitate)}</td><td>${et(a.explicatie)}</td><td class="ix-small">${esc(a.explicatii_alternative.map(tr).join('; '))}</td><td class="ix-small">${et(a.recomandare)}</td><td>${esc(a.stare)}</td></tr>`).join('')}</tbody></table></div>`;
+    /* ---------- human validation ---------- */
+    $('#p-val').innerHTML = `<p class="ix-q">What do people need to check, and why?</p><div class="ix-card"><p>All IncNav-X results are computed automatically or with AI assistance. Independent human validation is prepared in the <a href="validare/">Human Validation Lab</a>, with the new tasks <b>K</b> (graph relations), <b>I</b> (invisibility), <b>O</b> (observatory alerts) and <b>Q</b> (the user-test answer key), next to the existing tasks E, V, P, A, R, B, C, D, G, F. No human-validation or user-test results exist yet. The test with real users: <a href="validare/utilizatori.html">User Testing Lab</a>. The exact steps: <a href="START_HERE_HUMAN_VALIDATION.md">START_HERE_HUMAN_VALIDATION.md</a>.</p></div>`;
+    /* ---------- more ---------- */
+    $('#p-more').innerHTML = `<div class="ix-grid">
+      <div class="ix-card"><h3>Methodology and proofs</h3><p class="ix-small"><a href="data/team4/deliverables/INCNAVX.md">INCNAVX.md</a>: the theory of effective inclusion, the formulas, the properties, the contracts between modules, the ablations, the limits.</p></div>
+      <div class="ix-card"><h3>Research and originality</h3><p class="ix-small"><a href="data/team4/deliverables/INCNAVX_RESEARCH.md">INCNAVX_RESEARCH.md</a>: the literature, the originality matrix, the hypotheses, the paper outline.</p></div>
+      <div class="ix-card"><h3>The other sections of the app</h3><p class="ix-small"><a href="laborator.html">The D1–D7 lab and the v2.2 simulator</a> · <a href="explorator.html">Evidence explorer</a> · <a href="pilot.html">International comparison</a> · <a href="metodologie.html">Methodology</a> · <a href="reproducere.html">Reproduction</a> · <a href="juriu.html" lang="en">Jury guide</a></p></div>
+      <div class="ix-card"><h3>Reproduction</h3><p class="ix-small"><code>python data/team4/analysis/incnav_x/integrate.py</code> rebuilds all the results (several minutes); <code>python tests/test_incnavx.py</code> runs the tests.</p></div></div>`;
+    /* ---------- country assessment ---------- */
+    function country(c) {
+      const t = SM.tari[c], inv = INV.tari[c], hp = INV.harta_pe_populatii ? INV.harta_pe_populatii[c] : null, g = TE && TE.sistem ? TE.sistem[c] : null;
+      $('#cBody').innerHTML = `<div class="ix-grid"><div class="ix-card"><h3>The v2.2 score</h3><div class="ix-big">${nf(t['S_v2.2'])}</div><p class="ix-small">compensatory, from D1–D7 ${c !== 'RO' ? '<span class="tag t-pre">preliminary</span>' : ''}</p></div>
+        <div class="ix-card"><h3>Effective access (model)</h3><div class="ix-big">${nf(t.U_model)}</div><p class="ix-small">non-compensatory; not calibrated on users <span class="tag t-pend">pending</span></p></div>
+        <div class="ix-card"><h3>Blocked needs (SII)</h3><div class="ix-big">${nf(t.SII)}%</div><p class="ix-small">bounds ${nf(t.SII_limite[0])}–${nf(t.SII_limite[1])}</p></div>
+        <div class="ix-card"><h3>Dominant bottleneck</h3><div class="ix-big" style="font-size:24px">${et(t.gap.blocaj_dominant)}</div><p class="ix-small">nominal ${nf(t.gap.disponibilitate_nominala)} → correctly interpreted ${nf(t.gap.interpretat_corect_model)}</p></div></div>
+        ${hp ? `<div class="ix-card ix-wrap"><h3>Invisibility by population</h3><table class="ix hm"><thead><tr><th style="color:#163f3e">population</th>${IT.map(x => '<th style="color:#163f3e;font-size:11px">' + et(x) + '</th>').join('')}</tr></thead><tbody>${Object.entries(hp).map(([k, r]) => '<tr><th style="color:#163f3e">' + et(k) + '</th>' + IT.map(x => r[x] == null ? '<td style="background:#eee;color:#666">–</td>' : `<td style="background:${color(r[x])}">${Math.round(100 * r[x])}</td>`).join('') + '</tr>').join('')}</tbody></table></div>` : ''}
+        ${g ? `<div class="ix-card"><h3>System bottlenecks</h3><ul class="ix-small">${g.blocaje.map(b => '<li>' + et(b) + '</li>').join('') || '<li>none found</li>'}</ul></div>` : ''}`;
+    }
+    $('#p-country').innerHTML = `<p class="ix-q">What does a country look like along the whole path, from publication to interpretation?</p><div class="ix-row"><select class="ix-sel" id="cSel" aria-label="Choose the country">${Object.entries(CN).map(([k, v]) => `<option value="${k}">${v}</option>`).join('')}</select></div><div id="cBody"></div>`;
+    $('#cSel').addEventListener('change', e => country(e.target.value)); country('RO');
+    /* ---------- benchmark and international ---------- */
+    $('#p-bench').innerHTML = `<p class="ix-q">Do the rules work on countries they were not written for? And outside the EU?</p>
+      ${BM ? `<div class="ix-card ix-wrap"><h3>Benchmark with three separate sets <span class="tag t-sim">defects injected into real Eurostat series</span></h3><table class="ix"><thead><tr><th>Set</th><th>Detector</th><th>Precision</th><th>Recall (95% CI)</th><th>F1</th><th>False alarms</th><th>Misses</th><th>Localisation (median, months)</th></tr></thead><tbody>${Object.entries(BM.seturi).map(([n, x]) => Object.entries(x).map(([d, v]) => `<tr><td>${et(n)}</td><td>${et(d)}</td><td>${nf(v.precizie, 3)}</td><td>${nf(v.recall, 3)} ${v.IC95_recall ? '(' + v.IC95_recall.map(z => nf(z, 3)).join('–') + ')' : ''}</td><td>${nf(v.F1, 3)}</td><td>${nf(v.rata_alarme_false, 3)}</td><td>${nf(v.rata_ratari, 3)}</td><td>${v.eroare_localizare_luni.mediana == null ? '–' : v.eroare_localizare_luni.mediana}</td></tr>`).join('')).join('')}</tbody></table><p class="ix-small">${et(BM.nota)}</p></div>` : ''}
+      ${INT ? `<div class="ix-card ix-wrap"><h3>Non-EU screening <span class="tag t-emp">archived search</span><span class="tag t-ai">rule-based relevance</span></h3><table class="ix"><thead><tr><th>Country</th><th>Portal</th><th>UNHCR reference (latest year)</th><th>S7 (IDPs) applies</th><th>success@10</th><th>MRR</th></tr></thead><tbody>${Object.values(INT.non_UE).map(x => `<tr><td>${et(x.tara)}</td><td>${esc(x.portal)}</td><td class="ix-small">${x.referinta_UNHCR ? Object.entries(x.referinta_UNHCR).map(([k, v]) => k + ' ' + (typeof v === 'number' && k !== 'year' ? nf(v, 0) : v)).join(' · ') : '–'}</td><td>${x.S7_aplicabil ? 'yes' : 'no'}</td><td>${x['succes@10'] == null ? 'not measured' : nf(x['succes@10'], 2)}</td><td>${x.MRR == null ? '–' : nf(x.MRR, 3)}</td></tr>`).join('')}</tbody></table><p class="ix-small">${et(INT.status)}. A missing result means “not found by the protocol”, not “does not exist”.</p></div>` : '<div class="ix-card">The non-EU screening has not been run (python incnav_x/integrate.py --colectare).</div>'}`;
+    /* ---------- presentation mode (jury) ---------- */
+    const a05 = ADV.romania.atacuri.find(a => a.atac.startsWith('A05')).delta, nPub = Math.round(6 * SM.tari.RO.gap.disponibilitate_nominala / 100);
+    const SL = [['Published does not mean included.', 'Romania publishes ' + nPub + ' of 6 core statistics, but ' + nf(INV.tari.RO.SII) + '% of the modelled information needs are fully blocked at the national sources (a model, still to be validated).'],
+      ['The observatory sees the change.', 'In July 2026 the “asylum requests” sheet stops tracking Ukrainians and tracks the total instead. The membership rule sees it in the month of publication, with no false alarms.'],
+      ['The graph explains what changed.', 'The sheet is labelled “all citizenships” but counts Ukrainians: Σ 2025 = 37, exactly the figure in the IGI Annual Analysis 2025. Type of problem: correct in ' + tr(KG.validare.KG.tip_corect_din_problemele_reale) + ' cases.'],
+      ['What becomes invisible.', nf(INV.persoane_neacoperite[0].pondere) + '% of asylum applications and the entire temporary protection stock are missing from the structured open data.'],
+      ['Why a classic index misses it.', 'A file that is perfect for 2% of the population would gain +' + nf(a05['v2.1 (fără acoperire)']) + ' points in an index without coverage; in v2.2, +' + nf(a05['v2.2']) + '.'],
+      ['Which interventions help.', 'At the same hypothetical budget, the plan chosen for access gives U ' + nf(TW.optim_buget.mediu.U.U) + ', against ' + nf(TW.optim_buget.mediu.S.U) + ' for the plan chosen for score (U is a model, uncalibrated). The first lever: correct definitions.']];
+    let si = 0; const jr = () => { $('#jSlide').innerHTML = `<p class="ix-q">${si + 1} / ${SL.length}</p><h2 style="font:800 40px/1.15 Archivo,sans-serif;margin:8px 0 16px">${esc(SL[si][0])}</h2><p style="font-size:22px;line-height:1.5;max-width:900px">${esc(SL[si][1])}</p>`; };
+    $('#p-jury').innerHTML = `<div class="ix-card" style="min-height:340px" id="jSlide" tabindex="0" aria-live="polite"></div><div class="ix-row"><button class="button secondary small" id="jPrev">← Back</button><button class="button secondary small" id="jNext">Next →</button><span class="ix-small">left and right arrow keys · labels: simulated and model where relevant</span></div>`;
+    $('#jPrev').addEventListener('click', () => { si = Math.max(0, si - 1); jr(); }); $('#jNext').addEventListener('click', () => { si = Math.min(SL.length - 1, si + 1); jr(); });
+    document.addEventListener('keydown', e => { if (!$('#p-jury').classList.contains('on')) return; if (e.key === 'ArrowRight') { si = Math.min(SL.length - 1, si + 1); jr(); } if (e.key === 'ArrowLeft') { si = Math.max(0, si - 1); jr(); } });
+    jr();
+    show((location.hash || '#dash').slice(1));
+  }).catch(e => { $('#status').textContent = 'Could not load the results (' + e.message + '). Start the local server: python validare/server.py'; });
+})();
+</script>
+</body></html>

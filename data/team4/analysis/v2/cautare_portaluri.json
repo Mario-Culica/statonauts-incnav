@@ -1,0 +1,232 @@
+{
+ "protocol": "D7 · protocol reproductibil de căutare pe portalurile naționale de date deschise (diagnostic, nu intră în scor).\nInterogări fixe pe statistică, în limba națională, scrise înainte de rulare; regulile de relevanță sunt fixate tot înainte\n(cuvinte-cheie în titlu sau descriere și, pentru România, producătorul). Se arhivează răspunsul brut (JSON) al fiecărei interogări\nși se repetă căutarea, ca să se vadă dacă rezultatele sunt stabile. Măsuri: succes@1, succes@10, MRR (rangul reciproc mediu).\nBulgaria: API-ul data.egov.bg a răspuns 403, deci nu poate fi măsurată (raportat, nu ghicit).\nRulare: python cautare_portaluri.py <dosar_iesire> [repetari=2]",
+ "data": "2026-11-30T1009",
+ "k": 10,
+ "tari": {
+  "RO": {
+   "pe_statistica": {
+    "S1": {
+     "interogare": "cereri de azil",
+     "rang_primul_relevant": 1,
+     "top3": [
+      "PROTECȚIE TEMPORARĂ ȘI CERERI DE AZIL",
+      "PERMISE PROTECTIE TEMPORARA SI CERERI DE AZIL",
+      "Set de date protectie temporara și cereri de azil Ucraina"
+     ],
+     "ids": [
+      "protectie-temporara-si-cereri-de-azil",
+      "permise-protectie-temporara-si-cereri-de-azil",
+      "set-de-date-protectie-temporara-si-cereri-de-azil-ucraina",
+      "cereri",
+      "set-de-date-protectie-temporara-si-cereri-de-azil",
+      "permise-de-sedere-protectie-temporara-si-cereri-de-azil-ucraina",
+      "permise-de-sedere-protectie-temporara-si-cereri-de-azil",
+      "date-dechise",
+      "date-deshise-protectie-temporara-si-cereri-de-azil-cetateni-ucraineni",
+      "protectie-temporara-si-cereri-de-azil-cetaseni-ucraineni"
+     ]
+    },
+    "S2": {
+     "interogare": "decizii azil",
+     "rang_primul_relevant": 1,
+     "top3": [
+      "Date statistice- Inspectoratul General pentru Imigrări aferente semestrului I/2021",
+      "Date statistice- Inspectoratul General pentru Imigrări aferente semestrului II/2021"
+     ],
+     "ids": [
+      "date-statistice-inspectoratul-general-pentru-imigrari-aferente-semestrului-i-2021",
+      "date-statistice-igi-sem-ii-2021"
+     ]
+    },
+    "S3": {
+     "interogare": "cereri de azil in curs",
+     "rang_primul_relevant": null,
+     "top3": [
+      "Statistici privind activitatea IGI semestrul II 2018",
+      "Date deschise semestrul I"
+     ],
+     "ids": [
+      "statistici-privind-activitatea-igi-semestrul-ii-2018",
+      "date-deschise-semestrul-i"
+     ]
+    },
+    "S4": {
+     "interogare": "refugiati",
+     "rang_primul_relevant": null,
+     "top3": [
+      "Centrele de tranzit operaționalizate pentru refugiați 13-19 iunie 2022",
+      "Centrele de tranzit operaționalizate pentru refugiați 03-09 octombrie 2022",
+      "Centrele de tranzit operaționalizate pentru refugiați, 01-07 august 2022"
+     ],
+     "ids": [
+      "centrele-de-tranzit-operationalizate-pentru-refugiati-13-19-iunie-2022",
+      "centrele-de-tranzit-operationalizate-pentru-refugiati-03-09-octombrie-2022",
+      "centrele-de-tranzit-operationalizate-pentru-refugiati-01-07-august-2022",
+      "centrele-de-tranzit-operationalizate-pentru-refugiati-20-26-iunie-2022",
+      "centrele-de-tranzit-operationalizate-pentru-refugiati-aflate-in-coordonarea-igsu-31martie-06aprilie",
+      "centrele-de-tranzit-operationalizate-pentru-refugiati-aflate-in-coordonarea-igsu-24-30martie",
+      "centrele-de-tranzit-operationalizate0pentru-refugiati-10-16martie",
+      "centrele-de-tranzit-operationalizate-pentru-refugiati-aflate-in-coordonarea-igsu-03-09martie",
+      "centrele-de-tranzit-operationalizate-pentru-refugiati-aflate-in-coordonarea-igsu-24feb-02martie",
+      "centrele-de-tranzit-operationalizate-pentru-refugiati-aflate-in-coordonarea-igsu-17-23februarie"
+     ]
+    },
+    "S5": {
+     "interogare": "protectie temporara",
+     "rang_primul_relevant": 1,
+     "top3": [
+      "Protectie temporară",
+      "Date deschise-protectie temporară",
+      "Permise protecție temporară ucraineni"
+     ],
+     "ids": [
+      "protectie-temporara",
+      "cereri",
+      "permise-protectie-temporara-ucraineni",
+      "protectie-temporara-si-cereri-de-azil",
+      "permise-protectie-temporara-si-solicitari-de-azil",
+      "protectie-temporara-si-solicitari-de-azil",
+      "permise-protectie-temporara-si-cereri-de-azil",
+      "luna-decembrie-2025-protectie-temporara-si-solicitari-azil",
+      "luna-octombrie-2026-protectie-temporara-si-solicitari-azil",
+      "luna-septembrie-2026-protectie-temporara-si-solicitari-azil"
+     ]
+    },
+    "S6": {
+     "interogare": "apatrizi",
+     "rang_primul_relevant": null,
+     "top3": [
+      "Sume colectate destinate cetățenilor străini sau apatrizilor proveniți din Ucraina 16-22.0"
+     ],
+     "ids": [
+      "sume-colectate-destinate-cetatenilor-straini-sau-apatrizilor-proveniti-din-ucraina-16-22-05-2022"
+     ]
+    }
+   },
+   "succes_la_1": 0.5,
+   "succes_la_10": 0.5,
+   "MRR": 0.5,
+   "rezultate_identice_la_repetare": true
+  },
+  "PL": {
+   "pe_statistica": {
+    "S1": {
+     "interogare": "wnioski o ochronę międzynarodową",
+     "rang_primul_relevant": 6,
+     "top3": [
+      "Rejestr Podmiotów Prowadzących Agencje Zatrudnienia",
+      "Sprawozdania finansowe Funduszu Emerytur Pomostowych na 30.09.2015 r.",
+      "INFOdoradca+ Informacje o zawodach"
+     ],
+     "ids": [
+      "7",
+      "8",
+      "25",
+      "38",
+      "40",
+      "44",
+      "49",
+      "53",
+      "54",
+      "58"
+     ]
+    },
+    "S2": {
+     "interogare": "decyzje ochrona międzynarodowa",
+     "rang_primul_relevant": 3,
+     "top3": [
+      "Rejestr organizacji zarejestrowanych w systemie ekozarządzania  i audytu (EMAS)",
+      "Lista organizacji uprawnionych do wnoszenia środków <mark>ochrony</mark> prawnej</mark>",
+      "Wykaz krajowych podmiotów wytwarzających naprawiających i modernizujących uprawnionych prz"
+     ],
+     "ids": [
+      "60",
+      "70",
+      "89",
+      "94",
+      "113",
+      "125",
+      "137",
+      "154",
+      "168",
+      "210"
+     ]
+    },
+    "S3": {
+     "interogare": "postępowania w toku ochrona międzynarodowa",
+     "rang_primul_relevant": null,
+     "top3": [
+      "Dane liczbowe dot. kontroli prowadzonych przez WIIH w 2014 r.",
+      "Wykaz punktów, w których można wykonać szczepienia przed wyjazdem za granicę",
+      "Statystyki SG 2015, I-III kwartał 2016"
+     ],
+     "ids": [
+      "1",
+      "2",
+      "10",
+      "13",
+      "15",
+      "16",
+      "22",
+      "25",
+      "30",
+      "33"
+     ]
+    },
+    "S4": {
+     "interogare": "status uchodźcy",
+     "rang_primul_relevant": null,
+     "top3": [
+      "Wykaz rzeczoznawców ds. zabezpieczeń przeciwpożarowych",
+      "Dane teleadresowe Urzędów Stanu Cywilnego w Polsce",
+      "Monitoring Wód Podziemnych (MWP)"
+     ],
+     "ids": [
+      "113",
+      "149",
+      "170",
+      "188",
+      "220",
+      "235",
+      "251",
+      "304",
+      "418",
+      "442"
+     ]
+    },
+    "S5": {
+     "interogare": "ochrona czasowa Ukraina",
+     "rang_primul_relevant": null,
+     "top3": [
+      "Statystyki SG 2015, I-III kwartał 2016",
+      "Zrównoważony rozwój sektora rybołówstwa i nadbrzeżnych obszarów rybackich 2007-2013",
+      "INFOdoradca+ Informacje o zawodach"
+     ],
+     "ids": [
+      "10",
+      "20",
+      "25",
+      "60",
+      "70",
+      "89",
+      "94",
+      "113",
+      "125",
+      "137"
+     ]
+    },
+    "S6": {
+     "interogare": "bezpaństwowcy",
+     "rang_primul_relevant": null,
+     "top3": [],
+     "ids": []
+    }
+   },
+   "succes_la_1": 0.0,
+   "succes_la_10": 0.3333333333333333,
+   "MRR": 0.083,
+   "rezultate_identice_la_repetare": true
+  }
+ },
+ "Bulgaria": "API data.egov.bg: 403 la încercare; nemăsurat"
+}

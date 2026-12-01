@@ -42,6 +42,12 @@ NAMES = {"UA": "Ucraina", "SY": "Siria", "BD": "Bangladesh", "PK": "Pakistan", "
          "IQ": "Irak", "LK": "Sri Lanka", "TR": "Turcia", "SO": "Somalia", "EG": "Egipt", "PS": "Palestina", "SD": "Sudan",
          "ET": "Etiopia", "MA": "Maroc", "VN": "Vietnam", "IR": "Iran", "RU": "Rusia", "MD": "Rep. Moldova", "STLS": "Apatrizi"}
 nm = lambda c: NAMES.get(c, c)
+# chart labels only (NAMES above stays: it feeds JSON keys)
+NAMES_EN = {"UA": "Ukraine", "SY": "Syria", "BD": "Bangladesh", "PK": "Pakistan", "IN": "India", "NP": "Nepal", "AF": "Afghanistan",
+            "IQ": "Iraq", "LK": "Sri Lanka", "TR": "Türkiye", "SO": "Somalia", "EG": "Egypt", "PS": "Palestine", "SD": "Sudan",
+            "ET": "Ethiopia", "MA": "Morocco", "VN": "Viet Nam", "IR": "Iran", "RU": "Russia", "MD": "Rep. of Moldova", "STLS": "Stateless",
+            "Altele": "Other"}
+nm_en = lambda c: NAMES_EN.get(c, c)
 
 
 def save(fig, name):
@@ -78,8 +84,8 @@ top = cit.groupby("citizen").OBS_VALUE.sum().nlargest(7).index.tolist()
 piv = cit.assign(c=np.where(cit.citizen.isin(top), cit.citizen, "Altele")).pivot_table(index="date", columns="c", values="OBS_VALUE", aggfunc="sum").fillna(0)
 piv = piv[top + ["Altele"]]
 fig, ax = plt.subplots(figsize=(11, 4.2))
-ax.stackplot(piv.index, piv.T.values, labels=[nm(c) for c in piv.columns], colors=PAL[:7] + [GREY], alpha=.9)
-ax.set_title("E1. Cereri de azil pe lună, România, pe cetățenii (Eurostat)"); ax.set_ylabel("cereri / lună")
+ax.stackplot(piv.index, piv.T.values, labels=[nm_en(c) for c in piv.columns], colors=PAL[:7] + [GREY], alpha=.9)
+ax.set_title("E1. Monthly asylum applications, Romania, by citizenship (Eurostat)"); ax.set_ylabel("applications / month")
 ax.legend(ncol=8, frameon=False, fontsize=8, loc="upper center", bbox_to_anchor=(.5, -.08))
 save(fig, "E1_cereri_cetatenii.png")
 R["E1"] = {"total_2022_2026": int(tot_m.sum()), "pe_an": {int(k): int(v) for k, v in tot_m.groupby(tot_m.index.year).sum().items()},
@@ -96,11 +102,11 @@ R["E2"] = {"chi2": float(chi2), "df": int(dof), "p": float(p), "cramers_V": floa
            "nr_cetatenii_cu_cereri_pe_an": {int(y): int((g.groupby("citizen").OBS_VALUE.sum() > 0).sum()) for y, g in cit.groupby("year")}}
 fig, ax = plt.subplots(1, 2, figsize=(12, 4.2), gridspec_kw={"width_ratios": [1.6, 1]})
 im = ax[0].imshow(resid, cmap="RdBu_r", vmin=-30, vmax=30, aspect="auto")
-ax[0].set_xticks(range(ct.shape[1])); ax[0].set_xticklabels([nm(c) for c in ct.columns], rotation=45, ha="right")
+ax[0].set_xticks(range(ct.shape[1])); ax[0].set_xticklabels([nm_en(c) for c in ct.columns], rotation=45, ha="right")
 ax[0].set_yticks(range(ct.shape[0])); ax[0].set_yticklabels(ct.index)
-ax[0].grid(False); plt.colorbar(im, ax=ax[0], label="reziduu standardizat")
-ax[0].set_title(f"E2. An × cetățenie: χ²={chi2:,.0f}, df={dof}, V Cramér={V:.2f}")
-ax[1].plot(list(hhi), list(hhi.values()), "o-", color=PAL[0]); ax[1].set_title("Concentrare (HHI) pe cetățenii"); ax[1].set_ylabel("HHI (1 = o singură cetățenie)")
+ax[0].grid(False); plt.colorbar(im, ax=ax[0], label="standardised residual")
+ax[0].set_title(f"E2. Year × citizenship: χ²={chi2:,.0f}, df={dof}, Cramér's V={V:.2f}")
+ax[1].plot(list(hhi), list(hhi.values()), "o-", color=PAL[0]); ax[1].set_title("Concentration (HHI) across citizenships"); ax[1].set_ylabel("HHI (1 = a single citizenship)")
 save(fig, "E2_compozitie_chi2.png")
 
 # ------------------------------------------------------------------ E3 demografie
@@ -127,12 +133,12 @@ zm, pm = cochran_armitage(age_y["Y_LT18"].values, age_y["TOTAL"].values, yrs)
 R["E3"] = {"pondere_femei": {int(y): float(v) for y, v in fem.items()}, "trend_femei_z": zf, "trend_femei_p": pf,
            "pondere_minori": {int(y): float(v) for y, v in minors.items()}, "trend_minori_z": zm, "trend_minori_p": pm}
 fig, ax = plt.subplots(1, 2, figsize=(11, 3.8))
-for a_, ser, kk, nn, lab, col in ((ax[0], fem, sex_y["F"], sex_y["F"] + sex_y["M"], "femei", PAL[4]), (ax[1], minors, age_y["Y_LT18"], age_y["TOTAL"], "minori (<18)", PAL[2])):
+for a_, ser, kk, nn, lab, col in ((ax[0], fem, sex_y["F"], sex_y["F"] + sex_y["M"], "women", PAL[4]), (ax[1], minors, age_y["Y_LT18"], age_y["TOTAL"], "minors (<18)", PAL[2])):
     ci = np.array([wilson(min(k, n), n) for k, n in zip(kk, nn)])
     a_.errorbar(ser.index, ser.values * 100, yerr=[np.clip((ser.values - ci[:, 0]) * 100, 0, None), np.clip((ci[:, 1] - ser.values) * 100, 0, None)], fmt="o-", color=col, capsize=3)
-    a_.set_ylabel(f"% {lab} în cereri"); a_.set_xticks(ser.index)
-ax[0].set_title(f"E3. Ponderea femeilor (Cochran–Armitage z={zf:.1f}, p={pf:.1e})")
-ax[1].set_title(f"Ponderea minorilor (z={zm:.1f}, p={pm:.1e})")
+    a_.set_ylabel(f"% {lab} among applicants"); a_.set_xticks(ser.index)
+ax[0].set_title(f"E3. Share of women (Cochran–Armitage z={zf:.1f}, p={pf:.1e})")
+ax[1].set_title(f"Share of minors (z={zm:.1f}, p={pm:.1e})")
 save(fig, "E3_demografie.png")
 
 # ------------------------------------------------------------------ E4 cereri ulterioare
@@ -168,20 +174,20 @@ R["E5"] = {"rata_recunoastere_trimestrial": {k: float(v) for k, v in Dt.rr.items
            "GLM_LR_cetatenie": float(lr), "GLM_df": float(lr_df), "GLM_p": float(stats.chi2.sf(lr, lr_df)),
            "GLM_coef_an": float(glm.params["year"]), "GLM_an_OR": float(np.exp(glm.params["year"])), "GLM_an_p": float(glm.pvalues["year"]),
            "GLM_an_OR_CI95": np.exp(glm.conf_int().loc["year"]).tolist(), "GLM_dispersie": float(glm.scale), "GLM_n_cetatenii": int(len(_keep))}
-fig, ax = plt.subplots(1, 3, figsize=(15, 4.2), gridspec_kw={"width_ratios": [1.2, 1, 1.1]})
+fig, ax = plt.subplots(1, 3, figsize=(15, 4.2), gridspec_kw={"width_ratios": [1.2, 1, 1.1], "wspace": .55})
 xq = np.arange(len(Dt))
-ax[0].bar(xq, Dt.POS_RFG, color=PAL[0], label="statut de refugiat")
-ax[0].bar(xq, Dt.POS_SPROT, bottom=Dt.POS_RFG, color=PAL[2], label="protecție subsidiară")
-ax[0].bar(xq, Dt.NEG, bottom=Dt.POS_RFG + Dt.POS_SPROT, color=GREY, label="respingeri")
-ax[0].set_xticks(xq[::2]); ax[0].set_xticklabels(Dt.index[::2], rotation=45); ax[0].set_title("E5. Decizii în primă instanță pe trimestre"); ax[0].legend(frameon=False, fontsize=8, loc="upper right")
+ax[0].bar(xq, Dt.POS_RFG, color=PAL[0], label="refugee status")
+ax[0].bar(xq, Dt.POS_SPROT, bottom=Dt.POS_RFG, color=PAL[2], label="subsidiary protection")
+ax[0].bar(xq, Dt.NEG, bottom=Dt.POS_RFG + Dt.POS_SPROT, color=GREY, label="rejections")
+ax[0].set_xticks(xq[::2]); ax[0].set_xticklabels(Dt.index[::2], rotation=45); ax[0].set_title("E5. First-instance decisions by quarter"); ax[0].legend(frameon=False, fontsize=8, loc="upper right")
 ax[1].plot(xq, Dt.rr * 100, color=PAL[1], marker="o", ms=3); ax[1].fill_between(xq, ci[:, 0] * 100, ci[:, 1] * 100, color=PAL[1], alpha=.15)
-ax[1].set_ylim(0, 100); ax[1].set_ylabel("% decizii pozitive (IC 95%)"); ax[1].set_xticks(xq[::2]); ax[1].set_xticklabels(Dt.index[::2], rotation=45)
-ax[1].set_title(f"Rata de recunoaștere (GLM: OR/an={np.exp(glm.params['year']):.2f})")
+ax[1].set_ylim(0, 100); ax[1].set_ylabel("% positive decisions (95% CI)"); ax[1].set_xticks(xq[::2]); ax[1].set_xticklabels(Dt.index[::2], rotation=45)
+ax[1].set_title(f"Recognition rate (GLM: OR/year={np.exp(glm.params['year']):.2f})")
 top_rr = Dc.head(12).sort_values("rr")
 ci2 = np.array([wilson(min(p_, t_), t_) for p_, t_ in zip(top_rr.POS, top_rr.TOTAL)])
-ax[2].barh([f"{nm(c)} (n={int(t_)})" for c, t_ in zip(top_rr.index, top_rr.TOTAL)], top_rr.rr * 100,
+ax[2].barh([f"{nm_en(c)} (n={int(t_)})" for c, t_ in zip(top_rr.index, top_rr.TOTAL)], top_rr.rr * 100,
            xerr=[np.clip((top_rr.rr.clip(upper=1) - ci2[:, 0]) * 100, 0, None), np.clip((ci2[:, 1] - top_rr.rr.clip(upper=1)) * 100, 0, None)], color=PAL[0], capsize=3, height=.6)
-ax[2].set_xlabel("% decizii pozitive (IC 95%)"); ax[2].set_title(f"Pe cetățenii (V Cramér={Vr:.2f})")
+ax[2].set_xlabel("% positive decisions (95% CI)"); ax[2].set_title(f"By citizenship (Cramér's V={Vr:.2f})")
 save(fig, "E5_decizii_recunoastere.png")
 
 # ------------------------------------------------------------------ E6 backlog
@@ -194,10 +200,10 @@ R["E6"] = {"cereri_in_curs_ultima": [str(P.index[-1].date()), int(P.iloc[-1])], 
            "luni_de_flux_in_backlog_prima": float(ratio.iloc[0]), "luni_de_flux_in_backlog_ultima": float(ratio.iloc[-1]),
            "theil_sen_panta_pe_luna": float(ts.slope), "kendall_tau": float(kt.statistic), "kendall_p": float(kt.pvalue)}
 fig, ax = plt.subplots(1, 2, figsize=(11, 3.8))
-ax[0].plot(P.index, P.values, color=PAL[0], label="cereri în curs (stoc)"); ax[0].plot(tot_m.index, tot_m.values, color=PAL[1], label="cereri noi (flux lunar)")
-ax[0].legend(frameon=False); ax[0].set_title("E6. Cereri în curs vs cereri noi")
-ax[1].plot(ratio.index, ratio.values, color=PAL[2]); ax[1].set_ylabel("luni de flux necesare pentru stoc")
-ax[1].set_title(f"Backlog relativ (Kendall τ={kt.statistic:.2f}, p={kt.pvalue:.1e})")
+ax[0].plot(P.index, P.values, color=PAL[0], label="pending applications (stock)"); ax[0].plot(tot_m.index, tot_m.values, color=PAL[1], label="new applications (monthly flow)")
+ax[0].legend(frameon=False); ax[0].set_title("E6. Pending vs new applications")
+ax[1].plot(ratio.index, ratio.values, color=PAL[2]); ax[1].set_ylabel("months of inflow equal to the stock")
+ax[1].set_title(f"Relative backlog (Kendall τ={kt.statistic:.2f}, p={kt.pvalue:.1e})")
 save(fig, "E6_backlog.png")
 
 # ------------------------------------------------------------------ E7 protecție temporară – structură
@@ -211,10 +217,10 @@ R["E7"] = {"femei_pct_ultima": float(tsx["F"].iloc[-1] / tsx["T"].iloc[-1]), "mi
 male_adult = None
 fig, ax = plt.subplots(figsize=(11, 3.8))
 idx = pd.to_datetime(tsx.index)
-ax.plot(idx, tsx["F"] / tsx["T"] * 100, color=PAL[4], label="% femei")
-ax.plot(idx, tag["Y_LT18"] / tag["TOTAL"] * 100, color=PAL[2], label="% minori")
-ax.plot(idx, ua_share.reindex(tsx.index).values * 100, color=PAL[0], label="% cetățeni UA")
-ax.set_ylim(0, 105); ax.legend(frameon=False); ax.set_title("E7. Structura beneficiarilor de protecție temporară (Eurostat)")
+ax.plot(idx, tsx["F"] / tsx["T"] * 100, color=PAL[4], label="% women")
+ax.plot(idx, tag["Y_LT18"] / tag["TOTAL"] * 100, color=PAL[2], label="% minors")
+ax.plot(idx, ua_share.reindex(tsx.index).values * 100, color=PAL[0], label="% UA citizens")
+ax.set_ylim(0, 105); ax.legend(frameon=False); ax.set_title("E7. Profile of temporary protection beneficiaries (Eurostat)")
 save(fig, "E7_PT_structura.png")
 
 # ------------------------------------------------------------------ E8 sezonalitate (STL pe log)
@@ -226,9 +232,9 @@ strength_season = max(0, 1 - np.var(stl.resid) / np.var(stl.resid + stl.seasonal
 strength_trend = max(0, 1 - np.var(stl.resid) / np.var(stl.resid + stl.trend))
 R["E8"] = {"forta_sezonalitate": float(strength_season), "forta_trend": float(strength_trend), "kruskal_H": float(kw.statistic), "kruskal_p": float(kw.pvalue)}
 fig, ax = plt.subplots(3, 1, figsize=(11, 6), sharex=True)
-ax[0].plot(y.index, np.expm1(y), color=PAL[0]); ax[0].set_title(f"E8. STL: tendință (F_T={strength_trend:.2f}) și sezonalitate (F_S={strength_season:.2f}), Kruskal p={kw.pvalue:.2f}")
-ax[1].plot(y.index, np.expm1(stl.trend), color=PAL[1]); ax[1].set_ylabel("tendință")
-ax[2].bar(y.index, stl.seasonal, width=20, color=PAL[2]); ax[2].set_ylabel("sezonier (log)")
+ax[0].plot(y.index, np.expm1(y), color=PAL[0]); ax[0].set_title(f"E8. STL: trend (F_T={strength_trend:.2f}) and seasonality (F_S={strength_season:.2f}), Kruskal p={kw.pvalue:.2f}")
+ax[1].plot(y.index, np.expm1(stl.trend), color=PAL[1]); ax[1].set_ylabel("trend")
+ax[2].bar(y.index, stl.seasonal, width=20, color=PAL[2]); ax[2].set_ylabel("seasonal (log)")
 save(fig, "E8_STL.png")
 
 # ------------------------------------------------------------------ E9 calitatea datelor: rotunjire și aditivitate
@@ -247,10 +253,10 @@ R["E9"] = {"valori_multiplu_5": mult5, "celule_zero_pct": float((app.OBS_VALUE =
            "cetatenii_luni_neaditive_pct": float((cgap != 0).mean()), "cetatenii_gap_max_lunar": int(cgap.abs().max()),
            "rotunjire_total_2025_dif_IGI": "vezi H4"}
 fig, ax = plt.subplots(1, 3, figsize=(12, 3.4))
-for a_, g, t_ in ((ax[0], nz_sx.gap, "T − (F+M+UNK)"), (ax[1], ag[ag.TOTAL > 0].gap, "Total − Σ grupe de vârstă"), (ax[2], cgap, "Total − Σ cetățenii (lunar)")):
+for a_, g, t_ in ((ax[0], nz_sx.gap, "T − (F+M+UNK)"), (ax[1], ag[ag.TOTAL > 0].gap, "Total − Σ age groups"), (ax[2], cgap, "Total − Σ citizenships (monthly)")):
     vc = g.value_counts().sort_index()
-    a_.bar(vc.index.astype(int), vc.values, width=3.5, color=PAL[0]); a_.set_title(t_, fontsize=10); a_.set_xlabel("diferență (persoane)")
-fig.suptitle("E9. Tabelele publicate nu se adună (efectul rotunjirii la 5)", fontweight="bold", y=1.04)
+    a_.bar(vc.index.astype(int), vc.values, width=3.5, color=PAL[0]); a_.set_title(t_, fontsize=10); a_.set_xlabel("difference (persons)")
+fig.suptitle("E9. The published tables do not add up (effect of rounding to 5)", fontweight="bold", y=1.04)
 save(fig, "E9_aditivitate.png")
 
 # ------------------------------------------------------------------ E10 stoc PT Eurostat vs cumulul IGI

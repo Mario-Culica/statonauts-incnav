@@ -40,6 +40,11 @@ md(r"""
 | **VII · Tools** | 30 Evidence search · 31 Scoring lab · 32 Fix simulator · 33 Self-assessment for any country · 34 Country comparator · 35 The interactive app |
 | **VIII · Closing** | 36 Withdrawn claims, limitations, replication |
 """)
+md(r"""
+> **Current result: methodology v2.2 (primary, 1 Dec 2026).** Romania **35.5** out of 100, “low” (90% interval 19.2–51.4; I1 Availability and findability 58.4, I2 Open, documented format 36.8, I3 Timeliness and detail 11.4). Bulgaria 43.0, Poland 68.3. Earlier versions, kept for comparison: v1 49.8, v2 45.7, v2.1 43.7.
+>
+> **This notebook runs the v1 engine** (seven indicators D1–D7, dimension = equal-weight mean, D3 capped at D1). Every dimension score computed below, including 49.8, is the **v1 baseline**, not the v2.2 result. The v2.2 results are in `analysis/v2/rezultate_v2.json` (produced by `analysis/v2/metodologie_v2.py`) and are read in §6.
+""")
 
 # =================================================================================================
 md("---\n# Part I · Data")
@@ -80,7 +85,7 @@ AGG = {"TOTAL", "EXT_EU27_2020", "EU27_2020", "UNK", "RNC", "UK_OCT", "STLS"}
 NAMES = {"UA": "Ukraine", "SY": "Syria", "BD": "Bangladesh", "PK": "Pakistan", "IN": "India", "NP": "Nepal", "AF": "Afghanistan",
          "IQ": "Iraq", "LK": "Sri Lanka", "TR": "Türkiye", "SO": "Somalia", "EG": "Egypt", "PS": "Palestine", "SD": "Sudan",
          "ET": "Ethiopia", "MA": "Morocco", "VN": "Viet Nam", "IR": "Iran", "RU": "Russia", "CM": "Cameroon", "MD": "Moldova"}
-print("Project folder:", ROOT)
+print("Project folder:", ROOT.name)
 """)
 
 md("## 2 · Evidence base")
@@ -247,11 +252,21 @@ assert np.allclose(scores.values, ref.reindex(scores.index).values, atol=.05)
 print("✓ identical to analysis/pipeline.py")
 """)
 md("""
-**Reading.** Romania scores **49.8**, with D3 capped at D1 (ODIN rule; 54.6 without the cap), and sits on the low/high threshold: “high” in about half of the simulations. The profile carries more information than the single number:
+**Reading (v1 baseline).** Under v1, Romania scores **49.8**, with D3 capped at D1 (ODIN rule; 54.6 without the cap), and sits on the low/high threshold: “high” in about half of the simulations. The profile carries more information than the single number:
 - releases are fast and regular once you find them (D3);
 - they are weak on open formats (D2), breakdowns (D4), coherence (D6) and findability (D7).
 
 D2 and D4 carry the widest ranges because they depend most on partial codes.
+
+The cell below reads the primary result (methodology v2.2) from `analysis/v2/rezultate_v2.json`. v2.2 scores three indicators from seven components and credits each release by the population it covers, so its D3 (timeliness) is much lower than v1's.
+""")
+code(r"""
+# methodology v2.2 (primary): read from the v2 result file, not recomputed here
+V22 = json.loads((ROOT / "analysis" / "v2" / "rezultate_v2.json").read_text(encoding="utf-8"))["tari"]
+display(pd.DataFrame({c: {"v2.2 score": t["scor"], "I1": t["indicatori"]["I1"], "I2": t["indicatori"]["I2"], "I3": t["indicatori"]["I3"],
+                          "90% interval": f"{t['monte_carlo_90'][0]:.1f}–{t['monte_carlo_90'][1]:.1f}", "v1 baseline": t["baseline_v1"]}
+                      for c, t in V22.items()}).T.rename_axis("country"))
+print(f"Romania, methodology v2.2: {V22['RO']['scor']} → {cat(V22['RO']['scor'])} · v1 baseline {V22['RO']['baseline_v1']}")
 """)
 
 # =================================================================================================
@@ -621,14 +636,14 @@ code(r"""
 y = np.log1p(tot.asfreq("MS")); stl = STL(y, period=12, robust=True).fit()
 Fs = max(0, 1 - np.var(stl.resid) / np.var(stl.resid + stl.seasonal)); Ft = max(0, 1 - np.var(stl.resid) / np.var(stl.resid + stl.trend))
 kw = stats.kruskal(*[(y - stl.trend)[y.index.month == m].values for m in range(1, 13)])
-print(f"STL strength: trend {Ft:.2f}, seasonal {Fs:.2f} · Kruskal–Wallis across calendar months p = {kw.pvalue:.2f} → no seasonality")
+print(f"STL strength: trend {Ft:.2f}, seasonal {Fs:.2f} · Kruskal–Wallis across calendar months p = {kw.pvalue:.2f} → no clear seasonality (limited power)")
 fig, ax = plt.subplots(4, 1, figsize=(11, 6.5), sharex=True)
 ax[0].plot(y.index, np.expm1(y), color=BLUE); ax[0].set_title("Applications, STL decomposition (fitted on log scale)")
 ax[1].plot(y.index, np.expm1(stl.trend), color=ORANGE); ax[1].set_ylabel("trend")
 ax[2].bar(y.index, stl.seasonal, width=20, color=GREEN); ax[2].set_ylabel("seasonal"); ax[3].bar(y.index, stl.resid, width=20, color=GREY); ax[3].set_ylabel("residual")
 plt.tight_layout(); plt.show()
 """)
-md("With no seasonality, publication delays cannot be explained by seasonal workload peaks (relevant to D3).")
+md("No clear seasonal pattern in applications was detected; with few years the test has limited power. Publication delays were not modelled against workload, so this does not explain or excuse them (relevant to D3).")
 
 md("## 19 · Anomaly detection: months that should carry an explanatory note")
 code(r"""
@@ -776,7 +791,7 @@ pg.T.plot.bar(ax=ax[1], rot=0, color=[BLUE, ORANGE, GREEN, PURPLE][:len(pg)]); a
 plt.tight_layout(); plt.show()
 display(Fd[["cautare", "rezultate", "pozitia_primului_set_IGI"]].rename(columns={"cautare": "search", "rezultate": "results", "pozitia_primului_set_IGI": "rank of first IGI dataset"}))
 """)
-md("**Finding.** *Refugiați*, the word users reach for, returns 482 results and no IGI statistics in the top 50: transit-centre datasets crowd them out. National PDFs are technically accessible but rarely titled in their metadata. The IGI site returned HTTP 502 for about 15 minutes and recovered on retry, so stable access scores 0.5.")
+md("**Finding.** *Refugiați* (“refugees”), the word users reach for, returns 482 results and no IGI statistics in the top 50: transit-centre datasets crowd them out. National PDFs are technically accessible but rarely titled in their metadata. The IGI site returned HTTP 502 for about 15 minutes and recovered on retry, so stable access scores 0.5.")
 
 md(r"""
 ## 25 · Text mining of 116 publications
@@ -820,7 +835,7 @@ md("**Finding.** Every national headline figure that can be compared is within 5
 
 # =================================================================================================
 md("---\n# Part VI · Robustness and decisions")
-md("## 26 · All confirmatory tests, Holm-corrected\nScript: `analysis/statistica.py` (H1–H7).")
+md("## 26 · All 8 tests, Holm-corrected (H1 is post-hoc)\nScript: `analysis/statistica.py` (H1–H7).")
 code(r"""
 Hh = pd.read_csv(ROOT / "analysis/statistica/teste_primare_holm.csv")
 Hh["test"] = Hh.test.replace({"H2a binomial zero scăderi (pooled)": "H2a binomial: zero falls in TP stock (pooled)", "H3 Mann–Whitney întârziere": "H3 Mann–Whitney: publication delay",
@@ -833,7 +848,7 @@ ax.barh(Hh.test.str[:60], -np.log10(Hh.p_holm.clip(lower=1e-300)), color=[GREEN 
 ax.axvline(-np.log10(.05), color=RED, ls="--", label="α = 0.05"); ax.set_xlabel("−log10(Holm-adjusted p)"); ax.legend(); ax.set_title("Strength of evidence per test"); plt.show()
 """)
 
-md("## 27 · Sensitivity of the dimension score")
+md("## 27 · Sensitivity of the dimension score (v1 baseline)")
 code(r"""
 schemes = {"equal weights": np.ones(7), "users first (D1, D2, D5 ×2)": np.array([2, 2, 1, 1, 2, 1, 1]),
            "core only (D1–D4)": np.array([1, 1, 1, 1, 0, 0, 0]), "quality first (D5, D6 ×2)": np.array([1, 1, 1, 1, 2, 2, 1]),
@@ -860,7 +875,7 @@ md("The category flips between low and high depending on the weights, and, with 
 md(r"""
 ## 28 · Recommendations for Romania, ranked by score gain
 
-The scoring engine below is the same as the app's. It is defined once and reused by the tools in Part VII.
+The scoring engine below is the same as the app's (v1). It is defined once and reused by the tools in Part VII, so all gains and scores in §28 and §31–34 are on the v1 baseline scale.
 """)
 code(r"""
 LEVEL_W = {0: 0, 1: 0, 2: .5, 3: 1}
@@ -1007,7 +1022,7 @@ md(r"""
 
 The app's *Assess a country* form, as a function. Fill the blank `analysis/input/TEMPLATE_coding_sheet.csv` (one row per statistic × channel, `level(0-3)`), then pass it with your D3–D7 answers. The function returns the profile, category, and **ranked gaps**: each item not yet at its maximum, with the points gained by fixing it.
 
-Below it is run on Romania, which reproduces 49.8, and on a hypothetical country to show the output.
+It uses the v1 engine. Below it is run on Romania, which reproduces the v1 baseline of 49.8, and on a hypothetical country to show the output.
 """)
 code(r"""
 def assess(coding_sheet, lag_days, regularity, dims, meta, coherence_points, find, name="country"):
@@ -1108,7 +1123,7 @@ md(r"""
 ```bash
 bash run_all.sh
 ```
-Python 3.9, packages pinned in `analysis/requirements.txt`, seed 2026.
+Python 3.12.10 (the only version tested), packages pinned in `analysis/requirements-lock-py312-windows.txt`, seed 2026.
 """)
 
 nb = nbf.v4.new_notebook(cells=cells, metadata={"kernelspec": {"name": "incnav-venv", "display_name": "IncNav (analysis/.venv)", "language": "python"},

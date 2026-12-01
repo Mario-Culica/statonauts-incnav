@@ -1,0 +1,202 @@
+{
+ "P-BG-S1-a": {
+  "nivel_ai": 0,
+  "motiv_ai": "ДАБ: XLSX lunar (ian.–oct. 2026) și anual, toți solicitanții, pe cetățenie, sex și 5 clase de vârstă (C-Monthly-Applications-2026_10.xlsx). Portalul are doar seturi 2017–2020, în afara ferestrei."
+ },
+ "P-BG-S1-b": {
+  "nivel_ai": 3,
+  "motiv_ai": "ДАБ: XLSX lunar (ian.–oct. 2026) și anual, toți solicitanții, pe cetățenie, sex și 5 clase de vârstă (C-Monthly-Applications-2026_10.xlsx). Portalul are doar seturi 2017–2020, în afara ferestrei."
+ },
+ "P-BG-S1-c": {
+  "nivel_ai": 0,
+  "motiv_ai": "ДАБ: XLSX lunar (ian.–oct. 2026) și anual, toți solicitanții, pe cetățenie, sex și 5 clase de vârstă (C-Monthly-Applications-2026_10.xlsx). Portalul are doar seturi 2017–2020, în afara ferestrei."
+ },
+ "P-BG-S2-a": {
+  "nivel_ai": 0,
+  "motiv_ai": "ДАБ: XLSX lunar cu decizii pe tip (statut de refugiat, statut umanitar, refuz, încetare), cetățenie, sex, vârstă (C-Monthly-Decisions-2026_10.xlsx)."
+ },
+ "P-BG-S2-b": {
+  "nivel_ai": 3,
+  "motiv_ai": "ДАБ: XLSX lunar cu decizii pe tip (statut de refugiat, statut umanitar, refuz, încetare), cetățenie, sex, vârstă (C-Monthly-Decisions-2026_10.xlsx)."
+ },
+ "P-BG-S2-c": {
+  "nivel_ai": 0,
+  "motiv_ai": "ДАБ: XLSX lunar cu decizii pe tip (statut de refugiat, statut umanitar, refuz, încetare), cetățenie, sex, vârstă (C-Monthly-Decisions-2026_10.xlsx)."
+ },
+ "P-BG-S3-a": {
+  "nivel_ai": 0,
+  "motiv_ai": "Cererile în așteptare (stoc) nu apar pe niciun canal național verificat. Eurostat le are (migr_asypenctzm: 905 în sept. 2026)."
+ },
+ "P-BG-S3-b": {
+  "nivel_ai": 0,
+  "motiv_ai": "Cererile în așteptare (stoc) nu apar pe niciun canal național verificat. Eurostat le are (migr_asypenctzm: 905 în sept. 2026)."
+ },
+ "P-BG-S3-c": {
+  "nivel_ai": 0,
+  "motiv_ai": "Cererile în așteptare (stoc) nu apar pe niciun canal național verificat. Eurostat le are (migr_asypenctzm: 905 în sept. 2026)."
+ },
+ "P-BG-S4-a": {
+  "nivel_ai": 0,
+  "motiv_ai": "Stocul beneficiarilor de protecție internațională nu e publicat național (doar fluxurile de decizii)."
+ },
+ "P-BG-S4-b": {
+  "nivel_ai": 0,
+  "motiv_ai": "Stocul beneficiarilor de protecție internațională nu e publicat național (doar fluxurile de decizii)."
+ },
+ "P-BG-S4-c": {
+  "nivel_ai": 0,
+  "motiv_ai": "Stocul beneficiarilor de protecție internațională nu e publicat național (doar fluxurile de decizii)."
+ },
+ "P-BG-S5-a": {
+  "nivel_ai": 0,
+  "motiv_ai": "ДАБ publică doar înregistrările lunare pentru protecție temporară, în PDF (TPD_BG_0.pdf, total cumulat 236.654). Stocul nu e publicat. Variantă de sensibilitate: S5 = 1 dacă se acceptă fluxul în PDF."
+ },
+ "P-BG-S5-b": {
+  "nivel_ai": 0,
+  "motiv_ai": "ДАБ publică doar înregistrările lunare pentru protecție temporară, în PDF (TPD_BG_0.pdf, total cumulat 236.654). Stocul nu e publicat. Variantă de sensibilitate: S5 = 1 dacă se acceptă fluxul în PDF."
+ },
+ "P-BG-S5-c": {
+  "nivel_ai": 0,
+  "motiv_ai": "ДАБ publică doar înregistrările lunare pentru protecție temporară, în PDF (TPD_BG_0.pdf, total cumulat 236.654). Stocul nu e publicat. Variantă de sensibilitate: S5 = 1 dacă se acceptă fluxul în PDF."
+ },
+ "P-BG-S6-a": {
+  "nivel_ai": 1,
+  "motiv_ai": "NSI: recensământul 2021, 539 de persoane fără cetățenie, doar în textul PDF (StatBook_Census2021.pdf, p. 33). Nu am găsit tabel structurat."
+ },
+ "P-BG-S6-b": {
+  "nivel_ai": 0,
+  "motiv_ai": "NSI: recensământul 2021, 539 de persoane fără cetățenie, doar în textul PDF (StatBook_Census2021.pdf, p. 33). Nu am găsit tabel structurat."
+ },
+ "P-BG-S6-c": {
+  "nivel_ai": 0,
+  "motiv_ai": "NSI: recensământul 2021, 539 de persoane fără cetățenie, doar în textul PDF (StatBook_Census2021.pdf, p. 33). Nu am găsit tabel structurat."
+ },
+ "P-BG-D4-sex": {
+  "cod_ai": "da (1)",
+  "nota_ai": "Clasele de vârstă 0–13, 14–17, 18–34, 35–64, 65+ sunt cele Eurostat."
+ },
+ "P-BG-D7-portal": {
+  "cod_ai": "nu (0)",
+  "nota_ai": "Fișierele sunt chiar pe pagina ДАБ. Portalul are doar seturi 2017–2020 și a răspuns 403 la două încercări (curl și browser, 28.11.2026). NSI publică doar apatrizii din recensământ. Nu există calendar de publicare."
+ },
+ "P-BG-D5-date": {
+  "cod_ai": "nu (0)",
+  "nota_ai": "Titlurile numesc populația și perioada, dar nu există definiții, dată de publicare, licență sau notă metodologică pe pagină ori în fișiere."
+ },
+ "P-BG-D4-cit": {
+  "cod_ai": "da (1)",
+  "nota_ai": "Clasele de vârstă 0–13, 14–17, 18–34, 35–64, 65+ sunt cele Eurostat."
+ },
+ "P-BG-D7-stable_site": {
+  "cod_ai": "da (1)",
+  "nota_ai": "Fișierele sunt chiar pe pagina ДАБ. Portalul are doar seturi 2017–2020 și a răspuns 403 la două încercări (curl și browser, 28.11.2026). NSI publică doar apatrizii din recensământ. Nu există calendar de publicare."
+ },
+ "P-BG-D7-stable_portal": {
+  "cod_ai": "parțial (0,5)",
+  "nota_ai": "Fișierele sunt chiar pe pagina ДАБ. Portalul are doar seturi 2017–2020 și a răspuns 403 la două încercări (curl și browser, 28.11.2026). NSI publică doar apatrizii din recensământ. Nu există calendar de publicare."
+ },
+ "P-BG-D5-concept": {
+  "cod_ai": "parțial (0,5)",
+  "nota_ai": "Titlurile numesc populația și perioada, dar nu există definiții, dată de publicare, licență sau notă metodologică pe pagină ori în fișiere."
+ },
+ "P-PL-S1-a": {
+  "nivel_ai": 0,
+  "motiv_ai": "UdSC: XLSX anual pe toate cetățeniile și sex (Zestawienie_roczne_-_2025_r.xlsx, 13.232 de persoane) și rapoarte lunare XLSX. Pe portal, doar cererile primite de Poliția de Frontieră, trimestrial (subpopulație → 2)."
+ },
+ "P-PL-S1-b": {
+  "nivel_ai": 3,
+  "motiv_ai": "UdSC: XLSX anual pe toate cetățeniile și sex (Zestawienie_roczne_-_2025_r.xlsx, 13.232 de persoane) și rapoarte lunare XLSX. Pe portal, doar cererile primite de Poliția de Frontieră, trimestrial (subpopulație → 2)."
+ },
+ "P-PL-S1-c": {
+  "nivel_ai": 2,
+  "motiv_ai": "UdSC: XLSX anual pe toate cetățeniile și sex (Zestawienie_roczne_-_2025_r.xlsx, 13.232 de persoane) și rapoarte lunare XLSX. Pe portal, doar cererile primite de Poliția de Frontieră, trimestrial (subpopulație → 2)."
+ },
+ "P-PL-S2-a": {
+  "nivel_ai": 0,
+  "motiv_ai": "UdSC: XLSX anual și lunar cu decizii pe tip (Geneva, protecție subsidiară, tolerat, negativ, încetare), cetățenie și sex."
+ },
+ "P-PL-S2-b": {
+  "nivel_ai": 3,
+  "motiv_ai": "UdSC: XLSX anual și lunar cu decizii pe tip (Geneva, protecție subsidiară, tolerat, negativ, încetare), cetățenie și sex."
+ },
+ "P-PL-S2-c": {
+  "nivel_ai": 0,
+  "motiv_ai": "UdSC: XLSX anual și lunar cu decizii pe tip (Geneva, protecție subsidiară, tolerat, negativ, încetare), cetățenie și sex."
+ },
+ "P-PL-S3-a": {
+  "nivel_ai": 0,
+  "motiv_ai": "Stocul cererilor în așteptare nu apare pe canalele naționale verificate. Eurostat: 10.640 în aug. 2026."
+ },
+ "P-PL-S3-b": {
+  "nivel_ai": 0,
+  "motiv_ai": "Stocul cererilor în așteptare nu apare pe canalele naționale verificate. Eurostat: 10.640 în aug. 2026."
+ },
+ "P-PL-S3-c": {
+  "nivel_ai": 0,
+  "motiv_ai": "Stocul cererilor în așteptare nu apare pe canalele naționale verificate. Eurostat: 10.640 în aug. 2026."
+ },
+ "P-PL-S4-a": {
+  "nivel_ai": 0,
+  "motiv_ai": "UdSC: stocul documentelor valabile la 01.01.2026, pe cetățenie: statut de refugiat 3.267, protecție subsidiară 17.982 (foaia KARTY POBYTU); aceleași date zilnic pe migracje.gov.pl."
+ },
+ "P-PL-S4-b": {
+  "nivel_ai": 3,
+  "motiv_ai": "UdSC: stocul documentelor valabile la 01.01.2026, pe cetățenie: statut de refugiat 3.267, protecție subsidiară 17.982 (foaia KARTY POBYTU); aceleași date zilnic pe migracje.gov.pl."
+ },
+ "P-PL-S4-c": {
+  "nivel_ai": 0,
+  "motiv_ai": "UdSC: stocul documentelor valabile la 01.01.2026, pe cetățenie: statut de refugiat 3.267, protecție subsidiară 17.982 (foaia KARTY POBYTU); aceleași date zilnic pe migracje.gov.pl."
+ },
+ "P-PL-S5-a": {
+  "nivel_ai": 0,
+  "motiv_ai": "Ministerul Digitalizării pe dane.gov.pl: persoane cu statut UKR, lunar, pe powiat, sex și an de naștere, CC0 (STATYSTYKI_POWIAT_UKR_20261116.xlsx, 845.355). UdSC: protecție temporară 969.248 la 01.01.2026."
+ },
+ "P-PL-S5-b": {
+  "nivel_ai": 3,
+  "motiv_ai": "Ministerul Digitalizării pe dane.gov.pl: persoane cu statut UKR, lunar, pe powiat, sex și an de naștere, CC0 (STATYSTYKI_POWIAT_UKR_20261116.xlsx, 845.355). UdSC: protecție temporară 969.248 la 01.01.2026."
+ },
+ "P-PL-S5-c": {
+  "nivel_ai": 3,
+  "motiv_ai": "Ministerul Digitalizării pe dane.gov.pl: persoane cu statut UKR, lunar, pe powiat, sex și an de naștere, CC0 (STATYSTYKI_POWIAT_UKR_20261116.xlsx, 845.355). UdSC: protecție temporară 969.248 la 01.01.2026."
+ },
+ "P-PL-S6-a": {
+  "nivel_ai": 2,
+  "motiv_ai": "GUS: recensământul 2021, XLSX (anexa, Tabl. 12–14): 66 de apatrizi, pe sex, vârstă și voievodat. Codat 2, ca recensământul INS la România."
+ },
+ "P-PL-S6-b": {
+  "nivel_ai": 0,
+  "motiv_ai": "GUS: recensământul 2021, XLSX (anexa, Tabl. 12–14): 66 de apatrizi, pe sex, vârstă și voievodat. Codat 2, ca recensământul INS la România."
+ },
+ "P-PL-S6-c": {
+  "nivel_ai": 0,
+  "motiv_ai": "GUS: recensământul 2021, XLSX (anexa, Tabl. 12–14): 66 de apatrizi, pe sex, vârstă și voievodat. Codat 2, ca recensământul INS la România."
+ },
+ "P-PL-D5-date": {
+  "cod_ai": "da (1)",
+  "nota_ai": "Titlurile spun clar „numărul de persoane care…” și raportul lunar explică cererile față de persoane și regula Dublin. Harta migracje.gov.pl nu spune că numără cereri, nu persoane. Licența CC0 apare doar pe dane.gov.pl. Note metodologice există, dar parțial."
+ },
+ "P-PL-D5-pop": {
+  "cod_ai": "da (1)",
+  "nota_ai": "Titlurile spun clar „numărul de persoane care…” și raportul lunar explică cererile față de persoane și regula Dublin. Harta migracje.gov.pl nu spune că numără cereri, nu persoane. Licența CC0 apare doar pe dane.gov.pl. Note metodologice există, dar parțial."
+ },
+ "P-PL-D5-concept": {
+  "cod_ai": "parțial (0,5)",
+  "nota_ai": "Titlurile spun clar „numărul de persoane care…” și raportul lunar explică cererile față de persoane și regula Dublin. Harta migracje.gov.pl nu spune că numără cereri, nu persoane. Licența CC0 apare doar pe dane.gov.pl. Note metodologice există, dar parțial."
+ },
+ "P-PL-D5-licence": {
+  "cod_ai": "parțial (0,5)",
+  "nota_ai": "Titlurile spun clar „numărul de persoane care…” și raportul lunar explică cererile față de persoane și regula Dublin. Harta migracje.gov.pl nu spune că numără cereri, nu persoane. Licența CC0 apare doar pe dane.gov.pl. Note metodologice există, dar parțial."
+ },
+ "P-PL-D4-sex": {
+  "cod_ai": "da (1)",
+  "nota_ai": "Vârsta: protecția temporară are anul nașterii, dar tabelele de azil nu au clase standard. Locul: doar protecția temporară e pe powiat."
+ },
+ "P-PL-D4-age": {
+  "cod_ai": "parțial (0,5)",
+  "nota_ai": "Vârsta: protecția temporară are anul nașterii, dar tabelele de azil nu au clase standard. Locul: doar protecția temporară e pe powiat."
+ },
+ "P-PL-D5-period": {
+  "cod_ai": "da (1)",
+  "nota_ai": "Titlurile spun clar „numărul de persoane care…” și raportul lunar explică cererile față de persoane și regula Dublin. Harta migracje.gov.pl nu spune că numără cereri, nu persoane. Licența CC0 apare doar pe dane.gov.pl. Note metodologice există, dar parțial."
+ }
+}

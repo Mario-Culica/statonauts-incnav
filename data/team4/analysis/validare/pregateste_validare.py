@@ -80,6 +80,14 @@ for d in docs:
                           "pagina": pno, "text": s, "context_inainte": " ".join(ss[max(0, i - 2):i]), "context_dupa": " ".join(ss[i + 1:i + 3]),
                           "relevant_kw": bool(KW.search(s)), "url_public": public.get(path, "")})
 
+# cele 40 de cifre deja folosite la validarea NLP anterioară (N6) nu mai sunt independente: ies din cadru
+n6 = set()
+for fn in ("analysis/nlp/N6_validare_manuala_etichetata.csv", "analysis/nlp/N6_esantion_validare_extractie_nou.csv"):
+    if os.path.exists(fn):
+        n6 |= {re.sub(r"\W+", "", r["propozitie"].lower()) for r in csv.DictReader(open(fn, encoding="utf-8-sig"))}
+n6 = {x for x in n6 if len(x) > 40}
+frame = [f for f in frame if not any(x[:80] in re.sub(r"\W+", "", f["text"].lower()) or re.sub(r"\W+", "", f["text"].lower())[:80] in x for x in n6)]
+
 # deduplicare (același text în mai multe documente, de exemplu buletine repetate)
 seen, uniq = set(), []
 for f in frame:

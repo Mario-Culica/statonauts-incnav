@@ -1,0 +1,254 @@
+[
+ {
+  "id": "Z-RO-S1",
+  "sarcina": "Z",
+  "set": "final",
+  "criteriu": "Data Production (extensie, separată de Data Dissemination)",
+  "element": "România · solicitanți de azil (cereri, flux): este statistica produsă?",
+  "context": "Verifică dacă Eurostat are seria pentru țară (migr_asyappctzm). Producția nu înseamnă publicare națională.",
+  "url_canal": "https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctzm/default/table",
+  "optiuni": [
+   "produsă (există la Eurostat sau într-o sursă oficială)",
+   "neprodusă",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "Z-RO-S2",
+  "sarcina": "Z",
+  "set": "final",
+  "criteriu": "Data Production (extensie, separată de Data Dissemination)",
+  "element": "România · decizii în primă instanță: este statistica produsă?",
+  "context": "Verifică dacă Eurostat are seria pentru țară (migr_asydcfstq). Producția nu înseamnă publicare națională.",
+  "url_canal": "https://ec.europa.eu/eurostat/databrowser/view/migr_asydcfstq/default/table",
+  "optiuni": [
+   "produsă (există la Eurostat sau într-o sursă oficială)",
+   "neprodusă",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "Z-RO-S3",
+  "sarcina": "Z",
+  "set": "final",
+  "criteriu": "Data Production (extensie, separată de Data Dissemination)",
+  "element": "România · solicitanți de azil (cereri în curs, stoc): este statistica produsă?",
+  "context": "Verifică dacă Eurostat are seria pentru țară (migr_asypenctzm). Producția nu înseamnă publicare națională.",
+  "url_canal": "https://ec.europa.eu/eurostat/databrowser/view/migr_asypenctzm/default/table",
+  "optiuni": [
+   "produsă (există la Eurostat sau într-o sursă oficială)",
+   "neprodusă",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "Z-RO-S4",
+  "sarcina": "Z",
+  "set": "final",
+  "criteriu": "Data Production (extensie, separată de Data Dissemination)",
+  "element": "România · beneficiari de protecție internațională (stoc): este statistica produsă?",
+  "context": "Verifică dacă Eurostat are seria pentru țară (migr_resvalid). Producția nu înseamnă publicare națională.",
+  "url_canal": "https://ec.europa.eu/eurostat/databrowser/view/migr_resvalid/default/table",
+  "optiuni": [
+   "produsă (există la Eurostat sau într-o sursă oficială)",
+   "neprodusă",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "Z-RO-S5",
+  "sarcina": "Z",
+  "set": "final",
+  "criteriu": "Data Production (extensie, separată de Data Dissemination)",
+  "element": "România · beneficiari de protecție temporară (stoc): este statistica produsă?",
+  "context": "Verifică dacă Eurostat are seria pentru țară (migr_asytpsm). Producția nu înseamnă publicare națională.",
+  "url_canal": "https://ec.europa.eu/eurostat/databrowser/view/migr_asytpsm/default/table",
+  "optiuni": [
+   "produsă (există la Eurostat sau într-o sursă oficială)",
+   "neprodusă",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "Z-RO-S6",
+  "sarcina": "Z",
+  "set": "final",
+  "criteriu": "Data Production (extensie, separată de Data Dissemination)",
+  "element": "România · apatrizi (stoc): este statistica produsă?",
+  "context": "Verifică dacă Eurostat are seria pentru țară (migr_pop1ctz (STLS)). Producția nu înseamnă publicare națională.",
+  "url_canal": "https://ec.europa.eu/eurostat/databrowser/view/migr_pop1ctz/default/table",
+  "optiuni": [
+   "produsă (există la Eurostat sau într-o sursă oficială)",
+   "neprodusă",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "Z-BG-S1",
+  "sarcina": "Z",
+  "set": "final",
+  "criteriu": "Data Production (extensie, separată de Data Dissemination)",
+  "element": "Bulgaria · solicitanți de azil (cereri, flux): este statistica produsă?",
+  "context": "Verifică dacă Eurostat are seria pentru țară (migr_asyappctzm). Producția nu înseamnă publicare națională.",
+  "url_canal": "https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctzm/default/table",
+  "optiuni": [
+   "produsă (există la Eurostat sau într-o sursă oficială)",
+   "neprodusă",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "Z-BG-S2",
+  "sarcina": "Z",
+  "set": "final",
+  "criteriu": "Data Production (extensie, separată de Data Dissemination)",
+  "element": "Bulgaria · decizii în primă instanță: este statistica produsă?",
+  "context": "Verifică dacă Eurostat are seria pentru țară (migr_asydcfstq). Producția nu înseamnă publicare națională.",
+  "url_canal": "https://ec.europa.eu/eurostat/databrowser/view/migr_asydcfstq/default/table",
+  "optiuni": [
+   "produsă (există la Eurostat sau într-o sursă oficială)",
+   "neprodusă",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "Z-BG-S3",
+  "sarcina": "Z",
+  "set": "final",
+  "criteriu": "Data Production (extensie, separată de Data Dissemination)",
+  "element": "Bulgaria · solicitanți de azil (cereri în curs, stoc): este statistica produsă?",
+  "context": "Verifică dacă Eurostat are seria pentru țară (migr_asypenctzm). Producția nu înseamnă publicare națională.",
+  "url_canal": "https://ec.europa.eu/eurostat/databrowser/view/migr_asypenctzm/default/table",
+  "optiuni": [
+   "produsă (există la Eurostat sau într-o sursă oficială)",
+   "neprodusă",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "Z-BG-S4",
+  "sarcina": "Z",
+  "set": "final",
+  "criteriu": "Data Production (extensie, separată de Data Dissemination)",
+  "element": "Bulgaria · beneficiari de protecție internațională (stoc): este statistica produsă?",
+  "context": "Verifică dacă Eurostat are seria pentru țară (migr_resvalid). Producția nu înseamnă publicare națională.",
+  "url_canal": "https://ec.europa.eu/eurostat/databrowser/view/migr_resvalid/default/table",
+  "optiuni": [
+   "produsă (există la Eurostat sau într-o sursă oficială)",
+   "neprodusă",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "Z-BG-S5",
+  "sarcina": "Z",
+  "set": "final",
+  "criteriu": "Data Production (extensie, separată de Data Dissemination)",
+  "element": "Bulgaria · beneficiari de protecție temporară (stoc): este statistica produsă?",
+  "context": "Verifică dacă Eurostat are seria pentru țară (migr_asytpsm). Producția nu înseamnă publicare națională.",
+  "url_canal": "https://ec.europa.eu/eurostat/databrowser/view/migr_asytpsm/default/table",
+  "optiuni": [
+   "produsă (există la Eurostat sau într-o sursă oficială)",
+   "neprodusă",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "Z-BG-S6",
+  "sarcina": "Z",
+  "set": "final",
+  "criteriu": "Data Production (extensie, separată de Data Dissemination)",
+  "element": "Bulgaria · apatrizi (stoc): este statistica produsă?",
+  "context": "Verifică dacă Eurostat are seria pentru țară (migr_pop1ctz (STLS)). Producția nu înseamnă publicare națională.",
+  "url_canal": "https://ec.europa.eu/eurostat/databrowser/view/migr_pop1ctz/default/table",
+  "optiuni": [
+   "produsă (există la Eurostat sau într-o sursă oficială)",
+   "neprodusă",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "Z-PL-S1",
+  "sarcina": "Z",
+  "set": "final",
+  "criteriu": "Data Production (extensie, separată de Data Dissemination)",
+  "element": "Polonia · solicitanți de azil (cereri, flux): este statistica produsă?",
+  "context": "Verifică dacă Eurostat are seria pentru țară (migr_asyappctzm). Producția nu înseamnă publicare națională.",
+  "url_canal": "https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctzm/default/table",
+  "optiuni": [
+   "produsă (există la Eurostat sau într-o sursă oficială)",
+   "neprodusă",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "Z-PL-S2",
+  "sarcina": "Z",
+  "set": "final",
+  "criteriu": "Data Production (extensie, separată de Data Dissemination)",
+  "element": "Polonia · decizii în primă instanță: este statistica produsă?",
+  "context": "Verifică dacă Eurostat are seria pentru țară (migr_asydcfstq). Producția nu înseamnă publicare națională.",
+  "url_canal": "https://ec.europa.eu/eurostat/databrowser/view/migr_asydcfstq/default/table",
+  "optiuni": [
+   "produsă (există la Eurostat sau într-o sursă oficială)",
+   "neprodusă",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "Z-PL-S3",
+  "sarcina": "Z",
+  "set": "final",
+  "criteriu": "Data Production (extensie, separată de Data Dissemination)",
+  "element": "Polonia · solicitanți de azil (cereri în curs, stoc): este statistica produsă?",
+  "context": "Verifică dacă Eurostat are seria pentru țară (migr_asypenctzm). Producția nu înseamnă publicare națională.",
+  "url_canal": "https://ec.europa.eu/eurostat/databrowser/view/migr_asypenctzm/default/table",
+  "optiuni": [
+   "produsă (există la Eurostat sau într-o sursă oficială)",
+   "neprodusă",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "Z-PL-S4",
+  "sarcina": "Z",
+  "set": "final",
+  "criteriu": "Data Production (extensie, separată de Data Dissemination)",
+  "element": "Polonia · beneficiari de protecție internațională (stoc): este statistica produsă?",
+  "context": "Verifică dacă Eurostat are seria pentru țară (migr_resvalid). Producția nu înseamnă publicare națională.",
+  "url_canal": "https://ec.europa.eu/eurostat/databrowser/view/migr_resvalid/default/table",
+  "optiuni": [
+   "produsă (există la Eurostat sau într-o sursă oficială)",
+   "neprodusă",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "Z-PL-S5",
+  "sarcina": "Z",
+  "set": "final",
+  "criteriu": "Data Production (extensie, separată de Data Dissemination)",
+  "element": "Polonia · beneficiari de protecție temporară (stoc): este statistica produsă?",
+  "context": "Verifică dacă Eurostat are seria pentru țară (migr_asytpsm). Producția nu înseamnă publicare națională.",
+  "url_canal": "https://ec.europa.eu/eurostat/databrowser/view/migr_asytpsm/default/table",
+  "optiuni": [
+   "produsă (există la Eurostat sau într-o sursă oficială)",
+   "neprodusă",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "Z-PL-S6",
+  "sarcina": "Z",
+  "set": "final",
+  "criteriu": "Data Production (extensie, separată de Data Dissemination)",
+  "element": "Polonia · apatrizi (stoc): este statistica produsă?",
+  "context": "Verifică dacă Eurostat are seria pentru țară (migr_pop1ctz (STLS)). Producția nu înseamnă publicare națională.",
+  "url_canal": "https://ec.europa.eu/eurostat/databrowser/view/migr_pop1ctz/default/table",
+  "optiuni": [
+   "produsă (există la Eurostat sau într-o sursă oficială)",
+   "neprodusă",
+   "dovezi insuficiente"
+  ]
+ }
+]

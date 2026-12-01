@@ -1,6 +1,6 @@
 <!doctype html>
-<html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Statonauts · întâlnire cu mentora (complet)</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Statonauts · mentor meeting (full)</title>
 <style>
 @page{size:A4;margin:13mm 14mm 13mm}
 :root{--ink:#193738;--muted:#5b7074;--green:#0b6f60;--dark:#103c3b;--mint:#b8e8cf;--line:#dce5e6;--soft:#f3f7f7;--warm:#b45e3d;--warmsoft:#f8e6df;--gold:#f4e6bf}
@@ -51,153 +51,157 @@ td.n,th.n{text-align:right;white-space:nowrap;font-weight:700}
 code{font:8.2pt Consolas,monospace;background:var(--soft);padding:0 2pt}
 .expl{font-size:8.6pt;line-height:1.34}.expl h1{font-size:16.5pt}.expl h2{font-size:10.8pt;margin:7pt 0 3pt}.expl table{font-size:8.1pt}.expl .box{background:var(--soft);padding:7pt 9pt}.expl .say{background:var(--gold);border-radius:8pt;padding:6pt 9pt;font-size:9pt;margin-top:5pt}.expl b.k{color:var(--dark)}.expl p{margin:0 0 4pt}</style></head><body>
 
-<div class="band"><div class="over">UNHCR Datathon 2026 „Counted in” · Statonauts (Team 4)</div><h1>Cum am abordat tema și ce rezolvă aplicația noastră</h1><div class="meta">Material pentru întâlnirea cu mentora · 27 noiembrie 2026 · dimensiunea aleasă: <b>Data Dissemination</b> · predare: <b>10 decembrie</b></div></div>
+<div class="band"><div class="over">UNHCR Datathon 2026 “Counted in” · Statonauts (Team 4)</div><h1>How we approached the challenge and what our app solves</h1><div class="meta">Material for the mentor meeting · 27 November 2026 · chosen dimension: <b>Data Dissemination</b> · submission: <b>10 December</b></div></div>
 
-<div class="pitch"><div class="over">Pe scurt, în 30 de secunde</div><p>Am ales <b>Data Dissemination</b>. Am construit un instrument digital care măsoară dacă statisticile oficiale despre refugiați, solicitanți de azil, beneficiari de protecție temporară și apatrizi <b>ajung la public</b>: dacă sunt publicate, într-un format deschis, la timp, suficient de detaliate și dacă pot fi citite corect. L-am testat pe România, doar cu date publice verificate la sursă. Rezultatul: <b>49,8 din 100</b>, la limita dintre „scăzut” și „ridicat”. Datele există și sunt trimise la Eurostat, dar acasă ajung fragmentat. Propunem opt pași concreți; doar publicând ce există deja, nota ar urca la <b>85,9</b>.</p></div>
+<p class="box"><b>Current result (methodology v2.2, primary, 1 Dec 2026):</b> Romania 35.5 out of 100, “low” (90% interval 19.2–51.4; I1 58.4, I2 36.8, I3 11.4); Bulgaria 43.0, Poland 68.3. Policy path under v2.2: 35.5 → 86.3 (12 proposals) → 92.7 (14) → 100 (18). This page was prepared for the 27 November meeting, before v2.2; its scores are the <b>v1 baseline</b> (49.8) and are labelled as such. Earlier versions: v2 45.7, v2.1 43.7.</p>
 
-<div class="kpis"><div class="kpi"><b>49,8</b><span>nota dimensiunii (D1–D7), interval 90%: 39,7–58,8</span></div><div class="kpi w"><b>48 → 66</b><span>aceleași 13 statistici: acasă / prin Eurostat și UNHCR</span></div><div class="kpi w"><b>0 din 7</b><span>statistici naționale disponibile în ucraineană sau engleză</span></div><div class="kpi g"><b>85,9</b><span>nota posibilă doar publicând datele existente</span></div></div>
+<div class="pitch"><div class="over">In short, in 30 seconds</div><p>We chose <b>Data Dissemination</b>. We built a digital tool that measures whether official statistics on refugees, asylum seekers, beneficiaries of temporary protection and stateless persons <b>reach the public</b>: whether they are published, in an open format, on time, in enough detail, and whether they can be read correctly. We tested it on Romania, using only public data checked at the source. The result (v1 baseline): <b>49.8 out of 100</b>, on the line between “low” and “high”. The data exist and are sent to Eurostat, but reach users at home only in fragments. We propose eight concrete steps; just by publishing what already exists, the v1 score would rise to <b>85.9</b>.</p></div>
 
-<div class="read"><h3>Cum citim cifrele: o notă și o explicație</h3>
-<div class="cols"><div class="col"><b class="big">49,8 · nota</b>Scorul IncNav pentru Data Dissemination. Doar canalele naționale (INS, IGI, data.gov.ro), cele <b>6 statistici de bază EGRISS</b>, <b>7 indicatori</b> (D1–D7), cu actualitatea plafonată la disponibilitate (regula ODIN).</div>
-<div class="col"><b class="big">48 → 66 · explicația</b>Același test dat de două ori: aceleași <b>13 statistici</b>, aceleași <b>4 reguli</b> (C1–C4), o dată pe site-urile românești (48) și o dată prin Eurostat și UNHCR (66). Diferența de 18 puncte vine doar din canal.</div></div>
-<div class="say"><b>Ce spunem:</b> „Nota noastră e 49,8. Comparația 48 față de 66 explică de ce: aceleași date se văd mai bine prin Eurostat decât acasă.” Faptul că 49,8 și 48 ies apropiate e un semn de robustețe: două metode diferite dau aceeași imagine.</div></div>
+<div class="kpis"><div class="kpi"><b>49.8</b><span>v1 baseline dimension score (D1–D7), 90% interval: 39.7–58.8</span></div><div class="kpi w"><b>48 → 66</b><span>the same 13 statistics: at home / via Eurostat and UNHCR</span></div><div class="kpi w"><b>0 of 7</b><span>national statistics available in Ukrainian or English</span></div><div class="kpi g"><b>85.9</b><span>v1 score possible just by publishing existing data</span></div></div>
 
-<h2>1. Problema pe care o rezolvăm</h2>
-<p>Întrebarea de pornire e cea a unui primar, a unui ONG sau a unui jurnalist: <b>„Pot afla, din surse oficiale, câți refugiați sunt în țară sau în județul meu, cine sunt și ce știm despre viața lor?”</b> IncNav (UNHCR) nu avea încă indicatori pentru Data Dissemination. Noi îi propunem și arătăm, pe România, unde se pierde informația.</p>
-<div class="two"><div class="box"><h3>Ce am descoperit (verificat la sursă)</h3><ul>
-<li>Fișierul IGI cu cereri de azil de pe data.gov.ro numără <b>doar ucrainenii</b>, fără să spună; citit ca total, subestimează 2025 cu circa 97%.</li>
-<li>Aceeași cifră de protecție temporară e „cumulat” la IGI și „stoc” la Eurostat.</li>
-<li>Apatrizi: 61 în recensământ, 297 în ce trimite INS la Eurostat, 316 la UNHCR.</li>
-<li>Niciuna dintre cele 7 statistici publicate național nu e în ucraineană.</li></ul></div>
-<div class="box"><h3>De ce se întâmplă</h3><ul>
-<li><b>Programul statistic național 2025:</b> lucrarea IGI are ca obiectiv „transmiterea la Eurostat”; pentru public, doar comunicate de presă.</li>
-<li><b>INS</b> include beneficiarii de protecție temporară în populația rezidentă, dar nu publică numărul lor.</li>
-<li><b>Minorii neînsoțiți:</b> nicio instituție română nu publică cifra; UNHCR o publică, din date IGI (1.745 de permise PT pentru copii neînsoțiți și separați).</li>
-<li><b>Raportul lunar al Guvernului</b> despre refugiați s-a oprit după aprilie 2025.</li></ul></div></div>
+<div class="read"><h3>How we read the figures: one score and one explanation</h3>
+<div class="cols"><div class="col"><b class="big">49.8 · the score (v1 baseline)</b>The IncNav score for Data Dissemination. National channels only (INS, IGI, data.gov.ro), the <b>6 EGRISS core statistics</b>, <b>7 indicators</b> (D1–D7), with timeliness capped at availability (ODIN rule).</div>
+<div class="col"><b class="big">48 → 66 · the explanation</b>The same test run twice: the same <b>13 statistics</b>, the same <b>4 rules</b> (C1–C4), once on the Romanian websites (48) and once via Eurostat and UNHCR (66). The 18-point gap comes only from the channel.</div></div>
+<div class="say"><b>What we say:</b> “Our v1 score was 49.8 (v2.2: 35.5). The comparison of 48 with 66 explains part of why: the same data are easier to see via Eurostat than at home.” That 49.8 and 48 come out close is a sign of robustness: two different methods give the same picture. (This held for the v1 baseline; the v2.2 score is 35.5.)</div></div>
 
-<h2 class="pb">2. Cum am abordat tema</h2>
-<div class="flow"><div><b>1 · ÎNȚELEGERE</b>Task Outline, IncNav, EGRISS (IRRS, IROSS), webinariile INS și EGRISS</div><div><b>2 · DOVEZI</b>333 de surse inventariate, cu URL, dată și stare; registru cu pagina exactă a fiecărei cifre</div><div><b>3 · REGULI</b>R1 ce se numără, R2 fără dubluri, R3 baza de identificare; codare 0–3</div><div><b>4 · INDICATORI</b>D1–D7, plafonul ODIN (D3 ≤ D1), diagnosticul C1–C4, C5 pentru limbă</div><div><b>5 · TESTARE</b>Monte Carlo 20.000, teste statistice, 31 de țări, reproducere în browser</div></div>
-<table><thead><tr><th style="width:20%">Indicator</th><th>Întrebarea</th><th class="n" style="width:11%">România</th></tr></thead><tbody>
-<tr><td>D1 Disponibilitate</td><td>E publicată statistica de o instituție națională?</td><td class="n">67</td></tr>
-<tr><td>D2 Format deschis</td><td>Se poate descărca drept tabel?</td><td class="n">25</td></tr>
-<tr><td>D3 Actualitate</td><td>Apare la timp și regulat? (calculat 100, plafonat la D1)</td><td class="n">67</td></tr>
-<tr><td>D4 Dezagregare</td><td>Pe sex, vârstă, cetățenie, județ, dizabilitate? Plus semnalul pentru celule sub 5</td><td class="n">30</td></tr>
-<tr><td>D5 Metadate</td><td>Spune cine e numărat și cum?</td><td class="n">64</td></tr>
-<tr><td>D6 Coerență</td><td>Se potrivește cu Eurostat? (13 verificări)</td><td class="n">46</td></tr>
-<tr><td>D7 Găsibilitate</td><td>O găsești pe căile oficiale, cu calendar?</td><td class="n">50</td></tr>
-<tr><th colspan="2">Nota dimensiunii (media) · încredere medie · „ridicat” în circa jumătate din simulări</th><th class="n">49,8</th></tr>
+<h2>1. The problem we solve</h2>
+<p>The starting question is that of a mayor, an NGO or a journalist: <b>“Can I find out, from official sources, how many refugees there are in the country or in my county, who they are and what we know about their lives?”</b> IncNav (UNHCR) did not yet have indicators for Data Dissemination. We propose them and show, for Romania, where the information gets lost.</p>
+<div class="two"><div class="box"><h3>What we found (checked at the source)</h3><ul>
+<li>The IGI asylum-applications file on data.gov.ro counts <b>only Ukrainians</b>, without saying so; read as a total, it undercounts 2025 by about 97%.</li>
+<li>The same temporary-protection figure is “cumulative” at IGI and a “stock” at Eurostat.</li>
+<li>Stateless persons: 61 in the census, 297 in what INS sends to Eurostat, 316 at UNHCR.</li>
+<li>None of the 7 nationally published statistics is available in Ukrainian.</li></ul></div>
+<div class="box"><h3>Why it happens</h3><ul>
+<li><b>National Statistical Programme 2025:</b> the IGI statistical work has “transmission to Eurostat” as its objective; for the public, only press releases.</li>
+<li><b>INS</b> includes beneficiaries of temporary protection in the resident population, but does not publish their number.</li>
+<li><b>Unaccompanied minors:</b> no Romanian institution publishes the figure; UNHCR publishes it, from IGI data (1,745 TP permits for unaccompanied and separated children).</li>
+<li><b>The Government's monthly report</b> on refugees stopped after April 2025.</li></ul></div></div>
+
+<h2 class="pb">2. How we approached the challenge</h2>
+<div class="flow"><div><b>1 · UNDERSTANDING</b>Task Outline, IncNav, EGRISS (IRRS, IROSS), the INS and EGRISS webinars</div><div><b>2 · EVIDENCE</b>333 sources inventoried, with URL, date and status; a register with the exact page of each figure</div><div><b>3 · RULES</b>R1 what is counted, R2 no duplicates, R3 the identification basis; coding 0–3</div><div><b>4 · INDICATORS</b>D1–D7, the ODIN cap (D3 ≤ D1), the C1–C4 diagnostic, C5 for language</div><div><b>5 · TESTING</b>Monte Carlo with 20,000 draws, statistical tests, 31 countries, reproduction in the browser</div></div>
+<table><thead><tr><th style="width:20%">Indicator</th><th>The question</th><th class="n" style="width:11%">Romania, v1 baseline</th></tr></thead><tbody>
+<tr><td>D1 Availability</td><td>Is the statistic published by a national institution?</td><td class="n">67</td></tr>
+<tr><td>D2 Open format</td><td>Can it be downloaded as a table?</td><td class="n">25</td></tr>
+<tr><td>D3 Timeliness</td><td>Is it released on time and regularly? (computed 100, capped at D1)</td><td class="n">67</td></tr>
+<tr><td>D4 Disaggregation</td><td>By sex, age, citizenship, county, disability? Plus the flag for cells under 5</td><td class="n">30</td></tr>
+<tr><td>D5 Metadata</td><td>Does it say who is counted and how?</td><td class="n">64</td></tr>
+<tr><td>D6 Coherence</td><td>Does it match Eurostat? (13 checks)</td><td class="n">46</td></tr>
+<tr><td>D7 Findability</td><td>Can you find it through the official channels, with a release calendar?</td><td class="n">50</td></tr>
+<tr><th colspan="2">Dimension score (mean), v1 baseline · medium confidence · “high” in about half of the simulations</th><th class="n">49.8</th></tr>
 </tbody></table>
 
-<div class="chart"><h3>Diagnosticul: aceleași 13 statistici, două canale</h3><p class="legend"><i style="background:#b45e3d"></i>pe site-urile românești<i style="background:#0b6f60"></i>prin Eurostat și UNHCR</p>
-<svg viewBox="0 0 640 150" width="100%" role="img" aria-label="Indicii de canal C1–C4: național 54, 52, 54, 32; internațional 69, 100, 69, 58" style="display:block">
+<div class="chart"><h3>The diagnostic: the same 13 statistics, two channels</h3><p class="legend"><i style="background:#b45e3d"></i>on the Romanian websites<i style="background:#0b6f60"></i>via Eurostat and UNHCR</p>
+<svg viewBox="0 0 640 150" width="100%" role="img" aria-label="Channel indices C1–C4: national 54, 52, 54, 32; international 69, 100, 69, 58" style="display:block">
 <g font-family="Arial" font-size="11" fill="#193738">
 <line x1="150" y1="6" x2="150" y2="146" stroke="#dce5e6"/>
-<text x="0" y="24">C1 Disponibilitate</text><rect x="150" y="12" width="248.4" height="11" rx="2" fill="#b45e3d"/><text x="404" y="22" font-weight="700">54</text><rect x="150" y="25" width="317.4" height="11" rx="2" fill="#0b6f60"/><text x="473" y="35" font-weight="700">69</text>
-<text x="0" y="60">C2 Format și metadate</text><rect x="150" y="48" width="239.2" height="11" rx="2" fill="#b45e3d"/><text x="395" y="58" font-weight="700">52</text><rect x="150" y="61" width="460" height="11" rx="2" fill="#0b6f60"/><text x="586" y="71" font-weight="700" fill="#fff">100</text>
-<text x="0" y="96">C3 Actualitate</text><rect x="150" y="84" width="248.4" height="11" rx="2" fill="#b45e3d"/><text x="404" y="94" font-weight="700">54</text><rect x="150" y="97" width="317.4" height="11" rx="2" fill="#0b6f60"/><text x="473" y="107" font-weight="700">69</text>
-<text x="0" y="132">C4 Dezagregare</text><rect x="150" y="120" width="147.2" height="11" rx="2" fill="#b45e3d"/><text x="303" y="130" font-weight="700">32</text><rect x="150" y="133" width="266.8" height="11" rx="2" fill="#0b6f60"/><text x="423" y="143" font-weight="700">58</text>
+<text x="0" y="24">C1 Availability</text><rect x="150" y="12" width="248.4" height="11" rx="2" fill="#b45e3d"/><text x="404" y="22" font-weight="700">54</text><rect x="150" y="25" width="317.4" height="11" rx="2" fill="#0b6f60"/><text x="473" y="35" font-weight="700">69</text>
+<text x="0" y="60">C2 Format and metadata</text><rect x="150" y="48" width="239.2" height="11" rx="2" fill="#b45e3d"/><text x="395" y="58" font-weight="700">52</text><rect x="150" y="61" width="460" height="11" rx="2" fill="#0b6f60"/><text x="586" y="71" font-weight="700" fill="#fff">100</text>
+<text x="0" y="96">C3 Timeliness</text><rect x="150" y="84" width="248.4" height="11" rx="2" fill="#b45e3d"/><text x="404" y="94" font-weight="700">54</text><rect x="150" y="97" width="317.4" height="11" rx="2" fill="#0b6f60"/><text x="473" y="107" font-weight="700">69</text>
+<text x="0" y="132">C4 Disaggregation</text><rect x="150" y="120" width="147.2" height="11" rx="2" fill="#b45e3d"/><text x="303" y="130" font-weight="700">32</text><rect x="150" y="133" width="266.8" height="11" rx="2" fill="#0b6f60"/><text x="423" y="143" font-weight="700">58</text>
 </g></svg>
-<p class="small">Indici pe 0–100. Media: 48 acasă, 66 prin Eurostat și UNHCR; decalajul rămâne între 17 și 41 de puncte în toate scenariile de sensibilitate.</p></div>
+<p class="small">Indices on 0–100. Mean: 48 at home, 66 via Eurostat and UNHCR; the gap stays between 17 and 41 points in every sensitivity scenario.</p></div>
 
-<h2>3. Ce îi arătăm în aplicație (circa 7 minute)</h2>
-<table><thead><tr><th style="width:16%">Pagina</th><th>Ce arătăm</th><th style="width:28%">Mesajul</th></tr></thead><tbody>
-<tr><td><b>Acasă</b></td><td>nota, comparația 48/66, cele 6 constatări</td><td>o notă și o explicație</td></tr>
-<tr><td><b>Explorator</b></td><td>harta pe județe, cele 31 de țări, coșul de 13 statistici</td><td>metoda merge pentru orice țară</td></tr>
-<tr><td><b>Laborator</b></td><td>profilul D1–D7 și simulatorul celor 12 intervenții</td><td>ce schimbă nota</td></tr>
-<tr><td><b>Propuneri</b></td><td>8 politici: cine, cum, ce decizie permit, cine câștigă; „Copiii în statistici”</td><td>de la date la ajutor concret</td></tr>
-<tr><td><b>Metodologie</b></td><td>regulile, de ce există decalajul (PSNA), limba (C5), sursele alternative</td><td>totul e justificat</td></tr>
-<tr><td><b>Reproducere</b></td><td>10 verificări rulate în browser, cu amprentele a 93 de fișiere</td><td>oricine poate verifica</td></tr>
-<tr><td><b>For the jury</b></td><td>fiecare întrebare din grila oficială, cu răspuns și link</td><td>ușor de punctat</td></tr>
-<tr><td><b>Asistentul</b></td><td>„Ce date are Timiș?”, în română sau engleză, și cu voce</td><td>fiecare cifră vine cu sursa</td></tr>
+<h2>3. What we show in the app (about 7 minutes)</h2>
+<table><thead><tr><th style="width:16%">Page</th><th>What we show</th><th style="width:28%">The message</th></tr></thead><tbody>
+<tr><td><b>Home</b></td><td>the score, the 48/66 comparison, the 6 findings</td><td>one score and one explanation</td></tr>
+<tr><td><b>Explorer</b></td><td>the county map, the 31 countries, the basket of 13 statistics</td><td>the method works for any country</td></tr>
+<tr><td><b>Lab</b></td><td>the D1–D7 profile and the simulator of the 12 interventions</td><td>what changes the score</td></tr>
+<tr><td><b>Proposals</b></td><td>8 policies: who, how, what decision they enable, who benefits; “Children in statistics”</td><td>from data to concrete help</td></tr>
+<tr><td><b>Methodology</b></td><td>the rules, why the gap exists (National Statistical Programme), language (C5), alternative sources</td><td>everything is justified</td></tr>
+<tr><td><b>Reproduction</b></td><td>10 checks run in the browser, with the fingerprints of 93 files</td><td>anyone can verify</td></tr>
+<tr><td><b>For the jury</b></td><td>each question in the official scoring grid, with an answer and a link</td><td>easy to score</td></tr>
+<tr><td><b>The assistant</b></td><td>“What data does Timiș have?”, in Romanian or English, and by voice</td><td>every figure comes with its source</td></tr>
 </tbody></table>
 
-<section class="expl pb"><div class="band"><div class="over">Anexă la pagina 2 · pentru întrebări despre indicatori</div><h1>De ce D1–D7 și C1–C4, și ce înseamnă</h1></div>
+<section class="expl pb"><div class="band"><div class="over">Annex to page 2 · for questions about the indicators</div><h1>Why D1–D7 and C1–C4, and what they mean</h1></div>
 
-<p><b>Pe scurt:</b> organizatorii nu ne-au dat D1–D7 și C1–C4. Ne-au cerut să <b>propunem noi</b> indicatori pentru dimensiunea aleasă și să-i testăm pe România. Denumirile și structura sunt propunerea noastră, dar fiecare indicator răspunde la ceva cerut explicit.</p>
+<p><b>In short:</b> the organisers did not give us D1–D7 and C1–C4. They asked us to <b>propose</b> indicators for the chosen dimension and test them on Romania. The names and the structure are our proposal, but each indicator answers something the organisers explicitly asked for.</p>
 
-<h2>Ce au cerut organizatorii</h2>
-<div class="two"><div class="box"><b class="k">Task Outline</b>: „dezvoltați și testați indicatori pentru o dimensiune IncNav”. La Data Dissemination pune trei întrebări: <i>pot utilizatorii găsi statisticile într-un format deschis? cât de des sunt actualizate? cât de detaliat sunt defalcate?</i></div>
-<div class="box"><b class="k">Background paper IncNav</b>: doi indicatori ilustrativi: (1) statisticile oficiale sunt disponibile public, pe portaluri sau în publicații naționale; (2) sunt în formate accesibile (inclusiv limba, citibile automat), cu metadate.</div></div>
-<p style="margin-top:4pt"><b class="k">Regulile datathonului:</b> doar date publice, rezultate reproductibile, concepte EGRISS, principiul „do no harm” și aplicabilitate în alte țări.</p>
+<p class="box"><b class="k">Current result (methodology v2.2, primary, 1 Dec 2026):</b> Romania 35.5 out of 100, “low” (90% interval 19.2–51.4), from three indicators: I1 Availability and findability 58.4, I2 Open, documented format 36.8, I3 Timeliness and detail 11.4. This page was prepared for the mentor meeting with the <b>v1 baseline</b> (49.8, mean of D1–D7); v1 figures are labelled as such. Earlier versions: v2 45.7, v2.1 43.7.</p>
 
-<h2>D1–D7: nota (D vine de la „dimensiune”)</h2>
-<table><thead><tr><th style="width:21%">Indicator</th><th>Ce întreabă</th><th style="width:30%">De unde vine</th><th style="width:9%">România</th></tr></thead><tbody>
-<tr><td><b>D1 Disponibilitate</b></td><td>Statistica e publicată de o instituție română?</td><td>indicatorul ilustrativ 1 (IncNav)</td><td>67</td></tr>
-<tr><td><b>D2 Format deschis</b></td><td>Se poate descărca drept tabel (Excel, CSV), nu doar PDF?</td><td>indicatorul ilustrativ 2; „format deschis”</td><td>25</td></tr>
-<tr><td><b>D3 Actualitate</b></td><td>Apare la timp și regulat? (plafonat la D1, regula ODIN)</td><td>„cât de des e actualizată”</td><td>67</td></tr>
-<tr><td><b>D4 Dezagregare</b></td><td>E defalcată pe sex, vârstă, cetățenie, județ, dizabilitate? Celulele mici sunt protejate?</td><td>„cât de detaliat”; „do no harm”</td><td>30</td></tr>
-<tr><td><b>D5 Metadate</b></td><td>Spune cine e numărat, ce perioadă, ce metodă?</td><td>indicatorul ilustrativ 2 („cu metadate”)</td><td>64</td></tr>
-<tr><td><b>D6 Coerență</b></td><td>Cifra se potrivește cu Eurostat sau UNHCR?</td><td>adăugat de noi din pilot (fișierul de azil numără doar ucrainenii)</td><td>46</td></tr>
-<tr><td><b>D7 Găsibilitate</b></td><td>O găsești ușor, cu link și calendar?</td><td>adăugat de noi: „publicat” nu înseamnă „găsit”</td><td>50</td></tr>
-<tr><th colspan="3">Media: nota României pentru Data Dissemination</th><th>49,8</th></tr></tbody></table>
-<p>Am adăugat D6 și D7 pentru că pilotul a arătat că primele cinci nu ajung: un fișier poate fi publicat, deschis și lunar, și totuși să inducă în eroare.</p>
+<h2>What the organisers asked for</h2>
+<div class="two"><div class="box"><b class="k">Task Outline</b>: “develop and test indicators for one IncNav dimension”. For Data Dissemination it asks three questions: <i>can users find the statistics in an open format? how often are they updated? how detailed are the breakdowns?</i></div>
+<div class="box"><b class="k">IncNav Background paper</b>: two illustrative indicators: (1) official statistics are publicly available, on national portals or in national publications; (2) they are in accessible formats (including language and machine readability), with metadata.</div></div>
+<p style="margin-top:4pt"><b class="k">Datathon rules:</b> public data only, reproducible results, EGRISS concepts, the “do no harm” principle and applicability to other countries.</p>
 
-<h2>C1–C4: testul de diagnostic (C vine de la „canal”)</h2>
-<p>Patru dintre întrebări (disponibilitate, format, actualitate, dezagregare), aplicate de două ori acelorași <b>13 statistici</b>: o dată pe <b>site-urile românești → 48</b>, o dată pe <b>Eurostat și UNHCR → 66</b>.</p>
-<div class="two"><div class="box"><b class="k">1. Explică nota.</b> 49,8 singură nu spune de ce. Diagnosticul arată că datele există (se văd la Eurostat), dar nu ajung acasă. De aici și soluția: „publicați acasă ce trimiteți deja”.</div>
-<div class="box"><b class="k">2. Arată scalabilitatea</b> (20% din grilă). Canalul internațional se calculează automat pentru orice țară din UE; l-am rulat pentru 31 de țări.</div></div>
-<p style="margin-top:4pt"><b class="k">C5 · limba:</b> 0 din 7 statistici naționale în ucraineană sau engleză. Adăugat pentru că IncNav menționează explicit limba la „formate accesibile”; raportat separat, nu intră în notă.</p>
+<h2>D1–D7: the score (D stands for “dimension”)</h2>
+<table><thead><tr><th style="width:21%">Component</th><th>What it asks</th><th style="width:27%">Where it comes from</th><th style="width:9%">Romania, v1 baseline</th><th style="width:9%">Romania, v2.2</th></tr></thead><tbody>
+<tr><td><b>D1 Availability</b></td><td>Is the statistic published by a Romanian institution?</td><td>illustrative indicator 1 (IncNav)</td><td>67</td><td>66.7</td></tr>
+<tr><td><b>D2 Open format</b></td><td>Can it be downloaded as a table (Excel, CSV), not only as a PDF?</td><td>illustrative indicator 2; “open format”</td><td>25</td><td>18.9</td></tr>
+<tr><td><b>D3 Timeliness</b></td><td>Is it released on time and regularly? (v1: capped at D1, ODIN rule)</td><td>“how often it is updated”</td><td>67</td><td>12.5</td></tr>
+<tr><td><b>D4 Disaggregation</b></td><td>Is it broken down by sex, age, citizenship, county, disability? Are small cells protected?</td><td>“how detailed”; “do no harm”</td><td>30</td><td>10.3</td></tr>
+<tr><td><b>D5 Metadata</b></td><td>Does it say who is counted, for what period, with what method?</td><td>illustrative indicator 2 (“with metadata”)</td><td>64</td><td>58.3</td></tr>
+<tr><td><b>D6 Coherence</b></td><td>Does the figure match Eurostat or UNHCR?</td><td>added by us from the pilot (the asylum file counts only Ukrainians)</td><td>46</td><td>33.3</td></tr>
+<tr><td><b>D7 Findability</b></td><td>Is it easy to find, with a link and a release calendar?</td><td>added by us: “published” does not mean “found”</td><td>50</td><td>50.0</td></tr>
+<tr><th colspan="3">Romania's Data Dissemination score (v1: mean of D1–D7; v2.2: mean of I1–I3)</th><th>49.8</th><th>35.5</th></tr></tbody></table>
+<p>We added D6 and D7 because the pilot showed that the first five are not enough: a file can be published, open and monthly, and still mislead.</p>
 
-<h2>De ce nu punem 49,8 în locul lui 48</h2>
-<p>48 și 66 sunt calculate identic (aceleași 13 statistici, aceleași reguli), deci diferența vine doar din canal. 49,8 are alt coș (6 statistici) și alți indicatori (7, inclusiv coerența cu Eurostat, care pentru Eurostat însuși n-ar avea sens). Faptul că 49,8 și 48 ies apropiate e un semn de robustețe: două metode diferite dau aceeași imagine.</p>
+<h2>C1–C4: the diagnostic test (C stands for “channel”)</h2>
+<p>Four of the questions (availability, format, timeliness, disaggregation), applied twice to the same <b>13 statistics</b>: once to the <b>Romanian websites → 48</b>, once to <b>Eurostat and UNHCR → 66</b>.</p>
+<div class="two"><div class="box"><b class="k">1. It explains the score.</b> The score alone (v1 baseline 49.8) does not say why. The diagnostic shows that the data exist (they are visible at Eurostat) but do not reach the national channels. Hence the fix: “publish at home what you already send abroad”.</div>
+<div class="box"><b class="k">2. It shows scalability</b> (20% of the scoring grid). The international channel is computed automatically for any EU country; we ran it for 31 countries.</div></div>
+<p style="margin-top:4pt"><b class="k">C5 · language:</b> 0 of 7 national statistics in Ukrainian or English. Added because IncNav explicitly mentions language under “accessible formats”; reported separately, not part of the score.</p>
 
-<div class="say"><b>Ce spunem:</b> „Organizatorii ne-au cerut să propunem indicatori. D1–D7 răspund la întrebările din Task Outline și la cei doi indicatori ilustrativi din IncNav, plus două adăugate din pilot. C1–C4 nu sunt o a doua notă, ci testul care explică de ce nota e 49,8.” Dacă mentora vrea mai puțini indicatori („1–2”, cum cere IncNav): D1 cu D2 (disponibil și în format deschis) în față, iar profilul complet în anexă.</div></section><h2 class="pb">4. Ce propunem statului</h2>
-<div class="chart"><svg viewBox="0 0 640 64" width="100%" role="img" aria-label="Calea notei: azi 49,8; faza 1 doar publicare 85,9; faza 2 tabele din registre 94,2; faza 3 cu dizabilitatea 97,1" style="display:block">
+<h2>Why we do not put 49.8 in place of 48</h2>
+<p>48 and 66 are computed the same way (the same 13 statistics, the same rules), so the difference comes only from the channel. The v1 baseline of 49.8 has a different basket (6 statistics) and different indicators (7, including coherence with Eurostat, which would make no sense for Eurostat itself). That 49.8 and 48 come out close was a sign of robustness: two different methods give the same picture. (This held for the v1 baseline; the v2.2 score, 35.5, is lower than the national-channel diagnostic of 48.)</p>
+
+<div class="say"><b>What we say:</b> “The organisers asked us to propose indicators. D1–D7 answer the questions in the Task Outline and the two illustrative indicators in IncNav, plus two added from the pilot. C1–C4 are not a second score but the test that explains why the score is what it is (v1 baseline 49.8; 35.5 under methodology v2.2).” If the mentor wants fewer indicators (“1–2”, as IncNav asks): D1 with D2 (available and in an open format) up front, and the full profile in an annex.</div></section><h2 class="pb">4. What we propose to the state</h2>
+<div class="chart"><svg viewBox="0 0 640 64" width="100%" role="img" aria-label="Score path, v1 baseline: today 49.8; phase 1 publication only 85.9; phase 2 tables from registers 94.2; phase 3 with disability 97.1" style="display:block">
 <g font-family="Arial" fill="#193738">
 <rect x="0" y="4" width="640" height="22" rx="11" fill="#eef3f3"/>
 <rect x="0" y="4" width="318.7" height="22" rx="11" fill="#b45e3d"/><rect x="318.7" y="4" width="231" height="22" fill="#0b6f60"/><rect x="549.7" y="4" width="53.2" height="22" fill="#2f9e86"/><rect x="602.9" y="4" width="18.6" height="22" fill="#7fc9b4"/>
-<text x="10" y="19" font-size="11" font-weight="700" fill="#fff">azi 49,8</text>
-<text x="330" y="19" font-size="11" font-weight="700" fill="#fff">faza 1 → 85,9</text>
-<text x="322" y="42" font-size="9.5" fill="#5b7074">doar publicare, fără colectare nouă</text>
-<text x="546" y="42" font-size="9.5" fill="#5b7074" text-anchor="end">faza 2 → 94,2</text><text x="546" y="55" font-size="9.5" fill="#5b7074" text-anchor="end">tabele din registre</text>
-<text x="640" y="42" font-size="9.5" fill="#5b7074" text-anchor="end">faza 3 → 97,1</text><text x="640" y="55" font-size="9.5" fill="#5b7074" text-anchor="end">și dizabilitatea</text>
+<text x="10" y="19" font-size="11" font-weight="700" fill="#fff">today 49.8 (v1 baseline)</text>
+<text x="330" y="19" font-size="11" font-weight="700" fill="#fff">phase 1 → 85.9</text>
+<text x="322" y="42" font-size="9.5" fill="#5b7074">publication only, no new collection</text>
+<text x="546" y="42" font-size="9.5" fill="#5b7074" text-anchor="end">phase 2 → 94.2</text><text x="546" y="55" font-size="9.5" fill="#5b7074" text-anchor="end">tables from registers</text>
+<text x="640" y="42" font-size="9.5" fill="#5b7074" text-anchor="end">phase 3 → 97.1</text><text x="640" y="55" font-size="9.5" fill="#5b7074" text-anchor="end">plus disability</text>
 </g></svg></div>
-<table><thead><tr><th>Propunerea</th><th style="width:14%">Cine</th><th style="width:30%">Ce decizie devine posibilă</th><th class="n" style="width:8%">Notă</th></tr></thead><tbody>
-<tr><td>Publicarea stocurilor deja trimise la Eurostat (refugiați, cereri în curs)</td><td>IGI</td><td>dimensionarea integrării și a soluționării cererilor</td><td class="n">+14,3</td></tr>
-<tr><td>Definiții în fiecare fișier, stoc sau cumulat, rotunjire la 5</td><td>IGI</td><td>cifre citite corect, persoane protejate</td><td class="n">+11,2</td></tr>
-<tr><td>Protecția temporară pe județe; azilul pe toate cetățeniile</td><td>IGI</td><td>școli, medici, servicii sociale acolo unde trăiesc oamenii</td><td class="n">+8,3</td></tr>
-<tr><td>O linie în Programul statistic național: tabel lunar, cu calendar</td><td>IGI, INS</td><td>oricine știe când și unde apare cifra</td><td class="n">+6,0</td></tr>
-<tr><td>Apatrizii în Tempo; numărul PT inclus în populația rezidentă</td><td>INS</td><td>indicatori corecți pe locuitor</td><td class="n">+4,6</td></tr>
-<tr><td>Minorii neînsoțiți, o cifră națională anuală</td><td>ministerul muncii</td><td>tutori și locuri de plasament</td><td class="n">coș</td></tr>
+<table><thead><tr><th>The proposal</th><th style="width:14%">Who</th><th style="width:30%">What decision becomes possible</th><th class="n" style="width:8%">Gain (v1)</th></tr></thead><tbody>
+<tr><td>Publish the stocks already sent to Eurostat (refugees, pending applications)</td><td>IGI</td><td>sizing integration and the processing of applications</td><td class="n">+14.3</td></tr>
+<tr><td>Definitions in every file, stock or cumulative, rounding to 5</td><td>IGI</td><td>figures read correctly, people protected</td><td class="n">+11.2</td></tr>
+<tr><td>Temporary protection by county; asylum for all citizenships</td><td>IGI</td><td>schools, doctors, social services where people live</td><td class="n">+8.3</td></tr>
+<tr><td>One line in the National Statistical Programme: a monthly table, with a release calendar</td><td>IGI, INS</td><td>anyone knows when and where the figure appears</td><td class="n">+6.0</td></tr>
+<tr><td>Stateless persons in TEMPO; the TP number included in the resident population</td><td>INS</td><td>correct per-capita indicators</td><td class="n">+4.6</td></tr>
+<tr><td>Unaccompanied minors, one annual national figure</td><td>ministry of labour</td><td>guardians and placement capacity</td><td class="n">basket</td></tr>
 </tbody></table>
-<div class="box kids"><h3>Copiii în statistici (pentru juriul UNICEF)</h3><p style="margin:0"><b>Unul din cinci</b> beneficiari de protecție temporară e copil (8,4% au 0–6 ani, 12,3% au 7–18 ani; Guvernul, 30.04.2025). MEC are 21.358 de elevi ucraineni înmatriculați și 7.247 audienți (2024–2025), fără județe. Pentru copiii neînsoțiți și separați, UNHCR publică 1.745 de permise PT (din date IGI); nicio instituție română nu publică cifra. Propunerile care îi ajută direct: rotunjirea la 5, datele pe județe și cifra națională pentru minorii neînsoțiți.</p></div>
+<div class="box kids"><h3>Children in statistics (for the UNICEF jury)</h3><p style="margin:0"><b>One in five</b> beneficiaries of temporary protection is a child (8.4% are aged 0–6, 12.3% are aged 7–18; Government, 30 Apr 2025). The Ministry of Education (MEC) has 21,358 Ukrainian pupils enrolled and 7,247 auditing pupils (2024–2025), with no county breakdown. For unaccompanied and separated children, UNHCR publishes 1,745 TP permits (from IGI data); no Romanian institution publishes the figure. The proposals that help them directly: rounding to 5, data by county and the national figure for unaccompanied minors.</p></div>
 
-<h2>5. Unde suntem</h2>
-<div class="two"><div class="box"><h3>Gata</h3><ul>
-<li>Fișa dimensiunii și raționamentul, câte o pagină, în PDF <span class="tag">gata</span></li>
-<li>Pilotul România și analiza completă (RO, EN) <span class="tag">gata</span></li>
-<li>Replicarea, scripturile, manifestul datelor brute <span class="tag">gata</span></li>
-<li>Pitch-ul de 15 minute (RO, EN), cu slide de rezervă <span class="tag">gata</span></li>
-<li>Bonusul pentru celelalte 5 dimensiuni <span class="tag">gata</span></li></ul></div>
-<div class="box warn"><h3>Mai avem de făcut</h3><ul>
-<li>Recodarea de către un al doilea om, independent <span class="tag no">în lucru</span></li>
-<li>Publicarea pachetului de date brute (63,7 MB) <span class="tag no">de decis</span></li>
-<li>Repetiția pitch-ului cu cronometrul <span class="tag no">în lucru</span></li>
-<li>Validarea concluziilor cu o organizație de refugiați <span class="tag no">propus</span></li></ul></div></div>
+<h2>5. Where we are</h2>
+<div class="two"><div class="box"><h3>Done</h3><ul>
+<li>The dimension card and the methodological rationale, one page each, in PDF <span class="tag">done</span></li>
+<li>The Romania pilot and the full analysis (RO, EN) <span class="tag">done</span></li>
+<li>Replication, the scripts, the raw-data manifest <span class="tag">done</span></li>
+<li>The 15-minute pitch (RO, EN), with a backup slide <span class="tag">done</span></li>
+<li>The bonus for the other 5 dimensions <span class="tag">done</span></li></ul></div>
+<div class="box warn"><h3>Still to do</h3><ul>
+<li>Recoding by a second, independent person <span class="tag no">in progress</span></li>
+<li>Publishing the raw-data package (63.7 MB) <span class="tag no">to decide</span></li>
+<li>Rehearsing the pitch against the clock <span class="tag no">in progress</span></li>
+<li>Validating the conclusions with a refugee organisation <span class="tag no">proposed</span></li></ul></div></div>
 
-<h2 class="pb">6. Întrebări pentru mentoră</h2>
-<h3>Despre predare</h3>
+<h2 class="pb">6. Questions for the mentor</h2>
+<h3>About submission</h3>
 <ol class="q">
-<li><b>Pe ce canal și în ce format trimitem livrabilele</b> până pe 10 decembrie: PDF-uri, link către repo-ul GitHub sau o arhivă?</li>
-<li>Fișa și raționamentul au <b>o pagină fiecare</b>. E suficient, sau juriul vrea și varianta detaliată (o avem ca anexă)?</li>
-<li>Ce <b>limbă</b> e preferată pentru livrabile și pentru pitch: engleză, română sau ambele?</li>
-<li>Pentru reproducere, organizatorii preferă datele brute pe <b>GitHub Release sau pe Zenodo</b> (cu DOI)?</li></ol>
-<h3>Despre metodă și conținut</h3>
+<li><b>Through which channel and in what format do we submit the deliverables</b> by 10 December: PDFs, a link to the GitHub repository or an archive?</li>
+<li>The card and the rationale are <b>one page each</b>. Is that enough, or does the jury also want the detailed version (we have it as an annex)?</li>
+<li>Which <b>language</b> is preferred for the deliverables and the pitch: English, Romanian or both?</li>
+<li>For reproduction, do the organisers prefer the raw data on a <b>GitHub Release or on Zenodo</b> (with a DOI)?</li></ol>
+<h3>About method and content</h3>
 <ol class="q" start="5">
-<li>IncNav cere „1–2 indicatori pe dimensiune”. E clară structura <b>o notă (D1–D7) și o explicație (C1–C4)</b>, sau să deschidem cu o proporție simplă („7 din 13 statistici sunt publicate acasă”)?</li>
-<li>Nota e <b>la limită</b> (49,8; „ridicat” în circa jumătate din simulări). Cum prezentăm cel mai bine o incertitudine atât de mare?</li>
-<li>Am folosit <b>surse locale</b> (DGASPC) doar ca dovezi, fără să schimbe nota, pentru că nu acoperă țara. E corect?</li>
-<li>Al doilea codor <b>poate fi cineva din afara echipei</b>? Ne poate recomanda cineva?</li>
-<li>Recomandările (de exemplu „o linie în Programul statistic național”) sunt <b>realiste pentru IGI și INS</b>?</li></ol>
-<h3>Despre pitch și juriu</h3>
+<li>IncNav asks for “1–2 indicators per dimension”. Is the structure <b>one score (D1–D7) and one explanation (C1–C4)</b> clear, or should we open with a simple proportion (“7 of 13 statistics are published at home”)?</li>
+<li>The score is <b>on the threshold</b> (v1 baseline 49.8; “high” in about half of the simulations). How do we best present such large uncertainty?</li>
+<li>We used <b>local sources</b> (DGASPC) only as evidence, without changing the score, because they do not cover the whole country. Is that right?</li>
+<li>Can the second coder <b>be someone outside the team</b>? Can anyone recommend someone?</li>
+<li>Are the recommendations (for example “one line in the National Statistical Programme”) <b>realistic for IGI and INS</b>?</li></ol>
+<h3>About the pitch and the jury</h3>
 <ol class="q" start="10">
-<li><b>Demo live</b> e permis? Avem internet și proiector, sau folosim slide-ul de rezervă?</li>
-<li>Întrebările juriului sunt <b>incluse în cele 15 minute</b> sau vin după?</li>
-<li>Pe ce ar pune accent <b>experții UNICEF și OECD</b>? Avem o secțiune despre copii și o comparație pe 31 de țări.</li>
-<li>Ne poate pune în legătură cu una dintre cele <b>10 organizații conduse de refugiați</b> cu care lucrează UNHCR (de exemplu EDNAE, Help Ukraine, Phoneo), ca să validăm concluziile înainte de 10 decembrie?</li>
-<li>Putem cere <b>INS sau IGI</b> confirmarea unei cifre, sau rămânem strict la ce e publicat?</li></ol>
+<li>Is a <b>live demo</b> allowed? Will we have internet and a projector, or should we use the backup slide?</li>
+<li>Are the jury's questions <b>included in the 15 minutes</b> or do they come after?</li>
+<li>What would the <b>UNICEF and OECD experts</b> focus on? We have a section on children and a comparison of 31 countries.</li>
+<li>Can she put us in touch with one of the <b>10 refugee-led organisations</b> UNHCR works with (for example EDNAE, Help Ukraine, Phoneo), so we can validate the conclusions before 10 December?</li>
+<li>May we ask <b>INS or IGI</b> to confirm a figure, or do we stay strictly with what is published?</li></ol>
 
-<h2>7. Note din întâlnire</h2>
-<div class="box" style="min-height:100mm"><p class="small">Răspunsuri, decizii și pași următori:</p></div>
-<p class="small" style="margin-top:6pt">Toate cifrele sunt verificate la sursă și se regăsesc în registrul proiectului (<code>cod/registru_surse.md</code>). Pagina „Reproducere” din aplicație arată că toate cele 10 verificări trec.</p>
+<h2>7. Meeting notes</h2>
+<div class="box" style="min-height:100mm"><p class="small">Answers, decisions and next steps:</p></div>
+<p class="small" style="margin-top:6pt">All figures are checked at the source and can be found in the project register (<code>cod/registru_surse.md</code>). The app's “Reproduction” page shows that all 10 checks pass.</p>
 </body></html>

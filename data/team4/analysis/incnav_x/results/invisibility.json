@@ -1,0 +1,1189 @@
+{
+ "status": "empirical (coduri) · ai_assisted (coduri BG/PL, semantica din KG) · pending_validation",
+ "tipuri": [
+  "1 producție",
+  "2 publicare",
+  "3 acoperire",
+  "4 semantică",
+  "5 descoperire",
+  "6 accesibilitate",
+  "7 temporală",
+  "8 granularitate",
+  "9 reutilizare",
+  "10 interpretare"
+ ],
+ "tari": {
+  "RO": {
+   "tara": "RO",
+   "SII": 79.0,
+   "SII_limite": [
+    79.0,
+    79.0
+   ],
+   "sarcini": 100,
+   "deficit_mediu_pe_tip": {
+    "1 producție": 0.0,
+    "2 publicare": 34.0,
+    "3 acoperire": 34.0,
+    "4 semantică": 83.5,
+    "5 descoperire": 67.0,
+    "6 accesibilitate": 39.0,
+    "7 temporală": 63.1,
+    "8 granularitate": 64.2,
+    "9 reutilizare": 47.1,
+    "10 interpretare": 67.0
+   },
+   "invizibilitate_productie_separat": {
+    "sarcini_cu_productie_neverificata": 0,
+    "sarcini_neproduse": 0
+   },
+   "harta": {
+    "S1": {
+     "1 producție": 0.0,
+     "2 publicare": 0.0,
+     "3 acoperire": 0.0,
+     "4 semantică": 0.75,
+     "5 descoperire": 0.5,
+     "6 accesibilitate": 0.059,
+     "7 temporală": 0.0,
+     "8 granularitate": 0.484,
+     "9 reutilizare": 0.181,
+     "10 interpretare": 0.5
+    },
+    "S2": {
+     "1 producție": 0.0,
+     "2 publicare": 0.0,
+     "3 acoperire": 0,
+     "4 semantică": 0.75,
+     "5 descoperire": 0.5,
+     "6 accesibilitate": 0.118,
+     "7 temporală": 0.771,
+     "8 granularitate": 0.529,
+     "9 reutilizare": 0.294,
+     "10 interpretare": 0.5
+    },
+    "S3": {
+     "1 producție": 0.0,
+     "2 publicare": 1.0,
+     "3 acoperire": 1.0,
+     "4 semantică": 1.0,
+     "5 descoperire": 1.0,
+     "6 accesibilitate": 1.0,
+     "7 temporală": 1.0,
+     "8 granularitate": 1.0,
+     "9 reutilizare": 1.0,
+     "10 interpretare": 1.0
+    },
+    "S4": {
+     "1 producție": 0.0,
+     "2 publicare": 1.0,
+     "3 acoperire": 1.0,
+     "4 semantică": 1.0,
+     "5 descoperire": 1.0,
+     "6 accesibilitate": 1.0,
+     "7 temporală": 1.0,
+     "8 granularitate": 1.0,
+     "9 reutilizare": 1.0,
+     "10 interpretare": 1.0
+    },
+    "S5": {
+     "1 producție": 0.0,
+     "2 publicare": 0.0,
+     "3 acoperire": 0.0,
+     "4 semantică": 0.75,
+     "5 descoperire": 0.5,
+     "6 accesibilitate": 0.062,
+     "7 temporală": 0.0,
+     "8 granularitate": 0.5,
+     "9 reutilizare": 0.25,
+     "10 interpretare": 0.5
+    },
+    "S6": {
+     "1 producție": 0.0,
+     "2 publicare": 0.0,
+     "3 acoperire": 0,
+     "4 semantică": 0.75,
+     "5 descoperire": 0.5,
+     "6 accesibilitate": 0.062,
+     "7 temporală": 1.0,
+     "8 granularitate": 0.312,
+     "9 reutilizare": 0.062,
+     "10 interpretare": 0.5
+    }
+   },
+   "harta_limite": {
+    "jos": {
+     "S1": {
+      "1 producție": 0.0,
+      "2 publicare": 0.0,
+      "3 acoperire": 0.0,
+      "4 semantică": 0.75,
+      "5 descoperire": 0.5,
+      "6 accesibilitate": 0.059,
+      "7 temporală": 0.0,
+      "8 granularitate": 0.484,
+      "9 reutilizare": 0.181,
+      "10 interpretare": 0.5
+     },
+     "S2": {
+      "1 producție": 0.0,
+      "2 publicare": 0.0,
+      "3 acoperire": 0.0,
+      "4 semantică": 0.75,
+      "5 descoperire": 0.5,
+      "6 accesibilitate": 0.118,
+      "7 temporală": 0.771,
+      "8 granularitate": 0.529,
+      "9 reutilizare": 0.294,
+      "10 interpretare": 0.5
+     },
+     "S3": {
+      "1 producție": 0.0,
+      "2 publicare": 1.0,
+      "3 acoperire": 1.0,
+      "4 semantică": 1.0,
+      "5 descoperire": 1.0,
+      "6 accesibilitate": 1.0,
+      "7 temporală": 1.0,
+      "8 granularitate": 1.0,
+      "9 reutilizare": 1.0,
+      "10 interpretare": 1.0
+     },
+     "S4": {
+      "1 producție": 0.0,
+      "2 publicare": 1.0,
+      "3 acoperire": 1.0,
+      "4 semantică": 1.0,
+      "5 descoperire": 1.0,
+      "6 accesibilitate": 1.0,
+      "7 temporală": 1.0,
+      "8 granularitate": 1.0,
+      "9 reutilizare": 1.0,
+      "10 interpretare": 1.0
+     },
+     "S5": {
+      "1 producție": 0.0,
+      "2 publicare": 0.0,
+      "3 acoperire": 0.0,
+      "4 semantică": 0.75,
+      "5 descoperire": 0.5,
+      "6 accesibilitate": 0.062,
+      "7 temporală": 0.0,
+      "8 granularitate": 0.5,
+      "9 reutilizare": 0.25,
+      "10 interpretare": 0.5
+     },
+     "S6": {
+      "1 producție": 0.0,
+      "2 publicare": 0.0,
+      "3 acoperire": 0.0,
+      "4 semantică": 0.75,
+      "5 descoperire": 0.5,
+      "6 accesibilitate": 0.062,
+      "7 temporală": 1.0,
+      "8 granularitate": 0.312,
+      "9 reutilizare": 0.062,
+      "10 interpretare": 0.5
+     }
+    },
+    "sus": {
+     "S1": {
+      "1 producție": 0.0,
+      "2 publicare": 0.0,
+      "3 acoperire": 0.0,
+      "4 semantică": 0.75,
+      "5 descoperire": 0.5,
+      "6 accesibilitate": 0.059,
+      "7 temporală": 0.0,
+      "8 granularitate": 0.484,
+      "9 reutilizare": 0.181,
+      "10 interpretare": 0.5
+     },
+     "S2": {
+      "1 producție": 0.0,
+      "2 publicare": 0.0,
+      "3 acoperire": 0.0,
+      "4 semantică": 0.75,
+      "5 descoperire": 0.5,
+      "6 accesibilitate": 0.118,
+      "7 temporală": 0.771,
+      "8 granularitate": 0.529,
+      "9 reutilizare": 0.294,
+      "10 interpretare": 0.5
+     },
+     "S3": {
+      "1 producție": 0.0,
+      "2 publicare": 1.0,
+      "3 acoperire": 1.0,
+      "4 semantică": 1.0,
+      "5 descoperire": 1.0,
+      "6 accesibilitate": 1.0,
+      "7 temporală": 1.0,
+      "8 granularitate": 1.0,
+      "9 reutilizare": 1.0,
+      "10 interpretare": 1.0
+     },
+     "S4": {
+      "1 producție": 0.0,
+      "2 publicare": 1.0,
+      "3 acoperire": 1.0,
+      "4 semantică": 1.0,
+      "5 descoperire": 1.0,
+      "6 accesibilitate": 1.0,
+      "7 temporală": 1.0,
+      "8 granularitate": 1.0,
+      "9 reutilizare": 1.0,
+      "10 interpretare": 1.0
+     },
+     "S5": {
+      "1 producție": 0.0,
+      "2 publicare": 0.0,
+      "3 acoperire": 0.0,
+      "4 semantică": 0.75,
+      "5 descoperire": 0.5,
+      "6 accesibilitate": 0.062,
+      "7 temporală": 0.0,
+      "8 granularitate": 0.5,
+      "9 reutilizare": 0.25,
+      "10 interpretare": 0.5
+     },
+     "S6": {
+      "1 producție": 0.0,
+      "2 publicare": 0.0,
+      "3 acoperire": 0.0,
+      "4 semantică": 0.75,
+      "5 descoperire": 0.5,
+      "6 accesibilitate": 0.062,
+      "7 temporală": 1.0,
+      "8 granularitate": 0.312,
+      "9 reutilizare": 0.062,
+      "10 interpretare": 0.5
+     }
+    }
+   },
+   "cauza_dominanta": {
+    "1 producție": 0,
+    "2 publicare": 34,
+    "3 acoperire": 0,
+    "4 semantică": 14,
+    "5 descoperire": 0,
+    "6 accesibilitate": 5,
+    "7 temporală": 20,
+    "8 granularitate": 25,
+    "9 reutilizare": 2,
+    "10 interpretare": 0
+   },
+   "pe_populatie": {
+    "solicitanți de azil": 70.6,
+    "refugiați și protecție subsidiară": 100.0,
+    "protecție temporară": 62.5,
+    "apatrizi": 100.0
+   },
+   "inegalitate_intre_populatii": 37.5,
+   "celule_protejate_excluse": 0
+  },
+  "BG": {
+   "tara": "BG",
+   "SII": 78.2,
+   "SII_limite": [
+    78.2,
+    78.2
+   ],
+   "sarcini": 101,
+   "deficit_mediu_pe_tip": {
+    "1 producție": 16.8,
+    "2 publicare": 50.5,
+    "3 acoperire": 50.5,
+    "4 semantică": 75.2,
+    "5 descoperire": 75.2,
+    "6 accesibilitate": 54.5,
+    "7 temporală": 67.0,
+    "8 granularitate": 68.3,
+    "9 reutilizare": 59.4,
+    "10 interpretare": 75.2
+   },
+   "invizibilitate_productie_separat": {
+    "sarcini_cu_productie_neverificata": 34,
+    "sarcini_neproduse": 0
+   },
+   "harta": {
+    "S1": {
+     "1 producție": 0.0,
+     "2 publicare": 0.0,
+     "3 acoperire": 0,
+     "4 semantică": 0.5,
+     "5 descoperire": 0.5,
+     "6 accesibilitate": 0.059,
+     "7 temporală": 0.042,
+     "8 granularitate": 0.294,
+     "9 reutilizare": 0.147,
+     "10 interpretare": 0.5
+    },
+    "S2": {
+     "1 producție": 0.0,
+     "2 publicare": 0.0,
+     "3 acoperire": 0,
+     "4 semantică": 0.5,
+     "5 descoperire": 0.5,
+     "6 accesibilitate": 0.059,
+     "7 temporală": 0.0,
+     "8 granularitate": 0.294,
+     "9 reutilizare": 0.147,
+     "10 interpretare": 0.5
+    },
+    "S3": {
+     "1 producție": 0.0,
+     "2 publicare": 1.0,
+     "3 acoperire": 1.0,
+     "4 semantică": 1.0,
+     "5 descoperire": 1.0,
+     "6 accesibilitate": 1.0,
+     "7 temporală": 1.0,
+     "8 granularitate": 1.0,
+     "9 reutilizare": 1.0,
+     "10 interpretare": 1.0
+    },
+    "S4": {
+     "1 producție": 0.5,
+     "2 publicare": 1.0,
+     "3 acoperire": 1.0,
+     "4 semantică": 1.0,
+     "5 descoperire": 1.0,
+     "6 accesibilitate": 1.0,
+     "7 temporală": 1.0,
+     "8 granularitate": 1.0,
+     "9 reutilizare": 1.0,
+     "10 interpretare": 1.0
+    },
+    "S5": {
+     "1 producție": 0.5,
+     "2 publicare": 1.0,
+     "3 acoperire": 1.0,
+     "4 semantică": 1.0,
+     "5 descoperire": 1.0,
+     "6 accesibilitate": 1.0,
+     "7 temporală": 1.0,
+     "8 granularitate": 1.0,
+     "9 reutilizare": 1.0,
+     "10 interpretare": 1.0
+    },
+    "S6": {
+     "1 producție": 0.0,
+     "2 publicare": 0.0,
+     "3 acoperire": 0,
+     "4 semantică": 0.5,
+     "5 descoperire": 0.5,
+     "6 accesibilitate": 0.125,
+     "7 temporală": 1.0,
+     "8 granularitate": 0.5,
+     "9 reutilizare": 0.25,
+     "10 interpretare": 0.5
+    }
+   },
+   "harta_limite": {
+    "jos": {
+     "S1": {
+      "1 producție": 0.0,
+      "2 publicare": 0.0,
+      "3 acoperire": 0.0,
+      "4 semantică": 0.5,
+      "5 descoperire": 0.5,
+      "6 accesibilitate": 0.059,
+      "7 temporală": 0.042,
+      "8 granularitate": 0.294,
+      "9 reutilizare": 0.147,
+      "10 interpretare": 0.5
+     },
+     "S2": {
+      "1 producție": 0.0,
+      "2 publicare": 0.0,
+      "3 acoperire": 0.0,
+      "4 semantică": 0.5,
+      "5 descoperire": 0.5,
+      "6 accesibilitate": 0.059,
+      "7 temporală": 0.0,
+      "8 granularitate": 0.294,
+      "9 reutilizare": 0.147,
+      "10 interpretare": 0.5
+     },
+     "S3": {
+      "1 producție": 0.0,
+      "2 publicare": 1.0,
+      "3 acoperire": 1.0,
+      "4 semantică": 1.0,
+      "5 descoperire": 1.0,
+      "6 accesibilitate": 1.0,
+      "7 temporală": 1.0,
+      "8 granularitate": 1.0,
+      "9 reutilizare": 1.0,
+      "10 interpretare": 1.0
+     },
+     "S4": {
+      "1 producție": 0.0,
+      "2 publicare": 1.0,
+      "3 acoperire": 1.0,
+      "4 semantică": 1.0,
+      "5 descoperire": 1.0,
+      "6 accesibilitate": 1.0,
+      "7 temporală": 1.0,
+      "8 granularitate": 1.0,
+      "9 reutilizare": 1.0,
+      "10 interpretare": 1.0
+     },
+     "S5": {
+      "1 producție": 0.0,
+      "2 publicare": 1.0,
+      "3 acoperire": 1.0,
+      "4 semantică": 1.0,
+      "5 descoperire": 1.0,
+      "6 accesibilitate": 1.0,
+      "7 temporală": 1.0,
+      "8 granularitate": 1.0,
+      "9 reutilizare": 1.0,
+      "10 interpretare": 1.0
+     },
+     "S6": {
+      "1 producție": 0.0,
+      "2 publicare": 0.0,
+      "3 acoperire": 0.0,
+      "4 semantică": 0.5,
+      "5 descoperire": 0.5,
+      "6 accesibilitate": 0.125,
+      "7 temporală": 1.0,
+      "8 granularitate": 0.5,
+      "9 reutilizare": 0.25,
+      "10 interpretare": 0.5
+     }
+    },
+    "sus": {
+     "S1": {
+      "1 producție": 0.0,
+      "2 publicare": 0.0,
+      "3 acoperire": 0.0,
+      "4 semantică": 0.5,
+      "5 descoperire": 0.5,
+      "6 accesibilitate": 0.059,
+      "7 temporală": 0.042,
+      "8 granularitate": 0.294,
+      "9 reutilizare": 0.147,
+      "10 interpretare": 0.5
+     },
+     "S2": {
+      "1 producție": 0.0,
+      "2 publicare": 0.0,
+      "3 acoperire": 0.0,
+      "4 semantică": 0.5,
+      "5 descoperire": 0.5,
+      "6 accesibilitate": 0.059,
+      "7 temporală": 0.0,
+      "8 granularitate": 0.294,
+      "9 reutilizare": 0.147,
+      "10 interpretare": 0.5
+     },
+     "S3": {
+      "1 producție": 0.0,
+      "2 publicare": 1.0,
+      "3 acoperire": 1.0,
+      "4 semantică": 1.0,
+      "5 descoperire": 1.0,
+      "6 accesibilitate": 1.0,
+      "7 temporală": 1.0,
+      "8 granularitate": 1.0,
+      "9 reutilizare": 1.0,
+      "10 interpretare": 1.0
+     },
+     "S4": {
+      "1 producție": 1.0,
+      "2 publicare": 1.0,
+      "3 acoperire": 1.0,
+      "4 semantică": 1.0,
+      "5 descoperire": 1.0,
+      "6 accesibilitate": 1.0,
+      "7 temporală": 1.0,
+      "8 granularitate": 1.0,
+      "9 reutilizare": 1.0,
+      "10 interpretare": 1.0
+     },
+     "S5": {
+      "1 producție": 1.0,
+      "2 publicare": 1.0,
+      "3 acoperire": 1.0,
+      "4 semantică": 1.0,
+      "5 descoperire": 1.0,
+      "6 accesibilitate": 1.0,
+      "7 temporală": 1.0,
+      "8 granularitate": 1.0,
+      "9 reutilizare": 1.0,
+      "10 interpretare": 1.0
+     },
+     "S6": {
+      "1 producție": 0.0,
+      "2 publicare": 0.0,
+      "3 acoperire": 0.0,
+      "4 semantică": 0.5,
+      "5 descoperire": 0.5,
+      "6 accesibilitate": 0.125,
+      "7 temporală": 1.0,
+      "8 granularitate": 0.5,
+      "9 reutilizare": 0.25,
+      "10 interpretare": 0.5
+     }
+    }
+   },
+   "cauza_dominanta": {
+    "1 producție": 0,
+    "2 publicare": 51,
+    "3 acoperire": 0,
+    "4 semantică": 22,
+    "5 descoperire": 0,
+    "6 accesibilitate": 4,
+    "7 temporală": 14,
+    "8 granularitate": 10,
+    "9 reutilizare": 0,
+    "10 interpretare": 0
+   },
+   "pe_populatie": {
+    "solicitanți de azil": 56.9,
+    "refugiați și protecție subsidiară": 100.0,
+    "protecție temporară": 100.0,
+    "apatrizi": 100.0
+   },
+   "inegalitate_intre_populatii": 43.1,
+   "celule_protejate_excluse": 0
+  },
+  "PL": {
+   "tara": "PL",
+   "SII": 62.0,
+   "SII_limite": [
+    62.0,
+    82.0
+   ],
+   "sarcini": 100,
+   "deficit_mediu_pe_tip": {
+    "1 producție": 0.0,
+    "2 publicare": 17.0,
+    "3 acoperire": 17.0,
+    "4 semantică": 37.8,
+    "5 descoperire": 33.6,
+    "6 accesibilitate": 22.0,
+    "7 temporală": 53.0,
+    "8 granularitate": 45.0,
+    "9 reutilizare": 23.0,
+    "10 interpretare": 58.5
+   },
+   "invizibilitate_productie_separat": {
+    "sarcini_cu_productie_neverificata": 0,
+    "sarcini_neproduse": 0
+   },
+   "harta": {
+    "S1": {
+     "1 producție": 0.0,
+     "2 publicare": 0.0,
+     "3 acoperire": 0,
+     "4 semantică": 0.25,
+     "5 descoperire": 0.2,
+     "6 accesibilitate": 0.059,
+     "7 temporală": 0.146,
+     "8 granularitate": 0.412,
+     "9 reutilizare": 0.0,
+     "10 interpretare": 0.5
+    },
+    "S2": {
+     "1 producție": 0.0,
+     "2 publicare": 0.0,
+     "3 acoperire": 0,
+     "4 semantică": 0.25,
+     "5 descoperire": 0.2,
+     "6 accesibilitate": 0.059,
+     "7 temporală": 0.062,
+     "8 granularitate": 0.412,
+     "9 reutilizare": 0.147,
+     "10 interpretare": 0.5
+    },
+    "S3": {
+     "1 producție": 0.0,
+     "2 publicare": 1.0,
+     "3 acoperire": 1.0,
+     "4 semantică": 1.0,
+     "5 descoperire": 1.0,
+     "6 accesibilitate": 1.0,
+     "7 temporală": 1.0,
+     "8 granularitate": 1.0,
+     "9 reutilizare": 1.0,
+     "10 interpretare": 1.0
+    },
+    "S4": {
+     "1 producție": 0.0,
+     "2 publicare": 0.0,
+     "3 acoperire": 0,
+     "4 semantică": 0.25,
+     "5 descoperire": 0.2,
+     "6 accesibilitate": 0.059,
+     "7 temporală": 0.5,
+     "8 granularitate": 0.471,
+     "9 reutilizare": 0.147,
+     "10 interpretare": 0.5
+    },
+    "S5": {
+     "1 producție": 0.0,
+     "2 publicare": 0.0,
+     "3 acoperire": 0,
+     "4 semantică": 0.25,
+     "5 descoperire": 0.2,
+     "6 accesibilitate": 0.062,
+     "7 temporală": 0.5,
+     "8 granularitate": 0.188,
+     "9 reutilizare": 0.0,
+     "10 interpretare": 0.5
+    },
+    "S6": {
+     "1 producție": 0.0,
+     "2 publicare": 0.0,
+     "3 acoperire": 0,
+     "4 semantică": 0.25,
+     "5 descoperire": 0.2,
+     "6 accesibilitate": 0.062,
+     "7 temporală": 1.0,
+     "8 granularitate": 0.188,
+     "9 reutilizare": 0.062,
+     "10 interpretare": 0.5
+    }
+   },
+   "harta_limite": {
+    "jos": {
+     "S1": {
+      "1 producție": 0.0,
+      "2 publicare": 0.0,
+      "3 acoperire": 0.0,
+      "4 semantică": 0.25,
+      "5 descoperire": 0.2,
+      "6 accesibilitate": 0.059,
+      "7 temporală": 0.146,
+      "8 granularitate": 0.412,
+      "9 reutilizare": 0.0,
+      "10 interpretare": 0.5
+     },
+     "S2": {
+      "1 producție": 0.0,
+      "2 publicare": 0.0,
+      "3 acoperire": 0.0,
+      "4 semantică": 0.25,
+      "5 descoperire": 0.2,
+      "6 accesibilitate": 0.059,
+      "7 temporală": 0.062,
+      "8 granularitate": 0.412,
+      "9 reutilizare": 0.147,
+      "10 interpretare": 0.5
+     },
+     "S3": {
+      "1 producție": 0.0,
+      "2 publicare": 1.0,
+      "3 acoperire": 1.0,
+      "4 semantică": 1.0,
+      "5 descoperire": 1.0,
+      "6 accesibilitate": 1.0,
+      "7 temporală": 1.0,
+      "8 granularitate": 1.0,
+      "9 reutilizare": 1.0,
+      "10 interpretare": 1.0
+     },
+     "S4": {
+      "1 producție": 0.0,
+      "2 publicare": 0.0,
+      "3 acoperire": 0.0,
+      "4 semantică": 0.25,
+      "5 descoperire": 0.2,
+      "6 accesibilitate": 0.059,
+      "7 temporală": 0.0,
+      "8 granularitate": 0.471,
+      "9 reutilizare": 0.147,
+      "10 interpretare": 0.5
+     },
+     "S5": {
+      "1 producție": 0.0,
+      "2 publicare": 0.0,
+      "3 acoperire": 0.0,
+      "4 semantică": 0.25,
+      "5 descoperire": 0.2,
+      "6 accesibilitate": 0.062,
+      "7 temporală": 0.0,
+      "8 granularitate": 0.188,
+      "9 reutilizare": 0.0,
+      "10 interpretare": 0.5
+     },
+     "S6": {
+      "1 producție": 0.0,
+      "2 publicare": 0.0,
+      "3 acoperire": 0.0,
+      "4 semantică": 0.25,
+      "5 descoperire": 0.2,
+      "6 accesibilitate": 0.062,
+      "7 temporală": 1.0,
+      "8 granularitate": 0.188,
+      "9 reutilizare": 0.062,
+      "10 interpretare": 0.5
+     }
+    },
+    "sus": {
+     "S1": {
+      "1 producție": 0.0,
+      "2 publicare": 0.0,
+      "3 acoperire": 0.0,
+      "4 semantică": 0.25,
+      "5 descoperire": 0.2,
+      "6 accesibilitate": 0.059,
+      "7 temporală": 0.146,
+      "8 granularitate": 0.412,
+      "9 reutilizare": 0.0,
+      "10 interpretare": 0.5
+     },
+     "S2": {
+      "1 producție": 0.0,
+      "2 publicare": 0.0,
+      "3 acoperire": 0.0,
+      "4 semantică": 0.25,
+      "5 descoperire": 0.2,
+      "6 accesibilitate": 0.059,
+      "7 temporală": 0.062,
+      "8 granularitate": 0.412,
+      "9 reutilizare": 0.147,
+      "10 interpretare": 0.5
+     },
+     "S3": {
+      "1 producție": 0.0,
+      "2 publicare": 1.0,
+      "3 acoperire": 1.0,
+      "4 semantică": 1.0,
+      "5 descoperire": 1.0,
+      "6 accesibilitate": 1.0,
+      "7 temporală": 1.0,
+      "8 granularitate": 1.0,
+      "9 reutilizare": 1.0,
+      "10 interpretare": 1.0
+     },
+     "S4": {
+      "1 producție": 0.0,
+      "2 publicare": 0.0,
+      "3 acoperire": 0.0,
+      "4 semantică": 0.25,
+      "5 descoperire": 0.2,
+      "6 accesibilitate": 0.059,
+      "7 temporală": 1.0,
+      "8 granularitate": 0.471,
+      "9 reutilizare": 0.147,
+      "10 interpretare": 0.5
+     },
+     "S5": {
+      "1 producție": 0.0,
+      "2 publicare": 0.0,
+      "3 acoperire": 0.0,
+      "4 semantică": 0.25,
+      "5 descoperire": 0.2,
+      "6 accesibilitate": 0.062,
+      "7 temporală": 1.0,
+      "8 granularitate": 0.188,
+      "9 reutilizare": 0.0,
+      "10 interpretare": 0.5
+     },
+     "S6": {
+      "1 producție": 0.0,
+      "2 publicare": 0.0,
+      "3 acoperire": 0.0,
+      "4 semantică": 0.25,
+      "5 descoperire": 0.2,
+      "6 accesibilitate": 0.062,
+      "7 temporală": 1.0,
+      "8 granularitate": 0.188,
+      "9 reutilizare": 0.062,
+      "10 interpretare": 0.5
+     }
+    }
+   },
+   "cauza_dominanta": {
+    "1 producție": 0,
+    "2 publicare": 17,
+    "3 acoperire": 0,
+    "4 semantică": 0,
+    "5 descoperire": 0,
+    "6 accesibilitate": 5,
+    "7 temporală": 35,
+    "8 granularitate": 25,
+    "9 reutilizare": 3,
+    "10 interpretare": 15
+   },
+   "pe_populatie": {
+    "solicitanți de azil": 64.7,
+    "refugiați și protecție subsidiară": 52.9,
+    "protecție temporară": 25.0,
+    "apatrizi": 100.0
+   },
+   "inegalitate_intre_populatii": 75.0,
+   "celule_protejate_excluse": 0
+  }
+ },
+ "inclusion_gap": {
+  "RO": {
+   "disponibilitate_nominala": 66.7,
+   "acoperire_ajustata": 66.7,
+   "acces_efectiv_model (până la reutilizare)": 16.8,
+   "interpretat_corect_model": 0.7,
+   "decalaj_total": 66.0,
+   "P_conditionat": {
+    "A disponibil": 0.66,
+    "Cov acoperă populația": 0.7238,
+    "F găsibil": 0.5,
+    "Acc accesibil": 0.8366,
+    "R reutilizabil": 0.8415,
+    "T la zi": 0.1635,
+    "C interpretat corect": 0.25
+   },
+   "blocaj_dominant": "T la zi",
+   "status": "model pe coduri; probabilitățile nu sunt calibrate pe utilizatori (pending_validation)"
+  },
+  "BG": {
+   "disponibilitate_nominala": 50.0,
+   "acoperire_ajustata": 50.0,
+   "acces_efectiv_model (până la reutilizare)": 14.4,
+   "interpretat_corect_model": 5.3,
+   "decalaj_total": 44.7,
+   "P_conditionat": {
+    "A disponibil": 0.495,
+    "Cov acoperă populația": 0.82,
+    "F găsibil": 0.5,
+    "Acc accesibil": 0.878,
+    "R reutilizabil": 0.8056,
+    "T la zi": 0.7392,
+    "C interpretat corect": 0.5
+   },
+   "blocaj_dominant": "A disponibil",
+   "status": "model pe coduri; probabilitățile nu sunt calibrate pe utilizatori (pending_validation)"
+  },
+  "PL": {
+   "disponibilitate_nominala": 83.3,
+   "acoperire_ajustata": 83.3,
+   "acces_efectiv_model (până la reutilizare)": 46.8,
+   "interpretat_corect_model": 18.5,
+   "decalaj_total": 64.9,
+   "P_conditionat": {
+    "A disponibil": 0.83,
+    "Cov acoperă populația": 0.8434,
+    "F găsibil": 0.8,
+    "Acc accesibil": 0.9,
+    "R reutilizabil": 0.9286,
+    "T la zi": 0.5262,
+    "C interpretat corect": 0.75
+   },
+   "blocaj_dominant": "T la zi",
+   "status": "model pe coduri; probabilitățile nu sunt calibrate pe utilizatori (pending_validation)"
+  }
+ },
+ "persoane_neacoperite": [
+  {
+   "statistica": "S1 cereri de azil",
+   "perioada": "2025-01–2026-10",
+   "in_publicarea_structurata": 1122,
+   "numitor_Eurostat": 2915,
+   "neacoperite_in_fisierul_structurat": 1793,
+   "pondere": 61.5,
+   "nota": "cererile apar doar în comunicate anuale, fără serie și defalcări"
+  },
+  {
+   "statistica": "S5 protecție temporară (stoc)",
+   "perioada": "2026-09",
+   "in_publicarea_structurata": 0,
+   "numitor_Eurostat": 226710,
+   "neacoperite_in_fisierul_structurat": 226710,
+   "pondere": 100.0,
+   "nota": "fișierul deschis numără permise emise în lună (flux), nu persoanele aflate în protecție"
+  },
+  {
+   "statistica": "S6 apatrizi",
+   "perioada": "2021–2022",
+   "in_publicarea_structurata": 61,
+   "numitor_Eurostat": null,
+   "neacoperite_in_fisierul_structurat": null,
+   "pondere": null,
+   "limite": [
+    0,
+    236
+   ],
+   "nota": "61 (recensământ, autodeclarare) vs 297 (INS→Eurostat, administrativ): concepte diferite; nu există un numitor unic, deci doar limite"
+  }
+ ],
+ "valoare_adaugata": {
+  "stari": 3000,
+  "spearman_S_vs_SII": -0.759,
+  "spearman_v2.1_vs_SII": -0.798,
+  "perechi_cu_S_apropiat (|ΔS| ≤ 1)": 65984,
+  "dintre_ele_cu_SII_diferit (|ΔSII| ≥ 10)": 23266,
+  "pondere": 0.353,
+  "exemplu": {
+   "A": {
+    "S": 73.2,
+    "SII": 49.0,
+    "interventii": [
+     1,
+     2,
+     4,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     17,
+     18
+    ],
+    "traducere": 0
+   },
+   "B": {
+    "S": 73.7,
+    "SII": 59.0,
+    "interventii": [
+     1,
+     2,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13,
+     15,
+     16,
+     17
+    ],
+    "traducere": 1.0
+   }
+  },
+  "status": "simulated (subseturi de intervenții pe codurile reale)"
+ },
+ "harta_pe_populatii": {
+  "RO": {
+   "solicitanți de azil": {
+    "1 producție": 0.0,
+    "2 publicare": 0.333,
+    "3 acoperire": 0.333,
+    "4 semantică": 0.833,
+    "5 descoperire": 0.667,
+    "6 accesibilitate": 0.392,
+    "7 temporală": 0.59,
+    "8 granularitate": 0.671,
+    "9 reutilizare": 0.492,
+    "10 interpretare": 0.667
+   },
+   "refugiați și protecție subsidiară": {
+    "1 producție": 0.0,
+    "2 publicare": 1.0,
+    "3 acoperire": 1.0,
+    "4 semantică": 1.0,
+    "5 descoperire": 1.0,
+    "6 accesibilitate": 1.0,
+    "7 temporală": 1.0,
+    "8 granularitate": 1.0,
+    "9 reutilizare": 1.0,
+    "10 interpretare": 1.0
+   },
+   "protecție temporară": {
+    "1 producție": 0.0,
+    "2 publicare": 0.0,
+    "3 acoperire": 0.0,
+    "4 semantică": 0.75,
+    "5 descoperire": 0.5,
+    "6 accesibilitate": 0.062,
+    "7 temporală": 0.0,
+    "8 granularitate": 0.5,
+    "9 reutilizare": 0.25,
+    "10 interpretare": 0.5
+   },
+   "apatrizi": {
+    "1 producție": 0.0,
+    "2 publicare": 0.0,
+    "3 acoperire": 0,
+    "4 semantică": 0.75,
+    "5 descoperire": 0.5,
+    "6 accesibilitate": 0.062,
+    "7 temporală": 1.0,
+    "8 granularitate": 0.312,
+    "9 reutilizare": 0.062,
+    "10 interpretare": 0.5
+   }
+  },
+  "BG": {
+   "solicitanți de azil": {
+    "1 producție": 0.0,
+    "2 publicare": 0.333,
+    "3 acoperire": 0.333,
+    "4 semantică": 0.667,
+    "5 descoperire": 0.667,
+    "6 accesibilitate": 0.373,
+    "7 temporală": 0.347,
+    "8 granularitate": 0.529,
+    "9 reutilizare": 0.431,
+    "10 interpretare": 0.667
+   },
+   "refugiați și protecție subsidiară": {
+    "1 producție": 0.5,
+    "2 publicare": 1.0,
+    "3 acoperire": 1.0,
+    "4 semantică": 1.0,
+    "5 descoperire": 1.0,
+    "6 accesibilitate": 1.0,
+    "7 temporală": 1.0,
+    "8 granularitate": 1.0,
+    "9 reutilizare": 1.0,
+    "10 interpretare": 1.0
+   },
+   "protecție temporară": {
+    "1 producție": 0.5,
+    "2 publicare": 1.0,
+    "3 acoperire": 1.0,
+    "4 semantică": 1.0,
+    "5 descoperire": 1.0,
+    "6 accesibilitate": 1.0,
+    "7 temporală": 1.0,
+    "8 granularitate": 1.0,
+    "9 reutilizare": 1.0,
+    "10 interpretare": 1.0
+   },
+   "apatrizi": {
+    "1 producție": 0.0,
+    "2 publicare": 0.0,
+    "3 acoperire": 0,
+    "4 semantică": 0.5,
+    "5 descoperire": 0.5,
+    "6 accesibilitate": 0.125,
+    "7 temporală": 1.0,
+    "8 granularitate": 0.5,
+    "9 reutilizare": 0.25,
+    "10 interpretare": 0.5
+   }
+  },
+  "PL": {
+   "solicitanți de azil": {
+    "1 producție": 0.0,
+    "2 publicare": 0.333,
+    "3 acoperire": 0.333,
+    "4 semantică": 0.5,
+    "5 descoperire": 0.467,
+    "6 accesibilitate": 0.373,
+    "7 temporală": 0.403,
+    "8 granularitate": 0.608,
+    "9 reutilizare": 0.382,
+    "10 interpretare": 0.667
+   },
+   "refugiați și protecție subsidiară": {
+    "1 producție": 0.0,
+    "2 publicare": 0.0,
+    "3 acoperire": 0,
+    "4 semantică": 0.25,
+    "5 descoperire": 0.2,
+    "6 accesibilitate": 0.059,
+    "7 temporală": 0.5,
+    "8 granularitate": 0.471,
+    "9 reutilizare": 0.147,
+    "10 interpretare": 0.5
+   },
+   "protecție temporară": {
+    "1 producție": 0.0,
+    "2 publicare": 0.0,
+    "3 acoperire": 0,
+    "4 semantică": 0.25,
+    "5 descoperire": 0.2,
+    "6 accesibilitate": 0.062,
+    "7 temporală": 0.5,
+    "8 granularitate": 0.188,
+    "9 reutilizare": 0.0,
+    "10 interpretare": 0.5
+   },
+   "apatrizi": {
+    "1 producție": 0.0,
+    "2 publicare": 0.0,
+    "3 acoperire": 0,
+    "4 semantică": 0.25,
+    "5 descoperire": 0.2,
+    "6 accesibilitate": 0.062,
+    "7 temporală": 1.0,
+    "8 granularitate": 0.188,
+    "9 reutilizare": 0.062,
+    "10 interpretare": 0.5
+   }
+  }
+ },
+ "sensibilitate": {
+  "baza": 79.0,
+  "cod parțial = 0.25": 79.0,
+  "cod parțial = 0.75": 79.0,
+  "fara_un_profil": {
+   "cercetător": 75.0,
+   "student": 79.5,
+   "decident public": 79.5,
+   "jurnalist": 79.5,
+   "ONG local": 79.3,
+   "utilizator fără competențe tehnice": 80.9,
+   "persoană strămutată (nu vorbește limba națională)": 77.7,
+   "utilizator cu nevoi de accesibilitate": 79.8
+  },
+  "interval_fara_un_profil": [
+   75.0,
+   80.9
+  ],
+  "fara_o_statistica": {
+   "S1": 86.7,
+   "S2": 80.7,
+   "S3": 74.7,
+   "S4": 74.7,
+   "S5": 82.1,
+   "S6": 75.0
+  }
+ },
+ "agregate_alternative": {
+  "status": "empirical (Eurostat arhivat) · utilitate, nu risc",
+  "total_cereri_2025": 1015.0,
+  "variante": [
+   {
+    "varianta": "lunar × cetățenie (ca acum la Eurostat)",
+    "celule_nenule": 98,
+    "celule_sub_10": 61,
+    "pondere_celule_sub_10": 0.622,
+    "total_atribuit_unei_cetatenii": 1.0
+   },
+   {
+    "varianta": "trimestrial × cetățenie",
+    "celule_nenule": 62,
+    "celule_sub_10": 30,
+    "pondere_celule_sub_10": 0.484,
+    "total_atribuit_unei_cetatenii": 1.0
+   },
+   {
+    "varianta": "anual × cetățenie",
+    "celule_nenule": 26,
+    "celule_sub_10": 9,
+    "pondere_celule_sub_10": 0.346,
+    "total_atribuit_unei_cetatenii": 1.0
+   },
+   {
+    "varianta": "lunar, primele 10 cetățenii + „altele”",
+    "celule_nenule": 82,
+    "celule_sub_10": 39,
+    "pondere_celule_sub_10": 0.476,
+    "total_atribuit_unei_cetatenii": 0.857
+   }
+  ],
+  "citire": "o variantă bună păstrează mult din total atribuit unei cetățenii și are puține celule sub 10"
+ },
+ "confidentialitate": {
+  "regula": "o defalcare suprimată după o regulă publicată (cod „protected”) nu e invizibilitate; iese din harta de granularitate și e numărată separat",
+  "alternative_agregate": [
+   "rotunjire la 5 (ca Eurostat)",
+   "trimestre în loc de luni pentru cetățeniile mici",
+   "grupare pe regiuni de origine",
+   "defalcări marginale (sex, vârstă) în loc de tabele încrucișate cetățenie × sex × vârstă"
+  ],
+  "nota": "utilitatea păstrată de fiecare alternativă nu e cuantificată: cere tabelele lunare complete, pe care IGI nu le publică"
+ }
+}

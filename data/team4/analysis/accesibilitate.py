@@ -74,11 +74,11 @@ for i, (g, col) in enumerate((("național", "#eb6834"), ("internațional", "#2a7
     s = A[A.grup == g]
     v = [s[c].mean() * 100 for c in crit]
     ci = [proportion_confint(int(s[c].sum()), len(s), method="wilson") for c in crit]
-    ax.bar(x + (i - .5) * w, v, w, color=col, label=f"{g} (n={len(s)})",
+    ax.bar(x + (i - .5) * w, v, w, color=col, label=f"{ {'național': 'national', 'internațional': 'international'}[g] } (n={len(s)})",
            yerr=[[max(0, vv - lo * 100) for vv, (lo, hi) in zip(v, ci)], [max(0, hi * 100 - vv) for vv, (lo, hi) in zip(v, ci)]], capsize=3)
-ax.set_xticks(x); ax.set_xticklabels(["structură etichetată\n(cititoare ecran)", "limbă declarată", "titlu în metadate", "strat de text"])
-ax.set_ylabel("% PDF-uri (IC 95%)"); ax.set_ylim(0, 105); ax.legend(frameon=False)
-ax.set_title("A1. Accesibilitatea tehnică a PDF-urilor: producători naționali vs internaționali")
+ax.set_xticks(x); ax.set_xticklabels(["tagged structure\n(screen readers)", "declared language", "title in metadata", "text layer"])
+ax.set_ylabel("% of PDFs (95% CI)"); ax.set_ylim(0, 105); ax.legend(frameon=False)
+ax.set_title("A1. Technical accessibility of PDFs: national vs international producers")
 fig.savefig(f"{OUT}/A1_accesibilitate_pdf.png"); plt.close(fig)
 
 # ------------------------------------------------------------------ A2 găsibilitate pe data.gov.ro
@@ -102,11 +102,14 @@ R["A2"] = {"cautari": len(F), "MRR": float(F.reciprocal_rank.mean()), "gasit_in_
            "negasit_in_top50": int(F.pozitia_primului_set_IGI.isna().sum()), "detalii": F.to_dict("records")}
 fig, ax = plt.subplots(figsize=(9, 3.8))
 F2 = F.sort_values("reciprocal_rank")
-ax.barh(F2.cautare, F2.reciprocal_rank, color=["#2a78d6" if v >= .5 else "#eda100" if v > 0 else "#e34948" for v in F2.reciprocal_rank], height=.6)
+Q_EN = {"azil": "asylum", "cereri de azil": "asylum applications", "solicitanti azil": "asylum seekers", "protectie temporara": "temporary protection",
+        "refugiati": "refugees", "refugiati ucraina": "refugees Ukraine", "ucraineni": "Ukrainians", "imigrari": "immigration", "straini": "foreigners",
+        "protectie internationala": "international protection", "apatrizi": "stateless persons", "statistici azil": "asylum statistics"}  # chart labels only
+ax.barh([f"\"{q}\" ({Q_EN.get(q, q)})" for q in F2.cautare], F2.reciprocal_rank, color=["#2a78d6" if v >= .5 else "#eda100" if v > 0 else "#e34948" for v in F2.reciprocal_rank], height=.6)
 for i, (p, n) in enumerate(zip(F2.pozitia_primului_set_IGI, F2.rezultate)):
-    ax.text(0.01 if not p or p != p else F2.reciprocal_rank.iloc[i] + .01, i, f"poziția {int(p)} din {n}" if p and p == p else f"negăsit în top 50 ({n} rezultate)", va="center", fontsize=8)
-ax.set_xlim(0, 1.25); ax.set_xlabel("1 / poziția primului set IGI relevant (reciprocal rank)")
-ax.set_title(f"A2. Găsibilitate pe data.gov.ro – MRR = {R['A2']['MRR']:.2f}")
+    ax.text(0.01 if not p or p != p else F2.reciprocal_rank.iloc[i] + .01, i, f"rank {int(p)} of {n}" if p and p == p else f"not found in top 50 ({n} result{'' if n == 1 else 's'})", va="center", fontsize=8)
+ax.set_xlim(0, 1.25); ax.set_xlabel("1 / rank of the first relevant IGI dataset (reciprocal rank)")
+ax.set_title(f"A2. Findability on data.gov.ro – MRR = {R['A2']['MRR']:.2f}")
 fig.savefig(f"{OUT}/A2_gasibilitate.png"); plt.close(fig)
 json.dump(R, open(f"{OUT}/accesibilitate_rezultate.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1, default=str)
 print(json.dumps(R, ensure_ascii=False, default=str)[:2500])

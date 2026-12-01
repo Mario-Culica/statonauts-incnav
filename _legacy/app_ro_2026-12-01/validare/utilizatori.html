@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>User Testing Lab · IncNav-X</title>
+<link rel="stylesheet" href="lab.css">
+<style>
+  .ut{max-width:860px;margin:24px auto;padding:0 16px}
+  .ut .card{background:#fff;border:1px solid #d8e0e2;border-radius:10px;padding:20px;margin:14px 0}
+  .ut label{display:block;margin:10px 0 4px;font-weight:600}
+  .ut input[type=text],.ut textarea,.ut select{width:100%;padding:8px;border:1px solid #b9c6c9;border-radius:6px;font:inherit}
+  .ut .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  .ut button{padding:9px 16px;border-radius:6px;border:1px solid #0b6e69;background:#0b6e69;color:#fff;font:inherit;cursor:pointer}
+  .ut button.sec{background:#fff;color:#0b6e69}
+  .ut .timer{font:700 28px/1 system-ui;color:#0b6e69}
+  .ut .muted{color:#5b6b6f;font-size:.92em}
+  .ut .opt{display:inline-block;margin:4px 8px 4px 0}
+</style>
+</head>
+<body>
+<header class="top"><div class="brand"><b>User Testing Lab</b><span>IncNav-X · cât de ușor găsește un om statistica de care are nevoie</span></div><div class="save" id="saveState" aria-live="polite">nesalvat</div></header>
+<main class="ut">
+  <section class="card" id="consent">
+    <h1>Înainte de început</h1>
+    <p>Testul măsoară <b>cât de ușor se găsesc statisticile oficiale</b>, nu cunoștințele tale. Primești câteva sarcini, cauți pe internet ca de obicei și scrii ce ai găsit.</p>
+    <ul class="muted">
+      <li>Nu cerem nume, e-mail sau alte date personale. Primești un cod aleator.</li>
+      <li>Se înregistrează doar: durata, răspunsul, sursa găsită, pașii pe care îi descrii tu, dificultățile și încrederea ta.</li>
+      <li>Poți opri oricând. Datele se salvează local și, dacă serverul rulează, în <code>validare/adnotari/</code>.</li>
+    </ul>
+    <label>Ce te descrie cel mai bine (opțional)?</label>
+    <select id="profil"><option value="">prefer să nu spun</option><option>cercetător</option><option>student</option><option>decident public</option><option>jurnalist</option><option>ONG</option><option>fără competențe tehnice</option><option>persoană strămutată</option><option>nu vorbesc româna</option><option>am nevoi de accesibilitate</option></select>
+    <label><input type="checkbox" id="isTest"> Aceasta e o rulare de probă (nu intră în rezultate)</label>
+    <label><input type="checkbox" id="ok"> Sunt de acord să particip în aceste condiții</label>
+    <div class="row" style="margin-top:12px"><button id="go" disabled>Începe</button><span class="muted" id="codeTxt"></span></div>
+  </section>
+  <section class="card" id="task" hidden>
+    <div class="row" style="justify-content:space-between"><span class="muted" id="prog"></span><span class="timer" id="clock">0:00</span></div>
+    <h2 id="q"></h2>
+    <p class="muted">Caută unde vrei. Dacă informația nu există, alege sau scrie „informația nu este disponibilă”: poate fi răspunsul corect. Timp maxim: 10 minute.</p>
+    <div id="opts"></div>
+    <label for="ans">Răspunsul tău</label><input type="text" id="ans" autocomplete="off">
+    <label for="src">Unde l-ai găsit (link sau nume de document)</label><input type="text" id="src" autocomplete="off">
+    <div class="row"><label style="margin:0"><input type="checkbox" id="dl"> am descărcat un fișier de date</label><label style="margin:0"><input type="checkbox" id="rep"> am refăcut un total din fișier</label><label style="margin:0"><input type="checkbox" id="help"> am cerut ajutor</label></div>
+    <div class="row"><label style="margin:0">Pagini deschise sau clicuri (aproximativ)</label><input type="number" id="clicks" min="0" value="0" style="width:90px"></div>
+    <label for="steps">Pașii pe care i-ai făcut (pe scurt)</label><textarea id="steps" rows="2"></textarea>
+    <label for="diff">Ce a fost greu?</label><textarea id="diff" rows="2"></textarea>
+    <label>Cât de sigur ești pe răspuns? (1 = deloc, 5 = foarte)</label>
+    <div id="conf"></div>
+    <div class="row" style="margin-top:14px"><button id="submit">Trimite răspunsul</button><button class="sec" id="abandon">Renunț la această sarcină</button></div>
+  </section>
+  <section class="card" id="done" hidden>
+    <h2>Mulțumim!</h2><p>Răspunsurile tale sunt salvate. Codul tău: <b id="codeEnd"></b>.</p>
+    <div class="row"><button id="export">Descarcă răspunsurile (JSON anonimizat)</button></div>
+  </section>
+</main>
+<script>
+(function () {
+  'use strict';
+  const $ = s => document.querySelector(s);
+  const code = 'p' + Math.random().toString(36).slice(2, 8);
+  let tasks = [], order = [], i = 0, t0 = 0, tick = null, conf = 0;
+  const S = { cod: code, profil: '', consimtamant: false, test: false, inceput: new Date().toISOString(), raspunsuri: [] };
+  $('#codeTxt').textContent = 'codul tău: ' + code;
+  $('#ok').addEventListener('change', e => { $('#go').disabled = !e.target.checked; });
+  function seeded(seed) { let h = 0; for (const c of seed) h = (h * 31 + c.charCodeAt(0)) >>> 0; return () => ((h = (h * 1103515245 + 12345) >>> 0) / 4294967296); }
+  async function save() {
+    try { localStorage.setItem('ut-' + code, JSON.stringify(S)); } catch (e) {}
+    try { const r = await fetch('/api/save', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ adnotator: 'utilizator_' + code, date: S }) });
+      $('#saveState').textContent = r.ok ? 'salvat pe server' : 'salvat în browser'; } catch (e) { $('#saveState').textContent = 'salvat în browser'; }
+  }
+  function show() {
+    if (i >= order.length) { clearInterval(tick); $('#task').hidden = true; $('#done').hidden = false; $('#codeEnd').textContent = code; save(); return; }
+    const t = tasks[order[i]]; $('#prog').textContent = 'Sarcina ' + (i + 1) + ' din ' + order.length; $('#q').textContent = t.q;
+    $('#opts').innerHTML = (t.variante || []).concat(t.tip === 'categorie' && !(t.variante || []).includes('informația nu este disponibilă') ? ['informația nu este disponibilă'] : [])
+      .map(v => '<label class="opt"><input type="radio" name="o" value="' + v + '"> ' + v + '</label>').join('');
+    document.querySelectorAll('[name=o]').forEach(r => r.addEventListener('change', e => { $('#ans').value = e.target.value; }));
+    ['#ans', '#src', '#steps', '#diff'].forEach(s => { $(s).value = ''; }); $('#clicks').value = 0; ['#dl', '#rep', '#help'].forEach(x => { $(x).checked = false; }); conf = 0; renderConf();
+    t0 = Date.now(); clearInterval(tick); tick = setInterval(() => { const s = Math.round((Date.now() - t0) / 1000); $('#clock').textContent = Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); if (s >= 600) record(true, 'timp maxim'); }, 500);
+  }
+  function renderConf() { $('#conf').innerHTML = [1, 2, 3, 4, 5].map(n => '<label class="opt"><input type="radio" name="c" value="' + n + '"' + (n === conf ? ' checked' : '') + '> ' + n + '</label>').join('');
+    document.querySelectorAll('[name=c]').forEach(r => r.addEventListener('change', e => { conf = +e.target.value; })); }
+  function record(abandon, why) {
+    const t = tasks[order[i]];
+    S.raspunsuri.push({ sarcina: t.id, raspuns: abandon ? null : $('#ans').value.trim(), sursa: $('#src').value.trim(), pasi: $('#steps').value.trim(), dificultati: $('#diff').value.trim() || (why || ''),
+      clicuri: +$('#clicks').value || 0, incredere: conf, descarcat: $('#dl').checked, reprodus: $('#rep').checked, ajutor: $('#help').checked, secunde: Math.round((Date.now() - t0) / 1000), abandon: !!abandon, ordine: i });
+    i++; save(); show();
+  }
+  $('#submit').addEventListener('click', () => { if (!$('#ans').value.trim()) { alert('Scrie un răspuns sau apasă „Renunț”.'); return; } record(false); });
+  $('#abandon').addEventListener('click', () => record(true, 'abandon'));
+  $('#export').addEventListener('click', () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(S, null, 1)], { type: 'application/json' })); a.download = 'utilizator_' + code + '.json'; a.click(); });
+  $('#go').addEventListener('click', async () => {
+    S.consimtamant = true; S.profil = $('#profil').value; S.test = $('#isTest').checked;
+    tasks = await (await fetch('date/sarcini_utilizatori.json', { cache: 'no-store' })).json();
+    const rnd = seeded(code); order = tasks.map((_, k) => k).sort(() => rnd() - .5);  // ordine aleatoare pe participant (efect de învățare)
+    $('#consent').hidden = true; $('#task').hidden = false; show();
+  });
+})();
+</script>
+</body>
+</html>

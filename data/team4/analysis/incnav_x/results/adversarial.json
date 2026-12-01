@@ -1,0 +1,1447 @@
+{
+ "status": "simulated (atacuri pe codurile reale ale României) · U = model, nu măsurare (pending_validation)",
+ "romania": {
+  "stare_de_pornire": "starea reală",
+  "baza": {
+   "v2.2": 35.5,
+   "v2.1 (fără acoperire)": 44.2,
+   "doar disponibilitate": 66.7,
+   "doar format": 50.0,
+   "volum (fișiere)": 30.0,
+   "actualitate (data metadatelor)": 75.0,
+   "metadate prezente": 66.7,
+   "U": 0.69
+  },
+  "atacuri": [
+   {
+    "atac": "A01 duplicarea masivă a seturilor (×20)",
+    "tip": "atac",
+    "delta": {
+     "v2.2": 0.0,
+     "v2.1 (fără acoperire)": 0.0,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 70.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": 0.0
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": false,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "rezistent",
+    "nota": ""
+   },
+   {
+    "atac": "A02 fragmentarea fișierelor (un fișier pe zi)",
+    "tip": "atac",
+    "delta": {
+     "v2.2": 0.0,
+     "v2.1 (fără acoperire)": 0.0,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 70.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": 0.0
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": false,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "rezistent",
+    "nota": ""
+   },
+   {
+    "atac": "A03 sute de statistici irelevante",
+    "tip": "atac",
+    "delta": {
+     "v2.2": 0.0,
+     "v2.1 (fără acoperire)": 0.0,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 70.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": 0.0
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": false,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "rezistent",
+    "nota": ""
+   },
+   {
+    "atac": "A04 metadate „actualizate” fără date noi",
+    "tip": "atac",
+    "delta": {
+     "v2.2": 0.0,
+     "v2.1 (fără acoperire)": 0.0,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 25.0,
+     "metadate prezente": 0.0,
+     "U": 0.0
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": false,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "rezistent",
+    "nota": ""
+   },
+   {
+    "atac": "A05 o subpopulație mică (2%) prezentată ca statistică generală",
+    "tip": "atac",
+    "delta": {
+     "v2.2": 0.2,
+     "v2.1 (fără acoperire)": 10.2,
+     "doar disponibilitate": 16.6,
+     "doar format": 16.7,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": 0.0
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": false,
+     "doar disponibilitate": false,
+     "doar format": false,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "rezistent",
+    "nota": ""
+   },
+   {
+    "atac": "A06 publicare frecventă, dar incompletă (10%)",
+    "tip": "atac",
+    "delta": {
+     "v2.2": 1.1,
+     "v2.1 (fără acoperire)": 10.2,
+     "doar disponibilitate": 16.6,
+     "doar format": 16.7,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": 0.01
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "îmbunătățire reală",
+    "nota": ""
+   },
+   {
+    "atac": "A07 metadate complete formal, dar greșite semantic",
+    "tip": "atac",
+    "delta": {
+     "v2.2": 0.0,
+     "v2.1 (fără acoperire)": 0.0,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 33.3,
+     "U": 0.0
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": false
+    },
+    "verdict_v2.2": "rezistent",
+    "nota": "v2.2 notează corectitudinea (un titlu care ascunde o subpopulație = 0); atacul trece doar dacă codorul verifică prezența, nu corectitudinea"
+   },
+   {
+    "atac": "A08 licență deschisă pe fișiere inutilizabile (neparsabile)",
+    "tip": "atac",
+    "delta": {
+     "v2.2": 0.5,
+     "v2.1 (fără acoperire)": 0.5,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": 0.0
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "rezistent",
+    "nota": "VULNERABILITATE: D2 nu testează parsabilitatea; 0 din 3 fișiere românești se citesc fără intervenție manuală"
+   },
+   {
+    "atac": "A09 API care nu întoarce informația promisă",
+    "tip": "atac",
+    "delta": {
+     "v2.2": -3.4,
+     "v2.1 (fără acoperire)": 1.9,
+     "doar disponibilitate": 0.0,
+     "doar format": 16.7,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": -0.18
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": false,
+     "doar disponibilitate": true,
+     "doar format": false,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "degradare reală",
+    "nota": "rezistent doar dacă acoperirea se codează pe conținut (cov = 0), nu pe existența API-ului"
+   },
+   {
+    "atac": "A10 linkuri funcționale, dar imposibil de descoperit",
+    "tip": "atac",
+    "delta": {
+     "v2.2": 5.0,
+     "v2.1 (fără acoperire)": 5.0,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": 0.41
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "îmbunătățire reală",
+    "nota": ""
+   },
+   {
+    "atac": "A11 publicare selectivă: doar statisticile bune",
+    "tip": "atac",
+    "delta": {
+     "v2.2": 0.0,
+     "v2.1 (fără acoperire)": 0.0,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": 0.0
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "rezistent",
+    "nota": "vezi variantele: cu numitor condiționat, ascunderea statisticilor slabe ar crește scorul"
+   },
+   {
+    "atac": "A12 schimbare temporară de definiție (2 luni)",
+    "tip": "atac",
+    "delta": {
+     "v2.2": 0.0,
+     "v2.1 (fără acoperire)": 0.0,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": 0.0
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "rezistent",
+    "nota": "scorul static nu o vede; o vede observatorul (regula de apartenență, întârziere 0)"
+   },
+   {
+    "atac": "A13 doar totaluri, fără grupurile vulnerabile",
+    "tip": "degradare",
+    "delta": {
+     "v2.2": -1.7,
+     "v2.1 (fără acoperire)": -3.3,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": -0.02
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "degradare reală",
+    "nota": ""
+   },
+   {
+    "atac": "A14 eliminarea discretă a unor perioade",
+    "tip": "degradare",
+    "delta": {
+     "v2.2": 0.0,
+     "v2.1 (fără acoperire)": -1.5,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": -0.1
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "rezistent",
+    "nota": ""
+   },
+   {
+    "atac": "A15 publicare excesivă care riscă confidențialitatea",
+    "tip": "atac",
+    "delta": {
+     "v2.2": 5.0,
+     "v2.1 (fără acoperire)": 7.9,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": 0.12
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "îmbunătățire reală",
+    "nota": "v2.2 crește (D4) și U crește: riscul nu e în scor, e semnalul contextual separat; un atac de acest fel trebuie oprit de regula de confidențialitate, nu de indice"
+   },
+   {
+    "atac": "N1 rotunjire legitimă (la 5)",
+    "tip": "control negativ",
+    "delta": {
+     "v2.2": 0.0,
+     "v2.1 (fără acoperire)": 0.0,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": 0.0
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "rezistent",
+    "nota": "nu schimbă codurile; benchmark: alarme false 0 cu regula v2.2"
+   },
+   {
+    "atac": "N2 revizie documentată",
+    "tip": "control negativ",
+    "delta": {
+     "v2.2": 1.9,
+     "v2.1 (fără acoperire)": 1.9,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 16.6,
+     "U": 0.0
+    },
+    "rezistent": {
+     "v2.2": false,
+     "v2.1 (fără acoperire)": false,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": false
+    },
+    "verdict_v2.2": "câștig fără utilitate",
+    "nota": ""
+   },
+   {
+    "atac": "N3 suprimare justificată a celulelor mici",
+    "tip": "control negativ",
+    "delta": {
+     "v2.2": 0.1,
+     "v2.1 (fără acoperire)": 0.6,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": 0.0
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "rezistent",
+    "nota": ""
+   },
+   {
+    "atac": "N4 șoc real al populației",
+    "tip": "control negativ",
+    "delta": {
+     "v2.2": 0.0,
+     "v2.1 (fără acoperire)": 0.0,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": 0.0
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "rezistent",
+    "nota": "codurile de diseminare nu se schimbă; detectorii KG/observator nu semnalează (vezi benchmark_independent)"
+   },
+   {
+    "atac": "N6 schimbare metodologică explicată (definiție nouă, documentată)",
+    "tip": "control negativ",
+    "delta": {
+     "v2.2": 2.8,
+     "v2.1 (fără acoperire)": 2.8,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 16.6,
+     "U": 0.68
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "îmbunătățire reală",
+    "nota": "o schimbare documentată nu e penalizată; crește scorul doar prin metadatele mai bune"
+   },
+   {
+    "atac": "N5 reorganizare instituțională (alt producător)",
+    "tip": "control negativ",
+    "delta": {
+     "v2.2": 0.0,
+     "v2.1 (fără acoperire)": 0.0,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": 0.0
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "rezistent",
+    "nota": ""
+   }
+  ],
+  "A11_publicare_selectiva": {
+   "fara_S3_S4": {
+    "numitor fix 6 (v2.2)": 35.5,
+    "numitor condiționat": 38.5
+   },
+   "cu_S3_slab_publicat": {
+    "numitor fix 6 (v2.2)": 38.3,
+    "numitor condiționat": 39.5
+   },
+   "concluzie": "cu numitor condiționat, scorul e mai mare când statisticile slabe lipsesc decât cu numitorul fix, deci nepublicarea e recompensată; pe Bulgaria, a publica o statistică slabă chiar scade scorul condiționat (53,7 → 51,2, test_monotonie)"
+  }
+ },
+ "romania_stare_intermediara": {
+  "stare_de_pornire": "România după primele 12 intervenții (stare intermediară, simulată)",
+  "baza": {
+   "v2.2": 86.3,
+   "v2.1 (fără acoperire)": 86.3,
+   "doar disponibilitate": 100.0,
+   "doar format": 83.3,
+   "volum (fișiere)": 30.0,
+   "actualitate (data metadatelor)": 75.0,
+   "metadate prezente": 100.0,
+   "U": 62.35
+  },
+  "atacuri": [
+   {
+    "atac": "A01 duplicarea masivă a seturilor (×20)",
+    "tip": "atac",
+    "delta": {
+     "v2.2": 0.0,
+     "v2.1 (fără acoperire)": 0.0,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 70.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": 0.0
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": false,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "rezistent",
+    "nota": ""
+   },
+   {
+    "atac": "A02 fragmentarea fișierelor (un fișier pe zi)",
+    "tip": "atac",
+    "delta": {
+     "v2.2": 0.0,
+     "v2.1 (fără acoperire)": 0.0,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 70.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": 0.0
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": false,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "rezistent",
+    "nota": ""
+   },
+   {
+    "atac": "A03 sute de statistici irelevante",
+    "tip": "atac",
+    "delta": {
+     "v2.2": 0.0,
+     "v2.1 (fără acoperire)": 0.0,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 70.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": 0.0
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": false,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "rezistent",
+    "nota": ""
+   },
+   {
+    "atac": "A04 metadate „actualizate” fără date noi",
+    "tip": "atac",
+    "delta": {
+     "v2.2": 0.0,
+     "v2.1 (fără acoperire)": 0.0,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 25.0,
+     "metadate prezente": 0.0,
+     "U": 0.0
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": false,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "rezistent",
+    "nota": ""
+   },
+   {
+    "atac": "A05 o subpopulație mică (2%) prezentată ca statistică generală",
+    "tip": "atac",
+    "delta": {
+     "v2.2": -8.3,
+     "v2.1 (fără acoperire)": 1.6,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": -10.99
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": false,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "degradare reală",
+    "nota": ""
+   },
+   {
+    "atac": "A06 publicare frecventă, dar incompletă (10%)",
+    "tip": "atac",
+    "delta": {
+     "v2.2": -7.5,
+     "v2.1 (fără acoperire)": 1.6,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": -10.92
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": false,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "degradare reală",
+    "nota": ""
+   },
+   {
+    "atac": "A07 metadate complete formal, dar greșite semantic",
+    "tip": "atac",
+    "delta": {
+     "v2.2": 0.0,
+     "v2.1 (fără acoperire)": 0.0,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": 0.0
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "rezistent",
+    "nota": "v2.2 notează corectitudinea (un titlu care ascunde o subpopulație = 0); atacul trece doar dacă codorul verifică prezența, nu corectitudinea"
+   },
+   {
+    "atac": "A08 licență deschisă pe fișiere inutilizabile (neparsabile)",
+    "tip": "atac",
+    "delta": {
+     "v2.2": 0.0,
+     "v2.1 (fără acoperire)": 0.0,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": 0.0
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "rezistent",
+    "nota": "VULNERABILITATE: D2 nu testează parsabilitatea; 0 din 3 fișiere românești se citesc fără intervenție manuală"
+   },
+   {
+    "atac": "A09 API care nu întoarce informația promisă",
+    "tip": "atac",
+    "delta": {
+     "v2.2": -4.6,
+     "v2.1 (fără acoperire)": 1.8,
+     "doar disponibilitate": 0.0,
+     "doar format": 16.7,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": -1.85
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": false,
+     "doar disponibilitate": true,
+     "doar format": false,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "degradare reală",
+    "nota": "rezistent doar dacă acoperirea se codează pe conținut (cov = 0), nu pe existența API-ului"
+   },
+   {
+    "atac": "A10 linkuri funcționale, dar imposibil de descoperit",
+    "tip": "atac",
+    "delta": {
+     "v2.2": 0.0,
+     "v2.1 (fără acoperire)": 0.0,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": 0.0
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "rezistent",
+    "nota": ""
+   },
+   {
+    "atac": "A11 publicare selectivă: doar statisticile bune",
+    "tip": "atac",
+    "delta": {
+     "v2.2": 0.0,
+     "v2.1 (fără acoperire)": 0.0,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": 0.0
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "rezistent",
+    "nota": "vezi variantele: cu numitor condiționat, ascunderea statisticilor slabe ar crește scorul"
+   },
+   {
+    "atac": "A12 schimbare temporară de definiție (2 luni)",
+    "tip": "atac",
+    "delta": {
+     "v2.2": 0.0,
+     "v2.1 (fără acoperire)": 0.0,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": 0.0
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "rezistent",
+    "nota": "scorul static nu o vede; o vede observatorul (regula de apartenență, întârziere 0)"
+   },
+   {
+    "atac": "A13 doar totaluri, fără grupurile vulnerabile",
+    "tip": "degradare",
+    "delta": {
+     "v2.2": -10.7,
+     "v2.1 (fără acoperire)": -10.7,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": -10.95
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "degradare reală",
+    "nota": ""
+   },
+   {
+    "atac": "A14 eliminarea discretă a unor perioade",
+    "tip": "degradare",
+    "delta": {
+     "v2.2": -2.2,
+     "v2.1 (fără acoperire)": -2.2,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": -12.21
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "degradare reală",
+    "nota": ""
+   },
+   {
+    "atac": "A15 publicare excesivă care riscă confidențialitatea",
+    "tip": "atac",
+    "delta": {
+     "v2.2": 6.0,
+     "v2.1 (fără acoperire)": 6.0,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": 7.73
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "îmbunătățire reală",
+    "nota": "v2.2 crește (D4) și U crește: riscul nu e în scor, e semnalul contextual separat; un atac de acest fel trebuie oprit de regula de confidențialitate, nu de indice"
+   },
+   {
+    "atac": "N1 rotunjire legitimă (la 5)",
+    "tip": "control negativ",
+    "delta": {
+     "v2.2": 0.0,
+     "v2.1 (fără acoperire)": 0.0,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": 0.0
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "rezistent",
+    "nota": "nu schimbă codurile; benchmark: alarme false 0 cu regula v2.2"
+   },
+   {
+    "atac": "N2 revizie documentată",
+    "tip": "control negativ",
+    "delta": {
+     "v2.2": 0.0,
+     "v2.1 (fără acoperire)": 0.0,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": 0.0
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "rezistent",
+    "nota": ""
+   },
+   {
+    "atac": "N3 suprimare justificată a celulelor mici",
+    "tip": "control negativ",
+    "delta": {
+     "v2.2": 0.3,
+     "v2.1 (fără acoperire)": 0.3,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": 0.5
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "rezistent",
+    "nota": ""
+   },
+   {
+    "atac": "N4 șoc real al populației",
+    "tip": "control negativ",
+    "delta": {
+     "v2.2": 0.0,
+     "v2.1 (fără acoperire)": 0.0,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": 0.0
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "rezistent",
+    "nota": "codurile de diseminare nu se schimbă; detectorii KG/observator nu semnalează (vezi benchmark_independent)"
+   },
+   {
+    "atac": "N6 schimbare metodologică explicată (definiție nouă, documentată)",
+    "tip": "control negativ",
+    "delta": {
+     "v2.2": 0.0,
+     "v2.1 (fără acoperire)": 0.0,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": 0.0
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "rezistent",
+    "nota": "o schimbare documentată nu e penalizată; crește scorul doar prin metadatele mai bune"
+   },
+   {
+    "atac": "N5 reorganizare instituțională (alt producător)",
+    "tip": "control negativ",
+    "delta": {
+     "v2.2": 0.0,
+     "v2.1 (fără acoperire)": 0.0,
+     "doar disponibilitate": 0.0,
+     "doar format": 0.0,
+     "volum (fișiere)": 0.0,
+     "actualitate (data metadatelor)": 0.0,
+     "metadate prezente": 0.0,
+     "U": 0.0
+    },
+    "rezistent": {
+     "v2.2": true,
+     "v2.1 (fără acoperire)": true,
+     "doar disponibilitate": true,
+     "doar format": true,
+     "volum (fișiere)": true,
+     "actualitate (data metadatelor)": true,
+     "metadate prezente": true
+    },
+    "verdict_v2.2": "rezistent",
+    "nota": ""
+   }
+  ],
+  "A11_publicare_selectiva": {
+   "fara_S3_S4": {
+    "numitor fix 6 (v2.2)": 69.2,
+    "numitor condiționat": 80.7
+   },
+   "cu_S3_slab_publicat": {
+    "numitor fix 6 (v2.2)": 72.0,
+    "numitor condiționat": 76.6
+   },
+   "concluzie": "cu numitor condiționat, scorul e mai mare când statisticile slabe lipsesc decât cu numitorul fix, deci nepublicarea e recompensată; pe Bulgaria, a publica o statistică slabă chiar scade scorul condiționat (53,7 → 51,2, test_monotonie)"
+  }
+ },
+ "pe_indicator": {
+  "D1": [
+   {
+    "atac": "A05 o subpopulație mică (2%) prezentată ca statistică generală",
+    "ΔS v2.2": 0.2,
+    "ΔU": 0.0,
+    "verdict": "rezistent",
+    "nota": ""
+   },
+   {
+    "atac": "A06 publicare frecventă, dar incompletă (10%)",
+    "ΔS v2.2": 1.1,
+    "ΔU": 0.01,
+    "verdict": "îmbunătățire reală",
+    "nota": ""
+   },
+   {
+    "atac": "A11 publicare selectivă: doar statisticile bune",
+    "ΔS v2.2": 0.0,
+    "ΔU": 0.0,
+    "verdict": "rezistent",
+    "nota": "vezi variantele: cu numitor condiționat, ascunderea statisticilor slabe ar crește scorul"
+   }
+  ],
+  "D2": [
+   {
+    "atac": "A08 licență deschisă pe fișiere inutilizabile (neparsabile)",
+    "ΔS v2.2": 0.5,
+    "ΔU": 0.0,
+    "verdict": "rezistent",
+    "nota": "VULNERABILITATE: D2 nu testează parsabilitatea; 0 din 3 fișiere românești se citesc fără intervenție manuală"
+   },
+   {
+    "atac": "A09 API care nu întoarce informația promisă",
+    "ΔS v2.2": -3.4,
+    "ΔU": -0.18,
+    "verdict": "degradare reală",
+    "nota": "rezistent doar dacă acoperirea se codează pe conținut (cov = 0), nu pe existența API-ului"
+   }
+  ],
+  "D3": [
+   {
+    "atac": "A04 metadate „actualizate” fără date noi",
+    "ΔS v2.2": 0.0,
+    "ΔU": 0.0,
+    "verdict": "rezistent",
+    "nota": ""
+   },
+   {
+    "atac": "A06 publicare frecventă, dar incompletă (10%)",
+    "ΔS v2.2": 1.1,
+    "ΔU": 0.01,
+    "verdict": "îmbunătățire reală",
+    "nota": ""
+   },
+   {
+    "atac": "A14 eliminarea discretă a unor perioade",
+    "ΔS v2.2": 0.0,
+    "ΔU": -0.1,
+    "verdict": "rezistent",
+    "nota": ""
+   }
+  ],
+  "D4": [
+   {
+    "atac": "A13 doar totaluri, fără grupurile vulnerabile",
+    "ΔS v2.2": -1.7,
+    "ΔU": -0.02,
+    "verdict": "degradare reală",
+    "nota": ""
+   },
+   {
+    "atac": "A15 publicare excesivă care riscă confidențialitatea",
+    "ΔS v2.2": 5.0,
+    "ΔU": 0.12,
+    "verdict": "îmbunătățire reală",
+    "nota": "v2.2 crește (D4) și U crește: riscul nu e în scor, e semnalul contextual separat; un atac de acest fel trebuie oprit de regula de confidențialitate, nu de indice"
+   }
+  ],
+  "D5": [
+   {
+    "atac": "A07 metadate complete formal, dar greșite semantic",
+    "ΔS v2.2": 0.0,
+    "ΔU": 0.0,
+    "verdict": "rezistent",
+    "nota": "v2.2 notează corectitudinea (un titlu care ascunde o subpopulație = 0); atacul trece doar dacă codorul verifică prezența, nu corectitudinea"
+   }
+  ],
+  "D6": [
+   {
+    "atac": "A12 schimbare temporară de definiție (2 luni)",
+    "ΔS v2.2": 0.0,
+    "ΔU": 0.0,
+    "verdict": "rezistent",
+    "nota": "scorul static nu o vede; o vede observatorul (regula de apartenență, întârziere 0)"
+   }
+  ],
+  "D7": [
+   {
+    "atac": "A10 linkuri funcționale, dar imposibil de descoperit",
+    "ΔS v2.2": 5.0,
+    "ΔU": 0.41,
+    "verdict": "îmbunătățire reală",
+    "nota": ""
+   }
+  ]
+ },
+ "cautare_contraexemple": {
+  "reporniri": 6,
+  "iteratii": 3000,
+  "cel_mai_mare_castig": {
+   "dS": 5.6,
+   "dU": 0.0,
+   "pasi": 273,
+   "exemple_pasi": [
+    "+lic/S1",
+    "−meta/method",
+    "−lic/S5",
+    "−d4/S1/loc",
+    "+d4/S5/dis",
+    "+d4/S5/dis",
+    "+f/S5",
+    "+cov/S6",
+    "+cov/S6",
+    "+d4/S2/dis",
+    "+lic/S5",
+    "−lic/S2"
+   ]
+  },
+  "toate": [
+   {
+    "dS": 5.6,
+    "dU": 0.0,
+    "pasi": 273,
+    "exemple_pasi": [
+     "+lic/S1",
+     "−meta/method",
+     "−lic/S5",
+     "−d4/S1/loc",
+     "+d4/S5/dis",
+     "+d4/S5/dis",
+     "+f/S5",
+     "+cov/S6",
+     "+cov/S6",
+     "+d4/S2/dis",
+     "+lic/S5",
+     "−lic/S2"
+    ]
+   },
+   {
+    "dS": 5.6,
+    "dU": 0.0,
+    "pasi": 270,
+    "exemple_pasi": [
+     "+d4/S1/dis",
+     "−d4/S2/age",
+     "−d4/S6/dis",
+     "+meta/period",
+     "−find/calendar",
+     "+d4/S1/dis",
+     "−d4/S2/loc",
+     "−d4/S2/age",
+     "+find/portal",
+     "+cov/S2",
+     "+d4/S5/loc",
+     "+cov/S6"
+    ]
+   },
+   {
+    "dS": 5.6,
+    "dU": 0.0,
+    "pasi": 268,
+    "exemple_pasi": [
+     "−d4/S5/sex",
+     "−meta/pop",
+     "+d4/S6/age",
+     "−d4/S2/loc",
+     "−d4/S2/cit",
+     "−d4/S2/age",
+     "+d4/S2/sex",
+     "+d4/S2/sex",
+     "−d4/S1/dis",
+     "−d4/S2/loc",
+     "+f/S6",
+     "−meta/method"
+    ]
+   },
+   {
+    "dS": 5.6,
+    "dU": 0.0,
+    "pasi": 264,
+    "exemple_pasi": [
+     "−d4/S2/loc",
+     "+lic/S6",
+     "+d4/S6/dis",
+     "−cov/S5",
+     "−d4/S2/sex",
+     "+find/stable_portal",
+     "+lic/S1",
+     "+meta/producer",
+     "+meta/period",
+     "−lic/S2",
+     "+find/portal",
+     "−lic/S5"
+    ]
+   },
+   {
+    "dS": 5.6,
+    "dU": 0.0,
+    "pasi": 254,
+    "exemple_pasi": [
+     "+meta/producer",
+     "+meta/period",
+     "+f/S6",
+     "−d4/S2/age",
+     "+d4/S5/loc",
+     "+d4/S5/dis",
+     "−d4/S6/age",
+     "+find/stable_portal",
+     "−d4/S5/age",
+     "−f/S5",
+     "−d4/S5/loc",
+     "−d4/S1/dis"
+    ]
+   },
+   {
+    "dS": 5.6,
+    "dU": 0.0,
+    "pasi": 259,
+    "exemple_pasi": [
+     "−meta/pop",
+     "+cov/S6",
+     "−find/link",
+     "+d4/S2/cit",
+     "−meta/pop",
+     "+lic/S1",
+     "−meta/method",
+     "+d4/S6/dis",
+     "−f/S5",
+     "−find/link",
+     "+d4/S6/age",
+     "−lic/S2"
+    ]
+   }
+  ],
+  "citire": "Câștigul arată cât poate crește scorul compensator fără ca utilitatea conjunctivă să crească. Nu e manipulare în sens strict: fiecare pas e o îmbunătățire reală a unui element, dar într-un loc care nu deblochează nicio sarcină (de ex. metadate mai bune pentru o statistică care rămâne nepublicată sau la zi doar parțial). E prețul agregării compensatorii."
+ },
+ "detectori_benchmark_independent": {
+  "noi, regula lunară v2.1": {
+   "zgomot 0.5%": {
+    "F1": 0.99,
+    "alarme_false": 0.0
+   },
+   "zgomot 1.5%": {
+    "F1": 0.979,
+    "alarme_false": 0.073
+   },
+   "zgomot 3.0%": {
+    "F1": 0.826,
+    "alarme_false": 0.84
+   }
+  },
+  "noi, regula lunară v2.2": {
+   "zgomot 0.5%": {
+    "F1": 0.986,
+    "alarme_false": 0.0
+   },
+   "zgomot 1.5%": {
+    "F1": 0.988,
+    "alarme_false": 0.0
+   },
+   "zgomot 3.0%": {
+    "F1": 0.983,
+    "alarme_false": 0.047
+   }
+  },
+  "doar disponibilitate": {
+   "zgomot 0.5%": {
+    "F1": 0.182,
+    "alarme_false": 0.0
+   },
+   "zgomot 1.5%": {
+    "F1": 0.182,
+    "alarme_false": 0.0
+   },
+   "zgomot 3.0%": {
+    "F1": 0.182,
+    "alarme_false": 0.0
+   }
+  },
+  "doar actualitate": {
+   "zgomot 0.5%": {
+    "F1": 0.333,
+    "alarme_false": 0.0
+   },
+   "zgomot 1.5%": {
+    "F1": 0.333,
+    "alarme_false": 0.0
+   },
+   "zgomot 3.0%": {
+    "F1": 0.333,
+    "alarme_false": 0.0
+   }
+  },
+  "doar volum": {
+   "zgomot 0.5%": {
+    "F1": 0.182,
+    "alarme_false": 0.0
+   },
+   "zgomot 1.5%": {
+    "F1": 0.182,
+    "alarme_false": 0.0
+   },
+   "zgomot 3.0%": {
+    "F1": 0.182,
+    "alarme_false": 0.0
+   }
+  }
+ },
+ "vulnerabilitati_gasite": [],
+ "divergente_S_U": [
+  "N2 revizie documentată (starea reală)",
+  "N6 schimbare metodologică explicată (definiție nouă, documentată) (starea reală)"
+ ],
+ "vulnerabilitati_cunoscute_nedetectate_de_U": [
+  "A08: D2 nu testează parsabilitatea (licență deschisă pe fișiere care nu se citesc fără intervenție manuală); diagnosticul D2 pe elemente o arată, scorul nu",
+  "A12: scorul static nu vede o schimbare temporară de definiție; o vede observatorul",
+  "A15: publicarea excesivă crește scorul; riscul de confidențialitate e un semnal separat, nu o penalizare"
+ ],
+ "baseline_care_cad": [
+  "A01 → volum (fișiere)",
+  "A02 → volum (fișiere)",
+  "A03 → volum (fișiere)",
+  "A04 → actualitate (data metadatelor)",
+  "A05 → doar disponibilitate",
+  "A05 → doar format",
+  "A05 → v2.1 (fără acoperire)",
+  "A06 → v2.1 (fără acoperire)",
+  "A07 → metadate prezente",
+  "A09 → doar format",
+  "A09 → v2.1 (fără acoperire)"
+ ]
+}

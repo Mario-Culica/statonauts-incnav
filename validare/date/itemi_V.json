@@ -1,0 +1,1994 @@
+[
+ {
+  "id": "V-EX-loc",
+  "sarcina": "V",
+  "set": "antrenament",
+  "tara": "Eurostat (exercițiu)",
+  "cod_tara": "EX",
+  "statistica": "S1 Cereri de azil (flux), setul migr_asyappctzm",
+  "url_canal": "https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctzm/default/table",
+  "element": "Defalcarea „Localizare subnațională” în migr_asyappctzm",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ],
+  "raspuns_exercitiu": "nu (0)",
+  "explicatie_exercitiu": "Setul e la nivel de țară, fără regiuni sau județe, deci „nu”."
+ },
+ {
+  "id": "V-EX-age",
+  "sarcina": "V",
+  "set": "antrenament",
+  "tara": "Eurostat (exercițiu)",
+  "cod_tara": "EX",
+  "statistica": "S1 Cereri de azil (flux), setul migr_asyappctzm",
+  "url_canal": "https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctzm/default/table",
+  "element": "Defalcarea „Vârstă pe clase standard (Eurostat)” în migr_asyappctzm",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ],
+  "raspuns_exercitiu": "da (1)",
+  "explicatie_exercitiu": "Clasele <14, 14–17, 18–34, 35–64, 65+ sunt chiar clasele standard, deci „da”."
+ },
+ {
+  "id": "V-EX-cit",
+  "sarcina": "V",
+  "set": "antrenament",
+  "tara": "Eurostat (exercițiu)",
+  "cod_tara": "EX",
+  "statistica": "S1 Cereri de azil (flux), setul migr_asyappctzm",
+  "url_canal": "https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctzm/default/table",
+  "element": "Defalcarea „Cetățenie / țară de origine” în migr_asyappctzm",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ],
+  "raspuns_exercitiu": "da (1)",
+  "explicatie_exercitiu": "Setul are dimensiunea citizen (țara de cetățenie), deci „da”."
+ },
+ {
+  "id": "V-EX-lic",
+  "sarcina": "V",
+  "set": "antrenament",
+  "tara": "Eurostat (exercițiu)",
+  "cod_tara": "EX",
+  "statistica": "S1 Cereri de azil (flux), setul migr_asyappctzm",
+  "url_canal": "https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctzm/default/table",
+  "element": "Licența de reutilizare a setului Eurostat migr_asyappctzm",
+  "optiuni": [
+   "da, licență deschisă declarată",
+   "nu, nicio licență deschisă",
+   "necunoscut",
+   "temporar inaccesibil"
+  ],
+  "raspuns_exercitiu": "da, licență deschisă declarată",
+  "explicatie_exercitiu": "Eurostat publică datele sub licența CC BY 4.0 (politica de reutilizare Eurostat), deci „da”."
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S1 Cereri de azil (flux)",
+  "url_canal": "https://data.gov.ro/dataset/luna-octombrie-2026-protectie-temporara-si-solicitari-azil",
+  "fisier_local": "data/team4/IGI/5_data_gov_ro_XLSX/2026-11-13_luna-septembrie-2026-protectie-temporara-si-solicitari-azil__luna_septembrie-2026.xlsx",
+  "pasaj": "Fișierul XLSX lunar (sept. 2026), foaia „CA”: coloanele Sex și Interval varsta; nu există coloană de cetățenie sau de județ. Licența apare pe pagina setului de pe data.gov.ro.",
+  "id": "V-RO-S1-cov",
+  "element": "Ce parte din populația statisticii acoperă publicarea structurată (fișierul de date)?",
+  "optiuni": [
+   "toată populația statisticii",
+   "o parte din populație (de ex. doar o cetățenie)",
+   "alt concept (de ex. flux în loc de stoc)",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S1 Cereri de azil (flux)",
+  "url_canal": "https://data.gov.ro/dataset/luna-octombrie-2026-protectie-temporara-si-solicitari-azil",
+  "fisier_local": "data/team4/IGI/5_data_gov_ro_XLSX/2026-11-13_luna-septembrie-2026-protectie-temporara-si-solicitari-azil__luna_septembrie-2026.xlsx",
+  "pasaj": "Fișierul XLSX lunar (sept. 2026), foaia „CA”: coloanele Sex și Interval varsta; nu există coloană de cetățenie sau de județ. Licența apare pe pagina setului de pe data.gov.ro.",
+  "id": "V-RO-S1-lic",
+  "element": "Licența de reutilizare a publicării structurate (sau a celei principale)",
+  "optiuni": [
+   "da, licență deschisă declarată",
+   "nu, nicio licență deschisă",
+   "necunoscut",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S1 Cereri de azil (flux)",
+  "url_canal": "https://data.gov.ro/dataset/luna-octombrie-2026-protectie-temporara-si-solicitari-azil",
+  "fisier_local": "data/team4/IGI/5_data_gov_ro_XLSX/2026-11-13_luna-septembrie-2026-protectie-temporara-si-solicitari-azil__luna_septembrie-2026.xlsx",
+  "pasaj": "Fișierul XLSX lunar (sept. 2026), foaia „CA”: coloanele Sex și Interval varsta; nu există coloană de cetățenie sau de județ. Licența apare pe pagina setului de pe data.gov.ro.",
+  "id": "V-RO-S1-sex",
+  "element": "Defalcarea „Sex” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S1 Cereri de azil (flux)",
+  "url_canal": "https://data.gov.ro/dataset/luna-octombrie-2026-protectie-temporara-si-solicitari-azil",
+  "fisier_local": "data/team4/IGI/5_data_gov_ro_XLSX/2026-11-13_luna-septembrie-2026-protectie-temporara-si-solicitari-azil__luna_septembrie-2026.xlsx",
+  "pasaj": "Fișierul XLSX lunar (sept. 2026), foaia „CA”: coloanele Sex și Interval varsta; nu există coloană de cetățenie sau de județ. Licența apare pe pagina setului de pe data.gov.ro.",
+  "id": "V-RO-S1-age",
+  "element": "Defalcarea „Vârstă pe clase standard (Eurostat)” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S1 Cereri de azil (flux)",
+  "url_canal": "https://data.gov.ro/dataset/luna-octombrie-2026-protectie-temporara-si-solicitari-azil",
+  "fisier_local": "data/team4/IGI/5_data_gov_ro_XLSX/2026-11-13_luna-septembrie-2026-protectie-temporara-si-solicitari-azil__luna_septembrie-2026.xlsx",
+  "pasaj": "Fișierul XLSX lunar (sept. 2026), foaia „CA”: coloanele Sex și Interval varsta; nu există coloană de cetățenie sau de județ. Licența apare pe pagina setului de pe data.gov.ro.",
+  "id": "V-RO-S1-cit",
+  "element": "Defalcarea „Cetățenie / țară de origine” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S1 Cereri de azil (flux)",
+  "url_canal": "https://data.gov.ro/dataset/luna-octombrie-2026-protectie-temporara-si-solicitari-azil",
+  "fisier_local": "data/team4/IGI/5_data_gov_ro_XLSX/2026-11-13_luna-septembrie-2026-protectie-temporara-si-solicitari-azil__luna_septembrie-2026.xlsx",
+  "pasaj": "Fișierul XLSX lunar (sept. 2026), foaia „CA”: coloanele Sex și Interval varsta; nu există coloană de cetățenie sau de județ. Licența apare pe pagina setului de pe data.gov.ro.",
+  "id": "V-RO-S1-loc",
+  "element": "Defalcarea „Localizare subnațională” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S1 Cereri de azil (flux)",
+  "url_canal": "https://data.gov.ro/dataset/luna-octombrie-2026-protectie-temporara-si-solicitari-azil",
+  "fisier_local": "data/team4/IGI/5_data_gov_ro_XLSX/2026-11-13_luna-septembrie-2026-protectie-temporara-si-solicitari-azil__luna_septembrie-2026.xlsx",
+  "pasaj": "Fișierul XLSX lunar (sept. 2026), foaia „CA”: coloanele Sex și Interval varsta; nu există coloană de cetățenie sau de județ. Licența apare pe pagina setului de pe data.gov.ro.",
+  "id": "V-RO-S1-dis",
+  "element": "Defalcarea „Dizabilitate” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S1 Cereri de azil (flux)",
+  "url_canal": "https://data.gov.ro/dataset/luna-octombrie-2026-protectie-temporara-si-solicitari-azil",
+  "fisier_local": "data/team4/IGI/5_data_gov_ro_XLSX/2026-11-13_luna-septembrie-2026-protectie-temporara-si-solicitari-azil__luna_septembrie-2026.xlsx",
+  "pasaj": "Fișierul XLSX lunar (sept. 2026), foaia „CA”: coloanele Sex și Interval varsta; nu există coloană de cetățenie sau de județ. Licența apare pe pagina setului de pe data.gov.ro.",
+  "id": "V-RO-S1-lag",
+  "element": "Întârzierea ultimei publicări față de sfârșitul perioadei de referință (periodicitate cerută: lunar, prag 30 de zile)",
+  "optiuni": [
+   "≤ 30 de zile",
+   "31–60 de zile",
+   "61–90 de zile",
+   "peste 90 de zile",
+   "nicio publicare în fereastră",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S1 Cereri de azil (flux)",
+  "url_canal": "https://data.gov.ro/dataset/luna-octombrie-2026-protectie-temporara-si-solicitari-azil",
+  "fisier_local": "data/team4/IGI/5_data_gov_ro_XLSX/2026-11-13_luna-septembrie-2026-protectie-temporara-si-solicitari-azil__luna_septembrie-2026.xlsx",
+  "pasaj": "Fișierul XLSX lunar (sept. 2026), foaia „CA”: coloanele Sex și Interval varsta; nu există coloană de cetățenie sau de județ. Licența apare pe pagina setului de pe data.gov.ro.",
+  "id": "V-RO-S1-reg",
+  "element": "Câte din cele 24 perioade (lunar) din nov. 2024–oct. 2026 au o publicare națională",
+  "optiuni": [
+   "toate perioadele",
+   "cel puțin trei sferturi",
+   "între un sfert și trei sferturi",
+   "sub un sfert",
+   "niciuna",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S2 Decizii în primă instanță",
+  "url_canal": "https://igi.mai.gov.ro/wp-content/uploads/2025/04/Evaluare.pdf",
+  "fisier_local": "data/team4/IGI/2_Analize_anuale/Evaluare.pdf",
+  "pasaj": "Evaluarea IGI 2024, pagina 9: „1.932 cereri soluționate · 724 soluționate pozitiv · 242 statut de refugiat · 482 protecție subsidiară”. Pe site, subsolul spune „Copyright © DGCTI”.",
+  "pagina": 9,
+  "id": "V-RO-S2-cov",
+  "element": "Ce parte din populația statisticii acoperă publicarea structurată (fișierul de date)?",
+  "optiuni": [
+   "toată populația statisticii",
+   "o parte din populație (de ex. doar o cetățenie)",
+   "alt concept (de ex. flux în loc de stoc)",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S2 Decizii în primă instanță",
+  "url_canal": "https://igi.mai.gov.ro/wp-content/uploads/2025/04/Evaluare.pdf",
+  "fisier_local": "data/team4/IGI/2_Analize_anuale/Evaluare.pdf",
+  "pasaj": "Evaluarea IGI 2024, pagina 9: „1.932 cereri soluționate · 724 soluționate pozitiv · 242 statut de refugiat · 482 protecție subsidiară”. Pe site, subsolul spune „Copyright © DGCTI”.",
+  "pagina": 9,
+  "id": "V-RO-S2-lic",
+  "element": "Licența de reutilizare a publicării structurate (sau a celei principale)",
+  "optiuni": [
+   "da, licență deschisă declarată",
+   "nu, nicio licență deschisă",
+   "necunoscut",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S2 Decizii în primă instanță",
+  "url_canal": "https://igi.mai.gov.ro/wp-content/uploads/2025/04/Evaluare.pdf",
+  "fisier_local": "data/team4/IGI/2_Analize_anuale/Evaluare.pdf",
+  "pasaj": "Evaluarea IGI 2024, pagina 9: „1.932 cereri soluționate · 724 soluționate pozitiv · 242 statut de refugiat · 482 protecție subsidiară”. Pe site, subsolul spune „Copyright © DGCTI”.",
+  "pagina": 9,
+  "id": "V-RO-S2-sex",
+  "element": "Defalcarea „Sex” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S2 Decizii în primă instanță",
+  "url_canal": "https://igi.mai.gov.ro/wp-content/uploads/2025/04/Evaluare.pdf",
+  "fisier_local": "data/team4/IGI/2_Analize_anuale/Evaluare.pdf",
+  "pasaj": "Evaluarea IGI 2024, pagina 9: „1.932 cereri soluționate · 724 soluționate pozitiv · 242 statut de refugiat · 482 protecție subsidiară”. Pe site, subsolul spune „Copyright © DGCTI”.",
+  "pagina": 9,
+  "id": "V-RO-S2-age",
+  "element": "Defalcarea „Vârstă pe clase standard (Eurostat)” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S2 Decizii în primă instanță",
+  "url_canal": "https://igi.mai.gov.ro/wp-content/uploads/2025/04/Evaluare.pdf",
+  "fisier_local": "data/team4/IGI/2_Analize_anuale/Evaluare.pdf",
+  "pasaj": "Evaluarea IGI 2024, pagina 9: „1.932 cereri soluționate · 724 soluționate pozitiv · 242 statut de refugiat · 482 protecție subsidiară”. Pe site, subsolul spune „Copyright © DGCTI”.",
+  "pagina": 9,
+  "id": "V-RO-S2-cit",
+  "element": "Defalcarea „Cetățenie / țară de origine” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S2 Decizii în primă instanță",
+  "url_canal": "https://igi.mai.gov.ro/wp-content/uploads/2025/04/Evaluare.pdf",
+  "fisier_local": "data/team4/IGI/2_Analize_anuale/Evaluare.pdf",
+  "pasaj": "Evaluarea IGI 2024, pagina 9: „1.932 cereri soluționate · 724 soluționate pozitiv · 242 statut de refugiat · 482 protecție subsidiară”. Pe site, subsolul spune „Copyright © DGCTI”.",
+  "pagina": 9,
+  "id": "V-RO-S2-loc",
+  "element": "Defalcarea „Localizare subnațională” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S2 Decizii în primă instanță",
+  "url_canal": "https://igi.mai.gov.ro/wp-content/uploads/2025/04/Evaluare.pdf",
+  "fisier_local": "data/team4/IGI/2_Analize_anuale/Evaluare.pdf",
+  "pasaj": "Evaluarea IGI 2024, pagina 9: „1.932 cereri soluționate · 724 soluționate pozitiv · 242 statut de refugiat · 482 protecție subsidiară”. Pe site, subsolul spune „Copyright © DGCTI”.",
+  "pagina": 9,
+  "id": "V-RO-S2-dis",
+  "element": "Defalcarea „Dizabilitate” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S2 Decizii în primă instanță",
+  "url_canal": "https://igi.mai.gov.ro/wp-content/uploads/2025/04/Evaluare.pdf",
+  "fisier_local": "data/team4/IGI/2_Analize_anuale/Evaluare.pdf",
+  "pasaj": "Evaluarea IGI 2024, pagina 9: „1.932 cereri soluționate · 724 soluționate pozitiv · 242 statut de refugiat · 482 protecție subsidiară”. Pe site, subsolul spune „Copyright © DGCTI”.",
+  "pagina": 9,
+  "id": "V-RO-S2-lag",
+  "element": "Întârzierea ultimei publicări față de sfârșitul perioadei de referință (periodicitate cerută: trimestrial, prag 45 de zile)",
+  "optiuni": [
+   "≤ 45 de zile",
+   "46–90 de zile",
+   "91–135 de zile",
+   "peste 135 de zile",
+   "nicio publicare în fereastră",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S2 Decizii în primă instanță",
+  "url_canal": "https://igi.mai.gov.ro/wp-content/uploads/2025/04/Evaluare.pdf",
+  "fisier_local": "data/team4/IGI/2_Analize_anuale/Evaluare.pdf",
+  "pasaj": "Evaluarea IGI 2024, pagina 9: „1.932 cereri soluționate · 724 soluționate pozitiv · 242 statut de refugiat · 482 protecție subsidiară”. Pe site, subsolul spune „Copyright © DGCTI”.",
+  "pagina": 9,
+  "id": "V-RO-S2-reg",
+  "element": "Câte din cele 8 perioade (trimestrial) din nov. 2024–oct. 2026 au o publicare națională",
+  "optiuni": [
+   "toate perioadele",
+   "cel puțin trei sferturi",
+   "între un sfert și trei sferturi",
+   "sub un sfert",
+   "niciuna",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S5 Protecție temporară",
+  "url_canal": "https://data.gov.ro/dataset/luna-octombrie-2026-protectie-temporara-si-solicitari-azil",
+  "fisier_local": "data/team4/IGI/5_data_gov_ro_XLSX/2026-11-13_luna-septembrie-2026-protectie-temporara-si-solicitari-azil__luna_septembrie-2026.xlsx",
+  "pasaj": "Fișierul XLSX lunar (sept. 2026), foaia „PT”: coloanele Sex și Interval varsta.",
+  "id": "V-RO-S5-cov",
+  "element": "Ce parte din populația statisticii acoperă publicarea structurată (fișierul de date)?",
+  "optiuni": [
+   "toată populația statisticii",
+   "o parte din populație (de ex. doar o cetățenie)",
+   "alt concept (de ex. flux în loc de stoc)",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S5 Protecție temporară",
+  "url_canal": "https://data.gov.ro/dataset/luna-octombrie-2026-protectie-temporara-si-solicitari-azil",
+  "fisier_local": "data/team4/IGI/5_data_gov_ro_XLSX/2026-11-13_luna-septembrie-2026-protectie-temporara-si-solicitari-azil__luna_septembrie-2026.xlsx",
+  "pasaj": "Fișierul XLSX lunar (sept. 2026), foaia „PT”: coloanele Sex și Interval varsta.",
+  "id": "V-RO-S5-lic",
+  "element": "Licența de reutilizare a publicării structurate (sau a celei principale)",
+  "optiuni": [
+   "da, licență deschisă declarată",
+   "nu, nicio licență deschisă",
+   "necunoscut",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S5 Protecție temporară",
+  "url_canal": "https://data.gov.ro/dataset/luna-octombrie-2026-protectie-temporara-si-solicitari-azil",
+  "fisier_local": "data/team4/IGI/5_data_gov_ro_XLSX/2026-11-13_luna-septembrie-2026-protectie-temporara-si-solicitari-azil__luna_septembrie-2026.xlsx",
+  "pasaj": "Fișierul XLSX lunar (sept. 2026), foaia „PT”: coloanele Sex și Interval varsta.",
+  "id": "V-RO-S5-sex",
+  "element": "Defalcarea „Sex” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S5 Protecție temporară",
+  "url_canal": "https://data.gov.ro/dataset/luna-octombrie-2026-protectie-temporara-si-solicitari-azil",
+  "fisier_local": "data/team4/IGI/5_data_gov_ro_XLSX/2026-11-13_luna-septembrie-2026-protectie-temporara-si-solicitari-azil__luna_septembrie-2026.xlsx",
+  "pasaj": "Fișierul XLSX lunar (sept. 2026), foaia „PT”: coloanele Sex și Interval varsta.",
+  "id": "V-RO-S5-age",
+  "element": "Defalcarea „Vârstă pe clase standard (Eurostat)” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S5 Protecție temporară",
+  "url_canal": "https://data.gov.ro/dataset/luna-octombrie-2026-protectie-temporara-si-solicitari-azil",
+  "fisier_local": "data/team4/IGI/5_data_gov_ro_XLSX/2026-11-13_luna-septembrie-2026-protectie-temporara-si-solicitari-azil__luna_septembrie-2026.xlsx",
+  "pasaj": "Fișierul XLSX lunar (sept. 2026), foaia „PT”: coloanele Sex și Interval varsta.",
+  "id": "V-RO-S5-cit",
+  "element": "Defalcarea „Cetățenie / țară de origine” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S5 Protecție temporară",
+  "url_canal": "https://data.gov.ro/dataset/luna-octombrie-2026-protectie-temporara-si-solicitari-azil",
+  "fisier_local": "data/team4/IGI/5_data_gov_ro_XLSX/2026-11-13_luna-septembrie-2026-protectie-temporara-si-solicitari-azil__luna_septembrie-2026.xlsx",
+  "pasaj": "Fișierul XLSX lunar (sept. 2026), foaia „PT”: coloanele Sex și Interval varsta.",
+  "id": "V-RO-S5-loc",
+  "element": "Defalcarea „Localizare subnațională” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S5 Protecție temporară",
+  "url_canal": "https://data.gov.ro/dataset/luna-octombrie-2026-protectie-temporara-si-solicitari-azil",
+  "fisier_local": "data/team4/IGI/5_data_gov_ro_XLSX/2026-11-13_luna-septembrie-2026-protectie-temporara-si-solicitari-azil__luna_septembrie-2026.xlsx",
+  "pasaj": "Fișierul XLSX lunar (sept. 2026), foaia „PT”: coloanele Sex și Interval varsta.",
+  "id": "V-RO-S5-dis",
+  "element": "Defalcarea „Dizabilitate” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S5 Protecție temporară",
+  "url_canal": "https://data.gov.ro/dataset/luna-octombrie-2026-protectie-temporara-si-solicitari-azil",
+  "fisier_local": "data/team4/IGI/5_data_gov_ro_XLSX/2026-11-13_luna-septembrie-2026-protectie-temporara-si-solicitari-azil__luna_septembrie-2026.xlsx",
+  "pasaj": "Fișierul XLSX lunar (sept. 2026), foaia „PT”: coloanele Sex și Interval varsta.",
+  "id": "V-RO-S5-lag",
+  "element": "Întârzierea ultimei publicări față de sfârșitul perioadei de referință (periodicitate cerută: lunar, prag 30 de zile)",
+  "optiuni": [
+   "≤ 30 de zile",
+   "31–60 de zile",
+   "61–90 de zile",
+   "peste 90 de zile",
+   "nicio publicare în fereastră",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S5 Protecție temporară",
+  "url_canal": "https://data.gov.ro/dataset/luna-octombrie-2026-protectie-temporara-si-solicitari-azil",
+  "fisier_local": "data/team4/IGI/5_data_gov_ro_XLSX/2026-11-13_luna-septembrie-2026-protectie-temporara-si-solicitari-azil__luna_septembrie-2026.xlsx",
+  "pasaj": "Fișierul XLSX lunar (sept. 2026), foaia „PT”: coloanele Sex și Interval varsta.",
+  "id": "V-RO-S5-reg",
+  "element": "Câte din cele 24 perioade (lunar) din nov. 2024–oct. 2026 au o publicare națională",
+  "optiuni": [
+   "toate perioadele",
+   "cel puțin trei sferturi",
+   "între un sfert și trei sferturi",
+   "sub un sfert",
+   "niciuna",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S6 Apatrizi (stoc)",
+  "url_canal": "https://www.recensamantromania.ro/wp-content/uploads/2023/05/Tabel-1.18.xls",
+  "fisier_local": "data/team4/INS_TEMPO/recensamant_2021/Tabel-1.18_populatie_dupa_cetatenie.xls",
+  "pasaj": "Tabelul 1.18 al recensământului: coloana „Apatrid”, pe trei blocuri (total, masculin, feminin) și pe rânduri: macroregiuni, regiuni, județe. Nu are vârstă.",
+  "id": "V-RO-S6-cov",
+  "element": "Ce parte din populația statisticii acoperă publicarea structurată (fișierul de date)?",
+  "optiuni": [
+   "toată populația statisticii",
+   "o parte din populație (de ex. doar o cetățenie)",
+   "alt concept (de ex. flux în loc de stoc)",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S6 Apatrizi (stoc)",
+  "url_canal": "https://www.recensamantromania.ro/wp-content/uploads/2023/05/Tabel-1.18.xls",
+  "fisier_local": "data/team4/INS_TEMPO/recensamant_2021/Tabel-1.18_populatie_dupa_cetatenie.xls",
+  "pasaj": "Tabelul 1.18 al recensământului: coloana „Apatrid”, pe trei blocuri (total, masculin, feminin) și pe rânduri: macroregiuni, regiuni, județe. Nu are vârstă.",
+  "id": "V-RO-S6-lic",
+  "element": "Licența de reutilizare a publicării structurate (sau a celei principale)",
+  "optiuni": [
+   "da, licență deschisă declarată",
+   "nu, nicio licență deschisă",
+   "necunoscut",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S6 Apatrizi (stoc)",
+  "url_canal": "https://www.recensamantromania.ro/wp-content/uploads/2023/05/Tabel-1.18.xls",
+  "fisier_local": "data/team4/INS_TEMPO/recensamant_2021/Tabel-1.18_populatie_dupa_cetatenie.xls",
+  "pasaj": "Tabelul 1.18 al recensământului: coloana „Apatrid”, pe trei blocuri (total, masculin, feminin) și pe rânduri: macroregiuni, regiuni, județe. Nu are vârstă.",
+  "id": "V-RO-S6-sex",
+  "element": "Defalcarea „Sex” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S6 Apatrizi (stoc)",
+  "url_canal": "https://www.recensamantromania.ro/wp-content/uploads/2023/05/Tabel-1.18.xls",
+  "fisier_local": "data/team4/INS_TEMPO/recensamant_2021/Tabel-1.18_populatie_dupa_cetatenie.xls",
+  "pasaj": "Tabelul 1.18 al recensământului: coloana „Apatrid”, pe trei blocuri (total, masculin, feminin) și pe rânduri: macroregiuni, regiuni, județe. Nu are vârstă.",
+  "id": "V-RO-S6-age",
+  "element": "Defalcarea „Vârstă pe clase standard (Eurostat)” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S6 Apatrizi (stoc)",
+  "url_canal": "https://www.recensamantromania.ro/wp-content/uploads/2023/05/Tabel-1.18.xls",
+  "fisier_local": "data/team4/INS_TEMPO/recensamant_2021/Tabel-1.18_populatie_dupa_cetatenie.xls",
+  "pasaj": "Tabelul 1.18 al recensământului: coloana „Apatrid”, pe trei blocuri (total, masculin, feminin) și pe rânduri: macroregiuni, regiuni, județe. Nu are vârstă.",
+  "id": "V-RO-S6-cit",
+  "element": "Defalcarea „Cetățenie / țară de origine” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S6 Apatrizi (stoc)",
+  "url_canal": "https://www.recensamantromania.ro/wp-content/uploads/2023/05/Tabel-1.18.xls",
+  "fisier_local": "data/team4/INS_TEMPO/recensamant_2021/Tabel-1.18_populatie_dupa_cetatenie.xls",
+  "pasaj": "Tabelul 1.18 al recensământului: coloana „Apatrid”, pe trei blocuri (total, masculin, feminin) și pe rânduri: macroregiuni, regiuni, județe. Nu are vârstă.",
+  "id": "V-RO-S6-loc",
+  "element": "Defalcarea „Localizare subnațională” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S6 Apatrizi (stoc)",
+  "url_canal": "https://www.recensamantromania.ro/wp-content/uploads/2023/05/Tabel-1.18.xls",
+  "fisier_local": "data/team4/INS_TEMPO/recensamant_2021/Tabel-1.18_populatie_dupa_cetatenie.xls",
+  "pasaj": "Tabelul 1.18 al recensământului: coloana „Apatrid”, pe trei blocuri (total, masculin, feminin) și pe rânduri: macroregiuni, regiuni, județe. Nu are vârstă.",
+  "id": "V-RO-S6-dis",
+  "element": "Defalcarea „Dizabilitate” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S6 Apatrizi (stoc)",
+  "url_canal": "https://www.recensamantromania.ro/wp-content/uploads/2023/05/Tabel-1.18.xls",
+  "fisier_local": "data/team4/INS_TEMPO/recensamant_2021/Tabel-1.18_populatie_dupa_cetatenie.xls",
+  "pasaj": "Tabelul 1.18 al recensământului: coloana „Apatrid”, pe trei blocuri (total, masculin, feminin) și pe rânduri: macroregiuni, regiuni, județe. Nu are vârstă.",
+  "id": "V-RO-S6-lag",
+  "element": "Întârzierea ultimei publicări față de sfârșitul perioadei de referință (periodicitate cerută: anual, prag 90 de zile)",
+  "optiuni": [
+   "≤ 90 de zile",
+   "91–180 de zile",
+   "181–270 de zile",
+   "peste 270 de zile",
+   "nicio publicare în fereastră",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "România",
+  "cod_tara": "RO",
+  "statistica": "S6 Apatrizi (stoc)",
+  "url_canal": "https://www.recensamantromania.ro/wp-content/uploads/2023/05/Tabel-1.18.xls",
+  "fisier_local": "data/team4/INS_TEMPO/recensamant_2021/Tabel-1.18_populatie_dupa_cetatenie.xls",
+  "pasaj": "Tabelul 1.18 al recensământului: coloana „Apatrid”, pe trei blocuri (total, masculin, feminin) și pe rânduri: macroregiuni, regiuni, județe. Nu are vârstă.",
+  "id": "V-RO-S6-reg",
+  "element": "Câte din cele 2 perioade (anual) din nov. 2024–oct. 2026 au o publicare națională",
+  "optiuni": [
+   "toate perioadele",
+   "cel puțin trei sferturi",
+   "între un sfert și trei sferturi",
+   "sub un sfert",
+   "niciuna",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S1 Cereri de azil (flux)",
+  "url_canal": "https://aref.government.bg/актуална-информация/актуална-информация",
+  "id": "V-BG-S1-cov",
+  "element": "Ce parte din populația statisticii acoperă publicarea structurată (fișierul de date)?",
+  "optiuni": [
+   "toată populația statisticii",
+   "o parte din populație (de ex. doar o cetățenie)",
+   "alt concept (de ex. flux în loc de stoc)",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S1 Cereri de azil (flux)",
+  "url_canal": "https://aref.government.bg/актуална-информация/актуална-информация",
+  "id": "V-BG-S1-lic",
+  "element": "Licența de reutilizare a publicării structurate (sau a celei principale)",
+  "optiuni": [
+   "da, licență deschisă declarată",
+   "nu, nicio licență deschisă",
+   "necunoscut",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S1 Cereri de azil (flux)",
+  "url_canal": "https://aref.government.bg/актуална-информация/актуална-информация",
+  "id": "V-BG-S1-sex",
+  "element": "Defalcarea „Sex” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S1 Cereri de azil (flux)",
+  "url_canal": "https://aref.government.bg/актуална-информация/актуална-информация",
+  "id": "V-BG-S1-age",
+  "element": "Defalcarea „Vârstă pe clase standard (Eurostat)” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S1 Cereri de azil (flux)",
+  "url_canal": "https://aref.government.bg/актуална-информация/актуална-информация",
+  "id": "V-BG-S1-cit",
+  "element": "Defalcarea „Cetățenie / țară de origine” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S1 Cereri de azil (flux)",
+  "url_canal": "https://aref.government.bg/актуална-информация/актуална-информация",
+  "id": "V-BG-S1-loc",
+  "element": "Defalcarea „Localizare subnațională” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S1 Cereri de azil (flux)",
+  "url_canal": "https://aref.government.bg/актуална-информация/актуална-информация",
+  "id": "V-BG-S1-dis",
+  "element": "Defalcarea „Dizabilitate” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S1 Cereri de azil (flux)",
+  "url_canal": "https://aref.government.bg/актуална-информация/актуална-информация",
+  "id": "V-BG-S1-lag",
+  "element": "Întârzierea ultimei publicări față de sfârșitul perioadei de referință (periodicitate cerută: lunar, prag 30 de zile)",
+  "optiuni": [
+   "≤ 30 de zile",
+   "31–60 de zile",
+   "61–90 de zile",
+   "peste 90 de zile",
+   "nicio publicare în fereastră",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S1 Cereri de azil (flux)",
+  "url_canal": "https://aref.government.bg/актуална-информация/актуална-информация",
+  "id": "V-BG-S1-reg",
+  "element": "Câte din cele 24 perioade (lunar) din nov. 2024–oct. 2026 au o publicare națională",
+  "optiuni": [
+   "toate perioadele",
+   "cel puțin trei sferturi",
+   "între un sfert și trei sferturi",
+   "sub un sfert",
+   "niciuna",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S2 Decizii în primă instanță",
+  "url_canal": "https://aref.government.bg/актуална-информация/актуална-информация",
+  "id": "V-BG-S2-cov",
+  "element": "Ce parte din populația statisticii acoperă publicarea structurată (fișierul de date)?",
+  "optiuni": [
+   "toată populația statisticii",
+   "o parte din populație (de ex. doar o cetățenie)",
+   "alt concept (de ex. flux în loc de stoc)",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S2 Decizii în primă instanță",
+  "url_canal": "https://aref.government.bg/актуална-информация/актуална-информация",
+  "id": "V-BG-S2-lic",
+  "element": "Licența de reutilizare a publicării structurate (sau a celei principale)",
+  "optiuni": [
+   "da, licență deschisă declarată",
+   "nu, nicio licență deschisă",
+   "necunoscut",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S2 Decizii în primă instanță",
+  "url_canal": "https://aref.government.bg/актуална-информация/актуална-информация",
+  "id": "V-BG-S2-sex",
+  "element": "Defalcarea „Sex” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S2 Decizii în primă instanță",
+  "url_canal": "https://aref.government.bg/актуална-информация/актуална-информация",
+  "id": "V-BG-S2-age",
+  "element": "Defalcarea „Vârstă pe clase standard (Eurostat)” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S2 Decizii în primă instanță",
+  "url_canal": "https://aref.government.bg/актуална-информация/актуална-информация",
+  "id": "V-BG-S2-cit",
+  "element": "Defalcarea „Cetățenie / țară de origine” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S2 Decizii în primă instanță",
+  "url_canal": "https://aref.government.bg/актуална-информация/актуална-информация",
+  "id": "V-BG-S2-loc",
+  "element": "Defalcarea „Localizare subnațională” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S2 Decizii în primă instanță",
+  "url_canal": "https://aref.government.bg/актуална-информация/актуална-информация",
+  "id": "V-BG-S2-dis",
+  "element": "Defalcarea „Dizabilitate” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S2 Decizii în primă instanță",
+  "url_canal": "https://aref.government.bg/актуална-информация/актуална-информация",
+  "id": "V-BG-S2-lag",
+  "element": "Întârzierea ultimei publicări față de sfârșitul perioadei de referință (periodicitate cerută: trimestrial, prag 45 de zile)",
+  "optiuni": [
+   "≤ 45 de zile",
+   "46–90 de zile",
+   "91–135 de zile",
+   "peste 135 de zile",
+   "nicio publicare în fereastră",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S2 Decizii în primă instanță",
+  "url_canal": "https://aref.government.bg/актуална-информация/актуална-информация",
+  "id": "V-BG-S2-reg",
+  "element": "Câte din cele 8 perioade (trimestrial) din nov. 2024–oct. 2026 au o publicare națională",
+  "optiuni": [
+   "toate perioadele",
+   "cel puțin trei sferturi",
+   "între un sfert și trei sferturi",
+   "sub un sfert",
+   "niciuna",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S6 Apatrizi (stoc)",
+  "url_canal": "https://census2021.bg/публикации/",
+  "id": "V-BG-S6-cov",
+  "element": "Ce parte din populația statisticii acoperă publicarea structurată (fișierul de date)?",
+  "optiuni": [
+   "toată populația statisticii",
+   "o parte din populație (de ex. doar o cetățenie)",
+   "alt concept (de ex. flux în loc de stoc)",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S6 Apatrizi (stoc)",
+  "url_canal": "https://census2021.bg/публикации/",
+  "id": "V-BG-S6-lic",
+  "element": "Licența de reutilizare a publicării structurate (sau a celei principale)",
+  "optiuni": [
+   "da, licență deschisă declarată",
+   "nu, nicio licență deschisă",
+   "necunoscut",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S6 Apatrizi (stoc)",
+  "url_canal": "https://census2021.bg/публикации/",
+  "id": "V-BG-S6-sex",
+  "element": "Defalcarea „Sex” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S6 Apatrizi (stoc)",
+  "url_canal": "https://census2021.bg/публикации/",
+  "id": "V-BG-S6-age",
+  "element": "Defalcarea „Vârstă pe clase standard (Eurostat)” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S6 Apatrizi (stoc)",
+  "url_canal": "https://census2021.bg/публикации/",
+  "id": "V-BG-S6-cit",
+  "element": "Defalcarea „Cetățenie / țară de origine” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S6 Apatrizi (stoc)",
+  "url_canal": "https://census2021.bg/публикации/",
+  "id": "V-BG-S6-loc",
+  "element": "Defalcarea „Localizare subnațională” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S6 Apatrizi (stoc)",
+  "url_canal": "https://census2021.bg/публикации/",
+  "id": "V-BG-S6-dis",
+  "element": "Defalcarea „Dizabilitate” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S6 Apatrizi (stoc)",
+  "url_canal": "https://census2021.bg/публикации/",
+  "id": "V-BG-S6-lag",
+  "element": "Întârzierea ultimei publicări față de sfârșitul perioadei de referință (periodicitate cerută: anual, prag 90 de zile)",
+  "optiuni": [
+   "≤ 90 de zile",
+   "91–180 de zile",
+   "181–270 de zile",
+   "peste 270 de zile",
+   "nicio publicare în fereastră",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Bulgaria",
+  "cod_tara": "BG",
+  "statistica": "S6 Apatrizi (stoc)",
+  "url_canal": "https://census2021.bg/публикации/",
+  "id": "V-BG-S6-reg",
+  "element": "Câte din cele 2 perioade (anual) din nov. 2024–oct. 2026 au o publicare națională",
+  "optiuni": [
+   "toate perioadele",
+   "cel puțin trei sferturi",
+   "între un sfert și trei sferturi",
+   "sub un sfert",
+   "niciuna",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S1 Cereri de azil (flux)",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S1-cov",
+  "element": "Ce parte din populația statisticii acoperă publicarea structurată (fișierul de date)?",
+  "optiuni": [
+   "toată populația statisticii",
+   "o parte din populație (de ex. doar o cetățenie)",
+   "alt concept (de ex. flux în loc de stoc)",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S1 Cereri de azil (flux)",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S1-lic",
+  "element": "Licența de reutilizare a publicării structurate (sau a celei principale)",
+  "optiuni": [
+   "da, licență deschisă declarată",
+   "nu, nicio licență deschisă",
+   "necunoscut",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S1 Cereri de azil (flux)",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S1-sex",
+  "element": "Defalcarea „Sex” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S1 Cereri de azil (flux)",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S1-age",
+  "element": "Defalcarea „Vârstă pe clase standard (Eurostat)” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S1 Cereri de azil (flux)",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S1-cit",
+  "element": "Defalcarea „Cetățenie / țară de origine” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S1 Cereri de azil (flux)",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S1-loc",
+  "element": "Defalcarea „Localizare subnațională” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S1 Cereri de azil (flux)",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S1-dis",
+  "element": "Defalcarea „Dizabilitate” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S1 Cereri de azil (flux)",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S1-lag",
+  "element": "Întârzierea ultimei publicări față de sfârșitul perioadei de referință (periodicitate cerută: lunar, prag 30 de zile)",
+  "optiuni": [
+   "≤ 30 de zile",
+   "31–60 de zile",
+   "61–90 de zile",
+   "peste 90 de zile",
+   "nicio publicare în fereastră",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S1 Cereri de azil (flux)",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S1-reg",
+  "element": "Câte din cele 24 perioade (lunar) din nov. 2024–oct. 2026 au o publicare națională",
+  "optiuni": [
+   "toate perioadele",
+   "cel puțin trei sferturi",
+   "între un sfert și trei sferturi",
+   "sub un sfert",
+   "niciuna",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S2 Decizii în primă instanță",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S2-cov",
+  "element": "Ce parte din populația statisticii acoperă publicarea structurată (fișierul de date)?",
+  "optiuni": [
+   "toată populația statisticii",
+   "o parte din populație (de ex. doar o cetățenie)",
+   "alt concept (de ex. flux în loc de stoc)",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S2 Decizii în primă instanță",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S2-lic",
+  "element": "Licența de reutilizare a publicării structurate (sau a celei principale)",
+  "optiuni": [
+   "da, licență deschisă declarată",
+   "nu, nicio licență deschisă",
+   "necunoscut",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S2 Decizii în primă instanță",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S2-sex",
+  "element": "Defalcarea „Sex” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S2 Decizii în primă instanță",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S2-age",
+  "element": "Defalcarea „Vârstă pe clase standard (Eurostat)” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S2 Decizii în primă instanță",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S2-cit",
+  "element": "Defalcarea „Cetățenie / țară de origine” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S2 Decizii în primă instanță",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S2-loc",
+  "element": "Defalcarea „Localizare subnațională” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S2 Decizii în primă instanță",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S2-dis",
+  "element": "Defalcarea „Dizabilitate” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S2 Decizii în primă instanță",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S2-lag",
+  "element": "Întârzierea ultimei publicări față de sfârșitul perioadei de referință (periodicitate cerută: trimestrial, prag 45 de zile)",
+  "optiuni": [
+   "≤ 45 de zile",
+   "46–90 de zile",
+   "91–135 de zile",
+   "peste 135 de zile",
+   "nicio publicare în fereastră",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S2 Decizii în primă instanță",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S2-reg",
+  "element": "Câte din cele 8 perioade (trimestrial) din nov. 2024–oct. 2026 au o publicare națională",
+  "optiuni": [
+   "toate perioadele",
+   "cel puțin trei sferturi",
+   "între un sfert și trei sferturi",
+   "sub un sfert",
+   "niciuna",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S4 Beneficiari de protecție internațională (stoc)",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S4-cov",
+  "element": "Ce parte din populația statisticii acoperă publicarea structurată (fișierul de date)?",
+  "optiuni": [
+   "toată populația statisticii",
+   "o parte din populație (de ex. doar o cetățenie)",
+   "alt concept (de ex. flux în loc de stoc)",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S4 Beneficiari de protecție internațională (stoc)",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S4-lic",
+  "element": "Licența de reutilizare a publicării structurate (sau a celei principale)",
+  "optiuni": [
+   "da, licență deschisă declarată",
+   "nu, nicio licență deschisă",
+   "necunoscut",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S4 Beneficiari de protecție internațională (stoc)",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S4-sex",
+  "element": "Defalcarea „Sex” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S4 Beneficiari de protecție internațională (stoc)",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S4-age",
+  "element": "Defalcarea „Vârstă pe clase standard (Eurostat)” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S4 Beneficiari de protecție internațională (stoc)",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S4-cit",
+  "element": "Defalcarea „Cetățenie / țară de origine” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S4 Beneficiari de protecție internațională (stoc)",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S4-loc",
+  "element": "Defalcarea „Localizare subnațională” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S4 Beneficiari de protecție internațională (stoc)",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S4-dis",
+  "element": "Defalcarea „Dizabilitate” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S4 Beneficiari de protecție internațională (stoc)",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S4-lag",
+  "element": "Întârzierea ultimei publicări față de sfârșitul perioadei de referință (periodicitate cerută: anual, prag 90 de zile)",
+  "optiuni": [
+   "≤ 90 de zile",
+   "91–180 de zile",
+   "181–270 de zile",
+   "peste 270 de zile",
+   "nicio publicare în fereastră",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S4 Beneficiari de protecție internațională (stoc)",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S4-reg",
+  "element": "Câte din cele 2 perioade (anual) din nov. 2024–oct. 2026 au o publicare națională",
+  "optiuni": [
+   "toate perioadele",
+   "cel puțin trei sferturi",
+   "între un sfert și trei sferturi",
+   "sub un sfert",
+   "niciuna",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S5 Protecție temporară",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S5-cov",
+  "element": "Ce parte din populația statisticii acoperă publicarea structurată (fișierul de date)?",
+  "optiuni": [
+   "toată populația statisticii",
+   "o parte din populație (de ex. doar o cetățenie)",
+   "alt concept (de ex. flux în loc de stoc)",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S5 Protecție temporară",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S5-lic",
+  "element": "Licența de reutilizare a publicării structurate (sau a celei principale)",
+  "optiuni": [
+   "da, licență deschisă declarată",
+   "nu, nicio licență deschisă",
+   "necunoscut",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S5 Protecție temporară",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S5-sex",
+  "element": "Defalcarea „Sex” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S5 Protecție temporară",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S5-age",
+  "element": "Defalcarea „Vârstă pe clase standard (Eurostat)” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S5 Protecție temporară",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S5-cit",
+  "element": "Defalcarea „Cetățenie / țară de origine” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S5 Protecție temporară",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S5-loc",
+  "element": "Defalcarea „Localizare subnațională” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S5 Protecție temporară",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S5-dis",
+  "element": "Defalcarea „Dizabilitate” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S5 Protecție temporară",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S5-lag",
+  "element": "Întârzierea ultimei publicări față de sfârșitul perioadei de referință (periodicitate cerută: lunar, prag 30 de zile)",
+  "optiuni": [
+   "≤ 30 de zile",
+   "31–60 de zile",
+   "61–90 de zile",
+   "peste 90 de zile",
+   "nicio publicare în fereastră",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S5 Protecție temporară",
+  "url_canal": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+  "id": "V-PL-S5-reg",
+  "element": "Câte din cele 24 perioade (lunar) din nov. 2024–oct. 2026 au o publicare națională",
+  "optiuni": [
+   "toate perioadele",
+   "cel puțin trei sferturi",
+   "între un sfert și trei sferturi",
+   "sub un sfert",
+   "niciuna",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S6 Apatrizi (stoc)",
+  "url_canal": "https://stat.gov.pl/spisy-powszechne/nsp-2021/nsp-2021-wyniki-ostateczne/",
+  "id": "V-PL-S6-cov",
+  "element": "Ce parte din populația statisticii acoperă publicarea structurată (fișierul de date)?",
+  "optiuni": [
+   "toată populația statisticii",
+   "o parte din populație (de ex. doar o cetățenie)",
+   "alt concept (de ex. flux în loc de stoc)",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S6 Apatrizi (stoc)",
+  "url_canal": "https://stat.gov.pl/spisy-powszechne/nsp-2021/nsp-2021-wyniki-ostateczne/",
+  "id": "V-PL-S6-lic",
+  "element": "Licența de reutilizare a publicării structurate (sau a celei principale)",
+  "optiuni": [
+   "da, licență deschisă declarată",
+   "nu, nicio licență deschisă",
+   "necunoscut",
+   "temporar inaccesibil"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S6 Apatrizi (stoc)",
+  "url_canal": "https://stat.gov.pl/spisy-powszechne/nsp-2021/nsp-2021-wyniki-ostateczne/",
+  "id": "V-PL-S6-sex",
+  "element": "Defalcarea „Sex” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S6 Apatrizi (stoc)",
+  "url_canal": "https://stat.gov.pl/spisy-powszechne/nsp-2021/nsp-2021-wyniki-ostateczne/",
+  "id": "V-PL-S6-age",
+  "element": "Defalcarea „Vârstă pe clase standard (Eurostat)” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S6 Apatrizi (stoc)",
+  "url_canal": "https://stat.gov.pl/spisy-powszechne/nsp-2021/nsp-2021-wyniki-ostateczne/",
+  "id": "V-PL-S6-cit",
+  "element": "Defalcarea „Cetățenie / țară de origine” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S6 Apatrizi (stoc)",
+  "url_canal": "https://stat.gov.pl/spisy-powszechne/nsp-2021/nsp-2021-wyniki-ostateczne/",
+  "id": "V-PL-S6-loc",
+  "element": "Defalcarea „Localizare subnațională” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S6 Apatrizi (stoc)",
+  "url_canal": "https://stat.gov.pl/spisy-powszechne/nsp-2021/nsp-2021-wyniki-ostateczne/",
+  "id": "V-PL-S6-dis",
+  "element": "Defalcarea „Dizabilitate” publicată pentru această statistică (orice format)",
+  "optiuni": [
+   "da (1)",
+   "parțial (0,5)",
+   "nu (0)",
+   "nu se aplică",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S6 Apatrizi (stoc)",
+  "url_canal": "https://stat.gov.pl/spisy-powszechne/nsp-2021/nsp-2021-wyniki-ostateczne/",
+  "id": "V-PL-S6-lag",
+  "element": "Întârzierea ultimei publicări față de sfârșitul perioadei de referință (periodicitate cerută: anual, prag 90 de zile)",
+  "optiuni": [
+   "≤ 90 de zile",
+   "91–180 de zile",
+   "181–270 de zile",
+   "peste 270 de zile",
+   "nicio publicare în fereastră",
+   "necunoscut"
+  ]
+ },
+ {
+  "sarcina": "V",
+  "set": "final",
+  "tara": "Polonia",
+  "cod_tara": "PL",
+  "statistica": "S6 Apatrizi (stoc)",
+  "url_canal": "https://stat.gov.pl/spisy-powszechne/nsp-2021/nsp-2021-wyniki-ostateczne/",
+  "id": "V-PL-S6-reg",
+  "element": "Câte din cele 2 perioade (anual) din nov. 2024–oct. 2026 au o publicare națională",
+  "optiuni": [
+   "toate perioadele",
+   "cel puțin trei sferturi",
+   "între un sfert și trei sferturi",
+   "sub un sfert",
+   "niciuna",
+   "necunoscut"
+  ]
+ }
+]

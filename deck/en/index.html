@@ -79,11 +79,11 @@ body.notes .frame aside{display:block;position:absolute;left:0;right:0;bottom:0;
 <section id="hook" class="foot">
 <h2>Romania sends its data to Eurostat. At home it publishes them in fragments.</h2>
 <div class="row" style="align-items:flex-end;gap:110px">
-<div class="col rise" style="--i:0;flex:0 0 auto"><p class="big">49.8</p><p class="small">out of 100, Data Dissemination dimension score, from 3 indicators<br>“low”, on the threshold with “high”</p></div>
+<div class="col rise" style="--i:0;flex:0 0 auto"><p class="big">35.5</p><p class="small">out of 100, Data Dissemination dimension score, from 3 indicators<br>“low” (90% interval 19.2–51.4)</p></div>
 <div class="col rise" style="--i:1"><p style="font-size:34px"><b>Why: the system is built for Eurostat.</b> In the 2025 National Statistical Programme, the stated objective of the IGI work is “transmission to Eurostat”. For the Romanian public, it provides only a press release.</p><p class="small" style="margin-top:20px">The same reason shows in the diagnostic: on the same 13 statistics, a mayor searching national portals sees far less than an analyst who opens Eurostat.</p></div>
 </div>
 <p class="src">Real data extracted on 24–26 Nov 2026: Eurostat, UNHCR, IGI, INS (Tempo, 2021 Census, 2025 National Statistical Programme, 2026 calendar), ANOFM, Ministry of Education.</p>
-<aside>0:45 to 2:00. One number: 49.8 out of 100, on the threshold between “low” and “high”. And one explanation, with the official evidence: the 2025 National Statistical Programme says the IGI work exists to transmit data to Eurostat; for the Romanian public it provides only press releases. So we are not asking for new collection, we are asking for publication at home. The other figures are in the annex and in the app.</aside>
+<aside>0:45 to 2:00. One number: 35.5 out of 100, “low”. And one explanation, with the official evidence: the 2025 National Statistical Programme says the IGI work exists to transmit data to Eurostat; for the Romanian public it provides only press releases. So we are not asking for new collection, we are asking for publication at home. The other figures are in the annex and in the app.</aside>
 </section>
 </div>
 <div class="frame">
@@ -115,21 +115,21 @@ body.notes .frame aside{display:block;position:absolute;left:0;right:0;bottom:0;
 <div class="frame">
 <section id="method">
 <h2>How it is computed</h2>
-<table class="rise" style="--i:0;font-size:31px">
-<tr><th style="width:32%">Indicator · component</th><th style="width:50%">Computation, on the 6 core statistics (selected from IRRS/IROSS)</th><th style="width:18%">Romania</th></tr>
-<tr style="background:var(--tealsoft)"><td><b>I1 Availability and findability</b></td><td>mean of components D1, D7</td><td><b>58.4</b></td></tr>
-<tr><td style="padding-left:28px">D1 Availability</td><td>statistics with a national release / 6</td><td>66.7</td></tr>
-<tr><td style="padding-left:28px">D7 Findability</td><td>6 checks: link, portal, NSO, calendar, stable access ×2</td><td>50</td></tr>
-<tr style="background:var(--tealsoft)"><td><b>I2 Open, documented format</b></td><td>mean of components D2, D5, D6</td><td><b>45.2</b></td></tr>
-<tr><td style="padding-left:28px">D2 Open format</td><td>fully structured 1, partial 0.5 / 6</td><td>25</td></tr>
-<tr><td style="padding-left:28px">D5 Metadata</td><td>7 elements: population, concept, period, producer, date, licence, method</td><td>64.3</td></tr>
-<tr><td style="padding-left:28px">D6 Coherence</td><td>13 cross-checks with Eurostat</td><td>46.2</td></tr>
-<tr style="background:var(--tealsoft)"><td><b>I3 Timeliness and detail</b></td><td>mean of components D3, D4</td><td><b>48.4</b></td></tr>
-<tr><td style="padding-left:28px">D3 Timeliness</td><td>½ delay + ½ regularity, capped at D1</td><td>66.7 (computed 100)</td></tr>
-<tr><td style="padding-left:28px">D4 Disaggregation</td><td>sex, age, citizenship, county, disability / 5</td><td>30</td></tr>
+<table class="rise" style="--i:0;font-size:29px">
+<tr><th style="width:32%">Indicator · component</th><th style="width:50%">One defect, one component · 6 statistics · × population covered</th><th style="width:18%">Romania</th></tr>
+<tr style="background:var(--tealsoft)"><td><b>I1 Availability and findability</b></td><td>mean of D1, D7</td><td><b>58.4</b></td></tr>
+<tr><td style="padding-left:28px">D1 Availability</td><td>statistics with any national public release / 6</td><td>66.7</td></tr>
+<tr><td style="padding-left:28px">D7 Findability</td><td>5 checks: link, portal, calendar, stable access ×2 (institution-neutral)</td><td>50</td></tr>
+<tr style="background:var(--tealsoft)"><td><b>I2 Open, documented format</b></td><td>mean of D2, D5, D6</td><td><b>36.8</b></td></tr>
+<tr><td style="padding-left:28px">D2 Format and licence</td><td>(structured + open licence) / 2, per statistic</td><td>18.9</td></tr>
+<tr><td style="padding-left:28px">D5 Metadata</td><td>6 elements, present <i>and</i> correct</td><td>58.3</td></tr>
+<tr><td style="padding-left:28px">D6 Coherence</td><td>same-concept core vs Eurostat, 6 fixed slots, 2024–25</td><td>33.3</td></tr>
+<tr style="background:var(--tealsoft)"><td><b>I3 Timeliness and detail</b></td><td>mean of D3, D4</td><td><b>11.4</b></td></tr>
+<tr><td style="padding-left:28px">D3 Timeliness</td><td>per statistic: ½ delay + ½ regularity; delay thresholds by periodicity</td><td>12.5</td></tr>
+<tr><td style="padding-left:28px">D4 Disaggregation</td><td>per statistic × 5 breakdowns, where applicable</td><td>10.3</td></tr>
 </table>
-<p class="lead rise" style="--i:1">The score is the mean of the 7 components: <b>49.8</b>. From ODIN (SDG 17.18.1): a quality element cannot exceed coverage, so D3 ≤ D1. IncNav categories: under 25, 25–49.9, 50–74.9, 75+.</p>
-<aside>4:00 to 5:30. Every component is a share of a total, so the same thresholds mean the same thing everywhere. The score is the mean of the 7 components, a rule fixed before grouping; the mean of the 3 indicators would be 50.7, but we do not change the rule after seeing the result. The cap comes from the ODIN methodology in the SDG 17.18.1 metadata provided by the organisers: timeliness is measured only on the series that exist, and without the cap a country that publishes little but fast would get full marks. For Romania D3 would be 100; capped, it is 66.7.</aside>
+<p class="lead rise" style="--i:1">Score = mean of the 3 indicators: <b>35.5</b> (methodology v2.2; earlier versions kept: v2.1 43.7, v1 49.8). Publishing more never lowers it. IncNav categories: under 25, 25–49.9, 50–74.9, 75+.</p>
+<aside>4:00 to 5:30. Each component is a share of the same 6 statistics, so the same thresholds mean the same thing everywhere. Our final audit found one defect counted up to three times: the Ukrainian-only sheet hit D2, D5 and D6. In v2 every defect is scored once. Licence is a reuse right, so it sits with format. Timeliness and breakdowns are measured statistic by statistic, and the score is the mean of the 3 indicators. We kept the denominator at 6, as ODIN does. The alternative lets a new, minimal publication lower the score. v1 gave 49.8 and is kept as the baseline. One last correction, v2.2: the open asylum sheet covers only 38.5% of applicants, and the temporary-protection sheet counts permits, not the stock. A release now earns credit only for the share of the population it covers, so Romania goes from 43.7 to 35.5. Bulgaria and Poland do not change.</aside>
 </section>
 </div>
 <div class="frame">
@@ -277,10 +277,10 @@ body.notes .frame aside{display:block;position:absolute;left:0;right:0;bottom:0;
 <div class="row" style="gap:28px">
 <div class="card rise" style="--i:0"><p class="k">Automatic</p><p class="mid intl">31</p><p>EU and EEA countries, years 2022–2026. The international channel is computed directly from 10 Eurostat tables and the UNHCR API.</p></div>
 <div class="card rise" style="--i:1"><p class="k">Coded once a year</p><p class="mid">13</p><p>statistics on the national channel. An AI agent searches and proposes a score with a link, a person checks it, and a second coder recodes.</p></div>
-<div class="card rise" style="--i:2"><p class="k">Pilot: same rules</p><p class="mid" style="font-size:50px;white-space:nowrap">BG 53.4 · PL 76.5</p><p>Romania 49.8. All three send the same data to Eurostat; what differs is what they release at home. Preliminary AI-assisted coding, to be checked by a person.</p></div>
+<div class="card rise" style="--i:2"><p class="k">Pilot: same rules</p><p class="mid" style="font-size:50px;white-space:nowrap">BG 43.0 · PL 68.3</p><p>Romania 35.5 (methodology v2.2). All three send the same data to Eurostat; what differs is what they release at home. Preliminary AI-assisted coding, to be checked by a person.</p></div>
 </div>
 <p class="lead rise" style="--i:3">Demo: pick a country and a year, code the national channel in the page, and copy the result as CSV.</p>
-<aside>10:15 to 11:00. Here I open the tool live: switch the country to Germany, then the year to 2023, and show that the international part recomputes on its own. Then the coding table: an analyst from any country fills in 13 rows and gets the score and the channel gap. The AI agent does not decide the score; it does the first search, and every score is checked by a person and recoded independently. Then the pilot: the unchanged rules give Bulgaria 53.4 and Poland 76.5. I say clearly that the coding is preliminary and that the differences come from release, not production.</aside>
+<aside>10:15 to 11:00. Here I open the tool live: switch the country to Germany, then the year to 2023, and show that the international part recomputes on its own. Then the coding table: an analyst from any country fills in 13 rows and gets the score and the channel gap. The AI agent does not decide the score; it does the first search, and every score is checked by a person and recoded independently. Then the pilot: the same rules give Bulgaria 43.0 and Poland 68.3; on 20,000 common scenarios Poland is above both, while Romania and Bulgaria cannot be ranked: the difference is −7.5, with a 90% interval from −14.8 to 3.0. I say clearly that the coding is preliminary and that the differences come from release, not production.</aside>
 </section>
 </div>
 <div class="frame">
@@ -304,12 +304,12 @@ body.notes .frame aside{display:block;position:absolute;left:0;right:0;bottom:0;
 <h3>Sensitivity test</h3>
 <table style="font-size:28px">
 <tr><th>Result</th><th style="text-align:right">Range</th></tr>
-<tr><td><b>Dimension score (3 indicators)</b></td><td style="text-align:right"><b>39.7–58.8</b></td></tr>
+<tr><td><b>Dimension score (3 indicators)</b></td><td style="text-align:right"><b>19.2–51.4</b></td></tr>
 <tr><td>National channel</td><td style="text-align:right">25–50</td></tr>
 <tr><td>International channel</td><td style="text-align:right">65–67</td></tr>
 <tr><td>Channel gap</td><td style="text-align:right">17–41 points</td></tr>
 </table>
-<p class="small">Score: 20,000 Monte Carlo draws (weights, thresholds, partial codes); it comes out “high” in about half of them, so it sits on the threshold. Channel indices: 5 scenarios, no category changes.</p>
+<p class="small">Score: 20,000 Monte Carlo draws (weights, thresholds, partial codes); it comes out “high” in 7% of them, so “low” is the likely category (v1 baseline: 39.7–58.8). Channel indices: 5 scenarios, no category changes.</p>
 </div>
 <div class="col rise" style="--i:1">
 <h3>Limitations</h3>
@@ -321,7 +321,7 @@ body.notes .frame aside{display:block;position:absolute;left:0;right:0;bottom:0;
 </ul>
 </div>
 </div>
-<aside>11:30 to 12:30. The dimension score sits on the threshold between “low” and “high”, and we say so openly. The channel gap, by contrast, is robust: it appears in every scenario and the categories do not change. Every figure went through a source audit, described in the source register in the document.</aside>
+<aside>11:30 to 12:30. The dimension score is “low” in most scenarios, but not all, and we say so openly. The channel gap, by contrast, is robust: it appears in every scenario and the categories do not change. Every figure went through a source audit, described in the source register in the document.</aside>
 </section>
 </div>
 <div class="frame">
@@ -335,8 +335,8 @@ body.notes .frame aside{display:block;position:absolute;left:0;right:0;bottom:0;
 <tr><td style="padding:9px 10px;border-top:1px solid rgba(255,255,255,.25)"><b>Unaccompanied minors, one national yearly figure</b></td><td style="padding:9px 10px;border-top:1px solid rgba(255,255,255,.25)">labour ministry, from DGASPC reports</td><td style="padding:9px 10px;border-top:1px solid rgba(255,255,255,.25)">guardians and placements for children</td></tr>
 <tr><td style="padding:9px 10px;border-top:1px solid rgba(255,255,255,.25)"><b>Definitions, rounding to 5, a summary in Ukrainian</b></td><td style="padding:9px 10px;border-top:1px solid rgba(255,255,255,.25)">IGI, INS</td><td style="padding:9px 10px;border-top:1px solid rgba(255,255,255,.25)">figures read correctly, people protected, rights claimed with data</td></tr>
 </table>
-<p class="lead rise" style="--i:1"><b style="color:#fff">49.8 → 88.8</b> just by publishing what exists · <b style="color:#fff">97.1</b> with aggregation from registers · <b style="color:#fff">100</b> with disability. Bonus: the same method for the other 5 IncNav dimensions.</p>
-<aside>12:30 to 13:45. The brief asks for solutions that help the state help refugees. Each row says who acts and what decision becomes possible. The first phase, publication only, takes the score from 49.8 to 88.8 without counting anyone again (100 is a scenario under our scoring rules, not a forecast); the figures come from the app engine. For children: one in five temporary protection holders is a child, and rounding, county data and unaccompanied minors concern them directly. Details are on the “Propuneri” page of the app.</aside>
+<p class="lead rise" style="--i:1"><b style="color:#fff">35.5 → 86.3</b> with the first 12 proposals · <b style="color:#fff">92.7</b> with 14 · <b style="color:#fff">100</b> with 18, adding breakdowns that are mostly already sent to Eurostat. Bonus: the same method for the other 5 IncNav dimensions.</p>
+<aside>12:30 to 13:45. The brief asks for solutions that help the state help refugees. Each row says who acts and what decision becomes possible. The 18 proposals take the score from 35.5 to 100 without counting anyone again (a scenario under our scoring rules, not a forecast; v1 gave 49.8 to 100); the figures come from the app engine. For children: one in five temporary protection holders is a child, and rounding, county data and unaccompanied minors concern them directly. Details are on the “Propuneri” page of the app.</aside>
 </section>
 </div>
 <div class="frame">
@@ -369,6 +369,19 @@ body.notes .frame aside{display:block;position:absolute;left:0;right:0;bottom:0;
 <div class="col" style="gap:28px"><p style="font-size:32px">This is the assistant’s exact answer, with the same data. We show it only if the live demo fails.</p><p style="font-size:32px"><b>What we want the jury to see:</b> every figure has its source, and where no data exist the assistant says “not published” instead of inventing. The press figure is not counted as an official fact.</p></div>
 </div>
 <aside>Backup slide, after the close. Use it only if the live demo on the “AI-assisted assessment” slide fails (internet, projector). The assistant needs no internet for its answers, only for fonts; voice depends on the browser.</aside>
+</section>
+</div>
+<div class="frame">
+<section id="incnavx">
+<h2>Annex · IncNav-X: published does not mean included</h2>
+<div class="row" style="gap:28px">
+<div class="card rise" style="--i:0;font-size:24px;line-height:1.35"><p class="k">Observatory</p><p class="mid" style="font-size:64px;white-space:nowrap">0 months</p><p>to detect that the “asylum applications” sheet switched from Ukrainians to all applicants (Jul–Aug 2026), no false alarm. <i>Walk-forward.</i></p></div>
+<div class="card rise" style="--i:1;font-size:24px;line-height:1.35"><p class="k">Knowledge Graph</p><p class="mid" style="font-size:64px;white-space:nowrap">24 / 24</p><p>problems typed correctly; plain numeric comparison: 1 / 24. <i>Development set.</i></p></div>
+<div class="card rise" style="--i:2;font-size:24px;line-height:1.35"><p class="k">Invisibility</p><p class="mid" style="font-size:64px;white-space:nowrap">61.5%</p><p>of asylum applications and 100% of the temporary-protection stock are absent from the open structured files.</p></div>
+<div class="card rise" style="--i:3;font-size:24px;line-height:1.35"><p class="k">Simulator</p><p class="mid" style="font-size:64px;white-space:nowrap">47 vs 14</p><p>modelled access: plan optimised for access vs for the score, same budget.</p></div>
+</div>
+<p class="lead rise" style="--i:4">The headline stays v2.2 (35.5). IncNav-X adds what a static score cannot see. Model results are labelled; none is human-validated yet.</p>
+<aside>Annex, only if asked. One sentence: the score measures whether figures exist; IncNav-X measures whether people can actually find, reuse and correctly read them. The access numbers come from a model built on our codes, not from user tests: the User Testing Lab is ready, without participants yet. Costs in the simulator are hypothetical.</aside>
 </section>
 </div>
 </div>

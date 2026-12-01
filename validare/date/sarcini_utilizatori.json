@@ -1,0 +1,136 @@
+[
+ {
+  "id": "U01",
+  "q": "Câte cereri de azil s-au depus în România în 2025?",
+  "tip": "număr",
+  "nevoie": "total",
+  "stat": "S1"
+ },
+ {
+  "id": "U02",
+  "q": "Câți beneficiari de protecție internațională (refugiați și protecție subsidiară) erau în România la sfârșitul lui 2025, după o sursă națională?",
+  "tip": "categorie",
+  "nevoie": "total",
+  "stat": "S4"
+ },
+ {
+  "id": "U03",
+  "q": "Câți apatrizi sunt în România, după cea mai recentă sursă națională?",
+  "tip": "număr",
+  "nevoie": "total",
+  "stat": "S6"
+ },
+ {
+  "id": "U04",
+  "q": "La ce perioadă se referă cel mai recent fișier lunar IGI de pe data.gov.ro?",
+  "tip": "text",
+  "nevoie": "total",
+  "stat": "S1"
+ },
+ {
+  "id": "U05",
+  "q": "Ce populație acoperă foaia CA („solicitări de azil”) din fișierul lunar IGI?",
+  "tip": "categorie",
+  "variante": [
+   "toți solicitanții de azil",
+   "doar cetățeni ucraineni",
+   "nu se poate determina din fișier"
+  ],
+  "nevoie": "total",
+  "stat": "S1"
+ },
+ {
+  "id": "U06",
+  "q": "Cifra de 223.808 din comunicatul IGI din 14.09.2026 este stoc, flux sau cumulat?",
+  "tip": "categorie",
+  "variante": [
+   "stoc",
+   "flux",
+   "cumulat"
+  ],
+  "nevoie": "total",
+  "stat": "S5"
+ },
+ {
+  "id": "U07",
+  "q": "Există o definiție statistică publicată pentru foaia CA?",
+  "tip": "categorie",
+  "variante": [
+   "da",
+   "nu"
+  ],
+  "nevoie": "total",
+  "stat": "S1"
+ },
+ {
+  "id": "U08",
+  "q": "Poți descărca datele lunare despre protecția temporară într-un format de date (CSV, XLSX)?",
+  "tip": "categorie",
+  "variante": [
+   "da",
+   "nu"
+  ],
+  "nevoie": "total",
+  "stat": "S5"
+ },
+ {
+  "id": "U09",
+  "q": "Adună cererile din foaia CA pentru cele 12 luni din 2025. Ce total obții?",
+  "tip": "număr",
+  "nevoie": "total",
+  "stat": "S1"
+ },
+ {
+  "id": "U10",
+  "q": "Beneficiarii de protecție temporară la sfârșitul lui 2024: IGI (Evaluare 2024) și Eurostat dau aceeași cifră?",
+  "tip": "categorie",
+  "variante": [
+   "da",
+   "nu, diferă cu aproape 10%",
+   "nu se pot compara"
+  ],
+  "nevoie": "total",
+  "stat": "S5"
+ },
+ {
+  "id": "U11",
+  "q": "Foaia CA din fișierul pentru august 2026 acoperă doar ucrainenii?",
+  "tip": "categorie",
+  "variante": [
+   "da",
+   "nu"
+  ],
+  "nevoie": "total",
+  "stat": "S1"
+ },
+ {
+  "id": "U12",
+  "q": "Publică IGI numărul beneficiarilor de protecție temporară pe județe?",
+  "tip": "categorie",
+  "variante": [
+   "da",
+   "nu"
+  ],
+  "nevoie": "loc",
+  "stat": "S5"
+ },
+ {
+  "id": "U13",
+  "q": "Sunt documentate revizuirile cifrelor lunare IGI?",
+  "tip": "categorie",
+  "variante": [
+   "da",
+   "nu",
+   "informația nu este disponibilă"
+  ],
+  "nevoie": "total",
+  "stat": "S1"
+ },
+ {
+  "id": "U14",
+  "q": "Ce licență de reutilizare au fișierele lunare IGI de pe data.gov.ro?",
+  "tip": "text",
+  "nevoie": "total",
+  "stat": "S1"
+ }
+]

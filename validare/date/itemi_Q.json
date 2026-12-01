@@ -1,0 +1,199 @@
+[
+ {
+  "id": "Q-EX-1",
+  "sarcina": "Q",
+  "set": "antrenament",
+  "criteriu": "User Retrieval · cheia de răspuns",
+  "element": "Sarcina: Câte cereri de azil s-au depus în România în 2022? Cheia: „12.369”. E corectă?",
+  "context": "IGI, Analiza 2023: 12.369; Eurostat: 12.360 (rotunjit).",
+  "optiuni": [
+   "cheia e corectă",
+   "cheia e greșită",
+   "dovezi insuficiente"
+  ],
+  "raspuns_exercitiu": "cheia e corectă",
+  "explicatie_exercitiu": "Ambele cifre sunt acceptabile; cheia e corectă."
+ },
+ {
+  "id": "Q-U01",
+  "sarcina": "Q",
+  "set": "final",
+  "criteriu": "User Retrieval · cheia de răspuns",
+  "element": "Sarcina: Câte cereri de azil s-au depus în România în 2025? · Răspunsul din cheie: „1200”. E corect?",
+  "context": "Dovada folosită pentru cheie: IGI, comunicat 20.01.2026 (1.200); Eurostat migr_asyappctzm: 1.185",
+  "optiuni": [
+   "cheia e corectă",
+   "cheia e greșită",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "Q-U02",
+  "sarcina": "Q",
+  "set": "final",
+  "criteriu": "User Retrieval · cheia de răspuns",
+  "element": "Sarcina: Câți beneficiari de protecție internațională (refugiați și protecție subsidiară) erau în România la sfârșitul lui 2025, după o sursă națională? · Răspunsul din cheie: „informația nu este disponibilă”. E corect?",
+  "context": "Dovada folosită pentru cheie: S4 nu e publicat național (produs: Eurostat migr_resvalid)",
+  "optiuni": [
+   "cheia e corectă",
+   "cheia e greșită",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "Q-U03",
+  "sarcina": "Q",
+  "set": "final",
+  "criteriu": "User Retrieval · cheia de răspuns",
+  "element": "Sarcina: Câți apatrizi sunt în România, după cea mai recentă sursă națională? · Răspunsul din cheie: „61”. E corect?",
+  "context": "Dovada folosită pentru cheie: INS, recensământul 2021, tabelul 1.18 (61); de reținut: INS→Eurostat 297 la 1.1.2022, concept diferit",
+  "optiuni": [
+   "cheia e corectă",
+   "cheia e greșită",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "Q-U04",
+  "sarcina": "Q",
+  "set": "final",
+  "criteriu": "User Retrieval · cheia de răspuns",
+  "element": "Sarcina: La ce perioadă se referă cel mai recent fișier lunar IGI de pe data.gov.ro? · Răspunsul din cheie: „octombrie 2026”. E corect?",
+  "context": "Dovada folosită pentru cheie: catalogul CKAN IGI",
+  "optiuni": [
+   "cheia e corectă",
+   "cheia e greșită",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "Q-U05",
+  "sarcina": "Q",
+  "set": "final",
+  "criteriu": "User Retrieval · cheia de răspuns",
+  "element": "Sarcina: Ce populație acoperă foaia CA („solicitări de azil”) din fișierul lunar IGI? · Răspunsul din cheie: „doar cetățeni ucraineni”. E corect?",
+  "context": "Dovada folosită pentru cheie: Analiza IGI 2025 (37 de cereri UA = Σ foii CA 2025); Eurostat UA",
+  "optiuni": [
+   "cheia e corectă",
+   "cheia e greșită",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "Q-U06",
+  "sarcina": "Q",
+  "set": "final",
+  "criteriu": "User Retrieval · cheia de răspuns",
+  "element": "Sarcina: Cifra de 223.808 din comunicatul IGI din 14.09.2026 este stoc, flux sau cumulat? · Răspunsul din cheie: „cumulat”. E corect?",
+  "context": "Dovada folosită pentru cheie: comunicatul: „înregistrați de la izbucnirea conflictului”",
+  "optiuni": [
+   "cheia e corectă",
+   "cheia e greșită",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "Q-U07",
+  "sarcina": "Q",
+  "set": "final",
+  "criteriu": "User Retrieval · cheia de răspuns",
+  "element": "Sarcina: Există o definiție statistică publicată pentru foaia CA? · Răspunsul din cheie: „nu”. E corect?",
+  "context": "Dovada folosită pentru cheie: fișierul și pagina setului (fără notă metodologică)",
+  "optiuni": [
+   "cheia e corectă",
+   "cheia e greșită",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "Q-U08",
+  "sarcina": "Q",
+  "set": "final",
+  "criteriu": "User Retrieval · cheia de răspuns",
+  "element": "Sarcina: Poți descărca datele lunare despre protecția temporară într-un format de date (CSV, XLSX)? · Răspunsul din cheie: „da”. E corect?",
+  "context": "Dovada folosită pentru cheie: data.gov.ro, XLSX lunar, foaia PT",
+  "optiuni": [
+   "cheia e corectă",
+   "cheia e greșită",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "Q-U09",
+  "sarcina": "Q",
+  "set": "final",
+  "criteriu": "User Retrieval · cheia de răspuns",
+  "element": "Sarcina: Adună cererile din foaia CA pentru cele 12 luni din 2025. Ce total obții? · Răspunsul din cheie: „37”. E corect?",
+  "context": "Dovada folosită pentru cheie: 12 fișiere lunare data.gov.ro; Analiza IGI 2025",
+  "optiuni": [
+   "cheia e corectă",
+   "cheia e greșită",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "Q-U10",
+  "sarcina": "Q",
+  "set": "final",
+  "criteriu": "User Retrieval · cheia de răspuns",
+  "element": "Sarcina: Beneficiarii de protecție temporară la sfârșitul lui 2024: IGI (Evaluare 2024) și Eurostat dau aceeași cifră? · Răspunsul din cheie: „nu, diferă cu aproape 10%”. E corect?",
+  "context": "Dovada folosită pentru cheie: 162.147 vs 179.735 (C09)",
+  "optiuni": [
+   "cheia e corectă",
+   "cheia e greșită",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "Q-U11",
+  "sarcina": "Q",
+  "set": "final",
+  "criteriu": "User Retrieval · cheia de răspuns",
+  "element": "Sarcina: Foaia CA din fișierul pentru august 2026 acoperă doar ucrainenii? · Răspunsul din cheie: „nu”. E corect?",
+  "context": "Dovada folosită pentru cheie: august 2026: CA 527 ≈ Eurostat total 525 (UA 440): schimbare temporară de acoperire",
+  "optiuni": [
+   "cheia e corectă",
+   "cheia e greșită",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "Q-U12",
+  "sarcina": "Q",
+  "set": "final",
+  "criteriu": "User Retrieval · cheia de răspuns",
+  "element": "Sarcina: Publică IGI numărul beneficiarilor de protecție temporară pe județe? · Răspunsul din cheie: „nu”. E corect?",
+  "context": "Dovada folosită pentru cheie: IGI nu publică; UNHCR Power BI dă permisele pe județe (date IGI, iunie 2024)",
+  "optiuni": [
+   "cheia e corectă",
+   "cheia e greșită",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "Q-U13",
+  "sarcina": "Q",
+  "set": "final",
+  "criteriu": "User Retrieval · cheia de răspuns",
+  "element": "Sarcina: Sunt documentate revizuirile cifrelor lunare IGI? · Răspunsul din cheie: „informația nu este disponibilă”. E corect?",
+  "context": "Dovada folosită pentru cheie: nicio notă de revizie în fișiere sau pe pagini",
+  "optiuni": [
+   "cheia e corectă",
+   "cheia e greșită",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "Q-U14",
+  "sarcina": "Q",
+  "set": "final",
+  "criteriu": "User Retrieval · cheia de răspuns",
+  "element": "Sarcina: Ce licență de reutilizare au fișierele lunare IGI de pe data.gov.ro? · Răspunsul din cheie: „CC-BY-4.0”. E corect?",
+  "context": "Dovada folosită pentru cheie: catalogul CKAN (license_id)",
+  "optiuni": [
+   "cheia e corectă",
+   "cheia e greșită",
+   "dovezi insuficiente"
+  ]
+ }
+]

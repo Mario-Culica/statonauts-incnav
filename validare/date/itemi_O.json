@@ -1,0 +1,63 @@
+[
+ {
+  "id": "O-EX-1",
+  "sarcina": "O",
+  "set": "antrenament",
+  "criteriu": "Observator · starea unei alerte",
+  "element": "Alertă: Eurostat a revizuit cifra din martie 2025 de la 125 la 130 de cereri, cu nota „revised”.",
+  "context": "Diferența e în intervalul de rotunjire și e marcată de Eurostat.",
+  "optiuni": [
+   "confirmată (problemă reală de raportare)",
+   "revizie sau schimbare legitimă, documentată",
+   "alarmă falsă",
+   "dovezi insuficiente"
+  ],
+  "raspuns_exercitiu": "revizie sau schimbare legitimă, documentată",
+  "explicatie_exercitiu": "O revizie marcată de producător e legitimă."
+ },
+ {
+  "id": "O-001",
+  "sarcina": "O",
+  "set": "final",
+  "criteriu": "Observator · starea unei alerte",
+  "element": "detector cusum: foaia CA se abate de la ucrainenii Eurostat în 2025-11 (detectată în 2025-11)",
+  "context": "Explicații alternative: creștere reală a cererilor ucrainene (exclusă dacă Eurostat UA nu crește); revizie Eurostat; eroare de încărcare a fișierului. Verifică fișierul lunar de pe data.gov.ro și seria Eurostat migr_asyappctzm.",
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari",
+  "optiuni": [
+   "confirmată (problemă reală de raportare)",
+   "revizie sau schimbare legitimă, documentată",
+   "alarmă falsă",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "O-002",
+  "sarcina": "O",
+  "set": "final",
+  "criteriu": "Observator · starea unei alerte",
+  "element": "detector apartenenta: foaia CA se abate de la ucrainenii Eurostat în 2026-07 (detectată în 2026-07)",
+  "context": "Explicații alternative: creștere reală a cererilor ucrainene (exclusă dacă Eurostat UA nu crește); revizie Eurostat; eroare de încărcare a fișierului. Verifică fișierul lunar de pe data.gov.ro și seria Eurostat migr_asyappctzm.",
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari",
+  "optiuni": [
+   "confirmată (problemă reală de raportare)",
+   "revizie sau schimbare legitimă, documentată",
+   "alarmă falsă",
+   "dovezi insuficiente"
+  ]
+ },
+ {
+  "id": "O-003",
+  "sarcina": "O",
+  "set": "final",
+  "criteriu": "Observator · starea unei alerte",
+  "element": "detector apartenenta: foaia CA se abate de la ucrainenii Eurostat în 2026-08 (detectată în 2026-08)",
+  "context": "Explicații alternative: creștere reală a cererilor ucrainene (exclusă dacă Eurostat UA nu crește); revizie Eurostat; eroare de încărcare a fișierului. Verifică fișierul lunar de pe data.gov.ro și seria Eurostat migr_asyappctzm.",
+  "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari",
+  "optiuni": [
+   "confirmată (problemă reală de raportare)",
+   "revizie sau schimbare legitimă, documentată",
+   "alarmă falsă",
+   "dovezi insuficiente"
+  ]
+ }
+]

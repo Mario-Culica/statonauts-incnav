@@ -1,0 +1,109 @@
+{
+ "nota": "Test countries, not real data.",
+ "scenarii": {
+  "empty (nothing published)": 0,
+  "perfect": 100,
+  "complete, but PDF only and no licence": 88.9,
+  "open, but semantically wrong (wrong metadata, different figures)": 85.2,
+  "correct, but impossible to find": 83.3,
+  "justifiably protected (cells suppressed by rule)": 100,
+  "late and irregular": 83.3
+ },
+ "teste": [
+  {
+   "test": "Empty scenario = 0",
+   "trecut": true,
+   "detaliu": "0"
+  },
+  {
+   "test": "Perfect scenario = 100",
+   "trecut": true,
+   "detaliu": "100"
+  },
+  {
+   "test": "Justified suppression is not penalised",
+   "trecut": true,
+   "detaliu": ""
+  },
+  {
+   "test": "Each defect on its own lowers the score below 100 and keeps it above 0",
+   "trecut": true,
+   "detaliu": "{\"complete, but PDF only and no licence\": 88.9, \"open, but semantically wrong (wrong metadata, different figures)\": 85.2, \"correct, but impossible to find\": 83.3, \"late and irregular\": 83.3}"
+  },
+  {
+   "test": "Open but wrong data do not score above correct data in PDF",
+   "trecut": true,
+   "detaliu": ""
+  },
+  {
+   "test": "Invariance to duplicating D6 checks",
+   "trecut": true,
+   "detaliu": ""
+  },
+  {
+   "test": "Invariance to changing the institutional producer",
+   "trecut": true,
+   "detaliu": ""
+  },
+  {
+   "test": "Invariance to splitting a dataset into several files (the unit is the statistic, not the file)",
+   "trecut": true,
+   "detaliu": "by construction: the engine receives codes per statistic, without the number of files"
+  },
+  {
+   "test": "Bounded in [0, 100] (600 random test countries)",
+   "trecut": true,
+   "detaliu": "0 violations"
+  },
+  {
+   "test": "Monotonicity: publishing one more statistic or one more metadata element does not lower the score",
+   "trecut": true,
+   "detaliu": "0 violations out of 600"
+  },
+  {
+   "test": "Missing values: the score lies between the bounds unknown = 0 and unknown = 1",
+   "trecut": true,
+   "detaliu": "0 violations"
+  },
+  {
+   "test": "Adversarial: perfect files covering 2% of the population come out \"low\" (< 50)",
+   "trecut": true,
+   "detaliu": "{\"0.02\": 29, \"0.1\": 33.9, \"0.38\": 51, \"0.5\": 58.3, \"0.9\": 82.8, \"1.0\": 100}"
+  },
+  {
+   "test": "Coverage raises the score monotonically (2% -> 100%)",
+   "trecut": true,
+   "detaliu": "{\"0.02\": 29, \"0.1\": 33.9, \"0.38\": 51, \"0.5\": 58.3, \"0.9\": 82.8, \"1.0\": 100}"
+  },
+  {
+   "test": "A complete release in PDF secures availability (D1), but not format",
+   "trecut": true,
+   "detaliu": ""
+  },
+  {
+   "test": "Manipulation resistance: publishing an empty file adds at most D1/6 (about 2.8 points)",
+   "trecut": true,
+   "detaliu": "gain 2.8"
+  },
+  {
+   "test": "IDP: a country with IDPs that does not publish S7 does not get 100; the core-6 score stays 100",
+   "trecut": true,
+   "detaliu": "91.3 · core 6: 100"
+  },
+  {
+   "test": "IDP: where S7 does not apply, the score does not change",
+   "trecut": true,
+   "detaliu": ""
+  }
+ ],
+ "scenarii_acoperire": {
+  "0.02": 29,
+  "0.1": 33.9,
+  "0.38": 51,
+  "0.5": 58.3,
+  "0.9": 82.8,
+  "1.0": 100
+ },
+ "trecute": 17,
+ "total": 17
+}

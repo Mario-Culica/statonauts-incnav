@@ -1,0 +1,390 @@
+{
+ "nota": "Variante de sensibilitate; scorul principal rămâne media celor 7 componente. Bulgaria și Polonia: codare preliminară, asistată de AI, în curs de verificare umană (sarcina P).",
+ "baza": {
+  "RO": {
+   "componente": {
+    "D1": 66.7,
+    "D2": 25.0,
+    "D3": 66.7,
+    "D4": 30.0,
+    "D5": 64.3,
+    "D6": 46.2,
+    "D7": 50.0
+   },
+   "d3_brut": 100.0,
+   "media_7": 49.8,
+   "media_3_indicatori": 50.7,
+   "geometrica_7": 46.9,
+   "geometrica_3_indicatori": 50.4,
+   "minimul_indicatorilor": 45.2,
+   "indicatori": {
+    "I1": 58.4,
+    "I2": 45.2,
+    "I3": 48.4
+   }
+  },
+  "BG": {
+   "componente": {
+    "D1": 50.0,
+    "D2": 33.3,
+    "D3": 50.0,
+    "D4": 60.0,
+    "D5": 42.9,
+    "D6": 87.5,
+    "D7": 50.0
+   },
+   "d3_brut": 95.8,
+   "media_7": 53.4,
+   "media_3_indicatori": 53.2,
+   "geometrica_7": 51.3,
+   "geometrica_3_indicatori": 53.2,
+   "minimul_indicatorilor": 50.0,
+   "indicatori": {
+    "I1": 50.0,
+    "I2": 54.6,
+    "I3": 55.0
+   }
+  },
+  "PL": {
+   "componente": {
+    "D1": 83.3,
+    "D2": 75.0,
+    "D3": 83.3,
+    "D4": 60.0,
+    "D5": 78.6,
+    "D6": 80.6,
+    "D7": 75.0
+   },
+   "d3_brut": 85.4,
+   "media_7": 76.5,
+   "media_3_indicatori": 76.3,
+   "geometrica_7": 76.1,
+   "geometrica_3_indicatori": 76.2,
+   "minimul_indicatorilor": 71.6,
+   "indicatori": {
+    "I1": 79.2,
+    "I2": 78.1,
+    "I3": 71.6
+   }
+  }
+ },
+ "D3_pe_statistica": {
+  "pe_statistica": {
+   "S1": {
+    "disponibila": true,
+    "scor": 1.0,
+    "nota": "seria lunară data.gov.ro: întârziere mediană 14 zile, 24/24 luni publicate"
+   },
+   "S2": {
+    "disponibila": true,
+    "scor": null,
+    "nota": "publicată, actualitate nemăsurată (evaluare anuală PDF)"
+   },
+   "S3": {
+    "disponibila": false,
+    "scor": 0,
+    "nota": "nepublicată național, deci 0"
+   },
+   "S4": {
+    "disponibila": false,
+    "scor": 0,
+    "nota": "nepublicată național, deci 0"
+   },
+   "S5": {
+    "disponibila": true,
+    "scor": 1.0,
+    "nota": "seria lunară data.gov.ro: întârziere mediană 14 zile, 24/24 luni publicate"
+   },
+   "S6": {
+    "disponibila": true,
+    "scor": null,
+    "nota": "publicată, actualitate nemăsurată (recensământ 2021)"
+   }
+  },
+  "D3_stelat": {
+   "necunoscut = 0": 33.3,
+   "necunoscut = 0,5": 50.0,
+   "necunoscut = 1": 66.7
+  },
+  "D3_plafonat_folosit": 66.7,
+  "D3_brut": 100.0,
+  "scor_dimensiune": {
+   "necunoscut = 0": 45.1,
+   "necunoscut = 0,5": 47.5,
+   "necunoscut = 1": 49.8
+  },
+  "citire": "Plafonul min(D3, D1) = 66.7 coincide cu limita superioară a lui D3* (necunoscut = 1). Limita inferioară este 33.3. Scorul dimensiunii rămâne între 45.1 și 49.8. Scorul principal este deci capătul optimist: presupune că cele două serii necronometrate (S2, S6) sunt la fel de actuale ca seriile lunare. Dacă nu sunt, scorul scade până la 45.1."
+ },
+ "D2_impartit": {
+  "tari": {
+   "RO": {
+    "D2a_citibil_de_masina": 50.0,
+    "D2b_complet": 0.0,
+    "D2_actual": 25.0,
+    "statistici_structurate": 3,
+    "statistici_complete": 0,
+    "scor_cu_8_componente": 46.7
+   },
+   "BG": {
+    "D2a_citibil_de_masina": 33.3,
+    "D2b_complet": 33.3,
+    "D2_actual": 33.3,
+    "statistici_structurate": 2,
+    "statistici_complete": 2,
+    "scor_cu_8_componente": 50.9
+   },
+   "PL": {
+    "D2a_citibil_de_masina": 83.3,
+    "D2b_complet": 66.7,
+    "D2_actual": 75.0,
+    "statistici_structurate": 5,
+    "statistici_complete": 4,
+    "scor_cu_8_componente": 76.3
+   }
+  },
+  "citire": "D2 actual = media celor două, (D2a + D2b) / 2. Împărțirea nu schimbă D2. Schimbă doar ponderea, dacă cele două devin componente separate."
+ },
+ "D2_licenta": {
+  "tari": {
+   "RO": {
+    "pe_statistica": {
+     "S1": {
+      "licenta_deschisa": "da",
+      "nota": "data.gov.ro, CC-BY-4.0"
+     },
+     "S5": {
+      "licenta_deschisa": "da",
+      "nota": "data.gov.ro, CC-BY-4.0"
+     },
+     "S6": {
+      "licenta_deschisa": "neverificat",
+      "nota": "site-ul INS, licență neverificată"
+     }
+    },
+    "D2c_limita_inferioara": 66.7,
+    "D2c_limita_superioara": 100.0
+   },
+   "BG": {
+    "cod_la_nivel_de_tara": "no",
+    "D2c_aproximativ": 0.0,
+    "nota": "codul D5 de licență, preliminar (asistat de AI); nu e verificat pe statistică"
+   },
+   "PL": {
+    "cod_la_nivel_de_tara": "partial",
+    "D2c_aproximativ": 50.0,
+    "nota": "codul D5 de licență, preliminar (asistat de AI); nu e verificat pe statistică"
+   }
+  },
+  "citire": "Formatul deschis nu garantează dreptul de reutilizare. D2c raportează ce parte din statisticile structurate are o licență deschisă declarată. Licența intră deja în D5 (un element din 7), deci D2c e o verificare, nu o componentă nouă."
+ },
+ "D6_acoperire_si_reper": {
+  "tari": {
+   "RO": {
+    "D6_actual": 46.2,
+    "verificari": 13,
+    "statistici_verificate": [
+     "S1",
+     "S5",
+     "S6"
+    ],
+    "acoperire": "3 din 6",
+    "reper_comun": {
+     "Cereri de azil 2024": 0.5,
+     "Cereri de azil 2025": 1,
+     "Apatrizi – 2021": 0
+    },
+    "D6_reper_comun": 50.0,
+    "scor_cu_D6_reper_comun": 50.4,
+    "D6_reper_doar_azil": 75.0,
+    "scor_cu_D6_reper_doar_azil": 54.0
+   },
+   "BG": {
+    "D6_actual": 87.5,
+    "verificari": 8,
+    "statistici_verificate": [
+     "S1",
+     "S2",
+     "S5",
+     "S6"
+    ],
+    "acoperire": "4 din 6",
+    "reper_comun": {
+     "Asylum applications 2024": 1,
+     "Asylum applications 2025": 1,
+     "Stateless persons 2021 (Census vs UNHCR)": 0
+    },
+    "D6_reper_comun": 66.7,
+    "scor_cu_D6_reper_comun": 50.4,
+    "D6_reper_doar_azil": 100.0,
+    "scor_cu_D6_reper_doar_azil": 55.2
+   },
+   "PL": {
+    "D6_actual": 80.6,
+    "verificari": 9,
+    "statistici_verificate": [
+     "S1",
+     "S2",
+     "S5",
+     "S6"
+    ],
+    "acoperire": "4 din 6",
+    "reper_comun": {
+     "Asylum applications 2024 (persons)": 1,
+     "Asylum applications 2025 (persons)": 1,
+     "Stateless persons 2021 (Census vs UNHCR)": 0
+    },
+    "D6_reper_comun": 66.7,
+    "scor_cu_D6_reper_comun": 74.6,
+    "D6_reper_doar_azil": 100.0,
+    "scor_cu_D6_reper_doar_azil": 79.3
+   }
+  },
+  "reper": "cereri de azil 2024, cereri de azil 2025, apatrizi la recensământul 2021 vs UNHCR; aceleași trei verificări în fiecare țară",
+  "citire": "D6 actual folosește toate verificările disponibile, deci numărul lor diferă între țări. Reperul comun le face comparabile.",
+  "comparabilitate_conceptuala": "Verificarea apatrizilor (recensământ vs UNHCR) nu compară același concept: recensământul numără persoanele care s-au declarat fără cetățenie la data recensământului; cifra UNHCR (Refugee Data Finder) vine din altă sursă, cu altă definiție, iar în toate cele trei țări perechea e codată „concepte diferite” (la România, C12). Regula D6 dă 0 pentru „concepte diferite”, deci verificarea notează lipsa unei definiții reconciliate publicate, nu o eroare de calcul. De aceea raportăm și reperul doar cu cele două verificări de azil, unde conceptul (cereri depuse, Eurostat migr_asyappctza) este același."
+ },
+ "D7_neutru": {
+  "tari": {
+   "RO": {
+    "D7_actual": 50.0,
+    "D7_neutru": 50.0,
+    "scor_cu_D7_neutru": 49.8
+   },
+   "BG": {
+    "D7_actual": 50.0,
+    "D7_neutru": 50.0,
+    "scor_cu_D7_neutru": 53.4
+   },
+   "PL": {
+    "D7_actual": 75.0,
+    "D7_neutru": 80.0,
+    "scor_cu_D7_neutru": 77.3
+   }
+  },
+  "citire": "Elementul „institutul de statistică publică” favorizează un anumit model instituțional. Fără el, D7 măsoară doar găsirea și stabilitatea, oricine ar fi producătorul."
+ },
+ "agregare": {
+  "ponderi_efective_media_7": {
+   "I1 (D1, D7)": "2/7",
+   "I2 (D2, D5, D6)": "3/7",
+   "I3 (D3, D4)": "2/7"
+  },
+  "ponderi_media_3_indicatori": {
+   "I1": "1/3 (D1, D7 câte 1/6)",
+   "I2": "1/3 (D2, D5, D6 câte 1/9)",
+   "I3": "1/3 (D3, D4 câte 1/6)"
+  },
+  "tari": {
+   "RO": {
+    "media_7": 49.8,
+    "media_3_indicatori": 50.7,
+    "geometrica_7": 46.9,
+    "geometrica_3_indicatori": 50.4,
+    "minimul_indicatorilor": 45.2
+   },
+   "BG": {
+    "media_7": 53.4,
+    "media_3_indicatori": 53.2,
+    "geometrica_7": 51.3,
+    "geometrica_3_indicatori": 53.2,
+    "minimul_indicatorilor": 50.0
+   },
+   "PL": {
+    "media_7": 76.5,
+    "media_3_indicatori": 76.3,
+    "geometrica_7": 76.1,
+    "geometrica_3_indicatori": 76.2,
+    "minimul_indicatorilor": 71.6
+   }
+  },
+  "ordinea_tarilor": {
+   "media_7": [
+    "PL",
+    "BG",
+    "RO"
+   ],
+   "media_3_indicatori": [
+    "PL",
+    "BG",
+    "RO"
+   ],
+   "geometrica_7": [
+    "PL",
+    "BG",
+    "RO"
+   ],
+   "geometrica_3_indicatori": [
+    "PL",
+    "BG",
+    "RO"
+   ],
+   "minimul_indicatorilor": [
+    "PL",
+    "BG",
+    "RO"
+   ]
+  }
+ },
+ "D4_matrice": {
+  "Romania": {
+   "S1": {
+    "sursa": "IGI data.gov.ro, foaia CA (doar cetățeni ucraineni)",
+    "dovada": "IGI/5_data_gov_ro_XLSX/2026-11-13_luna-septembrie-2026-protectie-temporara-si-solicitari-azil__luna_septembrie-2026.xlsx, foaia CA",
+    "sex": "yes",
+    "age": "partial",
+    "cit": "no",
+    "loc": "no",
+    "dis": "no",
+    "celule_mici_neprotejate": true,
+    "aplicabile": 5,
+    "scor": 30.0
+   },
+   "S2": {
+    "sursa": "doar PDF (evaluarea anuală IGI)",
+    "dovada": "IGI/2_Analize_anuale/Evaluare.pdf",
+    "structurat": false,
+    "scor": 0.0
+   },
+   "S3": {
+    "sursa": "nepublicat național",
+    "structurat": false,
+    "scor": 0.0
+   },
+   "S4": {
+    "sursa": "nepublicat național",
+    "structurat": false,
+    "scor": 0.0
+   },
+   "S5": {
+    "sursa": "IGI data.gov.ro, foaia PT",
+    "dovada": "IGI/5_data_gov_ro_XLSX/2026-11-13_luna-septembrie-2026-protectie-temporara-si-solicitari-azil__luna_septembrie-2026.xlsx, foaia PT",
+    "sex": "yes",
+    "age": "partial",
+    "cit": "no",
+    "loc": "no",
+    "dis": "no",
+    "celule_mici_neprotejate": false,
+    "aplicabile": 5,
+    "scor": 30.0
+   },
+   "S6": {
+    "sursa": "INS, recensământ 2021, tabelul 1.18",
+    "dovada": "INS_TEMPO/recensamant_2021/Tabel-1.18_populatie_dupa_cetatenie.xls",
+    "sex": "yes",
+    "age": "no",
+    "cit": "n/a",
+    "loc": "yes",
+    "dis": "no",
+    "celule_mici_neprotejate": null,
+    "aplicabile": 4,
+    "scor": 50.0
+   }
+  },
+  "D4_actual_la_nivel_de_tara": 30.0,
+  "D4_matrice_toate_6": 18.3,
+  "D4_matrice_doar_publicate_structurat": 36.7,
+  "reguli": "Se codează doar statisticile publicate structurat (nivel ≥ 2). Cetățenia nu se aplică apatrizilor. „Vârstă” = parțial dacă clasele nu sunt cele Eurostat. Celulele sub 5 nerotunjite sunt un semnal do no harm, separat de scor.",
+  "constatare": "Tabelul 1.18 din recensământ dă apatrizii pe macroregiuni, regiuni și județe. Codul la nivel de țară are loc = nu. Diferența intră la verificarea umană (itemul E-D4-loc). Codul de bază nu se schimbă până atunci.",
+  "Bulgaria_Polonia": "nu sunt codate pe statistică: codarea lor e în curs de verificare umană (sarcina P)"
+ }
+}

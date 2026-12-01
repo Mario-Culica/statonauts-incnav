@@ -9,7 +9,7 @@ analysis/.venv/bin/python analysis/statistica.py
 ```
 Rulează în mediul virtual al proiectului, cu numpy 2.0, scipy 1.13, statsmodels 0.14 și PyMuPDF. Seed fix: 2026.
 
-**Pragul de semnificație** este α = 0,05, cu corecție Holm pentru cele 8 teste confirmatorii. Pe lângă valoarea p, pentru fiecare ipoteză raportăm **mărimea efectului** și un **interval de încredere**.
+**Pragul de semnificație** este α = 0,05, cu corecție Holm pentru familia de 8 teste. H1 e post-hoc: am formulat-o după ce am văzut datele. Pe lângă valoarea p, pentru fiecare ipoteză raportăm **mărimea efectului** și un **interval de încredere**.
 
 ---
 
@@ -263,4 +263,4 @@ Pentru protecția temporară:
 - Valorile Eurostat sunt rotunjite și pot fi revizuite. Am folosit versiunea publicată la data accesării.
 - H2 compară țări cu practici de raportare diferite. Comparația e descriptivă, nu cauzală.
 - H6 a fost retrasă după dubla codare; regula corectată trebuie validată pe un eșantion nou.
-- Corecția Holm s-a aplicat testelor confirmatorii. Celelalte analize (CCC, Bland–Altman, trend, H7) sunt descriptive.
+- Corecția Holm s-a aplicat familiei de 8 teste (H1 post-hoc). Celelalte analize (CCC, Bland–Altman, trend, H7) sunt descriptive.

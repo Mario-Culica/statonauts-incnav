@@ -1,0 +1,138 @@
+{
+ "niveluri": {
+  "screening automat": "31 de țări UE/SEE + 3 non-UE",
+  "audit național complet": "România; Bulgaria și Polonia preliminar (AI-assisted)",
+  "validare umană": "neîncepută",
+  "validare externă": "neîncepută"
+ },
+ "non_UE": {
+  "UKR": {
+   "tara": "Ucraina",
+   "portal": "data.gov.ua (CKAN)",
+   "limba": "ucraineană",
+   "referinta_UNHCR": {
+    "year": 2025,
+    "refugees": 2370,
+    "asylum_seekers": 443,
+    "stateless": 9795,
+    "idps": 3712000,
+    "ooc": 640380
+   },
+   "cautare": {
+    "IDP (S7)": {
+     "interogare": "ВПО",
+     "rezultate": 10,
+     "rang_primul_relevant": 1,
+     "top3": [
+      "Кількість населення з врахуванням ВПО у громадах",
+      "Інформація про кількість та облік ВПО по м. Білгороду-Дністровському",
+      "Рейтинговий список взятих на облік для отримання тимчасового житла ВПО"
+     ]
+    },
+    "refugiați (S4)": {
+     "interogare": "біженці",
+     "rezultate": 0,
+     "rang_primul_relevant": null,
+     "top3": []
+    },
+    "solicitanți de azil (S1)": {
+     "interogare": "шукачі притулку",
+     "rezultate": 0,
+     "rang_primul_relevant": null,
+     "top3": []
+    },
+    "apatrizi (S6)": {
+     "interogare": "особи без громадянства",
+     "rezultate": 10,
+     "rang_primul_relevant": 1,
+     "top3": [
+      "Перелік організацій та установ, що залучають до своєї діяльності іноземців та осіб без громадянства для провадження волонтерської діяльності на території України",
+      "Інформація про організації та установи, що залучають до своєї діяльності волонтерів, зокрема іноземців та осіб без громадянства для провадження волонтерської діяльності на території України",
+      "Інформація про структуру та чисельність апарату Виконачого комітету Кропивницької міської ради, її виконавчих органів (без статусу юридичної особи)"
+     ]
+    }
+   },
+   "succes@10": 0.5,
+   "MRR": 0.5,
+   "S7_aplicabil": true,
+   "periodicitate_implicita": "anual (fără Eurostat: ciclul de raportare UNHCR), prag 90 de zile"
+  },
+  "SRB": {
+   "tara": "Serbia",
+   "portal": "data.gov.rs (uDATA)",
+   "limba": "sârbă",
+   "referinta_UNHCR": {
+    "year": 2025,
+    "refugees": 40863,
+    "asylum_seekers": 134,
+    "stateless": 1556,
+    "idps": 209453,
+    "ooc": 1299
+   },
+   "cautare": {
+    "refugiați (S4)": {
+     "interogare": "izbeglice",
+     "rezultate": 0,
+     "rang_primul_relevant": null,
+     "top3": []
+    },
+    "solicitanți de azil (S1)": {
+     "interogare": "azil",
+     "rezultate": 0,
+     "rang_primul_relevant": null,
+     "top3": []
+    },
+    "IDP (S7)": {
+     "interogare": "raseljena lica",
+     "rezultate": 0,
+     "rang_primul_relevant": null,
+     "top3": []
+    },
+    "apatrizi (S6)": {
+     "interogare": "lica bez državljanstva",
+     "rezultate": 0,
+     "rang_primul_relevant": null,
+     "top3": []
+    }
+   },
+   "succes@10": 0.0,
+   "MRR": 0.0,
+   "S7_aplicabil": true,
+   "periodicitate_implicita": "anual (fără Eurostat: ciclul de raportare UNHCR), prag 90 de zile"
+  },
+  "MDA": {
+   "tara": "Republica Moldova",
+   "portal": "data.gov.md",
+   "limba": "română",
+   "referinta_UNHCR": {
+    "year": 2025,
+    "refugees": 149324,
+    "asylum_seekers": 594,
+    "stateless": 3422,
+    "idps": "0",
+    "ooc": "0"
+   },
+   "cautare": "API-ul portalului nu a răspuns cu JSON la protocol (a întors o pagină HTML); nemăsurat, nu ghicit",
+   "S7_aplicabil": false,
+   "periodicitate_implicita": "anual (fără Eurostat: ciclul de raportare UNHCR), prag 90 de zile"
+  }
+ },
+ "screening_31_tari": {
+  "fisier": "analysis/tari/tari_rezultate.json",
+  "chei": [
+   "T1",
+   "T3"
+  ],
+  "nota": "canalul internațional, calculat automat din Eurostat și UNHCR (existent, păstrat)"
+ },
+ "adaptabilitate": {
+  "alte limbi": "căutări fixe în ucraineană și sârbă; regulile de relevanță în alfabetul local",
+  "alte sisteme instituționale": "fără Eurostat: referința e UNHCR",
+  "alte formate": "CKAN (UA), uDATA (RS); Moldova: API nemăsurabil",
+  "alte frecvențe": "anual implicit, documentat",
+  "alte populații": "IDP (S7) se aplică Ucrainei: numitorul devine 7, iar scorul pe nucleul de 6 se raportează separat",
+  "țări cu date limitate": "o căutare fără rezultat e raportată ca „negăsit de protocol”, nu ca „nu există”"
+ },
+ "arhiva": "results\\cautare_non_UE\\2026-11-30T1146",
+ "status": "screening automat (căutare arhivată); nu e un audit național"
+}

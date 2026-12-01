@@ -1,4 +1,4 @@
-/* Statonauts – apariție la scroll pentru carduri și antet cu sticlă mată. */
+/* Statonauts – reveal-on-scroll for cards and a frosted-glass header. */
 (function () {
   'use strict';
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -10,7 +10,7 @@
   if (reduce || !('IntersectionObserver' in window)) return;
   document.documentElement.classList.add('st-js');
   var SEL = '.route-grid>a,.report-notes>article,.finding-grid article,.feature-card,.info-card,.analysis-card,.evidence-card,.fix-item,.chart-card,.score-feature,.panel,.indicator-row';
-  // după apariție scoatem clasele, ca hover-ul cardului să-și folosească propriile tranziții
+  // after the reveal, remove the classes so card hover uses its own transitions
   function show(el) {
     el.classList.add('st-in');
     var d = parseInt(el.style.getPropertyValue('--st-delay'), 10) || 0;
@@ -29,11 +29,11 @@
     });
   }
   watch(document);
-  // conținutul generat ulterior (rezultate încărcate prin JS)
+  // content generated later (results loaded by JS)
   new MutationObserver(function (muts) {
     muts.forEach(function (m) { m.addedNodes.forEach(function (n) { if (n.nodeType === 1) watch(n.parentElement || document); }); });
   }).observe(document.body, { childList: true, subtree: true });
-  // plasă de siguranță: nimic nu rămâne ascuns
+  // safety net: nothing stays hidden
   setTimeout(function () { document.querySelectorAll('.st-reveal:not(.st-in)').forEach(function (el) {
     var r = el.getBoundingClientRect(); if (r.top < innerHeight) show(el); }); }, 1500);
 })();

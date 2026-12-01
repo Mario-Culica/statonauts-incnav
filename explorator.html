@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="ro">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Explorează accesibilitatea datelor despre refugiați și apatrizi. Compară 31 de țări, diagnosticul de canal și sursele publice din România.">
+<meta name="description" content="Explore how accessible the data on refugees and stateless persons are. Compare 31 countries, the channel diagnostic and Romania's public sources.">
 <meta name="theme-color" content="#0b625b">
-<title>Statonauts — Date care fac oamenii vizibili</title>
+<title>Statonauts — Data that make people visible</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Public+Sans:wght@400;500;600;700&display=swap">
@@ -14,198 +14,198 @@
 <link rel="stylesheet" href="app.css"><link rel="stylesheet" href="modern.css"><link rel="stylesheet" href="assistant.css">
 </head>
 <body>
-<a class="skip-link" href="#start">Sari la conținut</a>
-<aside class="sidebar" aria-label="Navigare principală">
+<a class="skip-link" href="#start">Skip to content</a>
+<aside class="sidebar" aria-label="Main navigation">
 <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">s<span>·</span></span><span>statonauts<small>INCNAV · DATA EXPLORER</small></span></a>
-<div class="workspace-label">SPAȚIUL DE ANALIZĂ</div><a class="home-link" href="index.html">Pagina de pornire</a>
-<nav class="side-nav"><a href="#start" class="active">Privire de ansamblu</a><a href="#harta">Explorează România</a><a href="#ue">Compară țările</a><a href="#cos">Statistici și surse</a><a href="#scanner">Scannerul FAIR</a><a href="#d1">Diagnosticul de canal</a><a href="#protectie">Protecția datelor</a><a href="#scor">Simulează indicele</a><a href="#codare">Codează o țară</a><a href="#metoda">Metoda exploratorului</a><a href="laborator.html">Laborator · scorul, 3 indicatori</a><a href="analiza.html">Analiza completă · teste și grafice</a><a href="surse.html">Biblioteca de dovezi</a></nav>
-<div class="sidebar-bottom"><div class="pilot-label">PILOT ROMÂNIA</div><p>Mai multă vizibilitate.<br>Decizii mai bine informate.</p><a href="metodologie.html">Metodologie</a><br><a href="surse.html">Biblioteca de surse</a><br><a href="politici.html">Propuneri de politici</a><br><a href="ua.html" lang="uk">Коротко українською · EN</a><br><a href="juriu.html" lang="en">For the jury</a><br><a href="reproducere.html">Reproducere în browser</a><span>UNHCR Datathon 2026</span></div>
+<div class="workspace-label">ANALYSIS WORKSPACE</div><a class="home-link" href="index.html">Home</a>
+<nav class="side-nav"><a href="#start" class="active">Overview</a><a href="#harta">Explore Romania</a><a href="#ue">Compare countries</a><a href="#cos">Statistics and sources</a><a href="#scanner">FAIR scanner</a><a href="#d1">Channel diagnostic</a><a href="#protectie">Data protection</a><a href="#scor">Simulate the index</a><a href="#codare">Code a country</a><a href="#metoda">Explorer method</a><a href="laborator.html">Lab · the score, 3 indicators</a><a href="analiza.html">Full analysis · tests and charts</a><a href="surse.html">Evidence library</a></nav>
+<div class="sidebar-bottom"><div class="pilot-label">ROMANIA PILOT</div><p>More visibility.<br>Better-informed decisions.</p><a href="metodologie.html">Methodology</a><br><a href="surse.html">Source library</a><br><a href="politici.html">Policy proposals</a><br><a href="ua.html" lang="uk">Коротко українською · EN</a><br><a href="juriu.html" lang="en">For the jury</a><br><a href="reproducere.html">Reproduce in the browser</a><span>UNHCR Datathon 2026</span></div>
 </aside>
 <main class="wrap" id="main-content">
-<div class="topbar"><span class="breadcrumb"><a href="index.html">Acasă</a> <span>/</span> <b id="contextCountry">România</b></span><div class="top-actions"><span class="snapshot">Snapshot · 24 nov. 2026</span><button class="btn icon-btn" id="themeToggle" aria-label="Activează tema întunecată">Temă întunecată</button></div></div>
+<div class="topbar"><span class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <b id="contextCountry">Romania</b></span><div class="top-actions"><span class="snapshot">Snapshot · 24 Nov 2026</span><button class="btn icon-btn" id="themeToggle" aria-label="Switch to dark theme">Dark theme</button></div></div>
 
 <header class="hero" id="start">
-  <div class="hero-heading"><div><p class="eyebrow">DATE DESCHISE. OAMENI VIZIBILI.</p><h1>Poate cineva să afle?</h1></div><button class="btn" id="exportAnalysis">Descarcă analiza CSV</button></div>
-  <p class="lede">Cât de accesibile sunt datele despre refugiați și apatrizi? Explorează ce publică instituțiile naționale, compară cu sursele internaționale și descoperă unde lipsesc informațiile.</p>
-  <div class="controls" role="group" aria-label="Ce analizezi">
-    <div class="ctl"><label for="selC">Țara</label><select id="selC"></select></div>
-    <div class="ctl"><label for="selY">Anul de referință</label><select id="selY"><option>2022</option><option>2023</option><option>2024</option><option>2025</option><option selected>2026</option></select></div>
+  <div class="hero-heading"><div><p class="eyebrow">OPEN DATA. VISIBLE PEOPLE.</p><h1>Can anyone find out?</h1></div><button class="btn" id="exportAnalysis">Download the analysis (CSV)</button></div>
+  <p class="lede">How accessible are the data on refugees and stateless persons? Explore what national institutions publish, compare it with international sources and see where information is missing.</p>
+  <div class="controls" role="group" aria-label="What you are analysing">
+    <div class="ctl"><label for="selC">Country</label><select id="selC"></select></div>
+    <div class="ctl"><label for="selY">Reference year</label><select id="selY"><option>2022</option><option>2023</option><option>2024</option><option>2025</option><option selected>2026</option></select></div>
     <p class="ctl-note" id="ctlNote"></p>
   </div>
-  <p class="framework-note"><b>Diagnosticul de canal · C1–C4, 13 statistici.</b> Aici aceleași statistici sunt notate o dată pe canalul național și o dată pe cel internațional (Eurostat, UNHCR), ca să se vadă decalajul dintre ele. Scorul dimensiunii IncNav pentru România este unul singur, <a href="laborator.html">49,8, din 3 indicatori</a> (I1 Disponibilitate și găsire, I2 Format deschis și documentat, I3 Actualitate și detaliu); C1–C4 sunt partea de canal a diagnosticului din spatele componentelor D1, D2, D3 și D4. Cealaltă parte a diagnosticului e limba (C5).</p><div class="overview-label"><h2>Imaginea de ansamblu</h2><span id="analysisContext">România · 2026</span></div><div class="gap" id="gapBox"></div><div class="panel overview-chart"><div class="chart-heading"><div><h3>Patru perspective asupra datelor</h3><p class="muted">Indicatori individuali, înainte de plafonarea în indicele de canal.</p></div><div class="legend"><span><i class="sw" style="background:var(--c0)"></i>Național</span><span><i class="sw" style="background:var(--accent)"></i>Internațional</span></div></div><div id="overviewIndicators" class="overview-indicators"></div></div>
+  <p class="framework-note"><b>Channel diagnostic · C1–C4, 13 statistics.</b> Here the same statistics are scored once on the national channel and once on the international channel (Eurostat, UNHCR), so the gap between them is visible. The IncNav dimension score for Romania is a single figure, <a href="laborator.html">35.5 (methodology v2.2; 90% interval 19.2–51.4), from 3 indicators</a>: I1 Availability and findability 58.4, I2 Open and documented format 36.8, I3 Timeliness and detail 11.4. Earlier versions gave 49.8 (v1 baseline), 45.7 (v2) and 43.7 (v2.1). C1–C4 are the channel part of the diagnostic behind components D1, D2, D3 and D4. The other part of the diagnostic is language (C5).</p><div class="overview-label"><h2>The overall picture</h2><span id="analysisContext">Romania · 2026</span></div><div class="gap" id="gapBox"></div><div class="panel overview-chart"><div class="chart-heading"><div><h3>Four views of the data</h3><p class="muted">Individual indicators, before capping in the channel index.</p></div><div class="legend"><span><i class="sw" style="background:var(--c0)"></i>National</span><span><i class="sw" style="background:var(--accent)"></i>International</span></div></div><div id="overviewIndicators" class="overview-indicators"></div></div>
   <div class="qs" id="qs"></div>
-  <nav class="toc" aria-label="Salt la un indicator">
-    <a href="#harta">Harta României</a><a href="#cos">Coșul EGRISS</a><a href="#scanner">Scannerul</a><a href="#d1">Disponibilitate</a><a href="#d2">Format și metadate</a><a href="#d3">Actualitate</a><a href="#d4">Dezagregare</a><a href="#protectie">Protecție</a><a href="#scor">Indice</a><a href="#ue">31 de țări</a><a href="#codare">Codează o țară</a><a href="#metoda">Metodă</a>
+  <nav class="toc" aria-label="Jump to an indicator">
+    <a href="#harta">Map of Romania</a><a href="#cos">EGRISS basket</a><a href="#scanner">Scanner</a><a href="#d1">Availability</a><a href="#d2">Format and metadata</a><a href="#d3">Timeliness</a><a href="#d4">Disaggregation</a><a href="#protectie">Protection</a><a href="#scor">Index</a><a href="#ue">31 countries</a><a href="#codare">Code a country</a><a href="#metoda">Method</a>
   </nav>
 </header>
 
 <section id="harta">
   <div class="sec-head">
-    <h2>Harta României: ce se poate afla în fiecare județ</h2>
-    <p class="muted">Alege un oraș sau apasă pe un județ ca să-l aduci în prim-plan. Pe hartă apar doar date publicate oficial. Câți beneficiari de protecție temporară trăiesc în fiecare județ nu publică nicio instituție, deși în România sunt 226.710 (Eurostat, septembrie 2026). Golurile de pe hartă sunt chiar constatarea indicatorului C4.</p>
+    <h2>Map of Romania: what can be found out in each county</h2>
+    <p class="muted">Pick a city or click a county to bring it into focus. The map shows only officially published data. No institution publishes how many beneficiaries of temporary protection live in each county, although Romania has 226,710 of them (Eurostat, September 2026). The gaps on the map are the C4 indicator's finding.</p>
   </div>
-  <p class="muted" id="mapOff" hidden>Harta pe județe e disponibilă doar pentru România. Alege România din selectorul de sus.</p>
+  <p class="muted" id="mapOff" hidden>The county map is available only for Romania. Choose Romania in the selector at the top.</p>
   <div id="mapOn" style="display:grid;gap:14px">
     <div class="toolbar">
-      <div class="ctl"><label for="selJ">Orașul sau județul</label><select id="selJ" style="border:1px solid var(--line);background:var(--surface);padding:7px 10px;border-radius:6px;min-width:260px"><option value="">Toată țara</option></select></div>
-      <div class="ctl"><label>Ce colorează harta</label><div class="seg" role="group" aria-label="Strat"><button id="lyA" aria-pressed="true">Ucraineni înregistrați la ANOFM</button><button id="lyC" aria-pressed="false">Centre IGI de cazare</button><button id="lyS" aria-pressed="false">Apatrizi, recensământ 2021</button><button id="lyP" aria-pressed="false">Permise PT (UNHCR)</button><button id="lyG" aria-pressed="false">Contracte de muncă (Guvern)</button></div></div>
-      <button class="btn" id="mapReset" style="align-self:end">Toată țara</button>
+      <div class="ctl"><label for="selJ">City or county</label><select id="selJ" style="border:1px solid var(--line);background:var(--surface);padding:7px 10px;border-radius:6px;min-width:260px"><option value="">Whole country</option></select></div>
+      <div class="ctl"><label>What the map colours</label><div class="seg" role="group" aria-label="Layer"><button id="lyA" aria-pressed="true">Ukrainians registered with ANOFM</button><button id="lyC" aria-pressed="false">IGI accommodation centres</button><button id="lyS" aria-pressed="false">Stateless persons, 2021 census</button><button id="lyP" aria-pressed="false">TP permits (UNHCR)</button><button id="lyG" aria-pressed="false">Employment contracts (Government)</button></div></div>
+      <button class="btn" id="mapReset" style="align-self:end">Whole country</button>
     </div>
     <div class="mapgrid">
-      <div class="panel mapwrap"><svg id="roMap" viewBox="0 0 1000 710" role="img" aria-label="Harta județelor României"></svg><div class="tip" id="mapTip" aria-hidden="true"></div>
+      <div class="panel mapwrap"><svg id="roMap" viewBox="0 0 1000 710" role="img" aria-label="Map of Romania's counties"></svg><div class="tip" id="mapTip" aria-hidden="true"></div>
         <div class="legend" id="mapLegend" style="margin-top:8px"></div></div>
       <div class="panel" id="jInfo" style="display:grid;gap:12px;align-content:start"></div>
     </div>
-    <p class="src">Granițe: Eurostat GISCO, NUTS 3 (2021). ANOFM: cetățeni ucraineni înregistrați la agențiile județene, cumulat 24.02.2022–31.10.2026; raportul numește doar primele 12 județe (<a href="https://www.anofm.ro/wp-content/uploads/2026/11/Situatia-incadrarii-cetatenilor-ucraineni_31-octombrie-2026.pdf" target="_blank" rel="noopener">PDF</a>). Centre IGI: INS Tempo TCF0311, capacitate de cazare 2024; localități din <a href="https://igi.mai.gov.ro/wp-content/uploads/2026/05/ANALIZA-IGI-PENTRU-ANUL-2025-SITE.pdf" target="_blank" rel="noopener">Analiza IGI 2025</a>, care dă și ponderile cererilor de permis PT pe 4 județe. Apatrizi: <a href="https://www.recensamantromania.ro/wp-content/uploads/2023/05/Tabel-1.18.xls" target="_blank" rel="noopener">INS, Recensământul 2021, tabelul 1.18</a>. Elevi: clasamentul județelor din datele Ministerului Educației, preluat de Edupedu (2023).</p>
+    <p class="src">Boundaries: Eurostat GISCO, NUTS 3 (2021). ANOFM: Ukrainian citizens registered with the county agencies, cumulative 24 Feb 2022–31 Oct 2026; the report names only the top 12 counties (<a href="https://www.anofm.ro/wp-content/uploads/2026/11/Situatia-incadrarii-cetatenilor-ucraineni_31-octombrie-2026.pdf" target="_blank" rel="noopener">PDF</a>). IGI centres: INS Tempo TCF0311, accommodation capacity 2024; localities from the <a href="https://igi.mai.gov.ro/wp-content/uploads/2026/05/ANALIZA-IGI-PENTRU-ANUL-2025-SITE.pdf" target="_blank" rel="noopener">IGI Analysis for 2025</a>, which also gives the shares of TP permit applications for 4 counties. Stateless persons: <a href="https://www.recensamantromania.ro/wp-content/uploads/2023/05/Tabel-1.18.xls" target="_blank" rel="noopener">INS, 2021 Census, table 1.18</a>. Pupils: county ranking from Ministry of Education data, reported by Edupedu (2023).</p>
   </div>
 </section>
 
 <section id="cos">
   <div class="sec-head">
-    <h2>Coșul de statistici de bază</h2>
-    <p class="muted">Numitorul tuturor indicatorilor e o listă fixă de 13 statistici. Fiecare corespunde unei statistici de stoc sau de flux din cadrul statistic EGRISS: IRRS pentru refugiați, solicitanți de azil și protecție temporară, IROSS pentru apatrizi. Recomandarea corespunzătoare apare sub numele fiecărei statistici. Așa, fiecare țară e evaluată față de același standard, nu față de ce a ales ea să publice.</p>
-    <p class="muted">EGRISS cere și cum să fie publicate: IROSS (§338) spune că autoritățile naționale ar trebui să publice statisticile online, cu metadate detaliate, la intervale regulate. Când nu există o platformă națională, datele se trimit la UNHCR și la ceilalți actori internaționali (§339). De aici vin C1–C3 și separarea canalului național de cel internațional. IRRS cere ca diseminarea să fie transparentă, la timp și accesibilă, cu protecția confidențialității, de unde vine poarta.</p>
+    <h2>The basket of core statistics</h2>
+    <p class="muted">The denominator of every indicator is a fixed list of 13 statistics. Each one matches a stock or flow statistic in the EGRISS statistical framework: IRRS for refugees, asylum seekers and temporary protection, IROSS for stateless persons. The matching recommendation appears under the name of each statistic. This way every country is assessed against the same standard, not against what it chose to publish.</p>
+    <p class="muted">EGRISS also says how statistics should be published: IROSS (§338) says national authorities should publish the statistics online, with detailed metadata, at regular intervals. Where there is no national platform, the data are sent to UNHCR and other international actors (§339). This is where C1–C3 and the split between the national and the international channel come from. IRRS asks for dissemination that is transparent, timely and accessible, with confidentiality protected, which is where the gate comes from.</p>
   </div>
   <div class="panel" style="display:grid;gap:6px">
-    <h3>Ce nu intră în coș, și de ce</h3>
-    <p class="src" style="max-width:none">Persoanele strămutate intern (recomandările IRIS) nu se aplică României: UNHCR raportează 0 IDP pentru România în fiecare an între 2018 și 2025. Persoanele întoarse din străinătate după ce au cerut protecție, copiii născuți din părinți refugiați și membrii de familie reîntregiți fac parte din cadrul IRRS, dar nu au statistici publicate nici la Eurostat. Le lăsăm pentru o versiune ulterioară.</p>
+    <h3>What is not in the basket, and why</h3>
+    <p class="src" style="max-width:none">Internally displaced persons (the IRIS recommendations) do not apply to Romania: UNHCR reports 0 IDPs for Romania every year from 2018 to 2025. People returned from abroad after seeking protection, children born to refugee parents and reunited family members are part of the IRRS framework, but have no published statistics, not even at Eurostat. We leave them for a later version.</p>
   </div>
-  <div class="table-tools"><label class="search-field"><span>Caută o statistică sau o sursă</span><input type="search" id="basketSearch" placeholder="De exemplu: azil, educație, IGI…"></label><span class="muted" id="basketCount" role="status"></span></div>
-  <p class="muted" id="basketEmpty" hidden>Nicio statistică găsită. Încearcă alt termen.</p>
+  <div class="table-tools"><label class="search-field"><span>Search for a statistic or a source</span><input type="search" id="basketSearch" placeholder="For example: asylum, education, IGI…"></label><span class="muted" id="basketCount" role="status"></span></div>
+  <p class="muted" id="basketEmpty" hidden>No statistic found. Try another term.</p>
   <div class="tbl"><table>
-    <thead><tr><th>Statistică</th><th>Canal național</th><th>Dovadă națională</th><th>Canal internațional</th></tr></thead>
+    <thead><tr><th>Statistic</th><th>National channel</th><th>National evidence</th><th>International channel</th></tr></thead>
     <tbody id="basketBody"></tbody>
   </table></div>
-  <p class="src">Notare: 0 = nu se găsește public; 1 = doar în PDF sau comunicat oficial; 2 = tabel oficial, dar alt concept sau fără detaliu; 3 = tabel oficial prelucrabil, cu detaliul cerut. Presa nu contează ca sursă oficială.</p>
+  <p class="src">Scoring: 0 = not publicly available; 1 = only in a PDF or official press release; 2 = official table, but a different concept or without the required detail; 3 = official machine-readable table with the required detail. The press does not count as an official source.</p>
 </section>
 
 <section id="scanner">
   <div class="sec-head">
-    <h2>Scannerul: de unde vin notele</h2>
-    <p class="muted">Notele din coș nu sunt date „din ochi”. Un script parcurge automat cataloagele publice, caută cuvintele-cheie (azil, refugiat, protecție, apatrid, imigrant, cetățenie, Ucraina) și verifică fiecare sursă găsită după principiile FAIR. Rezultatele alimentează C1 (ce există), C2 (format și metadate) și C3 (cât de des și cât de repede apare). Scriptul se poate rula din nou oricând, de exemplu lunar, și scrie un snapshot datat.</p>
+    <h2>The scanner: where the scores come from</h2>
+    <p class="muted">The basket scores are not given by eye. A script automatically goes through the public catalogues, searches for the keywords (asylum, refugee, protection, stateless, immigrant, citizenship, Ukraine) and checks each source it finds against the FAIR principles. The results feed C1 (what exists), C2 (format and metadata) and C3 (how often and how quickly it appears). The script can be rerun at any time, for example monthly, and writes a dated snapshot.</p>
   </div>
   <div class="tiles4">
-    <div class="panel tile"><b>1.939</b><span>matrice INS Tempo scanate. 37 conțin cuvintele-cheie, dar doar 2 privesc populațiile EGRISS, și amândouă numără centre de cazare, nu persoane.</span></div>
-    <div class="panel tile"><b>144</b><span>seturi IGI pe data.gov.ro. Descrierea are în medie 56 de caractere, practic doar titlul, fără definiții.</span></div>
-    <div class="panel tile"><b>310</b><span>verificări Eurostat: 10 tabele pentru 31 de țări, cu ultima perioadă publicată și acoperirea pe ani.</span></div>
-    <div class="panel tile"><b>31</b><span>țări interogate în UNHCR Population API, pentru refugiați și apatrizi.</span></div>
+    <div class="panel tile"><b>1,939</b><span>INS Tempo matrices scanned. 37 contain the keywords, but only 2 concern EGRISS populations, and both count accommodation centres, not people.</span></div>
+    <div class="panel tile"><b>144</b><span>IGI datasets on data.gov.ro. The description averages 56 characters, in practice just the title, with no definitions.</span></div>
+    <div class="panel tile"><b>310</b><span>Eurostat checks: 10 tables for 31 countries, with the latest published period and the coverage by year.</span></div>
+    <div class="panel tile"><b>31</b><span>countries queried in the UNHCR Population API, for refugees and stateless persons.</span></div>
   </div>
   <div class="tbl"><table>
-    <thead><tr><th>Sursa găsită</th><th>Canal</th><th title="Găsibilă: definiții și metodologie în metadate">F</th><th title="Accesibilă: fără cont">A</th><th title="Interoperabilă: CSV, XLSX, JSON sau API">I</th><th title="Reutilizabilă: licență deschisă publicată și dată de actualizare">R</th><th>Dovadă</th></tr></thead>
+    <thead><tr><th>Source found</th><th>Channel</th><th title="Findable: definitions and methodology in the metadata">F</th><th title="Accessible: no account needed">A</th><th title="Interoperable: CSV, XLSX, JSON or API">I</th><th title="Reusable: published open licence and update date">R</th><th>Evidence</th></tr></thead>
     <tbody id="fairBody"></tbody>
   </table></div>
   <div class="panel" style="display:grid;gap:8px">
-    <h3>Găsește un utilizator obișnuit datele pe data.gov.ro?</h3>
-    <p class="muted" style="font-size:15px">Am căutat pe portal cuvintele pe care le-ar folosi un primar sau un jurnalist (API-ul CKAN, primele 50 de rezultate, 24.11.2026). Cine scrie termenul tehnic găsește setul IGI pe primul loc. Cine scrie „refugiați” nu îl găsește deloc.</p>
-    <div class="tbl" style="border:0"><table><tr><th>Căutare</th><th class="num">Rezultate</th><th class="num">Seturi IGI în primele 50</th><th>Primele rezultate</th></tr>
-      <tr><td>refugiați</td><td class="num">482</td><td class="num">0</td><td class="src">centre de tranzit ale IGSU (Situații de Urgență)</td></tr>
-      <tr><td>apatrizi</td><td class="num">1</td><td class="num">0</td><td class="src">un set IGSU despre sume colectate</td></tr>
-      <tr><td>azil</td><td class="num">139</td><td class="num">50</td><td class="src">IGI, pe primul loc</td></tr>
-      <tr><td>protecție temporară</td><td class="num">127</td><td class="num">50</td><td class="src">IGI, pe primul loc</td></tr>
+    <h3>Does an ordinary user find the data on data.gov.ro?</h3>
+    <p class="muted" style="font-size:15px">We searched the portal for the words a mayor or a journalist would use (CKAN API, first 50 results, 24 Nov 2026). Whoever types the technical term finds the IGI dataset in first place. Whoever types “refugiați” (refugees) does not find it at all.</p>
+    <div class="tbl" style="border:0"><table><tr><th>Search (Romanian term)</th><th class="num">Results</th><th class="num">IGI datasets in the first 50</th><th>First results</th></tr>
+      <tr><td lang="ro">refugiați <span class="src" lang="en">(refugees)</span></td><td class="num">482</td><td class="num">0</td><td class="src">transit centres of IGSU (Emergency Situations)</td></tr>
+      <tr><td lang="ro">apatrizi <span class="src" lang="en">(stateless persons)</span></td><td class="num">1</td><td class="num">0</td><td class="src">an IGSU dataset on funds collected</td></tr>
+      <tr><td lang="ro">azil <span class="src" lang="en">(asylum)</span></td><td class="num">139</td><td class="num">50</td><td class="src">IGI, in first place</td></tr>
+      <tr><td lang="ro">protecție temporară <span class="src" lang="en">(temporary protection)</span></td><td class="num">127</td><td class="num">50</td><td class="src">IGI, in first place</td></tr>
     </table></div>
   </div>
-  <details class="panel" id="tempoDet"><summary style="cursor:pointer;font-weight:600">Cele 37 de potriviri din INS Tempo, clasificate</summary><div class="tbl" style="margin-top:12px"><table><thead><tr><th>Cod</th><th>Matrice</th><th>Clasificare</th></tr></thead><tbody id="tempoBody"></tbody></table></div></details>
+  <details class="panel" id="tempoDet"><summary style="cursor:pointer;font-weight:600">The 37 INS Tempo matches, classified (official Romanian matrix titles)</summary><div class="tbl" style="margin-top:12px"><table><thead><tr><th>Code</th><th>Matrix</th><th>Classification</th></tr></thead><tbody id="tempoBody"></tbody></table></div></details>
   <div class="sec-head" style="margin-top:8px">
-    <h3>Toate cele 31 de țări, tabel cu tabel</h3>
-    <p class="muted" style="font-size:15px">Ultima perioadă publicată la Eurostat pentru fiecare statistică din coș, la data snapshot-ului. Verde: cel mult 2 luni pentru serii lunare și trimestriale, ultimul an încheiat pentru cele anuale. Galben: mai vechi. „Fără date”: tabelul nu are nicio valoare pentru țară.</p>
+    <h3>All 31 countries, table by table</h3>
+    <p class="muted" style="font-size:15px">The latest period published at Eurostat for each basket statistic, at the snapshot date. Green: at most 2 months old for monthly and quarterly series, the last completed year for annual ones. Yellow: older. “No data”: the table has no value for the country.</p>
   </div>
   <div class="tbl"><table class="eum" id="euMatrix"></table></div>
   <div class="panel" style="display:grid;gap:8px">
-    <h3>Rulează scannerul din nou</h3>
+    <h3>Run the scanner again</h3>
     <code class="formula">powershell -ExecutionPolicy Bypass -File .\cod\scanner.ps1</code>
-    <p class="src">Scrie <code>scanner_tempo.csv</code>, <code>scanner_datagov.csv</code> și <code>strat_international.csv</code> în folderul <code>cod/</code>. Ultima rulare: 24 noiembrie 2026. Pagina afișează acest snapshot, pentru că browserul nu poate interoga direct API-urile; rularea lunară înlocuiește snapshot-ul.</p>
+    <p class="src">Writes <code>scanner_tempo.csv</code>, <code>scanner_datagov.csv</code> and <code>strat_international.csv</code> to the <code>cod/</code> folder. Last run: 24 November 2026. The page shows this snapshot, because the browser cannot query the APIs directly; the monthly run replaces the snapshot.</p>
   </div>
 </section>
 
 <section id="d1">
   <div class="sec-head">
-    <h2><span class="idx">C1</span>Disponibilitate publică</h2>
-    <p class="muted">Indicatorul propus de UNHCR în Background paper: ponderea statisticilor oficiale despre aceste populații care sunt disponibile online pe portaluri naționale sau în publicații oficiale.</p>
+    <h2><span class="idx">C1</span>Public availability</h2>
+    <p class="muted">The indicator proposed by UNHCR in the Background paper: the share of official statistics on these populations that are available online on national portals or in official publications.</p>
   </div>
-  <code class="formula">C1 = statistici din coș publicate oficial (notă ≥ 1) / 13 × 100</code>
+  <code class="formula">C1 = basket statistics officially published (score ≥ 1) / 13 × 100</code>
   <div class="inds" id="d1Box"></div>
 </section>
 
 <section id="d2">
   <div class="sec-head">
-    <h2><span class="idx">C2</span>Format prelucrabil și metadate</h2>
-    <p class="muted">Al doilea indicator UNHCR: ponderea statisticilor publicate în format prelucrabil, cu metadate potrivite. Metadatele au patru verificări: definiția populației, perioada de referință, data publicării și licența sau sursa.</p>
+    <h2><span class="idx">C2</span>Machine-readable format and metadata</h2>
+    <p class="muted">The second UNHCR indicator: the share of statistics published in a machine-readable format, with suitable metadata. Metadata have four checks: population definition, reference period, publication date and licence or source.</p>
   </div>
-  <code class="formula">C2 = media pe statisticile disponibile a (½ × prelucrabil + ½ × verificări de metadate / 4) × 100</code>
+  <code class="formula">C2 = mean over available statistics of (½ × machine-readable + ½ × metadata checks / 4) × 100</code>
   <div class="inds" id="d2Box"></div>
   <div class="panel" id="pairsPanel" style="display:grid;gap:10px">
-    <h3>Explică metadatele diferențele dintre surse?</h3>
-    <p class="muted" style="font-size:15px">O verificare de transparență, nu de calitate a datelor (aceea ține de Data Production). Am comparat aceeași mărime, pe aceeași perioadă, între sursa națională și Eurostat sau UNHCR. Pentru fiecare diferență am găsit explicația comparând sursele între ele, dar niciuna nu e scrisă în fișierele publicate. Cel mai grav: fișierul lunar IGI cu „cererile de azil” numără, în majoritatea lunilor, doar cetățenii ucraineni, iar cine îl citește ca total subestimează cererile cu peste 90%.</p>
-    <div class="tbl"><table><thead><tr><th>Mărime</th><th>Perioadă</th><th class="num">Național sau UNHCR</th><th class="num">Eurostat</th><th class="num">Diferență</th><th>Documentat public?</th></tr></thead><tbody id="pBody"></tbody></table></div>
-    <p class="src">Surse: seturile IGI lunare de pe data.gov.ro (foaia CA), Eurostat migr_asyappctzm (citizen=TOTAL și UA), Analiza IGI pentru 2025, comunicatul IGI din 14.09.2026, Eurostat migr_asytpsm, migr_asytpfm, migr_pop1ctz, INS Recensământ 2021 tabelul 1.18, UNHCR Population API. Fișierul IGI pentru septembrie 2025 are în antet „Luna august 2025”.</p>
+    <h3>Do the metadata explain the differences between sources?</h3>
+    <p class="muted" style="font-size:15px">A transparency check, not a data-quality check (that belongs to Data Production). We compared the same quantity, for the same period, between the national source and Eurostat or UNHCR. For every difference we found the explanation by comparing the sources with each other, but none is written in the published files. The most serious: the monthly IGI file of “asylum applications” counts, in most months, only Ukrainian citizens, and anyone who reads it as a total underestimates applications by more than 90%.</p>
+    <div class="tbl"><table><thead><tr><th>Quantity</th><th>Period</th><th class="num">National or UNHCR</th><th class="num">Eurostat</th><th class="num">Difference</th><th>Publicly documented?</th></tr></thead><tbody id="pBody"></tbody></table></div>
+    <p class="src">Sources: the monthly IGI datasets on data.gov.ro (sheet CA), Eurostat migr_asyappctzm (citizen=TOTAL and UA), the IGI Analysis for 2025, the IGI press release of 14 Sep 2026, Eurostat migr_asytpsm, migr_asytpfm, migr_pop1ctz, INS 2021 Census table 1.18, UNHCR Population API. The IGI file for September 2025 has “Luna august 2025” (August 2025) in its header.</p>
   </div>
 </section>
 
 <section id="d3">
   <div class="sec-head">
-    <h2><span class="idx">C3</span>Actualitate și frecvență</h2>
-    <p class="muted">Răspunde la întrebarea UNHCR „cât de des sunt actualizate statisticile?”. Fiecare statistică disponibilă primește o notă pentru frecvență (lunar 3, trimestrial 2, anual sau semestrial 1, ocazional 0) și una pentru întârziere (până la 31 de zile 3, până la 92 de zile 2, până la un an 1, peste un an 0). Ca în ODIN (indicatorul ODD 17.18.1), un an contează complet doar dacă are date pentru majoritatea perioadelor: cel puțin 7 din 12 luni sau 3 din 4 trimestre.</p>
+    <h2><span class="idx">C3</span>Timeliness and frequency</h2>
+    <p class="muted">Answers the UNHCR question “how often are the statistics updated?”. Each available statistic gets a score for frequency (monthly 3, quarterly 2, annual or half-yearly 1, occasional 0) and one for delay (up to 31 days 3, up to 92 days 2, up to a year 1, over a year 0). As in ODIN (SDG indicator 17.18.1), a year counts in full only if it has data for most periods: at least 7 of 12 months or 3 of 4 quarters.</p>
   </div>
-  <code class="formula">C3 = media pe statisticile disponibile a (frecvență × acoperire + întârziere) / 6 × 100</code>
+  <code class="formula">C3 = mean over available statistics of (frequency × coverage + delay) / 6 × 100</code>
   <div class="inds" id="d3Box"></div>
   <div class="panel chart" id="timelinePanel" style="display:grid;gap:10px">
-    <h3>Cât a durat publicarea fiecărui set IGI, din 2014 până azi</h3>
-    <div class="legend"><span><i class="dot" style="background:var(--muted)"></i>semestrial</span><span><i class="dot" style="background:var(--mark)"></i>săptămânal</span><span><i class="dot" style="background:var(--accent)"></i>lunar</span><span><i class="sw" style="background:var(--c0);height:2px"></i>pragul de 31 de zile</span></div>
+    <h3>How long each IGI dataset took to be published, from 2014 to today</h3>
+    <div class="legend"><span><i class="dot" style="background:var(--muted)"></i>half-yearly</span><span><i class="dot" style="background:var(--mark)"></i>weekly</span><span><i class="dot" style="background:var(--accent)"></i>monthly</span><span><i class="sw" style="background:var(--c0);height:2px"></i>31-day threshold</span></div>
     <div id="timeline"></div>
-    <p class="src">Fiecare punct e un set de date IGI de pe data.gov.ro: pe orizontală data de sfârșit a perioadei, pe verticală câte zile au trecut până la publicare. Liniile oblice arată publicarea în pachete, cu 10–13 săptămâni urcate în aceeași zi. Banda colorată e anul ales. Sursa: metadatele CKAN ale celor 144 de seturi IGI (<code>cod/igi_publicari_datagov.csv</code>).</p>
+    <p class="src">Each dot is an IGI dataset on data.gov.ro: horizontally the end date of the period, vertically the number of days until publication. The diagonal lines show publication in batches, with 10–13 weeks uploaded on the same day. The coloured band is the selected year. Source: the CKAN metadata of the 144 IGI datasets (<code>cod/igi_publicari_datagov.csv</code>).</p>
   </div>
 </section>
 
 <section id="d4">
   <div class="sec-head">
-    <h2><span class="idx">C4</span>Dezagregare</h2>
-    <p class="muted">Răspunde la întrebarea UNHCR „cât de detaliat pot fi dezagregate datele?”. Ținta ODD 17.18 cere explicit date dezagregate după statutul migratoriu, vârstă, sex, dizabilitate și localizare geografică. Matricea are 4 populații și 5 dimensiuni, adică 19 celule aplicabile, pentru că cetățenia nu se aplică apatrizilor. Geografia înseamnă primul nivel administrativ, ca în ODIN (în România, județul). În fiecare celulă, stânga e canalul național și dreapta cel internațional.</p>
+    <h2><span class="idx">C4</span>Disaggregation</h2>
+    <p class="muted">Answers the UNHCR question “how far can the data be disaggregated?”. SDG target 17.18 explicitly asks for data disaggregated by migratory status, age, sex, disability and geographic location. The matrix has 4 populations and 5 dimensions, i.e. 19 applicable cells, because citizenship does not apply to stateless persons. Geography means the first administrative level, as in ODIN (in Romania, the county). In each cell, the left side is the national channel and the right side the international one.</p>
   </div>
-  <div class="legend"><span><i class="sw" style="background:var(--c3s);border:1px solid var(--c3)"></i>publicat</span><span><i class="sw" style="background:var(--sunk);border:1px solid var(--line)"></i>lipsă</span></div>
+  <div class="legend"><span><i class="sw" style="background:var(--c3s);border:1px solid var(--c3)"></i>published</span><span><i class="sw" style="background:var(--sunk);border:1px solid var(--line)"></i>missing</span></div>
   <div class="tbl" style="padding:12px"><div class="mx" id="mx"></div></div>
-  <code class="formula">C4 = celule publicate / 19 celule aplicabile × 100</code>
+  <code class="formula">C4 = published cells / 19 applicable cells × 100</code>
   <div class="inds" id="d4Box"></div>
 </section>
 
 <section id="protectie">
   <div class="sec-head">
-    <h2>Protecție: poarta „do no harm”</h2>
-    <p class="muted">IncNav cere ca diseminarea să fie „confidentiality-protected”. Protecția nu se adună la indice, pentru că mai multe date nu compensează un risc de identificare. Funcționează ca o poartă: dacă tabelele publicate conțin celule mici neprotejate, țara nu poate primi categoria „foarte ridicat”, oricât de mult publică.</p>
+    <h2>Protection: the do-no-harm flag</h2>
+    <p class="muted">IncNav requires dissemination to be “confidentiality-protected”. Protection is not added to the index, because more data do not make up for a risk of identification. The do-no-harm flag works as a gate: if the published tables contain unprotected small cells, the country cannot be placed in the “very high” category, however much it publishes.</p>
   </div>
   <div id="gateBox"></div>
   <div id="heatWrap" style="display:grid;gap:10px">
     <div class="toolbar">
-      <label for="thr" class="muted" style="font-size:14px">Prag celule mici</label>
-      <select id="thr" style="border:1px solid var(--line);background:var(--surface);padding:6px 8px;border-radius:6px"><option value="3">sub 3</option><option value="5" selected>sub 5</option><option value="10">sub 10</option></select>
-      <label class="switch"><input type="checkbox" id="suppress"> Arată cum ar arăta cu suprimare</label>
+      <label for="thr" class="muted" style="font-size:14px">Small-cell threshold</label>
+      <select id="thr" style="border:1px solid var(--line);background:var(--surface);padding:6px 8px;border-radius:6px"><option value="3">below 3</option><option value="5" selected>below 5</option><option value="10">below 10</option></select>
+      <label class="switch"><input type="checkbox" id="suppress"> Show what it would look like with suppression</label>
       <span class="src" style="margin-left:auto" id="dnhSummary"></span>
     </div>
     <div class="tbl" style="padding:12px"><div class="heat" id="heat"></div></div>
-    <p class="src">Fișierele IGI de pe data.gov.ro, august–octombrie 2026: foaia PT (permise de protecție temporară) și foaia CA (cereri de azil). Eurostat publică aceleași date rotunjite la multiplu de 5, deci trece poarta.</p>
+    <p class="src">The IGI files on data.gov.ro, August–October 2026: sheet PT (temporary protection permits) and sheet CA (asylum applications). Eurostat publishes the same data rounded to a multiple of 5, so it passes the gate.</p>
   </div>
 </section>
 
 <section id="scor">
   <div class="sec-head">
-    <h2>Indicele de canal</h2>
-    <p class="muted">Media celor patru indicatori de canal, apoi poarta de protecție. Indicele compară canalele între ele; nu este scorul dimensiunii (acela vine din cei 3 indicatori, I1–I3). C2 și C3 se calculează pe statisticile disponibile, cum cere UNHCR, dar în indice nu pot depăși C1. Regula vine din ODIN (fișa ODD 17.18.1): un element nu poate avea o valoare mai mare decât acoperirea, ca să nu fie umflat de câteva statistici bine publicate. Categoriile IncNav sunt: sub 25 foarte scăzut, 25–49 scăzut, 50–74 ridicat, 75 sau peste foarte ridicat. Aceleași praguri se aplică fiecărui indicator, pentru că toți sunt ponderi dintr-un total (din coș, din celule sau din punctajul maxim), deci 75 înseamnă peste tot „trei sferturi din ce ar trebui”.</p>
+    <h2>The channel index</h2>
+    <p class="muted">The mean of the four channel indicators, then the protection gate. The index compares the channels with each other; it is not the dimension score (that comes from the 3 indicators, I1–I3). C2 and C3 are calculated on the available statistics, as UNHCR asks, but in the index they cannot exceed C1. The rule comes from ODIN (SDG 17.18.1 metadata): an element cannot have a higher value than the coverage, so that it is not inflated by a few well-published statistics. The IncNav categories are: below 25 very low, 25–49 low, 50–74 high, 75 or above very high. The same thresholds apply to each indicator, because all of them are shares of a total (of the basket, of the cells or of the maximum score), so 75 means “three quarters of what there should be” everywhere.</p>
   </div>
   <div class="score" id="scoreBox"></div>
   <div class="grid2">
     <div class="panel" style="display:grid;gap:12px">
-      <h3>Ponderi</h3>
+      <h3>Weights</h3>
       <div class="weights" id="weights"></div>
       <div class="toolbar">
-        <button class="btn" data-preset="eq">Egale</button>
-        <button class="btn" data-preset="user">Accent pe acces</button>
-        <button class="btn" data-preset="detail">Accent pe dezagregare</button>
-        <label class="switch"><input type="checkbox" id="geo"> Medie geometrică</label>
+        <button class="btn" data-preset="eq">Equal</button>
+        <button class="btn" data-preset="user">Focus on access</button>
+        <button class="btn" data-preset="detail">Focus on disaggregation</button>
+        <label class="switch"><input type="checkbox" id="geo"> Geometric mean</label>
       </div>
-      <p class="src">Media geometrică pedepsește un indicator foarte slab: o țară nu poate compensa lipsa dezagregării prin multe tabele.</p>
+      <p class="src">The geometric mean penalises a very weak indicator: a country cannot make up for missing disaggregation with many tables.</p>
     </div>
     <div class="panel" style="display:grid;gap:10px">
-      <h3>Test de sensibilitate</h3>
-      <div class="tbl" style="border:0"><table><thead><tr><th>Scenariu</th><th class="num">Național</th><th class="num">Internațional</th></tr></thead><tbody id="sBody"></tbody></table></div>
+      <h3>Sensitivity test</h3>
+      <div class="tbl" style="border:0"><table><thead><tr><th>Scenario</th><th class="num">National</th><th class="num">International</th></tr></thead><tbody id="sBody"></tbody></table></div>
       <p style="font-weight:600;font-size:15px" id="sVerdict"></p>
     </div>
   </div>
@@ -213,119 +213,119 @@
 
 <section id="ue">
   <div class="sec-head">
-    <h2>Aceeași metodă pe 31 de țări UE/SEE</h2>
-    <p class="muted">Canalul internațional, calculat automat pentru anul ales din Eurostat și UNHCR. Alege o țară sau apasă pe hartă ca s-o aduci în prim-plan. Culoarea arată categoria IncNav, nu un loc într-un clasament. Pe canalul european aproape toate țările arată la fel, pentru că Eurostat armonizează datele. Diferențele reale apar abia pe canalul național, de aceea acela trebuie codat. Harta pe județe există doar pentru România, singura țară pilot.</p>
+    <h2>The same method across 31 EU/EEA countries</h2>
+    <p class="muted">The international channel, calculated automatically for the selected year from Eurostat and UNHCR. Pick a country or click the map to bring it into focus. The colour shows the IncNav category, not a place in a ranking. On the European channel almost all countries look the same, because Eurostat harmonises the data. Real differences appear only on the national channel, which is why that one has to be coded. The county map exists only for Romania, the only pilot country.</p>
   </div>
   <div class="panel comparison-panel">
-    <div class="chart-heading"><div><h3>Țările, una lângă alta</h3><p class="muted">Selectează o țară pentru a actualiza întreaga analiză. Ponderile curente se aplică tuturor țărilor.</p></div><button class="btn" id="exportCountries">Descarcă tabelul CSV</button></div>
-    <div class="table-tools"><label class="search-field"><span>Caută o țară</span><input type="search" id="countrySearch" placeholder="Numele țării…"></label><label class="ctl"><span>Ordonează după</span><select id="countrySort"><option value="name">Numele țării</option><option value="score">Indice internațional</option><option value="availability">Disponibilitate internațională</option></select></label><span id="countryCount" class="muted" role="status"></span></div>
-    <div class="tbl"><table><thead><tr><th>Țara</th><th>Național</th><th>Internațional</th><th>C1 · Disponibilitate</th><th>C4 · Dezagregare</th></tr></thead><tbody id="countryRows"></tbody></table></div>
-    <p class="src">Lipsa codării naționale este afișată ca „necodificat”. Nu înseamnă zero.</p>
+    <div class="chart-heading"><div><h3>The countries, side by side</h3><p class="muted">Select a country to update the whole analysis. The current weights apply to all countries.</p></div><button class="btn" id="exportCountries">Download the table (CSV)</button></div>
+    <div class="table-tools"><label class="search-field"><span>Search for a country</span><input type="search" id="countrySearch" placeholder="Country name…"></label><label class="ctl"><span>Sort by</span><select id="countrySort"><option value="name">Country name</option><option value="score">International index</option><option value="availability">International availability</option></select></label><span id="countryCount" class="muted" role="status"></span></div>
+    <div class="tbl"><table><thead><tr><th>Country</th><th>National</th><th>International</th><th>C1 · Availability</th><th>C4 · Disaggregation</th></tr></thead><tbody id="countryRows"></tbody></table></div>
+    <p class="src">Missing national coding is shown as “not coded”. It does not mean zero.</p>
   </div>
   <div style="display:grid;gap:14px">
     <div class="toolbar">
-      <div class="ctl"><label for="selE">Țara</label><select id="selE" style="border:1px solid var(--line);background:var(--surface);padding:7px 10px;border-radius:6px;min-width:220px"></select></div>
-      <button class="btn" id="euReset" style="align-self:end">Toată Europa</button>
+      <div class="ctl"><label for="selE">Country</label><select id="selE" style="border:1px solid var(--line);background:var(--surface);padding:7px 10px;border-radius:6px;min-width:220px"></select></div>
+      <button class="btn" id="euReset" style="align-self:end">All of Europe</button>
     </div>
     <div class="mapgrid">
-      <div class="panel mapwrap"><svg id="euMap" viewBox="0 0 1000 870" role="img" aria-label="Harta celor 31 de țări UE și SEE, colorate după categoria IncNav pe canalul internațional"></svg><div class="tip" id="euTip" aria-hidden="true"></div>
+      <div class="panel mapwrap"><svg id="euMap" viewBox="0 0 1000 870" role="img" aria-label="Map of the 31 EU and EEA countries, coloured by IncNav category on the international channel"></svg><div class="tip" id="euTip" aria-hidden="true"></div>
         <div class="legend" id="euLegend" style="margin-top:8px"></div></div>
       <div class="panel" id="euInfo" style="display:grid;gap:12px;align-content:start"></div>
     </div>
   </div>
-  <p class="src">Sursa: Eurostat (10 tabele) și UNHCR Population API, snapshot din 24 noiembrie 2026 (<code>cod/strat_international.csv</code>, <code>cod/colecteaza_ue.ps1</code>).</p>
+  <p class="src">Source: Eurostat (10 tables) and the UNHCR Population API, snapshot of 24 November 2026 (<code>cod/strat_international.csv</code>, <code>cod/colecteaza_ue.ps1</code>).</p>
 </section>
 
 <section id="codare">
   <div class="sec-head">
-    <h2>Codează canalul național al unei țări</h2>
-    <p class="muted">Codezi țara aleasă pe harta de mai sus sau în selectorul de sus. Canalul internațional se calculează automat din Eurostat pentru toate cele 31 de țări. Canalul național se codează o dată pe an, după protocolul de mai jos. România e codată de echipă. Pentru orice altă țară completezi tabelul, iar indicele se recalculează pe loc. Codarea se păstrează în browserul tău și o poți copia ca CSV.</p>
+    <h2>Code a country's national channel</h2>
+    <p class="muted">You code the country chosen on the map above or in the selector at the top. The international channel is calculated automatically from Eurostat for all 31 countries. The national channel is coded once a year, following the protocol below. Romania is coded by the team. For any other country you fill in the table, and the index is recalculated on the spot. Your coding is kept in your browser and you can copy it as CSV.</p>
   </div>
   <div class="toolbar">
     <span style="font-weight:700" id="codeTitle"></span>
-    <button class="btn primary" id="codeStart">Începe codarea</button>
-    <button class="btn" id="codeReset">Resetează la codarea echipei</button>
-    <button class="btn" id="codeClear">Șterge codarea</button>
-    <button class="btn" id="codeCopy">Copiază ca CSV</button>
-    <label class="switch"><input type="checkbox" id="codeGate"> Am găsit celule mici neprotejate</label>
+    <button class="btn primary" id="codeStart">Start coding</button>
+    <button class="btn" id="codeReset">Reset to the team's coding</button>
+    <button class="btn" id="codeClear">Delete the coding</button>
+    <button class="btn" id="codeCopy">Copy as CSV</button>
+    <label class="switch"><input type="checkbox" id="codeGate"> I found unprotected small cells</label>
   </div>
   <div class="tbl"><table class="code">
-    <thead><tr><th>Statistică</th><th>Notă</th><th>Prelucrabil</th><th>Metadate</th><th>Frecvență</th><th>Întârziere</th><th>Dimensiuni publicate</th></tr></thead>
+    <thead><tr><th>Statistic</th><th>Score</th><th>Machine-readable</th><th>Metadata</th><th>Frequency</th><th>Delay</th><th>Published dimensions</th></tr></thead>
     <tbody id="codeBody"></tbody>
   </table></div>
-  <textarea class="csv" id="csvOut" readonly hidden aria-label="Codarea în format CSV"></textarea>
+  <textarea class="csv" id="csvOut" readonly hidden aria-label="The coding in CSV format"></textarea>
   <div class="grid2">
     <div class="panel" style="display:grid;gap:10px">
-      <h3>Protocolul de codare</h3>
+      <h3>The coding protocol</h3>
       <ol class="steps">
-        <li><span>Pentru fiecare statistică din coș cauți doar în surse publice, fără cont: portalul institutului de statistică, portalul de date deschise, site-urile instituțiilor de azil, migrație, muncă și educație.</span></li>
-        <li><span>Notezi 0–3, bifezi formatul, numeri verificările de metadate, frecvența, întârzierea și dimensiunile publicate. Presa nu contează.</span></li>
-        <li><span>Salvezi linkul și data accesării pentru fiecare notă.</span></li>
-        <li><span>Un al doilea codor recodează independent cel puțin 5 statistici. Raportezi acordul (kappa Cohen) și discuți diferențele.</span></li>
+        <li><span>For each basket statistic you search only public sources, without an account: the statistical institute's portal, the open-data portal, the websites of the asylum, migration, labour and education institutions.</span></li>
+        <li><span>You score 0–3, tick the format, count the metadata checks, and record the frequency, the delay and the published dimensions. The press does not count.</span></li>
+        <li><span>You save the link and the access date for each score.</span></li>
+        <li><span>A second coder independently recodes at least 5 statistics. You report the agreement (Cohen's kappa) and discuss the differences.</span></li>
       </ol>
     </div>
     <div class="panel" style="display:grid;gap:10px">
-      <h3>Codare asistată de un agent AI</h3>
-      <p class="muted" style="font-size:15px">Pentru România, prima trecere a fost făcută de un agent AI care a căutat fiecare statistică doar în surse publice și a propus nota, cu link. Fiecare notă a fost apoi verificată manual. Agentul nu decide nota, ci face prima căutare, ceea ce face practică o recodare anuală în multe țări.</p>
-      <p class="src">Protocolul complet al agentului e în <code>cod/agent_prompt.md</code>.</p>
+      <h3>AI-assisted coding</h3>
+      <p class="muted" style="font-size:15px">For Romania, the first pass was made by an AI agent that searched for each statistic only in public sources and proposed the score, with a link. Each score was then checked by hand. The agent does not decide the score; it does the first search, which makes annual recoding practical across many countries.</p>
+      <p class="src">The agent's full protocol is in <code>cod/agent_prompt.md</code>.</p>
     </div>
   </div>
 </section>
 
 <section id="metoda">
-  <div class="sec-head"><h2>Metodă, ancore și limite</h2></div>
+  <div class="sec-head"><h2>Method, anchors and limits</h2></div>
   <div class="grid2">
     <div class="panel" style="display:grid;gap:10px">
-      <h3>Pe ce se sprijină</h3>
+      <h3>What it rests on</h3>
       <ul class="clean">
-        <li><b>IncNav:</b> C1 și C2 corespund celor doi indicatori ilustrativi din Background paper, cu numărător și numitor explicite. C3 și C4 răspund la celelalte două întrebări din Task Outline. În scor, ei intră în componentele D1 (indicatorul I1), D2 + D5 (I2), D3 și D4 (I3).</li>
-        <li><b>EGRISS:</b> coșul de 13 statistici urmează populațiile și statisticile de bază din IRRS și IROSS.</li>
-        <li><b>ODD 17.18.1 (ODIN):</b> preluăm logica acoperire plus deschidere, regula majorității pentru seriile lunare și trimestriale și geografia la primul nivel administrativ.</li>
-        <li><b>Ținta ODD 17.18:</b> cere date dezagregate după statutul migratoriu, care justifică C4.</li>
-        <li><b>GSBPM, faza 7 (Disseminate)</b> și <b>SPI, pilonul 2 (servicii de date)</b>: accesibilitate, metadate, actualitate.</li>
-        <li><b>Ce adaugă IncNav:</b> separarea canalului național de cel european, poarta de protecție și coșul specific populațiilor strămutate și apatrizilor. ODIN evaluează doar site-ul institutului de statistică și nu are o categorie pentru aceste populații.</li>
+        <li><b>IncNav:</b> C1 and C2 match the two illustrative indicators in the Background paper, with an explicit numerator and denominator. C3 and C4 answer the other two questions in the Task Outline. In the score, they feed components D1 (indicator I1), D2 + D5 (I2), D3 and D4 (I3).</li>
+        <li><b>EGRISS:</b> the basket of 13 statistics follows the populations and core statistics in IRRS and IROSS.</li>
+        <li><b>SDG 17.18.1 (ODIN):</b> we take the coverage-plus-openness logic, the majority rule for monthly and quarterly series and geography at the first administrative level.</li>
+        <li><b>SDG target 17.18:</b> asks for data disaggregated by migratory status, which justifies C4.</li>
+        <li><b>GSBPM, phase 7 (Disseminate)</b> and <b>SPI, pillar 2 (data services)</b>: accessibility, metadata, timeliness.</li>
+        <li><b>What IncNav adds:</b> the split between the national and the European channel, the protection gate and the basket specific to displaced and stateless populations. ODIN assesses only the statistical institute's website and has no category for these populations.</li>
       </ul>
     </div>
     <div class="panel" style="display:grid;gap:10px">
-      <h3>Limite</h3>
+      <h3>Limits</h3>
       <ul class="clean">
-        <li>Codarea națională depinde de codor. O reducem prin protocol și recodare independentă, dar n-o eliminăm.</li>
-        <li>Canalul internațional acoperă doar ce publică Eurostat și UNHCR. Integrarea (muncă, educație, protecție socială) lipsește aproape complet de acolo.</li>
-        <li>Eurostat revizuiește cifrele lunare, deci rezultatul e valabil pentru data snapshot-ului.</li>
-        <li>Întârzierea Eurostat e măsurată la data snapshot-ului. Pentru anii trecuți, C3 internațional reflectă acoperirea, nu întârzierea istorică.</li>
-        <li>Poarta de protecție vede doar tabelele publicate, nu și riscul din combinarea lor.</li>
+        <li>National coding depends on the coder. We reduce this through the protocol and independent recoding, but we do not eliminate it.</li>
+        <li>The international channel covers only what Eurostat and UNHCR publish. Integration (labour, education, social protection) is almost entirely missing there.</li>
+        <li>Eurostat revises the monthly figures, so the result holds for the snapshot date.</li>
+        <li>The Eurostat delay is measured at the snapshot date. For past years, international C3 reflects coverage, not the historical delay.</li>
+        <li>The protection gate sees only the published tables, not the risk from combining them.</li>
       </ul>
     </div>
   </div>
   <div class="panel" style="display:grid;gap:10px">
-    <h3>Extindere spre alte dimensiuni (bonus)</h3>
+    <h3>Extension to other dimensions (bonus)</h3>
     <ul class="clean">
-      <li><b>Governance and Standards:</b> ODD 17.18.2 verifică dacă legea statisticii respectă cele 10 Principii Fundamentale. Pentru țările UE, respectarea Codului de practici al statisticilor europene echivalează cu conformitatea, deci România trece. Pasul IncNav: verificăm în plus dacă legea și strategia statistică numesc explicit populațiile strămutate și apatrizii.</li>
-      <li><b>Data Financing:</b> ODD 17.18.3 (PARIS21) arată dacă planul statistic național e finanțat integral. Același coș de 13 statistici poate fi folosit ca listă de verificare: ce statistici au buget alocat în plan.</li>
-      <li><b>Data Use și Data Production:</b> indicatorul ODD 8.8.2 trebuie raportat după statutul de migrant. Metoda noastră se poate aplica pe lista indicatorilor ODD care cer această dezagregare, ca să vedem câți sunt efectiv raportați așa pentru România.</li>
+      <li><b>Governance and Standards:</b> SDG 17.18.2 checks whether the statistics law complies with the 10 Fundamental Principles. For EU countries, compliance with the European Statistics Code of Practice counts as compliance, so Romania passes. The IncNav step: we also check whether the statistics law and strategy explicitly name displaced and stateless populations.</li>
+      <li><b>Data Financing:</b> SDG 17.18.3 (PARIS21) shows whether the national statistical plan is fully funded. The same basket of 13 statistics can be used as a checklist: which statistics have a budget allocated in the plan.</li>
+      <li><b>Data Use and Data Production:</b> SDG indicator 8.8.2 has to be reported by migrant status. Our method can be applied to the list of SDG indicators that require this disaggregation, to see how many are actually reported that way for Romania.</li>
     </ul>
   </div>
   <div class="panel" style="display:grid;gap:8px">
-    <h3>Reproducere</h3>
-    <p class="muted" style="font-size:15px">Toate datele vin din API-uri publice. Folderul <code>cod/</code> conține scripturile de extragere (<code>eurostat.ps1</code>, <code>colecteaza_ue.ps1</code>), snapshot-urile CSV, lista publicărilor IGI și protocolul agentului. Pentru o țară nouă: rulezi colectorul, codezi canalul național cu tabelul de mai sus și copiezi CSV-ul.</p>
+    <h3>Reproduction</h3>
+    <p class="muted" style="font-size:15px">All data come from public APIs. The <code>cod/</code> folder contains the extraction scripts (<code>eurostat.ps1</code>, <code>colecteaza_ue.ps1</code>), the CSV snapshots, the list of IGI publications and the agent's protocol. For a new country: run the collector, code the national channel with the table above and copy the CSV.</p>
     <p class="src">
-      <a href="https://ec.europa.eu/eurostat/web/migration-asylum/asylum/database" target="_blank" rel="noopener">Eurostat, azil și protecție temporară</a>,
+      <a href="https://ec.europa.eu/eurostat/web/migration-asylum/asylum/database" target="_blank" rel="noopener">Eurostat, asylum and temporary protection</a>,
       <a href="https://api.unhcr.org/population/v1/population/?coa=ROM&yearFrom=2018&yearTo=2025" target="_blank" rel="noopener">UNHCR Population API</a>,
-      <a href="https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari" target="_blank" rel="noopener">IGI pe data.gov.ro</a>,
+      <a href="https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari" target="_blank" rel="noopener">IGI on data.gov.ro</a>,
       <a href="http://statistici.insse.ro:8077/tempo-online/" target="_blank" rel="noopener">INS Tempo Online</a>,
       <a href="https://www.anofm.ro/wp-content/uploads/2026/11/Situatia-incadrarii-cetatenilor-ucraineni_31-octombrie-2026.pdf" target="_blank" rel="noopener">ANOFM</a>,
-      <a href="https://asylumineurope.org/wp-content/uploads/2026/06/AIDA-RO_2025-Update.pdf" target="_blank" rel="noopener">AIDA România 2025</a>,
-      <a href="https://igi.mai.gov.ro/1-200-de-cereri-de-azil-depuse-in-anul-2025/" target="_blank" rel="noopener">IGI, comunicat anual 2025</a>,
-      <a href="https://igi.mai.gov.ro/in-primul-trimestru-al-acestui-an-politistii-de-imigrari-au-inregistrat-peste-200-de-cereri-de-azil-si-au-emis-reemis-peste-8600-de-permise-de-sedere-pentru-beneficiarii-de-protectie-temporara/" target="_blank" rel="noopener">IGI, comunicat T1 2026</a>,
-      <a href="https://query.wikidata.org/" target="_blank" rel="noopener">Wikidata (coordonatele orașelor)</a>,
+      <a href="https://asylumineurope.org/wp-content/uploads/2026/06/AIDA-RO_2025-Update.pdf" target="_blank" rel="noopener">AIDA Romania 2025</a>,
+      <a href="https://igi.mai.gov.ro/1-200-de-cereri-de-azil-depuse-in-anul-2025/" target="_blank" rel="noopener">IGI, annual press release 2025</a>,
+      <a href="https://igi.mai.gov.ro/in-primul-trimestru-al-acestui-an-politistii-de-imigrari-au-inregistrat-peste-200-de-cereri-de-azil-si-au-emis-reemis-peste-8600-de-permise-de-sedere-pentru-beneficiarii-de-protectie-temporara/" target="_blank" rel="noopener">IGI, press release Q1 2026</a>,
+      <a href="https://query.wikidata.org/" target="_blank" rel="noopener">Wikidata (city coordinates)</a>,
       <a href="https://gisco-services.ec.europa.eu/distribution/v2/nuts/" target="_blank" rel="noopener">Eurostat GISCO NUTS 3</a>,
       <a href="https://data.unhcr.org/en/documents/details/124673" target="_blank" rel="noopener">UNHCR SEIS 2025</a>,
-      fișele de metadate ODD 17.18.1, 17.18.2, 17.18.3 și 8.8.2.
+      the SDG 17.18.1, 17.18.2, 17.18.3 and 8.8.2 metadata sheets.
     </p>
   </div>
 </section>
 </main>
-<footer class="app-footer"><b>statonauts</b><span>Transparență pentru date. Vizibilitate pentru oameni.</span><a href="#start">Înapoi la început</a></footer>
+<footer class="app-footer"><b>statonauts</b><span>Transparency for data. Visibility for people.</span><a href="#start">Back to top</a></footer>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
 <script src="explorer.js" defer></script>

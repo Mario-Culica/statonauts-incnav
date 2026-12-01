@@ -150,7 +150,7 @@
  "esantion_G": 8,
  "blocat": true,
  "hash_itemi": {
-  "itemi_A.json": "b98bb6512d136bae6f701357b2eb5c0c46f440438f2a0c930bd0a1d527a7751a",
+  "itemi_A.json": "c45c76bb55ae2cf09e6a2808e3a80f9d9d9e6f178e3bdee59a91ecfef803aee0",
   "itemi_B.json": "f1084f12e5443ed14e53f819a28b8764626655b71f1994ef6913d896eb25f3ac",
   "itemi_C.json": "8d0f0d24b52762f06ce3a04fa79cbd0a6c9fdf85cd7325c249d5bdc8d0ace49b",
   "itemi_D.json": "93f8aa15b9d01f66e5fbdb031f8e40ad983b367a42e2767fb7e5ce214d791d5b",
@@ -158,5 +158,25 @@
   "itemi_F.json": "eaa05ac4a044e0b68c352a0fca284b1dd7faa6e52e763333c4fc88f69ccdf8ad",
   "itemi_G.json": "55dca0c7d04ed163829362f46fb77ab035c7e85d8d5850342abd19cd873566b1"
  },
- "corectie_2026-11-28": "Scos 1 item din sarcina A (A-c4f1793198): provenea dintr-un document primit de la echipa UNHCR, care nu se redistribuie. Scriptul exclude acum aceste documente din cadru. Nu existau încă adnotări."
+ "corectie_2026-11-28": "Scos 1 item din sarcina A (A-c4f1793198): provenea dintr-un document primit de la echipa UNHCR, care nu se redistribuie. Scriptul exclude acum aceste documente din cadru. Nu existau încă adnotări.",
+ "corectie_2026-11-29": "Scos itemul A-d3360bf92a: propoziția apărea și în validarea NLP anterioară (N6, 40 de cifre), deci nu mai e independentă. Eșantionul final A exclude acum cele 40 de cifre N6, iar B exclude cele 50 de propoziții H6. Adăugată sarcina P (verificarea pilotului Bulgaria–Polonia, 50 de itemi, sămânța 20261129). Nu existau răspunsuri înainte de corecție.",
+ "amprente_noi": {
+  "itemi_P.json": "71b123e4cc7778bb7d3414f205fe9d21cd3a34fa44c9e93d2a9b664c54ac658a",
+  "referinta_P.json": "24c381aececd1fde22da9bba1bb796c3b28a6b8b5a6aa931afc8e9753ea336f5"
+ },
+ "sarcina_R_recall_2026-11-30": {
+  "samanta": 20261130,
+  "unitate": "pagină întreagă din corpusul NLP (116 documente)",
+  "straturi": {
+   "M": "numește cereri de azil sau protecție temporară și are o cifră: 16 din 853",
+   "T": "alt termen tematic și o cifră: 8 din 1675",
+   "R": "restul paginilor cu text: 6 din 865"
+  },
+  "regula": "cel mult 2 pagini pe document; selecția folosește doar vocabularul, nu regulile sau ieșirea extractorului",
+  "generator": "data/team4/analysis/validare/pregateste_recall.py",
+  "amprente": {
+   "itemi_R.json": "b4e840f19238d4498e9f740448676e11dd91f537bb6b48ae44dc2d62c040d179",
+   "referinta_R.json": "ed46133f99d43d44218e0b4bd66270df807811d52d1704d38692de1c12e241bf"
+  }
+ }
 }

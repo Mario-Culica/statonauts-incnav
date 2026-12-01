@@ -98,10 +98,11 @@ cols = {"institut de statistică": "#2a78d6", "autoritate de migrație/interne":
 left = np.zeros(len(o))
 for k, col in cols.items():
     v = np.array([(DF[(DF.tara == c)].tip_editor == k).sum() for c in o.index])
-    ax[0].barh(o.index, v, left=left, color=col, label=k, height=.7)
+    ax[0].barh(o.index, v, left=left, color=col, height=.7, label={"institut de statistică": "national statistical institute", "autoritate de migrație/interne": "migration / interior authority",
+               "situații de urgență": "emergency services", "alte instituții": "other institutions", "necunoscut": "unknown"}[k])
     left += v
-ax[0].set_xscale("symlog", linthresh=10); ax[0].set_xlabel("seturi de date (scală log)"); ax[0].legend(frameon=False, fontsize=8, loc="lower right")
-ax[0].set_title("T1. Seturi despre azil/refugiați/apatrizi\npe portalurile naționale (data.europa.eu)")
+ax[0].set_xscale("symlog", linthresh=10); ax[0].set_xlabel("datasets (log scale)"); ax[0].legend(frameon=False, fontsize=8, loc="lower right")
+ax[0].set_title("T1. Datasets on asylum, refugees and stateless persons\non national portals (data.europa.eu)")
 for lbl in ax[0].get_yticklabels():
     if lbl.get_text() == "RO":
         lbl.set_color("#eb6834"); lbl.set_fontweight("bold")
@@ -110,7 +111,7 @@ H[["acoperire_statistici_baza", "pondere_machine_readable"]] *= 100
 H = H.sort_values("acoperire_statistici_baza", ascending=False)
 im = ax[1].imshow(H.values, cmap="Blues", vmin=0, vmax=100, aspect="auto")
 ax[1].set_yticks(range(len(H))); ax[1].set_yticklabels(H.index)
-ax[1].set_xticks(range(4)); ax[1].set_xticklabels(["acoperire statistici\nde bază (D1)", "format deschis\n(D2)", "% metadate MQA\n≥ good (D5)", "ultima actualizare\n(D3)"], fontsize=8.5)
+ax[1].set_xticks(range(4)); ax[1].set_xticklabels(["core statistics\ncoverage (D1)", "open format\n(D2)", "% MQA metadata\n≥ good (D5)", "last update\n(D3)"], fontsize=8.5)
 for i in range(H.shape[0]):
     for j in range(H.shape[1]):
         v = H.values[i, j]
@@ -118,7 +119,7 @@ for i in range(H.shape[0]):
 for lbl in ax[1].get_yticklabels():
     if lbl.get_text() == "RO":
         lbl.set_color("#eb6834"); lbl.set_fontweight("bold")
-ax[1].set_title("Profil automat pe țări (0–100) – aceleași reguli ca pilotul")
+ax[1].set_title("Automatic country profile (0–100), same rules as the pilot")
 fig.savefig(f"{OUT}/T1_portaluri_nationale.png"); plt.close(fig)
 
 # ------------------------------------------------------------------ 2. Eurostat: actualitate și completitudine pe țări
@@ -148,13 +149,13 @@ R["T3"] = {"RO": ER.loc["RO"].to_dict(), "distributie_decalaj_cereri": ER.decala
 fig, ax = plt.subplots(figsize=(11, 3.6))
 o = ER.sort_values(["decalaj_luni_cereri", "decalaj_luni_PT"])
 x = np.arange(len(o))
-ax.bar(x - .2, o.decalaj_luni_cereri, .4, color="#2a78d6", label="cereri de azil (migr_asyappctzm)")
-ax.bar(x + .2, o.decalaj_luni_PT, .4, color="#eb6834", label="stoc PT (migr_asytpsm)")
+ax.bar(x - .2, o.decalaj_luni_cereri, .4, color="#2a78d6", label="asylum applications (migr_asyappctzm)")
+ax.bar(x + .2, o.decalaj_luni_PT, .4, color="#eb6834", label="TP stock (migr_asytpsm)")
 ax.set_xticks(x); ax.set_xticklabels(o.index, fontsize=8)
 for lbl in ax.get_xticklabels():
     if lbl.get_text() == "RO":
         lbl.set_color("#eb6834"); lbl.set_fontweight("bold")
-ax.set_ylabel("luni între ultima perioadă și 11.2026"); ax.legend(frameon=False); ax.set_title("T3. Actualitatea pe Eurostat, pe țări (aceeași regulă D3, sursă comună)")
+ax.set_ylabel("months between latest period and Nov 2026"); ax.legend(frameon=False); ax.set_title("T3. Timeliness on Eurostat, by country (same D3 rule, common source)")
 fig.savefig(f"{OUT}/T3_eurostat_actualitate.png"); plt.close(fig)
 
 json.dump(R, open(f"{OUT}/tari_rezultate.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1, default=str)

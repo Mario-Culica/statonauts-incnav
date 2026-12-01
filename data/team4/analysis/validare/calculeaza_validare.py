@@ -9,6 +9,7 @@ Dacă există un singur adnotator, raportul spune explicit că fiabilitatea înt
 Intervalele de încredere: bootstrap pe documente (clustere), 2.000 de replici, sămânță fixă.
 Nu se raportează nicio metrică pentru care nu există date: câmpul apare ca „indisponibil”."""
 import json
+import re
 import math
 import os
 import random
@@ -93,6 +94,22 @@ def kripp_alpha(a, b, level="nominal", cats=None):
     return None if De == 0 else 1 - Do / De
 
 
+def gwet_ac2(a, b, cats):
+    """Gwet AC2 cu ponderi pătratice (pentru coduri ordinale): AC2 = (pa − pe) / (1 − pe), pa = Σ w_kl p_kl, pe = T_w / (q(q − 1)) Σ π_k (1 − π_k)."""
+    n = len(a); q = len(cats)
+    if n == 0 or q < 2:
+        return None
+    idx = {c: i for i, c in enumerate(cats)}
+    if any(x not in idx or y not in idx for x, y in zip(a, b)):
+        return None
+    w = [[1 - ((k - l) / (q - 1)) ** 2 for l in range(q)] for k in range(q)]
+    pa = sum(w[idx[x]][idx[y]] for x, y in zip(a, b)) / n
+    pi = [(a.count(c) + b.count(c)) / (2 * n) for c in cats]
+    Tw = sum(sum(r) for r in w)
+    pe = Tw / (q * (q - 1)) * sum(p * (1 - p) for p in pi)
+    return (pa - pe) / (1 - pe) if pe < 1 else None
+
+
 def gwet_ac1(a, b):
     n = len(a)
     if n == 0:
@@ -134,6 +151,7 @@ def agree_block(a, b, groups, level="nominal", cats=None):
            "IC95_kappa_bootstrap_pe_documente": boot_ci(list(zip(a, b)), cohen, groups)}
     if level == "ordinal" and cats:
         out["kappa_ponderat_patratic"] = r3(weighted_kappa(a, b, cats))
+        out["AC2_Gwet_patratic"] = r3(gwet_ac2(a, b, cats))
     return out
 
 
@@ -152,6 +170,101 @@ def prf(y_true, y_pred, positive=True, weights=None):
     spec = tn / (tn + fp) if tn + fp else None
     bal = (rc + spec) / 2 if rc is not None and spec is not None else None
     return {"VP": round(tp, 2), "FP": round(fp, 2), "FN": round(fn, 2), "VN": round(tn, 2), "precizie": r3(pr), "recall": r3(rc), "F1": r3(f1), "acuratete_echilibrata": r3(bal)}
+
+
+def confusion(a, b):
+    """Matricea de confuzie a × b și P/R/F1 pe clase, cu a ca referință (de ex. omul adjudecat față de AI, sau A față de B)."""
+    cls = sorted(set(a) | set(b), key=str)
+    m = {x: {y: 0 for y in cls} for x in cls}
+    for x, y in zip(a, b):
+        m[x][y] += 1
+    per = {}
+    for c in cls:
+        tp = m[c][c]; fp = sum(m[x][c] for x in cls if x != c); fn = sum(m[c][y] for y in cls if y != c)
+        pr = tp / (tp + fp) if tp + fp else None; rc = tp / (tp + fn) if tp + fn else None
+        per[c] = {"n_referinta": tp + fn, "precizie": r3(pr), "recall": r3(rc), "F1": r3(2 * pr * rc / (pr + rc)) if pr and rc else None}
+    return {"clase": cls, "matrice": m, "pe_clasa": per}
+
+
+def wilson_half(p, n, z=1.96):
+    """Jumătatea intervalului Wilson 95%: cât de precis poate fi un acord sau o proporție estimată pe n itemi."""
+    if not n:
+        return None
+    d = 1 + z * z / n
+    return r3(z * ((p * (1 - p) / n + z * z / (4 * n * n)) ** .5) / d)
+
+
+V2_MAP_LIC = {"da, licență deschisă declarată": 1, "nu, nicio licență deschisă": 0}
+V2_MAP_D4 = {"da (1)": "yes", "parțial (0,5)": "partial", "nu (0)": "no", "nu se aplică": "n/a"}
+
+
+def _motor_v2():
+    """Funcțiile de scor din metodologie_v2.py (aceeași formulă, nu o copie): se iau definițiile de la nivelul modulului, fără calculele lungi."""
+    import ast
+    src = open(os.path.join(ROOT, "data", "team4", "analysis", "v2", "metodologie_v2.py"), encoding="utf-8").read()
+    keep = {"S", "DIMS", "META6", "FIND5", "TRI", "U", "LEG", "PRAG"}
+    body = [n for n in ast.parse(src).body if isinstance(n, (ast.Import, ast.ImportFrom, ast.FunctionDef))
+            or (isinstance(n, ast.Assign) and all(isinstance(t, ast.Name) and t.id in keep for t in n.targets))]
+    ns = {}
+    exec(compile(ast.Module(body=body, type_ignores=[]), "metodologie_v2 (funcții)", "exec"), ns)
+    ns["TRI"] = dict(ns["TRI"], unk=.5)  # o defalcare marcată „necunoscut” de adnotator = 0,5, ca orice necunoscut în v2
+    return ns
+
+
+def v2_score_from(ans_by_id):
+    """Recalculează scorul v2.2 pentru fiecare țară din codurile unui adnotator (sarcina V), cu motorul canonic.
+    Codurile neadnotate rămân cele din coduri_v2.json; „necunoscut” rămâne necunoscut (0,5), nu devine codul AI."""
+    import copy
+    path = os.path.join(ROOT, "data", "team4", "analysis", "v2", "coduri_v2.json")
+    if not os.path.exists(path):
+        return None
+    C = json.load(open(path, encoding="utf-8"))
+    M = _motor_v2()
+    out = {}
+    cov_b = {"toată populația statisticii": 1.0, "alt concept (de ex. flux în loc de stoc)": 0.0}
+    reg_b = {"toate perioadele": 1, "cel puțin trei sferturi": .875, "între un sfert și trei sferturi": .5, "sub un sfert": .125, "niciuna": 0}
+    for c, T in C["tari"].items():
+        T = copy.deepcopy(T); st = T["statistici"]; used = 0
+        for s_, x in st.items():
+            if not x.get("p"):
+                continue
+            D = M["PRAG"][C["periodicitate_legala"][s_]]
+            lag_b = {f"≤ {D} de zile": D, f"{D + 1}–{2 * D} de zile": 2 * D, f"{2 * D + 1}–{3 * D} de zile": 3 * D, f"peste {3 * D} de zile": 3 * D + 1}
+            for f in ("cov", "lic", "sex", "age", "cit", "loc", "dis", "lag", "reg"):
+                a = ans_by_id.get(f"V-{c}-{s_}-{f}")
+                if not a:
+                    continue
+                v = a.get("cod"); used += 1
+                if v == "necunoscut":  # necunoscut ≠ 0 și nici codul AI: devine necunoscut (imputat ca în v2, cu limite)
+                    if f == "cov":
+                        x["cov"] = .5
+                    elif f == "lic":
+                        x["lic"] = None
+                    elif f in ("lag", "reg"):
+                        x["t"] = None; x.pop("lag", None); x.pop("reg", None)
+                    else:
+                        x["d4"][f] = "unk"
+                    continue
+                if f == "cov":
+                    # „o parte”: păstrăm partea măsurată de noi dacă și codul AI spune „o parte”; altfel necunoscut (0,5)
+                    x["cov"] = cov_b[v] if v in cov_b else (x["cov"] if 0 < x.get("cov", 1) < 1 else .5)
+                elif f == "lic" and v in V2_MAP_LIC:
+                    x["lic"] = V2_MAP_LIC[v]
+                elif f in ("sex", "age", "cit", "loc", "dis") and v in V2_MAP_D4:
+                    x["d4"][f] = V2_MAP_D4[v]
+                elif f == "lag" and v in lag_b:
+                    # același interval ca valoarea măsurată exact → păstrăm valoarea exactă; altfel limita de sus a intervalului
+                    if not (x.get("lag") is not None and M["lag_score"](x["lag"], D) == M["lag_score"](lag_b[v], D)):
+                        x["lag"] = lag_b[v]
+                elif f == "lag" and v == "nicio publicare în fereastră":
+                    x["lag"] = None; x["reg"] = 0
+                elif f == "reg" and v in reg_b:
+                    rb = lambda q: 1 if q >= 1 else .875 if q >= .75 else .5 if q >= .25 else .125 if q > 0 else 0  # noqa: E731
+                    if not (x.get("reg") is not None and rb(x["reg"]) == reg_b[v]):
+                        x["reg"] = reg_b[v]
+        r = M["comp"](T)  # aceeași funcție ca scorul publicat (acoperire, praguri pe periodicitate, D6 pe 6 locuri)
+        out[c] = {"scor_v2": r["scor"], "componente": r["componente"], "coduri_adnotate_folosite": used}
+    return out
 
 
 # ------------------------------------------------------------------ D1–D7 recalculate din codurile unui codor
@@ -204,7 +317,7 @@ def main():
     except Exception:
         pass
     pair = list(anns)[:2]
-    for t in "ABCDEFG":
+    for t in "ABCDEFGPRVKIOQXZM":
         I = items(t)
         if not I:
             continue
@@ -214,15 +327,15 @@ def main():
         T["nesigure"] = {n: sum(1 for a in v.values() if a.get("nesigur")) for n, v in per.items()}
         T["ghid_neclar"] = {n: sum(1 for a in v.values() if a.get("ghid_neclar")) for n, v in per.items()}
         T["secunde_mediane_pe_item"] = {n: (sorted(a.get("secunde_pe_item", 0) for a in v.values())[len(v) // 2] if v else None) for n, v in per.items()}
-        main_key = {"A": "raspuns", "B": "atribuire", "D": "verdict", "E": "cod", "F": "reusit"}.get(t)
+        main_key = {"A": "raspuns", "B": "atribuire", "D": "verdict", "E": "cod", "F": "reusit", "P": "cod", "V": "cod", "K": "cod", "I": "cod", "O": "cod", "Q": "cod", "X": "cod", "Z": "cod", "M": "cod"}.get(t)
         if len(pair) == 2 and main_key:
             a_, b_ = per[pair[0]], per[pair[1]]
             common = [i for i in a_ if i in b_]
             xa = [a_[i]["v"].get(main_key, "(gol)") for i in common]; xb = [b_[i]["v"].get(main_key, "(gol)") for i in common]
             grp = [I.get(i, {}).get("doc_id", i) for i in common]
-            if t == "E":
-                cells = [k for k in range(len(common)) if common[k].startswith("E-S") and xa[k][:1] in ORD_E and xb[k][:1] in ORD_E]
-                elems = [k for k in range(len(common)) if not common[k].startswith("E-S") and xa[k] in ORD_EL and xb[k] in ORD_EL]
+            if t in ("E", "P"):
+                cells = [k for k in range(len(common)) if (common[k].startswith("E-S") if t == "E" else common[k].split("-")[2].startswith("S")) and xa[k][:1] in ORD_E and xb[k][:1] in ORD_E]
+                elems = [k for k in range(len(common)) if k not in cells and xa[k] in ORD_EL and xb[k] in ORD_EL]
                 T["om_om_celule_0_3"] = agree_block([int(xa[k][0]) for k in cells], [int(xb[k][0]) for k in cells], [common[k].split("-")[1] for k in cells], "ordinal", [0, 1, 2, 3])
                 T["om_om_elemente_D4_D5_D7"] = agree_block([ORD_EL[xa[k]] for k in elems], [ORD_EL[xb[k]] for k in elems], [common[k].split("-")[1] for k in elems], "ordinal", [0.0, 0.5, 1.0])
                 T["om_om_toate_optiunile_nominal"] = agree_block(xa, xb, grp)
@@ -230,6 +343,9 @@ def main():
                 for k in cells:
                     bystat[common[k].split("-")[1]].append(xa[k][0] == xb[k][0])
                 T["acord_pe_statistica"] = {s: round(sum(v) / len(v), 3) for s, v in sorted(bystat.items())}
+            elif t in "KIOQXZM":
+                # IncNav-X: categorii nominale; acordul om–om pe toate variantele („dovezi insuficiente” inclus ca variantă)
+                T["om_om_nominal"] = agree_block(xa, xb, grp)
             elif t == "B":
                 ok = [k for k in range(len(common)) if xa[k] in ORD_B and xb[k] in ORD_B]
                 T["om_om_atribuire_ordinal"] = agree_block([ORD_B[xa[k]] for k in ok], [ORD_B[xb[k]] for k in ok], [grp[k] for k in ok], "ordinal", [0, 1, 2, 3])
@@ -260,15 +376,76 @@ def main():
                                                        "nota": "Modelul (nlp.py) extrage doar cereri de azil și beneficiari PT; recall-ul mic pe afirmații statistice generale e așteptat și nu e o eroare de implementare."}
         if t == "E":
             rf = ref("E").get("celule", {})
+            rel = ref("E").get("elemente_cod", {})
             for n, v in per.items():
                 ids = [i for i in v if i in rf and (v[i]["v"].get("cod") or "")[:1] in ORD_E]
                 if ids:
                     T.setdefault("om_vs_echipa_celule", {})[n] = agree_block([int(v[i]["v"]["cod"][0]) for i in ids], [int(rf[i]["nivel_echipa"]) for i in ids], [i.split("-")[1] for i in ids], "ordinal", [0, 1, 2, 3])
+                ide = [i for i in v if i in rel and v[i]["v"].get("cod") in ORD_EL]
+                if ide:
+                    T.setdefault("om_vs_echipa_elemente_D4_D5_D7", {})[n] = agree_block([ORD_EL[v[i]["v"]["cod"]] for i in ide], [ORD_EL[rel[i]["cod_echipa"]] for i in ide], [i.split("-")[1] for i in ide], "ordinal", [0.0, 0.5, 1.0])
                 sc = d_scores(anns[n]["raspunsuri"], team)
                 if sc:
                     T.setdefault("scor_recalculat_din_codurile_omului", {})[n] = sc
             T["scor_echipa"] = {"D1": 66.7, "D2": 25.0, "D3": 66.7, "D4": 30.0, "D5": 64.3, "D6": 46.2, "D7": 50.0, "scor": 49.8, "categorie": "scăzut"}
             T["nota"] = "D3 și D6 nu sunt recodate de oameni (D3 vine din datele de publicare, D6 din cele 13 verificări numerice); în scorul recalculat se păstrează valorile echipei, cu plafonul ODIN aplicat la D1-ul codorului."
+        if t == "P":
+            rf = ref("P")
+            T["nota"] = "Referința e codarea preliminară asistată de AI (Claude) din pilot_tari.json. Acordul om–AI arată cât de mult se poate baza pilotul pe ea; nu e acord între doi oameni."
+            for n, v in per.items():
+                for tara in ("BG", "PL"):
+                    cid = [i for i in v if i.startswith(f"P-{tara}-S") and i in rf and (v[i]["v"].get("cod") or "")[:1] in ORD_E]
+                    eid = [i for i in v if i.startswith(f"P-{tara}-D") and i in rf and v[i]["v"].get("cod") in ORD_EL]
+                    blk = {}
+                    if cid:
+                        blk["celule"] = agree_block([int(v[i]["v"]["cod"][0]) for i in cid], [int(rf[i]["nivel_ai"]) for i in cid], [i.split("-")[2] for i in cid], "ordinal", [0, 1, 2, 3])
+                        blk["celule_diferite"] = [i for i in cid if int(v[i]["v"]["cod"][0]) != int(rf[i]["nivel_ai"])]
+                    if eid:
+                        blk["elemente"] = agree_block([ORD_EL[v[i]["v"]["cod"]] for i in eid], [ORD_EL[rf[i]["cod_ai"]] for i in eid], [i.split("-")[2] for i in eid], "ordinal", [0.0, 0.5, 1.0])
+                        blk["elemente_diferite"] = [i for i in eid if v[i]["v"]["cod"] != rf[i]["cod_ai"]]
+                    if blk:
+                        T.setdefault("om_vs_codarea_AI", {}).setdefault(n, {})[tara] = blk
+        if t in "KIOQXZ":
+            rf = ref(t)
+            for n, v in per.items():
+                ids = [i for i in v if i in rf and v[i]["v"].get("cod")]
+                if ids:
+                    dif = [i for i in ids if v[i]["v"]["cod"] != rf[i]["cod_ai"]]
+                    T.setdefault("om_vs_IncNavX", {})[n] = {"n": len(ids), "acord": r3(1 - len(dif) / len(ids)), "diferite": dif}
+        if t == "V":
+            rf = ref("V")
+            for n, v in per.items():
+                for tara in ("RO", "BG", "PL"):
+                    ids = [i for i in v if i in rf and i.split("-")[1] == tara and v[i]["v"].get("cod")]
+                    if ids:
+                        dif = [i for i in ids if v[i]["v"]["cod"] != rf[i]["cod_ai"]]
+                        T.setdefault("om_vs_codarea_AI", {}).setdefault(n, {})[tara] = {"n": len(ids), "acord": r3(1 - len(dif) / len(ids)), "diferite": dif}
+        if t == "R":
+            # Recall pe pagini întregi, alese independent de extractor. Ținta modelului: cereri de azil și beneficiari PT.
+            rf = ref("R")
+            TINTA = {"solicitanți de azil", "beneficiari de protecție temporară"}
+            num = lambda x: re.sub(r"\D", "", str(x or ""))  # noqa: E731
+            for n, v in per.items():
+                hum = tot = gas = gas_w = tot_w = 0.0
+                pag = []
+                for iid, a in v.items():
+                    it = I.get(iid, {})
+                    w = 1 / it["p_includere"] if it.get("p_includere") else 1.0
+                    model = {num(x["valoare"]) for x in (rf.get(iid, {}) or {}).get("afirmatii_extrase_de_model", [])}
+                    claims = [] if a["v"].get("niciuna") else a["v"].get("afirmatii") or []
+                    tinta = [c for c in claims if c.get("populatie") in TINTA and num(c.get("valoare"))]
+                    found = sum(1 for c in tinta if num(c.get("valoare")) in model)
+                    hum += len(claims); tot += len(tinta); gas += found; tot_w += w * len(tinta); gas_w += w * found
+                    pag.append({"item": iid, "afirmatii_om": len(claims), "tinta_om": len(tinta), "gasite_de_model": found, "extrase_de_model": len(model)})
+                T.setdefault("recall_model", {})[n] = {"pagini": len(v), "afirmatii_statistice_gasite_de_om": int(hum), "afirmatii_pe_tinta_modelului": int(tot),
+                                                       "gasite_si_de_model": int(gas), "recall": r3(gas / tot) if tot else None,
+                                                       "recall_ponderat_1_pe_p_includere": r3(gas_w / tot_w) if tot_w else None, "pe_pagina": pag,
+                                                       "nota": "Recall-ul se calculează doar pe mărimile pe care modelul le extrage (cereri de azil, beneficiari PT). Celelalte afirmații arată ce nu acoperă extractorul."}
+            if len(pair) == 2:
+                a_, b_ = per[pair[0]], per[pair[1]]
+                common = [i for i in a_ if i in b_]
+                cnt = lambda a: min(3, 0 if a["v"].get("niciuna") else len(a["v"].get("afirmatii") or []))  # noqa: E731
+                T["om_om_numar_afirmatii_pe_pagina_0_3plus"] = agree_block([cnt(a_[i]) for i in common], [cnt(b_[i]) for i in common], [I.get(i, {}).get("doc_id", i) for i in common], "ordinal", [0, 1, 2, 3])
         if t == "G":
             rf = ref("G")
             for n, v in per.items():
@@ -284,6 +461,32 @@ def main():
         if t == "F":
             for n, v in per.items():
                 T.setdefault("pilot_utilizabilitate", {})[n] = [{"item": i, "rezultat": a["v"].get("reusit"), "secunde": a["v"].get("secunde"), "clicuri": a["v"].get("clicuri"), "sursa": a["v"].get("sursa")} for i, a in sorted(v.items())]
+        # matrici de confuzie, P/R/F1 pe clase și precizia de care e capabil eșantionul
+        if len(pair) == 2 and main_key:
+            a_, b_ = per[pair[0]], per[pair[1]]
+            common = [i for i in a_ if i in b_ and a_[i]["v"].get(main_key) and b_[i]["v"].get(main_key)]
+            if common:
+                xa = [a_[i]["v"][main_key] for i in common]; xb = [b_[i]["v"][main_key] for i in common]
+                T["matrice_confuzie_A_vs_B"] = confusion(xa, xb)
+                po = sum(x == y for x, y in zip(xa, xb)) / len(common)
+                T["precizia_acordului"] = {"n": len(common), "acord_brut": r3(po), "jumatate_interval_Wilson_95": wilson_half(po, len(common))}
+        if t in ("E", "P", "V"):
+            raw = ref(t) or {}
+            flat = {**{k: v for k, v in raw.items() if isinstance(v, dict) and k not in ("celule", "elemente_cod", "elemente_nota")}, **raw.get("celule", {}), **raw.get("elemente_cod", {})}
+
+            def prior(i):
+                r = flat.get(i) or {}
+                for k in ("nivel_echipa", "nivel_ai"):
+                    if r.get(k) is not None:
+                        return str(r[k])
+                return r.get("cod_echipa") or r.get("cod_ai")
+            for n, v in per.items():
+                ids = [i for i in v if prior(i) is not None and v[i]["v"].get("cod")]
+                if ids:
+                    hum = [v[i]["v"]["cod"][:1] if prior(i).isdigit() else v[i]["v"]["cod"] for i in ids]
+                    T.setdefault("om_ca_referinta_vs_codarea_anterioara", {})[n] = confusion(hum, [prior(i) for i in ids])
+        if t == "V":
+            T["scor_v2_recalculat_pe_adnotator"] = {n: v2_score_from({i: a["v"] for i, a in v.items()}) for n, v in per.items()}
         R["sarcini"][t] = T
     if adj:
         R["adjudecare"] = {"decizii": len(adj.get("decizii", {})), "cauze": Counter(d.get("cauza", "") for d in adj["decizii"].values())}

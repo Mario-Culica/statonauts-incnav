@@ -113,10 +113,10 @@ wcsv("H1_serie_lunara.csv", [{"luna": m, "igi_CA": int(i), "eurostat_total": int
 fig, ax = plt.subplots(1, 2, figsize=(11, 4.2), gridspec_kw={"width_ratios": [1.5, 1]})
 x = np.arange(len(months))
 ax[0].plot(x, tot, color=C1, lw=2, label="Eurostat – total")
-ax[0].plot(x, ua, color=C3, lw=2, ls="--", label="Eurostat – cetățeni UA")
-ax[0].plot(x, igi, color=C2, lw=2.4, marker="o", ms=3.5, label="IGI open data (foaia CA)")
+ax[0].plot(x, ua, color=C3, lw=2, ls="--", label="Eurostat – UA citizens")
+ax[0].plot(x, igi, color=C2, lw=2.4, marker="o", ms=3.5, label="IGI open-data asylum sheet (CA)")
 ax[0].set_xticks(x[::3]); ax[0].set_xticklabels([months[i] for i in x[::3]], rotation=0)
-ax[0].set_ylabel("cereri de azil / lună"); ax[0].set_title("H1. Ce măsoară foaia CA?"); ax[0].legend(frameon=False, loc="upper left")
+ax[0].set_ylabel("asylum applications / month"); ax[0].set_title("H1. What does the CA sheet measure?"); ax[0].legend(frameon=False, loc="upper left")
 mean_ua = (igi + ua) / 2
 ax[1].scatter(mean_ua, d_ua, color=C3, s=22, label=f"vs UA (bias {ba['vs_ua']['bias']:.1f})", zorder=3)
 ax[1].scatter((igi + tot) / 2, d_tot, color=C1, s=22, label=f"vs total (bias {ba['vs_total']['bias']:.1f})", zorder=3)
@@ -124,7 +124,7 @@ for k, col in (("vs_ua", C3), ("vs_total", C1)):
     for q in ("loa_low", "loa_high"):
         ax[1].axhline(ba[k][q], color=col, lw=.8, ls=":")
 ax[1].axhline(0, color=CG, lw=1)
-ax[1].set_xlabel("media celor două surse"); ax[1].set_ylabel("IGI − Eurostat"); ax[1].set_title("Bland–Altman"); ax[1].legend(frameon=False, fontsize=8)
+ax[1].set_xlabel("mean of the two sources"); ax[1].set_ylabel("IGI − Eurostat"); ax[1].set_title("Bland–Altman"); ax[1].legend(frameon=False, fontsize=8)
 save(fig, "H1_subpopulatie.png")
 
 # =====================================================================================
@@ -194,15 +194,15 @@ wcsv("H2_regresie_tari.csv", [{"tara": s2["tara"], "panta": round(s2["panta"], 3
 fig, ax = plt.subplots(1, 3, figsize=(13, 4.2))
 srt = sorted(rows, key=lambda r: r["pondere_scaderi"])
 ax[0].barh([r["tara"] for r in srt], [r["pondere_scaderi"] * 100 for r in srt], color=[C2 if r["tara"] == "RO" else C1 for r in srt], height=.7)
-ax[0].set_xlabel("% luni în care „stocul” scade"); ax[0].set_title("H2a. Scăderi lunare ale stocului PT"); ax[0].tick_params(axis="y", labelsize=7)
+ax[0].set_xlabel("% of months in which the “stock” falls"); ax[0].set_title("H2a. Monthly falls in the TP stock"); ax[0].tick_params(axis="y", labelsize=7)
 srt2 = sorted([r for r in rows if not math.isnan(r["raport_stoc_cumul"])], key=lambda r: r["raport_stoc_cumul"])
 ax[1].barh([r["tara"] for r in srt2], [r["raport_stoc_cumul"] for r in srt2], color=[C2 if r["tara"] == "RO" else C1 for r in srt2], height=.7)
-ax[1].axvline(1, color=CR, lw=1, ls="--"); ax[1].set_xlabel("stoc final ÷ Σ acordări lunare"); ax[1].set_title("H2b. Stoc vs cumul acordări"); ax[1].tick_params(axis="y", labelsize=7)
+ax[1].axvline(1, color=CR, lw=1, ls="--"); ax[1].set_xlabel("final stock ÷ Σ monthly grants"); ax[1].set_title("H2b. Stock vs cumulative grants"); ax[1].tick_params(axis="y", labelsize=7)
 ax[2].scatter(G, dS, color=C2, s=20, zorder=3)
 xx = np.linspace(0, G.max() * 1.05, 10)
-ax[2].plot(xx, ols.params[0] + ols.params[1] * xx, color=C2, lw=1.5, label=f"RO: pantă {ols.params[1]:.2f}, R² {ols.rsquared:.2f}")
-ax[2].plot(xx, xx, color=CG, lw=1, ls=":", label="ΔStoc = acordări (cumul pur)")
-ax[2].set_xlabel("acordări PT în luna t"); ax[2].set_ylabel("Δ stoc în luna t"); ax[2].set_title("H2c. România: Δstoc vs acordări"); ax[2].legend(frameon=False, fontsize=8)
+ax[2].plot(xx, ols.params[0] + ols.params[1] * xx, color=C2, lw=1.5, label=f"RO: slope {ols.params[1]:.2f}, R² {ols.rsquared:.2f}")
+ax[2].plot(xx, xx, color=CG, lw=1, ls=":", label="ΔStock = grants (pure cumulative)")
+ax[2].set_xlabel("TP grants in month t"); ax[2].set_ylabel("Δ stock in month t"); ax[2].set_title("H2c. Romania: Δstock vs grants"); ax[2].legend(frameon=False, fontsize=8)
 save(fig, "H2_stoc_cumul.png")
 
 # =====================================================================================
@@ -249,11 +249,11 @@ for pc, col in zip(parts["bodies"], (C1, C2)):
     pc.set_facecolor(col); pc.set_alpha(.35)
 ax[0].scatter(np.full(len(wk), 1) + RNG.uniform(-.12, .12, len(wk)), wk, s=10, color=C1, zorder=3)
 ax[0].scatter(np.full(len(mo), 2) + RNG.uniform(-.12, .12, len(mo)), mo, s=10, color=C2, zorder=3)
-ax[0].axhline(30, color=CG, ls="--", lw=1); ax[0].set_xticks([1, 2]); ax[0].set_xticklabels([f"săptămânal\n(n={len(wk)})", f"lunar\n(n={len(mo)})"])
-ax[0].set_ylabel("zile de la sfârșitul perioadei"); ax[0].set_title(f"H3. Întârzierea publicării (Mann–Whitney p={mw.pvalue:.1e})")
+ax[0].axhline(30, color=CG, ls="--", lw=1); ax[0].set_xticks([1, 2]); ax[0].set_xticklabels([f"weekly\n(n={len(wk)})", f"monthly\n(n={len(mo)})"])
+ax[0].set_ylabel("days after the end of the reference period"); ax[0].set_title(f"H3. Publication delay (Mann–Whitney p={mw.pvalue:.1e})")
 ax[1].plot(range(len(mo_order)), mo_order, "o-", color=C2, ms=4)
-ax[1].plot(range(len(mo_order)), ts.intercept + ts.slope * np.arange(len(mo_order)), color=CG, ls="--", label=f"Theil–Sen {ts.slope:+.2f} zile/lună")
-ax[1].set_xlabel("ordinea fișierelor lunare (aug 2024 → oct 2026)"); ax[1].set_ylabel("zile"); ax[1].set_title(f"Trend lunar (Kendall τ={kt.statistic:.2f}, p={kt.pvalue:.2f})"); ax[1].legend(frameon=False)
+ax[1].plot(range(len(mo_order)), ts.intercept + ts.slope * np.arange(len(mo_order)), color=CG, ls="--", label=f"Theil–Sen {ts.slope:+.2f} days/month")
+ax[1].set_xlabel("order of the monthly files (Aug 2024 → Oct 2026)"); ax[1].set_ylabel("days"); ax[1].set_title(f"Monthly trend (Kendall τ={kt.statistic:.2f}, p={kt.pvalue:.2f})"); ax[1].legend(frameon=False)
 save(fig, "H3_actualitate.png")
 
 # =====================================================================================
@@ -288,15 +288,15 @@ REPORT["H4"] = {"azil": h4, "PT": tp_rows, "sd_rotunjire_anual": SD_ROUND}
 fig, ax = plt.subplots(1, 2, figsize=(11, 4))
 yrs = list(igi_year)
 xi = np.arange(len(yrs))
-ax[0].bar(xi - .27, [igi_year[y][0] for y in yrs], .26, color=C2, label="IGI (rapoarte)")
-ax[0].bar(xi, [es_year[y] for y in yrs], .26, color=C1, label="Eurostat (Σ lunar)")
+ax[0].bar(xi - .27, [igi_year[y][0] for y in yrs], .26, color=C2, label="IGI (reports)")
+ax[0].bar(xi, [es_year[y] for y in yrs], .26, color=C1, label="Eurostat (Σ monthly)")
 ax[0].bar(xi + .27, [un_year.get(y, 0) for y in yrs], .26, color=C3, label="UNHCR RDF")
-ax[0].set_xticks(xi); ax[0].set_xticklabels(yrs); ax[0].set_ylabel("cereri de azil / an"); ax[0].set_title("H4. Trei surse, același indicator"); ax[0].legend(frameon=False)
-ax[1].axhspan(-2, 2, color=C3, alpha=.15, label="±2σ rotunjire")
+ax[0].set_xticks(xi); ax[0].set_xticklabels(yrs); ax[0].set_ylabel("asylum applications / year"); ax[0].set_title("H4. Three sources, one indicator"); ax[0].legend(frameon=False)
+ax[1].axhspan(-2, 2, color=C3, alpha=.15, label="±2σ rounding")
 ax[1].scatter(xi, [r["z_rotunjire"] for r in h4], color=[CR if abs(r["z_rotunjire"]) > 2 else C3 for r in h4], s=60, zorder=3)
 for i2, r in enumerate(h4):
     ax[1].annotate(f"{r['dif_IGI_Eurostat']:+d}", (i2, r["z_rotunjire"]), xytext=(8, 0), textcoords="offset points", va="center")
-ax[1].set_xticks(xi); ax[1].set_xticklabels(yrs); ax[1].set_ylabel("z = (IGI − Eurostat) / σ_rotunjire"); ax[1].set_title("Diferență IGI − Eurostat, în unități de eroare de rotunjire"); ax[1].legend(frameon=False)
+ax[1].set_xticks(xi); ax[1].set_xticklabels(yrs); ax[1].set_ylabel("z = (IGI − Eurostat) / σ_rounding"); ax[1].set_title("IGI − Eurostat difference, in rounding-error units"); ax[1].legend(frameon=False)
 save(fig, "H4_coerenta.png")
 
 # =====================================================================================
@@ -342,11 +342,11 @@ REPORT["H5"] = {"pe_foi": h5, "total_nenule": all_nz, "total_mici": all_small, "
                 "CI95_total": wilson(all_small, all_nz), "binom_p_vs_0": float(stats.binomtest(all_small, all_nz, 0.0001, alternative="greater").pvalue),
                 "fisher_CA_vs_PT_OR": float(ft.statistic), "fisher_CA_vs_PT_p": float(ft.pvalue)}
 fig, ax = plt.subplots(figsize=(7, 3.2))
-labs = ["Foaia CA (azil)", "Foaia PT (protecție temporară)"]
+labs = ["CA sheet (asylum)", "PT sheet (temporary protection)"]
 pr = [h5["CA"]["pondere_mici_din_nenule"] * 100, h5["PT"]["pondere_mici_din_nenule"] * 100]
 err = [[pr[0] - h5["CA"]["CI95"][0] * 100, pr[1] - h5["PT"]["CI95"][0] * 100], [h5["CA"]["CI95"][1] * 100 - pr[0], h5["PT"]["CI95"][1] * 100 - pr[1]]]
 ax.barh(labs, pr, xerr=err, color=[C2, C1], height=.5, capsize=4)
-ax.set_xlabel("% din celulele nenule cu 1–4 persoane (IC 95% Wilson)"); ax.set_title("H5. Celule mici publicate fără protecție")
+ax.set_xlabel("% of non-zero cells with 1–4 persons (95% Wilson CI)"); ax.set_title("H5. Small cells published without protection")
 save(fig, "H5_celule_mici.png")
 
 # =====================================================================================
@@ -389,7 +389,7 @@ fig, ax = plt.subplots(figsize=(7, 3))
 ax.barh(list(docs), [p1 * 100, p2 * 100], xerr=[[(p1 - l1) * 100, (p2 - l2) * 100], [(u1 - p1) * 100, (u2 - p2) * 100]], color=[C1, C2], height=.5, capsize=4)
 for i2, (a, n) in enumerate([(a1, n1), (a2, n2)]):
     ax.annotate(f"{a}/{n}", (0, i2), xytext=(4, 0), textcoords="offset points", va="center", color="white", fontweight="bold")
-ax.set_xlabel("% afirmații statistice cu sursă numită (IC 95%)"); ax.set_title(f"H6. Atribuirea surselor (Fisher p={fe6.pvalue:.1e})")
+ax.set_xlabel("% of statistical claims with a named source (95% CI)"); ax.set_title(f"H6. Source attribution (Fisher p={fe6.pvalue:.1e})")
 save(fig, "H6_data_use.png")
 
 # =====================================================================================
@@ -410,8 +410,8 @@ fig, ax = plt.subplots(figsize=(7, 3.4))
 srt3 = sorted(src, key=lambda r: r["spearman_pondere_vs_scor_dimensiune"])
 ax.barh([r["indicator"] for r in srt3], [r["spearman_pondere_vs_scor_dimensiune"] for r in srt3],
         color=[C1 if r["spearman_pondere_vs_scor_dimensiune"] > 0 else C2 for r in srt3], height=.6)
-ax.axvline(0, color=CG); ax.set_xlabel("ρ Spearman: ponderea indicatorului vs scorul dimensiunii")
-ax.set_title("H7. Ce împinge scorul în sus sau în jos")
+ax.axvline(0, color=CG); ax.set_xlabel("Spearman ρ: indicator weight vs dimension score")
+ax.set_title("H7. What pushes the score up or down")
 save(fig, "H7_sensibilitate.png")
 
 # =====================================================================================

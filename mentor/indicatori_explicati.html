@@ -1,6 +1,6 @@
 <!doctype html>
-<html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Statonauts · ce înseamnă D1–D7 și C1–C4</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Statonauts · what D1–D7 and C1–C4 mean</title>
 <style>
 @page{size:A4;margin:10mm 12mm}
 :root{--ink:#193738;--muted:#5b7074;--green:#0b6f60;--dark:#103c3b;--mint:#b8e8cf;--line:#dce5e6;--soft:#f3f7f7;--gold:#f4e6bf}
@@ -18,35 +18,37 @@ th,td{border:1px solid var(--line);padding:2.6pt 5pt;text-align:left;vertical-al
 .say{background:var(--gold);border-radius:8pt;padding:7pt 10pt;font-size:9.6pt;margin-top:6pt}
 b.k{color:var(--dark)}
 </style></head><body>
-<div class="band"><div class="over">Statonauts (Team 4) · Data Dissemination</div><h1>De ce D1–D7 și C1–C4, și ce înseamnă</h1></div>
+<div class="band"><div class="over">Statonauts (Team 4) · Data Dissemination</div><h1>Why D1–D7 and C1–C4, and what they mean</h1></div>
 
-<p><b>Pe scurt:</b> organizatorii nu ne-au dat D1–D7 și C1–C4. Ne-au cerut să <b>propunem noi</b> indicatori pentru dimensiunea aleasă și să-i testăm pe România. Denumirile și structura sunt propunerea noastră, dar fiecare indicator răspunde la ceva cerut explicit.</p>
+<p><b>In short:</b> the organisers did not give us D1–D7 and C1–C4. They asked us to <b>propose</b> indicators for the chosen dimension and test them on Romania. The names and the structure are our proposal, but each indicator answers something the organisers explicitly asked for.</p>
 
-<h2>Ce au cerut organizatorii</h2>
-<div class="two"><div class="box"><b class="k">Task Outline</b>: „dezvoltați și testați indicatori pentru o dimensiune IncNav”. La Data Dissemination pune trei întrebări: <i>pot utilizatorii găsi statisticile într-un format deschis? cât de des sunt actualizate? cât de detaliat sunt defalcate?</i></div>
-<div class="box"><b class="k">Background paper IncNav</b>: doi indicatori ilustrativi: (1) statisticile oficiale sunt disponibile public, pe portaluri sau în publicații naționale; (2) sunt în formate accesibile (inclusiv limba, citibile automat), cu metadate.</div></div>
-<p style="margin-top:4pt"><b class="k">Regulile datathonului:</b> doar date publice, rezultate reproductibile, concepte EGRISS, principiul „do no harm” și aplicabilitate în alte țări.</p>
+<p class="box"><b class="k">Current result (methodology v2.2, primary, 1 Dec 2026):</b> Romania 35.5 out of 100, “low” (90% interval 19.2–51.4), from three indicators: I1 Availability and findability 58.4, I2 Open, documented format 36.8, I3 Timeliness and detail 11.4. This page was prepared for the mentor meeting with the <b>v1 baseline</b> (49.8, mean of D1–D7); v1 figures are labelled as such. Earlier versions: v2 45.7, v2.1 43.7.</p>
 
-<h2>D1–D7: nota (D vine de la „dimensiune”)</h2>
-<table><thead><tr><th style="width:21%">Indicator</th><th>Ce întreabă</th><th style="width:30%">De unde vine</th><th style="width:9%">România</th></tr></thead><tbody>
-<tr><td><b>D1 Disponibilitate</b></td><td>Statistica e publicată de o instituție română?</td><td>indicatorul ilustrativ 1 (IncNav)</td><td>67</td></tr>
-<tr><td><b>D2 Format deschis</b></td><td>Se poate descărca drept tabel (Excel, CSV), nu doar PDF?</td><td>indicatorul ilustrativ 2; „format deschis”</td><td>25</td></tr>
-<tr><td><b>D3 Actualitate</b></td><td>Apare la timp și regulat? (plafonat la D1, regula ODIN)</td><td>„cât de des e actualizată”</td><td>67</td></tr>
-<tr><td><b>D4 Dezagregare</b></td><td>E defalcată pe sex, vârstă, cetățenie, județ, dizabilitate? Celulele mici sunt protejate?</td><td>„cât de detaliat”; „do no harm”</td><td>30</td></tr>
-<tr><td><b>D5 Metadate</b></td><td>Spune cine e numărat, ce perioadă, ce metodă?</td><td>indicatorul ilustrativ 2 („cu metadate”)</td><td>64</td></tr>
-<tr><td><b>D6 Coerență</b></td><td>Cifra se potrivește cu Eurostat sau UNHCR?</td><td>adăugat de noi din pilot (fișierul de azil numără doar ucrainenii)</td><td>46</td></tr>
-<tr><td><b>D7 Găsibilitate</b></td><td>O găsești ușor, cu link și calendar?</td><td>adăugat de noi: „publicat” nu înseamnă „găsit”</td><td>50</td></tr>
-<tr><th colspan="3">Media: nota României pentru Data Dissemination</th><th>49,8</th></tr></tbody></table>
-<p>Am adăugat D6 și D7 pentru că pilotul a arătat că primele cinci nu ajung: un fișier poate fi publicat, deschis și lunar, și totuși să inducă în eroare.</p>
+<h2>What the organisers asked for</h2>
+<div class="two"><div class="box"><b class="k">Task Outline</b>: “develop and test indicators for one IncNav dimension”. For Data Dissemination it asks three questions: <i>can users find the statistics in an open format? how often are they updated? how detailed are the breakdowns?</i></div>
+<div class="box"><b class="k">IncNav Background paper</b>: two illustrative indicators: (1) official statistics are publicly available, on national portals or in national publications; (2) they are in accessible formats (including language and machine readability), with metadata.</div></div>
+<p style="margin-top:4pt"><b class="k">Datathon rules:</b> public data only, reproducible results, EGRISS concepts, the “do no harm” principle and applicability to other countries.</p>
 
-<h2>C1–C4: testul de diagnostic (C vine de la „canal”)</h2>
-<p>Patru dintre întrebări (disponibilitate, format, actualitate, dezagregare), aplicate de două ori acelorași <b>13 statistici</b>: o dată pe <b>site-urile românești → 48</b>, o dată pe <b>Eurostat și UNHCR → 66</b>.</p>
-<div class="two"><div class="box"><b class="k">1. Explică nota.</b> 49,8 singură nu spune de ce. Diagnosticul arată că datele există (se văd la Eurostat), dar nu ajung acasă. De aici și soluția: „publicați acasă ce trimiteți deja”.</div>
-<div class="box"><b class="k">2. Arată scalabilitatea</b> (20% din grilă). Canalul internațional se calculează automat pentru orice țară din UE; l-am rulat pentru 31 de țări.</div></div>
-<p style="margin-top:4pt"><b class="k">C5 · limba:</b> 0 din 7 statistici naționale în ucraineană sau engleză. Adăugat pentru că IncNav menționează explicit limba la „formate accesibile”; raportat separat, nu intră în notă.</p>
+<h2>D1–D7: the score (D stands for “dimension”)</h2>
+<table><thead><tr><th style="width:21%">Component</th><th>What it asks</th><th style="width:27%">Where it comes from</th><th style="width:9%">Romania, v1 baseline</th><th style="width:9%">Romania, v2.2</th></tr></thead><tbody>
+<tr><td><b>D1 Availability</b></td><td>Is the statistic published by a Romanian institution?</td><td>illustrative indicator 1 (IncNav)</td><td>67</td><td>66.7</td></tr>
+<tr><td><b>D2 Open format</b></td><td>Can it be downloaded as a table (Excel, CSV), not only as a PDF?</td><td>illustrative indicator 2; “open format”</td><td>25</td><td>18.9</td></tr>
+<tr><td><b>D3 Timeliness</b></td><td>Is it released on time and regularly? (v1: capped at D1, ODIN rule)</td><td>“how often it is updated”</td><td>67</td><td>12.5</td></tr>
+<tr><td><b>D4 Disaggregation</b></td><td>Is it broken down by sex, age, citizenship, county, disability? Are small cells protected?</td><td>“how detailed”; “do no harm”</td><td>30</td><td>10.3</td></tr>
+<tr><td><b>D5 Metadata</b></td><td>Does it say who is counted, for what period, with what method?</td><td>illustrative indicator 2 (“with metadata”)</td><td>64</td><td>58.3</td></tr>
+<tr><td><b>D6 Coherence</b></td><td>Does the figure match Eurostat or UNHCR?</td><td>added by us from the pilot (the asylum file counts only Ukrainians)</td><td>46</td><td>33.3</td></tr>
+<tr><td><b>D7 Findability</b></td><td>Is it easy to find, with a link and a release calendar?</td><td>added by us: “published” does not mean “found”</td><td>50</td><td>50.0</td></tr>
+<tr><th colspan="3">Romania's Data Dissemination score (v1: mean of D1–D7; v2.2: mean of I1–I3)</th><th>49.8</th><th>35.5</th></tr></tbody></table>
+<p>We added D6 and D7 because the pilot showed that the first five are not enough: a file can be published, open and monthly, and still mislead.</p>
 
-<h2>De ce nu punem 49,8 în locul lui 48</h2>
-<p>48 și 66 sunt calculate identic (aceleași 13 statistici, aceleași reguli), deci diferența vine doar din canal. 49,8 are alt coș (6 statistici) și alți indicatori (7, inclusiv coerența cu Eurostat, care pentru Eurostat însuși n-ar avea sens). Faptul că 49,8 și 48 ies apropiate e un semn de robustețe: două metode diferite dau aceeași imagine.</p>
+<h2>C1–C4: the diagnostic test (C stands for “channel”)</h2>
+<p>Four of the questions (availability, format, timeliness, disaggregation), applied twice to the same <b>13 statistics</b>: once to the <b>Romanian websites → 48</b>, once to <b>Eurostat and UNHCR → 66</b>.</p>
+<div class="two"><div class="box"><b class="k">1. It explains the score.</b> The score alone (v1 baseline 49.8) does not say why. The diagnostic shows that the data exist (they are visible at Eurostat) but do not reach the national channels. Hence the fix: “publish at home what you already send abroad”.</div>
+<div class="box"><b class="k">2. It shows scalability</b> (20% of the scoring grid). The international channel is computed automatically for any EU country; we ran it for 31 countries.</div></div>
+<p style="margin-top:4pt"><b class="k">C5 · language:</b> 0 of 7 national statistics in Ukrainian or English. Added because IncNav explicitly mentions language under “accessible formats”; reported separately, not part of the score.</p>
 
-<div class="say"><b>Ce spunem:</b> „Organizatorii ne-au cerut să propunem indicatori. D1–D7 răspund la întrebările din Task Outline și la cei doi indicatori ilustrativi din IncNav, plus două adăugate din pilot. C1–C4 nu sunt o a doua notă, ci testul care explică de ce nota e 49,8.” Dacă mentora vrea mai puțini indicatori („1–2”, cum cere IncNav): D1 cu D2 (disponibil și în format deschis) în față, iar profilul complet în anexă.</div>
+<h2>Why we do not put 49.8 in place of 48</h2>
+<p>48 and 66 are computed the same way (the same 13 statistics, the same rules), so the difference comes only from the channel. The v1 baseline of 49.8 has a different basket (6 statistics) and different indicators (7, including coherence with Eurostat, which would make no sense for Eurostat itself). That 49.8 and 48 come out close was a sign of robustness: two different methods give the same picture. (This held for the v1 baseline; the v2.2 score, 35.5, is lower than the national-channel diagnostic of 48.)</p>
+
+<div class="say"><b>What we say:</b> “The organisers asked us to propose indicators. D1–D7 answer the questions in the Task Outline and the two illustrative indicators in IncNav, plus two added from the pilot. C1–C4 are not a second score but the test that explains why the score is what it is (v1 baseline 49.8; 35.5 under methodology v2.2).” If the mentor wants fewer indicators (“1–2”, as IncNav asks): D1 with D2 (available and in an open format) up front, and the full profile in an annex.</div>
 </body></html>

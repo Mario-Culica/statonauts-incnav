@@ -79,52 +79,59 @@
   {
    "source_path": "deliverables/1_DIMENSION_CARD.md",
    "site_path": "data/team4/deliverables/1_DIMENSION_CARD.md",
-   "sha256": "4afe94c9bfb09eed725b8dc6484946cb6c6087f53d897a02b0b059c32ed107c0",
+   "sha256": "e177ca89494145f19b94067bb2fdedb3734eab40c6da80d38e8c1eb1cf193697",
    "archive_match": false,
-   "redaction": "rewritten 2026-11-26 to one page on the official template, score 49.8 with the ODIN cap; long version kept as 1b_DIMENSION_CARD_EXTENDED.md; title set to Statonauts (Team 4) on 2026-11-26; policy-path line added on 2026-11-27 · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · editat la 29.11.2026: adăugat pilotul Bulgaria–Polonia (codare preliminară), text scurtat ca să rămână pe o pagină",
+   "redaction": "rewritten 2026-11-26 to one page on the official template, score 49.8 with the ODIN cap; long version kept as 1b_DIMENSION_CARD_EXTENDED.md; title set to Statonauts (Team 4) on 2026-11-26; policy-path line added on 2026-11-27 · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · editat la 29.11.2026: adăugat pilotul Bulgaria–Polonia (codare preliminară), text scurtat ca să rămână pe o pagină · editat la 29.11.2026 (noapte), răspunsul la recenzia STATON_2: neconcordanțe corectate, variante de robustețe, formule bonus; vezi CHANGELOG.md · editat la 30.11.2026, auditul metodologic final: metodologia v2 principală, v1 păstrat ca baseline; vezi CHANGELOG.md · editat la 30.11.2026, v2.1: D6 pe locuri fixe, necunoscut = 0,5, teste de proprietăți, Sobol, benchmark; vezi CHANGELOG.md · editat la 30.11.2026, v2.1: D6 pe locuri fixe, necunoscut = 0,5, teste de proprietăți, Sobol, benchmark; vezi CHANGELOG.md · editat la 30.11.2026, v2.1: D6 pe locuri fixe, necunoscut = 0,5, teste de proprietăți, Sobol, benchmark; vezi CHANGELOG.md · editat la 30.11.2026, v2.1: D6 pe locuri fixe, necunoscut = 0,5, teste de proprietăți, Sobol, benchmark; vezi CHANGELOG.md · editat la 01.12.2026, v2.2: acoperirea populației, praguri pe periodicitate, S7, benchmark independent; vezi CHANGELOG.md · editat la 01.12.2026, v2.2: acoperirea populației, praguri pe periodicitate, S7, benchmark independent; vezi CHANGELOG.md",
    "sha256_inainte_de_audit": "82327d8b8dddd7b0d691c8554028424de69d08c55697e9860e8cd8f65f76f863",
-   "sha256_anterior": "b340da22a52d31fd4df50c34a9a8445dbbe9e1c99b46d37d7399237f934cd01d"
+   "sha256_anterior": "bd263edf24a9a43f8cba686d6d6fa9249853a3d5318ac25856a987bfe5a8a5c9"
   },
   {
    "source_path": "deliverables/2_METHODOLOGICAL_RATIONALE.md",
    "site_path": "data/team4/deliverables/2_METHODOLOGICAL_RATIONALE.md",
-   "sha256": "0c805f84f13427134b29af6c8da71bfdac359eee5165e2ee0a2a3074f2d20817",
+   "sha256": "26fc7cfd2a6014a58214534bdb42a4a4f8b27c53b4b9f7dde5a0aa0461e73cdb",
    "archive_match": false,
-   "redaction": "rewritten 2026-11-26 to one page, score 49.8 with the ODIN cap; long version kept as 2b_METHODOLOGICAL_RATIONALE_EXTENDED.md; title set to Statonauts (Team 4) on 2026-11-26 · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · editat la 29.11.2026: adăugat pilotul Bulgaria–Polonia (codare preliminară), text scurtat ca să rămână pe o pagină",
+   "redaction": "rewritten 2026-11-26 to one page, score 49.8 with the ODIN cap; long version kept as 2b_METHODOLOGICAL_RATIONALE_EXTENDED.md; title set to Statonauts (Team 4) on 2026-11-26 · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · editat la 29.11.2026: adăugat pilotul Bulgaria–Polonia (codare preliminară), text scurtat ca să rămână pe o pagină · editat la 29.11.2026 (noapte), răspunsul la recenzia STATON_2: neconcordanțe corectate, variante de robustețe, formule bonus; vezi CHANGELOG.md · editat la 30.11.2026, recenzia runda a doua: SPI, D6 conceptual, D3 optimist, licența D2, sarcina R; vezi CHANGELOG.md · editat la 30.11.2026, recenzia runda a doua: SPI, D6 conceptual, D3 optimist, licența D2, sarcina R; vezi CHANGELOG.md · editat la 30.11.2026, auditul metodologic final: metodologia v2 principală, v1 păstrat ca baseline; vezi CHANGELOG.md · editat la 30.11.2026, v2.1: D6 pe locuri fixe, necunoscut = 0,5, teste de proprietăți, Sobol, benchmark; vezi CHANGELOG.md · editat la 30.11.2026, v2.1: D6 pe locuri fixe, necunoscut = 0,5, teste de proprietăți, Sobol, benchmark; vezi CHANGELOG.md · editat la 01.12.2026, v2.2: acoperirea populației, praguri pe periodicitate, S7, benchmark independent; vezi CHANGELOG.md · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/",
    "sha256_inainte_de_audit": "3add173797609ecbfab1a5d421257e0fec2705b62e0ef2b775f883e59ba2551e",
-   "sha256_anterior": "4048306c49a94f3445801dd8baba22714383f1e640d3fef89f865fd81a75384e"
+   "sha256_anterior": "aee654a4cd75debb56c45f2dadf3e2df1ab7a7bde7c56b1a0cabb7fa845c13b3",
+   "sha256_before_english_pass": "fe26ef3457bd390e56df5bfaf7f361ca3840a7a0ddb142ecd12ef428cec50af9"
   },
   {
    "source_path": "deliverables/4_REPLICATION.md",
    "site_path": "data/team4/deliverables/4_REPLICATION.md",
-   "sha256": "71437f1d7289b0b9a2ad07ad33fa32c893355430d5ceef24607894b2e1df003c",
+   "sha256": "d327f8c3a6fadcf27cbac0e91da9c42f19e088db63a7304535a4672a77fd0ece",
    "archive_match": false,
-   "redaction": "edited 2026-11-26: ODIN cap on D3 documented in steps 4 and 9, expected result 49.8; title set to Statonauts (Team 4) on 2026-11-26 · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · editat la 29.11.2026: nota despre notebook actualizată (notebook-ul regenerat la 28.11.2026 arată 49,8)",
+   "redaction": "edited 2026-11-26: ODIN cap on D3 documented in steps 4 and 9, expected result 49.8; title set to Statonauts (Team 4) on 2026-11-26 · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · editat la 29.11.2026: nota despre notebook actualizată (notebook-ul regenerat la 28.11.2026 arată 49,8) · editat la 29.11.2026 (noapte), răspunsul la recenzia STATON_2: neconcordanțe corectate, variante de robustețe, formule bonus; vezi CHANGELOG.md · editat la 30.11.2026, auditul metodologic final: metodologia v2 principală, v1 păstrat ca baseline; vezi CHANGELOG.md · editat la 30.11.2026, v2.1: D6 pe locuri fixe, necunoscut = 0,5, teste de proprietăți, Sobol, benchmark; vezi CHANGELOG.md · editat la 30.11.2026, v2.1: D6 pe locuri fixe, necunoscut = 0,5, teste de proprietăți, Sobol, benchmark; vezi CHANGELOG.md · editat la 30.11.2026, v2.1: D6 pe locuri fixe, necunoscut = 0,5, teste de proprietăți, Sobol, benchmark; vezi CHANGELOG.md · editat la 30.11.2026, v2.1: D6 pe locuri fixe, necunoscut = 0,5, teste de proprietăți, Sobol, benchmark; vezi CHANGELOG.md · editat la 01.12.2026, v2.2: acoperirea populației, praguri pe periodicitate, S7, benchmark independent; vezi CHANGELOG.md · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/",
    "sha256_inainte_de_audit": "70fb6e896d232f9e6dc641e3d368b967af8def66103542db196d218cb85efcd5",
-   "sha256_anterior": "4d484129ce23faa93053582c61b1fc4b924d57db906d3ff565538f16e45209fd"
+   "sha256_anterior": "38a44f1f66c5aafe2c47e182012b1e407a6a05a7aad9edc7db0ea69c2a57103a",
+   "sha256_before_english_pass": "3bddd0f8f572f2fd1f40c1f148f8141c32c5c8b1a83d0cd2151febc76c8345dc"
   },
   {
    "source_path": "deliverables/5_BONUS_EXTENSION.md",
    "site_path": "data/team4/deliverables/5_BONUS_EXTENSION.md",
-   "sha256": "6917c72368bb8b6e7b6c878aba7f0005d87541d145884bb2aae49bfdec61bf77",
+   "sha256": "299b01d31095e251f323bb26ad8bb7f4a0a60578b737b422c5cc961d8c187a0c",
    "archive_match": false,
-   "redaction": "edited 2026-11-26/27: title set to Statonauts (Team 4); P1-P2 pilot added to Data Production; Governance and Financing readouts added; overview table added"
+   "redaction": "edited 2026-11-26/27: title set to Statonauts (Team 4); P1-P2 pilot added to Data Production; Governance and Financing readouts added; overview table added · editat la 29.11.2026 (noapte), răspunsul la recenzia STATON_2: neconcordanțe corectate, variante de robustețe, formule bonus; vezi CHANGELOG.md",
+   "sha256_anterior": "6917c72368bb8b6e7b6c878aba7f0005d87541d145884bb2aae49bfdec61bf77"
   },
   {
    "source_path": "deliverables/3_FULL_ANALYSIS_EN.md",
    "site_path": "data/team4/deliverables/3_FULL_ANALYSIS_EN.md",
-   "sha256": "31f2aa32adcff9777c52240cd4b8cbd5de5ccad6dd61cd4599c2c0154ec0edb4",
+   "sha256": "1c6efbc340055248ffb2a5e7d9660a73993066acd8a81411db97dff05cd29146",
    "archive_match": false,
-   "redaction": "edited 2026-11-26: headline scores updated to 49.8 with the ODIN cap; fix gains recomputed with the app engine; title set to Statonauts (Team 4) on 2026-11-26 · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/",
-   "sha256_inainte_de_audit": "1fa58dd134bc369688beeeb5b6a62ae3d29e39d38b1bdeac561a174ce253b36d"
+   "redaction": "edited 2026-11-26: headline scores updated to 49.8 with the ODIN cap; fix gains recomputed with the app engine; title set to Statonauts (Team 4) on 2026-11-26 · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · editat la 29.11.2026 (noapte), răspunsul la recenzia STATON_2: neconcordanțe corectate, variante de robustețe, formule bonus; vezi CHANGELOG.md · editat la 30.11.2026, recenzia runda a doua: SPI, D6 conceptual, D3 optimist, licența D2, sarcina R; vezi CHANGELOG.md · editat la 30.11.2026, auditul metodologic final: metodologia v2 principală, v1 păstrat ca baseline; vezi CHANGELOG.md · editat la 30.11.2026, v2.1: D6 pe locuri fixe, necunoscut = 0,5, teste de proprietăți, Sobol, benchmark; vezi CHANGELOG.md · editat la 30.11.2026, v2.1: D6 pe locuri fixe, necunoscut = 0,5, teste de proprietăți, Sobol, benchmark; vezi CHANGELOG.md · editat la 30.11.2026, v2.1: D6 pe locuri fixe, necunoscut = 0,5, teste de proprietăți, Sobol, benchmark; vezi CHANGELOG.md · editat la 30.11.2026, v2.1: D6 pe locuri fixe, necunoscut = 0,5, teste de proprietăți, Sobol, benchmark; vezi CHANGELOG.md · editat la 01.12.2026, v2.2: acoperirea populației, praguri pe periodicitate, S7, benchmark independent; vezi CHANGELOG.md · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/",
+   "sha256_inainte_de_audit": "1fa58dd134bc369688beeeb5b6a62ae3d29e39d38b1bdeac561a174ce253b36d",
+   "sha256_anterior": "ca8a2c8e9090115b5563f8713c7b5b93b68fabe367d1fb893a59a8579b110496",
+   "sha256_before_english_pass": "e8574c8d8dbc4488a300bb4e855568a2138a2a05dafc44c444ffa7ed4215c16b"
   },
   {
    "source_path": "notebooks/IncNav_Dissemination_Romania.html",
    "site_path": "data/team4/notebooks/IncNav_Dissemination_Romania.html",
-   "sha256": "c75c76b689bcc94bacae80f7447cfd65df0b9858bd5c9fe9562a676769a0dd4c",
+   "sha256": "5570e1a81282c379c4b340d1b938418f36d838b03e41aa7680d84dee931bd967",
    "archive_match": false,
-   "redaction": "edited 2026-11-26: note added at the top that outputs predate the ODIN cap (54.6 uncapped, official 49.8); outputs unchanged · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/",
-   "sha256_inainte_de_audit": "4b85f8afc4d57f4013aa3fc18fd569e891be7a7944e22dc8632b23b1abe02e59"
+   "redaction": "edited 2026-11-26: note added at the top that outputs predate the ODIN cap (54.6 uncapped, official 49.8); outputs unchanged · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · editat la 29.11.2026 (noapte), răspunsul la recenzia STATON_2: neconcordanțe corectate, variante de robustețe, formule bonus; vezi CHANGELOG.md · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/",
+   "sha256_inainte_de_audit": "4b85f8afc4d57f4013aa3fc18fd569e891be7a7944e22dc8632b23b1abe02e59",
+   "sha256_anterior": "c75c76b689bcc94bacae80f7447cfd65df0b9858bd5c9fe9562a676769a0dd4c",
+   "sha256_before_english_pass": "8db9b0ce6e64a9ff70eb49141e05364f82e03ecb80ede42007746652a86c660e"
   },
   {
    "source_path": "analysis/statistica/H2_tari_stoc_vs_cumul.csv",
@@ -143,10 +150,11 @@
   {
    "source_path": "analysis/statistica/H1_subpopulatie.png",
    "site_path": "data/team4/analysis/statistica/H1_subpopulatie.png",
-   "sha256": "577801294830e40d961db7fe1041c6b9a6d856ac267c945e06c14baac3c68ae0",
+   "sha256": "eec7f4ec0f23ea233d2c7efa7df1e30ceda568cedd6a49b2263c9f032c95b259",
    "archive_match": false,
    "sha256_inainte_de_audit": "2d0b96114bab7c1f2735a1309352974729641e0055418d5d34b528a34fcf7415",
-   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/",
+   "sha256_before_english_pass": "577801294830e40d961db7fe1041c6b9a6d856ac267c945e06c14baac3c68ae0"
   },
   {
    "source_path": "analysis/statistica/H4_coerenta_PT.csv",
@@ -163,34 +171,38 @@
   {
    "source_path": "analysis/statistica/H7_sensibilitate.png",
    "site_path": "data/team4/analysis/statistica/H7_sensibilitate.png",
-   "sha256": "5220c4003ba90c26782adb22ba484077a4067f92f4e1ccaff114dc2896d39b48",
+   "sha256": "73cb9284287a819fcfdd36a56078937c129c6d50217a22430f75527008a5326a",
    "archive_match": false,
    "sha256_inainte_de_audit": "bfc28c9e924b35a329c9397d8399cd5ba6999051376fa4e8d869737637a21063",
-   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/",
+   "sha256_before_english_pass": "5220c4003ba90c26782adb22ba484077a4067f92f4e1ccaff114dc2896d39b48"
   },
   {
    "source_path": "analysis/statistica/H4_coerenta.png",
    "site_path": "data/team4/analysis/statistica/H4_coerenta.png",
-   "sha256": "6a305e0724374d19779a07aa8d77aaa0e2a30e60e2a405122ee247cb3b35445b",
+   "sha256": "cb03f66e11cffa6e64e94acfc8b5ef6b4b144ce79e85f570efddd8beb9880340",
    "archive_match": false,
    "sha256_inainte_de_audit": "82b80227e1dedfdb0c600f7a17f90db39b1f37da414b8c339bdf5c43305226e2",
-   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/",
+   "sha256_before_english_pass": "6a305e0724374d19779a07aa8d77aaa0e2a30e60e2a405122ee247cb3b35445b"
   },
   {
    "source_path": "analysis/statistica/H6_data_use.png",
    "site_path": "data/team4/analysis/statistica/H6_data_use.png",
-   "sha256": "363658c4f126ed9a796d0d59f06d6c3b5293c60f95e1bfbb140b3f1edc644aa3",
+   "sha256": "6feaffe0ab5e1eb2baf3fe28ed9e93f8b2bd017cef3591a7c1f1f158beb5c36f",
    "archive_match": false,
    "sha256_inainte_de_audit": "7e62ee55ceb18783d86a4e2fa02042dd080e2b34592b676c425b91fe2b9ee2ed",
-   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/",
+   "sha256_before_english_pass": "363658c4f126ed9a796d0d59f06d6c3b5293c60f95e1bfbb140b3f1edc644aa3"
   },
   {
    "source_path": "analysis/statistica/H2_stoc_cumul.png",
    "site_path": "data/team4/analysis/statistica/H2_stoc_cumul.png",
-   "sha256": "0569cfbb91d5de5f36e428f12042219e15e4a4d2c82b744dd3b33834a85d6b02",
+   "sha256": "f2780bae55850a8cc05874a5a69b3c2688ff4b69c0c84b382bc93b5673657c81",
    "archive_match": false,
    "sha256_inainte_de_audit": "fdbeaef89e960106418c8b3b6ab1864e0679550492dac7c385e22dca295a7e13",
-   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/",
+   "sha256_before_english_pass": "0569cfbb91d5de5f36e428f12042219e15e4a4d2c82b744dd3b33834a85d6b02"
   },
   {
    "source_path": "analysis/statistica/H7_sensibilitate.csv",
@@ -217,18 +229,20 @@
   {
    "source_path": "analysis/statistica/H5_celule_mici.png",
    "site_path": "data/team4/analysis/statistica/H5_celule_mici.png",
-   "sha256": "3ac05a059b56e04dd436beacb75e83bf0b9cf88ac6969a38c71521f2f3a7a3cf",
+   "sha256": "a2fa78977850efc25d971293103b52c5f1bdc7cfb946b0cf70384276de52d299",
    "archive_match": false,
    "sha256_inainte_de_audit": "e70620c0654cf754337ed65a01282e51e43576e33690c1bedeced11322fdea60",
-   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/",
+   "sha256_before_english_pass": "3ac05a059b56e04dd436beacb75e83bf0b9cf88ac6969a38c71521f2f3a7a3cf"
   },
   {
    "source_path": "analysis/statistica/H3_actualitate.png",
    "site_path": "data/team4/analysis/statistica/H3_actualitate.png",
-   "sha256": "6a9332ce92fcd0944da2f05681f1422c38155eeaab5538361487b0bfe8ae63ae",
+   "sha256": "a3b58951fecbaf299650b295b963b3c432f1dda5b9e1c291956c94cb31c09464",
    "archive_match": false,
    "sha256_inainte_de_audit": "bfd0b16100d9ce7c6a77985278b5dc7947a49867d9375c050ef64d64e999c1a6",
-   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/",
+   "sha256_before_english_pass": "6a9332ce92fcd0944da2f05681f1422c38155eeaab5538361487b0bfe8ae63ae"
   },
   {
    "source_path": "analysis/statistica/H6_esantion_dubla_codare.csv",
@@ -239,66 +253,74 @@
   {
    "source_path": "analysis/eda/E2_compozitie_chi2.png",
    "site_path": "data/team4/analysis/eda/E2_compozitie_chi2.png",
-   "sha256": "493f916cb9a9d145d643b11ebcf879104ab10cfa6e7efbc08944d16dc06dea23",
+   "sha256": "83aeffea2d20da051d5707f48ce907ba945f5e78fa1a566a077097c6e421ff2d",
    "archive_match": false,
    "sha256_inainte_de_audit": "cfe61cbcf306073d5ce86e54b26f667fb4db04ee99d11e7d0dd1d65fe9fe61a1",
-   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/",
+   "sha256_before_english_pass": "493f916cb9a9d145d643b11ebcf879104ab10cfa6e7efbc08944d16dc06dea23"
   },
   {
    "source_path": "analysis/eda/E3_demografie.png",
    "site_path": "data/team4/analysis/eda/E3_demografie.png",
-   "sha256": "dff90a5f38916c01e7611d9b12c9ee3a0aa272e5692670ea3740b6a0ea7456e9",
+   "sha256": "de3006b0e8e490ce7cea01263561a41727e889c5f12b5bb3138907e6c55b6e27",
    "archive_match": false,
    "sha256_inainte_de_audit": "f94a7cec4f4f2bc05a517fb10ba0bf2881b069790c6958903f24035888ce6d40",
-   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/",
+   "sha256_before_english_pass": "dff90a5f38916c01e7611d9b12c9ee3a0aa272e5692670ea3740b6a0ea7456e9"
   },
   {
    "source_path": "analysis/eda/E1_cereri_cetatenii.png",
    "site_path": "data/team4/analysis/eda/E1_cereri_cetatenii.png",
-   "sha256": "c6d4fec40223452ccc82857e231cd26b1b783e7936e3b6d2c5f3e8710f30b0d8",
+   "sha256": "96180644ffbc553a5f203e9bf409a7fb0c99694d6bea9bf5d15bbbae070971b4",
    "archive_match": false,
    "sha256_inainte_de_audit": "7b30b517636d6c9a54fb8b125d0c4b7cac37f3450e5e007a764ad1a8f59c171d",
-   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/",
+   "sha256_before_english_pass": "c6d4fec40223452ccc82857e231cd26b1b783e7936e3b6d2c5f3e8710f30b0d8"
   },
   {
    "source_path": "analysis/eda/E6_backlog.png",
    "site_path": "data/team4/analysis/eda/E6_backlog.png",
-   "sha256": "f80905e25bd01450e7a8320830e7c28e058fd444da046d925b217ec98e5bdb24",
+   "sha256": "c398e5cb3c3b95d30a8c297d1447f8b4277b3106330385b6e27a29d81da1d870",
    "archive_match": false,
    "sha256_inainte_de_audit": "3a6beff5a92d6cc54f1d243fad92e698a56105345ce0a47da10eab14496d2594",
-   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/",
+   "sha256_before_english_pass": "f80905e25bd01450e7a8320830e7c28e058fd444da046d925b217ec98e5bdb24"
   },
   {
    "source_path": "analysis/eda/E5_decizii_recunoastere.png",
    "site_path": "data/team4/analysis/eda/E5_decizii_recunoastere.png",
-   "sha256": "917fe5118788143d6a1befa697a188002b5efc89a3938d8b7cfa985929812af6",
+   "sha256": "ec77c240529d71aa312b0dbfbe9b32cc6a523f744eb1355560c11fb97c098348",
    "archive_match": false,
    "sha256_inainte_de_audit": "a423e5aa7dd2b37a806666de23624530e40a886f33c0e707d7cd780bc1bd01f8",
-   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/",
+   "sha256_before_english_pass": "917fe5118788143d6a1befa697a188002b5efc89a3938d8b7cfa985929812af6"
   },
   {
    "source_path": "analysis/eda/E8_STL.png",
    "site_path": "data/team4/analysis/eda/E8_STL.png",
-   "sha256": "6381011ca429bc68a964b1168b9351cfbb3aff642fb37d01bdb651293572984b",
+   "sha256": "cd04b63b4913a56fe160035e1f6cca4f800feb6e6cc21018026ed4142b5d342d",
    "archive_match": false,
    "sha256_inainte_de_audit": "bc41d3aa44f627a9ccc957701c6dd7c7d0760d878d8330601ecee101e89c016d",
-   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/",
+   "sha256_before_english_pass": "6381011ca429bc68a964b1168b9351cfbb3aff642fb37d01bdb651293572984b"
   },
   {
    "source_path": "analysis/eda/E9_aditivitate.png",
    "site_path": "data/team4/analysis/eda/E9_aditivitate.png",
-   "sha256": "0544bcee8d62a25c2c7cd8397bbe4e9099a9d78a8a345a490c73b770a66cc98b",
+   "sha256": "3335405d7dd73940c6475d175641900000879f2a58ad29eac162813c31e88903",
    "archive_match": false,
    "sha256_inainte_de_audit": "5f823cc124d8971e772dc809e55946a0ee494b18e314c44aae8330f1d321d864",
-   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/",
+   "sha256_before_english_pass": "0544bcee8d62a25c2c7cd8397bbe4e9099a9d78a8a345a490c73b770a66cc98b"
   },
   {
    "source_path": "analysis/eda/E7_PT_structura.png",
    "site_path": "data/team4/analysis/eda/E7_PT_structura.png",
-   "sha256": "097cf4fe7ec351ac1d85b50f71305129330f2a435a8bbcc51528c659b1424922",
+   "sha256": "1b99e0cfee587c53a1ab21cd0c296819db54848a3d330b7080d47c922737860b",
    "archive_match": false,
    "sha256_inainte_de_audit": "82472a287d7525cbdd82e1a7a1aa88935dc96baaf9c3d58c9d318cebffdf379c",
-   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/",
+   "sha256_before_english_pass": "097cf4fe7ec351ac1d85b50f71305129330f2a435a8bbcc51528c659b1424922"
   },
   {
    "source_path": "analysis/ml/ml_rezultate.json",
@@ -311,10 +333,11 @@
   {
    "source_path": "analysis/ml/M2_anomalii.png",
    "site_path": "data/team4/analysis/ml/M2_anomalii.png",
-   "sha256": "4ff57beccd66cca0042a16eab02ee7b69054100875ff70b540845310a580112d",
+   "sha256": "a7c056866cbf76b562936e348b8f4f26f074289393d756afb56bdfdb40fdcf57",
    "archive_match": false,
    "sha256_inainte_de_audit": "d20305912864fcf94fc10b4d0807d9c826a08913a4cafcb4239ccf988446c4e5",
-   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/",
+   "sha256_before_english_pass": "4ff57beccd66cca0042a16eab02ee7b69054100875ff70b540845310a580112d"
   },
   {
    "source_path": "analysis/ml/M3_tari_caracteristici_clustere.csv",
@@ -327,26 +350,29 @@
   {
    "source_path": "analysis/ml/M1_changepoint_acoperire.png",
    "site_path": "data/team4/analysis/ml/M1_changepoint_acoperire.png",
-   "sha256": "bd9fc011c867aee0217f954e233eea29b7075dbbcb92e7ee04194977f6c061a0",
+   "sha256": "585cf5935b41a1327ac71ea220c6f796880a3bcab9f2b0e3b9d6afc7f8e8e1d7",
    "archive_match": false,
    "sha256_inainte_de_audit": "706f1715db5e737a3e7237586ac3f2e422b72ce245610de641f59b48a42c3581",
-   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/",
+   "sha256_before_english_pass": "bd9fc011c867aee0217f954e233eea29b7075dbbcb92e7ee04194977f6c061a0"
   },
   {
    "source_path": "analysis/ml/M3_clustere_tari.png",
    "site_path": "data/team4/analysis/ml/M3_clustere_tari.png",
-   "sha256": "bc2774edea4ceacf488c765a40b998c25eec2e245d8a3020bbbc870e52e37b90",
+   "sha256": "45aff2adecba7fbf5729143254dc3bc903e9613cf587e8aecea93a1384c2fcb0",
    "archive_match": false,
    "sha256_inainte_de_audit": "712e826abaf0d7f37d617a7f027998e0b8215bdf75791079d1b52f65418a44b2",
-   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/",
+   "sha256_before_english_pass": "bc2774edea4ceacf488c765a40b998c25eec2e245d8a3020bbbc870e52e37b90"
   },
   {
    "source_path": "analysis/ml/M4_regimuri_cereri.png",
    "site_path": "data/team4/analysis/ml/M4_regimuri_cereri.png",
-   "sha256": "fc7597e4d143100accbb678e0454fe90bce52e4845a2cbc08a08f04cb9c4fab5",
+   "sha256": "34a21b929a89165df7327ec9f30690290716867e7cca1ff06fe15785e5647160",
    "archive_match": false,
    "sha256_inainte_de_audit": "bafd2de2282da8d3cab861cff866f826b1478a0ab80b86c9d22b350ac3667cc8",
-   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/",
+   "sha256_before_english_pass": "fc7597e4d143100accbb678e0454fe90bce52e4845a2cbc08a08f04cb9c4fab5"
   },
   {
    "source_path": "analysis/ml/M2_alerte_anomalii.csv",
@@ -363,18 +389,20 @@
   {
    "source_path": "analysis/nlp/N5_topicuri_en.png",
    "site_path": "data/team4/analysis/nlp/N5_topicuri_en.png",
-   "sha256": "dc0fbc2da1a0d7274d924a9255974b11eeda09dc76d2e377aabd3c4cf5e2c331",
+   "sha256": "0c42831e36fcd9292a21fa2f72e4c9acbf3c788376ad8744a1ff793f5988e3c5",
    "archive_match": false,
    "sha256_inainte_de_audit": "e8882389caa38af46d667d26e431ffcf6ecb146b118ab35b6eebc0eebf395962",
-   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/",
+   "sha256_before_english_pass": "dc0fbc2da1a0d7274d924a9255974b11eeda09dc76d2e377aabd3c4cf5e2c331"
   },
   {
    "source_path": "analysis/nlp/N4_amprenta_citari.png",
    "site_path": "data/team4/analysis/nlp/N4_amprenta_citari.png",
-   "sha256": "ea7b8425b2972b9147207056e5f315bd85710b1aecb26fb176d89caae712ef7f",
+   "sha256": "5269589bbfee7f37ce8907aaf0409333622937430b5214d1a00c6e7e7c852a88",
    "archive_match": false,
    "sha256_inainte_de_audit": "877cc6c45e175d0ff86acdf6056fa9580200cf7c7400f91d453bf5da8f0eef74",
-   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/",
+   "sha256_before_english_pass": "ea7b8425b2972b9147207056e5f315bd85710b1aecb26fb176d89caae712ef7f"
   },
   {
    "source_path": "analysis/nlp/N6_validare_manuala_etichetata.csv",
@@ -405,10 +433,11 @@
   {
    "source_path": "analysis/nlp/N3_audit_coerenta.png",
    "site_path": "data/team4/analysis/nlp/N3_audit_coerenta.png",
-   "sha256": "a432f53c39a61c4f6c08b998da46c9951939ae0f47ac28585b648e75d5373512",
+   "sha256": "733a11d9d68e015594c4b8afd7773d6bcaf5e4d141d48deb8df1d86e52f8f662",
    "archive_match": false,
    "sha256_inainte_de_audit": "2832869c57d505f15042fac52f53322f41be2fc177a76031b464d54a9d92d5a0",
-   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/",
+   "sha256_before_english_pass": "a432f53c39a61c4f6c08b998da46c9951939ae0f47ac28585b648e75d5373512"
   },
   {
    "source_path": "analysis/nlp/N1_corpus_documente.csv",
@@ -445,26 +474,29 @@
   {
    "source_path": "analysis/tari/T3_eurostat_actualitate.png",
    "site_path": "data/team4/analysis/tari/T3_eurostat_actualitate.png",
-   "sha256": "0fdb2aebf3208a678f70ccf4467dcd0c719ac87026362479d567efe1114c93a1",
+   "sha256": "c99767d1d0feca8d5f879d9d6d67d7174aa05d50c9e23e53f64f68de84a0acfb",
    "archive_match": false,
    "sha256_inainte_de_audit": "bb3d04c1878b6c9559e0b723644cd1fff32db072b7d8140f844f7e2adb3173f3",
-   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/",
+   "sha256_before_english_pass": "0fdb2aebf3208a678f70ccf4467dcd0c719ac87026362479d567efe1114c93a1"
   },
   {
    "source_path": "analysis/tari/T1_portaluri_nationale.png",
    "site_path": "data/team4/analysis/tari/T1_portaluri_nationale.png",
-   "sha256": "2c8cb0084012eca822edb180bb36188d08adee2eaa75e9213e4afa8fa672bf7d",
+   "sha256": "038babd0d1e1a989e5a740ad90ff530f918fcbf28fb1f1fd4c38bb54dce47ff0",
    "archive_match": false,
    "sha256_inainte_de_audit": "b49d49bfa7cd3dddf8436ada44d8f946f052b22e3e6de8a0921dbdb641121f2d",
-   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/",
+   "sha256_before_english_pass": "2c8cb0084012eca822edb180bb36188d08adee2eaa75e9213e4afa8fa672bf7d"
   },
   {
    "source_path": "analysis/validitate/V1_validitate_SPI.png",
    "site_path": "data/team4/analysis/validitate/V1_validitate_SPI.png",
-   "sha256": "6eacdde58f83d3c943e45ed6f7061349d640d12174275fa6cd89ae10cd088885",
+   "sha256": "d73b9bd313af11a4560ef928464f0a1ee25c9f4f9d85e7b76f7ebf3933ad20d7",
    "archive_match": false,
    "sha256_inainte_de_audit": "83cb76993821cdd86f872828d705b457b62fa5d2f9c65381284d4f1afc5c584f",
-   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/",
+   "sha256_before_english_pass": "6eacdde58f83d3c943e45ed6f7061349d640d12174275fa6cd89ae10cd088885"
   },
   {
    "source_path": "analysis/validitate/validitate_rezultate.json",
@@ -483,10 +515,11 @@
   {
    "source_path": "analysis/accesibilitate/A1_accesibilitate_pdf.png",
    "site_path": "data/team4/analysis/accesibilitate/A1_accesibilitate_pdf.png",
-   "sha256": "05b572e81df46af320bb25143c1b2cc662c17ba37665d5d0f2b39a0321542d2c",
+   "sha256": "b4e0d96ccf0832f16a30e539254685177f8fbdd4f7aa65685d24ef7d9c9d43a3",
    "archive_match": false,
    "sha256_inainte_de_audit": "6ace1a8bad6b3df26cddb65e7f40d02012f8cd1ad7b5badeeb3c61c690a3f368",
-   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/",
+   "sha256_before_english_pass": "05b572e81df46af320bb25143c1b2cc662c17ba37665d5d0f2b39a0321542d2c"
   },
   {
    "source_path": "analysis/accesibilitate/A2_gasibilitate_data_gov_ro.csv",
@@ -511,54 +544,68 @@
   {
    "source_path": "analysis/accesibilitate/A2_gasibilitate.png",
    "site_path": "data/team4/analysis/accesibilitate/A2_gasibilitate.png",
-   "sha256": "cdc08f611320e8a99f007a237c1b9b7b4b52a3b983c443e9bd83bd3405980ce2",
+   "sha256": "8167c7b6188caf749cd2e611cb87e2e1b757d03af4dbb277250fceb202ed4c3e",
    "archive_match": false,
    "sha256_inainte_de_audit": "c3b5697463a6696897ea1a19d0aa0c9f4c84298af3bb7438a1ec108801f26520",
-   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/",
+   "sha256_before_english_pass": "cdc08f611320e8a99f007a237c1b9b7b4b52a3b983c443e9bd83bd3405980ce2"
   },
   {
    "source_path": "analysis/statistica.py",
    "site_path": "data/team4/analysis/statistica.py",
-   "sha256": "6fcb54f312a407a4f989e8d5bdf85c8c3cbb70a3d64efcb2bff0d6529b0c8bf5",
-   "archive_match": true
+   "sha256": "73436b0186bd6c15dd3c299e64250451a15b111375a8c9486c8ab9794e4b76e6",
+   "archive_match": false,
+   "sha256_before_english_pass": "6fcb54f312a407a4f989e8d5bdf85c8c3cbb70a3d64efcb2bff0d6529b0c8bf5",
+   "redaction": "translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/"
   },
   {
    "source_path": "analysis/eda.py",
    "site_path": "data/team4/analysis/eda.py",
-   "sha256": "4ec2297c6079f5929ce74cfdeeb5b720efc2b377bfe7435ded96ba094c888817",
-   "archive_match": true
+   "sha256": "36852984f2804d1c7d09b9bc34f798b9799454373bc18d9ce241a60410ba58f5",
+   "archive_match": false,
+   "sha256_before_english_pass": "4ec2297c6079f5929ce74cfdeeb5b720efc2b377bfe7435ded96ba094c888817",
+   "redaction": "translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/"
   },
   {
    "source_path": "analysis/ml.py",
    "site_path": "data/team4/analysis/ml.py",
-   "sha256": "c93a338940a5ecb2827c7e56478e16180cc25fd7d5a42957f260e975a785c0be",
-   "archive_match": true
+   "sha256": "3a588ecd13292077ce5ede739abd1815c2437159c738889245f0614ac9088998",
+   "archive_match": false,
+   "sha256_before_english_pass": "c93a338940a5ecb2827c7e56478e16180cc25fd7d5a42957f260e975a785c0be",
+   "redaction": "translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/"
   },
   {
    "source_path": "analysis/nlp.py",
    "site_path": "data/team4/analysis/nlp.py",
-   "sha256": "a2fffe28cae65107097bff2c35e5f6f4c6706db829868aaa5bba757cd5281263",
+   "sha256": "584e33fec890555c23b5881aea426bfb3f75583ca53867a5cdfc075fbe2f1521",
    "archive_match": false,
    "sha256_inainte_de_audit": "687ff1f1e61ec8409b45dfc9b356c584c982dc30c22b16ad9c5edf73da922a80",
-   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/",
+   "sha256_before_english_pass": "a2fffe28cae65107097bff2c35e5f6f4c6706db829868aaa5bba757cd5281263"
   },
   {
    "source_path": "analysis/comparatie_tari.py",
    "site_path": "data/team4/analysis/comparatie_tari.py",
-   "sha256": "5d0d07f6365a4d9d3285c2e69b6dbd5475e99afd276f5fd903ec89e68d6662c5",
-   "archive_match": true
+   "sha256": "3fe5b21ab86f652347b3b5d55e7d4f24bbe3e3eaa30e8086429800b39b5be9f1",
+   "archive_match": false,
+   "sha256_before_english_pass": "5d0d07f6365a4d9d3285c2e69b6dbd5475e99afd276f5fd903ec89e68d6662c5",
+   "redaction": "translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/"
   },
   {
    "source_path": "analysis/validitate.py",
    "site_path": "data/team4/analysis/validitate.py",
-   "sha256": "80709319a613ef494c0f7eb96d111b76c7c80a6915d285b211684e2005f639c7",
-   "archive_match": true
+   "sha256": "2912ce62efe92f9c94998a7deba1c37ff0db7e662921fc0d05802837b30b1088",
+   "archive_match": false,
+   "sha256_before_english_pass": "80709319a613ef494c0f7eb96d111b76c7c80a6915d285b211684e2005f639c7",
+   "redaction": "translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/"
   },
   {
    "source_path": "analysis/accesibilitate.py",
    "site_path": "data/team4/analysis/accesibilitate.py",
-   "sha256": "8cc7effc739626e379e749e4e709ef68c004ad203a88247c5625de55912c4fb4",
-   "archive_match": true
+   "sha256": "35a3196ca2a8988ab9a6aca40ad482507839703f02e4ada5e9defd6f6e0e1734",
+   "archive_match": false,
+   "sha256_before_english_pass": "8cc7effc739626e379e749e4e709ef68c004ad203a88247c5625de55912c4fb4",
+   "redaction": "translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/"
   },
   {
    "source_path": "analysis/pipeline.py",
@@ -588,26 +635,29 @@
   {
    "source_path": "notebooks/IncNav_Dissemination_Romania.ipynb",
    "site_path": "data/team4/notebooks/IncNav_Dissemination_Romania.ipynb",
-   "sha256": "38885567d4f7ef5c741dd7b88e8ccab1ce798e45ea75944925406df2cd95effa",
+   "sha256": "a26afe00e0ff295b9f613916d714c3f8928097976ac0b10ead848732ecfcf32e",
    "archive_match": false,
-   "redaction": "edited 2026-11-26: first markdown cell added noting that outputs predate the ODIN cap; outputs unchanged · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/",
-   "sha256_inainte_de_audit": "2065dac1833a3a68e051a004b2a65573126a86b23ad017182699c55be74f832b"
+   "redaction": "edited 2026-11-26: first markdown cell added noting that outputs predate the ODIN cap; outputs unchanged · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/",
+   "sha256_inainte_de_audit": "2065dac1833a3a68e051a004b2a65573126a86b23ad017182699c55be74f832b",
+   "sha256_before_english_pass": "38885567d4f7ef5c741dd7b88e8ccab1ce798e45ea75944925406df2cd95effa"
   },
   {
    "source_path": "deliverables/3b_ANALIZA_STATISTICA_RO.md",
    "site_path": "data/team4/deliverables/3b_ANALIZA_STATISTICA_RO.md",
-   "sha256": "e0d3ddad8225d6add8ee506e88945f43cd3449e013cc4444f838b7853ff5ab58",
+   "sha256": "f73a40c4388eb0573de68ea85cd8349d5eefa8c3075ca5c7ec33003b913f6263",
    "archive_match": false,
    "sha256_inainte_de_audit": "13f7ecdb3ee4ee4ad178cbd6e4293fcfad20439465a8e7e899bc8255ac2faf2c",
-   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · editat la 29.11.2026 (noapte), răspunsul la recenzia STATON_2: neconcordanțe corectate, variante de robustețe, formule bonus; vezi CHANGELOG.md",
+   "sha256_anterior": "e0d3ddad8225d6add8ee506e88945f43cd3449e013cc4444f838b7853ff5ab58"
   },
   {
    "source_path": "deliverables/3_ANALIZA_COMPLETA_EDA_STATISTICA_ML_NLP.md",
    "site_path": "data/team4/deliverables/3_ANALIZA_COMPLETA_EDA_STATISTICA_ML_NLP.md",
-   "sha256": "fe68da21551ce3de6fbf5074b410c2beb78aa044f618116009af3e5a045bbcee",
+   "sha256": "85820c941352cbb60412ccae7bb34b2fa67ed565fcd5d8bd3b870c9c8a658ef4",
    "archive_match": false,
-   "redaction": "edited 2026-11-26: scores updated to 49.8 with the ODIN cap; title set to Statonauts (Team 4) on 2026-11-26 · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/",
-   "sha256_inainte_de_audit": "c8cbc7ba66037127e0f2999b693ca33cc4cc6a1ed3756e80905f681586e69b7a"
+   "redaction": "edited 2026-11-26: scores updated to 49.8 with the ODIN cap; title set to Statonauts (Team 4) on 2026-11-26 · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · editat la 29.11.2026 (noapte), răspunsul la recenzia STATON_2: neconcordanțe corectate, variante de robustețe, formule bonus; vezi CHANGELOG.md",
+   "sha256_inainte_de_audit": "c8cbc7ba66037127e0f2999b693ca33cc4cc6a1ed3756e80905f681586e69b7a",
+   "sha256_anterior": "fe68da21551ce3de6fbf5074b410c2beb78aa044f618116009af3e5a045bbcee"
   },
   {
    "source_path": "analysis/out/igi_regularity_24m.csv",
@@ -652,34 +702,46 @@
   {
    "source_path": "analysis/build_app.py",
    "site_path": "data/team4/analysis/build_app.py",
-   "sha256": "465b72d0c571c12150470ab94e46cc7cfbdbb039f88a8bbca966d7bbb59140c3",
-   "archive_match": true
+   "sha256": "7567c91dc342e0dff0d97ca43e40a9282d256171858dcaf24004fc60050c86fb",
+   "archive_match": false,
+   "sha256_before_english_pass": "465b72d0c571c12150470ab94e46cc7cfbdbb039f88a8bbca966d7bbb59140c3",
+   "redaction": "translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/"
   },
   {
    "source_path": "analysis/app/template.html",
    "site_path": "data/team4/analysis/app/template.html",
-   "sha256": "d9cadc198979b25cb88156f57eb8e5e80d0aa510cd07664ce408e8045564829e",
+   "sha256": "d33dbcc80f6681283b6f7a8815af67d5b11ec13da64d2676be58a8dedbbd36f4",
    "archive_match": false,
    "sha256_inainte_de_audit": "466b16a762dd81e2efa21d74fbfc13613404693dc2216bd8884d6f481c2a638c",
-   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/"
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · editat la 29.11.2026 (noapte), răspunsul la recenzia STATON_2: neconcordanțe corectate, variante de robustețe, formule bonus; vezi CHANGELOG.md · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/",
+   "sha256_anterior": "d9cadc198979b25cb88156f57eb8e5e80d0aa510cd07664ce408e8045564829e",
+   "sha256_before_english_pass": "30d2cffc499fc360095f7e404c5bef6de2b9b4555aa624de687fac116d53997c"
   },
   {
    "source_path": "SURSE.md",
    "site_path": "data/team4/SURSE.md",
-   "sha256": "f1c19c486dde12d167f0a44130a091e581dcc4e1ad88272d8fb5f2d294c90a3a",
-   "archive_match": true
+   "sha256": "e4ad91c582832281b30d554e9834624d8e6614424262e5a353de796d1c52f37d",
+   "archive_match": false,
+   "sha256_before_english_pass": "f1c19c486dde12d167f0a44130a091e581dcc4e1ad88272d8fb5f2d294c90a3a",
+   "redaction": "translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/"
   },
   {
    "source_path": "analysis/build_notebook.py",
    "site_path": "data/team4/analysis/build_notebook.py",
-   "sha256": "3b7f6fc72b07d806a3aeafbad5417dc84bfeaf5294a0e49ea9407f20f9852445",
+   "sha256": "9920dcb0edd66fca8924ce2a7557c4bba952e6900a73e2689521ca2a075ee17f",
    "archive_match": false,
-   "redaction": "edited 2026-11-26: ODIN cap D3 <= D1 added to the indicator and to score_state(); four text cells updated (49.8 instead of 54.6) · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/",
-   "sha256_inainte_de_audit": "6cecb981a0ad1bfa64720e0df4529e65ab5fbceecbf31349f40cf9294a8e7be9"
+   "redaction": "edited 2026-11-26: ODIN cap D3 <= D1 added to the indicator and to score_state(); four text cells updated (49.8 instead of 54.6) · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · editat la 29.11.2026 (noapte), răspunsul la recenzia STATON_2: neconcordanțe corectate, variante de robustețe, formule bonus; vezi CHANGELOG.md · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/",
+   "sha256_inainte_de_audit": "6cecb981a0ad1bfa64720e0df4529e65ab5fbceecbf31349f40cf9294a8e7be9",
+   "sha256_anterior": "3b7f6fc72b07d806a3aeafbad5417dc84bfeaf5294a0e49ea9407f20f9852445",
+   "sha256_before_english_pass": "2a56571d7f911c85762d2a5a90ef9d1f83f599119a1eb1f57c9c0cc09204d7b2"
   }
  ],
  "audit_2026_11_28": {
   "fisiere_reamprentate": 0,
   "nota": "Fișierele regenerate din scripturi au amprente noi; diferențele de valori sunt listate în data/team4/analysis/audit/reproducere_comparatie.json."
+ },
+ "english_pass_2026_12_01": {
+  "files_refingerprinted": 43,
+  "note": "Files translated to English get new fingerprints; result files are unchanged (charts regenerated in an isolated copy, outputs byte-identical)."
  }
 }

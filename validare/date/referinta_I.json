@@ -1,0 +1,122 @@
+{
+ "I-001": {
+  "cod_ai": "nu",
+  "deficit": 0.0
+ },
+ "I-002": {
+  "cod_ai": "nu",
+  "deficit": 0
+ },
+ "I-003": {
+  "cod_ai": "da, invizibilă din acest motiv",
+  "deficit": 0.75
+ },
+ "I-004": {
+  "cod_ai": "nu",
+  "deficit": 0.062
+ },
+ "I-005": {
+  "cod_ai": "nu",
+  "deficit": 0.0
+ },
+ "I-006": {
+  "cod_ai": "nu",
+  "deficit": 0.0
+ },
+ "I-007": {
+  "cod_ai": "da, invizibilă din acest motiv",
+  "deficit": 0.75
+ },
+ "I-008": {
+  "cod_ai": "da, invizibilă din acest motiv",
+  "deficit": 1.0
+ },
+ "I-009": {
+  "cod_ai": "nu",
+  "deficit": 0
+ },
+ "I-010": {
+  "cod_ai": "nu",
+  "deficit": 0.0
+ },
+ "I-011": {
+  "cod_ai": "nu",
+  "deficit": 0.0
+ },
+ "I-012": {
+  "cod_ai": "da, invizibilă din acest motiv",
+  "deficit": 1.0
+ },
+ "I-013": {
+  "cod_ai": "da, invizibilă din acest motiv",
+  "deficit": 1.0
+ },
+ "I-014": {
+  "cod_ai": "da, invizibilă din acest motiv",
+  "deficit": 1.0
+ },
+ "I-015": {
+  "cod_ai": "parțial",
+  "deficit": 0.294
+ },
+ "I-016": {
+  "cod_ai": "nu",
+  "deficit": 0.0
+ },
+ "I-017": {
+  "cod_ai": "da, invizibilă din acest motiv",
+  "deficit": 1.0
+ },
+ "I-018": {
+  "cod_ai": "da, invizibilă din acest motiv",
+  "deficit": 1.0
+ },
+ "I-019": {
+  "cod_ai": "parțial",
+  "deficit": 0.5
+ },
+ "I-020": {
+  "cod_ai": "parțial",
+  "deficit": 0.5
+ },
+ "I-021": {
+  "cod_ai": "parțial",
+  "deficit": 0.312
+ },
+ "I-022": {
+  "cod_ai": "da, invizibilă din acest motiv",
+  "deficit": 1.0
+ },
+ "I-023": {
+  "cod_ai": "nu",
+  "deficit": 0.0
+ },
+ "I-024": {
+  "cod_ai": "da, invizibilă din acest motiv",
+  "deficit": 1.0
+ },
+ "I-025": {
+  "cod_ai": "da, invizibilă din acest motiv",
+  "deficit": 1.0
+ },
+ "I-026": {
+  "cod_ai": "da, invizibilă din acest motiv",
+  "deficit": 0.771
+ },
+ "I-027": {
+  "cod_ai": "nu",
+  "deficit": 0.0
+ },
+ "I-028": {
+  "cod_ai": "da, invizibilă din acest motiv",
+  "deficit": 1.0
+ },
+ "I-029": {
+  "cod_ai": "da, invizibilă din acest motiv",
+  "deficit": 1.0
+ },
+ "I-030": {
+  "cod_ai": "nu",
+  "deficit": 0.062
+ }
+}

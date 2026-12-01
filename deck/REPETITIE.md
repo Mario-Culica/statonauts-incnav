@@ -5,7 +5,7 @@ Deschide `deck/ro/index.html` și apasă „Note vorbitor”. Cronometrează fie
 | # | Slide | Timp | Fraza-cheie |
 |---|---|---|---|
 | 1 | Copertă | 0:00–0:45 | Cine suntem și ce dimensiune am ales |
-| 2 | Hook | 0:45–2:00 | „49,8 din 100. Sistemul e construit pentru Eurostat.” |
+| 2 | Hook | 0:45–2:00 | „35,5 din 100. Sistemul e construit pentru Eurostat.” |
 | 3 | Întrebările UNHCR | 2:00–3:00 | Ce cere Task Outline: format deschis, actualitate, dezagregare |
 | 4 | Coșul EGRISS | 3:00–4:00 | 6 statistici de bază, plus 13 în coșul de diagnostic |
 | 5 | Metoda | 4:00–5:30 | 3 indicatori (I1 = D1, D7; I2 = D2, D5, D6; I3 = D3, D4), fiecare componentă cu numărător și numitor; D3 plafonat la D1 |
@@ -17,7 +17,7 @@ Deschide `deck/ro/index.html` și apasă „Note vorbitor”. Cronometrează fie
 | 11 | Limba | 9:50–10:15 | 0 din 7, și am întors rezultatele în ucraineană |
 | 12 | Scalare | 10:15–11:00 | 31 de țări, automat pe canalul internațional |
 | 13 | AI | 11:00–11:30 | Demo: „Ce date are Timiș?” |
-| 14 | Robustețe | 11:30–12:30 | 39,7–58,8; spunem deschis că e la limită |
+| 14 | Robustețe | 11:30–12:30 | 19,2–51,4; „scăzut” în 93% din scenarii; spunem deschis |
 | 15 | Recomandări | 12:30–13:45 | „O linie în PSNA”, fără date noi |
 | 16 | Închidere | 13:45–15:00 | „Datele există. Trebuie doar să ajungă acasă.” |
 | 17 | Rezervă demo | — | Doar dacă demo-ul live nu merge |
@@ -30,7 +30,11 @@ Deschide `deck/ro/index.html` și apasă „Note vorbitor”. Cronometrează fie
 
 ## Întrebări probabile ale juriului
 
-**„De ce 49,8 și nu 54,6?”**
+**„De ce 35,5 și nu 43,7?” (v2.2)** Un test adversarial a arătat că o foaie perfectă, dar pentru o mică parte din populație, lua credit ca o publicare completă. Foaia de azil acoperă 38,5% din solicitanți, iar foaia de protecție temporară numără permise, nu stocul. Acum o publicare primește credit doar pentru partea din populație pe care o acoperă. Bulgaria și Polonia nu se schimbă. Toate versiunile rămân arătate.
+
+**„De ce 43,7 și nu 49,8?” (v2/v2.1)** Auditul final a găsit un defect notat de până la trei ori (foaia doar cu ucraineni în D2, D5 și D6), licența pusă la metadate și actualitatea măsurată pe o singură serie. În v2 fiecare defect se notează o dată, iar actualitatea și defalcările se măsoară pe fiecare statistică. Am fixat regulile înainte să ne uităm la rezultate; v1 (49,8) rămâne baseline.
+
+**„De ce 49,8 și nu 54,6?” (v1)**
 D3 (actualitatea) e plafonat la D1 (disponibilitatea), ca în ODIN. A publica repede o singură statistică nu înseamnă că sistemul e la zi. Fără plafon ar fi 54,6; spunem asta deschis în fișă.
 
 **„Cine garantează notele codate manual?”**
@@ -58,7 +62,11 @@ E o dimensiune separată. Noi am măsurat dacă pot citi datele (0 din 7 în ucr
 Semnalul de protecție de la D4: celulele sub 5 persoane trebuie rotunjite sau suprimate înainte de orice dezagregare nouă. Eurostat rotunjește la multiplu de 5, IGI nu.
 
 **„Cum putem verifica noi cifrele?”**
-Deschideți `reproducere.html`: pagina refă în browser scorul 49,8, simularea Monte Carlo (39,7–58,8), cele 14 intervenții și amprentele celor 93 de fișiere, fără instalare. Toate cele 10 verificări trec. Pentru tot pipeline-ul: `bash data/team4/run_all.sh`.
+Deschideți `reproducere.html`: pagina refă în browser scorul v2.2 (35,5, plus Bulgaria și Polonia), baseline-ul v1 49,8, simularea Monte Carlo (39,7–58,8), cele 14 intervenții și amprentele celor 93 de fișiere, fără instalare. Toate cele 10 verificări trec. Pentru tot pipeline-ul: `bash data/team4/run_all.sh`.
 
 **„Unde găsim fiecare criteriu din grilă?”**
 În `juriu.html`: fiecare întrebare din grila oficială, cu răspunsul și linkul spre dovadă.
+
+**„Ce e IncNav-X?” (anexă, doar dacă se întreabă)** Scorul măsoară dacă cifrele există. IncNav-X măsoară dacă oamenii le pot găsi, reutiliza și citi corect. Exemplu: foaia „solicitări de azil” numără de fapt ucrainenii, în afară de iulie–august 2026; observatorul a văzut schimbarea în luna publicării. Cifrele de acces vin dintr-un model, nu din teste cu utilizatori; testul e gata, fără participanți. Scorul principal rămâne 35,5.
+
+**„Simulatorul vostru are costuri inventate?”** Da, sunt ipotetice și declarate așa, cu intervale. Concluzia rezistă la 400 de extrageri de costuri: definițiile corecte (P1) apar în toate planurile optime.

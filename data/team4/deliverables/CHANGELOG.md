@@ -1,5 +1,175 @@
 # Changelog
 
+## 2026-12-01 (ultima actualizare) · Documentele de metodă aduse la v2.2; versiunile în engleză
+- **Documentele care descriu metoda curentă sunt acum pe v2.2**, în engleză și în română. Toate valorile vin din `analysis/v2/rezultate_v2.json`, `analysis/v2/coduri_v2.json` și `analysis/incnav_x/results/` (`twin.json`, `international.json`). Nicio cifră nouă nu a fost calculată.
+  - `1b_DIMENSION_CARD_EXTENDED.md` / `ro/1b_FISA_DIMENSIUNII_EXTINSA.md` și `2b_METHODOLOGICAL_RATIONALE_EXTENDED.md` / `ro/2b_JUSTIFICARE_METODOLOGICA_EXTINSA.md`: rescrise pe v2.2 (regula de acoperire, pragurile 30/45/90, regula S7, media celor 3 indicatori); v1, v2 și v2.1 rămân într-un paragraf de istoric; eticheta „rezultat istoric (v1)” scoasă.
+  - `CODEBOOK.md` / `ro/CODEBOOK.md`: §2 etichetat baseline v1; §2b nou, exemplul lucrat v2.2 pe România, componentă cu componentă (35,5).
+  - `PILOT_INTERNATIONAL.md` (EN și RO): §3b nou, tabelul v2.2 D1–D7 și I1–I3 pentru RO, BG, PL; tabelul v1 rămâne baseline.
+  - `JURY_DEFENCE.md` / `ro/APARAREA_IN_FATA_JURIULUI.md`, secțiunile A–F: răspunsurile cu scoruri trecute pe v2.2; intervențiile (#21, #22, #47) pe calea v2.2 35,5 → 86,3 (12) → 92,7 (14) → 100 (18); #51 cu valorile Shapley v2.2 din `twin.json`; #52 cu diferențele pereche.
+  - `FINAL_SCORING_MATRIX.md` / `ro/MATRICEA_CONFORMITATE_SCOR.md` și `POINT_LOSS_REGISTER.md` / `ro/REGISTRU_RISCURI_PUNCTAJ.md`: afirmațiile despre scorul curent trecute pe v2.2.
+  - `3_FULL_ANALYSIS_EN.md` / `ro/3_PILOTUL_ROMANIEI_ANALIZA_COMPLETA.md`: §1, §6b-bis și §6c etichetate v1; calea v2.2 și valorile Shapley v2.2 adăugate în §6c.
+- **Versiuni noi în engleză** (originalele în română rămân neschimbate): `INCNAVX_EN.md`, `INCNAVX_RESEARCH_EN.md`, `3b_STATISTICAL_ANALYSIS_EN.md`, `analysis/robustete/ROBUSTNESS_VARIANTS_EN.md`, `HUMAN_TASKS_START_HERE_EN.md`, `START_HERE_HUMAN_VALIDATION_EN.md`, `CHANGELOG_EN.md`, `analysis/incnav_x/API_EN.md`.
+- **Neschimbate (înregistrări istorice):** `TEST_EXECUTION_REPORT.md`, `AUDIT_REPORT.md` și versiunile lor în română, `VARIANTE_RECENZENT.md`. Nicio adnotare din `validare/adnotari/` nu a fost atinsă.
+
+## 2026-12-01 (după-amiaza) · IncNav-X, a doua versiune: golurile din promptul inițial, de la 1 la 21
+- **Teoria:**
+  - spațiul sarcinilor are acum perioada (seria în timp), geografia, nivelul de competențe tehnice, profilul „student” și cerința de confidențialitate;
+  - am adăugat reprezentarea multistare (unde se blochează sarcinile) și harta formală module ↔ etape ↔ D1–D7.
+- **Knowledge Graph:**
+  - câmpurile noi: data publicării, metodologia, versiunea;
+  - relațiile noi: equivalentTo, derivedFrom, revisedBy, hasPopulation;
+  - regulile noi: R7 (neconcordanță temporală), R10 (revizii sau conflicte), R11 (echivalență);
+  - cifrele UNHCR intră din registrul observatorului: cererile în curs diferă cu −34% până la +18% față de Eurostat, iar IGI nu le publică;
+  - validarea e separată pe componente (extragere, concepte, comparabilitate, neconcordanțe).
+- **Invisibility:** perioada; harta pe populații; comparația cu v2.1 (Spearman −0,80); sensibilitate și stabilitate; utilitatea agregatelor alternative, măsurată pe datele Eurostat.
+- **Adversarial:**
+  - controlul negativ N6;
+  - benchmarkul cu trei seturi (dezvoltare RO, validare BG, test PL) cu IC Wilson, rata ratărilor, întârziere și localizare;
+  - **abaterea de procedură e declarată**, iar prima rulare e păstrată;
+  - demonstrații pentru U și SII; teste de compensabilitate, cazuri extreme și stabilitate.
+- **Retrieval:** timpul până la interpretarea corectă, descărcarea, reproducerea, distribuțiile, efectul de învățare, barierele; câmpuri noi în User Testing Lab.
+- **Digital Twin:**
+  - sistemul instituțional (fluxuri, blocaje), construit din KG;
+  - pârghiile P21–P26, inclusiv P26, fișiere citibile automat, din vulnerabilitatea A08;
+  - Shapley prin permutări, cu aproximarea verificată pe cazul exact (diferență 0);
+  - constrângeri de capacitate și timp, cost de oportunitate, scenarii noi, distribuții;
+  - tabele pentru Bulgaria și Polonia.
+- **Observatory:**
+  - conectori SDMX, site IGI, PDF, XLSX (foi și antete), INS și verificarea linkurilor;
+  - configurare și execuție incrementală, jurnal;
+  - perioade lipsă și revizii;
+  - EWMA, BOCPD, Isolation Forest în walk-forward;
+  - instantanee și reproducerea la o dată istorică;
+  - bucla după intervenție (`verify_plan`), demonstrată sintetic.
+- **Internațional:** screening non-UE (Ucraina, Serbia, Moldova) cu UNHCR și căutare în limba națională, arhivată.
+- **Laborator:** sarcinile X (21), Z (18), M (6); pagina, tabelul și linkul pentru K; exerciții noi; Gwet AC2.
+- **Aplicație:** evaluare pe țară, benchmark și internațional, simulator pe trei țări cu scenariile A și B, blocaje și dependențe, mod de prezentare; verificarea de accesibilitate, cu două etichete reparate; demonstrația offline `incnavx_offline.html`.
+- **Cod:** `API.md` generat automat, `requirements.txt` cu versiuni fixate, `INCNAV_RAW` pentru datele brute, testul end-to-end pe o copie curată, sensibilitatea pentru modulele noi.
+- **Documente:** `INCNAVX.md` rescris (faze cu criterii de acceptare, grila pe subcriterii, registrul limitărilor, 12 evaluatori); `INCNAVX_RESEARCH.md` cu surse verificate; `deck/INCNAVX_PITCH.md` (versiunea scurtă, demonstrațiile, întrebări dificile).
+- **Teste:** 35 din 35 (IncNav-X), 17 din 17 (proprietăți v2.2).
+
+## 2026-12-01 (dimineața) · IncNav-X: prototipul celor șase module (extensie; scorul principal rămâne v2.2, 35,5)
+- **Cod nou** în `data/team4/analysis/incnav_x/`, cu un nucleu comun (`core.py`): scorul vine din funcțiile din `metodologie_v2.py`, încărcate, nu copiate. Modulele, cu rezultatele principale:
+  - **Knowledge Graph:** 276 de afirmații reale, 1.430 de relații, 26 de alerte; JSON-LD (PROV-O, SKOS, DCAT) și SHACL. Tipul problemei e corect în 24 din 24 de cazuri (comparația numerică: 1 din 24), pe setul de dezvoltare; 0 alarme false pe Bulgaria și Polonia.
+  - **Invisibility Index:** 10 tipuri, măști pentru aplicabilitate, confidențialitate și necunoscut. SII: RO 76,3%, BG 74,0%, PL 55,3%. Persoane neacoperite unde există un numitor: 61,5% din cererile de azil; 100% din stocul de protecție temporară.
+  - **Adversarial Audit:** 15 atacuri și 5 controale negative, pe starea reală și pe o stare intermediară. v2.2 rezistă; v2.1 și baseline-urile cad. Vulnerabilități documentate: parsabilitatea (D2), schimbarea temporară de definiție, publicarea excesivă.
+  - **User Retrieval:** 14 sarcini cu cheie de răspuns din dovezi; evaluarea automată a căutării (RO MRR 0,50, nDCG@10 0,83); User Testing Lab (`validare/utilizatori.html`). Fără participanți încă.
+  - **Digital Twin** (simulator de scenarii): enumerarea exactă a 2^18 planuri, Shapley exact, interacțiuni Banzhaf, dependențe, Pareto, șocuri, costuri ipotetice. La același buget, planul optim după acces dă U 47,4 față de 13,9 pentru planul optim după scor.
+  - **Observatory:** conectori CKAN, Eurostat și UNHCR, cu registru temporal. Walk-forward: regula de apartenență vede schimbarea foii CA în luna publicării, fără alarme false; z robust și CUSUM eșuează.
+- **Corecturi găsite pe parcurs** (și documentate):
+  - schimbarea de acoperire a foii CA e temporară (iul.–aug. 2026), nu permanentă;
+  - prima formă a SII se satura;
+  - criteriul adversarial era degenerat pe U ≈ 0;
+  - U nu recalcula actualitatea;
+  - atacurile sintetice nu se numără ca detecții în ablație.
+- **Integrare** (`integrate.py`): 12 din 12 probleme reale detectate, față de 7 din 12 pentru v2.2 singur; ablațiile „elimină unul” și „adaugă unul”.
+- **Validare umană:**
+  - sarcini noi în laborator: K (35), I (30), O (3), Q (14), cu exerciții separate;
+  - `calculeaza_validare.py` calculează acordul pentru ele;
+  - pașii sunt în `START_HERE_HUMAN_VALIDATION.md`.
+- **Teste:** `tests/test_incnavx.py`, 23 din 23.
+- **Aplicație:** `incnavx.html`, cu 10 secțiuni și legătura în navigare; slide de anexă în deck (EN, RO), care nu schimbă timpul pitch-ului.
+- **Documente:** `INCNAVX.md` (teoria, formulele, rezultatele, validarea pe niveluri, grila, limitele, evaluatorii simulați) și `INCNAVX_RESEARCH.md` (literatura, originalitatea, ipotezele, articolul).
+
+## 2026-12-01 (noaptea) · Metodologia v2.2: acoperirea populației, praguri pe periodicitate, IDP, validare independentă
+- **Acoperirea publicării.** O publicare structurată primește credit doar pentru partea din populația statisticii pe care o acoperă. O publicare completă separată (de exemplu un comunicat PDF) se creditează pe proprietățile ei: credit = max(acoperire × calitate, calitatea publicării complete).
+  - România: foaia CA acoperă 38,5% din cereri (1.122 din 2.915), iar foaia PT numără permise emise, nu stocul (acoperire 0).
+  - Scenariul adversarial care a găsit problema: fișiere perfecte pentru 2% din populație ieșeau „ridicat” în v2.1. În v2.2 dau 29,0.
+- **Praguri de întârziere pe periodicitate:** 30/45/90 de zile pentru date lunare, trimestriale și anuale. Pentru țările din afara UE se folosește periodicitatea din programul statistic național, altfel anual.
+- **S7 (persoane strămutate intern):** se adaugă doar unde există IDP; numitorul devine 7, iar scorul pe nucleul de 6 se raportează separat.
+- **Rezultate v2.2:** România 35,5 (19,2–51,4; P(≥ 50) = 0,07), Bulgaria 43,0, Polonia 68,3 (neschimbate). Calea: 86,3 după 12 propuneri, 92,7 după 14, 100 după 18. v1, v2 și v2.1 rămân documentate (`METHODOLOGY_AUDIT_V2_1_arhiva.md`).
+- **Diferențe între țări pe scenarii comune:** Polonia peste ambele (P = 1,00); România − Bulgaria −7,5 (−14,8 până la 3,0), deci nu le ordonăm.
+- **D6 descompus:** publicat, comparabil semantic, verificat, coerență numerică. Regula ierarhică e explicată în audit §2.1; niciun defect nu intră în două componente.
+- **Benchmark independent** (`benchmark_independent.py`): Bulgaria și Polonia, 3 semințe, 3 niveluri de zgomot, scenarii noi, reguli înghețate.
+  - Alarmele false de 27% veneau din testarea multiplă pe 58 de luni, nu din lunile mici.
+  - Regula lunară v2.2 a fost aleasă pe setul de dezvoltare. Pe setul de test: F1 0,98–0,99, alarme false 0–0,05.
+- **Protocol de căutare pe portaluri** (`cautare_portaluri.py`, diagnostic, nu intră în scor):
+  - RO MRR 0,50, PL 0,08, rezultate identice la repetare, JSON brut arhivat;
+  - BG nu poate fi măsurată (403).
+- **Demonstrații analitice** ale proprietăților, cu contraexemple. Testele de proprietăți: 17 din 17 trec.
+- **Confidențialitate:** semnal de risc contextual cu 4 factori; pragul 5 e o convenție, nu un standard universal.
+- **Laborator:**
+  - butonul și tasta N „Următorul necompletat”;
+  - itemii rămași și minutele estimate în bara de progres.
+- **Ghidul pentru juriu §5:** evaluare adversarială pe fiecare subcriteriu oficial (motiv, dovadă, remediu), fără a declara vreo categorie la maximum.
+
+## 2026-12-01 (seara) · Simulatorul pe v2.1, cu 18 propuneri
+- **Simulatorul și asistentul** calculează acum cu motorul v2.1. Intervențiile se aplică mereu în aceeași ordine. Python și aplicația rotunjesc la fel (jumătatea în sus).
+- **Patru propuneri noi** acoperă golurile rămase după cele 14:
+  - toate tabelele pe sex și pe clasele de vârstă Eurostat;
+  - cererile în curs și stocurile de protecție pe cetățenie;
+  - apatrizii pe vârstă;
+  - deciziile reconciliate cu Eurostat pe 2024 și 2025.
+
+  Pentru S2, S3 și S5, datele există deja la Eurostat, pe cetățenie, sex și vârstă. Stocul de protecție (S4, `migr_resvalid`) nu are sex și vârstă, deci ar fi o tabulare nouă. Vârsta apatrizilor nu e în extrasul nostru.
+- **Calea:** 85,8 după 12 propuneri, 92,7 după 14, 100 după 18.
+
+## 2026-12-01 · Metodologia v2.1, testele de proprietăți, sensibilitatea globală, benchmark-ul
+- **D6 pe 6 locuri fixe** (S1, S2, S5 × 2024, 2025).
+  - Nepublicat sau necomparabil = 0; neverificat de noi = necunoscut.
+  - Duplicatele se numără o dată.
+  - Înainte, o țară cu puține verificări putea fi avantajată. România: D6 50,0 → 33,3.
+- **Necunoscut = 0,5** (mijlocul intervalului), nu media elementelor măsurate. Testul de proprietăți a găsit 39 de încălcări ale monotoniei în 600 de țări de test cu regula veche.
+- **Rezultate v2.1:** România 43,7 (32,4–54,1; P(≥ 50) = 0,18), Bulgaria 43,0, Polonia 68,3. Calea de politici: 85,8 după 12 propuneri și 92,7 după 14. v1 și v2 rămân documentate.
+- **Fișiere noi:**
+  - `tests/test_v2_proprietati.py`: 12 din 12 teste trec;
+  - `analysis/v2/benchmark_injectii.py`: probleme injectate în seriile Eurostat reale, cu cazuri grele, zgomot, controale negative și varianta fără referință externă;
+  - sensibilitatea globală Sobol și agregările cu compensare limitată, în `metodologie_v2.py`;
+  - taxonomia stărilor (produs dar nepublicat, neprodus etc.) și diagnosticele D1/D2, cu testul pe fișierele reale.
+- **Laboratorul:**
+  - pe fiecare item: criteriul evaluat, pasajul cu pagina, explicația fiecărei variante;
+  - exerciții Eurostat cu răspunsul arătat imediat (sarcina V).
+- **`calculeaza_validare.py`:**
+  - matrici de confuzie, P/R/F1 pe clase, precizia Wilson a fiecărui eșantion;
+  - scorul v2 recalculat pe fiecare adnotator: „necunoscut” rămâne necunoscut, nu ia codul AI.
+- **Documente:** `METHODOLOGY_AUDIT_V2.md` rescris: matricea de corespondență, contribuțiile originale, munca rămasă pe tipuri A–D, registrul riscurilor, autoevaluarea pe categorii și simulările adversariale (marcate ca simulări).
+- **Nicio adnotare** nu a fost completată de AI; profilurile de test au fost șterse, iar `A.json` a rămas neatins.
+
+## 2026-11-30 (seara) · Auditul metodologic final: metodologia v2 devine principală
+- **Regula nouă: un defect, o componentă.**
+  - D2 = format + licență; completitudinea iese din D2.
+  - D3 și D4 se măsoară pe fiecare statistică. D3 folosește periodicitatea legală Eurostat, iar plafonul D3 ≤ D1 dispare.
+  - D5 notează existența și corectitudinea; licența trece la D2.
+  - D6 = nucleu comparabil (S1, S2, S5, 2024–2025, același concept); auditul cu 13 verificări rămâne diagnostic.
+  - D7 e neutru instituțional.
+  - Scorul = media celor 3 indicatori.
+- **Numitorul rămâne 6** (ca la ODIN), pentru monotonie. Varianta pe statisticile publicate poate scădea scorul când se publică ceva nou (52,9 → 51,2).
+- **Rezultate v2:** România 45,7 (33,2–55,3; P(≥ 50) = 0,30), Bulgaria 44,0, Polonia 69,8. v1 (49,8; 53,4; 76,5) rămâne baseline peste tot.
+  - Calea de politici v2: 86,7 după 12 propuneri, 93,1 după 14.
+- **Verificări din dovezile arhivate:**
+  - Evaluarea IGI 2024: PDF din 15.04.2025, decizii doar pe tip;
+  - site-ul IGI: „Copyright © DGCTI”, fără licență deschisă;
+  - analiza IGI 2025: fără cereri de azil pe cetățenii;
+  - tabelul 1.18 din recensământ: apatrizii pe județe.
+- **Nu am adoptat:**
+  - MRR și Recall@k, pentru că nu există o măsurare reproductibilă;
+  - accesibilitatea efectivă în scor; rămâne diagnostic.
+- **Fișiere noi:**
+  - `analysis/v2/metodologie_v2.py`, `coduri_v2.json`, `rezultate_v2.json`;
+  - `team4-engine-v2.js`;
+  - `METHODOLOGY_AUDIT_V2.md`, cu verificarea pe grila oficială;
+  - sarcina V în laborator (96 de itemi, `pregateste_v2.py`).
+- **Ce cere un om:** sarcina V (codurile v2), licențele INS și GUS, actualitatea S4 și S5 în Polonia. Nicio validare nu e completată.
+
+## 2026-11-30 · Recenzia, runda a doua
+- D6: verificarea apatrizilor (recensământ vs UNHCR) compară concepte diferite; raportăm și reperul doar pe cele două verificări de azil (RO 75, BG 100, PL 100; scoruri 54,0 · 55,2 · 79,3; aceeași ordine). Egalitatea RO–BG de pe reperul cu 3 verificări vine doar din verificarea apatrizilor.
+- D3: scorul principal e scris explicit drept capătul optimist al intervalului 45,1–49,8.
+- SPI: au fost scoase toate afirmațiile categorice „capacitatea generală nu prezice diseminarea” (fișa extinsă, justificare, analiză, documentele complete RO și EN, pagina Metodologie).
+- NLP: sarcina nouă R în laborator (30 de pagini întregi, alese pe straturi de vocabular, independent de extractor, sămânța 20261130); recall-ul se calculează în `calculeaza_validare.py`. Nicio pagină nu e încă adnotată.
+- D2: verificarea licenței (D2c). România: S1 și S5 au CC-BY-4.0 pe data.gov.ro (din catalogul CKAN), S6 (tabelul INS) neverificat; Bulgaria și Polonia doar la nivel de țară.
+- Șters un raport de validare rămas de la un test cu adnotatori de probă (`validare/rezultate/`, nu era urcat).
+
+## 2026-11-29 (noapte) · Răspunsul la recenzia STATON_2
+- **Validarea umană (itemii 1–3):** sarcina nouă P în laborator (verificarea Bulgariei și Poloniei, 50 de itemi, dovezi arhivate servite local, codul AI arătat doar după blocare); referințele E completate pentru D4, D5, D7; un pasaj din A care se suprapunea cu validarea NLP anterioară a fost scos, iar regula de excludere a intrat în `pregateste_validare.py`; volumul „esențial” (E + P + A) e implicit; `calculeaza_validare.py` raportează om vs codarea AI pe țări. Ghidul `HUMAN_TASKS_START_HERE.md` împarte lucrul rămas în automat, adnotarea mea, al doilea om și dovezi externe. Nicio adnotare nu a fost completată de AI.
+- **Robustețe (itemii 4–9):** `analysis/robustete/variante_recenzent.py` → D3* pe statistică (33,3–66,7; scor 45,1–49,8), D2 împărțit (50 / 0), D6 cu acoperire și reper comun, D7 neutru instituțional, cinci reguli de agregare (aceeași ordine PL > BG > RO), matricea D4 statistică × defalcare. Scorul principal rămâne 49,8. Constatare trimisă la verificarea umană: tabelul 1.18 din recensământ dă apatrizii pe județe.
+- **Neconcordanțe (itemii 10–11):** p_Holm 0,0003 peste tot; H1 marcat post-hoc (aplicație, analiză, notebook); praguri fixe egale, nu cuartile; schimbarea D3 separată de gruparea în 3 indicatori; Python 3.12.10; formulări limitate la sezonalitate, la avertismentul despre rotunjire și la sex/vârstă; comparația SPI nu mai e prezentată ca validitate discriminantă; universul diagnosticului de limbă explicat (7 din 13); recomandările separă producția nouă (doar dizabilitatea) de diseminarea datelor existente; o singură limită superioară Monte Carlo în titluri, 58,8. Versiunile anterioare rămân în istoricul auditului.
+- **Bonus (itemul 12):** formulele pentru trei factori din Background paper (Data Use, Data Production, Participation), cu numitor, eligibilitate, exemple de codare și aplicare doar unde avem dovezi.
+- **Juriu (itemii 14–15):** matricea de conformitate are secțiunea „Changes after the review”; apărarea are 10 întrebări noi (53–62).
+
+## 2026-11-29 (seara) · Straturile de interoperabilitate și fluxurile de date
+- Metodologie, secțiunea „Datele sunt produse pentru Eurostat”: diagnosticul pe straturi T · S · O · L (ipoteza din cursul S. Fierăscu, 27.11.2026, era T · L; dovezile din România arată S · O) și harta interactivă a celor 16 fluxuri de date documentate (3 structurate spre Eurostat și UNHCR; 6 spre publicul din România, din care 3 incomplete; 1 intern nepublicat).
+- Propuneri: coloana „Strat · aliat posibil” (Grupul național de lucru pe date, taxonomie comună de tip CIVITAS, Living Lab cu organizațiile conduse de refugiați), formulată ca propunere, nu ca angajament.
+
 ## 2026-11-29 (prânz) · Sursele: toate publice
 - Cele 3 documente UNHCR din corpusul NLP (planul GBV, fișa RLO/CBO, Building Bridges) sunt publice pe data.unhcr.org (99537, 124993, 119560); descărcate și comparate: SHA-256 identic cu copiile primite. Nicio cifră nu se schimbă. Linkuri: `analysis/input/documente_unhcr_publice.csv`; descărcare automată: `analysis/input/descarca_documente_unhcr.py`.
 - Tabelul testelor din aplicație aliniat cu auditul (H2 exploratoriu, H4 limita ±24, H5 descriptiv); graficul H4 refăcut cu limita deterministă (`H4_limita_determinista.png`).

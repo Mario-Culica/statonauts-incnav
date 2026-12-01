@@ -1,0 +1,31 @@
+"""Demonstrația offline de rezervă: incnavx_offline.html, cu toate rezultatele incluse în pagină (merge fără server, fără rețea, dublu-clic)."""
+import json
+import os
+
+import core
+
+NAMES = ["summary.json", "kg.json", "invisibility.json", "adversarial.json", "retrieval.json", "twin.json", "twin_tables.json", "observatory.json",
+         "twin_ext.json", "benchmarks.json", "international.json", "observatory_ext.json", "twin_tables_BG.json", "twin_tables_PL.json"]
+
+
+def main():
+    src = open(core.L(os.path.join(core.ROOT, "incnavx.html")), encoding="utf-8").read()
+    data = {}
+    for n in NAMES:
+        p = os.path.join(core.RESULTS, n)
+        if os.path.exists(core.L(p)):
+            data[n] = json.load(open(core.L(p), encoding="utf-8"))
+    eng = open(core.L(os.path.join(core.ROOT, "team4-engine-v2.js")), encoding="utf-8").read()
+    shim = ("<script>window.__IX__ = " + json.dumps(data, ensure_ascii=False).replace("</", "<\/") + ";</script>\n<script>" + eng + "</script>")
+    out = src.replace('<script src="team4-engine-v2.js"></script>', shim)
+    out = out.replace("const get = n => fetch(R + n, { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(n); return r.json(); });",
+                      "const get = n => window.__IX__ && window.__IX__[n] ? Promise.resolve(window.__IX__[n]) : Promise.reject(new Error(n));")
+    out = out.replace("<title>IncNav-X · Statonauts</title>", "<title>IncNav-X · Statonauts (demonstrație offline)</title>")
+    assert "window.__IX__[n]" in out, "înlocuirea funcției get a eșuat"
+    p = os.path.join(core.ROOT, "incnavx_offline.html")
+    open(core.L(p), "w", encoding="utf-8", newline="\n").write(out)
+    print("scris", p, round(len(out) / 1e6, 1), "MB")
+
+
+if __name__ == "__main__":
+    main()

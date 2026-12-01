@@ -1,127 +1,162 @@
 # Statonauts – IncNav Data Dissemination
 
-Echipa **Statonauts**, UNHCR Datathon 2026 „Counted in”, dimensiunea IncNav **Data Dissemination**, pilot pe România.
+Team **Statonauts** (Team 4), UNHCR Datathon 2026 “Counted in”. IncNav dimension: **Data Dissemination**. Pilot country: Romania.
 
-**Întrebarea:** poate cineva să afle, din surse publice, câți refugiați, solicitanți de azil, beneficiari de protecție temporară și apatrizi sunt într-o țară și cum trăiesc?
+**The question:** can someone find out, from public sources, how many refugees, asylum seekers, beneficiaries of temporary protection and stateless persons live in a country, and how they live?
 
-**Rezultatul pentru România (2026):** scorul dimensiunii Data Dissemination este **49,8/100** (scăzut, la limita cu „ridicat”; interval de sensibilitate 90%: 39,7–58,8), din 3 indicatori: I1 Disponibilitate și găsire (58,4), I2 Format deschis și documentat (45,2), I3 Actualitate și detaliu (48,4), cu 7 componente D1–D7 și D3 plafonat la D1 după regula ODIN. **De ce nu e mai mare:** pe aceleași 13 statistici, comparația canalelor (C1–C4) dă **48** pentru canalul național și **66** pentru cel internațional (Eurostat, UNHCR), un **decalaj de 18 puncte** (17–41 la sensibilitate). Datele există, dar ajung public mai ales prin canale internaționale.
+## The result (methodology v2.2, 1 December 2026)
 
-Toate cifrele sunt reale, extrase și verificate la sursă pe 24 noiembrie 2026. Nicio valoare nu e simulată. Unde o sursă nu publică nimic scriem „nepublicat”, nu 0.
+**Romania scores 35.5 out of 100: “low”.**
+- 90% interval: 19.2–51.4.
+- The score reaches 50 or more in 7% of 20,000 simulations (P(≥ 50) = 0.07).
+- The 3 indicators: I1 Availability and findability **58.4**, I2 Open, documented format **36.8**, I3 Timeliness and detail **11.4**.
+- The same method applied to two more countries (preliminary, AI-assisted coding): Bulgaria **43.0**, Poland **68.3**.
+- The policy path for Romania: 35.5 → 86.3 after 12 proposals → 92.7 after 14 → 100 after 18. These are simulated scenarios on the real codes, not forecasts.
 
-> **Preiei proiectul?** Citește întâi [`PENTRU_COLEG.md`](PENTRU_COLEG.md): codul e aici, iar datele brute (instantaneul din 24.11.2026, ~614 MB) sunt în Release-ul privat `date-2026-11-24`.
->
-> **Validarea umană:** [`HUMAN_TASKS_START_HERE.md`](HUMAN_TASKS_START_HERE.md) (laboratorul de adnotare, `bash run_annotation.sh`). Pentru juriu: [`CODEBOOK.md`](data/team4/deliverables/CODEBOOK.md), [`FINAL_SCORING_MATRIX.md`](data/team4/deliverables/FINAL_SCORING_MATRIX.md), [`JURY_DEFENCE.md`](data/team4/deliverables/JURY_DEFENCE.md), [`POINT_LOSS_REGISTER.md`](data/team4/deliverables/POINT_LOSS_REGISTER.md), [`REPRODUCIBILITY_REPORT.md`](data/team4/deliverables/REPRODUCIBILITY_REPORT.md). Pilot internațional (Bulgaria, Polonia): [`pilot.html`](pilot.html), [`PILOT_INTERNATIONAL.md`](data/team4/deliverables/PILOT_INTERNATIONAL.md).
+**Why the score is low:** the data exist, but they reach the public mostly through international channels. A diagnostic outside the score compares the channels on the same 13 statistics: **48** for the national channel, **66** for the international one (Eurostat, UNHCR).
 
-## Ce e în repo
+**Version history:** v1 49.8 (interval 39.7–58.8) → v2 45.7 → v2.1 43.7 → **v2.2 35.5 (current)**. The earlier versions are kept and labelled. v1 is still the baseline of the original pipeline (`team4-engine.js`, `run_all.sh`).
 
-| Cale | Ce conține |
+The source of truth for every v2.2 figure is `data/team4/analysis/v2/rezultate_v2.json`.
+
+**About the data:**
+- All source data are real and public. They were collected and checked at source on 24 November 2026.
+- Where a source publishes nothing, we write “unpublished”, not 0.
+- Some material is not empirical. It is labelled as such: AI-assisted codes, simulated interventions, synthetic test countries, hypothetical costs. See “Limits” below.
+
+**Where to start:**
+- Taking over the project: read [`FOR_COLLEAGUE_EN.md`](FOR_COLLEAGUE_EN.md) (Romanian: [`PENTRU_COLEG.md`](PENTRU_COLEG.md)).
+- Human validation: [`HUMAN_TASKS_START_HERE_EN.md`](HUMAN_TASKS_START_HERE_EN.md) and [`START_HERE_HUMAN_VALIDATION_EN.md`](START_HERE_HUMAN_VALIDATION_EN.md). The annotation lab starts with `bash run_annotation.sh`.
+- For the jury: [`CODEBOOK.md`](data/team4/deliverables/CODEBOOK.md), [`FINAL_SCORING_MATRIX.md`](data/team4/deliverables/FINAL_SCORING_MATRIX.md), [`JURY_DEFENCE.md`](data/team4/deliverables/JURY_DEFENCE.md), [`POINT_LOSS_REGISTER.md`](data/team4/deliverables/POINT_LOSS_REGISTER.md), [`REPRODUCIBILITY_REPORT.md`](data/team4/deliverables/REPRODUCIBILITY_REPORT.md).
+- International pilot (Bulgaria, Poland): [`pilot.html`](pilot.html) and [`PILOT_INTERNATIONAL.md`](data/team4/deliverables/PILOT_INTERNATIONAL.md).
+
+## Running the app
+
+The pages read JSON files, so they need a local server. From the repository root:
+
+```sh
+python -m http.server 8765 --bind 127.0.0.1
+```
+
+Then open http://127.0.0.1:8765/. No other dependencies are needed. Fonts load from Google Fonts, so the full look needs an internet connection.
+
+The app is in English. The navigation shows English page names, but the file names are unchanged (for example, “Explorer” is `explorator.html`):
+
+| Name in the nav | File | What it shows |
+|---|---|---|
+| Home | `index.html` | the project and quick access to the analyses |
+| Explorer | `explorator.html` | the channel diagnostic C1–C4, maps, the 31-country comparison, filters, CSV export |
+| Statonauts Lab | `laborator.html` | the dimension score, the 3 indicators and their components, monthly series, the intervention simulator |
+| Analysis | `analiza.html` | the full analysis: coding sheet, sensitivity, coherence checks, tests with Holm correction, recommendations, withdrawn conclusions, limits, the embedded notebook |
+| Sources | `surse.html` | search and filters over the 333 records of the evidence inventory |
+| Methodology | `metodologie.html` | the indicators, formulas, the diagnostic (channel C1–C4, language C5) and the limits |
+| Proposals | `politici.html` | the policy proposals and who acts on each |
+| IncNav-X | `incnavx.html` | the research prototype (see below); offline demo: `incnavx_offline.html` |
+| International pilot | `pilot.html` | Bulgaria and Poland, coded with the same codebook |
+| Reproduction | `reproducere.html` | recomputes the scores in the browser and checks them against the Python outputs and SHA-256 fingerprints |
+| For the jury | `juriu.html` | each question of the official scoring sheet, with the answer and a link to the evidence |
+| UA · EN | `ua.html` | the findings in Ukrainian and English, shared back with the people concerned, as EGRISS recommends |
+
+Other pages:
+- `audit.html`: the scientific audit, run in the browser.
+- `recodare.html`: the form for the second human coder, with Cohen's kappa computed in the page.
+- `validare/`: the Human Validation Lab.
+- `deck/en/index.html` and `deck/ro/index.html`: the pitch in English and Romanian, with speaker notes.
+
+## Reproducing the results
+
+The raw data are not in git. [`data/team4/DATE_BRUTE.md`](data/team4/DATE_BRUTE.md) explains where they are and how to get them.
+
+1. **The original pipeline (v1 baseline):** `bash data/team4/run_all.sh`. It rebuilds the evidence inventory, the D1–D7 components, the statistical tests, EDA, ML, NLP, the 31-country comparison, the app data and the notebook. It needs Python ≥ 3.9 and `data/team4/analysis/requirements.txt`. It was tested on Windows 11 with Python 3.12.10. Expected Romania result: v1 baseline 49.8.
+2. **Methodology v2.2 (primary):** from `data/team4/`, run `python analysis/v2/metodologie_v2.py`. It writes `analysis/v2/rezultate_v2.json`. Expected: Romania 35.5, Bulgaria 43.0, Poland 68.3.
+3. **IncNav-X:** `python data/team4/analysis/incnav_x/integrate.py`, then `python tests/test_incnavx.py` (35 of 35 tests pass). The end-to-end test, `python scripts/e2e_incnavx.py`, copies the inputs to a clean, short temporary path, reruns `integrate.py` and the tests, and compares the results. Its last result is in `data/team4/analysis/incnav_x/results/e2e.json`: exit 0, identical results for RO, BG and PL.
+4. **Other checks:**
+   - `node --test tests/team4.test.cjs`: the v1 app engine.
+   - `python tests/test_v2_proprietati.py`: 17 property tests on synthetic test countries (needs the local server on port 8770).
+   - `node scripts/sensibilitate_plafon_odin.js`: the v1 Monte Carlo without Python.
+   - `python scripts/verify_app_figures.py`: checks the figures shown in every app page against the result files. It reports v2.2 headline values that do not match `rezultate_v2.json`, older values shown without a version label, and leftover Romanian text. It needs the local server on port 8770 and Playwright with Edge. The exit code is 1 if it finds a problem.
+5. **Rebuilding the pages:** `python scripts/build_analysis.py` rebuilds `analiza.html`. `bash scripts/build_deck.sh` rebuilds the pitch after any change in `deck/*/project/slides/`.
+
+## Structure
+
+| Path | Contents |
 |---|---|
-| `index.html` | Aplicația interactivă „Poate cineva să afle?”: harta României pe județe, harta celor 31 de țări UE/SEE, scannerul FAIR, diagnosticul de canal C1–C4, poarta de protecție, codarea canalului național |
-| `deck/ro/index.html`, `deck/en/index.html` | Pitch-ul, în română și engleză (16 slide-uri plus unul de rezervă pentru demo, cu note de vorbitor) |
-| `deck/*/project/` | Sursele slide-urilor (HTML + CSS) |
-| `docs/incnav_data_dissemination_ro.md` | Documentul complet: fișa dimensiunii, raționament, pilot, replicare, bonus, registrul surselor |
-| `docs/incnav_data_dissemination_en.md` | Versiunea în engleză (fișa și raționamentul pentru jurizare) |
-| `recodare.html` | Formularul pentru al doilea codor uman: 24 de perechi, kappa calculat în pagină, export CSV |
-| `ua.html` | Rezumatul concluziilor în ucraineană și engleză (rezultate „împărtășite înapoi”, cum cere EGRISS) |
-| `juriu.html` | Ghidul pentru juriu (EN): fiecare întrebare din grila oficială de punctare, cu răspunsul și linkul spre dovadă |
-| `reproducere.html` | Reproducere în browser, fără instalare: cei 3 indicatori și componentele D1–D7, plafonul ODIN, Monte Carlo, intervențiile și amprentele SHA-256 (11 verificări) |
-| `audit.html` | Auditul științific din 28.11.2026, rulat în browser: tabelul lunar H1, variantele D3, valorile Shapley exacte, frontiera Pareto (efort ipotetic), benchmark sintetic și 15 teste. Raportul complet: `data/team4/deliverables/AUDIT_REPORT.md`; execuția: `TEST_EXECUTION_REPORT.md`; recenzia critică: `FINAL_REVIEW.md` |
-| `cod/` | Scripturi PowerShell, codarea echipei, fișa de recodare, snapshot-uri de date, registrul surselor |
+| `*.html`, `*.js`, `*.css` (root) | the web app |
+| `team4-engine.js`, `team4-engine-v2.js` | the scoring engines: v1 baseline and v2.2 |
+| `data/team4/` | data, analyses, results and deliverables |
+| `data/team4/analysis/` | the Python analyses; `v2/` holds methodology v2.2, `incnav_x/` the IncNav-X prototype |
+| `data/team4/deliverables/` | the deliverables in English (dimension card, rationale, analysis, replication, codebook, audit, jury material) |
+| `data/team4/deliverables/ro/` | the Romanian versions of the deliverables |
+| `data/team4/_evidenta/` | the evidence inventory (333 records) and its build script |
+| `cod/` | PowerShell scripts, the team coding, the recoding sheet, data snapshots, the source register (`registru_surse.md`) |
+| `recodare/` | the independent recoding sheet and `kappa_recodare.js` |
+| `validare/` | the Human Validation Lab (do not edit `validare/adnotari/` by hand) |
+| `deck/` | the pitch (EN and RO), slide sources and the rehearsal notes |
+| `docs/` | the earlier full documents (RO and EN), written for v1 |
+| `scripts/` | build and check scripts, including `verify_app_figures.py` |
+| `tests/` | the automated tests and their result files |
+| `_legacy/app_ro_2026-12-01/` | a backup of the Romanian app, before the English translation |
 
-## Cum deschizi
+## Documents and languages
 
-Fără instalare: deschizi `index.html` sau `deck/ro/index.html` în browser. Fonturile se încarcă de pe Google Fonts, deci e nevoie de internet pentru aspectul complet.
+- The deliverables and the hand-over notes are in English.
+- Files with the suffix `_EN.md` are English translations of a Romanian original with the same base name. Examples: `INCNAVX_EN.md`, `CHANGELOG_EN.md`, `HUMAN_TASKS_START_HERE_EN.md`, `START_HERE_HUMAN_VALIDATION_EN.md`, `FOR_COLLEAGUE_EN.md`, `data/team4/analysis/incnav_x/API_EN.md`.
+- The Romanian versions of the deliverables are in `data/team4/deliverables/ro/`.
+- A Romanian backup of the app is in `_legacy/app_ro_2026-12-01/`.
+- Changes are logged in `data/team4/deliverables/CHANGELOG_EN.md`. Scores in older entries are historical.
 
-```powershell
-git clone https://github.com/Mario-Culica/statonauts-incnav.git
-cd statonauts-incnav
-start index.html
-```
+## The method in brief (v2.2)
 
-## Cum refaci rezultatele
+- **6 core statistics** (S1–S6): asylum applications, first-instance decisions, pending cases, the international protection stock, temporary protection, stateless persons. This is an operational selection informed by EGRISS IRRS and IROSS, not an official EGRISS list. IDPs (S7) count where they exist; not in Romania.
+- **7 components, 3 indicators:**
+  - I1 Availability and findability = mean of D1 Availability and D7 Findability.
+  - I2 Open, documented format = mean of D2 Format and licence, D5 Metadata and D6 Coherence.
+  - I3 Timeliness and detail = mean of D3 Timeliness and D4 Disaggregation.
+- **The score** is the mean of the 3 indicators.
+- **Rules:**
+  - One defect is scored in one component only.
+  - The denominator is always the 6 statistics, so publishing more never lowers the score.
+  - Each release is credited by the share of the population it covers.
+  - “Unknown” is not 0: it takes 0.5, and the bounds are reported (Romania 35.1–36.0).
+- **The diagnostic** (outside the score): channel C1–C4 (national vs international, on 13 statistics) and language C5. It explains the gaps and is not added to the score.
+- **Do no harm:** small cells are a separate flag, not part of the score.
 
-Pașii sunt în [`cod/README.md`](cod/README.md) și în secțiunea 4 din documentul RO. Pe scurt:
+Full definitions: `metodologie.html`, `CODEBOOK.md` and `METHODOLOGY_AUDIT_V2.md`.
 
-1. `cod/colecteaza_ue.ps1` descarcă cele 10 tabele Eurostat și datele UNHCR pentru 31 de țări (canalul internațional).
-2. `cod/scanner.ps1` scanează INS Tempo, data.gov.ro și Eurostat (verificările FAIR).
-3. Canalul național se codează manual, după regulile din document, în `cod/codare_echipa_RO_2026.csv`.
-4. Un al doilea membru completează `cod/fisa_recodare.csv`; `cod/kappa.ps1` calculează acordul (kappa Cohen).
+## IncNav-X (research prototype, 1 December 2026)
 
-Fiecare cifră are sursa exactă în [`cod/registru_surse.md`](cod/registru_surse.md).
+IncNav-X extends the Data Dissemination dimension with six modules: Knowledge Graph, Invisibility Index, Adversarial Audit, User-Centric Retrieval, Digital Twin and Continuous Observatory. It runs on Romania's real data.
+- The app: `incnavx.html`.
+- The code: `data/team4/analysis/incnav_x/`.
+- The documentation: `data/team4/deliverables/INCNAVX_EN.md`.
+- The headline score stays v2.2 (Romania 35.5). IncNav-X does not replace it.
+- The user-centred measure U is a model. It is not calibrated, and no user data have been collected yet.
 
-## Indicatorii
+## Limits
 
-**Scorul dimensiunii (3 indicatori, publicarea națională):** I1 Disponibilitate și găsire (D1 disponibilitate publică, D7 găsibilitate și acces), I2 Format deschis și documentat (D2 format deschis, D5 metadate, D6 coerență între surse), I3 Actualitate și detaliu (D3 actualitate și regularitate, D4 dezagregare). Fiecare indicator e media componentelor lui. Scorul este media celor 7 componente, cu D3 plafonat la D1 (regula ODIN: actualitatea, măsurată doar pe seriile care există, nu poate depăși disponibilitatea); celulele mici sunt un semnal separat (do no harm). Definițiile sunt în `metodologie.html`.
+- **AI-assisted coding:** the code and the documents were written with AI assistance. The v2.2 per-statistic codes were extracted from the archived files with AI assistance. The Bulgaria and Poland codes are preliminary and AI-assisted.
+- **Pending human validation:** two-coder checks, the NLP validation and the Data Use validation are prepared, not done. No validation is complete. The tasks are listed in `OUTSTANDING_VALIDATION.md` and in the Human Validation Lab.
+- **Uncalibrated U model:** the IncNav-X user measure U is a model with no user data yet.
+- **Not an official assessment:** the Romania result is an exploratory test of the method, not an official IncNav assessment or a ranking.
+- **Simulated and synthetic material:** the intervention path is simulated on the real codes. Costs and durations are hypothetical. The test countries are synthetic.
+- **Point in time:** the figures are valid for the evidence of 24 November–1 December 2026.
+- **Tested environment:** only Windows 11 with Python 3.12.10 has been tested. Linux and Python 3.9 have not.
 
-**Diagnosticul, partea de canal (C1–C4, pe 13 statistici, național vs internațional):**
+## Data sources and licences
 
-- **C1 Disponibilitate** = statistici publicate oficial / 13
-- **C2 Format și metadate** = media, pe statisticile disponibile, a (½ prelucrabil + ½ metadate/4)
-- **C3 Actualitate** = media a (frecvență × acoperire + întârziere) / 6
-- **C4 Dezagregare** = celule publicate / 19
-- **Poarta de protecție:** dacă există celule nerotunjite sub 5 persoane, indicele e plafonat la 74
-- **Indicele de canal:** media celor patru, cu C2 și C3 plafonate la C1 (regula ODIN)
+- Eurostat (CC BY 4.0).
+- UNHCR Refugee Data Finder (CC BY 4.0).
+- IGI on data.gov.ro (CC BY 4.0 / OGL-ROU-1.0).
+- INS Tempo and the 2021 Census. The INS licence has not been verified.
+- ANOFM.
+- Eurostat GISCO (NUTS boundaries) and Wikidata (coordinates).
 
-C1 alimentează D1, C2 alimentează D2 și D5, C3 alimentează D3, C4 alimentează D4.
+The full list, figure by figure, is in `cod/registru_surse.md`. The inventory of sources is in [`data/team4/SURSE.md`](data/team4/SURSE.md).
 
-## Reguli de numărare și recodare
+**What is not redistributed:**
+- The raw data (about 1 GB) are not in the repository. See `data/team4/DATE_BRUTE.md`.
+- PDFs of other institutions are not redistributed. The manifest gives the official URL of each one.
+- The organisers' internal materials are not published.
+- The figure `N5_topicuri_ro.png` is withheld, and topic T7 in `nlp_rezultate.json` is redacted, because both contained personal names.
 
-- **R1 · Calificare:** o statistică intră la numărător dacă e publicată de o instituție publică națională (nu presa), are perioadă de referință, acoperă România și e accesibilă fără cerere.
-- **R2 · Fără dubluri:** fiecare statistică se numără o singură dată, cu cel mai bun nivel găsit; cifrele diferite pentru același lucru merg la D6 (coerență).
-- **R3 · Baza de identificare:** direct, condiționat, prin cetățenie sau țara nașterii, lipsă documente sau necunoscut. Cetățenia nu e tratată drept statut.
-
-Tabelul complet și bonusul Data Production (P1 rata de identificabilitate, P2 rata de identificare directă) sunt în `metodologie.html`.
-
-**Recodarea independentă:** al doilea codor completează `recodare/fisa_recodare_D1-D7.csv` fără să vadă codarea echipei, apoi rulează `node recodare/kappa_recodare.js recodare/fisa_recodare_D1-D7.csv`. Instrucțiunile sunt în `recodare/README.md`. Același lucru se poate face în aplicație, în `recodare.html`.
-
-**Ce s-a adăugat pe 26.11.2026:**
-- trei secțiuni noi în `metodologie.html`:
-  - `#de-ce-decalaj`: dovezile oficiale pentru decalaj, adică PSNA 2025, calendarul INS 2026 și beneficiarii PT incluși de INS în populația rezidentă, fără ca numărul lor să fie publicat;
-  - `#limba`: diagnosticul de limbă (C5), 0 din 7;
-  - `#participare`: legătura cu Meaningful Participation.
-- Limba (C5) e a doua parte a diagnosticului și nu schimbă scorul.
-
-**Pitch-ul:** după orice modificare a slide-urilor din `deck/*/project/slides/`, rulează `bash scripts/build_deck.sh`.
-
-## Surse și licențe ale datelor
-
-Eurostat (CC BY 4.0), UNHCR Refugee Data Finder (CC BY 4.0), IGI pe data.gov.ro (CC BY 4.0 / OGL-ROU-1.0), INS Tempo și Recensământul 2021, ANOFM, Eurostat GISCO (granițe NUTS), Wikidata (coordonate). Lista completă e în registrul surselor.
-
----
-
-## English summary
-
-Team **Statonauts**, UNHCR Datathon 2026, IncNav Data Dissemination dimension, Romania pilot. Romania scores **49.8/100** on the dimension (3 indicators with 7 components D1–D7: I1 Availability and findability 58.4, I2 Open, documented format 45.2, I3 Timeliness and detail 48.4; low, on the threshold with high; 90% sensitivity range 39.7–58.8; D3 capped at D1 under the ODIN rule). A channel comparison on the same 13 statistics (C1–C4) explains why: **48** on the national channel vs **66** on the international channel (Eurostat, UNHCR), a **18-point gap**. Open `index.html` for the interactive tool (Romanian interface), `deck/en/index.html` for the English pitch and `docs/incnav_data_dissemination_en.md` for the dimension card and methodological rationale. All figures are real and were checked at source on 24 November 2026; see `cod/registru_surse.md`.
-
-## Versiunea locală extinsă
-
-Pagina principală este `index.html`. Site-ul are șase pagini:
-
-- `index.html`: prezentarea proiectului și acces rapid la analize;
-- `explorator.html`: diagnosticul de canal C1–C4 (din spatele componentelor D1–D4), hărți, comparație între 31 de țări, filtre și export CSV;
-- `laborator.html`: scorul dimensiunii, cu cei 3 indicatori și componentele lor, serii lunare și simulatorul celor 12 intervenții;
-- `surse.html`: căutare și filtrare în inventarul celor 333 de dovezi;
-- `metodologie.html`: cei 3 indicatori și componentele lor, legătura cu diagnosticul (canal C1–C4, limbă C5), formule și limite;
-- `analiza.html`: cei 3 indicatori și componentele D1–D7, cu foaia de codare și sensibilitatea, coerența (13 verificări), apatrizii, actualitatea IGI, 32 module detaliate, 27 grafice, opt teste cu corecție Holm, recomandările ordonate, bonusul Data Use, concluziile retrase și limitele, tabelele complete și notebook-ul încorporat.
-
-Pornire locală (necesară pentru încărcarea JSON):
-
-```sh
-python3 -m http.server 8765 --bind 127.0.0.1
-```
-
-Deschide http://127.0.0.1:8765/. Nu sunt necesare dependențe suplimentare.
-
-Datele importate din arhiva echipei (`IncNav_Team4_complet.zip`) sunt în `data/team4/`. `data/provenance.json` consemnează cele 93 de fișiere, hashurile SHA-256 și potrivirea cu arhiva furnizată; cele 13 fișiere modificate au fiecare o notă cu modificarea. Datele brute (circa 970 MB) nu sunt în repo: vezi `data/team4/DATE_BRUTE.md`. Figura `N5_topicuri_ro.png` nu este publicată, iar topicul T7 din `nlp_rezultate.json` este redactat: ambele conțineau nume de persoane. Fișierele au fost copiate din pachetul local `UNHCR_Datathon_2026_Eurostat_RO` și comparate cu `IncNav_Team4_complet.zip`.
-
-`team4-engine.js` adaptează funcțiile de calcul și intervențiile din aplicația furnizată, păstrând regulile. Modificări față de aplicația furnizată: D3 e plafonat la D1 (regula ODIN), iar cele 7 componente sunt grupate în 3 indicatori (I1–I3), fără să se schimbe vreo valoare, deci scorul de bază e 49,8 în loc de 54,6; după toate cele 14 intervenții ajunge la 100 (cu primele 12, la 97,1). Sensibilitatea recalculată cu plafon e în `scripts/sensibilitate_plafon_odin.js`. Diagnosticul (canal C1–C4, limbă C5) nu se combină numeric cu scorul; el explică decalajul.
-
-
-### Reconstruirea paginii de analiză
-
-```sh
-python3 scripts/build_analysis.py
-node --test tests/team4.test.cjs
-```
-
-Generatorul folosește doar ieșirile Statonauts deja importate. Nu recoltează date și nu pretinde să refacă analizele statistice. Pagina explică diferențele dintre rezultatele originale atunci când două rulări sau rezumate dau valori diferite. Rezultatele H6 retrase și limitele validării asistate de AI sunt marcate explicit.
+**Provenance:** the team files were imported from the team archive (`IncNav_Team4_complet.zip`) into `data/team4/`. `data/provenance.json` records the 93 files, their SHA-256 hashes and the match with the archive. Each of the 13 modified files has a note describing the change.

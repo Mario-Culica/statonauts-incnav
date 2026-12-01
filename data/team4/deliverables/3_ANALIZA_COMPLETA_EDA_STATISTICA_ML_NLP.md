@@ -7,7 +7,7 @@ Date accesate pe 24.11.2026. Totul se reconstruiește cu o singură comandă:
 ```bash
 bash run_all.sh
 ```
-Mediul de lucru: Python 3.9 cu numpy, pandas, scipy, statsmodels, scikit-learn, ruptures și PyMuPDF, toate cu versiuni fixate. Seed-ul aleator este 2026.
+Mediul de lucru: Python 3.12.10 (singura versiune testată) cu numpy, pandas, scipy, statsmodels, scikit-learn, ruptures și PyMuPDF, toate cu versiuni fixate. Seed-ul aleator este 2026.
 
 | Parte | Script | Ieșiri |
 |---|---|---|
@@ -99,7 +99,7 @@ Doar 680 din 27.745 (2,5%) sunt cereri ulterioare. Fișierele naționale IGI nu 
 ### E8. Sezonalitate (STL, Kruskal–Wallis)
 - Forța trendului e 0,71, forța sezonalității doar 0,14.
 - Kruskal–Wallis pe luni calendaristice: H = 7,9, p = 0,73.
-- **Nu există sezonalitate.** Variația vine din șocuri (2022, 2026), nu din ciclul anual. Consecință pentru indicatori: întârzierile de publicare nu pot fi justificate prin „vârfuri sezoniere”.
+- **Nu detectăm o sezonalitate clară** (seria e scurtă, deci testul are putere mică). Variația pare să vină din șocuri (2022, 2026), nu din ciclul anual. Testul privește numărul de cereri; întârzierile de publicare nu au fost modelate față de volumul de muncă, deci rezultatul nu le explică și nu le justifică.
 
 ![E8](../analysis/eda/E8_STL.png)
 
@@ -350,7 +350,7 @@ Am rulat 12 căutări pe care le-ar face un utilizator și am notat poziția pri
 | 67 | 25 | 67 (calculat 100, plafonat la D1) | 30 | 64 | 46 | 50 | **49,8** |
 
 - D3 e plafonat la D1, ca în ODIN: actualitatea nu poate depăși disponibilitatea. Fără plafon, scorul ar fi 54,6.
-- Monte Carlo: P(high sau peste) = 0,50, cu intervalul 90% de [39,7; 58,9] (pipeline.py, Python; scriptul JS dă 58,8 cu alt generator aleator). Fără plafon: 0,68 și [41,5; 69,2]. Intervalul e de incertitudine metodologică, nu un interval de încredere statistic.
+- Monte Carlo: P(high sau peste) = 0,50, cu intervalul 90% de [39,7; 58,8] (motorul aplicației, valoarea folosită peste tot; pipeline.py dă 58,9 cu alt generator aleator). Fără plafon: 0,68 și [41,5; 69,2]. Intervalul e de incertitudine metodologică, nu un interval de încredere statistic.
 - **Date noi (a doua recoltare):**
   - Eurostat **migr_pop1ctz** arată că INS transmite anual numărul de apatrizi (268–319; 297 la 1.1.2022), dar nu îl publică în TEMPO. Avem deci trei cifre oficiale (61 / 297 / 316) și o nouă verificare, C13 (INS vs INS).
   - **migr_resvalid** completează S4: 4.594 de permise valabile pentru refugiați și protecție subsidiară la finalul lui 2025.
@@ -372,7 +372,7 @@ Am rulat 12 căutări pe care le-ar face un utilizator și am notat poziția pri
 | data.gov.ro citat de 0 ori (N4) | D7: „datele deschise sunt legate din produsele producătorului” → dovadă cuantificată |
 | Celule mici (H5) | Semnal (flag) do-no-harm lângă D4 |
 | Profilul PT neobișnuit, dar nu unic (M3) | D6 raportează un conflict de definiții, nu o eroare |
-| Fără sezonalitate (E8) | D3: întârzierile nu se pot justifica sezonier |
+| Nicio sezonalitate clară detectată (E8, putere mică) | D3: nicio schimbare; întârzierile nu au fost modelate față de volumul de muncă |
 
 ## Limite
 
