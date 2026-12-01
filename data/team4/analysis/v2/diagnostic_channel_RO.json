@@ -1,0 +1,10 @@
+{
+ "what": "Channel diagnostic C1-C4 for Romania, reference year 2026 (outside the dimension score)",
+ "computed_by": "explorer.js engine, page explorator.html?tara=RO&an=2026, equal weights 25/25/25/25, small-cell threshold 5",
+ "checked_on": "2026-12-01",
+ "national": {"index": 48, "category": "low", "C1": 54, "C2": 52, "C3": 54, "C4": 32, "protection_gate": "not passed (cap 74)", "sensitivity_range": [25, 50]},
+ "international": {"index": 66, "category": "high", "C1": 69, "C2": 100, "C3": 69, "C4": 58, "sensitivity_range": [65, 67]},
+ "gap_points": 18,
+ "gap_sensitivity_range": [17, 41],
+ "note": "Values as displayed by the app; the explorer recomputes them in the browser from cod/codare_echipa_RO_2026.csv and the international layer cod/strat_international.json."
+}

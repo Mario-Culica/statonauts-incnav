@@ -2,7 +2,15 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 35.5.*
 
-## 2026-12-01 (latest update) · Method documents brought to v2.2; English versions
+## 2026-12-01 · Dimension card reviewed (chapter 1)
+- `1_DIMENSION_CARD.md` and its one-page PDF revised; the method and every v2.2 value are unchanged.
+  - The three Task Outline questions are quoted and mapped to I1–I3.
+  - Version history removed from the card (it stays in this changelog).
+  - The channel diagnostic (48 national vs 66 international, gap 18, 17–41) now has a source file: `analysis/v2/diagnostic_channel_RO.json`, read from the explorer engine.
+  - Data sources split into those in the score and context-only sources (ANOFM, Ministry of Education).
+  - Added: Sobol result (about 90% of the uncertainty comes from the indicator weights), a justified confidence statement, the Romania small-cell result (34 of 42 non-zero cells, 81%), the status of the 25/50/75 bands as conventions, and the BG/PL comparison as differences with intervals instead of an order.
+
+## 2026-12-01 · Method documents brought to v2.2; English versions
 - **The documents that describe the current method are now on v2.2**, in English and in Romanian. All values come from `analysis/v2/rezultate_v2.json`, `analysis/v2/coduri_v2.json` and `analysis/incnav_x/results/` (`twin.json`, `international.json`). No new figure was computed.
   - `1b_DIMENSION_CARD_EXTENDED.md` / `ro/1b_FISA_DIMENSIUNII_EXTINSA.md` and `2b_METHODOLOGICAL_RATIONALE_EXTENDED.md` / `ro/2b_JUSTIFICARE_METODOLOGICA_EXTINSA.md`: rewritten on v2.2 (coverage rule, 30/45/90 thresholds, S7 rule, mean of the 3 indicators); v1, v2 and v2.1 stay in a history paragraph; the “historical result (v1)” label removed.
   - `CODEBOOK.md` / `ro/CODEBOOK.md`: §2 labelled as the v1 baseline; new §2b, the v2.2 worked Romania example, component by component (35.5).
