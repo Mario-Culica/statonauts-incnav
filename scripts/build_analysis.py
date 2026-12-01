@@ -234,13 +234,13 @@ body+='''</div><div class="actions"><a class="button" href="data/team4/notebooks
 # Reuse the <head> of the established public shell (stylesheets, fonts) without regenerating the other pages.
 # Header navigation, footer and scripts are written here in English, so the page does not depend on the
 # language or the script list of laborator.html.
-NAV=('<nav aria-label="Main navigation"><a href="index.html">Home</a><a href="explorator.html">Explorer</a>'
- '<a href="laborator.html">Statonauts Lab</a><a href="analiza.html" aria-current="page">Analysis</a>'
+NAV=('<nav aria-label="Main navigation"><a href="index.html">Home</a><a href="cifre.html">Key figures</a><a href="explorator.html">Explorer</a>'
+ '<a href="laborator.html">Statonauts Lab</a><a href="evaluare.html">Score a country</a><a href="analiza.html" aria-current="page">Analysis</a>'
  '<a href="surse.html">Sources</a><a href="metodologie.html">Methodology</a><a href="politici.html">Proposals</a>'
  '<a href="incnavx.html">IncNav-X</a><a href="ua.html" lang="uk">UA · EN</a></nav>')
 FOOTER=('<footer class="site-footer"><div><a class="wordmark" href="index.html">statonauts</a><p>Data that make people visible.</p></div>'
  '<div><span>UNHCR Datathon 2026 · Romania</span><p>Independent exploratory analysis. Snapshot: 24 November 2026.</p>'
- '<a href="data/provenance.json">File provenance</a><br><a href="juriu.html">For the jury</a> · <a href="reproducere.html">Reproduction</a> · '
+ '<a href="data/provenance.json">File provenance</a><br><a href="juriu.html">For the jury</a> · <a href="reproducere.html">Reproduction</a> · <a href="observator.html">Daily observatory</a> · '
  '<a href="pilot.html">International pilot</a> · <a href="validare/">Human validation</a></div></footer>')
 SCRIPTS='<script src="analiza.js?v=2026-11-30-en" defer></script><script src="reveal.js" defer></script><script src="data/asistent/judete.js" defer></script><script src="assistant.js" defer></script>'
 shell=(ROOT/'laborator.html').read_text(encoding='utf-8')
