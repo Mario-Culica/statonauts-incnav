@@ -26,9 +26,18 @@
   try {
     var D = await (await fetch('observator/latest.json', { cache: 'no-store' })).json();
     $('#obLast').textContent = day(D.last_change);
+    var keys = Object.keys(D.sources), okN = keys.filter(function (k) { return D.sources[k].http === 200; }).length;
+    var intro = document.querySelector('.page-intro');
+    if (intro) {
+      var board = document.createElement('div'); board.className = 'ob-board'; board.setAttribute('aria-label', 'Sources watched');
+      board.innerHTML = '<div class="ob-board-h"><span class="ob-count"><b>' + okN + '</b><span> / ' + keys.length + '</span></span><span class="ob-count-l">sources answering</span></div>' +
+        keys.map(function (k) { var x = D.sources[k], ok = x.http === 200; return '<div class="ob-src ' + (ok ? 'is-ok' : 'is-bad') + '"><i aria-hidden="true"></i><span>' + esc(x.what) + '</span><small>' + (ok ? 'answering' : 'no answer') + '</small></div>'; }).join('') +
+        '<div class="ob-next">Next check: every day at 05:15 UTC</div>';
+      intro.classList.add('has-side'); intro.appendChild(board);
+    }
     $('#obSources').innerHTML = Object.keys(D.sources).map(function (k) {
       var s = D.sources[k], seen = s.latest_periods ? 'latest periods in the table: ' + s.latest_periods.join(', ') : s.datasets != null ? s.datasets + ' datasets · licences: ' + (s.licences || []).join(', ') : s.years ? 'years ' + s.years.join(', ') : '–';
-      return '<tr><td><a href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">' + esc(s.what) + '</a></td><td>' + esc((s.statistics || []).join(', ')) + '</td><td class="' + (s.http === 200 ? 'ob-ok' : 'ob-bad') + '">' + esc(s.http) + '</td><td>' + esc(seen) + '</td><td>' + esc(day(s.changed)) + '</td></tr>';
+      return '<tr><td><a href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">' + esc(s.what) + '</a></td><td>' + esc((s.statistics || []).join(', ')) + '</td><td><span class="ob-pill ' + (s.http === 200 ? 'is-ok' : 'is-bad') + '" title="HTTP ' + esc(s.http) + '">' + (s.http === 200 ? '200' : esc(s.http) + ' · no answer') + '</span></td><td>' + esc(seen) + '</td><td>' + esc(day(s.changed)) + '</td></tr>';
     }).join('');
     $('#obEvents').innerHTML = (D.events || []).map(function (e) {
       return '<div class="ob-ev"><time datetime="' + esc(e.checked) + '">' + esc(day(e.checked)) + '</time><div><b>' + esc(e.what) + '</b><div class="ob-tags">' + e.changes.map(function (c) { return '<span>' + esc(c) + '</span>'; }).join('') + '</div></div></div>';

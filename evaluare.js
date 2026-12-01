@@ -74,7 +74,11 @@
     try {
       var x = S.scoreWithBounds(rows);
       $('#evScore').innerHTML = x.score.toFixed(1) + '<small>/100</small>';
-      $('#evCat').textContent = x.category;
+      $('#evCat').textContent = x.category; $('#evCat').setAttribute('data-cat', String(x.category).replace(/\s+/g, '-'));
+      var sc = $('#evScale');
+      if (!sc) { sc = document.createElement('div'); sc.id = 'evScale'; sc.className = 'score-scale'; sc.setAttribute('aria-hidden', 'true'); sc.innerHTML = '<div class="ss-track"><i class="ss-mark"></i></div><div class="ss-zones"><span>very low</span><span>low</span><span>high</span><span>very high</span></div><div class="ss-ticks"><span>0</span><span>25</span><span>50</span><span>75</span><span>100</span></div>'; $('#evCat').after(sc); }
+      sc.querySelector('.ss-mark').style.left = x.score + '%';
+      var big = $('#evScore'); big.classList.remove('is-updated'); void big.offsetWidth; big.classList.add('is-updated');
       $('#evBounds').textContent = x.bounds[0].toFixed(1) + ' – ' + x.bounds[1].toFixed(1);
       var names = { I1: 'I1 Availability & findability', I2: 'I2 Open, documented', I3: 'I3 Timeliness & detail', D1: 'D1 Availability', D2: 'D2 Format & licence', D3: 'D3 Timeliness', D4: 'D4 Disaggregation', D5: 'D5 Metadata', D6: 'D6 Coherence', D7: 'D7 Findability' };
       var bar = function (k, v, cls) { return '<div class="ev-bar ' + cls + '"><span>' + names[k] + '</span><span class="t"><i style="width:' + v + '%"></i></span><b>' + v.toFixed(1) + '</b></div>'; };
@@ -106,7 +110,8 @@
     rows = example.filter(function (r) { return r.country === which; }).map(function (r) { return Object.assign({}, r); });
     render();
   }
-  document.querySelectorAll('[data-load]').forEach(function (b) { b.addEventListener('click', function () { load(b.dataset.load); }); });
+  var segs = document.querySelectorAll('[data-load]');
+  segs.forEach(function (b) { b.setAttribute('aria-pressed', 'false'); b.addEventListener('click', function () { segs.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); }); load(b.dataset.load); }); });
   $('#evFile').addEventListener('change', function (e) {
     var file = e.target.files[0]; if (!file) return;
     file.text().then(function (txt) {

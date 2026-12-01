@@ -170,5 +170,10 @@
 "very low": "дуже низький",
 "low": "низький",
 "high": "високий",
-"very high": "дуже високий"
+"very high": "дуже високий",
+"Start from": "Почати з",
+"sources answering": "джерел відповідають",
+"answering": "відповідає",
+"no answer": "немає відповіді",
+"Next check: every day at 05:15 UTC": "Наступна перевірка: щодня о 05:15 UTC"
 }

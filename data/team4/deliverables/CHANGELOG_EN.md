@@ -2,11 +2,14 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 35.5.*
 
-## 2026-12-03 · Design: Key figures and Lab
+## 2026-12-03 · Design: Key figures, Lab, Score a country, Observatory
 
 - `cifre.html` (`cifre.js`): the 8 figures at a glance beside the title, with a colour per warning type; filter chips by warning type (with counts); each warning has an icon; where sources give the same unit, bars show this figure against the other sources, so a disagreement is visible at once.
 - `laborator.html` (`lab-viz.js`, new): three rings for I1–I3 beside the title and the score scale (categories, 90% interval, score) in the dark panel, both read from `rezultate_v2.json`; the score panel stays in view while the components scroll; every bar shows the 25 / 50 / 75 category thresholds.
-- Checks: figures 0 problems, page errors 0 problems, no horizontal overflow at 390 px.
+- `evaluare.html`: the toolbar is grouped (start from · country code · load and download), the start choice is a segmented control that shows which sheet is loaded; the result panel has the score scale, a category label coloured by category, and the score flashes when it changes.
+- `observator.html`: a status board beside the title (how many sources answer today, one line per source); the HTTP column shows a coloured label, with “no answer” when a source did not respond.
+- The score scale ticks sit exactly on the track ends on every page.
+- Checks: figures 0 problems, page errors 0 problems, properties 17/17, no horizontal overflow at 390 px.
 
 ## 2026-12-02 (night) · Only the published method in the app and the reports
 
