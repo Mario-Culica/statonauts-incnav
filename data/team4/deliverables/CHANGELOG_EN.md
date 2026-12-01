@@ -2,6 +2,12 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 35.5.*
 
+## 2026-12-03 · Design: Key figures and Lab
+
+- `cifre.html` (`cifre.js`): the 8 figures at a glance beside the title, with a colour per warning type; filter chips by warning type (with counts); each warning has an icon; where sources give the same unit, bars show this figure against the other sources, so a disagreement is visible at once.
+- `laborator.html` (`lab-viz.js`, new): three rings for I1–I3 beside the title and the score scale (categories, 90% interval, score) in the dark panel, both read from `rezultate_v2.json`; the score panel stays in view while the components scroll; every bar shows the 25 / 50 / 75 category thresholds.
+- Checks: figures 0 problems, page errors 0 problems, no horizontal overflow at 390 px.
+
 ## 2026-12-02 (night) · Only the published method in the app and the reports
 
 - The app and the reports no longer name method versions or show earlier scores. Every page and report describes one method and one result: Romania 35.5 (90% interval 19.2–51.4), Bulgaria 43.0, Poland 68.3.
