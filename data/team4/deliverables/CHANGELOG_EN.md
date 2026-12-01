@@ -2,6 +2,11 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 35.5.*
 
+## 2026-12-01 · Replication documentation reviewed (chapter 4)
+- **New tool:** `analysis/v2/score_coding_sheet_v2.py` scores any country from a filled v2.2 coding sheet (CSV), without editing code, and reports the bounds for unknown values. On the filled Romania, Bulgaria and Poland sheet it reproduces `rezultate_v2.json` exactly (35.5, 43.0, 68.3, every component and both bounds). Test: `tests/test_score_coding_sheet_v2.py` (5 of 5 pass, including a perfect country = 100 and an empty one = 0).
+- `4_REPLICATION.md`: part B ("apply to another country") rewritten on v2.2; it described v1 (D3 capped at D1, one 30-day threshold, licence in D5, D6 with 0.25 points, D7 with "the NSO publishes"). Each step now gives the v2.2 formula, the coding-sheet columns and a Romania example. The structure line corrected (score = mean of the 3 indicators). Pipeline table completed with the v2.2 and other scripts; expected v2.2 results stated. Test table aligned (H4 deterministic bound, H7 Sobol on v2.2). The reference to an "Assess a country" app section, which does not exist in this app, removed.
+- `ONBOARDING_NEW_COUNTRY.md`: aligned with the v2.2 coding sheet and the new scorer; timings kept.
+
 ## 2026-12-01 · Romania pilot reviewed (chapter 3)
 - `3_FULL_ANALYSIS_EN.md` reorganised on v2.2; no test, finding or score changed. Every new value is read from `analysis/v2/rezultate_v2.json`, `coduri_v2.json`, `diagnostic_channel_RO.json` and `incnav_x/results/twin.json`.
   - v2.2 result first; v1, v2 and v2.1 moved to Appendix A (development history), with a version table.
