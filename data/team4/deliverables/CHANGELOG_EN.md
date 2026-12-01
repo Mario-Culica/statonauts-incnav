@@ -2,6 +2,17 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 35.5.*
 
+## 2026-12-01 · Romania pilot reviewed (chapter 3)
+- `3_FULL_ANALYSIS_EN.md` reorganised on v2.2; no test, finding or score changed. Every new value is read from `analysis/v2/rezultate_v2.json`, `coduri_v2.json`, `diagnostic_channel_RO.json` and `incnav_x/results/twin.json`.
+  - v2.2 result first; v1, v2 and v2.1 moved to Appendix A (development history), with a version table.
+  - New §2: how each core statistic was coded (release, format and licence, coverage, lag and regularity, breakdowns) and the country-level D5, D6 and D7 elements.
+  - New feasibility table, component by component (what can be automated, what needs a person).
+  - Recommendations now use the exact v2.2 Shapley values for all 20 proposals (sum 64.5 = 100 − 35.5) instead of the v1 gains.
+  - "What the pilot changed in the method" rewritten to match v2.2 (it described v1 elements that no longer exist).
+  - H2 withdrawal reworded ("net outflows, not exits as such"); H6 added to the withdrawn claims; H7 row on v2.2 (Sobol).
+  - The dead link to a private app replaced by the repository app; reproduction commands corrected (`data/team4/run_all.sh`, `analysis/v2/metodologie_v2.py`) with expected results.
+- `3b_STATISTICAL_ANALYSIS_EN.md`: methodology note rewritten (H1–H6 are method-independent; H7 points to the v2.2 sensitivity).
+
 ## 2026-12-01 · Methodological rationale reviewed (chapter 2)
 - `2_METHODOLOGICAL_RATIONALE.md` and its one-page PDF revised; method and values unchanged (checked against `analysis/v2/rezultate_v2.json`).
   - Opens with the Background paper definition (p. 2) and maps each of its words to a component.

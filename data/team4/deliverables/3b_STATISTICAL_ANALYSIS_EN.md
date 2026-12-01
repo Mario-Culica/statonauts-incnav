@@ -2,7 +2,7 @@
 
 *English translation of `3b_ANALIZA_STATISTICA_RO.md`.*
 
-> **Methodology note.** The hypothesis tests H1–H6 do not depend on the scoring method. The score sensitivity in H7 and the D3 remark in H3 were computed on **methodology v1** (score 49.8, mean of 7 components, D3 capped at D1) and are kept as the baseline. The current method is v2.2: Romania 35.5, 90% interval 19.2–51.4, P(≥ 50) = 0.07 (`analysis/v2/rezultate_v2.json`, `METHODOLOGY_AUDIT_V2.md`).
+> **Methodology note.** The hypothesis tests H1–H6 test facts about the published data, so they do not depend on the scoring method. Only H7 (sensitivity of the score) and the D3 remark under H3 depend on it: they are kept here on the **v1 baseline** (49.8). For the current method, v2.2, the equivalent is the Monte Carlo and Sobol analysis: Romania 35.5, 90% interval 19.2–51.4, P(≥ 50) = 0.07; the weights between the three indicators explain about 90% of the variance, the choice of statistics 7%, the lag thresholds none (`analysis/v2/rezultate_v2.json`, `3_FULL_ANALYSIS_EN.md` §1 and §5).
 
 > **Indicator structure.** The score comes from 3 indicators: I1 Availability and findability (D1, D7), I2 Open, documented format (D2, D5, D6), I3 Timeliness and detail (D3, D4). The tests below work on the 7 components D1–D7.
 
@@ -28,7 +28,7 @@ It runs in the project's virtual environment, with numpy 2.0, scipy 1.13, statsm
 | H4 | IGI annual totals differ from Eurostat beyond the rounding error | deterministic rounding bound | 2023 (+57) and 2024 (+67) exceed the maximum possible bound (±24 on integer values) | **Confirmed** for 2023–2024 (deterministic argument) |
 | H5 | IGI files publish unprotected small cells (1–4 persons) | Wilson; Fisher | 81% of the non-zero cells in the CA sheet | **Confirmed descriptively** (a screening flag, not a demonstrated risk) |
 | H6 | (Data Use) Source attribution fell from SNI 2021–2024 to SNI 2026–2030 | exact Fisher; Newcombe CI | v1 rule invalidated by double coding (κ = 0); v2 rule: 0/1 → 3/15 | **Withdrawn** |
-| H7 | Which component determines the dimension category (v1) | Dirichlet Monte Carlo; Spearman ρ; analytical moments | with the ODIN cap: D2 (ρ = −0.59) and D4 (ρ = −0.46); P(score ≥ 50) = 0.51 | The v1 category is on the threshold; the weights explain ~95% of the variation |
+| H7 | Which component determines the dimension category (v1) | Dirichlet Monte Carlo; Spearman ρ; analytical moments | with the ODIN cap: D2 (ρ = −0.59) and D4 (ρ = −0.46); P(score ≥ 50) = 0.51 | The v1 category is on the threshold; the weights explain ~95% of the variation (v1 baseline; v2.2: weights explain ~90% of the variance, P(≥ 50) = 0.07) |
 
 > **Updated at the audit of 28.11.2026.** All figures below were reproduced with Python 3.12 on the snapshot of 24.11.2026 (`analysis/audit/reproducere_comparatie.json`). The corrections to the earlier version are in `deliverables/AUDIT_REPORT.md`; the earlier version is kept in `_legacy/2026-11-27_inainte_de_audit/deliverables/`. Tests H1–H6 were formulated after a first look at the data, so they are **post-hoc**; the Holm correction does not remove this bias.
 
