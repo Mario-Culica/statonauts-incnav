@@ -1,7 +1,8 @@
-"""Loads every page of the site in headless Edge and reports console errors, JavaScript errors and failed
+"""Loads every page of the site in a headless browser (Edge by default; VERIFY_BROWSER=chrome or chromium elsewhere) and reports console errors, JavaScript errors and failed
 requests (HTTP 400 or more, or no response). Also clicks every county on the explorer map and every tab of
 IncNav-X. Needs the local server on http://localhost:8770 (python validare/server.py).
 Usage: python scripts/check_pages_errors.py   (exit code 1 if a problem is found)"""
+import os
 import sys
 from playwright.sync_api import sync_playwright
 
@@ -16,7 +17,8 @@ PAGES = ["index.html", "explorator.html", "laborator.html", "analiza.html", "sur
 IGNORE = ("favicon.ico",)
 bad_pages = 0
 with sync_playwright() as p:
-    b = p.chromium.launch(channel="msedge", headless=True)
+    ch = os.environ.get("VERIFY_BROWSER", "msedge")  # chrome or chromium on macOS / Linux
+    b = p.chromium.launch(channel=None if ch == "chromium" else ch, headless=True)
     ctx = b.new_context()
     for page in PAGES:
         pg = ctx.new_page()
