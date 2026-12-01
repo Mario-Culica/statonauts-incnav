@@ -1,0 +1,205 @@
+{
+ "sources": {
+  "ckan-igi": {
+   "id": "ckan-igi",
+   "what": "IGI datasets on data.gov.ro (catalogue)",
+   "url": "https://data.gov.ro/api/3/action/package_search?fq=organization:inspectoratul-general-pentru-imigrari&rows=200&sort=metadata_modified%20desc",
+   "statistics": [
+    "S1",
+    "S5"
+   ],
+   "http": 200,
+   "datasets": 144,
+   "licences": [
+    "CC-BY-4.0",
+    "uk-ogl"
+   ],
+   "last_modified": "2026-11-13T07:54:47.780258",
+   "titles_hash": "26e359a8eb7b472d",
+   "changed": "2026-12-01T17:34:58+00:00"
+  },
+  "eurostat-asy-RO": {
+   "id": "eurostat-asy-RO",
+   "what": "asylum applications, Romania, total and Ukrainian citizens (monthly)",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_asyappctzm?geo=RO&citizen=TOTAL&citizen=UA&sex=T&age=TOTAL&applicant=FRST&unit=PER&sinceTimePeriod=2025-01",
+   "statistics": [
+    "S1"
+   ],
+   "http": 200,
+   "latest_periods": [
+    "2026-08",
+    "2026-09",
+    "2026-10"
+   ],
+   "updated": "2026-11-25T23:00:00+0100",
+   "changed": "2026-12-01T17:34:58+00:00"
+  },
+  "eurostat-tp-RO": {
+   "id": "eurostat-tp-RO",
+   "what": "temporary protection stock, Romania (monthly)",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_asytpsm?geo=RO&citizen=TOTAL&sex=T&age=TOTAL&unit=PER&sinceTimePeriod=2025-01",
+   "statistics": [
+    "S5"
+   ],
+   "http": 200,
+   "latest_periods": [
+    "2026-08",
+    "2026-09",
+    "2026-10"
+   ],
+   "updated": "2026-11-26T23:00:00+0100",
+   "changed": "2026-12-01T17:34:58+00:00"
+  },
+  "unhcr-RO": {
+   "id": "unhcr-RO",
+   "what": "UNHCR Refugee Data Finder (Romania extracted)",
+   "url": "https://api.unhcr.org/population/v1/population/?yearFrom=2021&yearTo=2025&coa_all=true&limit=2000",
+   "statistics": [
+    "S4",
+    "S6"
+   ],
+   "http": 200,
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "romania": [
+    {
+     "year": 2023,
+     "refugees": 87487,
+     "asylum_seekers": 1068,
+     "stateless": 287,
+     "idps": "0",
+     "ooc": 159
+    },
+    {
+     "year": 2024,
+     "refugees": 184529,
+     "asylum_seekers": 462,
+     "stateless": 297,
+     "idps": "0",
+     "ooc": 180
+    },
+    {
+     "year": 2025,
+     "refugees": 206671,
+     "asylum_seekers": 316,
+     "stateless": 257,
+     "idps": "0",
+     "ooc": "0"
+    }
+   ],
+   "changed": "2026-12-01T17:34:58+00:00"
+  },
+  "eurostat-pending-RO": {
+   "id": "eurostat-pending-RO",
+   "what": "pending asylum applications, Romania (monthly)",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_asypenctzm?geo=RO&citizen=TOTAL&sex=T&age=TOTAL&unit=PER&sinceTimePeriod=2025-01",
+   "statistics": [
+    "S3"
+   ],
+   "http": 200,
+   "latest_periods": [
+    "2026-08",
+    "2026-09",
+    "2026-10"
+   ],
+   "updated": "2026-11-23T23:00:00+0100",
+   "changed": "2026-12-01T17:34:58+00:00"
+  },
+  "eurostat-decisions-RO": {
+   "id": "eurostat-decisions-RO",
+   "what": "first-instance decisions, Romania (quarterly)",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_asydcfstq?geo=RO&citizen=TOTAL&sex=T&age=TOTAL&decision=TOTAL&unit=PER&sinceTimePeriod=2024-Q1",
+   "statistics": [
+    "S2"
+   ],
+   "http": 200,
+   "latest_periods": [
+    "2026-Q1",
+    "2026-Q2",
+    "2026-Q3"
+   ],
+   "updated": "2026-11-17T23:00:00+0100",
+   "changed": "2026-12-01T17:34:58+00:00"
+  }
+ },
+ "events": [
+  {
+   "id": "ckan-igi",
+   "what": "IGI datasets on data.gov.ro (catalogue)",
+   "url": "https://data.gov.ro/api/3/action/package_search?fq=organization:inspectoratul-general-pentru-imigrari&rows=200&sort=metadata_modified%20desc",
+   "statistics": [
+    "S1",
+    "S5"
+   ],
+   "checked": "2026-12-01T17:34:58+00:00",
+   "changes": [
+    "first observation"
+   ]
+  },
+  {
+   "id": "eurostat-asy-RO",
+   "what": "asylum applications, Romania, total and Ukrainian citizens (monthly)",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_asyappctzm?geo=RO&citizen=TOTAL&citizen=UA&sex=T&age=TOTAL&applicant=FRST&unit=PER&sinceTimePeriod=2025-01",
+   "statistics": [
+    "S1"
+   ],
+   "checked": "2026-12-01T17:34:58+00:00",
+   "changes": [
+    "first observation"
+   ]
+  },
+  {
+   "id": "eurostat-tp-RO",
+   "what": "temporary protection stock, Romania (monthly)",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_asytpsm?geo=RO&citizen=TOTAL&sex=T&age=TOTAL&unit=PER&sinceTimePeriod=2025-01",
+   "statistics": [
+    "S5"
+   ],
+   "checked": "2026-12-01T17:34:58+00:00",
+   "changes": [
+    "first observation"
+   ]
+  },
+  {
+   "id": "unhcr-RO",
+   "what": "UNHCR Refugee Data Finder (Romania extracted)",
+   "url": "https://api.unhcr.org/population/v1/population/?yearFrom=2021&yearTo=2025&coa_all=true&limit=2000",
+   "statistics": [
+    "S4",
+    "S6"
+   ],
+   "checked": "2026-12-01T17:34:58+00:00",
+   "changes": [
+    "first observation"
+   ]
+  },
+  {
+   "id": "eurostat-pending-RO",
+   "what": "pending asylum applications, Romania (monthly)",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_asypenctzm?geo=RO&citizen=TOTAL&sex=T&age=TOTAL&unit=PER&sinceTimePeriod=2025-01",
+   "statistics": [
+    "S3"
+   ],
+   "checked": "2026-12-01T17:34:58+00:00",
+   "changes": [
+    "first observation"
+   ]
+  },
+  {
+   "id": "eurostat-decisions-RO",
+   "what": "first-instance decisions, Romania (quarterly)",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_asydcfstq?geo=RO&citizen=TOTAL&sex=T&age=TOTAL&decision=TOTAL&unit=PER&sinceTimePeriod=2024-Q1",
+   "statistics": [
+    "S2"
+   ],
+   "checked": "2026-12-01T17:34:58+00:00",
+   "changes": [
+    "first observation"
+   ]
+  }
+ ],
+ "last_change": "2026-12-01T17:34:58+00:00"
+}

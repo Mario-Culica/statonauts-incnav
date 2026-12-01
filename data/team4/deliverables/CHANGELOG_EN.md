@@ -21,6 +21,12 @@
 - **Human-validation guides (English):** removed the Romanian button labels that no longer exist in the translated lab.
 - **Privacy:** personal fields of dataset maintainers removed from the archived Ukrainian and Serbian portal responses; `international.py` now redacts them on save.
 
+## 2026-12-01 · Key figures and the daily observatory
+Built after a short review of what users report about statistics portals (statistics.gov.scot user research, the UK Office for Statistics Regulation, the European Data Portal user analysis, a study of 41 national open-data portals): they cannot find the number with everyday words, they meet jargon, they cannot tell whether a figure is current and what it covers, and they have no way to report a problem to the producer.
+- **Key figures** (`cifre.html`, `data/cifre.json`, in the main navigation): eight figures for Romania (asylum applications in 2025 and in the latest month, temporary protection, stateless persons, positive decisions, pending applications, protection holders, small cells), each with its source, the competing official figures, the definition, a reading warning, a permanent link, a ready citation and a draft message to IGI or INS (in Romanian, opened in the user's email app or copied; nothing is sent automatically). Values from `cod/registru_surse.md` and the coherence checks.
+- **Daily observatory** (`observator.html`, `scripts/observator_zilnic.py`, `.github/workflows/observatory.yml`): every day at 05:15 UTC a GitHub job reuses the IncNav-X connectors to ask IGI's catalogue on data.gov.ro, four Eurostat series and UNHCR whether a user-visible change happened (new period, HTTP status, datasets, licences, Romania's UNHCR figures); it commits `observator/` only when something changed, with an RSS feed. First observation recorded on 1 Dec 2026.
+- The page checks cover the new pages; the figure check requires every key figure to be shown.
+
 ## 2026-12-01 · New app tools
 - **Score a country** (`evaluare.html`, new page, in the main navigation): the v2.2 coding sheet as a form. Start from a blank sheet or from Romania, Bulgaria or Poland, or load a CSV; the components, indicators, category and the bounds for unknowns update as you type; the sheet (CSV) and the result (JSON) can be downloaded. Romania, Bulgaria and Poland give exactly 35.5, 43.0 and 68.3.
 - **Shared scorer** `team4-sheet-scorer.js`: the same rules as `metodologie_v2.py`, used by `evaluare.html` and `reproducere.html`; a new Node test checks it against `rezultate_v2.json` (scores, components, bounds).

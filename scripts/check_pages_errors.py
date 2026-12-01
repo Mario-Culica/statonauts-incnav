@@ -8,7 +8,7 @@ from playwright.sync_api import sync_playwright
 
 sys.stdout.reconfigure(encoding="utf-8")
 BASE = "http://localhost:8770/"
-PAGES = ["index.html", "explorator.html", "laborator.html", "evaluare.html", "fisa.html?tara=RO", "fisa.html?tara=BG", "fisa.html?tara=PL", "analiza.html", "surse.html", "metodologie.html",
+PAGES = ["index.html", "explorator.html", "laborator.html", "evaluare.html", "cifre.html", "observator.html", "fisa.html?tara=RO", "fisa.html?tara=BG", "fisa.html?tara=PL", "analiza.html", "surse.html", "metodologie.html",
          "politici.html", "incnavx.html", "pilot.html", "reproducere.html", "audit.html", "juriu.html", "recodare.html",
          "ua.html", "validare/index.html", "validare/utilizatori.html", "validare/adjudecare.html",
          "mentor/indicatori_explicati.html", "mentor/intalnire_mentor.html", "mentor/intalnire_mentor_complet.html",
