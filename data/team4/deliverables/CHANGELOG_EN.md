@@ -2,6 +2,15 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 35.5.*
 
+## 2026-12-01 · Methodological rationale reviewed (chapter 2)
+- `2_METHODOLOGICAL_RATIONALE.md` and its one-page PDF revised; method and values unchanged (checked against `analysis/v2/rezultate_v2.json`).
+  - Opens with the Background paper definition (p. 2) and maps each of its words to a component.
+  - D5 and D6 anchored in the standards (Background paper "documented", IROSS §338); the IGI file is now the illustration, not the justification.
+  - The v2 history paragraph replaced by the four v2.2 scoring rules and their reasons, including thresholds by periodicity.
+  - Equal weights justified: other aggregations (geometric 29.0, Mazziotta–Pareto 25.1) keep Romania "low".
+  - Added: the Production boundary (S3 and S4 are produced but not published nationally), why protection is a flag, IRIS and the S7 rule.
+- `2b_METHODOLOGICAL_RATIONALE_EXTENDED.md`: the aggregation sentence no longer reads as a ranking.
+
 ## 2026-12-01 · Dimension card reviewed (chapter 1)
 - `1_DIMENSION_CARD.md` and its one-page PDF revised; the method and every v2.2 value are unchanged.
   - The three Task Outline questions are quoted and mapped to I1–I3.
