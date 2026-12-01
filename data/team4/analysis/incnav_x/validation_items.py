@@ -1,11 +1,11 @@
-"""IncNav-X · itemii pentru Human Validation Lab (sarcinile noi K, I, O, Q).
+"""IncNav-X · the items for the Human Validation Lab (the new tasks K, I, O, Q).
 
-  K · Knowledge Graph: relația dintre două cifre (toate alertele + un eșantion de perechi fără alertă, ca să se poată măsura și alarmele ratate);
-  I · Invizibilitate: celule (statistică × tip) din harta României: e statistica invizibilă din acest motiv?
-  O · Alertele observatorului: confirmare, revizie legitimă, alarmă falsă sau dovezi insuficiente;
-  Q · Cheia de răspuns a benchmarkului de sarcini pentru utilizatori: e corectă față de dovadă?
-Codul AI (referinta_*.json) apare doar după blocarea sarcinii. Exercițiile (set = antrenament) sunt separate de eșantionul final.
-Eșantionarea e fixată de sămânța 20261205.
+  K · Knowledge Graph: the relation between two figures (all the alerts + a sample of pairs without an alert, so that missed alarms can also be measured);
+  I · Invisibility: cells (statistic × type) from Romania's map: is the statistic invisible for this reason?
+  O · The observatory alerts: confirmation, legitimate revision, false alarm or insufficient evidence;
+  Q · The answer key of the user task benchmark: is it correct against the evidence?
+The AI code (referinta_*.json) appears only after the task is locked. The practice exercises (set = antrenament, i.e. training) are kept separate from the final sample.
+The sampling is fixed by the seed 20261205.
 """
 import json
 import os
@@ -36,7 +36,7 @@ def write(t, items, ref):
 
 def main():
     kg = core.rd("incnav_x", "results", "kg.json"); by = {c["id"]: c for c in kg["afirmatii"]}
-    # K: toate perechile cu problemă după KG + tot atâtea perechi fără problemă (eșantion), ordine amestecată
+    # K: all the pairs with a problem according to the KG + as many pairs without a problem (sample), in shuffled order
     pr = kg["perechi"]; prob = [p for p in pr if p["KG"] in ("contradiction", "concept_conflict", "undeclared_subpopulation")]
     rest = [p for p in pr if p not in prob]; samp = prob + rng.sample(rest, min(len(rest), max(8, len(prob) // 2)))
     rng.shuffle(samp)
@@ -53,7 +53,7 @@ def main():
                   "context": " · ".join(x for x in (a.get("note"), b.get("note")) if x and "regul" not in x), "optiuni": KG_OPT, "url_canal": None})
         KR[iid] = {"cod_ai": KG_MAP[p["KG"]], "eticheta_echipei": KG_MAP.get(p["eticheta_referinta"], p["eticheta_referinta"]), "perechea": [p["a"], p["b"]]}
     write("K", K, KR)
-    # I: celule din harta României (statistică × tip), eșantion stratificat pe tip
+    # I: cells from Romania's map (statistic × type), a sample stratified by type
     inv = core.rd("incnav_x", "results", "invisibility.json")["tari"]["RO"]["harta"]
     I, IR = [{"id": "I-EX-1", "sarcina": "I", "set": "antrenament", "criteriu": "Invizibilitate · statistică × motiv",
               "element": "S4 (beneficiari de protecție internațională, stoc) · tipul „2 publicare”: e invizibilă din acest motiv?",
@@ -67,7 +67,7 @@ def main():
                   "context": "Deficitul calculat automat nu se arată până la blocare. Răspunde din sursele publice (data.gov.ro, igi.mai.gov.ro, INS).", "optiuni": I_OPT})
         IR[iid] = {"cod_ai": I_OPT[0] if v >= .67 else I_OPT[1] if v >= .2 else I_OPT[2], "deficit": v}
     write("I", I, IR)
-    # O: alertele observatorului + alertele KG de tip schimbare de definiție
+    # O: the observatory alerts + the KG alerts of the definition-change type
     obs = core.rd("incnav_x", "results", "observatory.json")["retrospectiv"]["alerte"]
     O, OR = [], {}
     for n, a in enumerate(obs, 1):
@@ -77,7 +77,7 @@ def main():
                   "url_canal": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari", "optiuni": O_OPT})
         OR[iid] = {"cod_ai": O_OPT[0] if a["severitate"] == "ridicată" else O_OPT[2]}
     write("O", O, OR)
-    # Q: cheia de răspuns pentru utilizatori
+    # Q: the answer key for users
     import retrieval
     Q, QR = [], {}
     for t in retrieval.TASKS:

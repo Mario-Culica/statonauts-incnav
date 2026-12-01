@@ -10,9 +10,9 @@
 - The earlier versions (v1, v2, v2.1) and the first version of this document are kept.
 
 **Where to find everything:**
-- The code: `data/team4/analysis/incnav_x/`, documented in `API.md` (English: `API_EN.md`), with the dependencies in `requirements.txt`.
+- The code: `data/team4/analysis/incnav_x/`, documented in `API.md`, with the dependencies in `requirements.txt`.
 - The results: `results/`.
-- The app: `incnavx.html`, with 13 sections.
+- The app: `incnavx.html`, with 15 sections (the 15 the brief asks for, including the D1–D7 indicator lab and the evidence explorer).
 - The offline demo: `incnavx_offline.html`.
 - The tests: `tests/test_incnavx.py` (35 of 35 pass), plus the end-to-end test on a clean copy (`results/e2e.json`).
 - Full reproduction: `python data/team4/analysis/incnav_x/integrate.py`. With `--colectare`, it also queries the live sources.
@@ -402,7 +402,17 @@ Each has a type (dissemination, new tabulation, new collection), an institution,
 
 **The alerts** have all the required fields and states (new, under review, confirmed, legitimate revision, false positive, resolved, insufficient evidence). They are checked in task O.
 
-**Monitoring is not permanently active:** the scripts exist, and the scheduling is described in `observatory.json`.
+**Monitoring is not permanently active:** the scripts exist, but nothing runs on a schedule until someone sets it up.
+
+**How to schedule it** (run from the repository root; the frequencies per source are in `observatory_config.json`, so a daily run only queries the sources that are due):
+- **Collect and version the evidence:** `python data/team4/analysis/incnav_x/observatory.py collect`, then `python data/team4/analysis/incnav_x/observatory_ext.py --colectare` (the extended connectors, Eurostat checks, snapshot and historical reproduction). Add `--force` to query every source regardless of its frequency.
+- **Recompute everything downstream** (graph, invisibility, twin, integration): `python data/team4/analysis/incnav_x/integrate.py`.
+- **Windows (Task Scheduler):**
+  `schtasks /Create /SC DAILY /ST 06:00 /TN IncNavX /TR "python data\team4\analysis\incnav_x\observatory.py collect"`
+- **Linux or macOS (cron):**
+  `0 6 * * * cd <repo> && python data/team4/analysis/incnav_x/observatory.py collect >> observatory.log 2>&1`
+- **Where to look afterwards:** new observations and their differences in `results/observatory_registry.jsonl`, errors and retries in `results/observatory_log.jsonl`, alerts in `results/observatory.json`.
+- **Not tested:** the cron line (Linux was not available); the `schtasks` line was not installed on this machine, so no periodic run has ever happened.
 
 ## 9. Integration, ablations, comparisons
 
@@ -493,7 +503,7 @@ The exact steps are in `START_HERE_HUMAN_VALIDATION.md` (English: `START_HERE_HU
 | 5 twin | `digital_twin.py`, `twin_ext.py` | efficient Shapley; the approximation checked on the exact case | met |
 | 6 integration | `integrate.py` | automatic ablations | met |
 | 7 validation | items K, I, O, Q, X, Z, M; AC2 | items with separate exercises; tested analysis | prepared; human codes: 0 |
-| 8 app, documents, presentation | `incnavx.html` (13 sections), the offline demo, the annex slide, `INCNAVX_PITCH.md` | no JS errors; no network for the offline version | met |
+| 8 app, documents, presentation | `incnavx.html` (15 sections), the offline demo, the annex slide, `deck/INCNAVX_PITCH_EN.md` | no JS errors; no network for the offline version | met |
 | 9 final audit | §15–16 | each sub-criterion has a reason, evidence and a remedy | met |
 
 ## 15. Alignment with the UNHCR grid, by sub-criterion
@@ -512,7 +522,7 @@ The exact steps are in `START_HERE_HUMAN_VALIDATION.md` (English: `START_HERE_HU
 | 3a · evidence | the temporal register, hashes, snapshots | — | — |
 | 3b · other countries | BG, PL, 3 non-EU countries | interventions applied mechanically | declared |
 | 3c · reproducible | `integrate.py`, the end-to-end test, pinned dependencies, offline | only Windows tested | long paths handled; curl |
-| 4a · clear in the time available | the pitch stays on v2.2; IncNav-X is in the annex | overload | the short version (`INCNAVX_PITCH.md`) |
+| 4a · clear in the time available | the pitch stays on v2.2; IncNav-X is in the annex | overload | the short version (`deck/INCNAVX_PITCH_EN.md`) |
 | 4b · narrative and visuals | the Romania case in 6 steps; the presentation mode | — | — |
 | Bonus | methodological extension; Z and M prepared | overlaps | explicit boundaries |
 

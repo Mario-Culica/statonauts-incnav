@@ -1,14 +1,14 @@
 """IncNav-X · IV. User-Centric Statistical Retrieval.
 
-Trei părți, separate:
-  1. Benchmarkul de sarcini (România): 14 sarcini cu răspuns verificabil din dovezile arhivate, inclusiv sarcini al căror răspuns
-     corect este „informația nu este disponibilă”. Cheia e scrisă din dovezi și e AI-assisted până o verifică un om.
-  2. Evaluarea automată a căutării pe portaluri (fără oameni): pe rezultatele brute arhivate de cautare_portaluri.py,
-     cu relevanță graduală pe reguli fixate înainte (2 = statistica cerută și producătorul corect, 1 = tema, 0 = altceva):
-     P@k, R@k (față de rezervorul de relevante găsite, nu față de toate cele existente), MRR, nDCG@10.
-  3. Analiza experimentelor cu utilizatori reali (User Testing Lab, validare/utilizatori.html): succes, răspuns corect,
-     timp până la găsire (Kaplan–Meier, abandonul = cenzurat), clicuri, erori de interpretare, bariere. Fără participanți,
-     rezultatele empirice sunt „indisponibile”, nu estimate.
+Three separate parts:
+  1. The task benchmark (Romania): 14 tasks with an answer verifiable from the archived evidence, including tasks whose correct
+     answer is "the information is not available". The key is written from the evidence and is AI-assisted until a person checks it.
+  2. Automatic evaluation of portal search (without people): on the raw results archived by cautare_portaluri.py,
+     with graded relevance under rules fixed in advance (2 = the requested statistic and the correct producer, 1 = the topic, 0 = something else):
+     P@k, R@k (relative to the pool of relevant items found, not to all that exist), MRR, nDCG@10.
+  3. Analysis of the experiments with real users (User Testing Lab, validare/utilizatori.html): success, correct answer,
+     time to find (Kaplan–Meier, abandonment = censored), clicks, interpretation errors, barriers. Without participants,
+     the empirical results are "unavailable", not estimated.
 """
 import glob
 import json
@@ -49,7 +49,7 @@ TASKS = [
 
 
 def check(task, ans):
-    """Verificarea automată a unui răspuns (pentru User Testing Lab). Întoarce corect / greșit / interpretare_prudentă."""
+    """Automatic check of an answer (for the User Testing Lab). Returns "corect" (correct) / "greșit" (wrong) / "interpretare_prudentă" (cautious interpretation)."""
     a = str(ans or "").strip().lower()
     if task["tip"] == "număr":
         nums = [float(x.replace(".", "").replace(",", ".")) for x in re.findall(r"\d[\d.,]*", a)]
@@ -64,10 +64,10 @@ def check(task, ans):
     return "greșit"
 
 
-# ------------------------------------------------------------------ evaluarea automată a căutării pe portaluri
+# ------------------------------------------------------------------ automatic evaluation of portal search
 GRADE = {"RO": {"S1": (r"azil|solicit", r"imigr"), "S2": (r"decizi|solu", r"imigr"), "S3": (r"[îi]n curs", r"imigr"), "S4": (r"refugia|protec[tț]ie interna", r"imigr"),
                 "S5": (r"protec[tț]ie temporar", r"imigr"), "S6": (r"apatri", r"statistic")},
-         # dane.gov.pl nu dă producătorul în răspunsul de căutare: pentru Polonia, nota 2 cere doar potrivirea temei (limitare declarată)
+         # dane.gov.pl does not return the producer in the search response: for Poland, grade 2 requires only a topic match (declared limitation)
          "PL": {"S1": (r"wnios|ochron", None), "S2": (r"decyz", None), "S3": (r"w toku", None), "S4": (r"uchodź", None), "S5": (r"ochron[ay] czasow|ukrai", None), "S6": (r"bezpaństw", None)}}
 
 
@@ -107,9 +107,9 @@ def portal_eval(k=10):
     return out
 
 
-# ------------------------------------------------------------------ analiza datelor cu utilizatori
+# ------------------------------------------------------------------ analysis of the user data
 def kaplan_meier(times, events):
-    """S(t) = Π_{t_i ≤ t} (1 − d_i / n_i). events: 1 = găsit, 0 = abandon sau timp maxim depășit (cenzurat)."""
+    """S(t) = Π_{t_i ≤ t} (1 − d_i / n_i). events: 1 = found, 0 = abandoned or maximum time exceeded (censored)."""
     pts = sorted(zip(times, events)); n = len(pts); S = 1.0; curve = [(0, 1.0)]; i = 0
     while i < len(pts):
         t = pts[i][0]; d = sum(1 for x in pts if x[0] == t and x[1] == 1); c = sum(1 for x in pts if x[0] == t)
@@ -153,7 +153,7 @@ def users():
     out["descarcare_reusita"] = round(sum(1 for r in dl if r.get("descarcat")) / len(dl), 2) if dl else None
     out["reproducere_reusita"] = round(sum(1 for r in rp if check(by["U09"], r.get("raspuns")) == "corect") / len(rp), 2) if rp else None
     out["eroare_semantica_de_interpretare"] = round(sum(1 for r in recs if r["sarcina"] in ("U05", "U06", "U11") and check(by[r["sarcina"]], r.get("raspuns")) == "greșit") / max(1, sum(1 for r in recs if r["sarcina"] in ("U05", "U06", "U11"))), 2)
-    # efectul de învățare: corectitudinea și timpul după poziția sarcinii (ordinea e aleatoare pe participant)
+    # the learning effect: correctness and time by task position (the order is randomised per participant)
     first = [r for r in recs if r.get("ordine", 0) < 7]; second = [r for r in recs if r.get("ordine", 0) >= 7]
     acc = lambda xs: round(sum(1 for r in xs if check(by[r["sarcina"]], r.get("raspuns")) == "corect") / len(xs), 2) if xs else None  # noqa: E731
     out["efect_de_invatare"] = {"corect_prima_jumatate": acc(first), "corect_a_doua_jumatate": acc(second), "timp_median_prima": med([r.get("secunde", 0) for r in first]),
@@ -177,7 +177,7 @@ def main():
     os.makedirs(core.L(os.path.join(core.ROOT, "validare", "date")), exist_ok=True)
     json.dump([{k: v for k, v in t.items() if k not in ("raspuns", "accept", "accept_re", "toleranta", "dovada", "nota")} for t in TASKS],
               open(core.L(os.path.join(core.ROOT, "validare", "date", "sarcini_utilizatori.json")), "w", encoding="utf-8", newline="\n"), ensure_ascii=False, indent=1)
-    # automat, fără oameni: câte sarcini pot fi rezolvate din publicările naționale, după modelul din core (diagnostic)
+    # automatic, without people: how many tasks can be solved from the national publications, under the core model (diagnostic)
     T = core.country("RO"); feas = {}
     for t in TASKS:
         st = T["statistici"][t["stat"]]

@@ -741,7 +741,7 @@
   "nota": "Fișierele regenerate din scripturi au amprente noi; diferențele de valori sunt listate în data/team4/analysis/audit/reproducere_comparatie.json."
  },
  "english_pass_2026_12_01": {
-  "files_refingerprinted": 43,
+  "files_refingerprinted": 0,
   "note": "Files translated to English get new fingerprints; result files are unchanged (charts regenerated in an isolated copy, outputs byte-identical)."
  }
 }

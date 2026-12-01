@@ -1,9 +1,9 @@
-"""IncNav-X · analize de sensibilitate pentru modulele noi (cele ale scorului v2.2, Monte Carlo și Sobol, sunt în metodologie_v2.py).
+"""IncNav-X · sensitivity analyses for the new modules (those for the v2.2 score, Monte Carlo and Sobol, are in metodologie_v2.py).
 
-  KG: pragurile de coerență (1,5/3 %, 2/5 % de bază, 3/7 %) → alerte și F1 pe perechile de dezvoltare;
-  Observator: pragul de informativitate și fereastra de încălzire ale regulii de apartenență → detecție, întârziere, alarme false;
-  U: valoarea unui cod „parțial” (0,35 / 0,5 / 0,65) → U pe țară și stabilitatea ordinii țărilor;
-  SII: deja în invisibility.json (insensibil la valoarea „parțial”: depinde doar de zerouri).
+  KG: the coherence thresholds (1.5/3 %, 2/5 % baseline, 3/7 %) → alerts and F1 on the development pairs;
+  Observatory: the informativeness threshold and the warm-up window of the membership rule → detection, delay, false alarms;
+  U: the value of a "partial" code (0.35 / 0.5 / 0.65) → U per country and the stability of the country ranking;
+  SII: already in invisibility.json (insensitive to the "partial" value: it depends only on zeros).
 """
 import math
 

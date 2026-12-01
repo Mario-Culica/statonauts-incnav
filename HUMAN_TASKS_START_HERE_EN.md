@@ -10,7 +10,7 @@ Do them in this order. The first two have the largest effect on the score (the �
 
 | # | What | Who | Time | How, exactly |
 |---|---|---|---|---|
-| 1 | **V · Romania's v2.2 codes** (36 items, including the 6 new population-coverage items) | you (A) and a colleague (B), separately | ≈ 35 min each | `bash run_annotation.sh` → choose A or B → “essential” workload (“esențial”) → task V. For each item, open the archived file or the link, read the passage indicated and choose the option; choose “unknown” if you cannot decide. Key N takes you to the next unanswered item. At the end: “Lock task” (“Blochează sarcina”). |
+| 1 | **V · Romania's v2.2 codes** (36 items, including the 6 new population-coverage items) | you (A) and a colleague (B), separately | ≈ 35 min each | `bash run_annotation.sh` → choose A or B → “essential” workload → task V. For each item, open the archived file or the link, read the passage indicated and choose the option; choose “unknown” if you cannot decide. Key N takes you to the next unanswered item. At the end: lock the task. |
 | 2 | **E · D1–D7 coding** (42) | A and B, separately | ≈ 55 min each | same app, task E; the reason is mandatory |
 | 3 | **P · Bulgaria and Poland pilot** (50) | A and B | ≈ 65 min each | task P; use the browser's automatic translation |
 | 4 | **Adjudication** | A and B, together | 15–30 min | `validare/adjudecare.html`, then `python data/team4/analysis/validare/calculeaza_validare.py A B`. The v2.2 score is recomputed automatically on each coder's codes, with the same engine as the published score. |
@@ -35,7 +35,7 @@ The jury grid asks whether the method is robust and whether two people would get
    bash run_annotation.sh
    ```
    `http://localhost:8770/validare/` opens on its own. If it does not, go to that address yourself.
-   *Without a terminal:* open `validare/index.html` in the browser. Saving then happens only in the browser, so export from time to time (the “Export annotations” button, “Exportă adnotările”).
+   *Without a terminal:* open `validare/index.html` in the browser. Saving then happens only in the browser, so export from time to time (the “Export the annotations (JSON)” button).
 2. Choose **Annotator A** (you) or **Annotator B** (the colleague). Each works on their own computer or browser profile.
 3. Choose the workload: **essential** (selected by default). It contains the three critical validations.
 4. Order: **E · D1–D7 coding**, then **P · Bulgaria–Poland pilot check**, then **A · Statistical claims**.
@@ -76,7 +76,7 @@ The times are **estimates** (20 seconds per A passage, 75 per E cell). After the
 - **F · findability:** time how long it takes you to find an official figure. It is a small pilot: it does not represent all users.
 
 Keys: `1`–`7` choose the answer · `Enter` submit · `S` skip · `U` unsure · `Alt` + arrows navigate.
-**A submitted answer is locked.** If you made a mistake, write it in the notes; adjudication resolves it at the end. The first items marked “PRACTICE” (“EXERCIȚIU”) do not count.
+**A submitted answer is locked.** If you made a mistake, write it in the notes; adjudication resolves it at the end. The first items marked “PRACTICE” do not count.
 
 ## How the colleague annotates independently
 

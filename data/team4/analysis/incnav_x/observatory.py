@@ -1,14 +1,14 @@
 """IncNav-X · VI. Continuous Statistical Observatory.
 
-Două părți, separate clar:
-  1. Conectori + registru temporal al dovezilor (collect): CKAN (data.gov.ro), Eurostat (API JSON-stat), UNHCR (API population).
-     Fiecare observație păstrează URL, timestamp, status HTTP, hash, schema, format, licență, perioada, sursa și diferențele față de
-     observația anterioară. Rulează la cerere (python observatory.py collect); NU e un serviciu activ permanent.
-     Respectă rate limiting (pauză între cereri, reîncercări cu backoff); nu ocolește autentificarea.
-  2. Evaluare retrospectivă walk-forward (retro) pe seriile arhivate: la luna t, detectorii văd doar datele până la t.
-     Întrebarea: ar fi observat sistemul schimbarea temporară de acoperire a foii CA (iulie–august 2026) și când?
-Alertele au stări (new, under_review, confirmed, legitimate_revision, false_positive, resolved, insufficient_evidence) și
-nu sunt erori confirmate până la verificare.
+Two clearly separate parts:
+  1. Connectors + temporal evidence register (collect): CKAN (data.gov.ro), Eurostat (JSON-stat API), UNHCR (population API).
+     Each observation keeps the URL, timestamp, HTTP status, hash, schema, format, licence, period, source and the differences from
+     the previous observation. It runs on demand (python observatory.py collect); it is NOT a permanently running service.
+     It respects rate limiting (a pause between requests, retries with backoff); it does not bypass authentication.
+  2. Walk-forward retrospective evaluation (retro) on the archived series: at month t, the detectors see only the data up to t.
+     The question: would the system have noticed the temporary coverage change of the CA sheet (July–August 2026), and when?
+Alerts have states (new, under_review, confirmed, legitimate_revision, false_positive, resolved, insufficient_evidence) and
+are not confirmed errors until they are checked.
 """
 import datetime
 import hashlib
@@ -36,7 +36,7 @@ SOURCES = [
 
 
 def fetch(url, tries=3):
-    """curl (data.gov.ro respinge TLS-ul din urllib); 3 încercări cu backoff exponențial."""
+    """curl (data.gov.ro rejects urllib's TLS); 3 attempts with exponential backoff."""
     last = None
     for i in range(tries):
         t0 = time.time()
@@ -106,11 +106,11 @@ def collect():
         new.append(o)
         with open(core.L(REG), "a", encoding="utf-8", newline="\n") as f:
             f.write(json.dumps(o, ensure_ascii=False) + "\n")
-        time.sleep(3)  # rate limiting politicos
+        time.sleep(3)  # polite rate limiting
     return new
 
 
-# ------------------------------------------------------------------ evaluare retrospectivă walk-forward
+# ------------------------------------------------------------------ walk-forward retrospective evaluation
 def robust_z(hist, x):
     m = sorted(hist)[len(hist) // 2]
     mad = sorted(abs(h - m) for h in hist)[len(hist) // 2] * 1.4826 or 0.25
@@ -118,10 +118,10 @@ def robust_z(hist, x):
 
 
 def walk_forward(series, warm=6):
-    """Semnalul: log((CA+1)/(UA+1)) și log((CA+1)/(total+1)). Foaia CA „urmărește” fie ucrainenii, fie totalul.
-    Detectori secvențiali, fiecare văzând doar trecutul: (a) z robust (median/MAD) cu prag 3; (b) CUSUM bilateral (k = 0,5, h = 4) pe z;
-    (c) regula de apartenență (KG R3): ce referință e mai apropiată acum vs în fereastra de încălzire.
-    Rotunjirea Eurostat (multiplu de 5) e zgomot legitim: diferențele sub 3 persoane nu contează."""
+    """The signal: log((CA+1)/(UA+1)) and log((CA+1)/(total+1)). The CA sheet "tracks" either the Ukrainians or the total.
+    Sequential detectors, each seeing only the past: (a) robust z (median/MAD) with threshold 3; (b) two-sided CUSUM (k = 0.5, h = 4) on z;
+    (c) the membership rule (KG R3): which reference is closer now vs in the warm-up window.
+    Eurostat rounding (multiple of 5) is legitimate noise: differences below 3 persons do not count."""
     out = {"robust_z": [], "cusum": [], "apartenenta": []}
     sig = [math.log((r["igi_ca"] + 1) / (r["es_ua"] + 1)) for r in series]
     gp = gn = 0.0
@@ -153,15 +153,15 @@ def evaluate(det, truth_months, months_all, warm=6):
 
 def retro():
     R = core.rd("out", "results.json"); s = R["series_asylum"]; months = [r["month"] for r in s]
-    # adevărul de referință: schimbarea de acoperire (iul.–aug. 2026, CA ≈ total) și revenirea (sept. 2026) sunt două evenimente de raportare
+    # the ground truth: the coverage change (Jul.–Aug. 2026, CA ≈ total) and the return (Sept. 2026) are two reporting events
     truth = ["2026-07", "2026-08"]
     det = walk_forward(s)
     ev = evaluate(det, truth, months)
-    # verificare de scurgere a informației: rezultatul la luna t nu se schimbă dacă tăiem seria după t
+    # information-leakage check: the result at month t does not change if we cut the series after t
     leak = all(walk_forward(s[:i + 1])["apartenenta"] == [m for m in det["apartenenta"] if m <= months[i]] for i in range(6, len(s)))
-    # PELT (metoda existentă din ml.py) a fost rulată pe toată seria: e o analiză retrospectivă, nu walk-forward
+    # PELT (the existing method in ml.py) was run on the whole series: it is a retrospective analysis, not walk-forward
     ml = core.rd("ml", "ml_rezultate.json")["M1"]
-    # protecția temporară: fluxul de permise IGI vs stocul Eurostat nu sunt comparabile (KG); monitorizăm doar consistența internă
+    # temporary protection: the IGI permit flow vs the Eurostat stock are not comparable (KG); we monitor only internal consistency
     tp = R["series_tp"]; dec = [x["month"] for i, x in enumerate(tp[1:], 1) if x["es_stock"] < tp[i - 1]["es_stock"]]
     stat_alerts = []
     for k, e in ev.items():

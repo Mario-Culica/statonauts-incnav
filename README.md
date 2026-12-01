@@ -93,14 +93,14 @@ The raw data are not in git. [`data/team4/DATE_BRUTE.md`](data/team4/DATE_BRUTE.
 | `validare/` | the Human Validation Lab (do not edit `validare/adnotari/` by hand) |
 | `deck/` | the pitch (EN and RO), slide sources and the rehearsal notes |
 | `docs/` | the earlier full documents (RO and EN), written for v1 |
-| `scripts/` | build and check scripts, including `verify_app_figures.py` |
+| `scripts/` | build and check scripts, including `verify_app_figures.py` (figures shown against the results) and `check_pages_errors.py` (JavaScript errors, console errors and failed requests on every page) |
 | `tests/` | the automated tests and their result files |
 | `_legacy/app_ro_2026-12-01/` | a backup of the Romanian app, before the English translation |
 
 ## Documents and languages
 
 - The deliverables and the hand-over notes are in English.
-- Files with the suffix `_EN.md` are English translations of a Romanian original with the same base name. Examples: `INCNAVX_EN.md`, `CHANGELOG_EN.md`, `HUMAN_TASKS_START_HERE_EN.md`, `START_HERE_HUMAN_VALIDATION_EN.md`, `FOR_COLLEAGUE_EN.md`, `data/team4/analysis/incnav_x/API_EN.md`.
+- Files with the suffix `_EN.md` are English translations of a Romanian original with the same base name. Examples: `INCNAVX_EN.md`, `CHANGELOG_EN.md`, `HUMAN_TASKS_START_HERE_EN.md`, `START_HERE_HUMAN_VALIDATION_EN.md`, `FOR_COLLEAGUE_EN.md`. The IncNav-X API reference `data/team4/analysis/incnav_x/API.md` is generated in English directly from the docstrings.
 - The Romanian versions of the deliverables are in `data/team4/deliverables/ro/`.
 - A Romanian backup of the app is in `_legacy/app_ro_2026-12-01/`.
 - Changes are logged in `data/team4/deliverables/CHANGELOG_EN.md`. Scores in older entries are historical.

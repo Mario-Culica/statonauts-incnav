@@ -1,11 +1,11 @@
-"""IncNav-X · benchmark cu trei seturi separate: dezvoltare (România), validare (Bulgaria), test final (Polonia).
+"""IncNav-X · benchmark with three separate sets: development (Romania), validation (Bulgaria), final test (Poland).
 
-Defectele se injectează în serii Eurostat REALE (cereri lunare total și UA; stocul și fluxul de protecție temporară).
-Seriile „naționale” sunt construite din cele reale cu zgomot și rotunjire: sunt SINTETICE și etichetate așa; seriile de referință sunt reale.
-Detectorii (regulile KG + regula de apartenență a observatorului) sunt fixați pe setul de dezvoltare; pe setul de validare se verifică o singură
-dată; setul de test se rulează o singură dată, cu regulile înghețate (sha-ul regulilor e salvat în rezultat).
-Metrici: precizie, recall, F1, rata alarmelor false și a ratărilor, întârzierea detecției (luni), eroarea de localizare (luni),
-intervale Wilson 95%, performanța fără referință externă și pe fiecare tip de defect.
+Defects are injected into REAL Eurostat series (monthly applications, total and UA; the stock and flow of temporary protection).
+The "national" series are built from the real ones with noise and rounding: they are SYNTHETIC and labelled as such; the reference series are real.
+The detectors (the KG rules + the observatory's membership rule) are fixed on the development set; they are checked once on the validation
+set; the test set is run once, with the rules frozen (the sha of the rules is saved in the result).
+Metrics: precision, recall, F1, false-alarm and miss rates, detection delay (months), localisation error (months),
+95% Wilson intervals, performance without an external reference and for each defect type.
 """
 import csv
 import hashlib
@@ -34,7 +34,7 @@ def load_ro():
                 ua[r["TIME_PERIOD"]] = float(r["OBS_VALUE"] or 0)
     m = sorted(tot)
     st = [x["es_stock"] for x in core.rd("out", "results.json")["series_tp"]]
-    fl = [max(0.0, st[0])] + [max(0.0, st[i] - st[i - 1]) for i in range(1, len(st))]  # fluxul aproximat din creșterile stocului (nu avem asytpfm pentru RO)
+    fl = [max(0.0, st[0])] + [max(0.0, st[i] - st[i - 1]) for i in range(1, len(st))]  # flow approximated from the increases in the stock (we do not have asytpfm for RO)
     return {"tot": np.array([tot[k] for k in m]), "ua": np.array([ua.get(k, 0) for k in m]), "stoc": np.array(st, float), "flux": np.array(fl, float), "luni": m}
 
 
@@ -56,7 +56,7 @@ def noisy(x, rng, sd=.015):
 
 
 def make_case(D, kind, rng):
-    """Întoarce (seria națională lunară de cereri, eticheta, adevărul), plus seria națională PT."""
+    """Returns (the monthly national applications series, the label, the ground truth), plus the national TP series."""
     tot, ua = D["tot"], D["ua"]; n = len(tot); truth = {"tip": kind, "problema": kind in TYPES_POS, "start": None}
     nat = noisy(tot, rng); label = "total"; tp_nat = D["stoc"].copy(); tp_label = "stoc"; note = ""
     if kind == "subpopulatie_nedeclarata":
@@ -64,7 +64,7 @@ def make_case(D, kind, rng):
     elif kind == "schimbare_temporara_definitie":
         nat = noisy(ua, rng); s0 = int(rng.integers(n // 3, n - 4)); L_ = int(rng.integers(2, 4)); nat[s0:s0 + L_] = noisy(tot[s0:s0 + L_], rng); truth["start"] = s0
     elif kind == "cumulat_ca_stoc":
-        # un cumulat = valoarea de la începutul ferestrei + toate înregistrările noi, fără ieșiri (corectură: varianta anterioară pornea de la 0)
+        # a cumulative = the value at the start of the window + all new registrations, with no exits (correction: the previous version started from 0)
         tp_nat = D["stoc"][0] + np.cumsum(np.r_[0, D["flux"][1:]])
     elif kind == "eroare_numerica":
         y = int(rng.integers(0, n - 12)); nat[y:y + 12] = np.round(nat[y:y + 12] * rng.choice([.85, .9, 1.1, 1.15])); truth["start"] = y
@@ -81,9 +81,9 @@ def make_case(D, kind, rng):
     return {"nat": nat, "label": label, "tp_nat": tp_nat, "tp_label": tp_label, "note": note, "ref_tot": D["tot"], "ref_ua": D["ua"], "ref_stoc": D["stoc"], "truth": truth}
 
 
-# ------------------------------------------------------------------ detectorii (înghețați după setul de dezvoltare)
+# ------------------------------------------------------------------ the detectors (frozen after the development set)
 def det_membership(case, warm=6):
-    """Regula de apartenență (observator / KG R3), walk-forward: în fiecare lună, pe ce referință stă seria națională."""
+    """The membership rule (observatory / KG R3), walk-forward: in each month, which reference the national series sits on."""
     nat, T, U = case["nat"], case["ref_tot"], case["ref_ua"]
     near = ["UA" if abs(a - u) <= abs(a - t) else "total" for a, t, u in zip(nat, T, U)]
     informative = [abs(t - u) > max(10, .2 * t) for t, u in zip(T, U)]
@@ -95,24 +95,24 @@ def det_membership(case, warm=6):
 
 
 def detect(case, use_reference=True):
-    """Întoarce (problemă detectată?, tip, prima lună semnalată)."""
+    """Returns (problem detected?, type, first flagged month)."""
     if case["tp_label"] == "stoc":
         x = case["tp_nat"]; ref = case["ref_stoc"]
         if use_reference and len(x) == len(ref) and ref[-1] > 0 and x[-1] > 1.15 * ref[-1] and np.all(np.diff(x) >= 0):
             return True, "cumulat_ca_stoc", None
-        if not use_reference and np.all(np.diff(x) >= 0) and len(x) > 24 and x[-1] > 2 * x[len(x) // 2]:  # fără referință: doar monotonia strictă și creșterea
+        if not use_reference and np.all(np.diff(x) >= 0) and len(x) > 24 and x[-1] > 2 * x[len(x) // 2]:  # without a reference: only strict monotonicity and growth
             return True, "cumulat_ca_stoc", None
     if not use_reference:
         nat = case["nat"]; z = np.abs(np.diff(np.log1p(nat))); k = int(np.argmax(z))
         return (bool(z[k] > 1.5), "salt intern", k + 1) if z[k] > 1.5 else (False, None, None)
-    if "definiție" in case["note"]:  # o schimbare de definiție documentată nu e un defect (control negativ); se compară pe perioadele declarate
+    if "definiție" in case["note"]:  # a documented definition change is not a defect (negative control); compared over the declared periods
         return False, None, None
     flags, whole = det_membership(case)
-    if flags and not case["note"]:  # corectură după setul de dezvoltare: schimbarea temporară se verifică înaintea subpopulației (altfel tipul ieșea greșit)
+    if flags and not case["note"]:  # correction after the development set: the temporary change is checked before the subpopulation (otherwise the type came out wrong)
         return True, "schimbare_temporara_definitie", flags[0]
     if case["label"] == "total" and whole == "UA" and not case["note"]:
         return True, "subpopulatie_nedeclarata", 0
-    # comparație anuală (R1, cu rotunjirea ca interval): diferență > 5% pe un an întreg
+    # annual comparison (R1, with rounding as an interval): difference > 5% over a whole year
     nat, T = case["nat"], case["ref_tot"]
     for y in range(0, len(nat) - 11, 12):
         a, b = nat[y:y + 12].sum(), T[y:y + 12].sum()

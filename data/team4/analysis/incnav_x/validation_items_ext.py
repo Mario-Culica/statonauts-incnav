@@ -1,9 +1,9 @@
-"""IncNav-X · itemi suplimentari pentru Human Validation Lab:
-  X · auditul adversarial (e corect verdictul automat? e realist scenariul pentru România?);
-  Z · Data Production (e statistica produsă, adică transmisă la Eurostat?), pentru România, Bulgaria, Polonia;
-  M · Meaningful Participation (documentul descrie o consultare cu persoane strămutate sau cu organizații conduse de ele?);
-  plus: pagina, tabelul și linkul pentru itemii K și exerciții de calibrare în plus pentru K, I, O, Q.
-Codurile automate apar doar după blocare; la M nu există cod automat (rezultatul se compară doar între adnotatori).
+"""IncNav-X · additional items for the Human Validation Lab:
+  X · the adversarial audit (is the automatic verdict correct? is the scenario realistic for Romania?);
+  Z · Data Production (is the statistic produced, i.e. transmitted to Eurostat?), for Romania, Bulgaria, Poland;
+  M · Meaningful Participation (does the document describe a consultation with displaced persons or with organisations led by them?);
+  plus: the page, table and link for the K items, and extra calibration exercises for K, I, O, Q.
+The automatic codes appear only after locking; for M there is no automatic code (the result is compared only between annotators).
 """
 import json
 import os
@@ -56,7 +56,7 @@ def main():
           "element": f"{d}: descrie documentul o consultare cu persoane strămutate sau cu organizații conduse de ele (RLO), la pregătirea datelor sau a politicii?",
           "context": f"Fișierul: {f}. Un ONG de servicii (de ex. CNRR) contează doar „parțial”.", "optiuni": M_OPT} for n, (d, f) in enumerate(docs, 1)]
     wr("itemi_M.json", M); wr("referinta_M.json", {})
-    # K: pagina, tabelul și linkul; exerciții de calibrare în plus
+    # K: the page, table and link; extra calibration exercises
     K = rd("itemi_K.json"); kg = core.rd("incnav_x", "results", "kg.json"); by = {c["id"]: c for c in kg["afirmatii"]}; KR = rd("referinta_K.json")
     for i in K:
         if i["set"] != "final":

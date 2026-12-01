@@ -2,7 +2,26 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 35.5.*
 
-## 2026-12-01 (latest update) · Method documents brought to v2.2; English versions
+## 2026-12-02 · Errors on every page; county names linked to the sources
+- **New check:** `scripts/check_pages_errors.py` loads the 25 pages of the site, clicks every county on the explorer map (48 shapes) and every IncNav-X tab (15), and reports JavaScript errors, console errors and failed requests. Result: 0 problems.
+- **Fixed:** the missing site icon (`favicon.ico`, a 404 on the first page loaded) and the adjudication page, which asked for a saved adjudication that does not exist yet; it now checks the file list first.
+- **County names:** kept in their official Romanian form (București, Iași, Constanța…), as in ISO 3166-2:RO and Eurostat NUTS, so each figure can be matched to the IGI, INS and UNHCR files; a note under the map says so. Only the generic word is translated (“Ilfov County”).
+
+## 2026-12-01 (late evening) · Final check of every request
+- **Historical labels:** six older English documents that still gave 49.8 without saying it was v1 now open with a note (`FINAL_REVIEW.md`, `AUDIT_REPORT.md`, `TEST_EXECUTION_REPORT.md`, `AUDIT_TASKS.md`, `METHODOLOGY_AUDIT_V2_1_arhiva.md`, `docs/incnav_data_dissemination_en.md`). The Romanian summary inside `AUDIT_REPORT.md` is now in English.
+- **`REPRODUCIBILITY_REPORT.md`** brought up to date: v2.2 script, `reproducere.html` 13/13, property tests 17/17, the IncNav-X clean-copy test (rerun after the code translation: identical results, 35/35), the app figure check, the English charts, and Node.js stated as not installed.
+- **`deck/REHEARSAL_EN.md`:** the English rehearsal guide for the pitch (timings, demo, jury questions). Stale figures in the Romanian guide were not carried over: the reproduction page has 13 checks, not 10, and the score is the mean of the 3 indicators since v2.
+- **Deck:** the section label “D1–D4 and the protection gate” in `deck/en/project/deck.json` now reads “D1–D7 in three indicators”.
+
+## 2026-12-01 (evening) · IncNav-X gap check against the master prompt, sections 0–21
+- **App:** `incnavx.html` now has the 15 sections the brief asks for. New: the **D1–D7 indicator lab** (components, indicators, Monte Carlo interval, bounds and unknowns for RO, BG and PL, read from `analysis/v2/rezultate_v2.json`) and the **evidence explorer** (the 295 Knowledge Graph claims, searchable, with source and location). The offline demo embeds the v2.2 results too and works with the network blocked.
+- **Code:** docstrings and comments of the 17 IncNav-X modules are in English; `API.md` is regenerated in English from them, and the manual `API_EN.md` (named in earlier entries) is removed. Behaviour is unchanged: 35 of 35 tests pass and the 17 results files are byte-identical.
+- **Presentation:** English presentation materials in `deck/INCNAVX_PITCH_EN.md` (short version, live demo, offline backup, hard questions, academic version); the ×3.8 figure was re-checked in `twin.json` (U 52.6 against 13.9).
+- **Observatory:** the scheduling instructions (Task Scheduler, cron, what to run and where to look) are now written out in `INCNAVX_EN.md` §8. No periodic run has happened.
+- **Human-validation guides (English):** removed the Romanian button labels that no longer exist in the translated lab.
+- **Privacy:** personal fields of dataset maintainers removed from the archived Ukrainian and Serbian portal responses; `international.py` now redacts them on save.
+
+## 2026-12-01 (afternoon) · Method documents brought to v2.2; English versions
 - **The documents that describe the current method are now on v2.2**, in English and in Romanian. All values come from `analysis/v2/rezultate_v2.json`, `analysis/v2/coduri_v2.json` and `analysis/incnav_x/results/` (`twin.json`, `international.json`). No new figure was computed.
   - `1b_DIMENSION_CARD_EXTENDED.md` / `ro/1b_FISA_DIMENSIUNII_EXTINSA.md` and `2b_METHODOLOGICAL_RATIONALE_EXTENDED.md` / `ro/2b_JUSTIFICARE_METODOLOGICA_EXTINSA.md`: rewritten on v2.2 (coverage rule, 30/45/90 thresholds, S7 rule, mean of the 3 indicators); v1, v2 and v2.1 stay in a history paragraph; the “historical result (v1)” label removed.
   - `CODEBOOK.md` / `ro/CODEBOOK.md`: §2 labelled as the v1 baseline; new §2b, the v2.2 worked Romania example, component by component (35.5).
