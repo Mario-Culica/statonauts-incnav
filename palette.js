@@ -25,6 +25,7 @@
     ['observator.html', 'Daily observatory and RSS', 'Observatorul zilnic și RSS', 'Щоденна обсерваторія та RSS', 'monitor changes rss daily'],
     ['metodologie.html', 'Methodology', 'Metodologie', 'Методологія', 'definitions formulas rules'],
     ['surse.html', 'Evidence library (333 sources)', 'Biblioteca de dovezi (333 de surse)', 'Бібліотека доказів (333 джерела)', 'sources evidence register'],
+    ['downloads.html', 'Open data downloads', 'Descărcări de date deschise', 'Завантаження відкритих даних', 'download csv json data files sha'],
     ['reproducere.html', 'Reproduce the results in the browser', 'Reprodu rezultatele în browser', 'Відтворити результати в браузері', 'reproduce check sha'],
     ['juriu.html', 'For the jury', 'Pentru juriu', 'Для журі', 'jury scoring criteria'],
     ['pilot.html', 'International pilot: Bulgaria and Poland', 'Pilotul internațional: Bulgaria și Polonia', 'Міжнародний пілот: Болгарія та Польща', 'bulgaria poland compare'],

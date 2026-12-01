@@ -12,6 +12,8 @@
 - **New since your last visit**: a short notice when the daily observatory recorded changes in the sources since the visitor's previous visit, with a link to them.
 - **Commands in the search** (`Ctrl K`): switch theme, change language, copy the page link, print or save as PDF, show the shortcuts.
 - **Explorer fixed**: the colour variables added for the language switch overrode the explorer's own colours (buttons and the active menu item became unreadable), and 35 panels stayed invisible because the fade-in never fired in the explorer's views. The variables are removed, the explorer no longer fades anything in, and on the other pages anything on screen is shown even if the fade-in missed it. Back-to-top is not shown in the explorer (it covered the side menu).
+- **Open data downloads** (`downloads.html`, `downloads.js`, new; in the menu under Evidence and in the search): the main datasets with a description, and every file in `data/provenance.json` with type, size and SHA-256 (searchable, copy the fingerprint).
+- The explorer no longer loads `theme.css`: it has its own dark theme, and the two overlapped. Every one of its 22 sections was checked in both themes: no error, no missing image, no invisible block, no horizontal overflow.
 - Checks: figures 0 problems, page errors 0 problems, properties 17/17, reproduction 4/4, no horizontal overflow at 390 px on 13 pages, no invisible block on 15 pages after scrolling.
 
 ## 2026-12-03 · Design: Key figures, Lab, Score a country, Observatory, Proposals, Explorer, Jury, Sources, Reproduction, Pilot, Methodology

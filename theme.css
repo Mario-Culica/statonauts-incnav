@@ -80,3 +80,6 @@ html[data-theme="dark"] .sta-toc a.on{background:var(--sf3)}
 html[data-theme="dark"] kbd{background:var(--sf2);border-color:#3a5558;color:var(--ink)}
 html[data-theme="dark"] .sta-keys dl>div{border-color:var(--line)}
 html[data-theme="dark"] .gl-tip,html[data-theme="dark"] .sta-new{background:#e2edeb;color:#10242a}html[data-theme="dark"] .sta-new a{color:#0b6f60}
+html[data-theme="dark"] :is(.dl-card,.dl-copy){background:var(--sf)!important;border-color:var(--line)!important;color:var(--ink)}
+html[data-theme="dark"] .dl-type{background:#163a33}
+html[data-theme="dark"] .dl-pill{background:var(--sf2)}
