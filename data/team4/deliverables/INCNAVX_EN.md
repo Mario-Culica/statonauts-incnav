@@ -5,9 +5,8 @@
 *English translation of `INCNAVX.md`.*
 
 **What stays unchanged:**
-- The dimension's headline score stays the one from methodology v2.2: **Romania 35.5**, Bulgaria 43.0, Poland 68.3.
+- The dimension's headline score stays the published one: **Romania 35.5**, Bulgaria 43.0, Poland 68.3.
 - IncNav-X does not replace it. It adds what a static score cannot see.
-- The earlier versions (v1, v2, v2.1) and the first version of this document are kept.
 
 **Where to find everything:**
 - The code: `data/team4/analysis/incnav_x/`, documented in `API.md`, with the dependencies in `requirements.txt`.
@@ -54,7 +53,7 @@
 
 There are eight profiles: researcher, student, public decision-maker, journalist, local NGO, user without technical skills, displaced person who does not speak the language, user with accessibility needs. They describe requirements, not real populations.
 
-**The conditional probabilistic model.** Each stage has a value v ∈ [0, 1] computed from the codes (1 yes, 0.5 partial or unknown, 0 no), weighted by coverage, as in v2.2.
+**The conditional probabilistic model.** Each stage has a value v ∈ [0, 1] computed from the codes (1 yes, 0.5 partial or unknown, 0 no), weighted by coverage, as in the score.
 
 > P(A ∩ Cov ∩ F ∩ Acc ∩ R ∩ T ∩ C) = P(A) · P(Cov | A) · P(F | A, Cov) · … · P(C | A, …, T)
 
@@ -97,7 +96,7 @@ The shares sum to 1 (checked automatically). On average, a task passes through 1
 | core | `core.py` | `coduri_v2.json`, `metodologie_v2.py` | the score S (the canonical engine, loaded through `ast`, not copied); U; the labels; `MODULE_MAP`; `RAW` = the raw-data snapshot (`INCNAV_RAW`) |
 | VI Observatory | `observatory.py`, `observatory_ext.py`, `observatory_config.json` | the CKAN, Eurostat, SDMX and UNHCR APIs; the IGI website; PDF; XLSX; INS; the evidence links | the register `observatory_registry.jsonl`, the log `observatory_log.jsonl`, the snapshots `snapshots/`, the alerts |
 | I Knowledge Graph | `knowledge_graph.py` | coherence, series, NLP, UNHCR from the register, pending cases (Eurostat) | `kg.json`, `kg.jsonld`, `kg_shapes.ttl` |
-| II Invisibility | `invisibility.py` | the codes, the KG alerts, the v2.2 diagnostics, the archived Eurostat data | `invisibility.json` |
+| II Invisibility | `invisibility.py` | the codes, the KG alerts, the score diagnostics, the archived Eurostat data | `invisibility.json` |
 | IV Retrieval | `retrieval.py`, `validare/utilizatori.html` | the archived searches, the participants' answers | `retrieval.json`, the tasks for participants |
 | III Adversarial | `adversarial.py`, `benchmarks.py` | S, U, the baselines, real Eurostat series | `adversarial.json`, `benchmarks.json` |
 | V Digital Twin | `digital_twin.py`, `twin_ext.py` | S, U, the interventions, the system from the KG | `twin.json`, `twin_ext.json`, the tables for RO, BG, PL |
@@ -207,7 +206,7 @@ The absence of a relation does not mean falsity.
 **Statistical Inclusion Gap (Romania):** nominal 66.7 → coverage-adjusted 66.7 → access up to reuse 16.8 → correct interpretation 0.7 (model).
 
 **Added value, sensitivity, stability:**
-- **Correlations:** Spearman S v2.2–SII = −0.76 and **v2.1–SII = −0.80**.
+- **Correlations:** Spearman S–SII = −0.76 and **index without coverage–SII = −0.80**.
 - **Discrimination:** in 35% of the pairs with |ΔS| ≤ 1, SII differs by at least 10 points.
 - **The value of a “partial” code** (0.25 / 0.5 / 0.75) does not change SII. Proof: SII depends only on the zeros.
 - **Without one profile at a time,** SII stays between 75.0 and 80.9. Without one statistic at a time, between 74.7 and 86.7.
@@ -258,7 +257,7 @@ The absence of a relation does not mean falsity.
 - run on two states: the real state and an intermediate state.
 
 **Results:**
-- **v2.2 cannot be manipulated by any attack in the list.** The baselines and v2.1 fail on 11 attack × indicator combinations.
+- **The score cannot be manipulated by any attack in the list.** The baselines and the index without coverage fail on 11 attack × indicator combinations.
 - **Counterexample search:** S can rise by 5.6 without U rising. This is the price of compensatory aggregation.
 - **Documented vulnerabilities:**
   - **A08 (parsability):** this led to intervention P26, machine-readable files;
@@ -420,21 +419,21 @@ Each has a type (dissemination, new tabulation, new collection), an institution,
 
 | | Problems detected |
 |---|---|
-| v2.2 alone | 7 of 12 |
+| the score alone | 7 of 12 |
 | the integrated system | **12 of 12** |
 
-**Gain over v2.2, by module:** KG +2, Invisibility +2, Digital Twin +2, Observatory +1, Adversarial +1, User Retrieval +0 (participants are still missing).
+**Gain over the score, by module:** KG +2, Invisibility +2, Digital Twin +2, Observatory +1, Adversarial +1, User Retrieval +0 (participants are still missing).
 
 **The “remove one at a time” ablation:** P11 is lost without Adversarial, and P8 without Digital Twin.
 
-**Comparisons:** v1 (49.8, historical), v2.1 (43.7, historical), the availability, format, volume, timeliness and metadata baselines, numeric comparison and keyword search.
+**Comparisons:** the index without coverage, the availability, format, volume, timeliness and metadata baselines, numeric comparison and keyword search.
 
 ## 10. Validation by level
 
 | Level | Status |
 |---|---|
 | conceptual | the path, the taxonomy, the boundaries; to be reviewed by an expert |
-| mathematical | proofs for S (v2.2 audit §3.1) and for U and SII (§6) |
+| mathematical | proofs for S (methodology audit §3.1) and for U and SII (§6) |
 | software | 35 IncNav-X tests; 17 property tests; 13 reproduction checks; the end-to-end test on a clean copy; Python = JS in the simulator |
 | semantic | SHACL; KG on new countries: 0 false alarms |
 | statistical | the three-set benchmark; walk-forward without leakage; sensitivity (§13) |
@@ -490,13 +489,13 @@ The exact steps are in `START_HERE_HUMAN_VALIDATION.md` (English: `START_HERE_HU
 - **The KG thresholds** (1.5/3, 2/5, 3/7 %): 31 alerts in all variants, F1 0.98. Stable.
 - **The observatory:** 9 parameter combinations, detection in all, 0 false alarms.
 - **U against the “partial” value** (0.35 / 0.5 / 0.65): RO 0.45–0.95, BG 3.5–7.3, PL 15.4–21.8. The country order stays the same.
-- **SII:** §4. **The simulator:** §7. **The v2.2 score:** Monte Carlo and Sobol (v2.2 audit).
+- **SII:** §4. **The simulator:** §7. **The score:** Monte Carlo and Sobol (methodology audit).
 
 ## 14. Phases, deliverables, acceptance criteria
 
 | Phase | Deliverables | Acceptance criterion | Status |
 |---|---|---|---|
-| 1 audit and architecture | `core.py`, the contracts | a single scoring engine, equal to v2.2 | met (test) |
+| 1 audit and architecture | `core.py`, the contracts | a single scoring engine, equal to the published score | met (test) |
 | 2 KG and observatory | `knowledge_graph.py`, `observatory*.py` | valid SHACL shape; walk-forward detection without leakage | met |
 | 3 invisibility and search | `invisibility.py`, `retrieval.py`, the test page | SII with bounds; the protocol archived | met; user data missing |
 | 4 adversarial and benchmark | `adversarial.py`, `benchmarks.py` | three separate sets; negative controls without alarms | met, with the declared deviation |
@@ -522,7 +521,7 @@ The exact steps are in `START_HERE_HUMAN_VALIDATION.md` (English: `START_HERE_HU
 | 3a · evidence | the temporal register, hashes, snapshots | — | — |
 | 3b · other countries | BG, PL, 3 non-EU countries | interventions applied mechanically | declared |
 | 3c · reproducible | `integrate.py`, the end-to-end test, pinned dependencies, offline | only Windows tested | long paths handled; curl |
-| 4a · clear in the time available | the pitch stays on v2.2; IncNav-X is in the annex | overload | the short version (`deck/INCNAVX_PITCH_EN.md`) |
+| 4a · clear in the time available | the pitch stays on the score; IncNav-X is in the annex | overload | the short version (`deck/INCNAVX_PITCH_EN.md`) |
 | 4b · narrative and visuals | the Romania case in 6 steps; the presentation mode | — | — |
 | Bonus | methodological extension; Z and M prepared | overlaps | explicit boundaries |
 

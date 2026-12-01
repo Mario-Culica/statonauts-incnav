@@ -1,6 +1,6 @@
 # Replication documentation · IncNav Data Dissemination · Statonauts (Team 4)
 
-This guide lets another analyst (a) reproduce every Romania number and (b) apply the indicators to another country. All inputs are public. Methodology: **v2.2** (1 Dec 2026).
+This guide lets another analyst (a) reproduce every Romania number and (b) apply the indicators to another country. All inputs are public.
 
 **Structure.** 6 core statistics (S1–S6; S7 where IDPs exist) are coded on 7 components (D1–D7). The components form 3 indicators: I1 Availability and findability = mean(D1, D7); I2 Open, documented format = mean(D2, D5, D6); I3 Timeliness and detail = mean(D3, D4). **The dimension score is the mean of the 3 indicators.** A diagnostic outside the score (channel C1–C4, language C5) explains the gaps, and a do-no-harm flag sits beside D4.
 
@@ -11,11 +11,11 @@ The raw inputs (549 files, about 970 MB) are not in the repository. `data/team4/
 ```bash
 unzip statonauts_date_brute_2026-11-24.zip   # open-data package, published separately
 bash descarca_surse.sh                       # public PDFs and pages, checked against the manifest
-python analysis/v2/metodologie_v2.py         # v2.2 scores, Monte Carlo, Sobol, diagnostics, policy path
+python analysis/v2/metodologie_v2.py         # scores, Monte Carlo, Sobol, diagnostics, policy path
 bash run_all.sh                              # tests, EDA, ML, NLP, 31 countries, validity, app data, notebook
 ```
 
-**Expected v2.2 result** (`analysis/v2/rezultate_v2.json`): Romania **35.5** (90% interval 19.2–51.4, P(≥ 50) = 0.07; unknowns bounded 35.1–36.0), Bulgaria 43.0, Poland 68.3; policy path 86.3 after 12 proposals, 92.7 after 14, 100 after 18. `run_all.sh` also rebuilds the v1 baseline (49.8), kept for comparison.
+**Expected result** (`analysis/v2/rezultate_v2.json`): Romania **35.5** (90% interval 19.2–51.4, P(≥ 50) = 0.07; unknowns bounded 35.1–36.0), Bulgaria 43.0, Poland 68.3; policy path 86.3 after 12 proposals, 92.7 after 14, 100 after 18.
 
 Tested with Python 3.12.10 on Windows 11 (`analysis/requirements-lock-py312-windows.txt`); Python ≥ 3.9 required. The first run of `run_all.sh` creates `analysis/.venv` with the pinned packages in `analysis/requirements.txt` (numpy 2.0.2, scipy 1.13.1, statsmodels 0.14.6, matplotlib 3.9.4, PyMuPDF 1.26.5). Random seeds are fixed (2026). `metodologie_v2.py` needs only numpy; the coding-sheet scorer needs only the Python standard library.
 
@@ -23,7 +23,7 @@ Tested with Python 3.12.10 on Windows 11 (`analysis/requirements-lock-py312-wind
 |---|---|---|
 | 1 | `_evidenta/build_inventar.py` | `_evidenta/inventar_dovezi.csv`: one row per source (URL, access date, HTTP status, format, how it was saved, evidence status) |
 | 2 | `analysis/v2/metodologie_v2.py` | `analysis/v2/rezultate_v2.json` (scores, bounds, Monte Carlo, Sobol, aggregation variants, diagnostics, interventions), `coduri_v2.json` |
-| 3 | `analysis/pipeline.py` | `analysis/out/` (v1 baseline D1–D7, coherence checks, IGI release timelines) |
+| 3 | `analysis/pipeline.py` | `analysis/out/` (coherence checks, IGI release timelines) |
 | 4 | `analysis/statistica.py` | `analysis/statistica/` (tests H1–H7, `teste_primare_holm.csv`) |
 | 5 | `analysis/eda.py`, `analysis/ml.py`, `analysis/nlp.py` | `analysis/eda/`, `analysis/ml/`, `analysis/nlp/` |
 | 6 | `analysis/comparatie_tari.py`, `analysis/validitate.py`, `analysis/accesibilitate.py` | `analysis/tari/`, `analysis/validitate/`, `analysis/accesibilitate/` |
@@ -31,8 +31,7 @@ Tested with Python 3.12.10 on Windows 11 (`analysis/requirements-lock-py312-wind
 
 **Checks.**
 - `python tests/test_score_coding_sheet_v2.py` (repository root): the coding-sheet scorer reproduces Romania, Bulgaria and Poland exactly, and gives 100 to a perfect and 0 to an empty country.
-- `reproducere.html` recomputes the v2.2 scores in the browser from `analysis/v2/coduri_v2.json` and checks them against the Python output.
-- `node tests/team4.test.cjs` checks the v1 app engine; `node scripts/sensibilitate_plafon_odin.js` runs the v1 Monte Carlo without Python.
+- `reproducere.html` recomputes the scores in the browser from `analysis/v2/coduri_v2.json` and checks them against the Python output.
 
 Raw inputs are Eurostat SDMX-CSV extracts, IGI PDFs and XLSX, the data.gov.ro catalogue (JSON), INS TEMPO metadata, UNHCR API extracts and EGRISS/ODIN/SPI documents. Each item is listed with its source URL in `SURSE.md` and `cod/registru_surse.md`. To refresh them, re-run the calls below; results change if the sources have been revised.
 
@@ -135,8 +134,8 @@ For uncertainty, add the country's block to `analysis/v2/metodologie_v2.py` (`TA
 | H3 timeliness | Mann–Whitney U, Hodges–Lehmann with batch-bootstrap CI, Cliff's δ, Fisher exact, Kendall τ, Theil–Sen | Skewed delays, unequal groups |
 | H4 coherence | Deterministic rounding bound (±24 a year); the earlier z-test under a uniform rounding model is kept as historical | Separates rounding from real differences without a probability model |
 | H5 small cells | Wilson CI, Fisher exact | Proportions with small n |
-| H6 data use | Rule v2 (`analysis/data_use_rules.py`); Cohen's κ on a hand-coded sample | v1 withdrawn (κ = 0); validate v2 on a fresh sample |
-| H7 sensitivity (v2.2) | Monte Carlo (20,000 draws), Sobol indices (Saltelli 2010, Jansen 1999) | Attributes the uncertainty to weights, thresholds, codes and the choice of statistics |
+| H6 data use | Corrected rule (`analysis/data_use_rules.py`); Cohen's κ on a hand-coded sample | initial rule withdrawn (κ = 0); validate the corrected rule on a fresh sample |
+| H7 sensitivity | Monte Carlo (20,000 draws), Sobol indices (Saltelli 2010, Jansen 1999) | Attributes the uncertainty to weights, thresholds, codes and the choice of statistics |
 
 Holm correction is applied across the family of 8 tests (H1 is post-hoc): `analysis/statistica/teste_primare_holm.csv`.
 

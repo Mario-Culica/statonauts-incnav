@@ -1,6 +1,6 @@
 # Dimension card, extended version: IncNav · Data Dissemination (Statonauts, Team 4)
 
-*The one-page card required by the Task Outline is `1_DIMENSION_CARD.md`. This version keeps the full detail. Methodology: **v2.2** (1 December 2026). Values come from `data/team4/analysis/v2/rezultate_v2.json` and `coduri_v2.json`, written by `analysis/v2/metodologie_v2.py`.*
+*The one-page card required by the Task Outline is `1_DIMENSION_CARD.md`. This version keeps the full detail. Values come from `data/team4/analysis/v2/rezultate_v2.json` and `coduri_v2.json`, written by `analysis/v2/metodologie_v2.py`.*
 
 **Indicators (3), each with its components (7 in total):**
 - **I1 Availability and findability:** D1 Public availability; D7 Findability & access
@@ -48,7 +48,7 @@ National channels are the statistics office (database and census), the producing
 
 The evidence inventory has 333 records, each with URL, access date and HTTP status.
 
-## Computation (v2.2)
+## Computation
 
 **Rule 1: one defect, one component.** A defect of a published release is scored in one component only. PDF only → D2. No open licence → D2. Late or irregular → D3. Breakdown missing → D4. Wrong population or concept label → D5. Figure differs from the reference → D6. Not findable → D7.
 
@@ -84,7 +84,7 @@ Outside the EU, the periodicity comes from the national statistical programme or
 
 **Uncertainty:** a Monte Carlo with 20,000 draws (seed 2026) varies the indicator weights (Dirichlet(1)), the lag thresholds (±5 days), the D6 tolerance, every “partial” code (0.25–0.75) and every unknown value (0–1).
 
-## Romania result (pilot, v2.2)
+## Romania result (pilot)
 
 | | Score | Category |
 |---|---|---|
@@ -105,7 +105,7 @@ Outside the EU, the periodicity comes from the national statistical programme or
 - **What drives the uncertainty:** the indicator weights (Sobol total effect 0.90), then the selection of statistics (0.07). Lag thresholds explain none of it (0.00).
 - **Aggregation check:** geometric mean 29.0, Mazziotta–Pareto 25.1, minimum indicator 11.4. The arithmetic mean is the most favourable rule for Romania, because its profile is uneven (I1 58.4 against I3 11.4).
 - **Conditional variant** (denominator = published statistics only): 38.5. It is reported, not used, because it is not monotone.
-- **Confidence:** medium. The v2.2 per-statistic codes are AI-assisted extractions from archived files. Two-person human checking is prepared (lab task V), not done.
+- **Confidence:** medium. The per-statistic codes are AI-assisted extractions from archived files. Two-person human checking is prepared (lab task V), not done.
 
 **What pulls the score down:**
 - The structured asylum sheet (CA) covers 1,122 of 2,915 applications (38.5%). The full population appears only in a press release.
@@ -126,9 +126,9 @@ Outside the EU, the periodicity comes from the national statistical programme or
 6. **Scalability:** the automatic components ran on 31 countries. Romania is second on volume (424 datasets) and 6th on coverage of core statistics, but 4th-lowest of 21 on metadata quality: 12% of its datasets reach MQA “good”, against a median of 92%. Its statistics office publishes none of them; in 10 of 31 countries the statistics office does.
 7. **Validity check:** across 30 countries, we found no clear correlation between our cross-country score and the World Bank SPI data-services pillar (ρ = −0.07, CI −0.42 to 0.32). With n = 30 and SPI barely varying across Europe, this cannot tell whether general statistical capacity predicts dissemination for displaced and stateless people. Convergent validity is not demonstrated, so the cross-country score is used for screening only.
 
-## Top fixes for Romania (v2.2)
+## Top fixes for Romania
 
-The 18 proposals, applied in order to Romania's v2.2 codes, give the path **35.5 → 86.3 (first 12) → 92.7 (14) → 100 (18)** (`rezultate_v2.json → interventii_RO_v2`). This is a counterfactual under the v2.2 scoring rules, not a forecast.
+The 18 proposals, applied in order to Romania's codes, give the path **35.5 → 86.3 (first 12) → 92.7 (14) → 100 (18)** (`rezultate_v2.json → interventii_RO_v2`). This is a counterfactual under the scoring rules, not a forecast.
 
 The largest exact Shapley values on the score (`incnav_x/results/twin.json`; status: simulated on Romania's real codes, not a demonstrated causal effect):
 - publish the temporary-protection stock as open data, labelled as a stock (+10.19);
@@ -141,13 +141,9 @@ Most proposals publish or document data the institutions already hold. Eurostat 
 
 **Why the gap exists:** in the 2025 National Statistical Programme (Official Gazette no. 982 bis/24.10.2025, p. 281), the IGI work on migration and international protection aims at “transmission to Eurostat” and provides only a press release for national dissemination. INS also counts temporary protection holders in the resident population without publishing how many. **Language:** none of the 7 nationally published statistics is available in Ukrainian or English (language diagnostic C5, not in the score).
 
-## Version history
-
-The method changed four times; every version is kept. **v1** (24 Nov 2026, 49.8) was the equal-weight mean of the 7 components, with D3 capped at D1. **v2** (30 Nov, 45.7) introduced “one defect, one component”, per-statistic D3 and D4, and the mean of the 3 indicators. **v2.1** (1 Dec, 43.7) moved D6 to 6 fixed slots and set unknown = 0.5. **v2.2** (1 Dec, 35.5) credits each release by the population it covers, sets lag thresholds by periodicity and adds the S7 rule. The v1 tables stay as the baseline in `CODEBOOK.md` §2, `PILOT_INTERNATIONAL.md` §3 and `3_FULL_ANALYSIS_EN.md` §1. Detail: `METHODOLOGY_AUDIT_V2.md`.
-
 ## Limitations
 
-- The v2.2 per-statistic codes for Romania were extracted with AI assistance from files the team had coded at country level. Bulgaria and Poland codes are preliminary and AI-assisted. **None has been checked by two people yet** (lab tasks V and P).
+- The per-statistic codes for Romania were extracted with AI assistance from files the team had coded at country level. Bulgaria and Poland codes are preliminary and AI-assisted. **None has been checked by two people yet** (lab tasks V and P).
 - Coding partial elements takes judgement, so the coding sheet is public and partial codes are varied in the Monte Carlo.
 - Lag thresholds and the 25/50/75 categories are conventions, not calibrated values.
 - NLP extraction is validated on 40 cases (85% value precision). A second, AI-assisted coding pass (Claude, not a second human) gives Cohen's κ = 1.0 on the year, 0.66 on the audit decision and 0.25 on “value correct”, a criterion the two coders read differently.

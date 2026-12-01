@@ -2,26 +2,26 @@
 
 Version 28.11.2026. Written so that two analysts can code a country independently. The blank coding sheet is `recodare/fisa_recodare_D1-D7.csv`; the blind coding interface is `validare/` (Human Validation Lab, task E). Romania values come from `data/team4/analysis/out/results.json` and `team4-engine.js` (identical, checked by `audit.html`).
 
-## 0. Methodology v2.2 (primary from 1 Dec 2026; v2 of 30 Nov and v2.1 kept in the changelog)
+## 0. Scoring rules
 
-The sections below specify v1, the baseline. v2 changes only what the final audit (`METHODOLOGY_AUDIT_V2.md`) found conceptually wrong or redundant. Rule: **one defect, one component.** Denominator for D1–D4: the 6 applicable statistics. An unpublished statistic is 0 on every property, as in ODIN; this keeps the score monotone. Unknown ≠ 0: it takes 0.5, the midpoint, with bounds (0 and 1) reported. The midpoint, not the mean of the measured elements, keeps the score monotone (property tests, `tests/test_v2_proprietati.py`).
+Rule: **one defect, one component.** Denominator for D1–D4: the 6 applicable statistics. An unpublished statistic is 0 on every property, as in ODIN; this keeps the score monotone. Unknown ≠ 0: it takes 0.5, the midpoint, with bounds (0 and 1) reported. The midpoint, not the mean of the measured elements, keeps the score monotone (property tests, `tests/test_v2_proprietati.py`).
 
-**v2.2 coverage rule.** Each statistic may carry `cov`, the share of its population that the structured release covers, and a separate full-population release `full` (for example a PDF press release). The credit on property k is max(cov × q_k(structured), q_k(full)). D1 = Σ max(cov, 1 if a full release exists) / 6. Romania: S1 cov = 0.385 (the CA sheet, 1,122 of 2,915 applications); S5 cov = 0 (the PT sheet counts permits, not the stock).
+**Coverage rule.** Each statistic may carry `cov`, the share of its population that the structured release covers, and a separate full-population release `full` (for example a PDF press release). The credit on property k is max(cov × q_k(structured), q_k(full)). D1 = Σ max(cov, 1 if a full release exists) / 6. Romania: S1 cov = 0.385 (the CA sheet, 1,122 of 2,915 applications); S5 cov = 0 (the PT sheet counts permits, not the stock).
 
-**v2.2 timeliness thresholds.** Lag thresholds are 1, 2 and 3 base delays D, where D = 30 days for monthly, 45 for quarterly and 90 for annual statistics. Outside the EU the required periodicity comes from the national statistical programme; if it sets none, it is annual.
+**Timeliness thresholds.** Lag thresholds are 1, 2 and 3 base delays D, where D = 30 days for monthly, 45 for quarterly and 90 for annual statistics. Outside the EU the required periodicity comes from the national statistical programme; if it sets none, it is annual.
 
-**v2.2 IDPs.** S7 (IDP stock, annual) is added where the country has IDPs; the denominator becomes 7, and the score on the core 6 is reported for comparability.
+**IDPs.** S7 (IDP stock, annual) is added where the country has IDPs; the denominator becomes 7, and the score on the core 6 is reported for comparability.
 
-| Component | v2 definition | Coding scale | Change from v1 |
-|---|---|---|---|
-| D1 | statistics with any national public release / 6 | 1 / 0 per statistic | rule written out: production capacity (data sent to Eurostat) does not count |
-| D2 | Σ (format + licence) / 2 / 6 | format: 1 structured (CSV, XLSX, API), 0 PDF or web text; licence: 1 open licence declared, 0 none (“Copyright” = 0) | completeness removed (now D5); licence added (from D5) |
-| D3 | Σ (0.5 × lag + 0.5 × regularity) / 6 | lag: ≤D days 1, ≤2D ⅔, ≤3D ⅓, else 0 (D = 30 monthly, 45 quarterly, 90 annual); regularity: share of required periods (Eurostat: S1, S3, S5 monthly; S2 quarterly; S4, S6 annual) with a national release, Nov 2024–Oct 2026; no release in the window = 0 | per statistic instead of one series; cap D3 ≤ D1 removed (no longer needed) |
-| D4 | Σ (applicable breakdowns published / applicable breakdowns) / 6 | yes 1, partial 0.5 (non-standard age classes), no 0, not applicable (citizenship for stateless persons and Ukraine-only temporary protection) | per statistic instead of one country code; any format |
-| D5 | 6 elements / 6 | 1 present and correct, 0.5 partial, 0 missing or wrong | licence moved to D2; correctness added (a title that hides a subpopulation = 0) |
-| D6 | Σ points / 6 fixed core slots (S1, S2, S5 × 2024, 2025) | ≤2% = 1, ≤5% = 0.5, else 0; national figure not published or concept not comparable = 0; slot not checked by us = unknown (0.5, with bounds); duplicates counted once | fixed denominator, so a country with few checks is not advantaged; the 13-check audit stays as an extended, unscored audit |
-| D7 | 5 elements / 5 | yes 1, partial 0.5, no 0 | “the NSO publishes” removed (institution-neutral) |
-| Score | mean of I1 (D1, D7), I2 (D2, D5, D6), I3 (D3, D4) | — | was the mean of 7 components |
+| Component | Definition | Coding scale |
+|---|---|---|
+| D1 | statistics with any national public release / 6 | 1 / 0 per statistic |
+| D2 | Σ (format + licence) / 2 / 6 | format: 1 structured (CSV, XLSX, API), 0 PDF or web text; licence: 1 open licence declared, 0 none (“Copyright” = 0) |
+| D3 | Σ (0.5 × lag + 0.5 × regularity) / 6 | lag: ≤D days 1, ≤2D ⅔, ≤3D ⅓, else 0 (D = 30 monthly, 45 quarterly, 90 annual); regularity: share of required periods (Eurostat: S1, S3, S5 monthly; S2 quarterly; S4, S6 annual) with a national release, Nov 2024–Oct 2026; no release in the window = 0 |
+| D4 | Σ (applicable breakdowns published / applicable breakdowns) / 6 | yes 1, partial 0.5 (non-standard age classes), no 0, not applicable (citizenship for stateless persons and Ukraine-only temporary protection) |
+| D5 | 6 elements / 6 | 1 present and correct, 0.5 partial, 0 missing or wrong |
+| D6 | Σ points / 6 fixed core slots (S1, S2, S5 × 2024, 2025) | ≤2% = 1, ≤5% = 0.5, else 0; national figure not published or concept not comparable = 0; slot not checked by us = unknown (0.5, with bounds); duplicates counted once |
+| D7 | 5 elements / 5 | yes 1, partial 0.5, no 0 |
+| Score | mean of I1 (D1, D7), I2 (D2, D5, D6), I3 (D3, D4) | — |
 
 Codes: `analysis/v2/coduri_v2.json`. Scripts: `analysis/v2/metodologie_v2.py` and `team4-engine-v2.js`, with identical results. Human verification: lab task V (96 items).
 
@@ -43,27 +43,7 @@ Codes: `analysis/v2/coduri_v2.json`. Scripts: `analysis/v2/metodologie_v2.py` an
 
 **Optional extended module (not scored):** education, employment, health, housing and SDG outcomes for these populations. They are documented as context (MEC 2024–2025; ANOFM; Government integration report; UNHCR SEIS 2025) but kept out of the mandatory set so that a country can be coded in a day.
 
-## 2. Measurement specification per component (v1 baseline)
-
-**This section is the v1 specification, kept as the baseline (Romania 49.8).** The current method is v2.2 (§0); its worked Romania example is in §2b.
-
-All components are proportions on 0–100. Partial codes are 0.5. “Unknown” and “temporarily inaccessible” are recorded separately in the coding sheet; in v1 scoring they were treated as 0 after a retry (see §6, limitation L1). In v2.1 and v2.2 an unknown takes 0.5, with bounds.
-
-| | Definition | Numerator | Denominator | Applicability | Reference period | Coding rule | Formula | Romania (worked) |
-|---|---|---|---|---|---|---|---|---|
-| **D1** Availability | share of applicable core statistics released by a national channel in any format | statistics with best national level ≥ 1 | applicable core statistics (6) | S7 n/a | latest release within the reference window (monthly series: last 24 months; annual: last 2 years; census: last census) | level per statistic × channel: 0 not published; 1 PDF or web text; 2 structured but partial; 3 structured and complete; best national level kept (rule R2: counted once) | 100 × #(best ≥ 1) / n | 4 / 6 → **66.7** |
-| **D2** Open format | machine-readable and complete | Σ weights (best level 3 → 1; 2 → 0.5; 0–1 → 0) | 6 | as D1 | as D1 | a structured file covering only a subpopulation is 2 (partial) | 100 × Σ / n | (1 + 0.5 + 0.5) = 1.5 / 6 → **25** |
-| **D3** Timeliness and regularity | how fast and how regularly structured national series appear | 0.5 × delay score + 0.5 × regularity | — | computed only if at least one structured series exists | last 12 months (delay), last 24 months (regularity) | delay score: ≤ 30 days 1; ≤ 60 ⅔; ≤ 90 ⅓; > 90 0 (median delay); regularity = periods published / expected | 100 × (…) then **capped at D1** | median 14 days → 1; 24/24 → 1; 100 → capped **66.7** |
-| **D4** Disaggregation | breakdowns available in national structured data | sex, age (standard classes), citizenship, subnational location, disability: yes 1, partial 0.5, no 0 | 5 | breakdown applicable to the population | as D1 | plus a separate do-no-harm flag if non-zero cells under 5 are published unprotected | 100 × Σ / 5 | 1 + 0.5 + 0 + 0 + 0 → **30** (+ flag) |
-| **D5** Metadata | can a user read the figure correctly | population covered; concept (flow/stock) and unit; reference period; producer; release date; licence; method/contact | 7 | — | as D1 | partial if stated but incomplete or ambiguous; a stated but wrong definition is “no” | 100 × Σ / 7 | 0 + 0.5 + 1 + 1 + 1 + 1 + 0 = 4.5 → **64.3** |
-| **D6** Coherence | can national figures be reconciled with the reference using published information | points per cross-check: within 2% 1; 2–5% 0.5; undocumented definition 0.25; concept conflict or > 5% unexplained 0 | cross-checks (13) | concepts aligned first; non-comparable pairs are not scored as errors | the year of each figure | integer rounding to 5 can explain at most ±24 a year (deterministic bound) | 100 × Σ / 13 | 6 / 13 → **46.2** |
-| **D7** Findability and access | can a user find and open the data through official routes | producer page links to datasets; portal listing; NSO publishes; release calendar; stable site access; stable portal access | 6 | — | repeated checks during collection | intermittent 502 errors → partial; one failed attempt alone is never coded 0 | 100 × Σ / 6 | 0 + 1 + 0.5 + 0 + 0.5 + 1 = 3 → **50** |
-
-**Indicators (reading layer, v1):** I1 = mean(D1, D7) = 58.4 · I2 = mean(D2, D5, D6) = 45.2 · I3 = mean(D3, D4) = 48.4.
-**Score v1:** equal-weight mean of the 7 components = **49.8** (the rule fixed before grouping; the mean of the 3 indicators would be 50.7).
-**Categories (IncNav):** very low < 25 · low 25–49.9 · high 50–74.9 · very high ≥ 75.
-
-## 2b. Worked Romania example under v2.2 (current method)
+## 2. Worked Romania example
 
 Codes from `analysis/v2/coduri_v2.json`; results from `analysis/v2/rezultate_v2.json` (both written by `metodologie_v2.py`). The per-statistic codes are **AI-assisted extractions** from archived files and await two-person checking (lab task V).
 
@@ -101,16 +81,15 @@ Classification: **S** internationally established standard · **C** convention i
 | Choice | Value | Class | Source or reason | What happens if it changes |
 |---|---|---|---|---|
 | Scale | 0–100 | C | ODIN and SPI report 0–100 | none (linear rescaling) |
-| Categories | 25 / 50 / 75 | O | IncNav proposes four levels; equal-width cut-offs are a convention, not a validated standard | v1: Romania sat on 50: P(score ≥ 47.5) = 0.67, P(≥ 52.5) = 0.34 (`audit_v2_rezultate.json` A5); v2.2: P(≥ 50) = 0.07 |
-| Equal weights | 1/7 (v1); 1/3 per indicator (v2 onwards) | C | no published evidence for unequal weights; the ODIN and SPI aggregates are unweighted means | Dirichlet sensitivity: v1 39.7–58.8; v2.2 19.2–51.4 |
-| Partial code | 0.5 | O | midpoint between absent and present; used only with evidence of partial coverage | v1: coding ±0.25 explains about 3% of score variance (A5); v2.2: Sobol total effect 0.01 |
-| Coverage cap (v1) | D3 ≤ D1 | S (adapted) | ODIN, SDG 17.18.1 metadata p. 2 and p. 4: elements 2–5 “cannot score higher … than coverage element 1 … to prevent inflated coverage scores based on the publication of just a few indicators”; we applied it to timeliness | without the cap 54.6 (high); from v2 the cap is no longer needed, because D3 is per statistic |
-| Delay thresholds | v1: 30 / 60 / 90 days; v2.2: D, 2D, 3D (D = 30 monthly, 45 quarterly, 90 annual) | O | one, two, three reporting periods; not a published standard | ±5 days: 0% of the variance (Sobol, v2.2) |
+| Categories | 25 / 50 / 75 | O | IncNav proposes four levels; equal-width cut-offs are a convention, not a validated standard | Romania: P(≥ 50) = 0.07 |
+| Equal weights | 1/3 per indicator | C | no published evidence for unequal weights; the ODIN and SPI aggregates are unweighted means | Dirichlet sensitivity: 19.2–51.4 |
+| Partial code | 0.5 | O | midpoint between absent and present; used only with evidence of partial coverage | Sobol total effect 0.01 |
+| Delay thresholds | D, 2D, 3D (D = 30 monthly, 45 quarterly, 90 annual) | O | one, two, three reporting periods; not a published standard | ±5 days: 0% of the variance (Sobol) |
 | Window | 24 months (regularity), 12 months (delay) | O | two full annual cycles; recent behaviour | per-release delay score 97.2 instead of 100 (audit D3 variants) |
 | Coherence tolerance | 2% / 5% | J | wider than the rounding error for annual totals (≤ ±24 on ≥ 1,000) | 2024 asylum (+2.8%) moves between 0.5 and 0 |
 | Small-cell screening | non-zero cells < 5 | C | common screening rule in disclosure control; not a universal disclosure threshold | it is a flag, not part of the score |
 | Dirichlet concentration | α = 1 | C | uniform over weight vectors; α = 0.5, 2, 5, 20 also reported | SD of the score 7.6 (α = 0.5) to 1.4 (α = 20); mean unchanged |
-| Category confidence | none | — | the project uses **no** confidence threshold: it reports P(score ≥ 50) directly (Romania: v1 0.50, “on the threshold”; v2.2 0.07, “low”) | a fixed threshold such as 0.8 would only change the label; it is not used |
+| Category confidence | none | — | the project uses **no** confidence threshold: it reports P(score ≥ 50) directly (Romania: 0.07, “low”) | a fixed threshold such as 0.8 would only change the label; it is not used |
 
 ## 4. Conceptual mapping (primary sources, archived)
 
@@ -149,7 +128,7 @@ Is there evidence that the statistic is collected or compiled?
 
 ## 6. Limitations of the codebook
 
-- **L1 Missing evidence:** “unknown” and “temporarily inaccessible” are recorded and scored after retries. **Bounds are now computed** (`audit.html`, block `Limite_L1`): each element coded partial only because access failed is set to “no” (lower) and “yes” (upper). v1 bounds: Romania (IGI site, intermittent 502 errors) **48.7 – 49.8 – 51.0**; Bulgaria pilot (portal 403) 52.2 – 53.4 – 54.6. In v2.2, unknowns take 0.5 with bounds 0 and 1: Romania 35.1–36.0.
+- **L1 Missing evidence:** “unknown” and “temporarily inaccessible” are recorded and scored after retries. Unknowns take 0.5, with the bounds 0 and 1 reported: Romania 35.1–36.0.
 - **L2 Justified suppression:** a separate code **“protected”** now exists (`team4-engine.js`): a breakdown published with cells suppressed under a documented rule counts as “yes”, so protection is never penalised. In the Romania coding no breakdown is partial because of suppression (age is partial because the classes are not standard), so the score does not change; a test in `audit.html` checks the rule.
 - **L3 Judgement:** partial codes and D6 tolerances involve judgement; inter-rater reliability is pending (Human Validation Lab, task E).
 - **L4 One country:** the codebook has been applied fully to Romania only; the 31-country analysis is an automated portal screening.

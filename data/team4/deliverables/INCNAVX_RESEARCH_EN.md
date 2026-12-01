@@ -52,11 +52,11 @@ All hypotheses below are **exploratory**. They were formulated after we had seen
 | H1 | nominal availability overestimates effective access | 66.7 → 0.6 (model) | User Testing Lab, with more participants |
 | H2 | the semantic audit sees defects that availability and format do not | KG: 24/24 types; the baselines fail at A05, A07 | task K, on an independent set |
 | H3 | invisibility differs between populations | RO: temporary protection 58% vs refugees 100% of tasks blocked | validation of task I; more countries |
-| H4 | conventional indices can be manipulated | v2.1 +10.2 at A05; volume at A01–A03 | — (simulated) |
+| H4 | conventional indices can be manipulated | index without coverage +10.2 at A05; volume at A01–A03 | — (simulated) |
 | H5 | findability does not guarantee correct interpretation | U05, U06, U11 (tasks prepared) | User Testing Lab |
 | H6 | interventions have synergies and dependencies | P1 + P10 7.0; P17 depends on P10 | real costs and effects |
 | H7 | continuous monitoring sees changes earlier than static assessment | 0 vs about 6 months (one event) | more events, the scheduled observatory |
-| H8 | the integrated system sees problems that the individual modules do not | 12/12 vs 7/12 for v2.2 | a problem list written independently |
+| H8 | the integrated system sees problems that the individual modules do not | 12/12 vs 7/12 for the score alone | a problem list written independently |
 
 ## 3. Paper structure
 
@@ -76,7 +76,7 @@ The marker **[TO BE COMPLETED]** shows sections that wait for human validation o
 10. **Romania case study:** the CA sheet; temporary protection; stateless persons.
 11. **International validation:** BG and PL (preliminary). [TO BE COMPLETED: a non-EU context]
 12. **Results:** [TO BE COMPLETED for empirical U and inter-coder agreement]
-13. **Ablation studies, Sensitivity analysis:** `INCNAVX_EN.md` §9; Sobol (v2.2).
+13. **Ablation studies, Sensitivity analysis:** `INCNAVX_EN.md` §9; Sobol.
 14. **Ethical considerations:** do no harm; small cells; consent in the user test; no personal data.
 15. **Limitations:** `INCNAVX_EN.md` §12.
 16. **Policy implications:** the access-optimal plan.

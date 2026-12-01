@@ -8,7 +8,7 @@ These tasks cannot be completed by software. None of them has been simulated or 
 |---|---|---|---|
 | Recoding of the national channel (24 cells: 6 core statistics × 4 channels) | blank sheet, instructions, kappa script, browser form | a second human coder, blind to the team’s coding | `recodare/`, `recodare.html` |
 | NLP claim extraction and audit decision (current rules) | 40-case sample coded on an earlier rule version by one analyst and an AI-assisted second pass | a fresh stratified sample on the **current** rules, coded by two humans | protocol below |
-| Data Use rule v2 (statistical claims, source attribution) | v2 rule tuned on the same 24 statements it is evaluated on | a new sample of statements from documents not used for tuning | protocol below |
+| Data Use corrected rule (statistical claims, source attribution) | corrected rule tuned on the same 24 statements it is evaluated on | a new sample of statements from documents not used for tuning | protocol below |
 
 **Recall (added 29.11.2026):** the fresh NLP sample (lab task A) starts from extracted sentences, so it measures mainly precision. Lab task R samples 30 whole pages independently of the extractor (three vocabulary strata, inclusion probabilities stored per page). Coders list every statistical claim on the page. `calculeaza_validare.py` then reports recall on the extractor's two target quantities (asylum applications, temporary-protection beneficiaries), weighted and unweighted, plus coder agreement on the number of claims per page. Not run yet.
 

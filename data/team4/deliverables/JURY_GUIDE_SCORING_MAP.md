@@ -9,7 +9,7 @@ All results are an **exploratory test of the indicators and the method**. They a
 **Headline.**
 - **Romania:** 35.5 / 100, "low" (90% interval 19.2–51.4; P(≥ 50) = 0.07).
 - **Three indicators:** I1 Availability and findability 58.4 · I2 Open, documented format 36.8 · I3 Timeliness and detail 11.4.
-- **Methodology:** v2.2. Earlier versions are kept and documented: v1 49.8, v2 45.7, v2.1 43.7. v2.2 weights each release by the share of the population it covers: Romania's structured asylum sheet covers 38.5% of applicants, and the temporary-protection sheet counts permits, not the stock.
+- **Methodology:** the score weights each release by the share of the population it covers: Romania's structured asylum sheet covers 38.5% of applicants, and the temporary-protection sheet counts permits, not the stock.
 - **Finding:** the data exist and are transmitted to Eurostat, but at home they are released late, in fragments and with few breakdowns.
 
 ## 1. What the Task Outline asks us to submit
@@ -19,7 +19,7 @@ All results are an **exploratory test of the indicators and the method**. They a
 | 1. Dimension card: one page with indicators, what they measure, methodology, data sources, scoring approach, key limitations | `01_Dimension_card.pdf` | one page; all six fields |
 | 2. Methodological rationale (1 page): why appropriate, which frameworks and standards, which alternatives | `02_Methodological_rationale.pdf` | one page; ODIN, SPI, GSBPM, EGRISS, PARIS21; 5 alternatives rejected |
 | 3. Romania pilot: results, data availability, feasibility, limitations; tests the indicator and the method | `03_Romania_pilot/Romania_pilot_full_analysis.pdf` (§0 results, §0b availability, feasibility and limitations) and `Statistical_annex/` | full statistical annex: tests, audit, robustness |
-| 4. Replication documentation: sources, definitions, coding rules, steps, code or coding sheets | `04_Replication/` | guide, codebook, reproducibility report, coding sheets v2.2 (blank and filled), methodology audit |
+| 4. Replication documentation: sources, definitions, coding rules, steps, code or coding sheets | `04_Replication/` | guide, codebook, reproducibility report, coding sheets (blank and filled), methodology audit |
 | 5. Pitch: 15 minutes on indicators, method, pilot, findings, limitations, use elsewhere | `05_Pitch/` | 17 slides, English and Romanian, with speaker notes and timings |
 | Bonus (optional): extension to other dimensions | `06_Bonus/Bonus_extension.pdf` | Data Use piloted; 4 other dimensions read out; formulas for 3 Background-paper factors |
 
@@ -47,13 +47,13 @@ All results are an **exploratory test of the indicators and the method**. They a
 
 | Official question | Where it is answered | Evidence | Limitation we state |
 |---|---|---|---|
-| Are definitions, numerator/denominator or coding rules explicit? | card (computation table); codebook §0; methodology audit §1–2; coding sheets v2.1 | each component has a formula, a denominator (6 statistics, or 7 where IDPs exist; 6 fixed coherence slots), a population-coverage weight and an applicability rule. A taxonomy of 9 statuses separates not applicable, produced but not published, suppressed by rule, unknown and others. | v2.2 is the fourth version; every change is recorded with the test or adversarial scenario that triggered it, and all versions are kept |
-| Are innovative data approaches and alternative open data sources explored and critically assessed? | pilot §4–6 (EDA, machine learning, text mining); methodology audit §6 (benchmark); methodology page in the app | the benchmark injects defects into real Eurostat series. Our rules: F1 0.98 with an external reference, 0.79 without, against 0.12–0.32 for availability-, volume- or timeliness-only checks. Alternative sources include the UNHCR dashboard, SEIS, portal APIs, ANOFM, the Ministry of Education and DGASPC. | an independent test set (Bulgaria, Poland, 3 seeds, 3 noise levels, new scenarios; rules frozen): F1 0.98–0.99, false alarms 0–0.05 with the v2.2 monthly rule chosen on the development set; both sets are built by us from real series |
+| Are definitions, numerator/denominator or coding rules explicit? | card (computation table); codebook §0; methodology audit §1–2; coding sheets | each component has a formula, a denominator (6 statistics, or 7 where IDPs exist; 6 fixed coherence slots), a population-coverage weight and an applicability rule. A taxonomy of 9 statuses separates not applicable, produced but not published, suppressed by rule, unknown and others. | every rule is linked to the test or adversarial scenario that justifies it |
+| Are innovative data approaches and alternative open data sources explored and critically assessed? | pilot §4–6 (EDA, machine learning, text mining); methodology audit §6 (benchmark); methodology page in the app | the benchmark injects defects into real Eurostat series. Our rules: F1 0.98 with an external reference, 0.79 without, against 0.12–0.32 for availability-, volume- or timeliness-only checks. Alternative sources include the UNHCR dashboard, SEIS, portal APIs, ANOFM, the Ministry of Education and DGASPC. | an independent test set (Bulgaria, Poland, 3 seeds, 3 noise levels, new scenarios; rules frozen): F1 0.98–0.99, false alarms 0–0.05 with the monthly rule chosen on the development set; both sets are built by us from real series |
 | Are classifications and scoring rules justified? | methodology audit §2–3 and §5 | analytic proofs of boundedness, monotonicity, duplicate invariance, unknown bounds and manipulation resistance, with counterexamples where variants fail; 17 of 17 automated property tests pass, including an adversarial coverage scenario. The rejected conditional denominator breaks monotonicity on real data (Bulgaria 53.7 → 51.2). Four aggregation rules give the same order. | the 25/50/75 categories and the periodicity-specific lag thresholds are conventions (Sobol: thresholds explain 0% of the variance) |
 | Are EGRISS recommendations (e.g. IRRS/ISRS) and other relevant statistical standards applied appropriately? | codebook §4; rationale | IRRS and IROSS populations; stock, flow and cumulative distinguished; required periodicities (Reg. 862/2007, 2020/851) with periodicity-specific lag thresholds; IDPs (S7) added where they apply; ODIN openness elements; ESS coherence | "citizenship not applicable to temporary protection" is our judgement |
 | Are data gaps, missing evidence, and uncertainty acknowledged and handled transparently? | card ("Limitations"); methodology audit §3–5, §10–11 | unknown ≠ 0 (midpoint 0.5 with bounds 35.1–36.0); Monte Carlo interval; paired country differences on common scenarios; Sobol: weights explain 66–90% of the variance, the choice of statistics 7–32%; open items listed | **inter-coder reliability is not yet established**: two-person coding is prepared in the Validation Lab but not completed |
 | Are protection/confidentiality issues recognized? | codebook (do-no-harm flag); pilot (H5) | contextual risk flag (small cells × granularity × sensitive combinations × differencing). For Romania, 81% of non-zero cells in the asylum sheet are 1–4 persons, in a monthly table of citizenship × sex × age, so the flag is high. Justified suppression is not penalised (property test) | the threshold of 5 is a convention, not a universal standard; the flag is outside the score |
-| Does the team avoid claims that exceed the evidence? | audit report (withdrawn claims); pilot §8; methodology audit §10–11 | withdrawn claims are listed. Post-hoc tests are labelled as such. AI-assisted coding is always labelled. Bulgaria and Poland are preliminary. | the v2 per-statistic codes are AI-assisted extractions and not yet human-checked |
+| Does the team avoid claims that exceed the evidence? | audit report (withdrawn claims); pilot §8; methodology audit §10–11 | withdrawn claims are listed. Post-hoc tests are labelled as such. AI-assisted coding is always labelled. Bulgaria and Poland are preliminary. | the per-statistic codes are AI-assisted extractions and not yet human-checked |
 
 ### 3. Reproducibility and scalability (20%)
 
@@ -61,14 +61,14 @@ All results are an **exploratory test of the indicators and the method**. They a
 |---|---|---|---|
 | Is appropriate evidence available? | evidence register; pilot §0b | every figure traces to a public source with URL, date, HTTP status and SHA-256; 93 project files are fingerprinted and checked in the browser | the licence of the INS census table is unverified |
 | Can the approach reasonably be applied in other countries? | `07_Supporting/` (Bulgaria and Poland; onboarding); methodology audit §6 | the same rules give Bulgaria 43.0 and Poland 68.3. Paired differences: Poland is above both (P = 1.00); Romania and Bulgaria are not ranked (Romania − Bulgaria −7.5, 90% interval −14.8 to 3.0); about 2.5–4 hours per country for one coder; what can be automated is listed | pilots are AI-assisted and preliminary; outside the EU the coherence check needs another external reference (UNHCR Refugee Data Finder) |
-| Is documentation/code/steps sufficient for another analyst to reproduce the result? | `04_Replication/`; in-browser reproduction page | Python and browser engines give identical results (checked automatically); coding sheets v2.2; fresh-clone run tested | tested on Windows only; the code repository becomes public at submission |
+| Is documentation/code/steps sufficient for another analyst to reproduce the result? | `04_Replication/`; in-browser reproduction page | Python and browser engines give identical results (checked automatically); coding sheets; fresh-clone run tested | tested on Windows only; the code repository becomes public at submission |
 
 ### 4. Clarity and presentation (20%)
 
 | Official question | Where it is answered | Evidence | Limitation we state |
 |---|---|---|---|
 | Is the work communicated clearly and convincingly within the time available? | `05_Pitch/` with speaker notes | 17 slides timed to 15:00: one number, one reason, three findings, method, validation, transfer, what institutions can do | no buffer in the timing; to be rehearsed |
-| Is the narrative of the presentation clear, and are the visuals effective? | slides; interactive application | one message per slide; the map, the 22-month IGI vs Eurostat chart, a simulator from 35.5 to 100 with 18 proposals, each naming who acts | the method changed late (v2.2 on 1 December), and one slide explains why |
+| Is the narrative of the presentation clear, and are the visuals effective? | slides; interactive application | one message per slide; the map, the 22-month IGI vs Eurostat chart, a simulator from 35.5 to 100 with 18 proposals, each naming who acts | — |
 
 ### Bonus (max +5): extension to additional dimensions
 
@@ -89,7 +89,7 @@ All results are an **exploratory test of the indicators and the method**. They a
 
 **Weaknesses.**
 - Two-person validation of the coding is not yet complete.
-- The v2 per-statistic codes and the Bulgaria and Poland pilots are AI-assisted and preliminary.
+- The per-statistic codes and the Bulgaria and Poland pilots are AI-assisted and preliminary.
 - Weights and thresholds are normative.
 - The method was revised three times in the last days, for documented reasons; all versions are kept and labelled.
 
@@ -115,9 +115,8 @@ For each sub-criterion, the table gives:
 | Sub-criterion | Likely reason for a deduction | Evidence we have | What would remove it | Status |
 |---|---|---|---|---|
 | 1a · indicators measure inclusion | "6 statistics chosen by the team" | correspondence matrix; IRRS/IROSS populations; S7 rule | review by an EGRISS or UNHCR statistician | open (external) |
-| 1a · indicators measure inclusion | "a file for Ukrainians only was scored as full availability" | coverage weight; adversarial test (2% coverage → 29.0) | — | fixed in v2.2 |
+| 1a · indicators measure inclusion | "a file for Ukrainians only was scored as full availability" | coverage weight; adversarial test (2% coverage → 29.0) | — | fixed |
 | 1b · distinct from other dimensions | "D5 correctness is production quality" | decision tree; produced-not-published status | external review | argued, not tested |
-| 2a · explicit rules | "rules keep changing" | v1 to v2.2 kept and labelled; each change linked to its test | — | documented |
 | 2a · explicit rules | "nested penalties double-count" | audit §2.1: hierarchical structure, defect-to-component table; the conditional alternative fails monotonicity | — | answered |
 | 2b · innovative approaches | "the benchmark is self-made" | independent test set with frozen rules; limits stated | a benchmark on real, independently found defects | partly answered |
 | 2c · justified scoring | "thresholds are arbitrary" | periodicity-specific thresholds; Sobol 0% for thresholds | — | conventions, stated |
@@ -130,6 +129,5 @@ For each sub-criterion, the table gives:
 | 3b · other countries | "Bulgaria and Poland are AI-assisted" | same rules; paired differences | task P | open |
 | 3b · other countries | "outside the EU there is no Eurostat reference" | non-EU periodicity default; UNHCR reference | a non-EU pilot | open |
 | 3c · reproducible | "Windows only; repository private" | in-browser reproduction; identical Python and JS results | make the repository public; one Linux run | open (user, at submission) |
-| 4a · clear within time | "too many numbers" | one headline, one interval, one path | rehearse with the v2.2 numbers | open (team) |
-| 4b · narrative and visuals | "the headline moved from 43.7 to 35.5" | one slide explains the correction | rehearsal | open (team) |
+| 4a · clear within time | "too many numbers" | one headline, one interval, one path | rehearse with the final numbers | open (team) |
 | Bonus | "Participation not computed" | stated: no records collected | — | stated |

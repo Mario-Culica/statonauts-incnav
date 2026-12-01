@@ -2,6 +2,15 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 35.5.*
 
+## 2026-12-02 (night) · Only the published method in the app and the reports
+
+- The app and the reports no longer name method versions or show earlier scores. Every page and report describes one method and one result: Romania 35.5 (90% interval 19.2–51.4), Bulgaria 43.0, Poland 68.3.
+- `metodologie.html`: the component cards now show the published rules and Romania's values (they showed the first specification). `analiza.html` (rebuilt by `scripts/build_analysis.py`): part II, the H7 sensitivity and part VI now use the published method; the old aggregation table and recommendation gains were removed.
+- `reproducere.html` runs 4 checks (scores and bounds for three countries, monotonicity, the coding sheet alone, SHA-256); the checks of the first engine were removed. `pilot.html`, `audit.html`, `incnavx.html`, the assistant and the country sheets were cleaned the same way.
+- Reports cleaned: 1b, 2b, 3, 3b (EN and RO), 4, 5, CODEBOOK (the first specification, §2, removed; the worked example is now §2), JURY_DEFENCE (52 questions), JURY_GUIDE_SCORING_MAP, FINAL_SCORING_MATRIX, PILOT_INTERNATIONAL, POINT_LOSS_REGISTER, REPRODUCIBILITY_REPORT, ONBOARDING, INCNAVX (EN and RO), README.
+- Kept unchanged, because they are dated records: this changelog, `CHANGELOG.md`, `METHODOLOGY_AUDIT_V2*.md`, `AUDIT_REPORT.md`, `FINAL_REVIEW.md`, `TEST_EXECUTION_REPORT.md`. File and script names (`analysis/v2/`, `metodologie_v2.py`, `team4-engine-v2.js`) are unchanged so that every command still runs.
+- Checks: figures 0 problems, page errors 0 problems, reproduction 4/4, sheet scorer 5/5, IncNav-X 35/35, properties 17/17.
+
 ## 2026-12-02 (evening) · Design refresh of the site (no change to content or figures)
 
 - `modern.css`: the decorative layer (animated gradient borders, glows, hover lifts, blurred reveal, pill menu) is replaced by a quieter style: flat surfaces with hairline borders, 8–10 px corners, tabular figures, a plain text menu with an underline marker.

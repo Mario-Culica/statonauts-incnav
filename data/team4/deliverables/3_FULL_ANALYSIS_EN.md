@@ -1,7 +1,7 @@
 # Romania pilot: full analysis
 **UNHCR Datathon 2026 · Statonauts (Team 4) · IncNav – Data Dissemination**
 
-This is an exploratory test of the indicators and the method on public evidence. It is not an official IncNav assessment or classification of Romania. All scores use **methodology v2.2** (1 Dec 2026); values come from `analysis/v2/rezultate_v2.json` and `analysis/v2/coduri_v2.json`. Earlier versions are in Appendix A. Data accessed 24–30 Nov 2026.
+This is an exploratory test of the indicators and the method on public evidence. It is not an official IncNav assessment or classification of Romania. Values come from `analysis/v2/rezultate_v2.json` and `analysis/v2/coduri_v2.json`. Data accessed 24–30 Nov 2026.
 
 ## 1. Result
 
@@ -25,7 +25,7 @@ This is an exploratory test of the indicators and the method on public evidence.
 - decisions appear once in 8 expected quarters (PDF, about 105 days after the year);
 - stateless persons appear only in the 2021 census;
 - few statistics carry breakdowns;
-- the structured asylum file covers only 38.5% of applicants (Ukrainians), and the temporary-protection file counts permits issued, not the stock. v2.2 credits a release only for the share of the population it covers.
+- the structured asylum file covers only 38.5% of applicants (Ukrainians), and the temporary-protection file counts permits issued, not the stock. The method credits a release only for the share of the population it covers.
 
 **Uncertainty.** About 90% of the variance of Romania's score comes from the weights between I1, I2 and I3 (Sobol total index 0.90), 7% from the choice of statistics, and none from the lag thresholds. Other aggregation rules keep Romania "low": geometric mean 29.0, Mazziotta–Pareto 25.1.
 
@@ -107,7 +107,7 @@ Each core statistic was coded from archived national releases (`analysis/v2/codu
 10. **Headline totals are coherent, but figures are fragmented.** Our NLP audit extracted 103 figures:
     - all 10 that can be compared with Eurostat are within 5%;
     - 49 describe a subgroup or another country, and 28 a partial period or no year, mostly with no total alongside;
-    - hand validation on 40 cases: value precision 85% (CI 71–93%), audit decision 97.5%. The sample was coded on an earlier version of the rules and the second coder was AI-assisted; class imbalance is strong (28 of 40 “not comparable”), so we also report balanced accuracy (0.99) and PABAK (0.75 for value correctness, κ = 0.25). Fresh human validation on the current rules is pending.
+    - hand validation on 40 cases: value precision 85% (CI 71–93%), audit decision 97.5%. The sample was coded on a preliminary set of rules and the second coder was AI-assisted; class imbalance is strong (28 of 40 “not comparable”), so we also report balanced accuracy (0.99) and PABAK (0.75 for value correctness, κ = 0.25). Fresh human validation on the current rules is pending.
 11. **Policy documents rarely say where their numbers come from.** Four national policy documents contain 24 statistical statements on displaced and stateless people. Only 3 name a source, and none cites Eurostat. An earlier finding that attribution fell from 56% to 8% between the two strategies was **withdrawn**: second coding showed the rule had counted “Responsabil: MAI prin IGI” as a source (κ = 0).
 12. **Scalable at zero cost.** The automatable parts of D1, D2, D3 and D5 ran on 31 countries via data.europa.eu:
     - Romania is 2nd on volume (424 datasets) and 6th on coverage, but 4th-lowest of 21 on metadata quality (12% of datasets at MQA “good”, against a median of 92%);
@@ -126,8 +126,8 @@ H1 was formulated after we had looked at the data, so it is a post-hoc test. Its
 | H3b | Monthly files are more regular | Fisher exact | 27/27 vs 83/97 | 0.077 | Not significant after Holm |
 | H4 | IGI ≠ Eurostat beyond rounding (2024) | deterministic rounding bound (z-test historical) | +67 > ±24 bound | – (arithmetic) | Supported |
 | H5 | Small cells unprotected | Wilson; Fisher CA vs PT | 81% of non-zero asylum cells | binomial vs 0 not meaningful | Supported descriptively (screening flag) |
-| H6 | Source attribution fell (Data Use) | Fisher; Newcombe CI | v1 rule invalid (κ = 0); corrected rule: 0/1 → 3/15 | 1.0 | **Withdrawn** |
-| H7 | What drives the score (v2.2) | Monte Carlo (20,000 draws); Sobol indices | weights total effect 0.90, choice of statistics 0.07, lag thresholds 0.00; P(score ≥ 50) = 0.07 | – | Descriptive |
+| H6 | Source attribution fell (Data Use) | Fisher; Newcombe CI | initial rule invalid (κ = 0); corrected rule: 0/1 → 3/15 | 1.0 | **Withdrawn** |
+| H7 | What drives the score | Monte Carlo (20,000 draws); Sobol indices | weights total effect 0.90, choice of statistics 0.07, lag thresholds 0.00; P(score ≥ 50) = 0.07 | – | Descriptive |
 
 ## 6. Exploratory analysis (context for the indicators)
 
@@ -174,7 +174,7 @@ We ran an exploratory convergent and discriminant validity check across 30 count
 
 ## 10. Recommendations for Romania, ranked by contribution to the score
 
-Each proposal is applied to Romania's real codes and re-scored with the v2.2 engine. The table gives the exact Shapley value of each proposal on the score (`analysis/incnav_x/results/twin.json`): its average contribution over all orders in which the proposals could be adopted. The values add up to 64.5 = 100 − 35.5. They are simulations on the coding model, not causal effects. The cumulative path in the order of the policy page is 35.5 → 86.3 (first 12) → 92.7 (14) → 100 (18).
+Each proposal is applied to Romania's real codes and re-scored with the scoring engine. The table gives the exact Shapley value of each proposal on the score (`analysis/incnav_x/results/twin.json`): its average contribution over all orders in which the proposals could be adopted. The values add up to 64.5 = 100 − 35.5. They are simulations on the coding model, not causal effects. The cumulative path in the order of the policy page is 35.5 → 86.3 (first 12) → 92.7 (14) → 100 (18).
 
 | # | Who | Proposal | Type | Shapley (points) |
 |---|---|---|---|---|
@@ -203,7 +203,7 @@ Only one proposal needs new data collection (disability). Three are new tabulati
 
 ## 11. What the pilot changed in the method
 
-| Evidence from the pilot | Change in v2.2 |
+| Evidence from the pilot | How the method answers it |
 |---|---|
 | A structured file silently covers a subpopulation (H1, M1) | D5 scores population and concept as *correct*, not just present; each release is credited by the share of the population it covers (38.5% here) |
 | The same figure has two definitions (H2, E10) | D5 concept = partial; the D6 slot scores 0 as "not comparable", not as an error |
@@ -235,7 +235,7 @@ These withdrawals are part of the method:
 - **Coding judgement:** partial codes are varied in the Monte Carlo (0.25–0.75). A second, AI-assisted coding pass on the NLP sample (not a second human) gives Cohen's κ = 1.0 on the year, 0.66 on the audit decision and 0.25 on “value correct”, a criterion the two coders read differently. On H6 the second coding invalidated the attribution rule (finding 11). A human coder on fresh samples remains the recommended check.
 - **Portal coverage:** cross-country measures depend on what each country harvests into data.europa.eu, and 8 countries have no matching dataset there.
 - **Census concept:** the Census measures statelessness by self-declaration, which differs from the IROSS concept.
-- **No large language models in the NLP extraction:** the extraction rules are public and reproducible offline. Separately, the v2 per-statistic codes and the second coding pass were AI-assisted, which is stated everywhere.
+- **No large language models in the NLP extraction:** the extraction rules are public and reproducible offline. Separately, the per-statistic codes and the second coding pass were AI-assisted, which is stated everywhere.
 - **No status proxies:** Ukrainian citizenship is never used as a proxy for protection status.
 
 ## 14. Reproducing this analysis
@@ -244,15 +244,15 @@ The raw data are not in git; `data/team4/DATE_BRUTE.md` explains where they are 
 
 | What | Command (from the repository root) | Expected |
 |---|---|---|
-| v2.2 scores | `cd data/team4 && python analysis/v2/metodologie_v2.py` | Romania 35.5, Bulgaria 43.0, Poland 68.3 in `analysis/v2/rezultate_v2.json` |
-| Tests, EDA, ML, NLP, 31 countries, validity, accessibility (and the v1 baseline) | `bash data/team4/run_all.sh` | v1 baseline 49.8; outputs in `data/team4/analysis/*/` |
+| Scores | `cd data/team4 && python analysis/v2/metodologie_v2.py` | Romania 35.5, Bulgaria 43.0, Poland 68.3 in `analysis/v2/rezultate_v2.json` |
+| Tests, EDA, ML, NLP, 31 countries, validity, accessibility | `bash data/team4/run_all.sh` | outputs in `data/team4/analysis/*/` |
 | The app | `python -m http.server 8765 --bind 127.0.0.1`, then open http://127.0.0.1:8765/ | the Analysis page (`analiza.html`) shows the analysis with all charts |
 
 Tested with Python 3.12.10 on Windows 11 (Python ≥ 3.9 required; packages pinned in `data/team4/analysis/requirements.txt`). The figure files in `analysis/*/` carry Romanian labels; Romanian versions of this report are in `ro/`.
 
 | Part | Script | Outputs |
 |---|---|---|
-| Scores v2.2, diagnostics, Monte Carlo, Sobol | `analysis/v2/metodologie_v2.py` | `analysis/v2/` |
+| Scores, diagnostics, Monte Carlo, Sobol | `analysis/v2/metodologie_v2.py` | `analysis/v2/` |
 | Hypothesis tests H1–H7 | `analysis/statistica.py` | `analysis/statistica/` |
 | Exploratory analysis E1–E10 | `analysis/eda.py` | `analysis/eda/` |
 | Machine learning M1–M4 | `analysis/ml.py` | `analysis/ml/` |
@@ -263,40 +263,3 @@ Tested with Python 3.12.10 on Windows 11 (Python ≥ 3.9 required; packages pinn
 | Proposal simulations (Shapley) | `analysis/incnav_x/integrate.py` | `analysis/incnav_x/results/twin.json` |
 
 ---
-
-## Appendix A. Development history (v1 baseline)
-
-Each version was triggered by a written test or an adversarial scenario (`METHODOLOGY_AUDIT_V2.md`, `CHANGELOG_EN.md`). The tests and findings above do not depend on the version.
-
-| Version | Date | Romania | Bulgaria | Poland | What changed |
-|---|---|---|---|---|---|
-| v1 | 24 Nov | 49.8 | 53.4 | 76.5 | mean of 7 components, D3 capped at D1 (54.6 without the cap) |
-| v2 | 30 Nov | 45.7 | 44.0 | 69.8 | one defect, one component; D3 and D4 per statistic; mean of 3 indicators |
-| v2.1 | 1 Dec | 43.7 | 43.0 | 68.3 | D6 on 6 fixed slots; unknown = 0.5 |
-| **v2.2** | 1 Dec | **35.5** | **43.0** | **68.3** | coverage weighting; thresholds by periodicity; S7 rule |
-
-**v1 results at a glance.**
-
-| | D1 Availability | D2 Open format | D3 Timeliness | D4 Disaggregation | D5 Metadata | D6 Coherence | D7 Findability | **Dimension** |
-|---|---|---|---|---|---|---|---|---|
-| Score | 67 | 25 | 67 (computed 100, capped at D1) | 30 (+ flag) | 64 | 46 | 50 | **49.8** |
-| Category | High | Low | High | Low | High | Low | High | **Low, on the threshold (P(high or above) = 0.50)** |
-
-Under v1 the Monte Carlo gave a 90% interval of 39.7–58.8; the weight on D2 moved the score most (Spearman ρ = −0.55), then D4 (ρ = −0.45). Without the cap the score would have been 54.6 (41.5–69.2), driven by D3 (ρ = 0.72).
-
-**Robustness variants requested in review (29.11.2026, v1).** Script: `analysis/robustete/variante_recenzent.py`, full tables in `analysis/robustete/ROBUSTNESS_VARIANTS_EN.md`. Most of these variants were later built into v2. Bulgaria and Poland are preliminary, AI-assisted codes.
-
-| Variant | Romania | Bulgaria | Poland | Reading |
-|---|---|---|---|---|
-| Headline (mean of 7) | 49.8 | 53.4 | 76.5 | — |
-| D3 per statistic (D3*), unknown timeliness = 0 / 0.5 / 1 | 45.1 / 47.5 / 49.8 | — | — | timeliness measured only for S1 and S5; the v1 headline was the optimistic end |
-| D2 split: machine-readable / complete | 50.0 / 0.0 | 33.3 / 33.3 | 83.3 / 66.7 | D2 = their mean; as 8 components: 46.7 · 50.9 · 76.3 |
-| D2c open reuse licence of structured statistics | 66.7–100 | 0 | 50 | moved into D2 in v2 |
-| D6 on a common benchmark (asylum 2024, 2025, stateless census vs UNHCR) | 50.0 → 50.4 | 66.7 → 50.4 | 66.7 → 74.6 | the stateless check compares different concepts |
-| D6 on the two asylum checks only | 75.0 → 54.0 | 100 → 55.2 | 100 → 79.3 | order unchanged |
-| D7 without “the NSO publishes” | 50.0 → 49.8 | 50.0 → 53.4 | 80.0 → 77.3 | institution-neutral findability (adopted in v2) |
-| Mean of the 3 indicators | 50.7 | 53.2 | 76.3 | adopted in v2 |
-| Geometric mean of 7 / of 3 | 46.9 / 50.4 | 51.3 / 53.2 | 76.1 / 76.2 | — |
-| Lowest indicator | 45.2 | 50.0 | 71.6 | — |
-
-**v1 recommendation gains.** Under v1, 14 fixes took Romania from 49.8 to 100 (the first 12 to 97.1). The largest single gains were the protection stock and pending cases (+7.1 each) and asylum applications for all citizenships (+5.5). Section 10 replaces this table with exact Shapley values on v2.2.

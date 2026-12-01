@@ -4,7 +4,7 @@ Team **Statonauts** (Team 4), UNHCR Datathon 2026 “Counted in”. IncNav dimen
 
 **The question:** can someone find out, from public sources, how many refugees, asylum seekers, beneficiaries of temporary protection and stateless persons live in a country, and how they live?
 
-## The result (methodology v2.2, 1 December 2026)
+## The result
 
 **Romania scores 35.5 out of 100: “low”.**
 - 90% interval: 19.2–51.4.
@@ -15,7 +15,6 @@ Team **Statonauts** (Team 4), UNHCR Datathon 2026 “Counted in”. IncNav dimen
 
 **Why the score is low:** the data exist, but they reach the public mostly through international channels. A diagnostic outside the score compares the channels on the same 13 statistics: **48** for the national channel, **66** for the international one (Eurostat, UNHCR).
 
-**Version history:** v1 49.8 (interval 39.7–58.8) → v2 45.7 → v2.1 43.7 → **v2.2 35.5 (current)**. The earlier versions are kept and labelled. v1 is still the baseline of the original pipeline (`team4-engine.js`, `run_all.sh`).
 
 The source of truth for every v2.2 figure is `data/team4/analysis/v2/rezultate_v2.json`.
 
@@ -72,13 +71,12 @@ Other pages:
 
 The raw data are not in git. [`data/team4/DATE_BRUTE.md`](data/team4/DATE_BRUTE.md) explains where they are and how to get them.
 
-1. **The original pipeline (v1 baseline):** `bash data/team4/run_all.sh`. It rebuilds the evidence inventory, the D1–D7 components, the statistical tests, EDA, ML, NLP, the 31-country comparison, the app data and the notebook. It needs Python ≥ 3.9 and `data/team4/analysis/requirements.txt`. It was tested on Windows 11 with Python 3.12.10. Expected Romania result: v1 baseline 49.8.
-2. **Methodology v2.2 (primary):** from `data/team4/`, run `python analysis/v2/metodologie_v2.py`. It writes `analysis/v2/rezultate_v2.json`. Expected: Romania 35.5, Bulgaria 43.0, Poland 68.3.
+1. **The evidence pipeline:** `bash data/team4/run_all.sh`. It rebuilds the evidence inventory, the D1–D7 components, the statistical tests, EDA, ML, NLP, the 31-country comparison, the app data and the notebook. It needs Python ≥ 3.9 and `data/team4/analysis/requirements.txt`. It was tested on Windows 11 with Python 3.12.10.
+2. **The score:** from `data/team4/`, run `python analysis/v2/metodologie_v2.py`. It writes `analysis/v2/rezultate_v2.json`. Expected: Romania 35.5, Bulgaria 43.0, Poland 68.3.
 3. **IncNav-X:** `python data/team4/analysis/incnav_x/integrate.py`, then `python tests/test_incnavx.py` (35 of 35 tests pass). The end-to-end test, `python scripts/e2e_incnavx.py`, copies the inputs to a clean, short temporary path, reruns `integrate.py` and the tests, and compares the results. Its last result is in `data/team4/analysis/incnav_x/results/e2e.json`: exit 0, identical results for RO, BG and PL.
 4. **Other checks:**
-   - `node --test tests/team4.test.cjs`: the v1 app engine.
+   - `node --test tests/team4.test.cjs`: the app engines and the SHA-256 register.
    - `python tests/test_v2_proprietati.py`: 17 property tests on synthetic test countries (needs the local server on port 8770).
-   - `node scripts/sensibilitate_plafon_odin.js`: the v1 Monte Carlo without Python.
    - `python scripts/verify_app_figures.py`: checks the figures shown in every app page against the result files. It reports v2.2 headline values that do not match `rezultate_v2.json`, older values shown without a version label, and leftover Romanian text. It needs the local server on port 8770 (`python validare/server.py`) and Playwright; Edge by default, or `VERIFY_BROWSER=chrome` / `chromium` on macOS and Linux (also for `check_pages_errors.py` and `tests/test_v2_proprietati.py`). The exit code is 1 if it finds a problem.
    - `python tests/test_score_coding_sheet_v2.py`: the coding-sheet scorer reproduces Romania, Bulgaria and Poland exactly.
    - The coding sheet `data/team4/analysis/v2/coding_sheet_v2_RO_BG_PL_ai_assisted.csv` is the authority for the v2.2 codes: `metodologie_v2.py` applies any code edited there and prints the change.
@@ -92,7 +90,7 @@ The raw data are not in git. [`data/team4/DATE_BRUTE.md`](data/team4/DATE_BRUTE.
 | `*.html`, `*.js`, `*.css` (root) | the web app |
 | `team4-engine.js`, `team4-engine-v2.js` | the scoring engines: v1 baseline and v2.2 |
 | `data/team4/` | data, analyses, results and deliverables |
-| `data/team4/analysis/` | the Python analyses; `v2/` holds methodology v2.2, `incnav_x/` the IncNav-X prototype |
+| `data/team4/analysis/` | the Python analyses; `v2/` holds the scoring method, `incnav_x/` the IncNav-X prototype |
 | `data/team4/deliverables/` | the deliverables in English (dimension card, rationale, analysis, replication, codebook, audit, jury material) |
 | `data/team4/deliverables/ro/` | the Romanian versions of the deliverables |
 | `data/team4/_evidenta/` | the evidence inventory (333 records) and its build script |
@@ -100,7 +98,7 @@ The raw data are not in git. [`data/team4/DATE_BRUTE.md`](data/team4/DATE_BRUTE.
 | `recodare/` | the independent recoding sheet and `kappa_recodare.js` |
 | `validare/` | the Human Validation Lab (do not edit `validare/adnotari/` by hand) |
 | `deck/` | the pitch (EN and RO), slide sources and the rehearsal notes |
-| `docs/` | the earlier full documents (RO and EN), written for v1 |
+| `docs/` | background documents (RO and EN) |
 | `scripts/` | build and check scripts, including `verify_app_figures.py` (figures shown against the results) and `check_pages_errors.py` (JavaScript errors, console errors and failed requests on every page) |
 | `tests/` | the automated tests and their result files |
 | `_legacy/app_ro_2026-12-01/` | a backup of the Romanian app, before the English translation |
@@ -113,7 +111,7 @@ The raw data are not in git. [`data/team4/DATE_BRUTE.md`](data/team4/DATE_BRUTE.
 - A Romanian backup of the app is in `_legacy/app_ro_2026-12-01/`.
 - Changes are logged in `data/team4/deliverables/CHANGELOG_EN.md`. Scores in older entries are historical.
 
-## The method in brief (v2.2)
+## The method in brief
 
 - **6 core statistics** (S1–S6): asylum applications, first-instance decisions, pending cases, the international protection stock, temporary protection, stateless persons. This is an operational selection informed by EGRISS IRRS and IROSS, not an official EGRISS list. IDPs (S7) count where they exist; not in Romania.
 - **7 components, 3 indicators:**
@@ -137,18 +135,18 @@ IncNav-X extends the Data Dissemination dimension with six modules: Knowledge Gr
 - The app: `incnavx.html`.
 - The code: `data/team4/analysis/incnav_x/`.
 - The documentation: `data/team4/deliverables/INCNAVX_EN.md`.
-- The headline score stays v2.2 (Romania 35.5). IncNav-X does not replace it.
+- The headline score stays the published one (Romania 35.5). IncNav-X does not replace it.
 - The user-centred measure U is a model. It is not calibrated, and no user data have been collected yet.
 
 ## Limits
 
-- **AI-assisted coding:** the code and the documents were written with AI assistance. The v2.2 per-statistic codes were extracted from the archived files with AI assistance. The Bulgaria and Poland codes are preliminary and AI-assisted.
+- **AI-assisted coding:** the code and the documents were written with AI assistance. The per-statistic codes were extracted from the archived files with AI assistance. The Bulgaria and Poland codes are preliminary and AI-assisted.
 - **Pending human validation:** two-coder checks, the NLP validation and the Data Use validation are prepared, not done. No validation is complete. The tasks are listed in `OUTSTANDING_VALIDATION.md` and in the Human Validation Lab.
 - **Uncalibrated U model:** the IncNav-X user measure U is a model with no user data yet.
 - **Not an official assessment:** the Romania result is an exploratory test of the method, not an official IncNav assessment or a ranking.
 - **Simulated and synthetic material:** the intervention path is simulated on the real codes. Costs and durations are hypothetical. The test countries are synthetic.
 - **Point in time:** the figures are valid for the evidence of 24 November–1 December 2026.
-- **Tested environment:** the full pipeline with raw data on Windows 11 with Python 3.12.10. Everything that needs no raw data (v2.2 scores, all tests, every page) runs in CI on Linux with Python 3.9 and 3.12, Node and Chromium (`.github/workflows/checks.yml`), and was also run on macOS with Python 3.9.
+- **Tested environment:** the full pipeline with raw data on Windows 11 with Python 3.12.10. Everything that needs no raw data (scores, all tests, every page) runs in CI on Linux with Python 3.9 and 3.12, Node and Chromium (`.github/workflows/checks.yml`), and was also run on macOS with Python 3.9.
 
 ## Data sources and licences
 

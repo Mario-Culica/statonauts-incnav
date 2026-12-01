@@ -2,7 +2,7 @@
 
 *English translation of `3b_ANALIZA_STATISTICA_RO.md`.*
 
-> **Methodology note.** The hypothesis tests H1–H6 test facts about the published data, so they do not depend on the scoring method. Only H7 (sensitivity of the score) and the D3 remark under H3 depend on it: they are kept here on the **v1 baseline** (49.8). For the current method, v2.2, the equivalent is the Monte Carlo and Sobol analysis: Romania 35.5, 90% interval 19.2–51.4, P(≥ 50) = 0.07; the weights between the three indicators explain about 90% of the variance, the choice of statistics 7%, the lag thresholds none (`analysis/v2/rezultate_v2.json`, `3_FULL_ANALYSIS_EN.md` §1 and §5).
+> **Methodology note.** The hypothesis tests H1–H6 test facts about the published data, so they do not depend on the scoring method. Only H7 (sensitivity of the score) and the D3 remark under H3 depend on it; they use the published method: Romania 35.5, 90% interval 19.2–51.4, P(≥ 50) = 0.07; the weights between the three indicators explain about 90% of the variance, the choice of statistics 7%, the lag thresholds none (`analysis/v2/rezultate_v2.json`, `3_FULL_ANALYSIS_EN.md` §1 and §5).
 
 > **Indicator structure.** The score comes from 3 indicators: I1 Availability and findability (D1, D7), I2 Open, documented format (D2, D5, D6), I3 Timeliness and detail (D3, D4). The tests below work on the 7 components D1–D7.
 
@@ -27,10 +27,10 @@ It runs in the project's virtual environment, with numpy 2.0, scipy 1.13, statsm
 | H3b | Monthly publication is more regular | exact Fisher | p = 0.026; p_Holm = 0.077 | **Not significant after Holm** |
 | H4 | IGI annual totals differ from Eurostat beyond the rounding error | deterministic rounding bound | 2023 (+57) and 2024 (+67) exceed the maximum possible bound (±24 on integer values) | **Confirmed** for 2023–2024 (deterministic argument) |
 | H5 | IGI files publish unprotected small cells (1–4 persons) | Wilson; Fisher | 81% of the non-zero cells in the CA sheet | **Confirmed descriptively** (a screening flag, not a demonstrated risk) |
-| H6 | (Data Use) Source attribution fell from SNI 2021–2024 to SNI 2026–2030 | exact Fisher; Newcombe CI | v1 rule invalidated by double coding (κ = 0); v2 rule: 0/1 → 3/15 | **Withdrawn** |
-| H7 | Which component determines the dimension category (v1) | Dirichlet Monte Carlo; Spearman ρ; analytical moments | with the ODIN cap: D2 (ρ = −0.59) and D4 (ρ = −0.46); P(score ≥ 50) = 0.51 | The v1 category is on the threshold; the weights explain ~95% of the variation (v1 baseline; v2.2: weights explain ~90% of the variance, P(≥ 50) = 0.07) |
+| H6 | (Data Use) Source attribution fell from SNI 2021–2024 to SNI 2026–2030 | exact Fisher; Newcombe CI | initial rule invalidated by double coding (κ = 0); corrected rule: 0/1 → 3/15 | **Withdrawn** |
+| H7 | What drives the dimension score | Sobol indices (4,096 draws per matrix) | weights total effect 0.90, choice of statistics 0.07, lag thresholds 0.00; P(score ≥ 50) = 0.07 | The category “low” is robust; we report the profile next to the score |
 
-> **Updated at the audit of 28.11.2026.** All figures below were reproduced with Python 3.12 on the snapshot of 24.11.2026 (`analysis/audit/reproducere_comparatie.json`). The corrections to the earlier version are in `deliverables/AUDIT_REPORT.md`; the earlier version is kept in `_legacy/2026-11-27_inainte_de_audit/deliverables/`. Tests H1–H6 were formulated after a first look at the data, so they are **post-hoc**; the Holm correction does not remove this bias.
+> **Updated at the audit of 28.11.2026.** All figures below were reproduced with Python 3.12 on the snapshot of 24.11.2026 (`analysis/audit/reproducere_comparatie.json`). The corrections made at the audit are in `deliverables/AUDIT_REPORT.md`. Tests H1–H6 were formulated after a first look at the data, so they are **post-hoc**; the Holm correction does not remove this bias.
 
 ---
 
@@ -129,13 +129,13 @@ It runs in the project's virtual environment, with numpy 2.0, scipy 1.13, statsm
 - **Regularity (H3b):**
   - The weekly series covers 83 of 97 weeks (85.6%, CI [77%; 91%]).
   - The monthly series covers 27 of 27 months.
-  - Fisher p = 0.026; after the Holm correction on the family of 8 tests, p = 0.077 (not significant at α = 0.05). The earlier version of the report gave 0.051, from a smaller family; the correct value is the one in `statistica/teste_primare_holm.csv`.
+  - Fisher p = 0.026; after the Holm correction on the family of 8 tests, p = 0.077 (not significant at α = 0.05). The value is the one in `statistica/teste_primare_holm.csv`.
 - **Batch uploads:** in the weekly regime, 3.8 datasets on average were uploaded on the same date, that is, 83 datasets on only 22 distinct dates.
 
 **Interpretation:**
 - **We have no evidence that publication became faster**, but no evidence that the speed is the same either: the result is inconclusive. The claim “faster after 2024” must be removed.
 - Regularity looks better, but the difference does not stay significant after Holm.
-- For component D3 (v1), the computed value of 100 rests on a single monthly series. That is why it entered the v1 score capped at D1 (66.7). Calculation variants (audit): mean over releases 97.2; mean over all 6 applicable series 50 (score 47.5, still “low”). In v2.2, D3 is computed per statistic, with lag thresholds by periodicity: D3 = 12.5.
+- D3 is computed per statistic, weighted by the population each release covers, with lag thresholds by periodicity: D3 = 12.5. A single fast monthly series that covers only Ukrainian applicants cannot make the whole component high.
 
 ![H3](../analysis/statistica/H3_actualitate.png)
 
@@ -227,31 +227,24 @@ For temporary protection:
   - SNI 2026–2030 has 15, of which 3 have a source;
   - the AMIF National Programme has 8, with no source.
 - The strategies cannot be compared. The remaining conclusion is that policy documents use few figures about these populations and rarely say where they come from.
-- The v2 rule was adjusted on the same sample, so a new, human-coded sample is needed.
+- The corrected rule was adjusted on the same sample, so a new, human-coded sample is needed.
 
 ![H6](../analysis/statistica/H6_data_use.png)
 
 ---
 
-## H7. Sensitivity of the dimension score (v1 baseline)
+## H7. Sensitivity of the dimension score
 
-*This section was computed on v1 (49.8). The v2.2 equivalent is the Monte Carlo and Sobol analysis in `METHODOLOGY_AUDIT_V2.md` §5: 90% interval 19.2–51.4, P(≥ 50) = 0.07, with the indicator weights as the largest source of variance (Sobol total effect 0.90 for Romania).*
+**Method:** Sobol global sensitivity analysis (Saltelli 2010 for first-order indices, Jansen 1999 for total indices), 4,096 draws per matrix, seed 2026. Seven factors: the weights of the three indicators (one Dirichlet(1) group), the lag thresholds, the D6 tolerance, the partial codes, the unknown codes, the choice of statistics and the choice of D6 checks (`analysis/v2/metodologie_v2.py`, `analysis/v2/rezultate_v2.json`).
 
-**Method:** we generated 20,000 sets of Dirichlet(1,…,1) weights and computed the Spearman correlation between the weight of each component and the dimension score.
-
-**Results (with the ODIN cap on D3, regenerated at the audit):**
-- P(score ≥ 50, that is “high”) = 0.51; 5–95% interval: [40.0; 58.7] (statistica.py). The main simulation in pipeline.py, which also varies the thresholds and the partial codes, gives [39.7; 58.9] and P = 0.50.
-- **Analytical check:** for Dirichlet(1,…,1) weights, the mean score is exactly the mean of the components (49.84), and the standard deviation is √(Σ(dᵢ − d̄)²/(K(K+1))) = 5.67; the simulation gives 5.69.
-- The components that pull the score **down** are D2 (ρ = −0.59) and D4 (−0.46); those that push it up are D1 (+0.39), D3 (+0.38) and D5 (+0.34).
-- The weights explain about 95% of the score variation; partial coding, about 3%.
-- The threshold matters: P(score ≥ 47.5) = 0.67, P(score ≥ 52.5) = 0.34.
+**Results (Romania):**
+- Score 35.5; 90% interval 19.2–51.4; P(score ≥ 50, that is “high”) = 0.07.
+- The weights of the three indicators explain about 90% of the variance (total index 0.90); the choice of statistics about 7%; the lag thresholds and the D6 tolerance almost nothing.
+- Unknown codes move the score only between 35.1 and 36.0.
 
 **Interpretation:**
-- Spearman correlations are not independent causal contributions (Dirichlet weights sum to 1).
-- With the cap, D3 no longer dominates. The v1 category stays on the threshold, so we report the **profile** (3 indicators, 7 components), not only the category. The interval is one of methodological uncertainty, not a statistical confidence interval.
-- **History:** without the cap, the same simulation gave P = 0.70, ρ(D3) = +0.72 and [41.9; 68.9]; in the pipeline, 0.68 and [41.5; 69.2]. The two figures come from different simulations (statistica.py weights only; pipeline.py weights, thresholds and codes) and cannot be compared directly.
-
-![H7](../analysis/statistica/H7_sensibilitate.png)
+- The category is robust: Romania stays “low” in 93% of the draws, and other aggregations (geometric mean 29.0, Mazziotta–Pareto 25.1) also keep it “low”.
+- Because the weights dominate, we report the **profile** (3 indicators, 7 components) next to the score. The interval is one of methodological uncertainty, not a statistical confidence interval.
 
 ---
 

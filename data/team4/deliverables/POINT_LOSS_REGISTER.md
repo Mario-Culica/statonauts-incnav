@@ -11,9 +11,9 @@ Where a demanding judge could still take points off, what we have done and what 
 | R1 | Robustness (35) | single human coding; second pass AI-assisted | disclosed everywhere; Validation Lab ready (task E, two blind coders, adjudication, κ/α/AC1) | **two human codings** | team (A + B) 👤 |
 | R2 | Scalability (20) | pilot countries coded with AI assistance only | Bulgaria and Poland coded with the unchanged codebook (`PILOT_INTERNATIONAL.md`, `pilot.html`); onboarding template | human check of the pilot cells | team 👤 |
 | R3 | Robustness (35) | NLP extraction not validated by humans (0 of 113 sampled sentences extracted) | reported as a finding, not hidden; tasks A–D prepared | tasks A–D | team 👤 |
-| R4 | Robustness (35) | thresholds 25/50/75 are conventions | classified in `CODEBOOK.md` §3; v2.2 reports P(≥ 50) directly (Romania 0.07, “low”); v1 sat on a threshold, said openly | — | — |
+| R4 | Robustness (35) | thresholds 25/50/75 are conventions | classified in `CODEBOOK.md` §3; the score reports P(≥ 50) directly (Romania 0.07, “low”) | — | — |
 | R5 | Conceptual (25) | D1 overlaps with Production | decision tree and rule in `CODEBOOK.md` §5; for Romania S3/S4 are produced (sent to Eurostat) | one line in the pitch | speaker |
-| R6 | Robustness (35) | unknown evidence (v1 scored it 0 after retry) | v2.2: unknown = 0.5 with bounds 35.1–36.0; Monte Carlo interval 19.2–51.4 (v1: 39.7–58.8, bounds 48.7–51.0) | — | — |
+| R6 | Robustness (35) | unknown evidence | unknown = 0.5 with bounds 35.1–36.0; Monte Carlo interval 19.2–51.4 | — | — |
 | R7 | Robustness (35) | no code for justified suppression | do-no-harm flag; codebook L2; task G | — | — |
 | R8 | Clarity (20) | pitch not timed | 17 slides with timings, speaker notes, emergency version | **timed rehearsal** | team 👤 |
 | R9 | Clarity (20) | H1 needed a clear figure | done: 22-month chart on the “trust” slide | — | — |
@@ -27,12 +27,12 @@ These are **simulated** reviews written by the team (with AI assistance) to stre
 
 | Reviewer | Main objection | Our answer | Residual |
 |---|---|---|---|
-| A · statistician | “Equal weights are arbitrary.” | Equal weights on the 3 indicators are a stated convention. v2.2 reports Dirichlet weight sensitivity (90% range 19.2–51.4; weights explain most of the variance, Sobol total effect 0.90) and other aggregations: geometric mean 29.0, Mazziotta–Pareto 25.1, minimum 11.4. The country order is the same under all of them. | weights not elicited from users |
+| A · statistician | “Equal weights are arbitrary.” | Equal weights on the 3 indicators are a stated convention. We report Dirichlet weight sensitivity (90% range 19.2–51.4; weights explain most of the variance, Sobol total effect 0.90) and other aggregations: geometric mean 29.0, Mazziotta–Pareto 25.1, minimum 11.4. The country order is the same under all of them. | weights not elicited from users |
 | B · EGRISS expert | “Is your population list an EGRISS list?” | No: an operational selection of IRRS/ISRS concepts (IROSS §338–339). IDPs (S7) are added where they exist; not applicable to Romania. | expert sign-off pending |
 | C · data protection officer | “Do you reward publishing small cells?” | No: the do-no-harm flag marks cells 1–4; the privacy–utility experiment is synthetic and labelled as such. | done: “protected” code (L2) |
 | D · national statistician (INS/IGI) | “The IGI sheet is not wrong, you misread its scope.” | We say the scope is **undocumented**, not wrong; the deviation is temporary (Jul–Aug 2026); clarification request drafted. | institutional answer not received |
 | E · reproducibility reviewer | “Can I run it?” | Fresh clone + release + one script → exit 0; 25/25 browser tests. | Linux untested |
-| F · policy user | “What should a ministry do on Monday?” | 18 proposals in order (v2.2): 35.5 → 86.3 (first 12) → 92.7 (14) → 100 (18). The first 12 mostly publish and document statistics already produced. | real costs not estimated |
+| F · policy user | “What should a ministry do on Monday?” | 18 proposals in order: 35.5 → 86.3 (first 12) → 92.7 (14) → 100 (18). The first 12 mostly publish and document statistics already produced. | real costs not estimated |
 
 ## 3. Institutional action plan (no response expected before submission)
 

@@ -3,9 +3,8 @@
 **Prototip de cercetare · Statonauts (Team 4) · 1 decembrie 2026, versiunea a doua · extensie metodologică a dimensiunii Data Dissemination**
 
 **Ce rămâne neschimbat:**
-- Scorul principal al dimensiunii rămâne cel din metodologia v2.2: **România 35,5**, Bulgaria 43,0, Polonia 68,3.
+- Scorul principal al dimensiunii rămâne cel publicat: **România 35,5**, Bulgaria 43,0, Polonia 68,3.
 - IncNav-X nu îl înlocuiește. Adaugă ce un scor static nu poate vedea.
-- Versiunile anterioare (v1, v2, v2.1) și prima versiune a acestui document sunt păstrate.
 
 **Unde găsești totul:**
 - Codul: `data/team4/analysis/incnav_x/`, documentat în `API.md`, cu dependențele în `requirements.txt`.
@@ -52,7 +51,7 @@
 
 Profilurile sunt opt: cercetător, student, decident public, jurnalist, ONG local, utilizator fără competențe tehnice, persoană strămutată care nu vorbește limba, utilizator cu nevoi de accesibilitate. Ele descriu cerințe, nu populații reale.
 
-**Modelul probabilistic condițional.** Fiecare etapă are o valoare v ∈ [0, 1] calculată din coduri (1 da, 0,5 parțial sau necunoscut, 0 nu), ponderată cu acoperirea, ca în v2.2.
+**Modelul probabilistic condițional.** Fiecare etapă are o valoare v ∈ [0, 1] calculată din coduri (1 da, 0,5 parțial sau necunoscut, 0 nu), ponderată cu acoperirea, ca în scor.
 
 > P(A ∩ Cov ∩ F ∩ Acc ∩ R ∩ T ∩ C) = P(A) · P(Cov | A) · P(F | A, Cov) · … · P(C | A, …, T)
 
@@ -95,7 +94,7 @@ Proporțiile însumează 1 (verificat automat). În medie, o sarcină parcurge 1
 | nucleu | `core.py` | `coduri_v2.json`, `metodologie_v2.py` | scorul S (motorul canonic, încărcat prin `ast`, nu copiat); U; etichetele; `MODULE_MAP`; `RAW` = instantaneul datelor brute (`INCNAV_RAW`) |
 | VI Observatory | `observatory.py`, `observatory_ext.py`, `observatory_config.json` | API-urile CKAN, Eurostat, SDMX și UNHCR; site-ul IGI; PDF; XLSX; INS; linkurile de dovadă | registrul `observatory_registry.jsonl`, jurnalul `observatory_log.jsonl`, instantaneele `snapshots/`, alertele |
 | I Knowledge Graph | `knowledge_graph.py` | coerența, seriile, NLP, UNHCR din registru, cererile în curs (Eurostat) | `kg.json`, `kg.jsonld`, `kg_shapes.ttl` |
-| II Invisibility | `invisibility.py` | codurile, alertele KG, diagnosticele v2.2, datele Eurostat arhivate | `invisibility.json` |
+| II Invisibility | `invisibility.py` | codurile, alertele KG, diagnosticele scorului, datele Eurostat arhivate | `invisibility.json` |
 | IV Retrieval | `retrieval.py`, `validare/utilizatori.html` | căutările arhivate, răspunsurile participanților | `retrieval.json`, sarcinile pentru participanți |
 | III Adversarial | `adversarial.py`, `benchmarks.py` | S, U, baseline-urile, serii Eurostat reale | `adversarial.json`, `benchmarks.json` |
 | V Digital Twin | `digital_twin.py`, `twin_ext.py` | S, U, intervențiile, sistemul din KG | `twin.json`, `twin_ext.json`, tabelele pentru RO, BG, PL |
@@ -205,7 +204,7 @@ Lipsa unei relații nu înseamnă falsitate.
 **Statistical Inclusion Gap (România):** nominal 66,7 → acoperire ajustată 66,7 → acces până la reutilizare 16,8 → interpretare corectă 0,7 (model).
 
 **Valoare adăugată, sensibilitate, stabilitate:**
-- **Corelații:** Spearman S v2.2–SII = −0,76 și **v2.1–SII = −0,80**.
+- **Corelații:** Spearman S–SII = −0,76 și **indice fără acoperire–SII = −0,80**.
 - **Discriminare:** în 35% din perechile cu |ΔS| ≤ 1, SII diferă cu cel puțin 10 puncte.
 - **Valoarea unui cod „parțial”** (0,25 / 0,5 / 0,75) nu schimbă SII. Demonstrație: SII depinde doar de zerouri.
 - **Fără câte un profil,** SII rămâne între 75,0 și 80,9. Fără câte o statistică, între 74,7 și 86,7.
@@ -256,7 +255,7 @@ Lipsa unei relații nu înseamnă falsitate.
 - rulate pe două stări: starea reală și o stare intermediară.
 
 **Rezultate:**
-- **v2.2 nu e manipulabil de niciun atac din listă.** Baseline-urile și v2.1 cad la 11 combinații atac × indicator.
+- **Scorul nu e manipulabil de niciun atac din listă.** Baseline-urile și indicele fără acoperire cad la 11 combinații atac × indicator.
 - **Căutarea de contraexemple:** S poate crește cu 5,6 fără ca U să crească. E prețul agregării compensatorii.
 - **Vulnerabilități documentate:**
   - **A08 (parsabilitatea):** de aici a apărut intervenția P26, fișiere citibile automat;
@@ -408,21 +407,21 @@ Fiecare are tipul (diseminare, tabulare nouă, colectare nouă), instituția, un
 
 | | Probleme detectate |
 |---|---|
-| v2.2 singur | 7 din 12 |
+| scorul singur | 7 din 12 |
 | sistemul integrat | **12 din 12** |
 
-**Câștigul peste v2.2, pe modul:** KG +2, Invisibility +2, Digital Twin +2, Observatory +1, Adversarial +1, User Retrieval +0 (lipsesc încă participanții).
+**Câștigul peste scor, pe modul:** KG +2, Invisibility +2, Digital Twin +2, Observatory +1, Adversarial +1, User Retrieval +0 (lipsesc încă participanții).
 
 **Ablația „elimină câte unul”:** se pierde P11 fără Adversarial și P8 fără Digital Twin.
 
-**Comparații:** v1 (49,8), v2.1 (43,7), baseline-urile de disponibilitate, format, volum, actualitate și metadate, compararea numerică și căutarea după cuvinte-cheie.
+**Comparații:** indicele fără acoperire, baseline-urile de disponibilitate, format, volum, actualitate și metadate, compararea numerică și căutarea după cuvinte-cheie.
 
 ## 10. Validarea pe niveluri
 
 | Nivel | Starea |
 |---|---|
 | conceptuală | traseul, taxonomia, delimitarea; de recenzat de un expert |
-| matematică | demonstrații pentru S (audit v2.2 §3.1) și pentru U și SII (§6) |
+| matematică | demonstrații pentru S (auditul metodologic §3.1) și pentru U și SII (§6) |
 | software | 35 de teste IncNav-X; 17 teste de proprietăți; 13 verificări de reproducere; testul end-to-end pe o copie curată; Python = JS în simulator |
 | semantică | SHACL; KG pe țări noi: 0 alarme false |
 | statistică | benchmarkul cu trei seturi; walk-forward fără scurgere; sensibilitate (§13) |
@@ -478,13 +477,13 @@ Pașii exacți sunt în `START_HERE_HUMAN_VALIDATION.md`.
 - **Pragurile KG** (1,5/3, 2/5, 3/7 %): 31 de alerte în toate variantele, F1 0,98. Stabil.
 - **Observatorul:** 9 combinații de parametri, detecție în toate, 0 alarme false.
 - **U față de valoarea „parțial”** (0,35 / 0,5 / 0,65): RO 0,45–0,95, BG 3,5–7,3, PL 15,4–21,8. Ordinea țărilor rămâne aceeași.
-- **SII:** §4. **Simulatorul:** §7. **Scorul v2.2:** Monte Carlo și Sobol (audit v2.2).
+- **SII:** §4. **Simulatorul:** §7. **Scorul:** Monte Carlo și Sobol (auditul metodologic).
 
 ## 14. Faze, livrabile, criterii de acceptare
 
 | Faza | Livrabile | Criteriul de acceptare | Starea |
 |---|---|---|---|
-| 1 audit și arhitectură | `core.py`, contractele | un singur motor de scor, egal cu v2.2 | îndeplinit (test) |
+| 1 audit și arhitectură | `core.py`, contractele | un singur motor de scor, egal cu scorul publicat | îndeplinit (test) |
 | 2 KG și observator | `knowledge_graph.py`, `observatory*.py` | formă SHACL validă; detecție walk-forward fără scurgere | îndeplinit |
 | 3 invizibilitate și căutare | `invisibility.py`, `retrieval.py`, pagina de test | SII cu limite; protocolul arhivat | îndeplinit; datele cu utilizatori lipsesc |
 | 4 adversarial și benchmark | `adversarial.py`, `benchmarks.py` | trei seturi separate; controalele negative fără alarme | îndeplinit, cu abaterea declarată |
@@ -510,7 +509,7 @@ Pașii exacți sunt în `START_HERE_HUMAN_VALIDATION.md`.
 | 3a · dovezi | registrul temporal, hash-uri, instantanee | — | — |
 | 3b · alte țări | BG, PL, 3 țări non-UE | intervențiile aplicate mecanic | declarat |
 | 3c · reproductibil | `integrate.py`, testul end-to-end, dependențele fixate, offline | doar Windows testat | căi lungi tratate; curl |
-| 4a · clar în timpul disponibil | pitch-ul rămâne pe v2.2; IncNav-X e în anexă | supraîncărcare | versiunea scurtă (`INCNAVX_PITCH.md`) |
+| 4a · clar în timpul disponibil | pitch-ul rămâne pe scor; IncNav-X e în anexă | supraîncărcare | versiunea scurtă (`INCNAVX_PITCH.md`) |
 | 4b · narațiune și vizualizări | cazul României în 6 pași; modul de prezentare | — | — |
 | Bonus | extensie metodologică; Z și M pregătite | suprapuneri | delimitare explicită |
 

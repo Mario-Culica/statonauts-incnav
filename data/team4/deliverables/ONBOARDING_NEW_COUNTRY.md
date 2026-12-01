@@ -1,6 +1,6 @@
 # Onboarding a new country (template)
 
-This is the procedure used for the Bulgaria and Poland pilots (`PILOT_INTERNATIONAL.md`), on methodology v2.2. The full rules are in `4_REPLICATION.md` part B. You fill **one file**: a copy of `analysis/v2/coding_sheet_v2_blank.csv` (instructions in `analysis/v2/coding_sheet_v2_instructions.txt`; filled example: `coding_sheet_v2_RO_BG_PL_ai_assisted.csv`).
+This is the procedure used for the Bulgaria and Poland pilots (`PILOT_INTERNATIONAL.md`). The full rules are in `4_REPLICATION.md` part B. You fill **one file**: a copy of `analysis/v2/coding_sheet_v2_blank.csv` (instructions in `analysis/v2/coding_sheet_v2_instructions.txt`; filled example: `coding_sheet_v2_RO_BG_PL_ai_assisted.csv`).
 
 ## Step 1 · Map the national channels (30–45 min)
 

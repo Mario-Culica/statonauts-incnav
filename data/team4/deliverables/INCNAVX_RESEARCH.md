@@ -52,11 +52,11 @@ Toate ipotezele de mai jos sunt **exploratorii**. Au fost formulate după ce am 
 | H1 | disponibilitatea nominală supraestimează accesul efectiv | 66,7 → 0,6 (model) | User Testing Lab, cu mai mulți participanți |
 | H2 | auditul semantic vede defecte pe care disponibilitatea și formatul nu le văd | KG: 24/24 tipuri; baseline-urile cad la A05, A07 | sarcina K, pe un set independent |
 | H3 | invizibilitatea diferă între populații | RO: protecție temporară 58% vs refugiați 100% sarcini blocate | validarea I; mai multe țări |
-| H4 | indicii convenționali pot fi manipulați | v2.1 +10,2 la A05; volumul la A01–A03 | — (simulat) |
+| H4 | indicii convenționali pot fi manipulați | indicele fără acoperire +10,2 la A05; volumul la A01–A03 | — (simulat) |
 | H5 | găsibilitatea nu garantează interpretarea corectă | U05, U06, U11 (sarcini pregătite) | User Testing Lab |
 | H6 | intervențiile au sinergii și dependențe | P1+P10 7,0; P17 depinde de P10 | costuri și efecte reale |
 | H7 | monitorizarea continuă vede schimbările mai devreme decât evaluarea statică | 0 vs circa 6 luni (un eveniment) | mai multe evenimente, observatorul programat |
-| H8 | sistemul integrat vede probleme pe care modulele individuale nu le văd | 12/12 vs 7/12 pentru v2.2 | o listă de probleme scrisă independent |
+| H8 | sistemul integrat vede probleme pe care modulele individuale nu le văd | 12/12 vs 7/12 pentru scorul singur | o listă de probleme scrisă independent |
 
 ## 3. Structura articolului
 
@@ -76,7 +76,7 @@ Marcajul **[DE COMPLETAT]** indică secțiunile care așteaptă validarea umană
 10. **Romania case study:** foaia CA; protecția temporară; apatrizii.
 11. **International validation:** BG și PL (preliminar). [DE COMPLETAT: un context non-UE]
 12. **Results:** [DE COMPLETAT pentru U empiric și acordul inter-codori]
-13. **Ablation studies, Sensitivity analysis:** `INCNAVX.md` §9; Sobol (v2.2).
+13. **Ablation studies, Sensitivity analysis:** `INCNAVX.md` §9; Sobol.
 14. **Ethical considerations:** do no harm; celulele mici; consimțământul în testul cu utilizatori; fără date personale.
 15. **Limitations:** `INCNAVX.md` §12.
 16. **Policy implications:** planul optim după acces.

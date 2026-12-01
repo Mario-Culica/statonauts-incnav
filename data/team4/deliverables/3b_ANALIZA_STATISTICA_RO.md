@@ -23,7 +23,7 @@ Rulează în mediul virtual al proiectului, cu numpy 2.0, scipy 1.13, statsmodel
 | H3b | Publicarea lunară e mai regulată | Fisher exact | p = 0,026; p_Holm = 0,077 | **Nesemnificativă după Holm** |
 | H4 | Totalurile anuale IGI diferă de Eurostat peste eroarea de rotunjire | limită deterministă de rotunjire | 2023 (+57) și 2024 (+67) depășesc limita maximă posibilă (±24 pe valori întregi) | **Confirmată** pentru 2023–2024 (argument determinist) |
 | H5 | Fișierele IGI publică celule mici (1–4 persoane) neprotejate | Wilson; Fisher | 81% dintre celulele nenule din foaia CA | **Confirmată descriptiv** (semnal de triere, nu risc demonstrat) |
-| H6 | (Data Use) Atribuirea surselor a scăzut de la SNI 2021–2024 la SNI 2026–2030 | Fisher exact; IC Newcombe | regula v1 invalidată la dubla codare (κ = 0); regula v2: 0/1 → 3/15 | **Retrasă**ă |
+| H6 | (Data Use) Atribuirea surselor a scăzut de la SNI 2021–2024 la SNI 2026–2030 | Fisher exact; IC Newcombe | regula inițială invalidată la dubla codare (κ = 0); regula corectată: 0/1 → 3/15 | **Retrasă**ă |
 | H7 | Ce componentă determină categoria dimensiunii | Monte Carlo Dirichlet; ρ Spearman; momente analitice | cu plafonul ODIN: D2 (ρ = −0,59) și D4 (ρ = −0,46); P(scor ≥ 50) = 0,51 | Categoria e la limită; ponderile explică ~95% din variație |
 
 > **Actualizat la auditul din 28.11.2026.** Toate cifrele de mai jos au fost reproduse cu Python 3.12 pe instantaneul din 24.11.2026 (`analysis/audit/reproducere_comparatie.json`). Corecturile față de versiunea anterioară sunt în `deliverables/AUDIT_REPORT.md`; versiunea anterioară e păstrată în `_legacy/2026-11-27_inainte_de_audit/deliverables/`. Testele H1–H6 au fost formulate după o primă inspecție a datelor, deci sunt **post-hoc**; corecția Holm nu elimină acest bias.
@@ -223,7 +223,7 @@ Pentru protecția temporară:
   - SNI 2026–2030 are 15, dintre care 3 cu sursă;
   - PN AMIF are 8, fără sursă.
 - Comparația dintre strategii nu se poate face. Concluzia rămasă e că documentele de politici folosesc puține cifre despre aceste populații și rar spun de unde provin.
-- Regula v2 a fost ajustată pe același eșantion, deci e nevoie de un eșantion nou, codat uman.
+- Regula corectată a fost ajustată pe același eșantion, deci e nevoie de un eșantion nou, codat uman.
 
 ![H6](../analysis/statistica/H6_data_use.png)
 

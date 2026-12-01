@@ -29,7 +29,7 @@ None of these is specific to dissemination. Below is how each transfers, what we
 
 These statement-level measures describe *how well* statistics are used. The document-level ratio U (§6.1) answers the Background paper's factor, *whether* documents use them. Romania, four documents: **U2 = 3 of 24 statements (12.5%)**, **U3 = 2 of 24 (8.3%)**, all citing INS and none Eurostat. U1 and U4 are not computed: they need word counts per document and a coding of the action-plan targets, which we have not done.
 
-**Romania test (H6, corrected rule v2):**
+**Romania test (H6, corrected rule):**
 
 | Document | Statistical statements on FDP | Naming a source | Eurostat / INS citations |
 |---|---|---|---|
@@ -41,13 +41,13 @@ These statement-level measures describe *how well* statistics are used. The docu
 - Across four documents, only 3 of 24 statistical statements say where the figure comes from (12.5%), and none cites Eurostat.
 - With one statement in the 2021–2024 annex, the two strategies cannot be compared.
 
-**Withdrawn after second coding:** an earlier rule (v1) reported 56% attribution in 2021–2024 against 8% in 2026–2030 (Fisher p < 10⁻⁹). Coding 50 random sentences by hand showed the result was an artefact:
-- all 14 sentences v1 counted as “attributed” were action-plan fields reading *“Responsabil: MAI prin IGI”*, so v1 vs hand coding gave κ = 0;
+**Withdrawn after second coding:** an initial rule reported 56% attribution in 2021–2024 against 8% in 2026–2030 (Fisher p < 10⁻⁹). Coding 50 random sentences by hand showed the result was an artefact:
+- all 14 sentences the initial rule counted as “attributed” were action-plan fields reading *“Responsabil: MAI prin IGI”*, so the initial rule vs hand coding gave κ = 0;
 - only 4 of the 50 sentences were statistical statements.
 
 The corrected rule (`analysis/data_use_rules.py`) matches the hand coding on that sample.
 
-**Validation:** the second coding was an AI-assisted pass (Claude), not a second human (`analysis/statistica/H6_esantion_dubla_codare.csv`, `analysis/statistica/kappa_validare.json`). Rule v2 was tuned on the same 50 sentences, so a fresh, human-coded sample is needed before U2 is reported as a measurement. This is also why we keep Data Use as an extension.
+**Validation:** the second coding was an AI-assisted pass (Claude), not a second human (`analysis/statistica/H6_esantion_dubla_codare.csv`, `analysis/statistica/kappa_validare.json`). The corrected rule was tuned on the same 50 sentences, so a fresh, human-coded sample is needed before U2 is reported as a measurement. This is also why we keep Data Use as an extension.
 
 **Data sources mapped:**
 - National Immigration Strategies 2021–2024 and 2026–2030;
@@ -139,11 +139,11 @@ Background paper factor: “proportion of relevant national policy and planning 
 **Formula:** U = (eligible documents with at least one substantive statistical use) ÷ (eligible documents) × 100.
 
 - **Eligible:** national policy, planning or programming documents adopted or in force during the reference window whose subject includes asylum, migration, integration, temporary protection or statelessness. Excluded: press releases, project reports by non-state actors, and documents published only in draft.
-- **Substantive use:** a number, rate or trend about the population that is used to justify, target or monitor an action (for example a baseline, a target or a needs estimate). A mention of the population without a figure does not count. Neither does a responsibility field such as *“Responsabil: MAI prin IGI”*, which was the v1 error.
+- **Substantive use:** a number, rate or trend about the population that is used to justify, target or monitor an action (for example a baseline, a target or a needs estimate). A mention of the population without a figure does not count. Neither does a responsibility field such as *“Responsabil: MAI prin IGI”*, which was the initial rule's error.
 - **Strict variant U+:** the same rule, but the statement must also name its source.
 - **Coding examples:** “In 2025, 1,200 asylum applications were lodged (IGI)” = substantive, with source. “Romania hosts refugees from Ukraine” = not substantive. An action-plan row with a target and no figure = not substantive.
 
-**Romania application (4 documents, rule v2):** 3 of 4 documents contain at least one statistical statement, so U = 75%. Only the 2026–2030 Strategy names a source for any of them, so U+ = 25%. **Caveat:** rule v2 was tuned on the same 50 sentences it was checked on, and the second coding was AI-assisted. These are illustrations until the fresh human sample (lab task A) is coded.
+**Romania application (4 documents, corrected rule):** 3 of 4 documents contain at least one statistical statement, so U = 75%. Only the 2026–2030 Strategy names a source for any of them, so U+ = 25%. **Caveat:** the corrected rule was tuned on the same 50 sentences it was checked on, and the second coding was AI-assisted. These are illustrations until the fresh human sample (lab task A) is coded.
 
 ### 6.2 Data Production: share of sources that allow identification
 
