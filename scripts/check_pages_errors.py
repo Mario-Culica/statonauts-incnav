@@ -15,6 +15,9 @@ PAGES = ["index.html", "explorator.html", "laborator.html", "analiza.html", "sur
          "deck/en/index.html", "data/team4/analysis/app/index.html", "data/team4/notebooks/IncNav_Dissemination_Romania.html",
          "data/team4/deliverables/evaluare_interna.html", "data/team4/deliverables/print.html?doc=1_DIMENSION_CARD.md"]
 IGNORE = ("favicon.ico",)
+# Web fonts come from Google Fonts; when that third-party host refuses a request the page still works with the
+# fallback font, so these are reported as a note, not as a page problem (they made CI fail intermittently).
+FONT_HOSTS = ("fonts.gstatic.com", "fonts.googleapis.com")
 bad_pages = 0
 with sync_playwright() as p:
     ch = os.environ.get("VERIFY_BROWSER", "msedge")  # chrome or chromium on macOS / Linux
@@ -37,7 +40,13 @@ with sync_playwright() as p:
         if page == "incnavx.html":
             n = pg.evaluate("""async () => { const bs = [...document.querySelectorAll('#tabs button')]; for (const x of bs) { x.click(); await new Promise(r => setTimeout(r, 150)); } return bs.length; }""")
             extra = f" · tabs opened: {n}"
-        cons = [c for c in cons]
+        font = [f for f in fails if any(h in f for h in FONT_HOSTS)]
+        fails = [f for f in fails if f not in font]
+        cons = [c for c in cons if not any(h in c for h in FONT_HOSTS)]
+        n_generic = len(font)  # one generic "Failed to load resource" console line per failed font request
+        cons = [c for c in cons if not (n_generic and c.startswith("Failed to load resource: net::ERR_FAILED") and (n_generic := n_generic - 1) >= 0)]
+        if font:
+            extra += f" · note: {len(font)} web-font request(s) refused by Google Fonts (fallback font used)"
         problem = bool(errs or cons or fails)
         bad_pages += problem
         print(("✗ " if problem else "✓ ") + page + extra)
