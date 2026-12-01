@@ -1,5 +1,5 @@
 'use strict';
-/* "Score a country": the coding sheet as a form; scored with team4-sheet-scorer.js (methodology v2.2). */
+/* "Score a country": the coding sheet as a form; scored with team4-sheet-scorer.js (the published method). */
 (function () {
   var $ = function (s) { return document.querySelector(s); };
   var S = window.Team4Sheet;
@@ -120,7 +120,7 @@
   });
   var download = function (name, type, text) { var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], { type: type })); a.download = name; a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000); };
   $('#evCsv').addEventListener('click', function () { download('coding_sheet_v2_' + ($('#evCountry').value || 'XX') + '.csv', 'text/csv', '﻿' + S.toCsv(rows, COLS)); });
-  $('#evJson').addEventListener('click', function () { var x = window.__evResult || {}; download('score_v2_' + ($('#evCountry').value || 'XX') + '.json', 'application/json', JSON.stringify({ country: $('#evCountry').value, methodology: 'v2.2', computed_in: 'evaluare.html (team4-sheet-scorer.js)', result: x, sheet: rows }, null, 1)); });
+  $('#evJson').addEventListener('click', function () { var x = window.__evResult || {}; download('score_v2_' + ($('#evCountry').value || 'XX') + '.json', 'application/json', JSON.stringify({ country: $('#evCountry').value, method: 'Statonauts IncNav Data Dissemination', computed_in: 'evaluare.html (team4-sheet-scorer.js)', result: x, sheet: rows }, null, 1)); });
 
   rows = blankRows('XX'); render();
   fetch('data/team4/analysis/v2/coding_sheet_v2_RO_BG_PL_ai_assisted.csv', { cache: 'no-store' }).then(function (r) { return r.text(); }).then(function (t) {

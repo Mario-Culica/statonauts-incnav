@@ -10,13 +10,13 @@ table{border-collapse:collapse;width:100%;font-size:13px;margin:8px 0}th,td{bord
 .note{color:#5b7074;font-size:13px}
 </style></head><body><main>
 <h1>Reproducible audit, in the browser</h1>
-<p class="note">The page recalculates the checks in <code>AUDIT_REPORT.md</code> directly from the project files: H1, the application totals, H2, H4, H5, the Dirichlet moments, the D3 variants, the Shapley values and the property tests. Fixed-seed random generator (20261127). Simulated results are labelled as simulations. The score checks here run on the <b>v1 baseline</b> engine (49.8); the primary result is methodology v2.2 (Romania 35.5, checked on the <a href="reproducere.html">reproduction</a> page).</p>
+<p class="note">The page recalculates the checks in <code>AUDIT_REPORT.md</code> directly from the project files: H1, the application totals, H2, H4, H5, the Dirichlet moments, and the property tests. Fixed-seed random generator (20261127). Simulated results are labelled as simulations. The score itself is checked on the <a href="reproducere.html">reproduction</a> page; the Shapley values of the interventions are on the <a href="politici.html">proposals</a> page.</p>
 <div id="st">Calculating…</div>
 <h2>Automated tests</h2><div id="tests"></div>
 <h2>H1 · monthly table</h2><div id="h1"></div>
-<h2>D3 · calculation variants (observed data, alternative rules, v1 baseline)</h2><div id="d3"></div>
-<h2>Interventions · exact Shapley contributions (v1 baseline; counterfactual, not a prediction)</h2><div id="sh"></div>
-<h2>Optimisation · score–effort Pareto frontier (HYPOTHETICAL SCENARIO, v1 baseline)</h2><p class="note">The effort is a team classification (1 publishing, 2 aggregation from registers, 3 new collection), not an official cost.</p><div id="par"></div>
+<div id="d3" hidden></div>
+<div id="sh" hidden></div>
+<div id="par" hidden></div>
 <h2>Benchmark with injected errors (SYNTHETIC VALIDATION)</h2><p class="note">Generated data; the results show how the rules behave, not their performance on real errors.</p><div id="bench"></div>
 <h2>The full result (JSON)</h2><pre id="json"></pre>
 <p><a href="data/team4/analysis/audit/audit_results.json">The saved file audit_results.json</a> · <a href="data/team4/deliverables/AUDIT_REPORT.md">AUDIT_REPORT.md</a></p>

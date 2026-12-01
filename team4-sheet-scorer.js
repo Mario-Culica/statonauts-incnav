@@ -1,4 +1,4 @@
-/* Statonauts · methodology v2.2 scored from a coding sheet (the CSV in data/team4/analysis/v2/coding_sheet_v2_*.csv).
+/* Statonauts · the method scored from a coding sheet (the CSV in data/team4/analysis/v2/coding_sheet_v2_*.csv).
    The same rules as data/team4/analysis/v2/metodologie_v2.py and score_coding_sheet_v2.py; used by evaluare.html
    (score a new country) and reproducere.html (check that the sheet alone gives the published scores). */
 (function (root) {

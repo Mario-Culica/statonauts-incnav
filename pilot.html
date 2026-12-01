@@ -34,7 +34,7 @@ details.pl-det summary{cursor:pointer;font-weight:700}
 </ul>
 <h2>The coding sheet, cell by cell</h2>
 <div id="plDet"></div>
-<p class="footnote">What runs: <code>team4-engine-v2.js</code> on <code>data/team4/analysis/v2/coduri_v2.json</code> (methodology v2.2, primary), and the v1 baseline <code>team4-engine.js</code> on <code>data/team4/analysis/pilot/pilot_tari.json</code> (Bulgaria, Poland) and on <code>data/team4/analysis/out/results.json</code> (Romania). The Eurostat and UNHCR references are in <code>data/team4/analysis/pilot/input/</code>, and the downloaded national files are listed with SHA-256 in <code>manifest_dovezi.csv</code>. The report: <a href="data/team4/deliverables/PILOT_INTERNATIONAL.md">PILOT_INTERNATIONAL.md</a>.</p>
+<p class="footnote">What runs: <code>team4-engine-v2.js</code> on <code>data/team4/analysis/v2/coduri_v2.json</code> ; the statistics × channels detail is read from <code>data/team4/analysis/pilot/pilot_tari.json</code>. The Eurostat and UNHCR references are in <code>data/team4/analysis/pilot/input/</code>, and the downloaded national files are listed with SHA-256 in <code>manifest_dovezi.csv</code>. The report: <a href="data/team4/deliverables/PILOT_INTERNATIONAL.md">PILOT_INTERNATIONAL.md</a>.</p>
 </section>
 </main><footer class="site-footer"><div><a class="wordmark" href="index.html">statonauts</a><p>Data that make people visible.</p></div><div><span>UNHCR Datathon 2026 · Romania</span><p>Independent exploratory analysis.</p><a href="data/provenance.json">File provenance</a><br><a href="juriu.html" lang="en">For the jury</a> · <a href="reproducere.html">Reproduction</a> · <a href="audit.html">Audit</a> · <a href="pilot.html">International pilot</a> · <a href="validare/">Human validation</a></div></footer>
 <script src="lang.js" defer></script><script src="palette.js" defer></script><script src="team4-engine.js"></script>
@@ -61,28 +61,26 @@ details.pl-det summary{cursor:pointer;font-weight:700}
       ['I2 · Open, documented format', 'groups', 'I2', 1], ['D2 Open format', 'ind', 'D2'], ['D5 Metadata', 'ind', 'D5'], ['D6 Coherence', 'ind', 'D6'],
       ['I3 · Timeliness and detail', 'groups', 'I3', 1], ['D3 Timeliness (capped at D1)', 'ind', 'D3'], ['D4 Disaggregation', 'ind', 'D4']];
     var tb = document.querySelector('#plTab tbody'), h = '';
-    rows.forEach(function (r) { h += '<tr' + (r[3] ? ' class="pl-ind"' : '') + '><td>v1 baseline · ' + r[0] + '</td>' + ['RO', 'BG', 'PL'].map(function (k) { return '<td>' + fmt(sc[k][r[1]][r[2]]) + '</td>'; }).join('') + '</tr>'; });
-    h += '<tr class="pl-score"><td>v1 baseline score (mean of the 7)</td>' + ['RO', 'BG', 'PL'].map(function (k) { return '<td>' + fmt(sc[k].dim) + '</td>'; }).join('') + '</tr>';
-    tb.innerHTML = h;
+    tb.innerHTML = '';
     fetch('data/team4/analysis/v2/coduri_v2.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (C) {
       var E2 = createTeam4EngineV2(), v = {}; ['RO', 'BG', 'PL'].forEach(function (k) { v[k] = E2.score(C.tari[k]); });
-      var hh = '<tr class="pl-score"><td><b>v2.2 score · primary (mean of the 3 indicators)</b></td>' + ['RO', 'BG', 'PL'].map(function (k) { return '<td><b>' + fmt(v[k].score) + '</b></td>'; }).join('') + '</tr>';
+      var hh = '<tr class="pl-score"><td><b>Score (mean of the 3 indicators)</b></td>' + ['RO', 'BG', 'PL'].map(function (k) { return '<td><b>' + fmt(v[k].score) + '</b></td>'; }).join('') + '</tr>';
       [['I1', 'groups'], ['I2', 'groups'], ['I3', 'groups'], ['D1', 'ind'], ['D2', 'ind'], ['D3', 'ind'], ['D4', 'ind'], ['D5', 'ind'], ['D6', 'ind'], ['D7', 'ind']].forEach(function (r) {
-        hh += '<tr><td>v2.2 · ' + r[0] + '</td>' + ['RO', 'BG', 'PL'].map(function (k) { return '<td>' + fmt(v[k][r[1]][r[0]]) + '</td>'; }).join('') + '</tr>'; });
-      tb.insertAdjacentHTML('afterbegin', hh + '<tr><td colspan="4"><small>Below: the v1 baseline. The v2 per-statistic codes are AI-assisted and are checked in the lab (task V).</small></td></tr>');
+        hh += '<tr><td>' + r[0] + '</td>' + ['RO', 'BG', 'PL'].map(function (k) { return '<td>' + fmt(v[k][r[1]][r[0]]) + '</td>'; }).join('') + '</tr>'; });
+      tb.insertAdjacentHTML('afterbegin', hh + '<tr><td colspan="4"><small>The per-statistic codes are AI-assisted and are checked in the lab (task V).</small></td></tr>');
       document.querySelectorAll('[data-v2]').forEach(function (el) { el.textContent = fmt(v[el.getAttribute('data-v2')].score); });
       window.__pilotV2 = { RO: v.RO.score, BG: v.BG.score, PL: v.PL.score };
     });
     var bg5 = JSON.parse(JSON.stringify(st.BG)); bg5.core.S5.b = 1;
     var s5 = E.score(bg5);
-    document.getElementById('plStatus').textContent = 'v1 baseline, calculated now with team4-engine.js. D3 before the cap: Romania ' + fmt(ro.d3raw) + ', Bulgaria ' + fmt(sc.BG.d3raw) + ', Poland ' + fmt(sc.PL.d3raw) + '. Sensitivity: if the Bulgarian temporary-protection flow (PDF) counted as S5, Bulgaria would have ' + fmt(s5.dim) + ' (v1 baseline).';
+    document.getElementById('plStatus').textContent = 'Calculated now in your browser, from the coding sheet.';
     window.__pilot = { RO: +ro.dim.toFixed(1), BG: +sc.BG.dim.toFixed(1), PL: +sc.PL.dim.toFixed(1), BG_S5: +s5.dim.toFixed(1), ind: { BG: sc.BG.ind, PL: sc.PL.ind }, groups: { BG: sc.BG.groups, PL: sc.PL.groups }, d3raw: { BG: sc.BG.d3raw, PL: sc.PL.d3raw } };
     var cards = document.getElementById('plCards'), det = document.getElementById('plDet');
     var EN = { BG: 'Bulgaria', PL: 'Poland' };
     P.tari.forEach(function (t) {
       var s = sc[t.cod], best = ['S1', 'S2', 'S3', 'S4', 'S5', 'S6'].map(function (k) { return Math.max(t.core[k].a, t.core[k].b, t.core[k].c); });
       var name = EN[t.cod] || t.country.replace(' (pilot)', '');
-      cards.insertAdjacentHTML('beforeend', '<div class="pl-card"><h3>' + esc(name) + ' · <span data-v2="' + esc(t.cod) + '">…</span> <small>(v2.2)</small></h3><p class="pl-cell">v1 baseline: ' + fmt(s.dim) + '</p><p>Statistics published nationally: <b>' + best.filter(function (b) { return b >= 1; }).length + ' of 6</b>, of which fully structured: <b>' + best.filter(function (b) { return b === 3; }).length + '</b>.</p><p class="pl-cell">Channels: ' + t.ch.map(tr).join(' · ') + '</p></div>');
+      cards.insertAdjacentHTML('beforeend', '<div class="pl-card"><h3>' + esc(name) + ' · <span data-v2="' + esc(t.cod) + '">…</span></h3><p>Statistics published nationally: <b>' + best.filter(function (b) { return b >= 1; }).length + ' of 6</b>, of which fully structured: <b>' + best.filter(function (b) { return b === 3; }).length + '</b>.</p><p class="pl-cell">Channels: ' + t.ch.map(tr).join(' · ') + '</p></div>');
       var x = '<details class="pl-det"><summary>' + esc(name) + ': statistics × channels</summary><table><tr><th>Statistic</th>' + t.ch.map(function (c) { return '<th>' + tr(c) + '</th>'; }).join('') + '<th>Reason</th></tr>';
       ['S1', 'S2', 'S3', 'S4', 'S5', 'S6'].forEach(function (k) { var c = t.core[k]; x += '<tr><td>' + k + '</td><td>' + LVL[c.a] + '</td><td>' + LVL[c.b] + '</td><td>' + LVL[c.c] + '</td><td>' + tr(c.motiv) + '</td></tr>'; });
       x += '</table><table><tr><th>Element</th><th>Code</th></tr>';

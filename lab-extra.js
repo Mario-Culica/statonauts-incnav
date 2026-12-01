@@ -1,5 +1,5 @@
 'use strict';
-/* Statonauts Lab, extra tools: indicator weights (v2.2), a live Eurostat freshness check, and the printable country sheet link. */
+/* Statonauts Lab, extra tools: indicator weights, a live Eurostat freshness check, and the printable country sheet link. */
 (async function () {
   var $ = function (s) { return document.querySelector(s); };
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
@@ -22,7 +22,7 @@
     ['I1', 'I2', 'I3'].forEach(function (k) { $('#lxR' + k).addEventListener('input', function (e) { W[k] = +e.target.value; draw(); }); });
     $('#lxReset').addEventListener('click', function () { ['I1', 'I2', 'I3'].forEach(function (k) { W[k] = 1; $('#lxR' + k).value = 1; }); draw(); });
     draw();
-  } catch (e) { $('#lxScores').textContent = 'The v2.2 results could not be loaded (open the site through the local server).'; }
+  } catch (e) { $('#lxScores').textContent = 'The results could not be loaded (open the site through the local server).'; }
 
   /* ---------- 2. live Eurostat freshness check ---------- */
   var SERIES = [
