@@ -87,12 +87,23 @@
     $('#lvChart').appendChild(s);
   })();
 
-  // ---------- 6 · trust ----------
+  // ---------- discovery: IGI "asylum applications" file vs Eurostat (data/team4/analysis/out/results.json) ----------
   (function () {
-    var shown = Math.round(100 - W.undercount);
-    $('#trustPct').textContent = f1(W.undercount) + '%';
-    var d = $('#dots'); for (var i = 0; i < 100; i++) { var e = document.createElement('i'); if (i >= 100 - shown) e.className = 'on'; d.appendChild(e); }
-    d.setAttribute('aria-label', '100 applicants, of whom the file shows ' + shown);
+    var S = W.asylum_series, w = 1500, h = 380, L = 70, R = 30, T = 20, B = 46, max = 550;
+    var X = function (i) { return L + i * (w - L - R) / (S.length - 1); }, Y = function (v) { return h - B - v / max * (h - T - B); };
+    var sv = svgEl('svg', { viewBox: '0 0 ' + w + ' ' + h, role: 'img', 'aria-label': 'Monthly asylum applications 2025–2026: IGI file, Eurostat Ukrainians, Eurostat total' });
+    var i0 = S.findIndex(function (r) { return r.month === '2026-07'; });
+    svgEl('rect', { x: X(i0) - 22, y: T, width: X(i0 + 1) - X(i0) + 44, height: h - T - B, rx: 12, class: 'alarm' }, sv);
+    [0, 100, 200, 300, 400, 500].forEach(function (v) { svgEl('line', { x1: L, x2: w - R, y1: Y(v), y2: Y(v), class: 'grid' }, sv); svgEl('text', { x: L - 12, y: Y(v) + 6, class: 'ax', 'text-anchor': 'end' }, sv).textContent = v; });
+    S.forEach(function (r, i) { if (/-(01|07)$/.test(r.month)) svgEl('text', { x: X(i), y: h - 12, class: 'ax', 'text-anchor': 'middle' }, sv).textContent = (r.month.slice(5) === '01' ? 'Jan ' : 'Jul ') + r.month.slice(0, 4); });
+    [['es_total', 'ln-pale'], ['es_ua', 'ln-cool'], ['igi_ca', 'ln-warm']].forEach(function (k) {
+      svgEl('path', { d: S.map(function (r, i) { return (i ? 'L' : 'M') + X(i).toFixed(1) + ',' + Y(r[k[0]]).toFixed(1); }).join(''), class: 'ln ' + k[1] + ' draw' }, sv);
+    });
+    svgEl('text', { x: X(i0) - 34, y: T + 34, 'text-anchor': 'end', class: 'callout warm' }, sv).textContent = 'Observatory alert · same month';
+    svgEl('text', { x: X(4), y: Y(165) - 20, class: 'callout' }, sv).textContent = 'Real total: 50–150 a month';
+    svgEl('text', { x: X(4), y: Y(6) - 16, class: 'callout warm' }, sv).textContent = 'The “asylum” file: 1–6 a month';
+    $('#dtChart').appendChild(sv);
+    $('#detPct').textContent = f1(W.undercount) + '%';
   })();
 
   // ---------- 7 · map ----------
@@ -178,66 +189,13 @@
     $('#paChart').appendChild(s);
   })();
 
-  // ---------- ask · the EGRISS basket (13 statistics; the 6 core ones carry the score) ----------
-  (function () {
-    var B = [['International protection', ['Stock', 'Asylum decisions', 'Acquisition of citizenship']], ['Asylum seekers', ['New applications', 'Pending cases', 'Unaccompanied minors']],
-      ['Temporary protection', ['Stock', 'New grants']], ['Stateless persons', ['Stock', 'Asylum seekers']], ['Integration', ['Employment', 'Education', 'Social protection']]];
-    $('#basket').innerHTML = B.map(function (g) { return '<div class="bg"><b>' + g[0] + '</b>' + g[1].map(function (x) { return '<i>' + x + '</i>'; }).join('') + '</div>'; }).join('');
-  })();
-
-  // ---------- disaggregation matrix (deck: disaggregation slide) ----------
-  (function () {
-    var cols = ['Age', 'Sex', 'Citizenship', 'County', 'Disability'];
-    var rows = [['International protection', ['i', 'i', 'i', 'm', 'm']], ['Asylum seekers', ['b', 'b', 'i', 'm', 'm']], ['Temporary protection', ['b', 'b', 'i', 'm', 'm']], ['Stateless persons', ['i', 'b', 'na', 'n', 'm']]];
-    var lab = { b: 'both', i: 'abroad only', m: 'nowhere', n: 'national only', na: 'n/a' }, cls = { b: 'c-b', i: 'c-i', m: 'c-m', n: 'c-n', na: 'c-na' };
-    var w = 1500, L = 380, cw = (w - L) / cols.length, rh = 74, T = 46, h = T + rows.length * rh;
-    var sv = svgEl('svg', { viewBox: '0 0 ' + w + ' ' + h, role: 'img', 'aria-label': 'Disaggregation: ' + rows.map(function (r) { return r[0] + ': ' + r[1].map(function (c, i) { return cols[i] + ' ' + lab[c]; }).join(', '); }).join('; ') });
-    var defs = svgEl('defs', {}, sv), pt = svgEl('pattern', { id: 'hatch2', width: 10, height: 10, patternUnits: 'userSpaceOnUse', patternTransform: 'rotate(45)' }, defs);
-    svgEl('rect', { width: 10, height: 10, fill: '#2a5256' }, pt); svgEl('line', { x1: 0, y1: 0, x2: 0, y2: 10, stroke: '#3fcf9e', 'stroke-width': 4 }, pt);
-    cols.forEach(function (c, i) { svgEl('text', { x: L + i * cw + cw / 2, y: 26, class: 'ax', 'text-anchor': 'middle' }, sv).textContent = c; });
-    rows.forEach(function (r, j) {
-      var y = T + j * rh;
-      svgEl('text', { x: 0, y: y + rh / 2 + 8, class: 'lab' }, sv).textContent = r[0];
-      r[1].forEach(function (c, i) { var e = svgEl('rect', { x: L + i * cw + 6, y: y + 6, width: cw - 12, height: rh - 12, rx: 10, class: 'cell ' + cls[c] }, sv); svgEl('title', {}, e).textContent = r[0] + ', ' + cols[i] + ': ' + lab[c]; });
-    });
-    $('#dgChart').appendChild(sv);
-  })();
-
-  // ---------- timeliness: median days from end of period to release (data.gov.ro metadata, 144 IGI datasets) ----------
-  (function () {
-    var T = [['2014–2021', 'half-yearly', 92], ['2023', 'weekly, in batches', 30], ['2025', 'monthly', 9], ['2026', 'monthly', 15]];
-    var w = 1500, rowH = 84, h = T.length * rowH, L = 380, R = 220, bw = w - L - R, max = 100;
-    var sv = svgEl('svg', { viewBox: '0 0 ' + w + ' ' + h, role: 'img', 'aria-label': 'Median days to release: ' + T.map(function (t) { return t[0] + ' ' + t[2]; }).join(', ') });
-    T.forEach(function (t, i) {
-      var y = i * rowH + 8, c = t[2] > 31 ? 'warm' : 'cool';
-      svgEl('text', { x: 0, y: y + 34, class: 'lab' }, sv).textContent = t[0];
-      svgEl('text', { x: 0, y: y + 60, class: 'ax' }, sv).textContent = t[1];
-      svgEl('rect', { x: L, y: y + 10, width: bw, height: 40, rx: 10, class: 'track' }, sv);
-      svgEl('rect', { x: L, y: y + 10, width: bw * t[2] / max, height: 40, rx: 10, class: 'bar-' + c + ' grow' }, sv);
-      svgEl('text', { x: L + bw * t[2] / max + 18, y: y + 42, class: 'val ' + c + ' count', 'data-to': t[2] }, sv).textContent = t[2];
-      svgEl('text', { x: w, y: y + 42, class: 'ax', 'text-anchor': 'end' }, sv).textContent = 'median days to release';
-    });
-    $('#tmChart').appendChild(sv);
-  })();
-
-  // ---------- robustness ranges (90% interval and scenario ranges, with the published value) ----------
-  (function () {
-    var R = [['Dimension score', 19.2, 51.4, W.score, 'warm'], ['National channel', 25, 50, 48, 'warm'], ['International channel', 65, 67, 66, 'cool'], ['Gap, home vs abroad', 17, 41, 18, 'cool']];
-    var w = 1500, rowH = 70, T = 34, h = T + R.length * rowH, L = 380, Rr = 40, X = function (v) { return L + v / 100 * (w - L - Rr); };
-    var sv = svgEl('svg', { viewBox: '0 0 ' + w + ' ' + h, role: 'img', 'aria-label': R.map(function (r) { return r[0] + ' ' + r[1] + '–' + r[2]; }).join('; ') });
-    [0, 25, 50, 75, 100].forEach(function (v) { svgEl('line', { x1: X(v), x2: X(v), y1: T - 10, y2: h, class: 'grid' }, sv); svgEl('text', { x: X(v), y: 18, class: 'ax', 'text-anchor': 'middle' }, sv).textContent = v; });
-    R.forEach(function (r, i) {
-      var y = T + i * rowH + 10;
-      svgEl('text', { x: 0, y: y + 30, class: 'lab' }, sv).textContent = r[0];
-      svgEl('rect', { x: X(r[1]), y: y + 8, width: Math.max(8, X(r[2]) - X(r[1])), height: 30, rx: 15, class: 'rng-' + r[4] + ' grow' }, sv);
-      svgEl('circle', { cx: X(r[3]), cy: y + 23, r: 11, class: 'rdot' }, sv);
-      svgEl('text', { x: X(r[2]) + 18, y: y + 32, class: 'ax' }, sv).textContent = r[1] + '–' + r[2];
-    });
-    $('#rbChart').appendChild(sv);
-  })();
-
   // ---------- motion ----------
   var ANIM = {
+    detective: function (tl, el) {
+      $$('.ln', el).forEach(function (p, i) { var Ln = p.getTotalLength() || 3000; tl.fromTo(p, { strokeDasharray: Ln, strokeDashoffset: Ln }, { strokeDashoffset: 0, duration: 2.2, ease: 'power1.inOut', onComplete: function () { p.style.strokeDasharray = ''; } }, 0.4 + i * 0.9); });
+      tl.fromTo($$('.callout', el), { opacity: 0, y: 10 }, { opacity: 1, y: 0, stagger: 0.4, duration: 0.6 }, 2.6)
+        .fromTo($$('.alarm', el), { opacity: 0 }, { opacity: 1, duration: 0.25, repeat: 3, yoyo: true }, 3.4).set($$('.alarm', el), { opacity: 1 });
+    },
     ask: function (tl, el) { tl.fromTo($$('.bg i', el), { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.4, stagger: 0.06, ease: 'power2.out' }, 1.0); },
     disagg: function (tl, el) { tl.fromTo($$('.cell', el), { opacity: 0, scale: 0.4, transformOrigin: '50% 50%', transformBox: 'fill-box' }, { opacity: 1, scale: 1, duration: 0.5, stagger: { each: 0.05, grid: [4, 5], from: 'start' }, ease: 'back.out(1.8)' }, 0.5); },
     time: function (tl, el) { grow(tl, el, 0.5, 0.25); },

@@ -160,3 +160,14 @@ html,body{margin:0;height:100%;background:radial-gradient(120% 90% at 70% 10%,#0
 .dm{border-top:4px solid var(--cool);padding-top:16px}
 .dm b{display:block;font-family:var(--f-d);font-size:28px;margin-bottom:10px}
 .dm span{font-size:19px;line-height:1.45;color:#c9dbd8}
+
+/* discovery */
+.chart .ln{fill:none;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.chart .ln-warm{stroke:var(--warm);stroke-width:6}
+.chart .ln-cool{stroke:var(--cool)}
+.chart .ln-pale{stroke:#9fb9b5;stroke-dasharray:2 9;stroke-width:4}
+.chart .alarm{fill:rgba(255,138,92,.16);stroke:var(--warm);stroke-width:2}
+.chart .callout{font-family:var(--f-d);font-size:24px;font-weight:800;fill:var(--text);paint-order:stroke;stroke:var(--ink);stroke-width:6px}
+.chart .callout.warm{fill:var(--warm)}
+.sw.pale{background:#9fb9b5}
+.s-det .note{font-size:22px}

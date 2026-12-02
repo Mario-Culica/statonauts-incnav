@@ -8,6 +8,8 @@ inf = json.load(open('data/team4/analysis/informatie/rezultate_informatie.json',
 ro = r['tari']['RO']
 an = [l for l in m['layers'] if l['id'] == 'an'][0]
 C = inf['C_privacy_utility']
+res = json.load(open('data/team4/analysis/out/results.json', encoding='utf-8'))
+sm = json.load(open('data/team4/analysis/incnav_x/results/summary.json', encoding='utf-8'))
 out = {
     'score': ro['scor'],
     'indicators': ro['indicatori'],
@@ -17,6 +19,8 @@ out = {
     'counties': [{'key': c['key'], 'name': c['name'], 'd': c['d']} for c in m['counties']],
     'anofm': {'title': an['title'], 'period': an['period'], 'values': an['values']},
     'levels': inf['A_levels']['levels'],
+    'asylum_series': res['series_asylum'],
+    'kg': {'kg': sm['kg']['validare']['KG']['tip_corect_din_problemele_reale'], 'numeric': sm['kg']['validare']['baseline_numeric']['tip_corect_din_problemele_reale']},
     'undercount': inf['A_levels']['misreading']['undercount_if_read_as_total_pct'],
     'frontier': {'policies': [{'u': p['utility'], 'p': p['protection'], 'r': p['rounding'], 's': p['suppress_below'], 'c': p['citizenships'], 't': p['structure']} for p in C['policies']],
                  'pareto': [{'u': p['utility'], 'p': p['protection']} for p in C['pareto']],
