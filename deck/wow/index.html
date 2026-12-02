@@ -21,7 +21,7 @@
   <p class="sub a-up">Romania, the people under international and temporary protection, and the statistics about them.</p>
   <p class="note a-up">We asked one question: do the statistics Romania produces about refugees and asylum seekers reach the people who need them at home: mayors, schools, journalists, and the refugees themselves?</p>
   <p class="team a-up"><b>Statonauts</b> · Team 4</p>
-  <aside class="notes">0:00–0:30. Who we are, which dimension we chose (Data Dissemination), and the country (Romania). The dots behind us are the statistics Romania produces about people who fled to it. Watch where they go.</aside>
+  <aside class="notes">0:00–0:25. Who we are, which dimension we chose (Data Dissemination), and the country (Romania). The dots behind us are the statistics Romania produces about people who fled to it. Watch where they go.</aside>
 </section>
 
 <!-- Hook -->
@@ -42,7 +42,23 @@
       <p class="a-up small">90% interval <b id="hookCi"></b> · “low” in 93% of 20,000 simulations · 3 indicators · real data, 24–26 Nov 2026</p>
     </div>
   </div>
-  <aside class="notes">0:30–1:40. One number: 35.5 out of 100, “low”. And one explanation, with the official evidence: the National Statistical Programme says the work exists to transmit data to Eurostat. The band on the ring is the 90% interval, 19.2 to 51.4: we say openly that it is wide.</aside>
+  <aside class="notes">0:25–1:20. One number: 35.5 out of 100, “low”. And one explanation, with the official evidence: the National Statistical Programme says the work exists to transmit data to Eurostat. The band on the ring is the 90% interval, 19.2 to 51.4: we say openly that it is wide.</aside>
+</section>
+
+<!-- One real question -->
+<section data-anim="journey" class="s-journey">
+  <p class="kicker a-up">One real question</p>
+  <h2 class="a-up">A mayor in Cluj asks: <em>how many children under temporary protection live in our county?</em></h2>
+  <ol class="trail" id="trail">
+    <li><b>IGI statistics page</b><span>Monthly Excel: protection granted, national, by age. No county.</span></li>
+    <li><b>data.gov.ro</b><span>IGI open data: national totals. No county.</span></li>
+    <li><b>ANOFM</b><span>Ukrainians registered for work, 12 counties. Not children, not status.</span></li>
+    <li><b>Eurostat</b><span>Stock by age and sex. National only.</span></li>
+    <li><b>UNHCR</b><span>Permits by the county that issued them, to June 2024. Not where people live.</span></li>
+    <li class="end"><b>Answer</b><span><strong>Not published.</strong> 0 of 42 counties.</span></li>
+  </ol>
+  <p class="note a-up">Five official doors, five near-misses. The number exists inside the system: IGI issues every permit in a county office. It just never leaves the building. That is the whole problem in one question, and the rest of this talk measures it.</p>
+  <aside class="notes">1:20–2:20. Tell it as a story, slowly. A school needs places in September; the mayor wants one number. Walk the five doors with the animation. The permits are issued county by county; nobody publishes where people live. Then: we turned this into a measurement for every statistic and every country.</aside>
 </section>
 
 <!-- Method -->
@@ -53,7 +69,7 @@
   <p class="formula a-up"><span>score = (I1 + I2 + I3) / 3</span><span>release credit × share of the population covered</span><span>more published ⇒ never lower</span></p>
   <p class="note a-up">Built on UNHCR’s own questions and the EGRISS basket: the same 13 statistics for every country, so nobody is scored only on what they chose to publish. The weakest part is timeliness and detail: decisions once a year in a PDF, nothing by county or disability.</p>
   
-  <aside class="notes">1:40–2:50. I1 availability and findability (D1, D7), I2 open, documented format (D2, D5, D6), I3 timeliness and detail (D3, D4). Each defect is scored once. A release gets credit only for the share of the population it covers. The weakest part is I3, 11.4: decisions once a year in a PDF, no county, no disability.</aside>
+  <aside class="notes">2:20–3:10. I1 availability and findability (D1, D7), I2 open, documented format (D2, D5, D6), I3 timeliness and detail (D3, D4). Each defect is scored once. A release gets credit only for the share of the population it covers. The weakest part is I3, 11.4: decisions once a year in a PDF, no county, no disability.</aside>
 </section>
 
 <!-- Two channels -->
@@ -63,7 +79,7 @@
   <div id="chChart" class="chart"></div>
   <div class="legend a-up"><span><i class="sw warm"></i>National portals (IGI, INS, data.gov.ro)</span><span><i class="sw cool"></i>Eurostat and UNHCR</span></div>
   <p class="note a-up">Nationally, only 7 of the 13 statistics are officially published, 3 are machine-readable, and 6 of 19 breakdowns exist. The data are not missing: they leave the country before they reach home.</p>
-  <aside class="notes">2:50–3:50. The diagnostic, not a second score. Same 13 statistics, scored once on Romanian sites and once at Eurostat and UNHCR. Availability, format, timeliness, disaggregation: home loses on every one. The biggest gap is format and metadata: 52 against 100.</aside>
+  <aside class="notes">3:10–3:55. The diagnostic, not a second score. Same 13 statistics, scored once on Romanian sites and once at Eurostat and UNHCR. Availability, format, timeliness, disaggregation: home loses on every one. The biggest gap is format and metadata: 52 against 100.</aside>
 </section>
 
 <!-- Information that reaches people -->
@@ -73,7 +89,7 @@
   <div id="lvChart" class="chart"></div>
   <p class="formula a-up"><span>H(X) = −Σ<sub>x</sub> p(x) log<sub>2</sub> p(x)</span><span>kept(Q) = 1 − KL(P ‖ Q) / KL(P ‖ U)</span><span>200 Monte Carlo tables</span></p>
   <p class="note a-up">Information counts as produced only where independent evidence shows it exists: here, the full table Romania sends to Eurostat under Reg. 862/2007, by citizenship, sex, age and month. Nobody is penalised for what is not collected. <b class="warmtxt">The orange dots still lit behind this slide are that 2%.</b></p>
-  <aside class="notes">3:50–5:00. Here we measured the loss directly. The full table carries 7.91 bits of information per applicant. National publication carries 2% of it; findable and machine-readable, 1%. Information counts as produced only where independent evidence shows it exists, so we never penalise what nobody collects.</aside>
+  <aside class="notes">3:55–4:55. Here we measured the loss directly. The full table carries 7.91 bits of information per applicant. National publication carries 2% of it; findable and machine-readable, 1%. Information counts as produced only where independent evidence shows it exists, so we never penalise what nobody collects.</aside>
 </section>
 
 <!-- Discovery -->
@@ -83,7 +99,7 @@
   <div id="dtChart" class="chart"></div>
   <div class="legend a-up"><span><i class="sw warm"></i>IGI open-data file “asylum applications”</span><span><i class="sw cool"></i>Eurostat: Ukrainian applicants</span><span><i class="sw pale"></i>Eurostat: all applicants</span></div>
   <p class="note a-up">For 20 of 22 months the file matched Ukrainian applicants within 2 people, while the real total was dozens of times larger: read as the total for 2025, it misses <b id="detPct"></b> of applicants. In July 2026 it silently switched to all applicants, then back. Replayed month by month, our observatory flags the switch in the same month, with no false alarm.</p>
-  <aside class="notes">5:00–6:30. This is the moment of the talk. Nobody told us; we found it by putting the open file next to Eurostat, month by month. Then we built a detector that watches for it every day. The same check found 24 of 24 real problems with the right type; a plain numeric comparison typed 1 of 24.</aside>
+  <aside class="notes">4:55–6:15. This is the moment of the talk. Nobody told us; we found it by putting the open file next to Eurostat, month by month. Then we built a detector that watches for it every day. The same check found 24 of 24 real problems with the right type; a plain numeric comparison typed 1 of 24.</aside>
 </section>
 
 <!-- Map -->
@@ -98,7 +114,7 @@
       <p class="small a-up">Hatched: nothing published. Boundaries: Eurostat GISCO NUTS 3. ANOFM, cumulative 24 Feb 2022 – 31 Oct 2026.</p>
     </div>
   </div>
-  <aside class="notes">6:30–7:20. A mayor in Cluj cannot find out how many children with temporary protection live in the county. If IGI published county totals rounded to 5, this map would fill in, with no identification risk.</aside>
+  <aside class="notes">6:15–6:55. A mayor in Cluj cannot find out how many children with temporary protection live in the county. If IGI published county totals rounded to 5, this map would fill in, with no identification risk.</aside>
 </section>
 
 <!-- Language -->
@@ -114,7 +130,7 @@
     </div>
     <div class="phone a-phone" aria-label="The UA page of the app, on a phone"><div class="notch"></div><div class="screen"><img id="uaImg" src="img/ua-page.jpg" alt="The Ukrainian page of the Statonauts app"></div></div>
   </div>
-  <aside class="notes">7:20–8:10. The counter falls to zero: every national publication is in Romanian only. Refugees use Telegram and WhatsApp; only 12% use official websites, exactly where the state publishes. So we did what EGRISS recommends and gave the results back: this is the real page in the app, in Ukrainian, on a phone, with the official help lines.</aside>
+  <aside class="notes">6:55–7:40. The counter falls to zero: every national publication is in Romanian only. Refugees use Telegram and WhatsApp; only 12% use official websites, exactly where the state publishes. So we did what EGRISS recommends and gave the results back: this is the real page in the app, in Ukrainian, on a phone, with the official help lines.</aside>
 </section>
 
 <!-- Privacy-utility frontier -->
@@ -123,7 +139,7 @@
   <h2 class="a-up">Hide the cells under 5: keep <em>99%</em> of the information, expose no one.</h2>
   <div id="frChart" class="chart"></div>
   <p class="note a-up">43.7% of the 2025 applicants sit in table cells of 1 to 4 people. Rounding to 5 protects them but erases most of the detail; suppressing only those cells protects them and keeps almost everything. Privacy is not the trade-off. The method is.</p>
-  <aside class="notes">8:10–9:20. Seventy-two ways to publish the same table. Up and to the right is better: more useful and more protective. Rounding to 5, Eurostat’s practice, protects everyone but keeps 71%. Suppressing the cells under 5 protects everyone and keeps 99%. Privacy and usefulness are not a trade-off here; the choice of method is.</aside>
+  <aside class="notes">7:40–8:40. Seventy-two ways to publish the same table. Up and to the right is better: more useful and more protective. Rounding to 5, Eurostat’s practice, protects everyone but keeps 71%. Suppressing the cells under 5 protects everyone and keeps 99%. Privacy and usefulness are not a trade-off here; the choice of method is.</aside>
 </section>
 
 <!-- AI and people -->
@@ -137,7 +153,7 @@
     <div class="st a-up warmb"><b>Person</b><span>Checks every code. A second coder recodes in the app, and Cohen’s kappa is computed on the spot.</span></div>
   </div>
   <div class="chat a-up"><p class="qq">“What data exist for Timiș?”</p><p class="aa"><b>3 of 5</b> official facts are published. IGI centre Timișoara, 250 places · Ukrainians at ANOFM 644 · Temporary-protection beneficiaries in the county: <i>not published</i>.</p></div>
-  <aside class="notes">9:20–10:30. Live demo, 30 seconds: open the assistant and ask “What data exist for Timiș?”. Point out that every figure has its source, and where nothing exists it says “not published” instead of inventing. The codes are labelled AI-assisted everywhere they appear.</aside>
+  <aside class="notes">8:40–9:40. Live demo, 30 seconds: open the assistant and ask “What data exist for Timiș?”. Point out that every figure has its source, and where nothing exists it says “not published” instead of inventing. The codes are labelled AI-assisted everywhere they appear.</aside>
 </section>
 
 <!-- Proof -->
@@ -152,7 +168,7 @@
   </div>
   <div class="methods a-up" aria-label="Methods used"><i>Shannon entropy</i><i>KL and Jensen-Shannon divergence</i><i>Monte Carlo, 20,000 draws</i><i>Sobol sensitivity</i><i>Pareto optimisation</i><i>CUSUM and PELT change points</i><i>Knowledge graph, JSON-LD + SHACL</i><i>Holm correction</i><i>Cohen’s kappa</i><i>Property-based tests</i></div>
   <p class="note a-up">Beyond the score, IncNav-X asks whether people can actually find, reuse and read the figures correctly: 61.5% of asylum applications and the whole temporary-protection stock are absent from the open structured files. Model results are labelled as such.</p>
-  <aside class="notes">10:30–11:10. Open reproducere.html if the jury wants proof. The whole pipeline is two commands. IncNav-X is the research layer; mention it in one sentence and only expand if asked.</aside>
+  <aside class="notes">9:40–10:20. Open reproducere.html if the jury wants proof. The whole pipeline is two commands. IncNav-X is the research layer; mention it in one sentence and only expand if asked.</aside>
 </section>
 
 <!-- The app -->
@@ -167,7 +183,7 @@
     <figure class="shot "><div class="bar"><i></i><i></i><i></i><span>observator</span></div><div class="pic"><img style="--o:20% 18%;--z:1.35" src="img/app-observator.jpg" alt="Daily observatory" loading="eager"></div><figcaption><b>Daily observatory</b>what changed at IGI, Eurostat and UNHCR, with an RSS feed</figcaption></figure>
   </div>
   <p class="note a-up">English, Romanian and Ukrainian · dark mode · a command palette (Ctrl K) · an assistant on every page · a comparator and a report builder · every figure with its source.</p>
-  <aside class="notes">11:10–11:50. Thirty seconds, no more: this is the product, not a mock-up. If the projector allows, open the 3D map live and fly to a county. Everything on this slide works offline from the repository with one command.</aside>
+  <aside class="notes">10:20–11:00. Thirty seconds, no more: this is the product, not a mock-up. If the projector allows, open the 3D map live and fly to a county. Everything on this slide works offline from the repository with one command.</aside>
 </section>
 
 <!-- Scale -->
@@ -176,7 +192,7 @@
   <h2 class="a-up">Same rules, three countries. All send the same data to Eurostat. <em>What differs is what they release at home.</em></h2>
   <div id="scChart" class="chart"></div>
   <p class="foot a-up"><b class="big-inline" id="n31">0</b> EU and EEA countries computed automatically on the international channel, from 10 Eurostat tables and the UNHCR API, for 2022–2026. The national channel is coded once a year with the same sheet, in the app. Bulgaria and Poland: preliminary, AI-assisted coding, to be checked by a person.</p>
-  <aside class="notes">11:50–12:30. The international channel runs by itself for 31 countries from Eurostat and the UNHCR API. The national channel is coded once a year with the same sheet, directly in the app. Demo, if time: switch the country and the year in the Explorer.</aside>
+  <aside class="notes">11:00–11:40. The international channel runs by itself for 31 countries from Eurostat and the UNHCR API. The national channel is coded once a year with the same sheet, directly in the app. Demo, if time: switch the country and the year in the Explorer.</aside>
 </section>
 
 <!-- Path -->
@@ -185,7 +201,20 @@
   <h2 class="a-up">From <em class="warm">35.5</em> to <em>86.3</em> with 12 proposals. No new collection.</h2>
   <div id="paChart" class="chart"></div>
   <p class="foot a-up">First: one line in the National Statistical Programme, a monthly table with a calendar date (IGI, INS). Then: the stocks already sent to Eurostat, temporary protection by county, definitions, rounding to 5, a summary in Ukrainian. 14 proposals reach 92.7; all 18 reach 100. Only one needs new collection: disability. A scenario, not a forecast.</p>
-  <aside class="notes">12:30–13:50. Eighteen ordered proposals, each naming who acts. The first twelve take Romania from 35.5 to 86.3. Fourteen reach 92.7, all eighteen reach 100, mostly with breakdowns already sent to Eurostat. Only one needs new collection: disability. A scenario, not a forecast.</aside>
+  <aside class="notes">11:40–12:50. Eighteen ordered proposals, each naming who acts. The first twelve take Romania from 35.5 to 86.3. Fourteen reach 92.7, all eighteen reach 100, mostly with breakdowns already sent to Eurostat. Only one needs new collection: disability. A scenario, not a forecast.</aside>
+</section>
+
+<!-- The ask -->
+<section data-anim="ask2" class="s-ask2">
+  <p class="kicker a-up">What we ask for, starting Monday</p>
+  <h2 class="a-up">Three decisions. <em>No new data collection.</em></h2>
+  <div class="asks">
+    <div class="ak a-up"><span class="n">1</span><small>IGI · INS</small><b>One line in the National Statistical Programme: a monthly table with a release date.</b><p>Everyone knows when and where the figure appears.</p></div>
+    <div class="ak a-up"><span class="n">2</span><small>IGI</small><b>Temporary protection by county, rounded to 5.</b><p>School places, doctors and services where people live, with no identification risk.</p></div>
+    <div class="ak a-up"><span class="n">3</span><small>IGI · INS</small><b>Publish the stocks already sent to Eurostat, with definitions and a summary in Ukrainian.</b><p>Figures read correctly, by the people they count.</p></div>
+  </div>
+  <p class="note a-up">For UNHCR: the method already runs for 31 countries, and the coding sheet is ready for any new country, in the app.</p>
+  <aside class="notes">12:50–13:50. Slow down here: this is what the jury remembers. Three decisions, each with who acts. None needs new collection; the data are already sent to Eurostat. Then the close.</aside>
 </section>
 
 <!-- Close -->

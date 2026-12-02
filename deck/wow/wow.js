@@ -208,6 +208,18 @@
 
   // ---------- motion ----------
   var ANIM = {
+    journey: function (tl, el) {
+      var items = $$('.trail li', el);
+      tl.fromTo('.s-journey .trail', { '--p': 0 }, { '--p': 1, duration: items.length * 0.75, ease: 'none' }, 0.9);
+      items.forEach(function (li, i) {
+        tl.fromTo(li, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.5, ease: 'power2.out' }, 0.9 + i * 0.75)
+          .fromTo(li.querySelector('span'), { opacity: 0 }, { opacity: 1, duration: 0.4 }, 1.2 + i * 0.75);
+      });
+      tl.fromTo($$('.trail li.end', el), { scale: 1 }, { scale: 1.06, duration: 0.4, yoyo: true, repeat: 1, transformOrigin: '50% 50%' }, 0.9 + items.length * 0.75);
+    },
+    ask2: function (tl, el) {
+      tl.fromTo($$('.ak .n', el), { scale: 0, rotate: -30 }, { scale: 1, rotate: 0, duration: 0.6, stagger: 0.25, ease: 'back.out(2.2)' }, 0.8);
+    },
     app: function (tl, el) {
       tl.fromTo($$('.shot', el), { opacity: 0, y: 80, rotateX: 18, scale: 0.94, transformPerspective: 1200 }, { opacity: 1, y: 0, rotateX: 0, scale: 1, duration: 1.1, stagger: 0.14, ease: 'power3.out' }, 0.5)
         .fromTo('.s-app .shot.big img', { scale: 1.02 }, { scale: 1.12, duration: 14, ease: 'none' }, 0.8);
@@ -287,7 +299,7 @@
     $$('.draw', el).forEach(function (p) { var L = p.getTotalLength ? p.getTotalLength() || 2000 : 2000; tl.fromTo(p, { strokeDasharray: L, strokeDashoffset: L }, { strokeDashoffset: 0, duration: dur || 1.4, ease: 'power2.inOut', onComplete: function () { p.style.strokeDasharray = ''; } }, at); });
   }
 
-  var CHAP = { hook: 0, method: 0, channels: 0, levels: 1, detective: 1, map: 1, lang: 1, frontier: 2, ai: 2, proof: 2, app: 2, scale: 2, path: 3, close: 3 };
+  var CHAP = { hook: 0, journey: 0, method: 0, channels: 0, levels: 1, detective: 1, map: 1, lang: 1, frontier: 2, ai: 2, proof: 2, app: 2, scale: 2, path: 3, ask2: 3, close: 3 };
   var CHN = ['The gap', 'What we found', 'What we built', 'What changes'];
   function chapter(name) {
     var c = CHAP[name], box = $('#chapter'); if (!box) return;
