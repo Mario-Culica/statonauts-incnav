@@ -208,6 +208,10 @@
 
   // ---------- motion ----------
   var ANIM = {
+    app: function (tl, el) {
+      tl.fromTo($$('.shot', el), { opacity: 0, y: 80, rotateX: 18, scale: 0.94, transformPerspective: 1200 }, { opacity: 1, y: 0, rotateX: 0, scale: 1, duration: 1.1, stagger: 0.14, ease: 'power3.out' }, 0.5)
+        .fromTo('.s-app .shot.big img', { scale: 1.02 }, { scale: 1.12, duration: 14, ease: 'none' }, 0.8);
+    },
     detective: function (tl, el) {
       $$('.ln', el).forEach(function (p, i) { var Ln = p.getTotalLength() || 3000; tl.fromTo(p, { strokeDasharray: Ln, strokeDashoffset: Ln }, { strokeDashoffset: 0, duration: 2.2, ease: 'power1.inOut', onComplete: function () { p.style.strokeDasharray = ''; } }, 0.4 + i * 0.9); });
       tl.fromTo($$('.callout', el), { opacity: 0, y: 10 }, { opacity: 1, y: 0, stagger: 0.4, duration: 0.6 }, 2.6)
@@ -283,7 +287,7 @@
     $$('.draw', el).forEach(function (p) { var L = p.getTotalLength ? p.getTotalLength() || 2000 : 2000; tl.fromTo(p, { strokeDasharray: L, strokeDashoffset: L }, { strokeDashoffset: 0, duration: dur || 1.4, ease: 'power2.inOut', onComplete: function () { p.style.strokeDasharray = ''; } }, at); });
   }
 
-  var CHAP = { hook: 0, method: 0, channels: 0, levels: 1, detective: 1, map: 1, lang: 1, frontier: 2, ai: 2, proof: 2, scale: 2, path: 3, close: 3 };
+  var CHAP = { hook: 0, method: 0, channels: 0, levels: 1, detective: 1, map: 1, lang: 1, frontier: 2, ai: 2, proof: 2, app: 2, scale: 2, path: 3, close: 3 };
   var CHN = ['The gap', 'What we found', 'What we built', 'What changes'];
   function chapter(name) {
     var c = CHAP[name], box = $('#chapter'); if (!box) return;
