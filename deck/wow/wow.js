@@ -1,0 +1,261 @@
+/* Statonauts animated pitch: Reveal.js for the slides, D3 for the charts, GSAP for the motion.
+   Every figure comes from data.js (generated from the project's result files) except the channel diagnostic C1–C4,
+   which is the published diagnostic of the explorer (same values as the main deck). */
+(function () {
+  'use strict';
+  var W = window.WOW, NS = 'http://www.w3.org/2000/svg';
+  var reduced = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var hasG = !!window.gsap, hasD3 = !!window.d3;
+  var f1 = function (x) { return Number(x).toFixed(1); };
+  var fmt = function (n) { return Number(n).toLocaleString('en-US'); };
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+
+  // ---------- words split for headline reveals ----------
+  $$('.a-words').forEach(function (h) {
+    var walk = function (node) {
+      Array.prototype.slice.call(node.childNodes).forEach(function (c) {
+        if (c.nodeType === 3) {
+          var frag = document.createDocumentFragment();
+          c.textContent.split(/(\s+)/).forEach(function (t) {
+            if (!t) return;
+            if (/^\s+$/.test(t)) frag.appendChild(document.createTextNode(t));
+            else { var s = document.createElement('span'); s.className = 'word'; s.textContent = t; frag.appendChild(s); }
+          });
+          node.replaceChild(frag, c);
+        } else if (c.nodeType === 1 && c.tagName !== 'BR') walk(c);
+      });
+    };
+    walk(h);
+  });
+
+  // ---------- 2 · hook ----------
+  var CIRC = 2 * Math.PI * 160;
+  (function () {
+    var lo = 19.2, hi = 51.4; // 90% interval of the published score (rezultate_v2.json, sensitivity)
+    var a = function (p) { return 2 * Math.PI * p / 100; };
+    var pt = function (p) { return (200 + 160 * Math.cos(a(p))).toFixed(2) + ',' + (200 + 160 * Math.sin(a(p))).toFixed(2); };
+    $('#gBand').setAttribute('d', 'M' + pt(lo) + 'A160,160 0 0 1 ' + pt(hi));
+    var g = $('#gVal'); g.style.strokeDasharray = CIRC; g.style.strokeDashoffset = CIRC * (1 - W.score / 100);
+    $('#hookNum').textContent = f1(W.score); $('#hookCi').textContent = lo + '–' + hi;
+  })();
+
+  // ---------- 3 · channels ----------
+  var CH = [['C1 Availability', 54, 69], ['C2 Format and metadata', 52, 100], ['C3 Timeliness', 54, 69], ['C4 Disaggregation', 32, 58]];
+  function svgEl(tag, attrs, parent) { var e = document.createElementNS(NS, tag); for (var k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+  (function () {
+    var w = 1500, rowH = 108, h = CH.length * rowH, L = 380, R = 110, bw = w - L - R;
+    var s = svgEl('svg', { viewBox: '0 0 ' + w + ' ' + h, role: 'img', 'aria-label': 'Channel diagnostic: ' + CH.map(function (c) { return c[0] + ' national ' + c[1] + ', international ' + c[2]; }).join('; ') });
+    CH.forEach(function (c, i) {
+      var y = i * rowH + 14;
+      svgEl('text', { x: 0, y: y + 40, class: 'lab' }, s).textContent = c[0];
+      [[c[1], 'warm', 0], [c[2], 'cool', 40]].forEach(function (b) {
+        svgEl('rect', { x: L, y: y + b[2], width: bw, height: 30, rx: 8, class: 'track' }, s);
+        svgEl('rect', { x: L, y: y + b[2], width: bw * b[0] / 100, height: 30, rx: 8, class: 'bar-' + b[1] + ' grow' }, s);
+        var t = svgEl('text', { x: L + bw * b[0] / 100 + 16, y: y + b[2] + 26, class: 'val ' + b[1] + ' count', 'data-to': b[0] }, s); t.textContent = b[0];
+      });
+    });
+    $('#chChart').appendChild(s);
+  })();
+
+  // ---------- 4 · method ----------
+  (function () {
+    var C = W.components, I = W.indicators;
+    var spec = [['I1', 'Availability and findability', [['D1', 'Availability'], ['D7', 'Findability']]],
+      ['I2', 'Open, documented format', [['D2', 'Format and licence'], ['D5', 'Metadata'], ['D6', 'Coherence']]],
+      ['I3', 'Timeliness and detail', [['D3', 'Timeliness'], ['D4', 'Disaggregation']]]];
+    $('#indGrid').innerHTML = spec.map(function (s) {
+      return '<div class="ind' + (I[s[0]] < 25 ? ' low' : '') + '"><div class="code">' + s[0] + '</div><h3>' + s[1] + '</h3><div class="num count" data-to="' + I[s[0]] + '" data-dec="1">' + f1(I[s[0]]) + '</div><div class="comps">' +
+        s[2].map(function (d) { return '<div class="comp" title="' + d[1] + '"><span>' + d[0] + '</span><i style="--w:' + C[d[0]] + '%"></i><b>' + f1(C[d[0]]) + '</b></div>'; }).join('') + '</div></div>';
+    }).join('');
+  })();
+
+  // ---------- 5 · levels ----------
+  (function () {
+    var names = ['Produced (sent to Eurostat)', 'Published nationally', 'Findable', 'Machine-readable and reusable'];
+    var w = 1500, rowH = 96, h = W.levels.length * rowH, L = 470, R = 260, bw = w - L - R, H0 = W.levels[0].bits;
+    var s = svgEl('svg', { viewBox: '0 0 ' + w + ' ' + h, role: 'img', 'aria-label': W.levels.map(function (l, i) { return names[i] + ' ' + l.bits + ' bits'; }).join('; ') });
+    W.levels.forEach(function (l, i) {
+      var y = i * rowH + 10, pct = 100 * l.bits / H0, cls = i ? 'warm' : 'cool';
+      svgEl('text', { x: 0, y: y + 38, class: 'lab' }, s).textContent = names[i];
+      svgEl('rect', { x: L, y: y + 10, width: bw, height: 40, rx: 10, class: 'track' }, s);
+      svgEl('rect', { x: L, y: y + 10, width: Math.max(10, bw * pct / 100), height: 40, rx: 10, class: 'bar-' + cls + ' grow' }, s);
+      var t = svgEl('text', { x: L + Math.max(10, bw * pct / 100) + 18, y: y + 42, class: 'val ' + cls }, s);
+      t.textContent = f1(pct) + '%';
+      var b = svgEl('text', { x: w, y: y + 42, class: 'ax', 'text-anchor': 'end' }, s); b.textContent = l.bits.toFixed(2) + ' bits';
+    });
+    $('#lvChart').appendChild(s);
+  })();
+
+  // ---------- 6 · trust ----------
+  (function () {
+    var shown = Math.round(100 - W.undercount);
+    $('#trustPct').textContent = f1(W.undercount) + '%';
+    var d = $('#dots'); for (var i = 0; i < 100; i++) { var e = document.createElement('i'); if (i >= 100 - shown) e.className = 'on'; d.appendChild(e); }
+    d.setAttribute('aria-label', '100 applicants, of whom the file shows ' + shown);
+  })();
+
+  // ---------- 7 · map ----------
+  (function () {
+    var vals = W.anofm.values, keys = Object.keys(vals), xs = [], ys = [];
+    W.counties.forEach(function (c) { var n = c.d.match(/-?\d+(\.\d+)?/g).map(Number); for (var i = 0; i + 1 < n.length; i += 2) { xs.push(n[i]); ys.push(n[i + 1]); } });
+    var x0 = Math.min.apply(null, xs), x1 = Math.max.apply(null, xs), y0 = Math.min.apply(null, ys), y1 = Math.max.apply(null, ys), pad = 6;
+    var s = svgEl('svg', { viewBox: (x0 - pad) + ' ' + (y0 - pad) + ' ' + (x1 - x0 + 2 * pad) + ' ' + (y1 - y0 + 2 * pad), role: 'img', 'aria-label': 'Map of Romania: ' + keys.length + ' of 42 counties have a published figure' });
+    var defs = svgEl('defs', {}, s), p = svgEl('pattern', { id: 'hatch', width: 7, height: 7, patternUnits: 'userSpaceOnUse', patternTransform: 'rotate(45)' }, defs);
+    svgEl('rect', { width: 7, height: 7, fill: '#0f2b2e' }, p); svgEl('line', { x1: 0, y1: 0, x2: 0, y2: 7, stroke: '#2a5256', 'stroke-width': 2.4 }, p);
+    var max = Math.max.apply(null, keys.map(function (k) { return vals[k]; }));
+    W.counties.forEach(function (c) {
+      var has = vals[c.key] != null;
+      var e = svgEl('path', { d: c.d, class: 'county ' + (has ? 'has' : 'none') }, s);
+      if (has) e.style.fillOpacity = (0.35 + 0.65 * Math.sqrt(vals[c.key] / max)).toFixed(2);
+      var t = svgEl('title', {}, e); t.textContent = c.name + (has ? ': ' + fmt(vals[c.key]) : ': nothing published');
+    });
+    $('#roMap').appendChild(s);
+    var top = keys.sort(function (a, b) { return vals[b] - vals[a]; }).slice(0, 2).map(function (k) { var c = W.counties.filter(function (x) { return x.key === k; })[0]; return (c ? c.name : k) + ' ' + fmt(vals[k]); });
+    $('#mapN').textContent = keys.length + ' of 42'; $('#mapTop').textContent = top.join(', ');
+  })();
+
+  // ---------- 9 · frontier ----------
+  (function () {
+    var F = W.frontier, w = 1500, h = 520, L = 80, R = 30, T = 30, B = 60;
+    var X = function (p) { return L + (p - 0.5) / 0.5 * (w - L - R); }, Y = function (u) { return h - B - u * (h - T - B); };
+    var s = svgEl('svg', { viewBox: '0 0 ' + w + ' ' + h, role: 'img', 'aria-label': 'Privacy-utility frontier over ' + F.policies.length + ' publishing policies' });
+    for (var g = 0; g <= 5; g++) {
+      var u = g / 5, pv = 0.5 + g / 10;
+      svgEl('line', { x1: L, x2: w - R, y1: Y(u), y2: Y(u), class: 'grid' }, s);
+      svgEl('text', { x: L - 14, y: Y(u) + 6, class: 'ax', 'text-anchor': 'end' }, s).textContent = Math.round(100 * u) + '%';
+      svgEl('text', { x: X(pv), y: h - B + 34, class: 'ax', 'text-anchor': 'middle' }, s).textContent = Math.round(100 * pv) + '%';
+    }
+    svgEl('text', { x: w - R, y: h - 2, class: 'ax', 'text-anchor': 'end' }, s).textContent = 'Protection: people not in a small published cell →';
+    svgEl('text', { x: L, y: 8, class: 'ax' }, s).textContent = '↑ Information kept';
+    var fr = F.pareto.slice().sort(function (a, b) { return a.p - b.p; });
+    svgEl('path', { d: fr.map(function (p, i) { return (i ? 'L' : 'M') + X(p.p) + ',' + Y(p.u); }).join(''), class: 'fr draw' }, s);
+    F.policies.forEach(function (p) {
+      var on = F.pareto.some(function (q) { return q.u === p.u && q.p === p.p; });
+      var c = svgEl('circle', { cx: X(p.p), cy: Y(p.u), r: on ? 11 : 7, class: 'pt' + (on ? ' on' : '') }, s);
+      svgEl('title', {}, c).textContent = 'round to ' + p.r + ', suppress below ' + (p.s || '–') + ', ' + p.c + ' citizenships, ' + p.t + ' table: information kept ' + f1(100 * p.u) + '%, protection ' + f1(100 * p.p) + '%';
+    });
+    Object.keys(F.refs).forEach(function (k) {
+      var p = F.refs[k], right = p.p > 0.9, warm = /^Eurostat/.test(k);
+      var t = svgEl('text', { x: X(p.p) + (right ? -24 : 24), y: Y(p.u) + (p.u > 0.95 ? -22 : 8), 'text-anchor': right ? 'end' : 'start', class: 'ref' + (warm ? ' warm' : '') }, s);
+      t.textContent = (warm ? 'Eurostat practice: round to 5 · ' : /^full/.test(k) ? 'Full detail, cells of 1–4 published · ' : 'Suppress cells under 5 · ') + Math.round(100 * p.u) + '%';
+    });
+    $('#frChart').appendChild(s);
+  })();
+
+  // ---------- 10 · scale ----------
+  (function () {
+    var C = W.countries, rows = [['Romania', C.RO, 'warm'], ['Bulgaria', C.BG, 'cool'], ['Poland', C.PL, 'cool']];
+    var w = 1500, rowH = 92, h = rows.length * rowH, L = 230, R = 120, bw = w - L - R;
+    var s = svgEl('svg', { viewBox: '0 0 ' + w + ' ' + h, role: 'img', 'aria-label': rows.map(function (r) { return r[0] + ' ' + r[1]; }).join(', ') });
+    rows.forEach(function (r, i) {
+      var y = i * rowH + 8;
+      svgEl('text', { x: 0, y: y + 40, class: 'lab' }, s).textContent = r[0];
+      svgEl('rect', { x: L, y: y + 10, width: bw, height: 44, rx: 10, class: 'track' }, s);
+      svgEl('rect', { x: L, y: y + 10, width: bw * r[1] / 100, height: 44, rx: 10, class: 'bar-' + r[2] + ' grow' }, s);
+      svgEl('text', { x: L + bw * r[1] / 100 + 18, y: y + 44, class: 'val ' + r[2] + ' count', 'data-to': r[1], 'data-dec': 1 }, s).textContent = f1(r[1]);
+    });
+    $('#scChart').appendChild(s);
+  })();
+
+  // ---------- 11 · path ----------
+  (function () {
+    var P = [W.score].concat(W.path), w = 1500, h = 400, L = 70, R = 40, T = 50, B = 50;
+    var X = function (i) { return L + i * (w - L - R) / (P.length - 1); }, Y = function (v) { return h - B - v / 100 * (h - T - B); };
+    var s = svgEl('svg', { viewBox: '0 0 ' + w + ' ' + h, role: 'img', 'aria-label': 'Score after each proposal: ' + P.map(f1).join(', ') });
+    var defs = svgEl('defs', {}, s), lg = svgEl('linearGradient', { id: 'pathGrad', x1: 0, x2: 0, y1: 0, y2: 1 }, defs);
+    svgEl('stop', { offset: 0, 'stop-color': '#3fcf9e', 'stop-opacity': 0.35 }, lg); svgEl('stop', { offset: 1, 'stop-color': '#3fcf9e', 'stop-opacity': 0 }, lg);
+    [0, 25, 50, 75, 100].forEach(function (v) { svgEl('line', { x1: L, x2: w - R, y1: Y(v), y2: Y(v), class: 'grid' }, s); svgEl('text', { x: L - 14, y: Y(v) + 6, class: 'ax', 'text-anchor': 'end' }, s).textContent = v; });
+    var d = P.map(function (v, i) { return (i ? 'L' : 'M') + X(i).toFixed(1) + ',' + Y(v).toFixed(1); }).join('');
+    svgEl('path', { d: d + 'L' + X(P.length - 1) + ',' + Y(0) + 'L' + X(0) + ',' + Y(0) + 'Z', class: 'area' }, s);
+    svgEl('path', { d: d, class: 'line draw' }, s);
+    P.forEach(function (v, i) { svgEl('circle', { cx: X(i), cy: Y(v), r: 7, class: 'step' }, s); });
+    [[0, 'Today ' + f1(P[0]), 'start'], [12, '12 → ' + f1(P[12]), 'middle'], [14, '14 → ' + f1(P[14]), 'middle'], [18, '18 → ' + f1(P[18]), 'end']].forEach(function (m) {
+      var below = m[0] === 0 || m[0] === 14;
+      svgEl('text', { x: X(m[0]) + (m[2] === 'start' ? 10 : 0), y: Y(P[m[0]]) + (below ? 52 : -24), 'text-anchor': m[2], class: 'milestone ms' }, s).textContent = m[1];
+    });
+    svgEl('text', { x: w - R, y: h - 8, class: 'ax', 'text-anchor': 'end' }, s).textContent = 'proposals applied, in order →';
+    $('#paChart').appendChild(s);
+  })();
+
+  // ---------- motion ----------
+  var ANIM = {
+    hook: function (tl, el) {
+      var o = { v: 0 }, g = $('#gVal'), n = $('#hookNum');
+      tl.fromTo(g, { strokeDashoffset: CIRC }, { strokeDashoffset: CIRC * (1 - W.score / 100), duration: 2.2, ease: 'power3.out' }, 0.2)
+        .to(o, { v: W.score, duration: 2.2, ease: 'power3.out', onUpdate: function () { n.textContent = f1(o.v); } }, 0.2)
+        .fromTo('#gBand', { opacity: 0 }, { opacity: 1, duration: 1 }, 2.0);
+    },
+    channels: function (tl, el) { grow(tl, el, 0.5); },
+    method: function (tl, el) {
+      tl.fromTo($$('.ind', el), { y: 60, opacity: 0 }, { y: 0, opacity: 1, stagger: 0.18, duration: 0.9, ease: 'power3.out' }, 0.3);
+      $$('.ind .comp i', el).forEach(function (i, k) { tl.fromTo(i, { '--k': 0 }, { '--k': 1, duration: 1, ease: 'power2.out' }, 0.9 + k * 0.08); });
+      counts(tl, el, 0.6);
+    },
+    levels: function (tl, el) { grow(tl, el, 0.5, 0.45); },
+    trust: function (tl, el) {
+      var all = $$('#dots i', el), off = all.filter(function (i) { return !i.classList.contains('on'); }), on = all.filter(function (i) { return i.classList.contains('on'); });
+      tl.fromTo(all, { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.5, stagger: { each: 0.012, from: 'random' }, ease: 'back.out(2)' }, 0.3)
+        .set(all, { backgroundColor: '#3fcf9e' }, 1.9)
+        .to(off, { backgroundColor: '#16393c', opacity: 0.55, duration: 0.9, stagger: { each: 0.008, from: 'random' } }, 2.4)
+        .set(all, { clearProps: 'backgroundColor' }, 4.2)
+        .fromTo(on, { scale: 1 }, { scale: 1.25, duration: 0.5, yoyo: true, repeat: 1 }, 4.2);
+    },
+    map: function (tl, el) {
+      tl.fromTo($$('.county.none', el), { opacity: 0 }, { opacity: 1, duration: 0.6, stagger: { each: 0.025, from: 'center' } }, 0.2)
+        .fromTo($$('.county.has', el), { opacity: 0, scale: 0.6, transformOrigin: '50% 50%', transformBox: 'fill-box' }, { opacity: 1, scale: 1, duration: 0.7, stagger: 0.12, ease: 'back.out(2)' }, 1.4);
+    },
+    lang: function (tl, el) {
+      var o = { v: 7 }, n = $('#zeroA');
+      tl.fromTo('.zero', { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.8, ease: 'power3.out' }, 0.1)
+        .to(o, { v: 0, duration: 1.8, ease: 'steps(7)', onUpdate: function () { n.textContent = Math.round(o.v); } }, 0.9);
+    },
+    frontier: function (tl, el) {
+      tl.fromTo($$('.pt', el), { opacity: 0, scale: 0, transformOrigin: '50% 50%', transformBox: 'fill-box' }, { opacity: 1, scale: 1, duration: 0.4, stagger: { each: 0.02, from: 'random' } }, 0.4);
+      draw(tl, el, 2.0); tl.fromTo($$('.ref', el), { opacity: 0, y: 12 }, { opacity: 1, y: 0, stagger: 0.35, duration: 0.6 }, 2.8);
+    },
+    scale: function (tl, el) {
+      grow(tl, el, 0.5); var o = { v: 0 }, n = $('#n31');
+      tl.to(o, { v: 31, duration: 1.6, ease: 'power2.out', onUpdate: function () { n.textContent = Math.round(o.v); } }, 1.2);
+    },
+    path: function (tl, el) {
+      draw(tl, el, 0.4, 3); tl.fromTo('.s-path .area', { opacity: 0 }, { opacity: 1, duration: 1.5 }, 1.2)
+        .fromTo($$('.step', el), { scale: 0, transformOrigin: '50% 50%', transformBox: 'fill-box' }, { scale: 1, stagger: 0.15, duration: 0.3 }, 0.4)
+        .fromTo($$('.ms', el), { opacity: 0, y: 10 }, { opacity: 1, y: 0, stagger: 0.6, duration: 0.6 }, 1.0);
+    }
+  };
+  function grow(tl, el, at, stagger) {
+    tl.fromTo($$('.grow', el), { scaleX: 0, transformOrigin: '0% 50%', transformBox: 'fill-box' }, { scaleX: 1, duration: 1.3, stagger: stagger || 0.14, ease: 'power3.out' }, at);
+    counts(tl, el, at);
+  }
+  function counts(tl, el, at) {
+    $$('.count', el).forEach(function (t, i) {
+      var to = +t.dataset.to, dec = +(t.dataset.dec || 0), o = { v: 0 };
+      tl.fromTo(t, { opacity: 0 }, { opacity: 1, duration: 0.3 }, at + 0.2 + i * 0.1)
+        .to(o, { v: to, duration: 1.3, ease: 'power3.out', onUpdate: function () { t.textContent = o.v.toFixed(dec); } }, at + 0.2 + i * 0.1);
+    });
+  }
+  function draw(tl, el, at, dur) {
+    $$('.draw', el).forEach(function (p) { var L = p.getTotalLength ? p.getTotalLength() || 2000 : 2000; tl.fromTo(p, { strokeDasharray: L, strokeDashoffset: L }, { strokeDashoffset: 0, duration: dur || 1.4, ease: 'power2.inOut', onComplete: function () { p.style.strokeDasharray = ''; } }, at); });
+  }
+
+  var current;
+  function enter(el) {
+    var name = el.dataset.anim;
+    window.dispatchEvent(new CustomEvent('wow:slide', { detail: { name: name } }));
+    if (!hasG) return;
+    if (current) current.progress(1).kill();
+    var tl = gsap.timeline();
+    var words = $$('.word', el), ups = $$('.a-up', el);
+    if (words.length) tl.fromTo(words, { yPercent: 115, opacity: 0, rotate: 3 }, { yPercent: 0, opacity: 1, rotate: 0, duration: 1, stagger: 0.07, ease: 'power4.out' }, 0.1);
+    if (ups.length) tl.fromTo(ups, { y: 36, opacity: 0 }, { y: 0, opacity: 1, duration: 0.9, stagger: 0.12, ease: 'power3.out' }, words.length ? 0.6 : 0.05);
+    if (ANIM[name]) ANIM[name](tl, el);
+    if (reduced) tl.progress(1);
+    current = tl;
+  }
+
+  if (!window.Reveal) { document.body.classList.add('no-reveal'); return; }
+  Reveal.initialize({ width: 1600, height: 900, margin: 0.05, hash: true, center: false, display: 'flex', transition: 'fade', backgroundTransition: 'fade', controls: true, progress: true, slideNumber: 'c/t', plugins: window.RevealNotes ? [RevealNotes] : [] });
+  Reveal.on('ready', function (e) { enter(e.currentSlide); });
+  Reveal.on('slidechanged', function (e) { enter(e.currentSlide); });
+})();
