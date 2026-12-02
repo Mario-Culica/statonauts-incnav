@@ -29,7 +29,7 @@
     $('#cmPick').innerHTML = OPTS.map(function (o) { var on = chosen.indexOf(o.id); return '<button type="button" data-pick="' + o.id + '" aria-pressed="' + (on >= 0) + '"' + (on >= 0 ? ' style="--c:' + COL[on] + '"' : '') + '><i aria-hidden="true"></i>' + esc(o.name) + (o.kind === 'scenario' ? ' <small>scenario</small>' : '') + '</button>'; }).join('');
     var sel = chosen.map(function (id) { return OPTS.filter(function (o) { return o.id === id; })[0]; });
     // headline cards
-    $('#cmCards').innerHTML = sel.map(function (o, i) { return '<article class="cm-card" style="--c:' + COL[i] + '"><div class="cm-k">' + (o.kind === 'scenario' ? 'Scenario' : 'Country') + '</div><h3>' + esc(o.name) + '</h3><div class="cm-s">' + f1(o.r.score) + '<small>/100</small></div>' + (o.note ? '<p>' + esc(o.note) + '</p>' : '') + '</article>'; }).join('');
+    $('#cmCards').innerHTML = sel.map(function (o, i) { return '<article class="cm-card" style="--c:' + COL[i] + '"><div class="cm-k">' + (o.kind === 'scenario' ? 'Scenario' : 'Country') + '</div><h2 class="cm-name">' + esc(o.name) + '</h2><div class="cm-s">' + f1(o.r.score) + '<small>/100</small></div>' + (o.note ? '<p>' + esc(o.note) + '</p>' : '') + '</article>'; }).join('');
     // radar
     var R = 150, cx = 200, cy = 185, n = COMP.length;
     var pt = function (k, v) { var a = -Math.PI / 2 + k * 2 * Math.PI / n, r = R * v / 100; return [cx + r * Math.cos(a), cy + r * Math.sin(a)]; };

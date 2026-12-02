@@ -28,7 +28,7 @@
     var cols = [['', 'Not planned']].concat(YEARS.map(function (y) { return [y, String(y)]; }));
     $('#scBoard').innerHTML = cols.map(function (c) {
       var ids = LABELS.map(function (_, i) { return i; }).filter(function (i) { return c[0] === '' ? !plan[i] : plan[i] === c[0]; });
-      return '<section class="sc-col" data-col="' + c[0] + '"><h3>' + c[1] + ' <small>' + ids.length + '</small></h3><div class="sc-drop">' + ids.map(cardHtml).join('') + '</div></section>';
+      return '<section class="sc-col" data-col="' + c[0] + '"><h2 class="sc-colh">' + c[1] + ' <small>' + ids.length + '</small></h2><div class="sc-drop">' + ids.map(cardHtml).join('') + '</div></section>';
     }).join('');
     var P = path();
     // chart

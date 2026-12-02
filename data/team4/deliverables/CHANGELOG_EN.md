@@ -2,6 +2,14 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 35.5.*
 
+## 2026-12-04 (later) · Design review with the Impeccable, taste-skill and frontend-design guidance
+
+- Nothing fades in on scroll any more (`reveal.js`): the three design guides name a fade-in on every card or section as a sign of a generated page, and it had hidden panels in the explorer. One moment per page stays: the home title's entrance and the figures that count up.
+- No decorative light following the pointer on every card; no pulsing status dots.
+- Touch screens: every control outside running text is at least 44 px tall (menu, language and theme buttons, filter chips, layer and comparison buttons, inputs).
+- Heading order: no jump from H1 to H3 on the scenario studio and the comparator.
+- taste-skill's own checker scripts need Node 22, which is not installed on this machine; its checklist was applied by hand.
+
 ## 2026-12-04 · Smooth page transitions, county search, legibility
 
 - `index.html`: a moving 3D hero map was tried and removed at the team's request; the home page keeps its county map. The 3D map stays on its own page (Tools → Romania in 3D).

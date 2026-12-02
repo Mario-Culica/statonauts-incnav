@@ -1,4 +1,4 @@
-/* Statonauts – header state, reading progress, reveal-on-scroll, count-up figures and a pointer light on cards.
+/* Statonauts – header state, reading progress and count-up figures (one moment per page; nothing fades in on scroll).
    Everything here is decoration: with reduced motion (or no IntersectionObserver) the page shows its final state at once. */
 (function () {
   'use strict';
@@ -12,18 +12,10 @@
     var paint = function () { var h = document.documentElement.scrollHeight - innerHeight; bar.style.transform = 'scaleX(' + (h > 0 ? Math.min(1, scrollY / h) : 0) + ')'; };
     window.addEventListener('scroll', paint, { passive: true }); window.addEventListener('resize', paint); paint();
   }
-  // pointer light: cards follow the cursor with a faint highlight (fine pointers only)
-  if (!reduce && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
-    document.addEventListener('pointermove', function (e) {
-      var c = e.target.closest && e.target.closest('.route-grid>a,.feature-card,.info-card,.kf-card,.fix-item,.chart-card');
-      if (!c) return; var r = c.getBoundingClientRect();
-      c.style.setProperty('--mx', (e.clientX - r.left) + 'px'); c.style.setProperty('--my', (e.clientY - r.top) + 'px');
-    }, { passive: true });
-  }
   // the explorer is a working tool with its own views: nothing there fades in
   var isApp = !!document.getElementById('themeToggle') || /explorator\.html$/.test(location.pathname);
   if (reduce || isApp || !('IntersectionObserver' in window)) return;
-  document.documentElement.classList.add('st-js');
+
   var SEL = '.route-grid>a,.report-notes>article,.finding-grid article,.feature-card,.info-card,.analysis-card,.evidence-card,.fix-item,.chart-card,.score-feature,.panel,.indicator-row';
   // after the reveal, remove the classes so card hover uses its own transitions
   function show(el) {
@@ -34,7 +26,8 @@
   var io = new IntersectionObserver(function (entries) {
     entries.forEach(function (e) { if (e.isIntersecting) { show(e.target); io.unobserve(e.target); } });
   }, { rootMargin: '0px 0px -8% 0px', threshold: 0.06 });
-  function watch(root) {
+  // no fade-in on scroll (taste-skill "Never", frontend-design, Impeccable): cards and sections are simply there
+  function watch(root) { return;
     var groups = new Map();
     (root.querySelectorAll ? root : document).querySelectorAll(SEL).forEach(function (el) {
       if (el.classList.contains('st-reveal') || el.classList.contains('st-done')) return;
