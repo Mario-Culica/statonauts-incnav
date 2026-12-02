@@ -208,11 +208,11 @@ html,body{margin:0;height:100%;background:radial-gradient(120% 90% at 70% 10%,#0
 .bento{display:grid;grid-template-columns:1.55fr 1fr 1fr;grid-template-rows:1fr 1fr;gap:18px;margin-top:28px;height:520px}
 .shot{margin:0;display:flex;flex-direction:column;border:1px solid #2a5256;border-radius:16px;overflow:hidden;background:#0b2427;min-height:0}
 .shot.big{grid-row:1 / span 2}
-.shot .bar{display:flex;align-items:center;gap:6px;height:26px;padding:0 12px;background:#102e31;flex:none}
+.shot .bar{display:flex;align-items:center;gap:6px;padding:8px 14px;background:#102e31;flex:none}
 .shot .bar i{width:9px;height:9px;border-radius:50%;background:#2a5256}
 .shot .bar span{margin-left:10px;font-size:12px;color:var(--muted);font-family:ui-monospace,Menlo,monospace}
 .shot .pic{flex:1;min-height:0;overflow:hidden;background:#f4f7f6}
 .shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:var(--o,0 0);transform-origin:var(--o,60% 40%);transform:scale(var(--z,1))}
-.shot figcaption{flex:none;padding:10px 14px 12px;font-size:16px;line-height:1.35;color:var(--muted)}
+.shot figcaption{flex:none;padding:12px 16px 14px;font-size:16px;line-height:1.35;color:var(--muted)}
 .shot figcaption b{display:block;font-family:var(--f-d);font-size:20px;color:var(--text);margin-bottom:2px}
 .s-app .note{font-size:21px;margin-top:18px!important}
