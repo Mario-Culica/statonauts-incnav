@@ -206,8 +206,58 @@
     box.appendChild(sv);
   })();
 
+  // ---------- indicator deep dives (cell credits from CODEBOOK §2; component values from data.js) ----------
+  (function () {
+    var S6 = ['S1 Applications', 'S2 Decisions', 'S3 Pending', 'S4 Protection stock', 'S5 Temporary protection', 'S6 Stateless'];
+    var D = {
+      I1: { f: 'I1 = (D1 + D7) / 2', ask: 'Is there a national release at all, and can a mayor, a journalist or an NGO reach it from the institution’s own site?', comps: [
+        { c: 'D1', n: 'Published nationally', cells: S6, v: [1, 1, 0, 0, 1, 1], ev: '4 of 6 core statistics have a national release. <b>Pending cases and the protection stock are produced and sent to Eurostat, but never published at home.</b>' },
+        { c: 'D7', n: 'Findable', cells: ['Linked from the IGI page', 'On the national portal', 'Release calendar', 'Stable site address', 'Stable portal address'], v: [0, 1, 0, 0.5, 1], ev: 'The files sit on data.gov.ro at a stable address, <b>but the IGI statistics page does not point to them and there is no release calendar</b>: you have to know where to look.' }] },
+      I2: { f: 'I2 = (D2 + D5 + D6) / 3', ask: 'Can software reuse it under an open licence, does it say exactly who it counts, and does it agree with what Eurostat publishes?', comps: [
+        { c: 'D2', n: 'Open format and licence', cells: S6, v: [0.385, 0, 0, 0, 0, 0.75], ev: 'Only the asylum sheet is an open XLSX under CC BY, and it covers 38.5% of applications. <b>Decisions exist only in a PDF marked “Copyright”.</b>' },
+        { c: 'D5', n: 'Metadata', cells: ['Population covered', 'Concept', 'Reference period', 'Producer', 'Release date', 'Method note'], v: [0, 0.5, 1, 1, 1, 0], ev: 'Period, producer and date are there. <b>The file called “asylum applications” counts Ukrainian citizens only</b>, the concept is ambiguous, and there is no method note.' },
+        { c: 'D6', n: 'Coherence with Eurostat', cells: ['S1 · 2024', 'S1 · 2025', 'S2 · 2024', 'S2 · 2025', 'S5 · 2024', 'S5 · 2025'], v: [0.5, 1, 0.5, 0, 0, 0], ev: 'Applications agree within 3%. <b>Temporary protection differs by 9.8% in 2024, and in 2025 it is a cumulative count of permits, not a stock.</b>' }] },
+      I3: { f: 'I3 = (D3 + D4) / 2', ask: 'Does each release arrive within the period Eurostat expects, every period, with the breakdowns that local decisions need?', comps: [
+        { c: 'D3', n: 'Timely and regular', cells: S6, v: [0.5, 0.229, 0, 0, 0.021, 0], ev: 'Decisions appear once a year in a PDF, about 105 days late: <b>1 of 8 quarters</b>. The temporary-protection stock: <b>1 of 24 months</b>. Applications in full: a press-release total, no series.' },
+        { c: 'D4', n: 'Breakdowns', cells: S6, v: [0.116, 0, 0, 0, 0, 0.5], ev: 'Sex, yes; age, in non-standard bands. <b>Citizenship, county and disability are missing</b>, except stateless people by county in the 2021 census.' }] }
+    };
+    var LOW = { I1: false, I2: true, I3: true };
+    function fmt(x) { return x === 1 ? '1' : x === 0 ? '0' : x === 0.5 ? '½' : x.toFixed(2).replace(/^0/, ''); }
+    ['I1', 'I2', 'I3'].forEach(function (k, idx) {
+      var box = $('#indx' + (idx + 1)); if (!box) return;
+      var d = D[k], val = W.indicators[k];
+      var pips = ['I1', 'I2', 'I3'].map(function (p) { return '<span class="' + (p === k ? 'on' : '') + '">' + p + ' <b>' + f1(W.indicators[p]) + '</b></span>'; }).join('');
+      var left = '<div class="ix-l"><div class="ix-num' + (LOW[k] ? ' low' : '') + '"><b class="count" data-to="' + val + '" data-dec="1">0</b><span>/100</span></div>' +
+        '<p class="formula"><span>' + d.f + '</span></p><p class="ix-ask">' + d.ask + '</p><div class="ix-pips">' + pips + '</div>' +
+        '<p class="ix-rule"><span>Each cell is one statistic or element, credited from 0 to 1.</span><i class="sw on"></i>credit <i class="sw off"></i>no credit</p></div>';
+      var right = '<div class="ix-r n' + d.comps.length + '">' + d.comps.map(function (c) {
+        var cells = c.cells.map(function (lab, i) {
+          var x = c.v[i];
+          return '<div class="cell' + (x === 0 ? ' zero' : '') + '" style="--v:' + x + '"><i></i><b>' + fmt(x) + '</b><small>' + lab + '</small></div>';
+        }).join('');
+        return '<div class="dc"><div class="dh"><span class="code">' + c.c + '</span><h3>' + c.n + '</h3><b class="count" data-to="' + W.components[c.c] + '" data-dec="1">0</b></div>' +
+          '<div class="cells" style="grid-template-columns:repeat(' + c.cells.length + ',1fr)">' + cells + '</div><p class="ev">' + c.ev + '</p></div>';
+      }).join('') + '</div>';
+      box.innerHTML = left + right;
+    });
+  })();
+
   // ---------- motion ----------
   var ANIM = {
+    ind: function (tl, el) {
+      tl.fromTo($$('.dc', el), { opacity: 0, x: 60 }, { opacity: 1, x: 0, duration: 0.8, stagger: 0.25, ease: 'power3.out' }, 0.4);
+      $$('.dc', el).forEach(function (dc, d) {
+        tl.fromTo($$('.cell', dc), { '--k': 0 }, { '--k': 1, duration: 0.7, stagger: 0.09, ease: 'power2.out' }, 0.9 + d * 0.45)
+          .fromTo($$('.cell.zero', dc), { opacity: 0.2 }, { opacity: 1, duration: 0.25, repeat: 1, yoyo: true }, 1.6 + d * 0.45).set($$('.cell.zero', dc), { opacity: 1 });
+      });
+      counts(tl, el, 0.4);
+    },
+    tour: function (tl, el) {
+      tl.fromTo($$('.feat li', el), { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.6, stagger: 0.15, ease: 'power3.out' }, 0.6)
+        .fromTo($$('.stage .back', el), { opacity: 0, x: 120, rotate: 4 }, { opacity: 1, x: 0, rotate: 0, duration: 1.1, ease: 'power3.out' }, 0.4)
+        .fromTo($$('.stage .main', el), { opacity: 0, y: 90, rotateY: -14, transformPerspective: 1400 }, { opacity: 1, y: 0, rotateY: 0, duration: 1.2, ease: 'power3.out' }, 0.6)
+        .fromTo($$('.stage .main img', el), { scale: 1 }, { scale: 1.06, duration: 12, ease: 'none' }, 1.8);
+    },
     journey: function (tl, el) {
       var items = $$('.trail li', el);
       tl.fromTo('.s-journey .trail', { '--p': 0 }, { '--p': 1, duration: items.length * 0.75, ease: 'none' }, 0.9);
@@ -299,7 +349,7 @@
     $$('.draw', el).forEach(function (p) { var L = p.getTotalLength ? p.getTotalLength() || 2000 : 2000; tl.fromTo(p, { strokeDasharray: L, strokeDashoffset: L }, { strokeDashoffset: 0, duration: dur || 1.4, ease: 'power2.inOut', onComplete: function () { p.style.strokeDasharray = ''; } }, at); });
   }
 
-  var CHAP = { hook: 0, journey: 0, method: 0, channels: 0, levels: 1, detective: 1, map: 1, lang: 1, frontier: 2, ai: 2, proof: 2, app: 2, scale: 2, path: 3, ask2: 3, close: 3 };
+  var CHAP = { hook: 0, journey: 0, method: 0, ind1: 0, ind2: 0, ind3: 0, lab: 0, channels: 0, levels: 1, detective: 1, map: 1, lang: 1, frontier: 2, ai: 2, proof: 2, app: 2, t_eval: 2, t_explorer: 2, t_report: 2, scale: 2, path: 3, ask2: 3, close: 3 };
   var CHN = ['The gap', 'What we found', 'What we built', 'What changes'];
   function chapter(name) {
     var c = CHAP[name], box = $('#chapter'); if (!box) return;
@@ -319,7 +369,7 @@
     }, 45);
   }
   // live app inside the pitch: press D, or click a screen on the app slide
-  var LIVE = { harta3d: '../../harta3d.html', explorer: '../../explorator.html', scenarii: '../../scenarii.html', informatie: '../../informatie.html', observator: '../../observator.html' };
+  var LIVE = { harta3d: '../../harta3d.html', explorer: '../../explorator.html', scenarii: '../../scenarii.html', informatie: '../../informatie.html', observator: '../../observator.html', laborator: '../../laborator.html', evaluare: '../../evaluare.html', raport: '../../raport.html' };
   var live = document.createElement('div'); live.id = 'live'; live.hidden = true;
   live.innerHTML = '<div class="live-bar"><span class="dot"></span><b>Live app</b><span id="liveUrl"></span><button type="button" id="liveClose">Close · Esc</button></div><iframe id="liveFrame" title="Live app"></iframe>';
   document.body.appendChild(live);
@@ -347,7 +397,8 @@
     var words = $$('.word', el), ups = $$('.a-up', el);
     if (words.length) tl.fromTo(words, { yPercent: 115, opacity: 0, rotate: 3 }, { yPercent: 0, opacity: 1, rotate: 0, duration: 1, stagger: 0.07, ease: 'power4.out' }, 0.1);
     if (ups.length) tl.fromTo(ups, { y: 36, opacity: 0 }, { y: 0, opacity: 1, duration: 0.9, stagger: 0.12, ease: 'power3.out' }, words.length ? 0.6 : 0.05);
-    if (ANIM[name]) ANIM[name](tl, el);
+    var kind = el.classList.contains('s-ind') ? 'ind' : el.classList.contains('s-tour') ? 'tour' : name;
+    if (ANIM[kind]) ANIM[kind](tl, el);
     $$('h2 em', el).forEach(function (e, i) { tl.call(decode, [e], 0.7 + i * 0.2); });
     if (reduced) tl.progress(1);
     current = tl;
@@ -355,7 +406,7 @@
 
   if (!window.Reveal) { document.body.classList.add('no-reveal'); return; }
   Reveal.initialize({ width: 1600, height: 900, margin: 0.05, hash: true, center: false, display: 'flex', transition: 'fade', backgroundTransition: 'fade', controls: true, progress: true, slideNumber: 'c/t', plugins: window.RevealNotes ? [RevealNotes] : [] });
-  Reveal.addKeyBinding({ keyCode: 68, key: 'D', description: 'Open the live app' }, function () { if (live.hidden) openLive(LIVE.harta3d); else closeLive(); });
+  Reveal.addKeyBinding({ keyCode: 68, key: 'D', description: 'Open the live app' }, function () { if (!live.hidden) return closeLive(); var s = Reveal.getCurrentSlide().querySelector('.shot.clickable .bar span'); openLive(LIVE[s ? s.textContent : 'harta3d']); });
   Reveal.on('ready', function (e) { enter(e.currentSlide); });
   Reveal.on('slidechanged', function (e) { enter(e.currentSlide); });
 })();
