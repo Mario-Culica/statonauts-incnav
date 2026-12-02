@@ -2,6 +2,13 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 35.5.*
 
+## 2026-12-04 · Live 3D map on the home page, smooth page transitions, county search
+
+- `index.html` (`home.js`): the hero map is now Romania in 3D, each county raised by the temporary protection permits issued there; it turns slowly, a county lights up under the pointer, and a click opens the full 3D map at that county. The static image stays as the fallback.
+- `harta3d.html?county=…` opens the map at a county.
+- Smooth transitions between pages (cross-document view transitions; the header stays still); off with reduced motion and in browsers without support.
+- Search (`Ctrl K`): the 42 counties, each with its permits, open the 3D map at the county.
+
 ## 2026-12-03 (night) · The explorer has the site menu; the header fits medium screens
 
 - `explorator.html`: the site's main menu (Home · Results · Tools · Evidence · Method · For refugees) is in the explorer's top bar, so every page can be reached from the explorer without going back to Home. It uses the explorer's own colours, including its dark theme; `scripts/site_nav.py` keeps it in step with the other pages.

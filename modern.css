@@ -692,3 +692,24 @@ kbd{display:inline-block;min-width:22px;padding:2px 6px;border:1px solid var(--s
   .site-header nav.main-nav{order:3;flex-basis:100%;justify-content:flex-start;flex-wrap:wrap}
   .site-header.is-scrolled{padding-top:8px;padding-bottom:6px}
 }
+
+/* ---------- Home: the live 3D hero map ---------- */
+.hero3d{position:relative;width:100%;height:100%;min-height:520px}
+.hero3d canvas{position:absolute;inset:0;width:100%;height:100%;outline:none}
+.hero3d canvas:focus-visible{box-shadow:inset 0 0 0 2px var(--mint);border-radius:12px}
+.hero3d-cap{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);white-space:nowrap;font-size:11.5px;color:#b8d3cb;text-decoration:none;padding:5px 12px;border:1px solid rgba(184,232,207,.25);border-radius:999px;background:rgba(16,60,59,.6)}
+.hero3d-cap:hover{color:#fff;border-color:rgba(184,232,207,.6)}
+.hero-art:has(.hero3d) .map-orbit,.hero-art:has(.hero3d) .art-label{opacity:.5}
+.hero-art:has(.hero3d) .map-callout{display:none}
+.hero-art:has(.hero3d) .art-note{display:none}
+@media (max-width:1100px){.hero3d{min-height:420px}}
+
+/* ---------- Smooth transitions between pages (cross-document view transitions; ignored by browsers without support) ---------- */
+@view-transition{navigation:auto}
+.site-header{view-transition-name:sta-header}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.28s;animation-timing-function:cubic-bezier(.2,.7,.2,1)}
+::view-transition-old(root){animation-name:sta-vt-out}
+::view-transition-new(root){animation-name:sta-vt-in}
+@keyframes sta-vt-out{to{opacity:0;transform:translateY(-6px)}}
+@keyframes sta-vt-in{from{opacity:0;transform:translateY(8px)}}
+@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}

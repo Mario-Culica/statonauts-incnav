@@ -48,6 +48,11 @@
   act(C.cp, 'copy link share url copiaza', function () { var u = location.href; (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(function () { var t = document.createElement('div'); t.className = 'sta-new on'; t.style.top = 'auto'; t.style.bottom = '24px'; t.textContent = C.copied; document.body.appendChild(t); setTimeout(function () { t.remove(); }, 1600); }, function () { window.prompt('Copy:', u); }); });
   act(C.pr, 'print pdf save printeaza', function () { setTimeout(function () { window.print(); }, 50); });
   act(C.ks, 'keyboard shortcuts keys help scurtaturi', function () { if (window.STA_shortcuts) window.STA_shortcuts(); });
+  // counties: open the 3D map at the county, with its temporary protection permits
+  fetch(base + 'data/harta3d.json').then(function (r) { return r.json(); }).then(function (M) {
+    var L = M.layers[0], lbl = { en: 'County', ro: 'Județ', uk: 'Повіт' }[LG] || 'County';
+    M.counties.forEach(function (c) { var v = L.values[c.key]; items.push({ href: base + 'harta3d.html?county=' + encodeURIComponent(c.key), label: c.name + (v != null ? ' · ' + Number(v).toLocaleString('en-GB') + ' TP permits' : ''), kind: lbl, text: (c.name + ' ' + c.key + ' judet county').toLowerCase() }); });
+  }).catch(function () {});
   fetch(base + 'data/cifre.json').then(function (r) { return r.json(); }).then(function (D) {
     D.figures.forEach(function (f) { var tt = (f.i18n && f.i18n[LG] && f.i18n[LG].title) || f.title; items.push({ href: base + 'cifre.html#' + f.id, label: tt + ' · ' + Number(f.value).toLocaleString(), kind: U.fig, text: (tt + ' ' + f.title + ' ' + f.question).toLowerCase() }); });
   }).catch(function () {});

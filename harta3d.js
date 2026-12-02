@@ -195,5 +195,8 @@
   if (!reduce) { cam.pitch = 0.05; cam.zoom = 0.85; goal = { pitch: 0.95, zoom: 1 }; }
   setLayer(q || D.layers[0].id);
   $('#h3Status').hidden = true;
+  // a link can open the map at a county: harta3d.html?county=cluj
+  var qc = new URLSearchParams(location.search).get('county');
+  if (qc) { var cc = C.filter(function (c) { return c.key === qc.toLowerCase(); })[0]; if (cc) setTimeout(function () { fly(cc); }, reduce ? 0 : 900); }
   window.__h3 = { counties: C.length, layer: function () { return L.id; } };
 })();
