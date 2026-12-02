@@ -731,13 +731,13 @@ kbd{display:inline-block;min-width:22px;padding:2px 6px;border:1px solid var(--s
 @media (max-width:760px),(pointer:coarse){input,select,.h3-find input,.sta-toc-btn,.jv-board a{min-height:44px}}
 
 /* ---------- Type system: wide display headings, narrow tall figures (one family, Archivo's width axis) ---------- */
-h1,.page-intro h1,.hero-copy h1,.h3-head h1{font-stretch:114%;font-weight:850;letter-spacing:-.038em}
-h2{font-stretch:108%;font-weight:780}
+h1,.page-intro h1,.hero-copy h1,.h3-head h1{font-stretch:100%;font-weight:850;letter-spacing:-.038em}
+h2{font-stretch:100%;font-weight:780}
 .section-title h2,.page-section>h2,.chapter-heading h2{letter-spacing:-.03em}
 .kf-num,.finding-number,.score-feature>b,.lab-teaser>b,.paired-score b,.metric-big,.cm-s,.sc-sum b,.h3-c-v,.rp-score b,.rp-fig b,.ob-count b,.sv-h b,.kf-index b,
 .pp-phase .num,.lab-ring b,.mv-root b,.mv-i b,.ev-result .big,.jg-key b,.score-feature p strong,.h3-rank em,.sc-v,.pl-row b,.cm-bar span,.kf-cmp b,.mv-d b{
   font-family:Archivo,system-ui,sans-serif;font-stretch:100%;font-weight:800;letter-spacing:-.005em;font-variant-numeric:tabular-nums lining-nums}
-.hero-copy h1{font-stretch:106%}
+.hero-copy h1{font-stretch:100%}
 .finding-number{font-size:clamp(44px,5vw,64px)!important}
 /* the gap is warm: everything that is missing uses the same colour */
 .h3-c-v.gap,.rp-t em,.sc-meta b,.kf-warn.missing-nationally b,.ob-src.is-bad small,.ob-pill.is-bad{color:var(--warm)!important}

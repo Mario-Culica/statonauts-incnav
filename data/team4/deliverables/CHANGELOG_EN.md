@@ -4,7 +4,7 @@
 
 ## 2026-12-04 (evening) · Type system, an interactive series chart, a warmer page for refugees
 
-- **Type and colour** (`modern.css`; Archivo now loads its width axis): headings are set wide and heavy (the narrow figures tried first were set back to normal width at the team's request); one family, no new font. What is missing (“not published”, gaps) uses the warm colour everywhere.
+- **Type and colour** (`modern.css`; Archivo now loads its width axis): wide headings and narrow figures were tried and set back to normal width at the team's request; one family, no new font. What is missing (“not published”, gaps) uses the warm colour everywhere.
 - **Interactive series chart** (`chart-hover.js`, Lab, “Compare the series”): a crosshair follows the pointer or the arrow keys and shows the month's three values and the IGI vs Eurostat gap; the legend turns each series on and off. The month labels at the end of the axis no longer overlap.
 - **For refugees** (`ua.html`): two new sections in Ukrainian, in plain words: what the numbers mean for you (226,710 people with temporary protection at the end of September 2026, counted as valid permits; 0 of 7 national publications in Ukrainian; pending applications sent to Eurostat but not published), and where to find official information and help (help.unhcr.org/romania, dopomoha.ro, igi.mai.gov.ro, protectieucraina.gov.ro, 112), with an English summary.
 
