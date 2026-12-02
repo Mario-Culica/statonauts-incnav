@@ -189,6 +189,23 @@
     $('#paChart').appendChild(s);
   })();
 
+  // ---------- where refugees look for information (UNHCR SEIS 2025, as on the language slide of the main deck) ----------
+  (function () {
+    var box = $('#chanChart'); if (!box) return;
+    var R = [['Telegram', 67, 'cool'], ['WhatsApp', 31, 'cool'], ['Official websites', 12, 'warm']];
+    var w = 900, rowH = 62, h = R.length * rowH, L = 240, Rr = 90, bw = w - L - Rr;
+    var sv = svgEl('svg', { viewBox: '0 0 ' + w + ' ' + h, role: 'img', 'aria-label': R.map(function (r) { return r[0] + ' ' + r[1] + '%'; }).join(', ') });
+    R.forEach(function (r, i) {
+      var y = i * rowH + 6;
+      svgEl('text', { x: 0, y: y + 30, class: 'lab' }, sv).textContent = r[0];
+      svgEl('rect', { x: L, y: y + 8, width: bw, height: 32, rx: 8, class: 'track' }, sv);
+      svgEl('rect', { x: L, y: y + 8, width: bw * r[1] / 100, height: 32, rx: 8, class: 'bar-' + r[2] + ' grow' }, sv);
+      svgEl('text', { x: L + bw * r[1] / 100 + 14, y: y + 34, class: 'val ' + r[2] + ' count', 'data-to': r[1], 'data-suf': '%' }, sv).textContent = r[1] + '%';
+    });
+    var t = svgEl('text', { x: L + bw * 12 / 100 + 70, y: 2 * rowH + 34, class: 'ax' }, sv); t.textContent = '← where the state publishes';
+    box.appendChild(sv);
+  })();
+
   // ---------- motion ----------
   var ANIM = {
     detective: function (tl, el) {
@@ -230,8 +247,12 @@
     },
     lang: function (tl, el) {
       var o = { v: 7 }, n = $('#zeroA');
-      tl.fromTo('.zero', { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.8, ease: 'power3.out' }, 0.1)
-        .to(o, { v: 0, duration: 1.8, ease: 'steps(7)', onUpdate: function () { n.textContent = Math.round(o.v); } }, 0.9);
+      tl.to(o, { v: 0, duration: 1.6, ease: 'steps(7)', onUpdate: function () { n.textContent = Math.round(o.v); } }, 0.9);
+      grow(tl, el, 1.4, 0.2);
+      tl.fromTo('.s-lang2 .phone', { y: 120, opacity: 0, rotate: 4 }, { y: 0, opacity: 1, rotate: 0, duration: 1.4, ease: 'power3.out' }, 0.3);
+      var img = $('#uaImg'), sc = img.parentNode;
+      var go = function () { var d = img.offsetHeight - sc.offsetHeight; if (d > 0) gsap.fromTo(img, { y: 0 }, { y: -d, duration: 16, ease: 'sine.inOut', repeat: -1, yoyo: true, delay: 2 }); };
+      if (img.complete) go(); else img.onload = go;
     },
     frontier: function (tl, el) {
       tl.fromTo($$('.pt', el), { opacity: 0, scale: 0, transformOrigin: '50% 50%', transformBox: 'fill-box' }, { opacity: 1, scale: 1, duration: 0.4, stagger: { each: 0.02, from: 'random' } }, 0.4);
@@ -255,7 +276,7 @@
     $$('.count', el).forEach(function (t, i) {
       var to = +t.dataset.to, dec = +(t.dataset.dec || 0), o = { v: 0 };
       tl.fromTo(t, { opacity: 0 }, { opacity: 1, duration: 0.3 }, at + 0.2 + i * 0.1)
-        .to(o, { v: to, duration: 1.3, ease: 'power3.out', onUpdate: function () { t.textContent = o.v.toFixed(dec); } }, at + 0.2 + i * 0.1);
+        .to(o, { v: to, duration: 1.3, ease: 'power3.out', onUpdate: function () { t.textContent = o.v.toFixed(dec) + (t.dataset.suf || ''); } }, at + 0.2 + i * 0.1);
     });
   }
   function draw(tl, el, at, dur) {
@@ -277,6 +298,7 @@
     window.dispatchEvent(new CustomEvent('wow:slide', { detail: { name: name } }));
     if (!hasG) return;
     if (current) current.progress(1).kill();
+    if (window.gsap) gsap.killTweensOf('#uaImg');
     var tl = gsap.timeline();
     var words = $$('.word', el), ups = $$('.a-up', el);
     if (words.length) tl.fromTo(words, { yPercent: 115, opacity: 0, rotate: 3 }, { yPercent: 0, opacity: 1, rotate: 0, duration: 1, stagger: 0.07, ease: 'power4.out' }, 0.1);
