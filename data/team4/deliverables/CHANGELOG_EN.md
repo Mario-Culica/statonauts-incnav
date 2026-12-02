@@ -2,7 +2,16 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 35.5.*
 
-## 2026-12-05 · Interactive charts in the analysis; the new pages in Romanian and Ukrainian
+## 2026-12-02, 18:10 · Explorer: the published score is the headline
+- `explorator.html` opened with two large figures, 48 and 66, which are the channel diagnostic (C1–C4), not the dimension score. The page now opens with the published score read from `analysis/v2/rezultate_v2.json` (Romania 35.5, interval 19.2–51.4, I1 58.4 · I2 36.8 · I3 11.4; Bulgaria and Poland marked preliminary), with one sentence saying that the two figures below are a different measure. The figures themselves did not change.
+
+## 2026-12-02, 17:30 · Prepared answer to “why 35.5?”; documents brought up to date after the night's changes
+- **“Why 35.5?”** now has one prepared answer, used the same way everywhere: Romania releases at home only part of what it produces, and a release gets credit only for the share of the population it covers. It is on the jury page (`juriu.html#de-ce-35`), in the assistant (EN and RO), in `deck/REHEARSAL_EN.md` and on the rapid sheet of `JURY_DEFENCE.md`. The earlier figures (49.8, 43.7) are an answer only if the jury asks.
+- **Counts brought up to date** after the earlier versions were removed from the app: reproduction page 4 checks and audit page 3 data checks (`REHEARSAL_EN.md`, `REPRODUCIBILITY_REPORT.md`, `JURY_GUIDE_SCORING_MAP.md`, `JURY_DEFENCE.md`, `FINAL_SCORING_MATRIX.md`, `POINT_LOSS_REGISTER.md`, `incnavx.html`).
+- **Observatory, as it is:** scheduled daily on GitHub since 1 Dec 2026, one run so far (by hand, 1 Dec 17:40 UTC); the first scheduled run (2 Dec 05:15 UTC) did not start. `INCNAVX_EN.md` §8 and its register of limitations say so instead of “never run”.
+- **Dates corrected:** the entries of the night of 2 Dec 2026 were dated 3–5 Dec; they now carry the date and time of their commits.
+
+## 2026-12-02, 03:13 · Interactive charts in the analysis; the new pages in Romanian and Ukrainian
 
 - `analiza.html` (`analiza-charts.js`, new): the 11 charts that have a clean data file (H1, H2, H4, M2, M3, N4, T1, T3, V1, A1, A2) open as interactive charts: line and grouped bars with values on hover or focus, ranked bars with a choice of measure, scatter plots with Romania marked, a heat table; the original image is one click away. Charts without a data file keep their image.
 - `scripts/build_analysis.py` now writes the site scripts into `analiza.html` (theme, contents, shortcuts, glossary and the charts); a rebuild had dropped them.
@@ -13,13 +22,13 @@
 - The mentor pages (`mentor/`) are internal meeting material, not linked from the site, and were left unchanged.
 - Romania in 3D, the scenario studio, the comparator, the report builder and the downloads page are now fully in Romanian and Ukrainian (static texts in `data/lang/ro.json` and `uk.json`; sentences built with numbers in each page's script; the key figures in the brief use their translations from `data/cifre.json`).
 
-## 2026-12-04 (evening) · Type system, an interactive series chart, a warmer page for refugees
+## 2026-12-02, 02:51 · Type system, an interactive series chart, a warmer page for refugees
 
 - **Type and colour** (`modern.css`; Archivo now loads its width axis): wide headings and narrow figures were tried and set back to normal width at the team's request; one family, no new font. What is missing (“not published”, gaps) uses the warm colour everywhere.
 - **Interactive series chart** (`chart-hover.js`, Lab, “Compare the series”): a crosshair follows the pointer or the arrow keys and shows the month's three values and the IGI vs Eurostat gap; the legend turns each series on and off. The month labels at the end of the axis no longer overlap.
 - **For refugees** (`ua.html`): two new sections in Ukrainian, in plain words: what the numbers mean for you (226,710 people with temporary protection at the end of September 2026, counted as valid permits; 0 of 7 national publications in Ukrainian; pending applications sent to Eurostat but not published), and where to find official information and help (help.unhcr.org/romania, dopomoha.ro, igi.mai.gov.ro, protectieucraina.gov.ro, 112), with an English summary.
 
-## 2026-12-04 (later) · Design review with the Impeccable, taste-skill and frontend-design guidance
+## 2026-12-02, 02:41 · Design review with the Impeccable, taste-skill and frontend-design guidance
 
 - Nothing fades in on scroll any more (`reveal.js`): the three design guides name a fade-in on every card or section as a sign of a generated page, and it had hidden panels in the explorer. One moment per page stays: the home title's entrance and the figures that count up.
 - No decorative light following the pointer on every card; no pulsing status dots.
@@ -27,7 +36,7 @@
 - Heading order: no jump from H1 to H3 on the scenario studio and the comparator.
 - taste-skill's own checker scripts need Node 22, which is not installed on this machine; its checklist was applied by hand.
 
-## 2026-12-04 · Smooth page transitions, county search, legibility
+## 2026-12-02, 02:22 · Smooth page transitions, county search, legibility
 
 - `index.html`: a moving 3D hero map was tried and removed at the team's request; the home page keeps its county map. The 3D map stays on its own page (Tools → Romania in 3D).
 - Legibility (Impeccable detector): no functional text under 11 px on the main pages; the link on the dark score panel of the Lab is readable.
@@ -35,12 +44,12 @@
 - Smooth transitions between pages (cross-document view transitions; the header stays still); off with reduced motion and in browsers without support.
 - Search (`Ctrl K`): the 42 counties, each with its permits, open the 3D map at the county.
 
-## 2026-12-03 (night) · The explorer has the site menu; the header fits medium screens
+## 2026-12-02, 02:13 · The explorer has the site menu; the header fits medium screens
 
 - `explorator.html`: the site's main menu (Home · Results · Tools · Evidence · Method · For refugees) is in the explorer's top bar, so every page can be reached from the explorer without going back to Home. It uses the explorer's own colours, including its dark theme; `scripts/site_nav.py` keeps it in step with the other pages.
 - Header on medium screens (761–1180 px, a laptop window or a side panel): the language, theme and search buttons no longer push the page wider than the screen; the menu moves to its own row. Checked on every page at 760, 761, 820, 990, 1100, 1180, 1200 and 1280 px: no horizontal overflow.
 
-## 2026-12-03 (evening) · Application features: 3D map, scenario studio, comparator, report builder, alerts
+## 2026-12-02, 02:05 · Application features: 3D map, scenario studio, comparator, report builder, alerts
 
 - **Romania in 3D** (`harta3d.html`, `harta3d.js`, `data/harta3d.json`): the 42 counties rise with the official figure of the chosen layer (temporary protection permits, employment contracts, people registered with ANOFM, IGI centres); counties with no published figure stay flat and hatched, so the gaps are visible. Drag to turn, Shift-drag to tilt, scroll to zoom, click or search a county to fly to it, a guided tour of the five highest counties, keyboard control, light and dark themes. Plain canvas, no library. Shapes and values are copied from the explorer map, with the same sources.
 - **Scenario studio** (`scenarii.html`, `scenarii.js`): the 18 interventions on a 2027–2030 board (drag or choose a year); the score path is recomputed at once with the app engine on Romania's codes; presets; the plan is kept in the link. With the proposals preset the path is 86.3, 92.7 and 100, as in the Lab.
@@ -49,7 +58,7 @@
 - **Alerts on key figures**: “Follow” and “Add to report” on each key figure card. When the daily observatory records a change at the source of a followed figure, the site says so on the next visit (and sends a browser notification if allowed).
 - `scripts/check_pages_errors.py` now also opens the new pages. Checks: figures 0 problems, page errors 0 problems, properties 17/17, reproduction 4/4, no horizontal overflow at 390 px on 18 pages; the explorer has no invisible block at 1440, 800 and 390 px.
 
-## 2026-12-03 (later) · New features: dark theme, page contents, shortcuts, figure images, glossary, visit notice, commands
+## 2026-12-02, 01:42 · New features: dark theme, page contents, shortcuts, figure images, glossary, visit notice, commands
 
 - **Dark theme** on every page (`theme.css`, switch in the header next to the language; the choice is remembered). The explorer keeps its own switch.
 - **“On this page”** (`product.js`): on long pages a list of the sections follows you and marks where you are (left margin on wide screens, a button on smaller ones); a **back-to-top** button appears after scrolling.
@@ -63,7 +72,7 @@
 - The explorer no longer loads `theme.css`: it has its own dark theme, and the two overlapped. Every one of its 22 sections was checked in both themes: no error, no missing image, no invisible block, no horizontal overflow.
 - Checks: figures 0 problems, page errors 0 problems, properties 17/17, reproduction 4/4, no horizontal overflow at 390 px on 13 pages, no invisible block on 15 pages after scrolling.
 
-## 2026-12-03 · Design: Key figures, Lab, Score a country, Observatory, Proposals, Explorer, Jury, Sources, Reproduction, Pilot, Methodology
+## 2026-12-02, 01:19 · Design: Key figures, Lab, Score a country, Observatory, Proposals, Explorer, Jury, Sources, Reproduction, Pilot, Methodology
 
 - `cifre.html` (`cifre.js`): the 8 figures at a glance beside the title, with a colour per warning type; filter chips by warning type (with counts); each warning has an icon; where sources give the same unit, bars show this figure against the other sources, so a disagreement is visible at once.
 - `laborator.html` (`lab-viz.js`, new): three rings for I1–I3 beside the title and the score scale (categories, 90% interval, score) in the dark panel, both read from `rezultate_v2.json`; the score panel stays in view while the components scroll; every bar shows the 25 / 50 / 75 category thresholds.
@@ -79,7 +88,7 @@
 - `explorator.html`: the language switch and search sit in the top bar instead of floating over the side menu, and the selected language is visible (the explorer did not define the brand colours; `modern.css` now does).
 - Checks: figures 0 problems, page errors 0 problems, properties 17/17, no horizontal overflow at 390 px.
 
-## 2026-12-02 (night) · Only the published method in the app and the reports
+## 2026-12-02, 00:41 · Only the published method in the app and the reports
 
 - The app and the reports no longer name method versions or show earlier scores. Every page and report describes one method and one result: Romania 35.5 (90% interval 19.2–51.4), Bulgaria 43.0, Poland 68.3.
 - `metodologie.html`: the component cards now show the published rules and Romania's values (they showed the first specification). `analiza.html` (rebuilt by `scripts/build_analysis.py`): part II, the H7 sensitivity and part VI now use the published method; the old aggregation table and recommendation gains were removed.
@@ -88,7 +97,7 @@
 - Kept unchanged, because they are dated records: this changelog, `CHANGELOG.md`, `METHODOLOGY_AUDIT_V2*.md`, `AUDIT_REPORT.md`, `FINAL_REVIEW.md`, `TEST_EXECUTION_REPORT.md`. File and script names (`analysis/v2/`, `metodologie_v2.py`, `team4-engine-v2.js`) are unchanged so that every command still runs.
 - Checks: figures 0 problems, page errors 0 problems, reproduction 4/4, sheet scorer 5/5, IncNav-X 35/35, properties 17/17.
 
-## 2026-12-02 (evening) · Design refresh of the site (no change to content or figures)
+## 2026-12-02, 00:22 · Design refresh of the site (no change to content or figures)
 
 - `modern.css`: the decorative layer (animated gradient borders, glows, hover lifts, blurred reveal, pill menu) is replaced by a quieter style: flat surfaces with hairline borders, 8–10 px corners, tabular figures, a plain text menu with an underline marker.
 - `reveal.js`: reading-progress line under the header, big figures count up to their printed value when they come into view (the final text is the original text), a faint pointer light on cards. All of it is off with reduced motion.
@@ -97,14 +106,14 @@
 - `scripts/verify_app_figures.py` reads figures with reduced motion, so it checks the final values.
 - Checks: figures 0 problems, page errors 0 problems.
 
-## 2026-12-02 (later) · Third check of the UNHCR pages and the IGI press releases; AUD-34 corrected
+## 2026-12-01, 19:43 · Third check of the UNHCR pages and the IGI press releases; AUD-34 corrected
 - **AUD-34 corrected:** the July 2024 break in the UNHCR “recorded” series does have a published reason, in the “Population Movement Trends” dashboard on the Romania page (data.unhcr.org/en/dataviz/399): since Schengen accession for air and sea travel, the number of refugees present can no longer be calculated from border crossings. The note gives no date and is not linked to the series. Corrected in `AUDIT_REPORT.md` and on the methodology page.
 - **IGI press releases of 14.09 and 28.10.2026** (asylum applications Jan–Aug 935 and Jan–Sep 1,369) are now in the source text of the RO S1 full-population release. They are year-to-date totals, so, as for the January release, they add no monthly period: **the score stays 35.5** (an earlier estimate of +0.2 counted them under a looser rule and was wrong).
 - **RO S6 licence:** the INS website declares reuse under the open government licence, but the census website that hosts table 1.18 declares none; the code stays unknown, with the new evidence in its source text.
 - **Source register (`cod/registru_surse.md`):** new section with the UNHCR temporary-protection breakdowns by age, sex and top non-Ukrainian nationalities (from IGI data, not published nationally), the Border Police movement figures, the regional table, and the PDFs not read yet.
 - **Bug fixed:** `metodologie_v2.py` could not open the coding sheet on Windows when the path is longer than 260 characters and silently used the embedded codes; it now reads the sheet (0 codes differ; `rezultate_v2.json` byte-identical). `tests/test_score_coding_sheet_v2.py` had the same path problem on Windows and now passes there too (5 of 5).
 
-## 2026-12-02 · Errors on every page; county names linked to the sources
+## 2026-12-01, 14:22 · Errors on every page; county names linked to the sources
 - **New check:** `scripts/check_pages_errors.py` loads the 25 pages of the site, clicks every county on the explorer map (48 shapes) and every IncNav-X tab (15), and reports JavaScript errors, console errors and failed requests. Result: 0 problems.
 - **Fixed:** the missing site icon (`favicon.ico`, a 404 on the first page loaded) and the adjudication page, which asked for a saved adjudication that does not exist yet; it now checks the file list first.
 - **County names:** kept in their official Romanian form (București, Iași, Constanța…), as in ISO 3166-2:RO and Eurostat NUTS, so each figure can be matched to the IGI, INS and UNHCR files; a note under the map says so. Only the generic word is translated (“Ilfov County”).

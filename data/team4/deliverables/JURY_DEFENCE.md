@@ -69,7 +69,7 @@ Romania 35.5; values from `analysis/v2/rezultate_v2.json`.
 | # | Question | Short answer | Technical detail | Evidence | Do not claim |
 |---|---|---|---|---|---|
 | 41 | Can I rerun it? | Clone, add the snapshot, run one script: exit 0 in ~6 minutes. | tested from a fresh clone | `REPRODUCIBILITY_REPORT.md` | Linux tested |
-| 42 | Tests? | 25/25 browser tests; 11/11 values on the reproduction page. | — | `audit.html`, `reproducere.html` | — |
+| 42 | Tests? | In the browser: reproduction 4/4, audit 3/3 data checks. In Python: IncNav-X 35/35, properties 17/17, coding sheet 5/5; all of them, and the Node tests, run on GitHub at every push. | — | `reproducere.html`, `audit.html`, `.github/workflows/checks.yml` | that a human checked the codes |
 | 43 | Another country? | Yes: the same rules give Bulgaria 43.0 and Poland 68.3 ; Romania is 35.5. | same 6 statistics, 3 national channels, same rules; Python and browser engines read the same codes | `PILOT_INTERNATIONAL.md`, `pilot.html` | that the pilot codings are human or a ranking |
 | 44 | What does a new country need? | Its source list, the 7-step template and two coders; roughly 2.5–4 hours per country for one coder. | onboarding template | `ONBOARDING_NEW_COUNTRY.md` | a measured cost for a coder without AI |
 | 45 | Inter-coder reliability? | Not established yet; Lab ready for two blind coders. | κ, weighted κ, α, AC1, bootstrap by document | `validare/`, `calculeaza_validare.py` | a κ value before it exists |
@@ -89,6 +89,7 @@ Romania 35.5; values from `analysis/v2/rezultate_v2.json`.
 ## Rapid sheet (one page)
 
 - **Score 35.5** (mean of 3 indicators, releases weighted by population coverage); interval 19.2–51.4; I1 58.4 · I2 36.8 · I3 11.4.
+- **Why 35.5, in one sentence:** Romania releases at home only part of what it produces, and a release gets credit only for the share of the population it covers (the open asylum sheet covers 38.5% of applicants; the temporary-protection sheet counts permits, not people; pending applications and the protection stock are sent to Eurostat but not published nationally).
 - **Main finding:** IGI monthly scope undocumented; diverged from Eurostat Jul–Aug 2026 (temporary). Never say “IGI is wrong”.
 - **Path:** 35.5 → 86.3 (12 proposals) → 92.7 (14) → 100 (18: more breakdowns, mostly already at Eurostat; decisions reconciled).
 - **Diagnostic:** national 48 vs international 66; language 0 of 7.

@@ -33,7 +33,7 @@ Status: ✅ met with direct evidence · ◐ met with stated limitations · ☐ o
 |---|---|---|---|---|---|
 | 3.1 | Is appropriate evidence available? | 333-record evidence inventory; `cod/registru_surse.md` (figure by figure, with URLs); archived snapshot (private release, 450 files, SHA-256 manifest); `data/provenance.json` | public redistribution limited (third-party PDFs) | documented | ✅ |
 | 3.2 | Can the approach reasonably be applied in other countries? | codebook applied unchanged to **Bulgaria and Poland** (`PILOT_INTERNATIONAL.md` §3b, `pilot.html`: 43.0 and 68.3 vs Romania 35.5); onboarding template `ONBOARDING_NEW_COUNTRY.md`; 31-country automated channel; UNHCR series for 6 countries | pilot coding is AI-assisted and not yet human-checked | human check of the pilot cells | ◐ 👤 |
-| 3.3 | Is documentation/code/steps sufficient for another analyst to reproduce the result? | fresh clone + release asset + `run_all.sh` → exit 0, identical outputs (28.11.2026); `REPRODUCIBILITY_REPORT.md`; `reproducere.html` 11/11; `audit.html` 25/25 | Linux and Python 3.9 not tested | — | ✅ |
+| 3.3 | Is documentation/code/steps sufficient for another analyst to reproduce the result? | fresh clone + release asset + `run_all.sh` → exit 0, identical outputs (28.11.2026); `REPRODUCIBILITY_REPORT.md`; `reproducere.html` 4/4; `audit.html` 3/3; CI on Linux (Python 3.9 and 3.12, Node, Chromium) at every push | macOS only partly tested | — | ✅ |
 
 ## 4. Clarity and presentation (20%)
 

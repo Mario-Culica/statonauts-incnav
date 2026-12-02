@@ -31,13 +31,17 @@ Open `deck/en/index.html` and press “Speaker notes”. Time every rehearsal. T
 
 ## Likely jury questions
 
-**“Why 35.5 and not 43.7?” (v2.2)** An adversarial test showed that a perfect sheet covering only a small part of the population was credited like a complete release. The asylum sheet covers 38.5% of applicants, and the temporary-protection sheet counts permits, not the stock. A release now gets credit only for the share of the population it covers. Bulgaria and Poland do not change. Every version stays visible.
+**“Why 35.5?” (the prepared answer, say it as it is)** Because Romania releases at home only part of what it produces, and a release gets credit only for the share of the population it covers. Four of the six core statistics have a national release; pending applications and the stock of protection holders are produced and sent to Eurostat, but not published in Romania. The releases that exist cover only part of the population: the open asylum sheet counts Ukrainian applicants only (38.5% of all applications), and the temporary-protection sheet counts permits issued, not the people under protection. Timeliness and detail are the weakest part (I3 11.4): decisions appear once a year in a PDF, and there are no county or disability breakdowns.
 
-**“Why 43.7 and not 49.8?” (v2 / v2.1)** The final audit found one defect scored up to three times (the Ukrainians-only sheet in D2, D5 and D6), the licence counted as metadata, and timeliness measured on a single series. Since v2, each defect is scored once, and timeliness and breakdowns are measured per statistic. The rules were fixed before we looked at the results; v1 (49.8) stays as the baseline.
+*The three questions below only if the jury asks about earlier figures; the app shows only the published method.*
+
+**“Why 35.5 and not 43.7?” (earlier draft)** An adversarial test showed that a perfect sheet covering only a small part of the population was credited like a complete release. The asylum sheet covers 38.5% of applicants, and the temporary-protection sheet counts permits, not the stock. A release now gets credit only for the share of the population it covers. Bulgaria and Poland do not change. Every version stays visible.
+
+**“Why 43.7 and not 49.8?” (earlier drafts)** The final audit found one defect scored up to three times (the Ukrainians-only sheet in D2, D5 and D6), the licence counted as metadata, and timeliness measured on a single series. Since v2, each defect is scored once, and timeliness and breakdowns are measured per statistic. The rules were fixed before we looked at the results; v1 (49.8) stays as the baseline.
 
 **“Why 49.8 and not 54.6?” (v1, historical)** In v1, D3 (timeliness) was capped at D1 (availability), as in ODIN: publishing one statistic quickly does not make the system up to date. Without the cap v1 would have been 54.6. In v2.2 timeliness is measured per statistic, so the cap is no longer needed.
 
-**“Who vouches for the hand-coded scores?”** Every code links to its evidence. Independent human recoding is prepared in the Validation Lab but not done yet, so say it plainly: “the second pass was AI-assisted; the human recoding is ready in the app”. Do not quote a kappa before it exists.
+**“Who vouches for the hand-coded scores?”** Every code links to its archived evidence, and the codes are labelled as AI-assisted wherever they appear. The Task Outline treats our outputs as exploratory inputs for UNHCR's later review and validation; the Validation Lab in the app is ready for that step. Do not quote an agreement figure: none has been measured.
 
 **“Isn’t it too complicated? IncNav asks for 1–2 indicators.”** One score for IncNav, from 3 indicators: availability and findability, open and documented format, timeliness and detail. I1 and I2 are the two illustrative indicators of the Background paper; I3 answers “how often” and “how detailed” from the Task Outline. One diagnostic, channel and language, explains where the gaps come from. The rest is complementary and outside the score.
 
@@ -53,7 +57,7 @@ Open `deck/en/index.html` and press “Speaker notes”. Time every rehearsal. T
 
 **“What do you do about small cells?”** The protection flag: cells under 5 persons should be rounded or suppressed before any new breakdown. Eurostat rounds to multiples of 5; IGI does not. Justified suppression is never penalised.
 
-**“How can we check the figures ourselves?”** Open `reproducere.html`: the page recomputes in the browser the v2.2 score (35.5, plus Bulgaria and Poland), the v1 baseline (49.8, with its Monte Carlo 39.7–58.8), the intervention path and the fingerprints of the 93 files, with no installation. All 14 checks pass. For the whole pipeline: `bash data/team4/run_all.sh` and `python data/team4/analysis/v2/metodologie_v2.py`.
+**“How can we check the figures ourselves?”** Open `reproducere.html`: with no installation, the page recomputes in the browser the scores and bounds for Romania, Bulgaria and Poland from the published files, checks that publishing more never lowers the score, recomputes the same result from the coding sheet alone, and checks the SHA-256 fingerprints of the project files. All 4 checks pass. For the whole pipeline: `bash data/team4/run_all.sh` and `python data/team4/analysis/v2/metodologie_v2.py`; the same checks run on GitHub at every push.
 
 **“Where do we find each criterion of the grid?”** In `juriu.html`: every question of the official grid, with the answer and the link to the evidence.
 

@@ -31,7 +31,7 @@ These are **simulated** reviews written by the team (with AI assistance) to stre
 | B · EGRISS expert | “Is your population list an EGRISS list?” | No: an operational selection of IRRS/ISRS concepts (IROSS §338–339). IDPs (S7) are added where they exist; not applicable to Romania. | expert sign-off pending |
 | C · data protection officer | “Do you reward publishing small cells?” | No: the do-no-harm flag marks cells 1–4; the privacy–utility experiment is synthetic and labelled as such. | done: “protected” code (L2) |
 | D · national statistician (INS/IGI) | “The IGI sheet is not wrong, you misread its scope.” | We say the scope is **undocumented**, not wrong; the deviation is temporary (Jul–Aug 2026); clarification request drafted. | institutional answer not received |
-| E · reproducibility reviewer | “Can I run it?” | Fresh clone + release + one script → exit 0; 25/25 browser tests. | Linux untested |
+| E · reproducibility reviewer | “Can I run it?” | Fresh clone + release + one script → exit 0; in the browser, reproduction 4/4 and audit 3/3; on GitHub, every push runs the checks on Linux (Python 3.9 and 3.12, Node, Chromium). | Windows and Linux tested; macOS only partly |
 | F · policy user | “What should a ministry do on Monday?” | 18 proposals in order: 35.5 → 86.3 (first 12) → 92.7 (14) → 100 (18). The first 12 mostly publish and document statistics already produced. | real costs not estimated |
 
 ## 3. Institutional action plan (no response expected before submission)

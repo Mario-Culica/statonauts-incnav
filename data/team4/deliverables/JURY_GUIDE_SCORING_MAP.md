@@ -28,7 +28,7 @@ All results are an **exploratory test of the indicators and the method**. They a
 | Rule | How it is met |
 |---|---|
 | Public data only | every source is public and logged in a 333-record evidence register with SHA-256 hashes |
-| Reproducible | one script reruns everything (exit 0 from a fresh clone); an in-browser reproduction page runs 14 checks |
+| Reproducible | one script reruns everything (exit 0 from a fresh clone); an in-browser reproduction page runs 4 checks (scores and bounds, monotonicity, the coding sheet alone, file fingerprints) |
 | Scoring and thresholds justified | codebook §0–3 and methodology audit §2 |
 | EGRISS-consistent concepts | populations follow IRRS and IROSS; citizenship is never used as protection status |
 | Do no harm | small-cell flag; justified suppression is not penalised; names redacted in text mining |

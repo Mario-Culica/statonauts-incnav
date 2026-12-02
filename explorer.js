@@ -156,13 +156,28 @@ $("#selY").addEventListener("change",e=>{Y=+e.target.value;renderAll()});
 /* ---------- rendering ---------- */
 const dots=(n,cls)=>`<span class="dots ${cls||""}" aria-label="${n} of 3">${[0,1,2].map(k=>`<i class="${k<n?"on":""}"></i>`).join("")}</span>`;
 const r0=v=>v==null?"–":Math.round(v);
+/* the published IncNav score (v2.2), read from the same file as the country sheet */
+let V22=null;
+fetch("data/team4/analysis/v2/rezultate_v2.json").then(r=>r.json()).then(j=>{V22=j;renderHead();}).catch(()=>{});
+const f1=v=>v==null?"–":(Math.round(v*10)/10).toFixed(1);
+function renderHead(){
+ const el=$("#headScore");if(!el)return;
+ const r=V22&&V22.tari&&V22.tari[C];
+ if(!r){el.hidden=true;return;}
+ el.hidden=false;
+ const I=r.indicatori||{};
+ el.innerHTML=`<div class="hs-main"><span class="hs-lab">IncNav Data Dissemination score · ${NAMES[C]}</span><b>${f1(r.scor)}<small>/100</small></b><span>${CATS[cat(r.scor)][0]} · 90% interval ${f1(r.monte_carlo_90[0])}–${f1(r.monte_carlo_90[1])}${C==="RO"?"":" · preliminary, AI-assisted codes"}</span></div>
+  <div class="hs-ind">${[["I1","Availability and findability"],["I2","Open and documented format"],["I3","Timeliness and detail"]].map(([k,n])=>`<div><span>${k} ${n}</span><b>${f1(I[k])}</b></div>`).join("")}</div>
+  <p class="hs-note">This is the project's score. The two figures below are a different measure: the channel diagnostic, which scores the same statistics once on the national channel and once on Eurostat and UNHCR. <a href="fisa.html?tara=${C}">Country sheet</a> · <a href="metodologie.html">How it is computed</a></p>`;
+}
 function renderTop(A){
+ renderHead();
  const coded=!!A.ni;
  $("#ctlNote").textContent=coded?(teamCoding(C)?"Romania's national channel is coded by the team. The international channel is calculated automatically from Eurostat and UNHCR.":"The national channel is coded by you, in this browser. The international channel is calculated automatically."):
   `The national channel for ${NAMES[C]} is not coded yet (see “Code a country's national channel”). The international channel is calculated automatically.`;
  const gapv=coded?Math.round(A.intl-A.nat):null;
- $("#gapBox").innerHTML=`<div class="k nat"><b>${r0(A.nat)}<small>/100</small></b><span>national channel, ${coded?CATS[cat(A.nat)][0]:"not coded"}</span></div>
-  <div class="k"><b>${r0(A.intl)}<small>/100</small></b><span>international channel, ${CATS[cat(A.intl)][0]}</span></div>
+ $("#gapBox").innerHTML=`<div class="k nat"><b>${r0(A.nat)}<small>/100</small></b><span>channel diagnostic · national channel, ${coded?CATS[cat(A.nat)][0]:"not coded"}</span></div>
+  <div class="k"><b>${r0(A.intl)}<small>/100</small></b><span>channel diagnostic · international channel, ${CATS[cat(A.intl)][0]}</span></div>
   <p>${coded?`<b>Channel gap: ${gapv} points.</b> ${gapv>15?`Data on these populations in ${NAMES[C]} reach the public mainly through Eurostat and UNHCR, not through national institutions. A mayor or a local NGO searching the national portals sees much less than an analyst using Eurostat.`:"The national channel publishes almost as much as the European one."}`:`On the European channel, ${NAMES[C]} scores ${r0(A.intl)} points. To find the channel gap, code the national channel.`}</p>`;
  const ni=A.ni,ii=A.ii,g=igiYear(Y);
  const q1=ni?`At national level, <b>${ni.nAv} of 13</b> core statistics are officially published, and <b>${A.nItems.filter(x=>x&&x.a>=1&&+x.mr).length}</b> are machine-readable. Through Eurostat and UNHCR: <b>${ii.nAv} of 13</b>.`:`Through Eurostat and UNHCR: <b>${ii.nAv} of 13</b> statistics, all machine-readable. The national channel is not coded.`;
