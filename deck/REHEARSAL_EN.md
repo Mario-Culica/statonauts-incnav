@@ -33,14 +33,6 @@ Open `deck/en/index.html` and press “Speaker notes”. Time every rehearsal. T
 
 **“Why 35.5?” (the prepared answer, say it as it is)** Because Romania releases at home only part of what it produces, and a release gets credit only for the share of the population it covers. Four of the six core statistics have a national release; pending applications and the stock of protection holders are produced and sent to Eurostat, but not published in Romania. The releases that exist cover only part of the population: the open asylum sheet counts Ukrainian applicants only (38.5% of all applications), and the temporary-protection sheet counts permits issued, not the people under protection. Timeliness and detail are the weakest part (I3 11.4): decisions appear once a year in a PDF, and there are no county or disability breakdowns.
 
-*The three questions below only if the jury asks about earlier figures; the app shows only the published method.*
-
-**“Why 35.5 and not 43.7?” (earlier draft)** An adversarial test showed that a perfect sheet covering only a small part of the population was credited like a complete release. The asylum sheet covers 38.5% of applicants, and the temporary-protection sheet counts permits, not the stock. A release now gets credit only for the share of the population it covers. Bulgaria and Poland do not change. Every version stays visible.
-
-**“Why 43.7 and not 49.8?” (earlier drafts)** The final audit found one defect scored up to three times (the Ukrainians-only sheet in D2, D5 and D6), the licence counted as metadata, and timeliness measured on a single series. Since v2, each defect is scored once, and timeliness and breakdowns are measured per statistic. The rules were fixed before we looked at the results; v1 (49.8) stays as the baseline.
-
-**“Why 49.8 and not 54.6?” (v1, historical)** In v1, D3 (timeliness) was capped at D1 (availability), as in ODIN: publishing one statistic quickly does not make the system up to date. Without the cap v1 would have been 54.6. In v2.2 timeliness is measured per statistic, so the cap is no longer needed.
-
 **“Who vouches for the hand-coded scores?”** Every code links to its archived evidence, and the codes are labelled as AI-assisted wherever they appear. The Task Outline treats our outputs as exploratory inputs for UNHCR's later review and validation; the Validation Lab in the app is ready for that step. Do not quote an agreement figure: none has been measured.
 
 **“Isn’t it too complicated? IncNav asks for 1–2 indicators.”** One score for IncNav, from 3 indicators: availability and findability, open and documented format, timeliness and detail. I1 and I2 are the two illustrative indicators of the Background paper; I3 answers “how often” and “how detailed” from the Task Outline. One diagnostic, channel and language, explains where the gaps come from. The rest is complementary and outside the score.
