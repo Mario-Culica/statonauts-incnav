@@ -10,7 +10,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GROUPS = [
     ("Results", [("cifre.html", "Key figures"), ("laborator.html", "Statonauts Lab"), ("politici.html", "Proposals")]),
-    ("Tools", [("harta3d.html", "Romania in 3D"), ("evaluare.html", "Score a country"), ("explorator.html", "Explorer"), ("observator.html", "Daily observatory"), ("incnavx.html", "IncNav-X")]),
+    ("Tools", [("harta3d.html", "Romania in 3D"), ("scenarii.html", "Scenario studio"), ("compara.html", "Compare"), ("raport.html", "Report builder"), ("evaluare.html", "Score a country"), ("explorator.html", "Explorer"), ("observator.html", "Daily observatory"), ("incnavx.html", "IncNav-X")]),
     ("Evidence", [("analiza.html", "Analysis"), ("surse.html", "Sources"), ("reproducere.html", "Reproduction"), ("downloads.html", "Open data downloads")]),
     ("Method", [("metodologie.html", "Methodology"), ("pilot.html", "International pilot"), ("juriu.html", "For the jury")]),
 ]

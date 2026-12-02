@@ -90,3 +90,11 @@ html[data-theme="dark"] .h3-layers button[aria-pressed="true"]{background:var(--
 html[data-theme="dark"] .h3-gap{background:repeating-linear-gradient(135deg,#1a2f33 0 6px,#213a3e 6px 7px)}
 html[data-theme="dark"] :is(.h3-find input,.h3-tools .button.secondary){background:rgba(19,38,42,.9)!important}
 html[data-theme="dark"] .h3-caption{background:#e2edeb;color:#10242a}
+html[data-theme="dark"] :is(.sc-chart-wrap,.sc-card,.cm-pick button,.cm-card,.cm-panel){background:var(--sf)!important;border-color:var(--line)!important;color:var(--ink)}
+html[data-theme="dark"] .sc-col{background:rgba(255,255,255,.02);border-color:#3a5558}
+html[data-theme="dark"] .sc-col[data-col=""]{background:rgba(255,255,255,.04)}
+html[data-theme="dark"] .sc-band.b0{fill:#3a2420}.sc-band.b1{}html[data-theme="dark"] .sc-band.b1{fill:#3a3020}html[data-theme="dark"] .sc-band.b2{fill:#1c3a32}html[data-theme="dark"] .sc-band.b3{fill:#22493d}
+html[data-theme="dark"] .sc-dot{fill:var(--sf)}
+html[data-theme="dark"] :is(.cm-grid,.cm-axis){stroke:#2b4246}
+html[data-theme="dark"] .rb-opts{background:var(--sf)!important;border-color:var(--line)!important}
+html[data-theme="dark"] .rb-preview{background:#0a1416}

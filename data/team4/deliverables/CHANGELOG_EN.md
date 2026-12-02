@@ -2,6 +2,15 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 35.5.*
 
+## 2026-12-03 (evening) · Application features: 3D map, scenario studio, comparator, report builder, alerts
+
+- **Romania in 3D** (`harta3d.html`, `harta3d.js`, `data/harta3d.json`): the 42 counties rise with the official figure of the chosen layer (temporary protection permits, employment contracts, people registered with ANOFM, IGI centres); counties with no published figure stay flat and hatched, so the gaps are visible. Drag to turn, Shift-drag to tilt, scroll to zoom, click or search a county to fly to it, a guided tour of the five highest counties, keyboard control, light and dark themes. Plain canvas, no library. Shapes and values are copied from the explorer map, with the same sources.
+- **Scenario studio** (`scenarii.html`, `scenarii.js`): the 18 interventions on a 2027–2030 board (drag or choose a year); the score path is recomputed at once with the app engine on Romania's codes; presets; the plan is kept in the link. With the proposals preset the path is 86.3, 92.7 and 100, as in the Lab.
+- **Comparator** (`compara.html`, `compara.js`): two or three of Romania, Bulgaria, Poland, Romania after 12 or 18 proposals, or your own plan, side by side: score cards, a radar of the 7 components, the 3 indicators and a table of differences; the choice is kept in the link.
+- **Report builder** (`raport.html`, `raport.js`): a one-page brief for a mayor, an NGO, a journalist or a ministry, with a county, the score, the channel gap, the chosen key figures (with source and warning), the proposals path and your plan; print or save as PDF.
+- **Alerts on key figures**: “Follow” and “Add to report” on each key figure card. When the daily observatory records a change at the source of a followed figure, the site says so on the next visit (and sends a browser notification if allowed).
+- `scripts/check_pages_errors.py` now also opens the new pages. Checks: figures 0 problems, page errors 0 problems, properties 17/17, reproduction 4/4, no horizontal overflow at 390 px on 18 pages; the explorer has no invisible block at 1440, 800 and 390 px.
+
 ## 2026-12-03 (later) · New features: dark theme, page contents, shortcuts, figure images, glossary, visit notice, commands
 
 - **Dark theme** on every page (`theme.css`, switch in the header next to the language; the choice is remembered). The explorer keeps its own switch.

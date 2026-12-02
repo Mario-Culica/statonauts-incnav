@@ -77,6 +77,33 @@
       setTimeout(function () { bar.classList.remove('on'); }, 12000);
     }).catch(function () {});
   }
+  // 5. followed key figures: when the observatory sees a change at the source of a figure you follow, say so (browser notification if allowed)
+  function alerts() {
+    var F; try { F = JSON.parse(localStorage.getItem('sta-follow') || '{}'); } catch (e) { return; }
+    var ids = Object.keys(F); if (!ids.length) return;
+    Promise.all([fetch(base + 'observator/latest.json', { cache: 'no-store' }).then(function (r) { return r.json(); }), fetch(base + 'data/cifre.json').then(function (r) { return r.json(); })]).then(function (res) {
+      var O = res[0], K = res[1], told; try { told = JSON.parse(localStorage.getItem('sta-told') || '{}'); } catch (e) { told = {}; }
+      var code = function (u) { var m = String(u || '').match(/migr_[a-z0-9]+|data\.gov\.ro|unhcr/i); return m ? m[0].toLowerCase() : null; };
+      var hits = [];
+      K.figures.forEach(function (f) {
+        if (!F[f.id]) return;
+        var codes = [code(f.source.url)].concat((f.compare || []).map(function (c) { return code(c.url); })).filter(Boolean);
+        var since = told[f.id] || F[f.id];
+        var ev = (O.events || []).filter(function (e) { var c = code(e.url); return c && codes.indexOf(c) >= 0 && e.checked > since && !/first observation/.test((e.changes || []).join(' ')); });
+        if (ev.length) { hits.push({ f: f, e: ev[0] }); told[f.id] = new Date().toISOString(); }
+      });
+      localStorage.setItem('sta-told', JSON.stringify(told));
+      if (!hits.length) return;
+      var human = function (c) { return String(c).replace(/HTTP status \d+ → 0/, 'the source stopped answering').replace(/HTTP status 0 → 200/, 'the source answers again'); };
+      var msg = hits.map(function (h) { return h.f.title + ': ' + h.e.changes.map(human).join(', '); }).join(' · ');
+      if (window.Notification && Notification.permission === 'granted') { try { new Notification('Statonauts · a figure you follow', { body: msg.slice(0, 220), tag: 'sta-follow' }); } catch (e) { /* some browsers need a service worker */ } }
+      var bar = document.createElement('div'); bar.className = 'sta-new'; bar.setAttribute('role', 'status');
+      bar.innerHTML = '<i aria-hidden="true"></i><span></span><a href="' + base + 'cifre.html#' + hits[0].f.id + '">Open</a><button type="button" aria-label="Close">×</button>';
+      bar.querySelector('span').textContent = '🔔 ' + msg.slice(0, 180);
+      bar.querySelector('button').addEventListener('click', function () { bar.remove(); });
+      document.body.appendChild(bar); requestAnimationFrame(function () { bar.classList.add('on'); }); setTimeout(function () { bar.classList.remove('on'); }, 14000);
+    }).catch(function () {});
+  }
   window.STA_shortcuts = function () { var d = document.querySelector('.sta-keys'); if (d) d.hidden = false; };
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { start(); news(); }); else { start(); news(); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { start(); news(); alerts(); }); else { start(); news(); alerts(); }
 })();
