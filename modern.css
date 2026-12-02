@@ -693,17 +693,6 @@ kbd{display:inline-block;min-width:22px;padding:2px 6px;border:1px solid var(--s
   .site-header.is-scrolled{padding-top:8px;padding-bottom:6px}
 }
 
-/* ---------- Home: the live 3D hero map ---------- */
-.hero3d{position:relative;width:100%;height:100%;min-height:520px}
-.hero3d canvas{position:absolute;inset:0;width:100%;height:100%;outline:none}
-.hero3d canvas:focus-visible{box-shadow:inset 0 0 0 2px var(--mint);border-radius:12px}
-.hero3d-cap{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);white-space:nowrap;font-size:11.5px;color:#b8d3cb;text-decoration:none;padding:5px 12px;border:1px solid rgba(184,232,207,.25);border-radius:999px;background:rgba(16,60,59,.6)}
-.hero3d-cap:hover{color:#fff;border-color:rgba(184,232,207,.6)}
-.hero-art:has(.hero3d) .map-orbit,.hero-art:has(.hero3d) .art-label{opacity:.5}
-.hero-art:has(.hero3d) .map-callout{display:none}
-.hero-art:has(.hero3d) .art-note{display:none}
-@media (max-width:1100px){.hero3d{min-height:420px}}
-
 /* ---------- Smooth transitions between pages (cross-document view transitions; ignored by browsers without support) ---------- */
 @view-transition{navigation:auto}
 .site-header{view-transition-name:sta-header}
@@ -719,7 +708,7 @@ kbd{display:inline-block;min-width:22px;padding:2px 6px;border:1px solid var(--s
 .ss-zones,.ss-ticks,.score-scale,.h3-k,.cm-k,.rb-k,.sc-k,.jv-h,.sv-sub,.pl-board-h,.kf-index-h,.ob-board-h,.ob-src small,.dl-type,.dl-pill,.dl-meta,
 .kf-meta,.kf-q,.kf-chips button small,.sv-legend small,.lab-ring .lbl small,.mv-i small,.mv-d small,.mv-d span,.mv-root small,.mv-root span,.h3-c-k,.h3-c-s,
 .sc-meta,.sc-bl,.sc-x,.cm-lab,.cm-pick small,.rp-fq,.rp-for,.rp-date,.rp-f,.rp-fig small,.status-pill,.gb-gap,.pl-note,.pl-axis,.ev-lbl,.site-footer p,.site-footer>div>span,.site-footer>div>a:not(.wordmark),
-.finding-grid a,.footnote,.sta-keys dt span,.hero3d-cap,.lab-teaser>div,.paired-score span,.jg-crit h2 small{font-size:max(11px,1em)!important}
+.finding-grid a,.footnote,.sta-keys dt span,.lab-teaser>div,.paired-score span,.jg-crit h2 small{font-size:max(11px,1em)!important}
 .overline,.card-tag,.art-label,.trust-strip>span,.score-feature>span,.h3-k,.cm-k,.rb-k,.sc-k,.jv-h,.sv-sub,.pl-board-h,.kf-index-h,.h3-c-k,.ev-lbl{font-size:11px!important}
 .hero-caption,.hero-caption span,.lab-teaser>div>span,.score-feature p:last-child,.ss-zones,.ss-ticks,.kf-meta,.mv-i small,.mv-d small,.mv-d span,.mv-root small,.sc-meta,.cm-lab,.rp-fq,.rp-f,.rp-fig small,.gb-gap,.pl-axis,.pl-note,.site-footer p,.site-footer>div>span,.site-footer>div>a:not(.wordmark),.footnote,.dl-meta,.h3-c-s{font-size:11.5px!important}
 .sc-bl,.sc-x{font-size:11px!important}
