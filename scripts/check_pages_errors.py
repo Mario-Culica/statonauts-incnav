@@ -10,7 +10,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 BASE = "http://localhost:8770/"
 PAGES = ["index.html", "explorator.html", "laborator.html", "evaluare.html", "cifre.html", "cifre.html?lang=ro", "cifre.html?lang=uk", "index.html?lang=uk", "cifra-embed.html?id=temporary-protection-stock", "observator.html", "fisa.html?tara=RO", "fisa.html?tara=BG", "fisa.html?tara=PL", "analiza.html", "surse.html", "metodologie.html",
          "politici.html", "incnavx.html", "pilot.html", "reproducere.html", "audit.html", "juriu.html", "recodare.html",
-         "harta3d.html", "harta3d.html?layer=an", "scenarii.html", "scenarii.html?plan=0:2027,11:2030", "compara.html", "compara.html?c=RO,RO12", "raport.html", "downloads.html",
+         "harta3d.html", "harta3d.html?layer=an", "scenarii.html", "scenarii.html?plan=0:2027,11:2030", "compara.html", "compara.html?c=RO,RO12", "raport.html", "downloads.html", "informatie.html",
          "ua.html", "validare/index.html", "validare/utilizatori.html", "validare/adjudecare.html",
          "mentor/indicatori_explicati.html", "mentor/intalnire_mentor.html", "mentor/intalnire_mentor_complet.html",
          "deck/en/index.html", "data/team4/analysis/app/index.html", "data/team4/notebooks/IncNav_Dissemination_Romania.html",

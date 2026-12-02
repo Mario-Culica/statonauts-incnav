@@ -27,6 +27,7 @@
     ['analiza.html', 'Full analysis: tests, EDA, ML, NLP', 'Analiza completă: teste, EDA, ML, NLP', 'Повний аналіз: тести, EDA, ML, NLP', 'statistics tests holm charts'],
     ['politici.html', 'Proposals: who acts, what changes', 'Propuneri: cine acționează, ce se schimbă', 'Пропозиції: хто діє, що змінюється', 'recommendations shapley policy'],
     ['observator.html', 'Daily observatory and RSS', 'Observatorul zilnic și RSS', 'Щоденна обсерваторія та RSS', 'monitor changes rss daily'],
+    ['informatie.html', 'Information loss and privacy', 'Pierderea de informație și confidențialitatea', 'Втрата інформації та конфіденційність', 'entropy shannon privacy utility frontier pareto suppression rounding invisibility'],
     ['metodologie.html', 'Methodology', 'Metodologie', 'Методологія', 'definitions formulas rules'],
     ['surse.html', 'Evidence library (333 sources)', 'Biblioteca de dovezi (333 de surse)', 'Бібліотека доказів (333 джерела)', 'sources evidence register'],
     ['downloads.html', 'Open data downloads', 'Descărcări de date deschise', 'Завантаження відкритих даних', 'download csv json data files sha'],

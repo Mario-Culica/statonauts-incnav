@@ -22,3 +22,4 @@
 .headscore .hs-ind b{font-size:26px;font-variant-numeric:tabular-nums}
 .headscore .hs-note{grid-column:1/-1;margin:0;font-size:13px;line-height:1.7;color:var(--muted)}
 @media(max-width:760px){.headscore{grid-template-columns:1fr;padding:18px}.headscore .hs-main b{font-size:52px}.headscore .hs-ind{grid-template-columns:1fr 1fr 1fr;gap:10px}.headscore .hs-ind div{padding-left:10px}.headscore .hs-ind b{font-size:21px}}
+.hero{grid-template-columns:minmax(0,1fr)}@media(max-width:1150px){.headscore{grid-template-columns:1fr}}

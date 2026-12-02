@@ -52,6 +52,7 @@ The app is in English. The navigation shows English page names, but the file nam
 | Country sheet | `fisa.html?tara=RO` (BG, PL) | a one-page printable sheet per country, read from the result files |
 | Statonauts Lab | `laborator.html` | the dimension score, the 3 indicators and their components, monthly series, the intervention simulator |
 | Analysis | `analiza.html` | the full analysis: coding sheet, sensitivity, coherence checks, tests with Holm correction, recommendations, withdrawn conclusions, limits, the embedded notebook |
+| Information loss and privacy | `informatie.html` | how much of what is produced about asylum applicants reaches people, in bits (Shannon entropy); what each form of publication loses (rounding, grouping, delay); the privacy-utility frontier over 72 publishing policies |
 | Sources | `surse.html` | search and filters over the 333 records of the evidence inventory |
 | Methodology | `metodologie.html` | the indicators, formulas, the diagnostic (channel C1–C4, language C5) and the limits |
 | Proposals | `politici.html` | the policy proposals and who acts on each |

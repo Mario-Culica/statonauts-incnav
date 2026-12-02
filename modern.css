@@ -835,3 +835,45 @@ html[data-theme="dark"] .ac-br:hover{background:#183034}
 html[data-theme="dark"] .ac-heat td{color:#e2edeb;background:rgba(79,189,156,var(--a))}
 .method-formula b{font-size:11px!important}
 .side-nav .side-sep{margin:14px 0 4px;padding:10px 15px 0;border-top:1px solid var(--line,#d9e3e3);font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+
+/* ---------- Information loss and privacy (informatie.html) ---------- */
+.if-key{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.if-key>div{padding:18px;border:1px solid var(--st-line);border-radius:12px;background:#fff;display:grid;gap:6px}
+.if-key b{font-family:Archivo,system-ui,sans-serif;font-size:38px;font-weight:800;letter-spacing:-.02em;color:var(--green);line-height:1;font-variant-numeric:tabular-nums}
+.if-key>div:first-child b{color:var(--warm)}
+.if-key span{font-size:13.5px;color:var(--muted);line-height:1.45}
+.if-chain{display:grid;gap:10px}
+.if-step{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,2fr) 110px;gap:16px;align-items:center;padding:12px 14px;border:1px solid var(--st-line);border-radius:10px;background:#fff}
+.if-lab{display:grid;gap:2px}.if-lab b{font-size:14.5px}.if-lab span{font-size:12px;color:var(--muted);line-height:1.4}
+.if-bar{height:14px;border-radius:7px;background:#edf2f1;overflow:hidden}.if-bar i{display:block;height:100%;background:var(--green);border-radius:7px}
+.if-step:not(:first-child) .if-bar i{background:var(--warm)}
+.if-val{text-align:right;font-size:13px;color:var(--muted)}.if-val b{font-size:18px;color:var(--ink);font-variant-numeric:tabular-nums}.if-val small{display:block;font-size:12px}
+.if-mis{margin-top:8px;font-size:14px}
+.if-list{margin:12px 0 0;padding-left:18px;font-size:14px;line-height:1.6}
+.if-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:16px}
+.if-panel{padding:18px;border:1px solid var(--st-line);border-radius:12px;background:#fff}
+.if-panel h3{font-size:17px;margin:0 0 10px}
+.if-note{font-size:12.5px;color:var(--muted);margin:0 0 10px}
+.if-h{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:14px 0 6px}
+.if-h:first-child{margin-top:0}
+.if-row{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) 56px;gap:10px;align-items:center;font-size:13px;padding:4px 0}
+.if-row .b{position:relative;height:10px;border-radius:5px;background:#edf2f1}
+.if-row .b i{position:absolute;left:0;top:0;bottom:0;border-radius:5px;background:var(--green)}
+.if-row .b em{position:absolute;top:-3px;bottom:-3px;border:1.5px solid var(--ink);border-radius:4px;opacity:.35}
+.if-row.prot .b i{background:#6d8fb5}
+.if-row .v{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.if-svg{width:100%;height:auto}
+.if-svg .g{stroke:#e4eceb}.if-svg .ax{font-size:11.5px;fill:var(--muted)}.if-svg .axt{font-size:12px;fill:var(--ink);font-weight:600}
+.if-svg .fr{fill:none;stroke:var(--green);stroke-width:2.5;stroke-dasharray:6 4}
+.if-svg .pt{fill:#b9cbca;stroke:#fff;stroke-width:1.5;cursor:pointer}.if-svg .pt.ow{fill:#9cb4d6}
+.if-svg .pt.on{fill:var(--green);stroke:#10242a;stroke-width:2}
+.if-svg .pt:hover,.if-svg .pt:focus{stroke:#10242a;stroke-width:2.5;outline:none}
+.if-svg .ref{font-size:12px;font-weight:700;fill:var(--ink);paint-order:stroke;stroke:var(--surface,#fff);stroke-width:4px;stroke-linejoin:round}
+.if-tip{margin:8px 0 0;font-size:13px;padding:8px 10px;border-radius:8px;background:#10242a;color:#eef6f3}
+.if-table{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:14px}
+.if-table th,.if-table td{padding:8px 10px;border-bottom:1px solid var(--st-line);text-align:left}
+.if-table td:nth-child(n+3){font-variant-numeric:tabular-nums;font-weight:600}
+@media (max-width:900px){.if-grid{grid-template-columns:1fr}.if-step{grid-template-columns:1fr;gap:6px}.if-val{text-align:left}}
+html[data-theme="dark"] :is(.if-key>div,.if-step,.if-panel){background:var(--sf,#13262a)!important;border-color:#25393d!important}
+html[data-theme="dark"] :is(.if-bar,.if-row .b){background:#22383b}
+html[data-theme="dark"] .if-svg .g{stroke:#25393d}

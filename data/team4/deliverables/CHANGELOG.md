@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-02, 20:30 · Pierderea de informație și confidențialitatea (pagină și analiză noi)
+- **Pagină nouă `informatie.html`** (meniu: Method → Information loss and privacy), citită din `analysis/informatie/rezultate_informatie.json`, calculat de `analysis/informatie/informatie.py` din două fișiere Eurostat descărcate pe 2 dec. 2026 (`migr_asyappctzm`, România, solicitanți pentru prima dată, cetățenie × sex × vârstă × lună, 2022-01 – 2026-10; SHA-256 în fișierul de rezultate).
+- **A · invizibilitatea statistică, în biți.** Informația se socotește produsă doar unde o dovadă independentă arată că tabelul complet există (România îl trimite la Eurostat conform Reg. 862/2007). Din 7,91 biți per solicitant din 2025, 2,0% ajung în publicarea națională, 1,0% sunt ușor de găsit și 1,0% sunt lizibili automat.
+- **B · pierderea de informație pe forme de publicare** (1 − divergența KL, raportat la a nu ști nimic), pe 200 de tabele plauzibile nerotunjite simulate: tabele pe o singură dimensiune 88,9%, rotunjire la 5 70,9%, la 10 26,0%, primele 10 cetățenii 87,5%. Întârzierea, prin informație mutuală: o cifră cu 3 luni întârziere păstrează 54,6% față de una cu o lună. Suprimarea celulelor mici e socotită protecție, nu lipsă.
+- **C · frontiera confidențialitate–utilitate** pe 72 de politici: suprimarea celulelor sub 5 păstrează 99,0% din informație fără nicio celulă publicată de 1–4 persoane; rotunjirea la 5 (practica Eurostat) păstrează 70,9% pentru aceeași protecție. Doar suprimare primară.
+- **D și E** trimit la ce face deja aplicația: observatorul și verificările adversariale; studioul de scenarii, comparatorul și propunerile.
+- Teste: `tests/test_informatie.py` (19 verificări), adăugat în CI.
+
 ## 2026-12-01 (ultima actualizare) · Documentele de metodă aduse la v2.2; versiunile în engleză
 - **Documentele care descriu metoda curentă sunt acum pe v2.2**, în engleză și în română. Toate valorile vin din `analysis/v2/rezultate_v2.json`, `analysis/v2/coduri_v2.json` și `analysis/incnav_x/results/` (`twin.json`, `international.json`). Nicio cifră nouă nu a fost calculată.
   - `1b_DIMENSION_CARD_EXTENDED.md` / `ro/1b_FISA_DIMENSIUNII_EXTINSA.md` și `2b_METHODOLOGICAL_RATIONALE_EXTENDED.md` / `ro/2b_JUSTIFICARE_METODOLOGICA_EXTINSA.md`: rescrise pe v2.2 (regula de acoperire, pragurile 30/45/90, regula S7, media celor 3 indicatori); v1, v2 și v2.1 rămân într-un paragraf de istoric; eticheta „rezultat istoric (v1)” scoasă.

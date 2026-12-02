@@ -2,6 +2,15 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 35.5.*
 
+## 2026-12-02, 20:30 · Information loss and privacy (new page and analysis)
+- **New page `informatie.html`** (menu: Method → Information loss and privacy), drawn from `analysis/informatie/rezultate_informatie.json`, which `analysis/informatie/informatie.py` computes from two Eurostat files downloaded on 2 Dec 2026 (`migr_asyappctzm`, Romania, first-time applicants, citizenship × sex × age × month, 2022-01 to 2026-10; SHA-256 in the results file).
+- **A · statistical invisibility, in bits.** Information is counted as produced only where independent evidence shows the full table exists (Romania sends it to Eurostat under Reg. 862/2007). Of the 7.91 bits per 2025 applicant in the full table, 2.0% reach national publication, 1.0% are findable and 1.0% machine-readable. Reading the Ukrainian-only sheet as the total misses 96.9% of applicants (Jensen-Shannon divergence 0.78 bits).
+- **B · information loss by form of publication**, measured as the share of information a reader can rebuild (1 − KL divergence, relative to knowing nothing), over 200 simulated plausible unrounded tables: one-way tables keep 88.9%, rounding to 5 keeps 70.9%, rounding to 10 keeps 26.0%, top-10 citizenships keep 87.5%. Delay is measured with mutual information: a figure 3 months late carries 54.6% of what a one-month-late figure carries. Suppression of small cells is counted as protection, not as a gap.
+- **C · privacy-utility frontier** over 72 publishing policies. Suppressing cells below 5 keeps 99.0% of the information and leaves no published cell of 1 to 4 people; Eurostat's rounding to 5 keeps 70.9% for the same protection. Primary suppression only (stated on the page).
+- **D and E** link to what the app already does: the observatory and the adversarial checks (automated auditing) and the scenario studio, the comparator and the policy proposals (counterfactual dissemination).
+- Tests: `tests/test_informatie.py` (19 checks), added to CI.
+- Explorer: the headline score block no longer pushes the page wider than the screen between 761 and 860 px.
+
 ## 2026-12-02, 18:10 · Explorer: the published score is the headline
 - `explorator.html` opened with two large figures, 48 and 66, which are the channel diagnostic (C1–C4), not the dimension score. The page now opens with the published score read from `analysis/v2/rezultate_v2.json` (Romania 35.5, interval 19.2–51.4, I1 58.4 · I2 36.8 · I3 11.4; Bulgaria and Poland marked preliminary), with one sentence saying that the two figures below are a different measure. The figures themselves did not change.
 
