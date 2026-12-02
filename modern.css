@@ -668,3 +668,27 @@ kbd{display:inline-block;min-width:22px;padding:2px 6px;border:1px solid var(--s
   @page{size:A4;margin:16mm}
 }
 .sc-top+.page-section{padding-top:8px!important}
+
+/* ---------- Explorer: the site's main menu in its top bar ---------- */
+.ex-sitenav{flex:1;display:flex;justify-content:center;min-width:0}
+.ex-sitenav nav.main-nav{display:flex;align-items:center;gap:2px;flex-wrap:wrap}
+.ex-sitenav nav>a,.ex-sitenav .nav-group summary{font-size:13px;color:var(--muted);padding:7px 10px;border-radius:6px;text-decoration:none;white-space:nowrap;position:relative}
+.ex-sitenav nav>a:hover,.ex-sitenav .nav-group summary:hover,.ex-sitenav .nav-group[open] summary{background:color-mix(in srgb,var(--muted) 12%,transparent);color:var(--ink)}
+.ex-sitenav nav>a[aria-current],.ex-sitenav .nav-group summary.is-current{color:var(--accent,#0b6f60)}
+.ex-sitenav .nav-group summary.is-current::before{content:"";position:absolute;left:10px;right:10px;bottom:0;height:2px;background:var(--accent,#0b6f60);border-radius:2px}
+.ex-sitenav .nav-menu{background:var(--surface,#fff);border:1px solid var(--line,#d9e3e3)}
+.ex-sitenav .nav-menu a{display:block;padding:9px 12px;border-radius:6px;font-size:13.5px;color:var(--ink);text-decoration:none}
+.ex-sitenav .nav-menu a:hover{background:color-mix(in srgb,var(--muted) 12%,transparent)}
+.ex-sitenav .nav-menu a[aria-current]{color:var(--accent,#0b6f60);font-weight:600}
+.topbar:has(.ex-sitenav){height:auto!important;min-height:60px;padding-block:10px!important;gap:8px 14px}
+@media (max-width:1100px){.ex-sitenav{order:3;flex-basis:100%;justify-content:flex-start}}
+@media (max-width:900px){.ex-sitenav .nav-menu{position:absolute;top:calc(100% + 6px);left:0;box-shadow:0 12px 28px -12px rgba(0,0,0,.35);padding:6px;min-width:210px;z-index:80}.ex-sitenav .nav-group[open]{width:auto}}
+@media print{.ex-sitenav{display:none}}
+.top-actions .lang-switch button:not([aria-pressed="true"]){color:#4f656c!important}.top-actions .pal-btn{color:#4f656c}
+/* medium screens: logo and tools on the first row, the menu on its own row, so nothing is pushed off screen */
+@media (max-width:1180px) and (min-width:761px){
+  .site-header{flex-wrap:wrap;row-gap:6px;min-height:0;padding-top:14px;padding-bottom:10px}
+  .site-header .sta-tools{margin-left:auto}
+  .site-header nav.main-nav{order:3;flex-basis:100%;justify-content:flex-start;flex-wrap:wrap}
+  .site-header.is-scrolled{padding-top:8px;padding-bottom:6px}
+}

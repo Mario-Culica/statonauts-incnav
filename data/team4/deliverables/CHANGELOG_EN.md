@@ -2,6 +2,11 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 35.5.*
 
+## 2026-12-03 (night) · The explorer has the site menu; the header fits medium screens
+
+- `explorator.html`: the site's main menu (Home · Results · Tools · Evidence · Method · For refugees) is in the explorer's top bar, so every page can be reached from the explorer without going back to Home. It uses the explorer's own colours, including its dark theme; `scripts/site_nav.py` keeps it in step with the other pages.
+- Header on medium screens (761–1180 px, a laptop window or a side panel): the language, theme and search buttons no longer push the page wider than the screen; the menu moves to its own row. Checked on every page at 760, 761, 820, 990, 1100, 1180, 1200 and 1280 px: no horizontal overflow.
+
 ## 2026-12-03 (evening) · Application features: 3D map, scenario studio, comparator, report builder, alerts
 
 - **Romania in 3D** (`harta3d.html`, `harta3d.js`, `data/harta3d.json`): the 42 counties rise with the official figure of the chosen layer (temporary protection permits, employment contracts, people registered with ANOFM, IGI centres); counties with no published figure stay flat and hatched, so the gaps are visible. Drag to turn, Shift-drag to tilt, scroll to zoom, click or search a county to fly to it, a guided tour of the five highest counties, keyboard control, light and dark themes. Plain canvas, no library. Shapes and values are copied from the explorer map, with the same sources.
