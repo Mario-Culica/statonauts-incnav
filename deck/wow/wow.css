@@ -171,3 +171,21 @@ html,body{margin:0;height:100%;background:radial-gradient(120% 90% at 70% 10%,#0
 .chart .callout.warm{fill:var(--warm)}
 .sw.pale{background:#9fb9b5}
 .s-det .note{font-size:22px}
+
+/* chapter rail */
+#chapter{position:fixed;top:34px;right:48px;z-index:5;display:flex;align-items:center;gap:14px;font-family:var(--f-b);opacity:0;transform:translateY(-8px);transition:opacity .5s,transform .5s}
+#chapter.on{opacity:1;transform:none}
+#chapter span{font-family:var(--f-d);font-weight:900;font-size:15px;color:var(--cool);letter-spacing:.08em}
+#chapter b{font-size:14px;font-weight:600;color:var(--muted);letter-spacing:.14em;text-transform:uppercase}
+#chapter i{display:flex;gap:6px}
+#chapter i em{display:block;width:26px;height:4px;border-radius:2px;background:#1d3a3e;transition:background .5s}
+#chapter i em.done{background:#2c6e68}
+#chapter i em.now{background:var(--cool)}
+/* formulas */
+.formula{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px!important}
+.formula span{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:19px;color:var(--text);border:1px solid #2a5256;background:rgba(11,36,39,.8);border-radius:10px;padding:8px 14px}
+.formula sub{font-size:.7em}
+.warmtxt{color:var(--warm)}
+/* methods strip */
+.methods{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.methods i{font-style:normal;font-size:18px;font-weight:600;color:var(--cool);border:1px solid #2c6e68;border-radius:999px;padding:6px 14px;background:rgba(11,36,39,.8)}

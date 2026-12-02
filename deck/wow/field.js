@@ -1,6 +1,8 @@
-/* Background particle field (Three.js). Each particle is a statistic: scattered and drifting on the cover,
-   dimmed behind the charts, and gathered into one ring ("home") on the closing slide. */
+/* Background particle field (Three.js). Each particle stands for information about people who fled to Romania.
+   Cover: scattered and drifting. Information slide: only the share that reaches the public stays lit (from the results).
+   Close: the particles gather into the shape of Romania, drawn from the GISCO county boundaries in data.js. */
 import * as THREE from 'three';
+const W = window.WOW || {};
 const canvas = document.getElementById('field');
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
@@ -8,46 +10,87 @@ renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
 const scene = new THREE.Scene();
 const camera = new THREE.PerspectiveCamera(55, 1, 0.1, 100);
 camera.position.z = 14;
-const N = 3600, pos = new Float32Array(N * 3), A = new Float32Array(N * 3), Bh = new Float32Array(N * 3), col = new Float32Array(N * 3), ph = new Float32Array(N);
-const cool = new THREE.Color('#3fcf9e'), warm = new THREE.Color('#ff8a5c'), pale = new THREE.Color('#cfe9e2');
-for (let i = 0; i < N; i++) {
-  // A: a wide drifting field; B: a ring with a soft halo
-  A[i * 3] = (Math.random() - 0.5) * 34; A[i * 3 + 1] = (Math.random() - 0.5) * 20; A[i * 3 + 2] = (Math.random() - 0.5) * 14;
-  const t = Math.random() * Math.PI * 2, r = 4.0 + (Math.random() - 0.5) * (Math.random() < 0.8 ? 0.5 : 2.4);
-  Bh[i * 3] = Math.cos(t) * r + 7.6; Bh[i * 3 + 1] = Math.sin(t) * r; Bh[i * 3 + 2] = (Math.random() - 0.5) * 0.8;
-  const c = Math.random() < 0.06 ? warm : Math.random() < 0.5 ? cool : pale;
-  col[i * 3] = c.r; col[i * 3 + 1] = c.g; col[i * 3 + 2] = c.b; ph[i] = Math.random() * 6.28;
+
+const N = 3600;
+const share = W.levels ? W.levels[1].bits / W.levels[0].bits : 0.02; // published nationally / produced
+const NH = Math.max(1, Math.round(N * share)), NM = N - NH;
+
+// target shape: Romania, sampled from the county outlines
+function romaniaPoints(n) {
+  const out = new Float32Array(n * 3);
+  if (!W.counties) { for (let i = 0; i < n; i++) { const t = Math.random() * 6.283, r = 4; out[i * 3] = Math.cos(t) * r + 7; out[i * 3 + 1] = Math.sin(t) * r; } return out; }
+  const xs = [], ys = [];
+  W.counties.forEach(c => { const v = c.d.match(/-?\d+(\.\d+)?/g).map(Number); for (let i = 0; i + 1 < v.length; i += 2) { xs.push(v[i]); ys.push(v[i + 1]); } });
+  const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+  const CW = 420, k = CW / (x1 - x0), CH = Math.ceil((y1 - y0) * k);
+  const cv = document.createElement('canvas'); cv.width = CW; cv.height = CH;
+  const g = cv.getContext('2d'); g.setTransform(k, 0, 0, k, -x0 * k, -y0 * k); g.fillStyle = '#fff';
+  W.counties.forEach(c => g.fill(new Path2D(c.d)));
+  const px = g.getImageData(0, 0, CW, CH).data;
+  const worldW = 10.5, s = worldW / CW, cx = 6.6, cy = 0.2;
+  let i = 0, guard = 0;
+  while (i < n && guard < n * 200) {
+    guard++;
+    const x = Math.random() * CW, y = Math.random() * CH;
+    if (px[((y | 0) * CW + (x | 0)) * 4 + 3] > 128) { out[i * 3] = cx + (x - CW / 2) * s; out[i * 3 + 1] = cy - (y - CH / 2) * s; out[i * 3 + 2] = (Math.random() - 0.5) * 0.5; i++; }
+  }
+  return out;
 }
-pos.set(A);
-const geo = new THREE.BufferGeometry();
-geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
-geo.setAttribute('color', new THREE.BufferAttribute(col, 3));
+
 const sprite = (() => { const c = document.createElement('canvas'); c.width = c.height = 64; const g = c.getContext('2d'); const gr = g.createRadialGradient(32, 32, 0, 32, 32, 32); gr.addColorStop(0, 'rgba(255,255,255,1)'); gr.addColorStop(0.35, 'rgba(255,255,255,.55)'); gr.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = gr; g.fillRect(0, 0, 64, 64); return new THREE.CanvasTexture(c); })();
-const mat = new THREE.PointsMaterial({ size: 0.16, map: sprite, vertexColors: true, transparent: true, opacity: 0.9, depthWrite: false, blending: THREE.AdditiveBlending });
-const pts = new THREE.Points(geo, mat);
-scene.add(pts);
-const S = { morph: 0, op: 0.9, spin: 1 };
-const MODES = { cover: { morph: 0, op: 0.95 }, close: { morph: 1, op: 1 } };
+
+function cloud(n, colours, size) {
+  const A = new Float32Array(n * 3), pos = new Float32Array(n * 3), col = new Float32Array(n * 3), ph = new Float32Array(n);
+  for (let i = 0; i < n; i++) {
+    A[i * 3] = (Math.random() - 0.5) * 34; A[i * 3 + 1] = (Math.random() - 0.5) * 20; A[i * 3 + 2] = (Math.random() - 0.5) * 14;
+    const c = colours(); col[i * 3] = c.r; col[i * 3 + 1] = c.g; col[i * 3 + 2] = c.b; ph[i] = Math.random() * 6.28;
+  }
+  pos.set(A);
+  const B = romaniaPoints(n);
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  geo.setAttribute('color', new THREE.BufferAttribute(col, 3));
+  const mat = new THREE.PointsMaterial({ size, map: sprite, vertexColors: true, transparent: true, opacity: 0.9, depthWrite: false, blending: THREE.AdditiveBlending });
+  const pts = new THREE.Points(geo, mat); scene.add(pts);
+  return { A, B, pos, ph, geo, mat, pts, n };
+}
+const cool = new THREE.Color('#3fcf9e'), pale = new THREE.Color('#cfe9e2'), warm = new THREE.Color('#ff8a5c');
+const main = cloud(NM, () => (Math.random() < 0.5 ? cool : pale), 0.16);
+const hi = cloud(NH, () => warm, 0.2);
+
+const S = { morph: 0, op: 0.95, hiOp: 0.95, hiSize: 0.2 };
+const MODES = {
+  cover: { morph: 0, op: 0.95, hiOp: 0.95, hiSize: 0.2 },
+  levels: { morph: 0, op: 0.04, hiOp: 1, hiSize: 0.55 },
+  close: { morph: 1, op: 1, hiOp: 1, hiSize: 0.22 }
+};
+const DIM = { morph: 0, op: 0.2, hiOp: 0.2, hiSize: 0.2 };
 window.addEventListener('wow:slide', (e) => {
-  const m = MODES[e.detail.name] || { morph: 0, op: 0.22 };
-  if (window.gsap && !reduced) gsap.to(S, { morph: m.morph, op: m.op, duration: m.morph ? 3.2 : 1.6, ease: 'power2.inOut' });
+  const m = MODES[e.detail.name] || DIM;
+  if (window.gsap && !reduced) gsap.to(S, { ...m, duration: m.morph ? 3.2 : 1.6, ease: 'power2.inOut' });
   else Object.assign(S, m);
 });
+if (window.__wowSlide) window.dispatchEvent(new CustomEvent('wow:slide', { detail: { name: window.__wowSlide } }));
 let mx = 0, my = 0;
 addEventListener('pointermove', (e) => { mx = e.clientX / innerWidth - 0.5; my = e.clientY / innerHeight - 0.5; });
 function size() { const w = innerWidth, h = innerHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); }
 addEventListener('resize', size); size();
 const clock = new THREE.Clock();
-function frame() {
-  const t = clock.getElapsedTime(), k = S.morph;
-  for (let i = 0; i < N; i++) {
+function step(c, t, k) {
+  const { A, B, pos, ph, n } = c;
+  for (let i = 0; i < n; i++) {
     const j = i * 3, w = reduced ? 0 : Math.sin(t * 0.4 + ph[i]) * 0.25;
     const ax = A[j] + (reduced ? 0 : Math.sin(t * 0.07 + ph[i]) * 0.6), ay = A[j + 1] + w;
-    pos[j] = ax + (Bh[j] - ax) * k; pos[j + 1] = ay + (Bh[j + 1] - ay) * k; pos[j + 2] = A[j + 2] + (Bh[j + 2] - A[j + 2]) * k;
+    const bw = reduced ? 0 : Math.sin(t * 1.3 + ph[i]) * 0.03;
+    pos[j] = ax + (B[j] + bw - ax) * k; pos[j + 1] = ay + (B[j + 1] + bw - ay) * k; pos[j + 2] = A[j + 2] + (B[j + 2] - A[j + 2]) * k;
   }
-  geo.attributes.position.needsUpdate = true;
-  mat.opacity = S.op;
-  pts.rotation.z = reduced ? 0 : t * 0.012 * (1 - k);
+  c.geo.attributes.position.needsUpdate = true;
+  c.pts.rotation.z = reduced ? 0 : t * 0.012 * (1 - k);
+}
+function frame() {
+  const t = clock.getElapsedTime();
+  step(main, t, S.morph); step(hi, t, S.morph);
+  main.mat.opacity = S.op; hi.mat.opacity = S.hiOp * (reduced ? 1 : 0.85 + 0.15 * Math.sin(t * 2.4)); hi.mat.size = S.hiSize;
   camera.position.x += (mx * 1.4 - camera.position.x) * 0.04; camera.position.y += (-my * 0.9 - camera.position.y) * 0.04; camera.lookAt(0, 0, 0);
   renderer.render(scene, camera);
   requestAnimationFrame(frame);

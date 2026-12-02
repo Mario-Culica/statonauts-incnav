@@ -201,7 +201,7 @@
     time: function (tl, el) { grow(tl, el, 0.5, 0.25); },
     robust: function (tl, el) { grow(tl, el, 0.5, 0.2); tl.fromTo($$('.rdot', el), { scale: 0, transformOrigin: '50% 50%', transformBox: 'fill-box' }, { scale: 1, duration: 0.5, stagger: 0.2, ease: 'back.out(2)' }, 1.4); },
     ai: function (tl, el) { tl.fromTo('.s-ai .chat .aa', { opacity: 0 }, { opacity: 1, duration: 1 }, 1.8); },
-    proof: function (tl, el) { counts(tl, el, 0.6); },
+    proof: function (tl, el) { counts(tl, el, 0.6); tl.fromTo($$('.methods i', el), { opacity: 0, y: 10 }, { opacity: 1, y: 0, stagger: 0.07, duration: 0.4 }, 1.2); },
     bonus: function (tl, el) {},
     hook: function (tl, el) {
       var o = { v: 0 }, g = $('#gVal'), n = $('#hookNum');
@@ -262,9 +262,18 @@
     $$('.draw', el).forEach(function (p) { var L = p.getTotalLength ? p.getTotalLength() || 2000 : 2000; tl.fromTo(p, { strokeDasharray: L, strokeDashoffset: L }, { strokeDashoffset: 0, duration: dur || 1.4, ease: 'power2.inOut', onComplete: function () { p.style.strokeDasharray = ''; } }, at); });
   }
 
+  var CHAP = { hook: 0, method: 0, channels: 0, levels: 1, detective: 1, map: 1, lang: 1, frontier: 2, ai: 2, proof: 2, scale: 2, path: 3, close: 3 };
+  var CHN = ['The gap', 'What we found', 'What we built', 'What changes'];
+  function chapter(name) {
+    var c = CHAP[name], box = $('#chapter'); if (!box) return;
+    if (c == null) { box.classList.remove('on'); return; }
+    box.classList.add('on'); $('#chNum').textContent = '0' + (c + 1); $('#chName').textContent = CHN[c];
+    $$('#chBar em').forEach(function (e, i) { e.className = i < c ? 'done' : i === c ? 'now' : ''; });
+  }
   var current;
   function enter(el) {
     var name = el.dataset.anim;
+    window.__wowSlide = name; chapter(name);
     window.dispatchEvent(new CustomEvent('wow:slide', { detail: { name: name } }));
     if (!hasG) return;
     if (current) current.progress(1).kill();

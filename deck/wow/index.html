@@ -12,6 +12,7 @@
 </head>
 <body>
 <canvas id="field" aria-hidden="true"></canvas>
+<div id="chapter" aria-hidden="true"><span id="chNum"></span><b id="chName"></b><i id="chBar"><em></em><em></em><em></em><em></em></i></div>
 <div class="reveal"><div class="slides">
 <!-- Cover -->
 <section data-anim="cover" class="s-cover">
@@ -49,6 +50,7 @@
   <p class="kicker a-up">How 35.5 is computed</p>
   <h2 class="a-up">Three indicators. One defect, one component. Credit only for the people a release covers.</h2>
   <div class="ind-grid" id="indGrid"></div>
+  <p class="formula a-up"><span>score = (I1 + I2 + I3) / 3</span><span>release credit × share of the population covered</span><span>more published ⇒ never lower</span></p>
   <p class="note a-up">Built on UNHCR’s own questions and the EGRISS basket: the same 13 statistics for every country, so nobody is scored only on what they chose to publish. The weakest part is timeliness and detail: decisions once a year in a PDF, nothing by county or disability.</p>
   
   <aside class="notes">1:40–2:50. I1 availability and findability (D1, D7), I2 open, documented format (D2, D5, D6), I3 timeliness and detail (D3, D4). Each defect is scored once. A release gets credit only for the share of the population it covers. The weakest part is I3, 11.4: decisions once a year in a PDF, no county, no disability.</aside>
@@ -69,7 +71,8 @@
   <p class="kicker a-up">Measured in bits · Shannon entropy · asylum applicants 2025</p>
   <h2 class="a-up">Of everything Romania knows about them, <em class="warm">2%</em> reaches the public.</h2>
   <div id="lvChart" class="chart"></div>
-  <p class="note a-up">Information counts as produced only where independent evidence shows it exists: here, the full table Romania sends to Eurostat under Reg. 862/2007, by citizenship, sex, age and month. Nobody is penalised for what is not collected.</p>
+  <p class="formula a-up"><span>H(X) = −Σ<sub>x</sub> p(x) log<sub>2</sub> p(x)</span><span>kept(Q) = 1 − KL(P ‖ Q) / KL(P ‖ U)</span><span>200 Monte Carlo tables</span></p>
+  <p class="note a-up">Information counts as produced only where independent evidence shows it exists: here, the full table Romania sends to Eurostat under Reg. 862/2007, by citizenship, sex, age and month. Nobody is penalised for what is not collected. <b class="warmtxt">The orange dots still lit behind this slide are that 2%.</b></p>
   <aside class="notes">3:50–5:00. Here we measured the loss directly. The full table carries 7.91 bits of information per applicant. National publication carries 2% of it; findable and machine-readable, 1%. Information counts as produced only where independent evidence shows it exists, so we never penalise what nobody collects.</aside>
 </section>
 
@@ -142,6 +145,7 @@
     <div class="tl a-up"><b class="count" data-to="4">4</b><span>of 4 reproduction checks pass in any browser, no installation: scores, bounds, monotonicity, SHA-256 fingerprints</span></div>
     <div class="tl a-up"><b class="count" data-to="31">31</b><span>countries recomputed automatically from Eurostat and the UNHCR API, every year from 2022</span></div>
   </div>
+  <div class="methods a-up" aria-label="Methods used"><i>Shannon entropy</i><i>KL and Jensen-Shannon divergence</i><i>Monte Carlo, 20,000 draws</i><i>Sobol sensitivity</i><i>Pareto optimisation</i><i>CUSUM and PELT change points</i><i>Knowledge graph, JSON-LD + SHACL</i><i>Holm correction</i><i>Cohen’s kappa</i><i>Property-based tests</i></div>
   <p class="note a-up">Beyond the score, IncNav-X asks whether people can actually find, reuse and read the figures correctly: 61.5% of asylum applications and the whole temporary-protection stock are absent from the open structured files. Model results are labelled as such.</p>
   <aside class="notes">10:30–11:30. Open reproducere.html if the jury wants proof. The whole pipeline is two commands. IncNav-X is the research layer; mention it in one sentence and only expand if asked.</aside>
 </section>
