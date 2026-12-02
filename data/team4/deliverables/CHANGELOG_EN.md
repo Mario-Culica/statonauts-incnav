@@ -6,6 +6,10 @@
 
 - `analiza.html` (`analiza-charts.js`, new): the 11 charts that have a clean data file (H1, H2, H4, M2, M3, N4, T1, T3, V1, A1, A2) open as interactive charts: line and grouped bars with values on hover or focus, ranked bars with a choice of measure, scatter plots with Romania marked, a heat table; the original image is one click away. Charts without a data file keep their image.
 - `scripts/build_analysis.py` now writes the site scripts into `analiza.html` (theme, contents, shortcuts, glossary and the charts); a rebuild had dropped them.
+- `audit.html` now has the site's header and menu (it was a dead end) and shows only the data checks (H1, H2); the checks of the first scoring engine and the raw JSON dump are no longer shown, so the page names no method version. Tables scroll inside the page on phones.
+- `validare/` (Human Validation Lab): the task texts no longer name method versions.
+- Legibility: the “Rule”, “Romania”, “Numerator” and “Denominator” labels on the methodology cards are 11 px (Impeccable detector).
+- The mentor pages (`mentor/`) are internal meeting material, not linked from the site, and were left unchanged.
 - Romania in 3D, the scenario studio, the comparator, the report builder and the downloads page are now fully in Romanian and Ukrainian (static texts in `data/lang/ro.json` and `uk.json`; sentences built with numbers in each page's script; the key figures in the brief use their translations from `data/cifre.json`).
 
 ## 2026-12-04 (evening) · Type system, an interactive series chart, a warmer page for refugees

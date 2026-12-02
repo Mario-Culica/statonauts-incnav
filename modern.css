@@ -833,3 +833,4 @@ html[data-theme="dark"] .ac-grid{stroke:#25393d}
 html[data-theme="dark"] .ac-br .b{background:#22383b}
 html[data-theme="dark"] .ac-br:hover{background:#183034}
 html[data-theme="dark"] .ac-heat td{color:#e2edeb;background:rgba(79,189,156,var(--a))}
+.method-formula b{font-size:11px!important}

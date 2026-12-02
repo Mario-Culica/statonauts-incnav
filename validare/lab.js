@@ -51,11 +51,11 @@
   const ANYEND = '“Insufficient evidence” is a valid answer. The reason is required.';
 
   const TASKS = {
-    E: { t: 'E · D1–D7 coding', sec: 75, prio: 1, why: 'Shows whether two people obtain the same codes for the score components. It is the most important validation: without it, the v1 score (49.8) rests on a single coding. The primary v2.2 score (35.5) is computed from the V codes.',
+    E: { t: 'E · D1–D7 coding', sec: 75, prio: 1, why: 'Shows whether two people obtain the same codes for the score components. It is the most important validation: without it, the components rest on a single coding. The score (35.5) is computed from the V codes.',
          guide: 'Open the source (the channel link) and decide <b>only from what you find there</b>. For a statistic on a channel: 0 = not published; 1 = PDF or text on a page only; 2 = structured table (CSV, XLSX, API) but partial (a subpopulation or a period); 3 = structured and complete. For an element (disaggregation, metadata, findability): yes / partial / no. If you cannot check, choose “unknown”; if the page does not open right now, “temporarily inaccessible”. <b>Write the reason</b>.' },
     P: { t: 'P · Checking the Bulgaria–Poland pilot', sec: 75, prio: 1, why: 'Bulgaria and Poland were coded with AI assistance. Until a person checks them, the pilot stays preliminary and cannot be reported as a result.',
          guide: 'Same rules as task E, for Bulgaria and Poland. Open the <b>archived official file</b> (downloaded on 28.11.2026; the websites may have changed since) or the channel. The sources are in Bulgarian and Polish: use the browser\'s automatic translation. For a statistic on a channel: 0 = not published; 1 = PDF or text only; 2 = structured table, but partial; 3 = structured and complete. For an element: yes / partial / no. <b>The AI-assigned code is hidden until you lock the task.</b>' },
-    V: { t: 'V · v2 codes per statistic', sec: 50, prio: 1, why: 'Methodology v2.2 (the primary score) is computed from these codes: population coverage, licence, breakdowns and timeliness of each statistic. They were extracted with AI assistance; until two people check them, the v2 score stays preliminary.',
+    V: { t: 'V · codes per statistic', sec: 50, prio: 1, why: 'The score is computed from these codes: population coverage, licence, breakdowns and timeliness of each statistic. They were extracted with AI assistance; until two people check them, the score stays preliminary.',
          guide: 'For <b>one statistic in one country</b>, open the file or the link and answer only from what you find there. <b>Licence</b>: yes only if the page or file declares an open licence (CC-BY, CC0, OGL); a plain “Copyright” means no. <b>Breakdown</b>: does it exist, in any format, for this statistic? Age is “partial” if the groups are not the Eurostat ones; citizenship is “not applicable” for stateless persons. <b>Lag</b>: days from the end of the reference period to the most recent release. <b>Regularity</b>: how many of the required periods (monthly, quarterly, annual) in Nov 2024–Oct 2026 have a national release.' },
     A: { t: 'A · Statistical claims', sec: 20, prio: 2, why: 'Measures whether automatic figure extraction (NLP) finds real claims about the target populations.',
          guide: 'The question: <b>is the sentence a statistical claim about a relevant population</b> (refugees, asylum seekers, temporary protection beneficiaries, stateless persons, migrants, or the general population as a point of comparison)? “Yes” only if it is an observed figure about people or events (not a law, a sum of money, a target or a date). If yes, fill in what you can: the value (click the number), unit, period, population, geography, concept.' },
@@ -82,7 +82,7 @@
   const ORDER = ['E', 'V', 'P', 'A', 'R', 'Q', 'K', 'B', 'C', 'D', 'G', 'F', 'I', 'O', 'X', 'Z', 'M'];
   const WORKLOADS = {
     minim: { t: 'minimum', d: '≈ 60–70 min: E (all 42 D1–D7 items) + A (30 passages)', n: { E: 42, A: 30 }, practice: true, calib: false, chal: false },
-    esential: { t: 'essential', d: '≈ 2 h 50: E (42) + V (the v2.2 codes for Romania, 36) + P (the BG and PL pilot, 50) + A (60 passages): the critical validations', n: { E: 42, V: 36, P: 50, A: 60 }, practice: true, calib: true, chal: false },
+    esential: { t: 'essential', d: '≈ 2 h 50: E (42) + V (the per-statistic codes for Romania, 36) + P (the BG and PL pilot, 50) + A (60 passages): the critical validations', n: { E: 42, V: 36, P: 50, A: 60 }, practice: true, calib: true, chal: false },
     recomandat: { t: 'recommended', d: '≈ 6 h, over several sessions: E 42, V 108, P 50, A 60, R 30 (whole pages), Q 14, K 35, B 30, D 20, C 8, G 6, F 6, I 30, O 3, X 20, Z 18, M 6', n: { E: 42, V: 108, P: 50, A: 60, R: 30, Q: 14, K: 35, B: 30, C: 8, D: 20, G: 6, F: 6, I: 30, O: 3, X: 20, Z: 18, M: 6 }, practice: true, calib: true, chal: false },
     extins: { t: 'extended', d: '≈ 6 hours: all items, including the challenge set', n: { E: 999, V: 999, P: 999, A: 999, R: 999, Q: 999, K: 999, B: 999, C: 999, D: 999, G: 999, F: 999, I: 999, O: 999, X: 999, Z: 999, M: 999 }, practice: true, calib: true, chal: true }
   };
@@ -141,7 +141,7 @@
   }
 
   /* ---------------- criterion assessed and option explanations ---------------- */
-  const CRIT_V = { cov: 'D1–D4 · population coverage (v2.2)', lic: 'D2 · reuse licence', sex: 'D4 · breakdown by sex', age: 'D4 · age in standard groups', cit: 'D4 · citizenship', loc: 'D4 · subnational location', dis: 'D4 · disability', lag: 'D3 · release lag', reg: 'D3 · release regularity' };
+  const CRIT_V = { cov: 'D1–D4 · population coverage', lic: 'D2 · reuse licence', sex: 'D4 · breakdown by sex', age: 'D4 · age in standard groups', cit: 'D4 · citizenship', loc: 'D4 · subnational location', dis: 'D4 · disability', lag: 'D3 · release lag', reg: 'D3 · release regularity' };
   function crit(i) {
     if (i.sarcina === 'V') return CRIT_V[i.id.split('-').pop()] || '';
     if ('KIOQXZM'.includes(i.sarcina) && i.criteriu) return L(i.criteriu);

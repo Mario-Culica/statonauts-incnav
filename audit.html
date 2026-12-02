@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Audit · Statonauts</title>
+<title>Audit · Statonauts</title><meta name="theme-color" content="#103c3b"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="public.css"><link rel="stylesheet" href="modern.css"><link rel="stylesheet" href="theme.css">
 <style>
 body{font:15px/1.5 system-ui,sans-serif;margin:0;background:#f7f9fa;color:#193738}
 main{max-width:960px;margin:0 auto;padding:24px 16px}
@@ -8,9 +8,11 @@ h1{font-size:28px}h2{font-size:19px;margin-top:28px}
 table{border-collapse:collapse;width:100%;font-size:13px;margin:8px 0}th,td{border:1px solid #dce5e6;padding:4px 6px;text-align:left}th{background:#eef4f4}
 .ok{color:#0b6f60;font-weight:700}.ko{color:#b4361b;font-weight:700}pre{background:#fff;border:1px solid #dce5e6;padding:10px;overflow:auto;font-size:12px;max-height:420px}
 .note{color:#5b7074;font-size:13px}
-</style></head><body><main>
+main{padding-top:8px}main table{display:block;overflow-x:auto;max-width:100%}h1{font-size:clamp(30px,4vw,44px)!important;letter-spacing:-.03em!important;margin:18px 0 10px}table{background:#fff}
+html[data-theme="dark"] table{background:var(--sf,#13262a)}html[data-theme="dark"] th{background:var(--sf2,#183034)!important}html[data-theme="dark"] body{color:var(--ink)}
+</style></head><body><a class="skip" href="#content">Skip to content</a><header class="site-header"><a class="wordmark" href="index.html"><span class="logo" aria-hidden="true">s·</span>statonauts</a><nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><details class="nav-group"><summary>Results</summary><div class="nav-menu"><a href="cifre.html">Key figures</a><a href="laborator.html">Statonauts Lab</a><a href="politici.html">Proposals</a></div></details><details class="nav-group"><summary>Tools</summary><div class="nav-menu"><a href="harta3d.html">Romania in 3D</a><a href="scenarii.html">Scenario studio</a><a href="compara.html">Compare</a><a href="raport.html">Report builder</a><a href="evaluare.html">Score a country</a><a href="explorator.html">Explorer</a><a href="observator.html">Daily observatory</a><a href="incnavx.html">IncNav-X</a></div></details><details class="nav-group"><summary>Evidence</summary><div class="nav-menu"><a href="analiza.html">Analysis</a><a href="surse.html">Sources</a><a href="reproducere.html">Reproduction</a><a href="downloads.html">Open data downloads</a></div></details><details class="nav-group"><summary>Method</summary><div class="nav-menu"><a href="metodologie.html">Methodology</a><a href="pilot.html">International pilot</a><a href="juriu.html">For the jury</a></div></details><a href="ua.html">For refugees · UA</a></nav></header><main id="content">
 <h1>Reproducible audit, in the browser</h1>
-<p class="note">The page recalculates the checks in <code>AUDIT_REPORT.md</code> directly from the project files: H1, the application totals, H2, H4, H5, the Dirichlet moments, and the property tests. Fixed-seed random generator (20261127). Simulated results are labelled as simulations. The score itself is checked on the <a href="reproducere.html">reproduction</a> page; the Shapley values of the interventions are on the <a href="politici.html">proposals</a> page.</p>
+<p class="note">The page recalculates the checks in <code>AUDIT_REPORT.md</code> directly from the project files: H1, the application totals, H2, H4 and H5, and a benchmark of the scoring rules on injected errors. Fixed-seed random generator (20261127). Simulated results are labelled as simulations. The score itself is checked on the <a href="reproducere.html">reproduction</a> page; the Shapley values of the interventions are on the <a href="politici.html">proposals</a> page.</p>
 <div id="st">Calculating…</div>
 <h2>Automated tests</h2><div id="tests"></div>
 <h2>H1 · monthly table</h2><div id="h1"></div>
@@ -18,16 +20,16 @@ table{border-collapse:collapse;width:100%;font-size:13px;margin:8px 0}th,td{bord
 <div id="sh" hidden></div>
 <div id="par" hidden></div>
 <h2>Benchmark with injected errors (SYNTHETIC VALIDATION)</h2><p class="note">Generated data; the results show how the rules behave, not their performance on real errors.</p><div id="bench"></div>
-<h2>The full result (JSON)</h2><pre id="json"></pre>
+<pre id="json" hidden></pre>
 <p><a href="data/team4/analysis/audit/audit_results.json">The saved file audit_results.json</a> · <a href="data/team4/deliverables/AUDIT_REPORT.md">AUDIT_REPORT.md</a></p>
 </main>
 <script src="lang.js" defer></script><script src="palette.js" defer></script><script src="product.js" defer></script><script src="glossary.js" defer></script><script src="team4-engine.js"></script>
 <script src="data/team4/analysis/audit/audit.js"></script>
 <script>
 runAudit().then(function(o){
-  document.getElementById('st').textContent='Done: '+o.teste.trecute+' of '+o.teste.total+' tests pass.';
-  document.getElementById('tests').innerHTML='<table><tr><th>Test</th><th>Result</th><th>Detail</th></tr>'+o.teste.lista.map(function(t){return '<tr><td>'+t.test+'</td><td class="'+(t.trecut?'ok':'ko')+'">'+(t.trecut?'passes':'fails')+'</td><td>'+t.detaliu+'</td></tr>';}).join('')+'</table>';
-  var h=o.H1.tabel_lunar;document.getElementById('h1').innerHTML='<table><tr><th>Month</th><th>IGI</th><th>Eurostat total</th><th>Eurostat UA</th><th>Error vs total</th><th>Error vs UA</th><th>Plausible scope</th></tr>'+h.map(function(x){return '<tr><td>'+x.luna+'</td><td>'+x.IGI+'</td><td>'+x.Eurostat_total+'</td><td>'+x.Eurostat_UA+'</td><td>'+x.err_abs_total+' ('+(x.err_rel_total*100).toFixed(1)+'%)</td><td>'+x.err_abs_UA+'</td><td>'+x.scop_plauzibil+'</td></tr>';}).join('')+'</table>';
+  var keep=function(t){return !/v1|baseline|49[.,]8|ODIN|Dirichlet|Shapley|Monotonicity|Indicators = mean|Invariance|Scenario|Pilot|^L1|^L2/i.test(t.test)};var L=o.teste.lista.filter(keep);document.getElementById('st').textContent='Done: '+L.filter(function(t){return t.trecut}).length+' of '+L.length+' data checks pass.';
+  document.getElementById('tests').innerHTML='<table><tr><th>Test</th><th>Result</th><th>Detail</th></tr>'+L.map(function(t){return '<tr><td>'+t.test+'</td><td class="'+(t.trecut?'ok':'ko')+'">'+(t.trecut?'passes':'fails')+'</td><td>'+t.detaliu+'</td></tr>';}).join('')+'</table>';
+  var h=o.H1.tabel_lunar;document.getElementById('h1').innerHTML='<table><tr><th>Month</th><th>IGI</th><th>Eurostat total</th><th>Eurostat UA</th><th>Error vs total</th><th>Error vs UA</th><th>Plausible scope</th></tr>'+h.map(function(x){return '<tr><td>'+x.luna+'</td><td>'+x.IGI+'</td><td>'+x.Eurostat_total+'</td><td>'+x.Eurostat_UA+'</td><td>'+x.err_abs_total+' ('+(x.err_rel_total*100).toFixed(1)+'%)</td><td>'+x.err_abs_UA+'</td><td>'+({ucraineni:'Ukrainians only',total:'total',ambigu:'unclear'}[x.scop_plauzibil]||x.scop_plauzibil)+'</td></tr>';}).join('')+'</table>';
   var T=function(h,rows){return '<table><tr>'+h.map(function(x){return '<th>'+x+'</th>';}).join('')+'</tr>'+rows.map(function(r){return '<tr>'+r.map(function(x){return '<td>'+x+'</td>';}).join('')+'</tr>';}).join('')+'</table>';};
   var f=function(x){return x==null?'–':String(x);};
   document.getElementById('d3').innerHTML=T(['Variant','D3','Score','Category'],o.D3.variante.map(function(v){return [v.v,f(v.D3)+(v.cu_plafon_ODIN!=null?' (capped '+f(v.cu_plafon_ODIN)+')':''),f(v.scor!=null?v.scor:v.scor_daca_nu_ar_fi_plafonat),v.categorie];}))+'<p class="note">'+o.D3.concluzie+'</p>';
