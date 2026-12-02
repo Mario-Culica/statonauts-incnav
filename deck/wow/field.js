@@ -58,15 +58,21 @@ const cool = new THREE.Color('#3fcf9e'), pale = new THREE.Color('#cfe9e2'), warm
 const main = cloud(NM, () => (Math.random() < 0.5 ? cool : pale), 0.16);
 const hi = cloud(NH, () => warm, 0.2);
 
-const S = { morph: 0, op: 0.95, hiOp: 0.95, hiSize: 0.2 };
+const S = { morph: 0, op: 0.95, hiOp: 0.95, hiSize: 0.2, bang: reduced ? 1 : 0, warp: 0, spin: 0 };
 const MODES = {
   cover: { morph: 0, op: 0.95, hiOp: 0.95, hiSize: 0.2 },
   levels: { morph: 0, op: 0.04, hiOp: 1, hiSize: 0.55 },
   close: { morph: 1, op: 1, hiOp: 1, hiSize: 0.22 }
 };
 const DIM = { morph: 0, op: 0.2, hiOp: 0.2, hiSize: 0.2 };
+let first = true;
 window.addEventListener('wow:slide', (e) => {
   const m = MODES[e.detail.name] || DIM;
+  if (window.gsap && !reduced) {
+    if (first) { gsap.to(S, { bang: 1, duration: 3.4, ease: 'expo.out' }); first = false; }
+    else gsap.fromTo(S, { warp: 1 }, { warp: 0, duration: 1.3, ease: 'power3.out' });
+    gsap.to(S, { spin: S.spin + 0.18, duration: 1.4, ease: 'power3.out' });
+  } else S.bang = 1;
   if (window.gsap && !reduced) gsap.to(S, { ...m, duration: m.morph ? 3.2 : 1.6, ease: 'power2.inOut' });
   else Object.assign(S, m);
 });
@@ -80,17 +86,18 @@ function step(c, t, k) {
   const { A, B, pos, ph, n } = c;
   for (let i = 0; i < n; i++) {
     const j = i * 3, w = reduced ? 0 : Math.sin(t * 0.4 + ph[i]) * 0.25;
-    const ax = A[j] + (reduced ? 0 : Math.sin(t * 0.07 + ph[i]) * 0.6), ay = A[j + 1] + w;
+    const b = S.bang, ax = (A[j] + (reduced ? 0 : Math.sin(t * 0.07 + ph[i]) * 0.6)) * b, ay = (A[j + 1] + w) * b;
     const bw = reduced ? 0 : Math.sin(t * 1.3 + ph[i]) * 0.03;
-    pos[j] = ax + (B[j] + bw - ax) * k; pos[j + 1] = ay + (B[j + 1] + bw - ay) * k; pos[j + 2] = A[j + 2] + (B[j + 2] - A[j + 2]) * k;
+    pos[j] = ax + (B[j] + bw - ax) * k; pos[j + 1] = ay + (B[j + 1] + bw - ay) * k; pos[j + 2] = A[j + 2] * S.bang + (B[j + 2] - A[j + 2] * S.bang) * k;
   }
   c.geo.attributes.position.needsUpdate = true;
-  c.pts.rotation.z = reduced ? 0 : t * 0.012 * (1 - k);
+  c.pts.rotation.z = reduced ? 0 : (t * 0.012 + S.spin) * (1 - k);
 }
 function frame() {
   const t = clock.getElapsedTime();
   step(main, t, S.morph); step(hi, t, S.morph);
   main.mat.opacity = S.op; hi.mat.opacity = S.hiOp * (reduced ? 1 : 0.85 + 0.15 * Math.sin(t * 2.4)); hi.mat.size = S.hiSize;
+  camera.position.z = 14 - S.warp * 5; camera.fov = 55 + S.warp * 18; camera.updateProjectionMatrix();
   camera.position.x += (mx * 1.4 - camera.position.x) * 0.04; camera.position.y += (-my * 0.9 - camera.position.y) * 0.04; camera.lookAt(0, 0, 0);
   renderer.render(scene, camera);
   requestAnimationFrame(frame);

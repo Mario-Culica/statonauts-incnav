@@ -307,6 +307,34 @@
     box.classList.add('on'); $('#chNum').textContent = '0' + (c + 1); $('#chName').textContent = CHN[c];
     $$('#chBar em').forEach(function (e, i) { e.className = i < c ? 'done' : i === c ? 'now' : ''; });
   }
+  // numbers in headlines decode like a readout (the final text is the original text)
+  function decode(el) {
+    var final = el.dataset.final || (el.dataset.final = el.textContent), n = 0, chars = '0123456789';
+    if (!/\d/.test(final) || reduced) { el.textContent = final; return; }
+    clearInterval(el._t);
+    el._t = setInterval(function () {
+      n++;
+      el.textContent = final.replace(/\d/g, function (d, i) { return n > 10 + i * 2 ? d : chars[(Math.random() * 10) | 0]; });
+      if (n > 14 + final.length * 2) { clearInterval(el._t); el.textContent = final; }
+    }, 45);
+  }
+  // live app inside the pitch: press D, or click a screen on the app slide
+  var LIVE = { harta3d: '../../harta3d.html', explorer: '../../explorator.html', scenarii: '../../scenarii.html', informatie: '../../informatie.html', observator: '../../observator.html' };
+  var live = document.createElement('div'); live.id = 'live'; live.hidden = true;
+  live.innerHTML = '<div class="live-bar"><span class="dot"></span><b>Live app</b><span id="liveUrl"></span><button type="button" id="liveClose">Close · Esc</button></div><iframe id="liveFrame" title="Live app"></iframe>';
+  document.body.appendChild(live);
+  function openLive(url) { $('#liveFrame').src = url; $('#liveUrl').textContent = url.replace('../../', ''); live.hidden = false; if (hasG) gsap.fromTo(live, { opacity: 0, scale: 0.96 }, { opacity: 1, scale: 1, duration: 0.45, ease: 'power3.out' }); }
+  function closeLive() { live.hidden = true; $('#liveFrame').src = 'about:blank'; }
+  $('#liveClose').addEventListener('click', closeLive);
+  document.addEventListener('keydown', function (e) { if (!live.hidden && e.key === 'Escape') { e.stopImmediatePropagation(); e.preventDefault(); closeLive(); } }, true);
+  $$('.shot').forEach(function (f) {
+    var key = (f.querySelector('.bar span') || {}).textContent;
+    if (!LIVE[key]) return;
+    f.classList.add('clickable'); f.setAttribute('tabindex', '0'); f.setAttribute('role', 'button'); f.setAttribute('aria-label', 'Open ' + key + ' live');
+    f.addEventListener('click', function () { openLive(LIVE[key]); });
+    f.addEventListener('keydown', function (e) { if (e.key === 'Enter') openLive(LIVE[key]); });
+  });
+
   var current;
   function enter(el) {
     var name = el.dataset.anim;
@@ -320,12 +348,14 @@
     if (words.length) tl.fromTo(words, { yPercent: 115, opacity: 0, rotate: 3 }, { yPercent: 0, opacity: 1, rotate: 0, duration: 1, stagger: 0.07, ease: 'power4.out' }, 0.1);
     if (ups.length) tl.fromTo(ups, { y: 36, opacity: 0 }, { y: 0, opacity: 1, duration: 0.9, stagger: 0.12, ease: 'power3.out' }, words.length ? 0.6 : 0.05);
     if (ANIM[name]) ANIM[name](tl, el);
+    $$('h2 em', el).forEach(function (e, i) { tl.call(decode, [e], 0.7 + i * 0.2); });
     if (reduced) tl.progress(1);
     current = tl;
   }
 
   if (!window.Reveal) { document.body.classList.add('no-reveal'); return; }
   Reveal.initialize({ width: 1600, height: 900, margin: 0.05, hash: true, center: false, display: 'flex', transition: 'fade', backgroundTransition: 'fade', controls: true, progress: true, slideNumber: 'c/t', plugins: window.RevealNotes ? [RevealNotes] : [] });
+  Reveal.addKeyBinding({ keyCode: 68, key: 'D', description: 'Open the live app' }, function () { if (live.hidden) openLive(LIVE.harta3d); else closeLive(); });
   Reveal.on('ready', function (e) { enter(e.currentSlide); });
   Reveal.on('slidechanged', function (e) { enter(e.currentSlide); });
 })();
