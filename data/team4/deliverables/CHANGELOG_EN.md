@@ -9,6 +9,7 @@
 - `audit.html` now has the site's header and menu (it was a dead end) and shows only the data checks (H1, H2); the checks of the first scoring engine and the raw JSON dump are no longer shown, so the page names no method version. Tables scroll inside the page on phones.
 - `validare/` (Human Validation Lab): the task texts no longer name method versions.
 - Legibility: the “Rule”, “Romania”, “Numerator” and “Denominator” labels on the methodology cards are 11 px (Impeccable detector).
+- `explorator.html`: the side menu follows the order of the sections on the page (Compare countries was third, its section is near the end); the links to other pages sit under “Elsewhere on the site”.
 - The mentor pages (`mentor/`) are internal meeting material, not linked from the site, and were left unchanged.
 - Romania in 3D, the scenario studio, the comparator, the report builder and the downloads page are now fully in Romanian and Ukrainian (static texts in `data/lang/ro.json` and `uk.json`; sentences built with numbers in each page's script; the key figures in the brief use their translations from `data/cifre.json`).
 

@@ -834,3 +834,4 @@ html[data-theme="dark"] .ac-br .b{background:#22383b}
 html[data-theme="dark"] .ac-br:hover{background:#183034}
 html[data-theme="dark"] .ac-heat td{color:#e2edeb;background:rgba(79,189,156,var(--a))}
 .method-formula b{font-size:11px!important}
+.side-nav .side-sep{margin:14px 0 4px;padding:10px 15px 0;border-top:1px solid var(--line,#d9e3e3);font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
