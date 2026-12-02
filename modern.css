@@ -713,3 +713,14 @@ kbd{display:inline-block;min-width:22px;padding:2px 6px;border:1px solid var(--s
 @keyframes sta-vt-out{to{opacity:0;transform:translateY(-6px)}}
 @keyframes sta-vt-in{from{opacity:0;transform:translateY(8px)}}
 @media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
+
+/* ---------- Legibility floor (Impeccable detector): no functional text under 11px ---------- */
+.overline,.card-tag,.art-label,.hero-caption,.hero-caption span,.trust-strip>span,.lab-teaser>div>span,.score-feature>span,.score-feature p:last-child,
+.ss-zones,.ss-ticks,.score-scale,.h3-k,.cm-k,.rb-k,.sc-k,.jv-h,.sv-sub,.pl-board-h,.kf-index-h,.ob-board-h,.ob-src small,.dl-type,.dl-pill,.dl-meta,
+.kf-meta,.kf-q,.kf-chips button small,.sv-legend small,.lab-ring .lbl small,.mv-i small,.mv-d small,.mv-d span,.mv-root small,.mv-root span,.h3-c-k,.h3-c-s,
+.sc-meta,.sc-bl,.sc-x,.cm-lab,.cm-pick small,.rp-fq,.rp-for,.rp-date,.rp-f,.rp-fig small,.status-pill,.gb-gap,.pl-note,.pl-axis,.ev-lbl,.site-footer p,.site-footer>div>span,.site-footer>div>a:not(.wordmark),
+.finding-grid a,.footnote,.sta-keys dt span,.hero3d-cap,.lab-teaser>div,.paired-score span,.jg-crit h2 small{font-size:max(11px,1em)!important}
+.overline,.card-tag,.art-label,.trust-strip>span,.score-feature>span,.h3-k,.cm-k,.rb-k,.sc-k,.jv-h,.sv-sub,.pl-board-h,.kf-index-h,.h3-c-k,.ev-lbl{font-size:11px!important}
+.hero-caption,.hero-caption span,.lab-teaser>div>span,.score-feature p:last-child,.ss-zones,.ss-ticks,.kf-meta,.mv-i small,.mv-d small,.mv-d span,.mv-root small,.sc-meta,.cm-lab,.rp-fq,.rp-f,.rp-fig small,.gb-gap,.pl-axis,.pl-note,.site-footer p,.site-footer>div>span,.site-footer>div>a:not(.wordmark),.footnote,.dl-meta,.h3-c-s{font-size:11.5px!important}
+.sc-bl,.sc-x{font-size:11px!important}
+.score-feature a,.simulation-result a{color:var(--mint)!important}.simulation-result>span{font-size:11px!important}
