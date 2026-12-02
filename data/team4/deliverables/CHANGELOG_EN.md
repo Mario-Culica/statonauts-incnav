@@ -2,6 +2,12 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 35.5.*
 
+## 2026-12-04 (evening) · Type system, an interactive series chart, a warmer page for refugees
+
+- **Type and colour** (`modern.css`; Archivo now loads its width axis): headings are set wide and heavy, figures narrow and tall, like a printed statistical table; one family, no new font. What is missing (“not published”, gaps) uses the warm colour everywhere.
+- **Interactive series chart** (`chart-hover.js`, Lab, “Compare the series”): a crosshair follows the pointer or the arrow keys and shows the month's three values and the IGI vs Eurostat gap; the legend turns each series on and off. The month labels at the end of the axis no longer overlap.
+- **For refugees** (`ua.html`): two new sections in Ukrainian, in plain words: what the numbers mean for you (226,710 people with temporary protection at the end of September 2026, counted as valid permits; 0 of 7 national publications in Ukrainian; pending applications sent to Eurostat but not published), and where to find official information and help (help.unhcr.org/romania, dopomoha.ro, igi.mai.gov.ro, protectieucraina.gov.ro, 112), with an English summary.
+
 ## 2026-12-04 (later) · Design review with the Impeccable, taste-skill and frontend-design guidance
 
 - Nothing fades in on scroll any more (`reveal.js`): the three design guides name a fade-in on every card or section as a sign of a generated page, and it had hidden panels in the explorer. One moment per page stays: the home title's entrance and the figures that count up.
