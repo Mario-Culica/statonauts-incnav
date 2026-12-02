@@ -157,6 +157,6 @@ html,body{margin:0;height:100%;background:radial-gradient(120% 90% at 70% 10%,#0
 .tl span{display:block;font-size:19px;line-height:1.45;color:#c9dbd8;margin-top:12px}
 /* bonus */
 .dims{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;margin-top:36px}
-.dm{border-left:4px solid var(--cool);padding:6px 0 6px 18px}
+.dm{border-top:4px solid var(--cool);padding-top:16px}
 .dm b{display:block;font-family:var(--f-d);font-size:28px;margin-bottom:10px}
 .dm span{font-size:19px;line-height:1.45;color:#c9dbd8}
