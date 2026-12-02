@@ -781,3 +781,4 @@ html[data-theme="dark"] .ch-leg{background:var(--sf,#13262a);border-color:#25393
 html[data-theme="dark"] .ua-plain{background:#1b2a26}
 html[data-theme="dark"] :is(.ua-card,.ua-links li){background:var(--sf,#13262a)!important;border-color:#25393d!important}
 .ua-links a{justify-self:start}
+@media (max-width:600px){h1,.page-intro h1,.hero-copy h1,.h3-head h1{font-stretch:100%;overflow-wrap:break-word}h2{font-stretch:100%}}
