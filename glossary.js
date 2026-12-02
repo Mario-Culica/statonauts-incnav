@@ -26,7 +26,7 @@
     PSNA: 'Romania’s annual National Statistical Programme, which lists what official statistics are produced and when.'
   };
   var page = (location.pathname.split('/').pop() || '').toLowerCase();
-  var FULL = ['', 'index.html', 'cifre.html', 'evaluare.html', 'observator.html', 'ua.html'];
+  var FULL = ['', 'index.html', 'cifre.html', 'evaluare.html', 'observator.html', 'ua.html', 'harta3d.html', 'scenarii.html', 'compara.html', 'raport.html', 'downloads.html'];
   var lg = window.STA_LANG || localStorage.getItem('sta-lang') || 'en';
   if (lg !== 'en' && FULL.indexOf(page) >= 0) return;
   if (/explorator|incnavx|cifra-embed|fisa/.test(page)) return;

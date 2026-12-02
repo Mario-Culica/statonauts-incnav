@@ -6,6 +6,14 @@
   var $ = function (s) { return document.querySelector(s); };
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var LG = window.STA_LANG || 'en', LOC = { en: 'en-GB', ro: 'ro-RO', uk: 'uk-UA' }[LG] || 'en-GB';
+  var LT = {
+    ro: { src: 'sursa', np: 'nepublicat', rank: function (r, n, p) { return 'locul ' + r + ' din ' + n + ' · ' + p + '% din total'; }, gapTxt: 'Nicio cifră oficială pentru acest județ în acest strat. Fiecare gol e o întrebare fără răspuns.',
+      L: { pt: ['Permise de protecție temporară emise', 'permise', 'cumulat până în iunie 2024', 'date IGI publicate de UNHCR (tabloul Directivei privind protecția temporară)', 'Unde au fost emise permisele, nu unde locuiesc oamenii acum.'], ct: ['Contracte de muncă active ale cetățenilor ucraineni', 'contracte', '24 feb. 2022 – 30 apr. 2025', 'Guvernul României, raportul privind integrarea refugiaților ucraineni (aprilie 2025), tabelul 2', 'Seria nu a mai fost publicată după aprilie 2025.'], an: ['Cetățeni ucraineni înregistrați la ANOFM', 'persoane', 'cumulat 24 feb. 2022 – 31 oct. 2026', 'raportul lunar ANOFM (PDF)', 'Raportul numește doar primele 12 județe; celelalte nu sunt publicate.'], ce: ['Centrele IGI de cazare (capacitate)', 'locuri', '2024', 'INS Tempo TCF0311; Analiza IGI pentru 2025', 'Șase centre regionale; județele fără centru nu au niciunul.'] } },
+    uk: { src: 'джерело', np: 'не опубліковано', rank: function (r, n, p) { return 'місце ' + r + ' з ' + n + ' · ' + p + '% від загальної кількості'; }, gapTxt: 'Для цього повіту в цьому шарі немає офіційної цифри. Кожна прогалина — це питання без відповіді.',
+      L: { pt: ['Видані дозволи на тимчасовий захист', 'дозволів', 'сукупно до червня 2024', 'дані IGI, опубліковані UNHCR (панель Директиви про тимчасовий захист)', 'Де видано дозволи, а не де люди живуть зараз.'], ct: ['Чинні трудові договори громадян України', 'договорів', '24 лют. 2022 – 30 квіт. 2025', 'Уряд Румунії, звіт про інтеграцію українських біженців (квітень 2025), таблиця 2', 'Після квітня 2025 року серію не публікували.'], an: ['Громадяни України, зареєстровані в ANOFM', 'осіб', 'сукупно 24 лют. 2022 – 31 жовт. 2026', 'щомісячний звіт ANOFM (PDF)', 'Звіт називає лише 12 повітів; інші не публікуються.'], ce: ['Центри розміщення IGI (місткість)', 'місць', '2024', 'INS Tempo TCF0311; Аналіз IGI за 2025', 'Шість регіональних центрів; у повітах без центру їх немає.'] } }
+  }[LG];
+  var lx = function (l, i, en) { return LT && LT.L[l.id] ? LT.L[l.id][i] : en; };
   var D;
   try { D = await (await fetch('data/harta3d.json')).json(); } catch (e) { $('#h3Status').textContent = 'The map data could not be loaded (open the site through the local server).'; return; }
   var cv = $('#h3Canvas'), ctx = cv.getContext('2d');
@@ -45,13 +53,13 @@
     maxV = Math.max.apply(null, Object.keys(L.values).map(function (k) { return L.values[k]; }));
     C.forEach(function (c) { var v = L.values[c.key]; c.v = v == null ? null : v; c.target = v == null ? 0 : 6 + 150 * Math.sqrt(v / maxV); });
     document.querySelectorAll('[data-layer]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.layer === L.id ? 'true' : 'false'); });
-    $('#h3Title').textContent = L.title;
-    $('#h3Meta').textContent = L.unit + ' · ' + L.period + ' · source: ' + L.source;
-    $('#h3Note').textContent = L.note;
+    $('#h3Title').textContent = lx(L, 0, L.title);
+    $('#h3Meta').textContent = lx(L, 1, L.unit) + ' · ' + lx(L, 2, L.period) + ' · ' + (LT ? LT.src : 'source') + ': ' + lx(L, 3, L.source);
+    $('#h3Note').textContent = lx(L, 4, L.note);
     var withV = C.filter(function (c) { return c.v != null; }).length;
-    $('#h3Gap').innerHTML = '<b>' + (C.length - withV) + '</b> of ' + C.length + ' counties have no published value for this layer';
+    $('#h3Gap').innerHTML = '<b>' + (C.length - withV) + '</b> ' + ({ ro: 'din ' + C.length + ' județe nu au o valoare publicată pentru acest strat', uk: 'з ' + C.length + ' повітів не мають опублікованого значення для цього шару' }[LG] || 'of ' + C.length + ' counties have no published value for this layer');
     var top = C.filter(function (c) { return c.v != null; }).sort(function (a, b) { return b.v - a.v; }).slice(0, 8);
-    $('#h3Rank').innerHTML = top.map(function (c, i) { return '<li><button type="button" data-fly="' + c.key + '"><span>' + (i + 1) + '</span><b>' + esc(c.name) + '</b><i style="--w:' + (100 * c.v / maxV).toFixed(1) + '%"></i><em>' + c.v.toLocaleString('en-GB') + '</em></button></li>'; }).join('');
+    $('#h3Rank').innerHTML = top.map(function (c, i) { return '<li><button type="button" data-fly="' + c.key + '"><span>' + (i + 1) + '</span><b>' + esc(c.name) + '</b><i style="--w:' + (100 * c.v / maxV).toFixed(1) + '%"></i><em>' + c.v.toLocaleString(LOC) + '</em></button></li>'; }).join('');
     var u = new URL(location.href); u.searchParams.set('layer', L.id); history.replaceState(null, '', u.href);
     if (reduce) C.forEach(function (c) { c.h = c.target; });
     if (sel) showCard(sel);
@@ -100,7 +108,7 @@
     // label of the hovered or selected county
     [sel, hover].forEach(function (c, i) {
       if (!c || (i === 1 && c === sel)) return;
-      var p = project(c.cx, c.cy, c.h + 4), txt = c.name + (c.v != null ? ' · ' + c.v.toLocaleString('en-GB') : ' · not published');
+      var p = project(c.cx, c.cy, c.h + 4), txt = c.name + (c.v != null ? ' · ' + c.v.toLocaleString(LOC) : ' · ' + (LT ? LT.np : 'not published'));
       ctx.font = '600 13px "Public Sans", system-ui, sans-serif'; var w = ctx.measureText(txt).width + 18;
       ctx.fillStyle = dk ? 'rgba(226,237,235,.96)' : 'rgba(16,36,42,.94)'; roundRect(p[0] - w / 2, p[1] - 38, w, 26, 7); ctx.fill();
       ctx.beginPath(); ctx.moveTo(p[0] - 6, p[1] - 12); ctx.lineTo(p[0] + 6, p[1] - 12); ctx.lineTo(p[0], p[1] - 5); ctx.fill();
@@ -137,9 +145,9 @@
     var tot = Object.keys(L.values).reduce(function (s, k) { return s + L.values[k]; }, 0);
     box.hidden = false;
     box.innerHTML = '<button type="button" class="h3-x" aria-label="Close">×</button><div class="h3-c-k">County</div><h3>' + esc(c.name) + '</h3>' +
-      (c.v != null ? '<div class="h3-c-v">' + c.v.toLocaleString('en-GB') + '<small> ' + esc(L.unit) + '</small></div><div class="h3-c-r">#' + rank + ' of ' + C.filter(function (x) { return x.v != null; }).length + ' · ' + (100 * c.v / tot).toFixed(1) + '% of the total</div>'
-        : '<div class="h3-c-v gap">Not published</div><div class="h3-c-r">No official figure for this county in this layer. Every gap is an unanswered question.</div>') +
-      '<div class="h3-c-s">' + esc(L.period) + ' · ' + esc(L.source) + '</div>';
+      (c.v != null ? '<div class="h3-c-v">' + c.v.toLocaleString(LOC) + '<small> ' + esc(lx(L, 1, L.unit)) + '</small></div><div class="h3-c-r">' + (LT ? LT.rank(rank, C.filter(function (x) { return x.v != null; }).length, (100 * c.v / tot).toFixed(1)) : '#' + rank + ' of ' + C.filter(function (x) { return x.v != null; }).length + ' · ' + (100 * c.v / tot).toFixed(1) + '% of the total') + '</div>'
+        : '<div class="h3-c-v gap">Not published</div><div class="h3-c-r">' + (LT ? LT.gapTxt : 'No official figure for this county in this layer. Every gap is an unanswered question.') + '</div>') +
+      '<div class="h3-c-s">' + esc(lx(L, 2, L.period)) + ' · ' + esc(lx(L, 3, L.source)) + '</div>';
     box.querySelector('.h3-x').addEventListener('click', function () { sel = null; showCard(null); home(); });
   }
   function home() { cv.parentNode.classList.remove('zoomed'); goal = { tx: 0, ty: 0, zoom: 1, pitch: 0.95 }; kick(); }
@@ -182,7 +190,7 @@
     var next = function () {
       if (i >= top.length) { touring = false; cap.hidden = true; sel = null; showCard(null); home(); auto = !reduce; kick(); return; }
       var c = top[i]; fly(c, 1.7);
-      cap.hidden = false; cap.textContent = (i + 1) + ' / ' + top.length + ' · ' + c.name + ': ' + c.v.toLocaleString('en-GB') + ' ' + L.unit;
+      cap.hidden = false; cap.textContent = (i + 1) + ' / ' + top.length + ' · ' + c.name + ': ' + c.v.toLocaleString(LOC) + ' ' + lx(L, 1, L.unit);
       i++; setTimeout(next, reduce ? 1800 : 3200);
     };
     next();

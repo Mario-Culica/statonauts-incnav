@@ -2,6 +2,12 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 35.5.*
 
+## 2026-12-05 · Interactive charts in the analysis; the new pages in Romanian and Ukrainian
+
+- `analiza.html` (`analiza-charts.js`, new): the 11 charts that have a clean data file (H1, H2, H4, M2, M3, N4, T1, T3, V1, A1, A2) open as interactive charts: line and grouped bars with values on hover or focus, ranked bars with a choice of measure, scatter plots with Romania marked, a heat table; the original image is one click away. Charts without a data file keep their image.
+- `scripts/build_analysis.py` now writes the site scripts into `analiza.html` (theme, contents, shortcuts, glossary and the charts); a rebuild had dropped them.
+- Romania in 3D, the scenario studio, the comparator, the report builder and the downloads page are now fully in Romanian and Ukrainian (static texts in `data/lang/ro.json` and `uk.json`; sentences built with numbers in each page's script; the key figures in the brief use their translations from `data/cifre.json`).
+
 ## 2026-12-04 (evening) · Type system, an interactive series chart, a warmer page for refugees
 
 - **Type and colour** (`modern.css`; Archivo now loads its width axis): wide headings and narrow figures were tried and set back to normal width at the team's request; one family, no new font. What is missing (“not published”, gaps) uses the warm colour everywhere.

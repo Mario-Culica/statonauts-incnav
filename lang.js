@@ -8,7 +8,7 @@
   var THEME = localStorage.getItem('sta-theme') || 'light';
   if (!document.getElementById('themeToggle') && THEME === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
   var LANGS = [['en', 'EN', 'English'], ['ro', 'RO', 'Română'], ['uk', 'UA', 'Українська']];
-  var FULL = ['', 'index.html', 'cifre.html', 'evaluare.html', 'observator.html', 'ua.html'];
+  var FULL = ['', 'index.html', 'cifre.html', 'evaluare.html', 'observator.html', 'ua.html', 'harta3d.html', 'scenarii.html', 'compara.html', 'raport.html', 'downloads.html'];
   var page = (location.pathname.split('/').pop() || '').toLowerCase();
   var q = new URLSearchParams(location.search).get('lang');
   var cur = (q && /^(en|ro|uk)$/.test(q)) ? q : (localStorage.getItem('sta-lang') || 'en');
@@ -16,8 +16,8 @@
   window.STA_LANG = cur;
   var base = (document.currentScript && document.currentScript.src) ? document.currentScript.src.replace(/lang\.js.*$/, '') : '';
   var NOTE = {
-    ro: 'Această pagină e disponibilă doar în engleză. Sunt traduse meniul și paginile Acasă, Cifre-cheie, Evaluează o țară și Observatorul zilnic.',
-    uk: 'Ця сторінка доступна лише англійською. Перекладено меню та сторінки «Головна», «Ключові цифри», «Оцінити країну» і «Щоденна обсерваторія».'
+    ro: 'Această pagină e disponibilă doar în engleză. Sunt traduse meniul și paginile Acasă, Cifre-cheie, Evaluează o țară, Observatorul zilnic, România în 3D, Studioul de scenarii, Compară, Constructorul de raport și Descărcări.',
+    uk: 'Ця сторінка доступна лише англійською. Перекладено меню та сторінки «Головна», «Ключові цифри», «Оцінити країну», «Щоденна обсерваторія», «Румунія в 3D», «Студія сценаріїв», «Порівняння», «Конструктор звіту» та «Завантаження».'
   };
 
   function switcher() {

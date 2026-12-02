@@ -7,6 +7,8 @@
   var C, E;
   try { C = await (await fetch('data/team4/analysis/v2/coduri_v2.json')).json(); E = createTeam4EngineV2(); }
   catch (e) { $('#cmStatus').textContent = 'The engine could not be loaded (open the site through the local server).'; return; }
+  var LG = window.STA_LANG || 'en';
+  var CL = { ro: { r12: 'România + primele 12 propuneri', r18: 'România + toate cele 18 propuneri', plan: function (n) { return 'România + planul tău (' + n + ' intervenții)'; }, copied: 'Link copiat' }, uk: { r12: 'Румунія + перші 12 пропозицій', r18: 'Румунія + усі 18 пропозицій', plan: function (n) { return 'Румунія + ваш план (' + n + ' заходів)'; }, copied: 'Посилання скопійовано' } }[LG] || { r12: 'Romania + first 12 proposals', r18: 'Romania + all 18 proposals', plan: function (n) { return 'Romania + your plan (' + n + ' interventions)'; }, copied: 'Link copied' };
   var plan = {}; try { plan = JSON.parse(localStorage.getItem('sta-plan') || '{}'); } catch (e) { plan = {}; }
   var planIds = Object.keys(plan).map(Number);
   var all = function (n) { var a = []; for (var i = 0; i < n; i++) a.push(i); return a; };
@@ -15,10 +17,10 @@
     { id: 'RO', name: 'Romania', kind: 'country', r: S(C.tari.RO) },
     { id: 'BG', name: 'Bulgaria', kind: 'country', note: 'preliminary, AI-assisted codes', r: S(C.tari.BG) },
     { id: 'PL', name: 'Poland', kind: 'country', note: 'preliminary, AI-assisted codes', r: S(C.tari.PL) },
-    { id: 'RO12', name: 'Romania + first 12 proposals', kind: 'scenario', r: S(E.applyFixes(C.tari.RO, all(12))) },
-    { id: 'RO18', name: 'Romania + all 18 proposals', kind: 'scenario', r: S(E.applyFixes(C.tari.RO, all(18))) }
+    { id: 'RO12', name: CL.r12, kind: 'scenario', r: S(E.applyFixes(C.tari.RO, all(12))) },
+    { id: 'RO18', name: CL.r18, kind: 'scenario', r: S(E.applyFixes(C.tari.RO, all(18))) }
   ];
-  if (planIds.length) OPTS.push({ id: 'PLAN', name: 'Romania + your plan (' + planIds.length + ' interventions)', kind: 'scenario', r: S(E.applyFixes(C.tari.RO, planIds)) });
+  if (planIds.length) OPTS.push({ id: 'PLAN', name: CL.plan(planIds.length), kind: 'scenario', r: S(E.applyFixes(C.tari.RO, planIds)) });
   var COL = ['#b45e3d', '#0b6f60', '#526fba'];
   var COMP = [['D1', 'Availability'], ['D7', 'Findability'], ['D2', 'Format and licence'], ['D5', 'Metadata'], ['D6', 'Coherence'], ['D3', 'Timeliness'], ['D4', 'Disaggregation']];
   var IND = [['I1', 'Availability and findability'], ['I2', 'Open, documented format'], ['I3', 'Timeliness and detail']];
@@ -47,7 +49,7 @@
   }
   document.addEventListener('click', function (e) {
     var b = e.target.closest('[data-pick]'); if (b) { var id = b.dataset.pick, i = chosen.indexOf(id); if (i >= 0) { if (chosen.length > 2) chosen.splice(i, 1); } else { if (chosen.length >= 3) chosen.pop(); chosen.push(id); } render(); return; }
-    if (e.target.closest('#cmShare')) { var u = location.href; (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(function () { var x = $('#cmShare'), o = x.textContent; x.textContent = 'Link copied'; setTimeout(function () { x.textContent = o; }, 1500); }, function () { window.prompt('Copy:', u); }); }
+    if (e.target.closest('#cmShare')) { var u = location.href; (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(function () { var x = $('#cmShare'), o = x.textContent; x.textContent = CL.copied; setTimeout(function () { x.textContent = o; }, 1500); }, function () { window.prompt('Copy:', u); }); }
   });
   $('#cmStatus').hidden = true;
   render();

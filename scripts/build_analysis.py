@@ -241,7 +241,7 @@ FOOTER=('<footer class="site-footer"><div><a class="wordmark" href="index.html">
  '<div><span>UNHCR Datathon 2026 · Romania</span><p>Independent exploratory analysis. Snapshot: 24 November 2026.</p>'
  '<a href="data/provenance.json">File provenance</a><br><a href="juriu.html">For the jury</a> · <a href="reproducere.html">Reproduction</a> · <a href="observator.html">Daily observatory</a> · '
  '<a href="pilot.html">International pilot</a> · <a href="validare/">Human validation</a></div></footer>')
-SCRIPTS='<script src="lang.js" defer></script><script src="palette.js" defer></script><script src="analiza.js?v=2026-11-30-en" defer></script><script src="reveal.js" defer></script><script src="data/asistent/judete.js" defer></script><script src="assistant.js" defer></script>'
+SCRIPTS='<script src="lang.js" defer></script><script src="palette.js" defer></script><script src="product.js" defer></script><script src="glossary.js" defer></script><script src="analiza.js?v=2026-11-30-en" defer></script><script src="analiza-charts.js" defer></script><script src="reveal.js" defer></script><script src="data/asistent/judete.js" defer></script><script src="assistant.js" defer></script>'
 shell=(ROOT/'laborator.html').read_text(encoding='utf-8')
 head=shell[:shell.index('<main id="content">')]
 def sub1(pattern,repl,text):
