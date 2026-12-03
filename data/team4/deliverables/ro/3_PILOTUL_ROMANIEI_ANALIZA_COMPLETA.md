@@ -41,7 +41,7 @@ E un test exploratoriu al indicatorilor și al metodei. Nu e o evaluare IncNav o
 
 | Ce | Constatare | Sursa |
 |---|---|---|
-| statistici de bază publicate național | 4 din 6 (S1, S2, S5, S6) | `analysis/v2/coduri_v2.json` |
+| statistici de bază publicate național | 5 din 6 (S1, S2, S4, S5, S6) | `analysis/v2/coduri_v2.json` |
 | produse, dar nepublicate | 1 (S3 cereri în curs), transmisă la Eurostat; S4 apare doar într-un comunicat IGI (17.07.2026) | Eurostat `migr_asypenctzm`, `migr_resvalid` |
 | publicate ca date structurate | 3 din 6 | fișa de codare |
 | publicări structurate care acoperă toată populația | 33,3%: foaia de azil acoperă doar ucrainenii, iar foaia de protecție temporară numără permise, nu stocul | `rezultate_v2.json → diagnostice_v2` |

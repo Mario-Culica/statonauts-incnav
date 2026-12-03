@@ -2,6 +2,10 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 42.5, after the source check of 3 December 2026.*
 
+## 2026-12-04 · Romania pilot: figures left from before the source check
+- S4 (international protection stock) is published, as one figure in an IGI press release (17.07.2026), so 5 of 6 statistics have a national release, not 4. Fixed in the full analysis (EN), the RO pilot (§0b) and the app. "Produced but not published" is now S3 only.
+- In the full analysis (EN): the choice of statistics explains 9% of the variance (Sobol total index 0.089), not 7%; the unverified licence is that of S6 in INS TEMPO, not of the census table; the S6 release lag is unknown. Scores do not change.
+
 ## 2026-12-03 · Full check: stale figures left in the Romanian documents
 - **Full analysis (RO).** The opening note and the “updated scores” section still gave 49.8 (I2 45.2, I3 48.4) and the interval 39.7–58.8. Now: 42.5 (I1 66.7 · I2 36.8 · I3 23.9), interval 29.2–58.6, P(≥ 50) = 0.21, bounds 40.6–44.3. “46 AMIF statements, 3 sourced” could not be reproduced and was replaced by the corrected rule's value (AMIF Programme: 8 statements, 1 sourced). The link to the N5 RO figure, withheld because it contains personal names, was replaced by a note.
 - **Statistical analysis (RO), H7.** The table row and the H7 section still described the old Dirichlet simulation (P = 0.51); they now translate the English version (Sobol, weights ~87%, choice of statistics ~9%). The methodology note of the English version was added.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-04 · Pilotul României: cifre rămase dinaintea verificării surselor
+- S4 (stocul de protecție internațională) e publicat, ca o singură cifră într-un comunicat IGI (17.07.2026), deci sunt 5 din 6 statistici publicate național, nu 4. Corectat în analiza completă EN, în pilotul RO (§0b) și în aplicație. „Produse, dar nepublicate” rămâne doar S3.
+- În analiza completă EN: alegerea statisticilor explică 9% din varianță (indicele Sobol total 0,089), nu 7%; licența neverificată e cea a S6 în INS TEMPO, nu a tabelului de recensământ; întârzierea S6 e necunoscută. Scorurile nu se schimbă.
+
 ## 2026-12-03 · Verificare completă: cifre vechi rămase în documentele în română
 - **Analiza completă (RO).** Nota de început și secțiunea „Scorurile actualizate” dădeau încă 49,8 (I2 45,2, I3 48,4) și intervalul 39,7–58,8. Acum: 42,5 (I1 66,7 · I2 36,8 · I3 23,9), interval 29,2–58,6, P(≥ 50) = 0,21, limite 40,6–44,3. „46 de afirmații AMIF, 3 cu sursă” nu se putea reproduce; a fost înlocuit cu valoarea regulii corectate (Programul AMIF: 8 afirmații, 1 cu sursă). Linkul spre figura N5 RO, retrasă pentru că are nume de persoane, a fost înlocuit cu o notă.
 - **Analiza statistică (RO), H7.** Rândul din tabel și secțiunea H7 descriau încă simularea Dirichlet veche (P = 0,51); acum sunt traducerea versiunii în engleză (Sobol, ponderile ~87%, alegerea statisticilor ~9%). A fost adăugată și nota de metodologie din versiunea în engleză.

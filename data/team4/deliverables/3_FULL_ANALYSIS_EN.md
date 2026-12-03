@@ -1,7 +1,7 @@
 # Romania pilot: full analysis
 **UNHCR Datathon 2026 · Statonauts (Team 4) · IncNav – Data Dissemination**
 
-This is an exploratory test of the indicators and the method on public evidence. It is not an official IncNav assessment or classification of Romania. Values come from `analysis/v2/rezultate_v2.json` and `analysis/v2/coduri_v2.json`. Data accessed 24–30 Nov 2026.
+This is an exploratory test of the indicators and the method on public evidence. It is not an official IncNav assessment or classification of Romania. Values come from `analysis/v2/rezultate_v2.json` and `analysis/v2/coduri_v2.json`. Data accessed 24–30 Nov 2026; sources checked again on 3 Dec 2026.
 
 ## 1. Result
 
@@ -27,7 +27,7 @@ This is an exploratory test of the indicators and the method on public evidence.
 - few statistics carry breakdowns;
 - the structured asylum file covers only 38.5% of applicants (Ukrainians), and the temporary-protection file counts permits issued, not the stock. The method credits a release only for the share of the population it covers.
 
-**Uncertainty.** About 87% of the variance of Romania's score comes from the weights between I1, I2 and I3 (Sobol total index 0.87), 7% from the choice of statistics, and none from the lag thresholds. Other aggregation rules keep Romania "low": geometric mean 38.9, Mazziotta–Pareto 34.9.
+**Uncertainty.** About 87% of the variance of Romania's score comes from the weights between I1, I2 and I3 (Sobol total index 0.87), 9% from the choice of statistics, and none from the lag thresholds. Other aggregation rules keep Romania "low": geometric mean 38.9, Mazziotta–Pareto 34.9.
 
 **Comparison.** On 20,000 common scenarios, Poland − Romania = +25.9 (90% interval 17.0 to 36.9) and Romania − Bulgaria = −0.5 (−11.1 to 11.0): Poland is above both, while Romania and Bulgaria cannot be told apart. This is a test of the method, not a ranking.
 
@@ -58,12 +58,12 @@ Each core statistic was coded from archived national releases (`analysis/v2/codu
 
 | What | Finding | Source |
 |---|---|---|
-| Core statistics published nationally | 4 of 6 (S1, S2, S5, S6) | `analysis/v2/coduri_v2.json` |
-| Produced but not published | 2 (S3 pending cases, S4 protection stock): both are transmitted to Eurostat | Eurostat `migr_asypenctzm`, `migr_resvalid` |
+| Core statistics published nationally | 5 of 6 (S1, S2, S4, S5, S6); S4 only as one figure in an IGI press release (17.07.2026) | `analysis/v2/coduri_v2.json` |
+| Produced but not published | 1 (S3 pending cases), transmitted to Eurostat | Eurostat `migr_asypenctzm` |
 | Published as structured data | 3 of 6 | coding sheet |
 | Structured releases covering the full population | 33.3%: the asylum sheet covers Ukrainians only, and the temporary-protection sheet counts permits, not the stock | `rezultate_v2.json → diagnostice_v2` |
-| Open licence declared | 2 of 3 verified (data.gov.ro CC-BY-4.0); the INS census table is not verified; the IGI site states only "Copyright" | CKAN catalogue, archived pages |
-| Reusable without manual work | 0 of 3 structured files. The IGI series is split across 156 files, each sheet holds two tables side by side, and the census table has a title and blank rows above the header. | parsing test with `pandas` |
+| Open licence declared | 2 of 3 verified (data.gov.ro CC-BY-4.0); the INS TEMPO licence (S6) is not verified; the IGI site states only "Copyright" | CKAN catalogue, archived pages |
+| Reusable without manual work | 0 of 3 structured files. The IGI series is split across 156 files, each sheet holds two tables side by side, and the census table (county breakdown of S6) has a title and blank rows above the header. | parsing test with `pandas` |
 | Available in Ukrainian or English | 0 of 7 nationally published statistics | diagnostic C5 |
 
 **Feasibility, component by component.**
@@ -71,8 +71,8 @@ Each core statistic was coded from archived national releases (`analysis/v2/codu
 | Component | Can be automated | Needs a person | Romania pilot |
 |---|---|---|---|
 | D1 Availability | portal inventories (CKAN API); proof of production via Eurostat | national PDFs and websites | coded for all 6 statistics |
-| D2 Format and licence | file formats from the portal catalogue | licence statements on producer sites | 1 unknown (INS licence) |
-| D3 Timeliness | release dates of portal series (CKAN `metadata_created`) | dates of PDF reports | measured for all published statistics |
+| D2 Format and licence | file formats from the portal catalogue | licence statements on producer sites | 1 unknown (S6 licence, INS TEMPO) |
+| D3 Timeliness | release dates of portal series (CKAN `metadata_created`) | dates of PDF reports | measured for all published statistics except S6 (release date unknown) |
 | D4 Disaggregation | headers of structured files | breakdowns in PDFs | coded per statistic × breakdown |
 | D5 Metadata | presence of fields | whether they are *correct* (needs a reference) | 2 errors found by tests (H1, H2) |
 | D6 Coherence | comparison with Eurostat (SDMX) | which national figure matches which concept | 6 of 6 slots coded |
