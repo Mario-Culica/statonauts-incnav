@@ -142,7 +142,7 @@ html,body{margin:0;height:100%;background:radial-gradient(120% 90% at 70% 10%,#0
 .two .note{font-size:21px}
 /* ai */
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:34px}
-.st{border-top:4px solid var(--cool);padding-top:16px}
+.st{border-top:2px solid var(--cool);padding-top:16px}
 .st.warmb{border-top-color:var(--warm)}
 .st b{display:block;font-family:var(--f-d);font-size:30px;margin-bottom:10px}
 .st span{font-size:20px;line-height:1.45;color:#c9dbd8}
@@ -157,7 +157,7 @@ html,body{margin:0;height:100%;background:radial-gradient(120% 90% at 70% 10%,#0
 .tl span{display:block;font-size:19px;line-height:1.45;color:#c9dbd8;margin-top:12px}
 /* bonus */
 .dims{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;margin-top:36px}
-.dm{border-top:4px solid var(--cool);padding-top:16px}
+.dm{border-top:2px solid var(--cool);padding-top:16px}
 .dm b{display:block;font-family:var(--f-d);font-size:28px;margin-bottom:10px}
 .dm span{font-size:19px;line-height:1.45;color:#c9dbd8}
 
@@ -269,7 +269,7 @@ html,body{margin:0;height:100%;background:radial-gradient(120% 90% at 70% 10%,#0
 .ix-rule .sw.on{background:var(--cool)}
 .ix-rule .sw.off{border:2px solid var(--warm)}
 .ix-r{display:grid;gap:22px}
-.dc{border-top:4px solid var(--cool);padding-top:14px}
+.dc{border-top:2px solid var(--cool);padding-top:14px}
 .s-ind[data-ind="I3"] .dc,.s-ind[data-ind="I2"] .dc{border-top-color:#2c6e68}
 .dh{display:flex;align-items:baseline;gap:14px}
 .dh .code{font-size:18px;font-weight:700;letter-spacing:.12em;color:var(--cool)}
@@ -294,7 +294,8 @@ html,body{margin:0;height:100%;background:radial-gradient(120% 90% at 70% 10%,#0
 .tour-wrap{display:grid;grid-template-columns:560px 1fr;gap:56px;align-items:center}
 .tour-l h2{font-size:48px;line-height:1.1}
 .feat{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:18px}
-.feat li{font-size:19px;line-height:1.45;color:#c9dbd8;padding-left:22px;border-left:3px solid #2c6e68}
+.feat li{position:relative;font-size:19px;line-height:1.45;color:#c9dbd8;padding-left:26px}
+.feat li::before{content:"";position:absolute;left:0;top:9px;width:10px;height:10px;border-radius:50%;background:var(--cool)}
 .feat li b{display:block;font-family:var(--f-d);font-size:23px;color:var(--text);margin-bottom:2px}
 .stage{position:relative;height:660px}
 .stage .shot{position:absolute}
@@ -341,8 +342,8 @@ html,body{margin:0;height:100%;background:radial-gradient(120% 90% at 70% 10%,#0
 .an-legend .dim{color:var(--muted);margin-left:auto}
 /* rules */
 .ru-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:34px 30px;margin-top:40px}
-.ru{position:relative;border-top:4px solid var(--cool);padding:16px 4px 0 0}
-.ru .n{position:absolute;right:0;top:12px;font-family:var(--f-d);font-weight:900;font-size:44px;color:#1d4a4a;line-height:1}
+.ru{position:relative;border-top:1px solid #2c6e68;padding:16px 4px 0 0}
+.ru .n{position:absolute;right:0;top:12px;font-family:var(--f-d);font-weight:900;font-size:44px;color:var(--cool);opacity:.55;line-height:1}
 .ru b{display:block;font-family:var(--f-d);font-size:28px;line-height:1.2;margin-bottom:10px;padding-right:44px}
 .ru p{font-size:20px;line-height:1.48;color:#c9dbd8;margin:0!important}
 .ru p strong{color:var(--cool)}
