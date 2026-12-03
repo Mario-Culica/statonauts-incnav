@@ -303,3 +303,63 @@ html,body{margin:0;height:100%;background:radial-gradient(120% 90% at 70% 10%,#0
 .stage .back img{object-position:0 0}
 .s-tour .live-hint{margin-left:0;margin-top:10px}
 .s-tour .kicker{display:flex;flex-direction:column;align-items:flex-start}
+
+/* basket */
+.bk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+.bk{position:relative;border:1px solid var(--line);border-radius:18px;padding:18px 22px 16px;background:rgba(11,36,39,.85);display:flex;flex-direction:column}
+.bk-h{display:flex;align-items:center;justify-content:space-between}
+.bk .code{font-size:18px;font-weight:700;letter-spacing:.12em;color:var(--cool)}
+.bk .chip{font-size:14px;font-weight:700;border-radius:999px;padding:3px 10px;border:1px solid #2c6e68;color:var(--cool)}
+.bk.no{border:2px solid var(--warm)}
+.bk.no .chip{background:var(--warm);color:#2a0d02;border-color:var(--warm)}
+.bk.no .code{color:var(--warm)}
+.bk>b{font-family:var(--f-d);font-size:25px;line-height:1.15;margin-top:8px}
+.bk small{font-size:15px;color:var(--muted);margin-top:4px}
+.bk p{font-size:16.5px;line-height:1.42;color:#c9dbd8;margin:10px 0 12px!important;flex:1}
+.bk-p{display:flex;align-items:baseline;gap:10px;border-top:1px solid var(--line);padding-top:8px}
+.bk-p b{font-family:var(--f-d);font-size:36px;font-weight:900;color:var(--cool);font-variant-numeric:tabular-nums}
+.bk.no .bk-p b{color:var(--warm)}
+.bk-p span{font-size:15px;color:var(--muted)}
+.bk-foot{font-size:19px;color:#c9dbd8;margin-top:18px!important}
+.bk-foot b{color:var(--text);font-family:var(--f-d)}
+/* anatomy */
+.an-chart{margin-top:18px}
+.an-link{opacity:.42;mix-blend-mode:screen;transition:opacity .2s}
+.an-link:hover{opacity:.85}
+.an-node.zero{fill:none;stroke:var(--warm);stroke-width:2}
+.chart .an-lab{font-family:var(--f-b);font-size:17px;font-weight:600;fill:var(--text);paint-order:stroke;stroke:#06181a;stroke-width:5px}
+.chart .an-lab.zero{fill:#ffb393}
+.chart .an-v{font-family:var(--f-d);font-weight:800;fill:var(--cool)}
+.chart .an-lab.zero .an-v{fill:var(--warm)}
+.chart .an-hd{font-size:14px;font-weight:700;letter-spacing:.16em;fill:var(--muted)}
+.an-score{fill:#0f2b2e;stroke:var(--cool);stroke-width:2}
+.chart .an-big{font-family:var(--f-d);font-size:40px;font-weight:900;fill:var(--text)}
+.chart .an-sub{font-size:14px;fill:var(--muted)}
+.an-legend{display:flex;gap:30px;font-size:17px;color:#c9dbd8;margin-top:6px!important;align-items:center}
+.an-legend i{display:inline-block;width:14px;height:14px;border-radius:4px;margin-right:8px;vertical-align:-1px}
+.an-legend .c1{background:#3fcf9e}.an-legend .c2{background:#5fb8c9}.an-legend .c3{background:#ff8a5c}
+.an-legend .dim{color:var(--muted);margin-left:auto}
+/* rules */
+.ru-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:34px 30px;margin-top:40px}
+.ru{position:relative;border-top:4px solid var(--cool);padding:16px 4px 0 0}
+.ru .n{position:absolute;right:0;top:12px;font-family:var(--f-d);font-weight:900;font-size:44px;color:#1d4a4a;line-height:1}
+.ru b{display:block;font-family:var(--f-d);font-size:28px;line-height:1.2;margin-bottom:10px;padding-right:44px}
+.ru p{font-size:20px;line-height:1.48;color:#c9dbd8;margin:0!important}
+.ru p strong{color:var(--cool)}
+.ru code{font-size:15.5px;color:var(--text);background:#0f2b2e;border-radius:6px;padding:2px 6px}
+.s-rules .formula{margin-top:30px}
+/* how sure */
+.su-wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;margin-top:26px;align-items:start}
+.su-r h3{font-family:var(--f-d);font-size:22px;color:var(--text);text-transform:none;margin:0 0 10px;font-weight:800}
+.su-band.b0{fill:#7a3524}.su-band.b1{fill:#a5532f}.su-band.b2{fill:#1f6e5a}.su-band.b3{fill:#2a9b78}
+.su-int{fill:rgba(232,241,239,.28);stroke:var(--text);stroke-width:1.5}
+.su-50{stroke:var(--text);stroke-width:2;stroke-dasharray:5 5}
+.su-dot{fill:var(--warm);stroke:#06181a;stroke-width:4}
+.chart .su-big{font-family:var(--f-d);font-size:30px;font-weight:900;fill:var(--warm)}
+.chart .su-t{font-family:var(--f-d);font-size:20px;font-weight:800;fill:var(--text)}
+.chart .su-f{font-size:17px;fill:#c9dbd8}
+.su-track{fill:#0f2b2e}
+.su-bar{fill:var(--cool)}.su-bar.minor{fill:#5fb8c9}
+.chart .su-v{font-family:var(--f-d);font-size:19px;font-weight:800;fill:var(--text)}
+.su-cap{font-size:19px;line-height:1.5;color:#c9dbd8;margin-top:14px!important}
+.su-cap b{color:var(--text)}
