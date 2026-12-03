@@ -389,3 +389,20 @@ html,body{margin:0;height:100%;background:radial-gradient(120% 90% at 70% 10%,#0
 #roMap{position:relative;overflow:hidden}
 #roMap .scan{position:absolute;top:0;bottom:0;left:-12%;width:10%;opacity:0;pointer-events:none;background:linear-gradient(90deg,rgba(63,207,158,0),rgba(63,207,158,.35) 70%,rgba(232,241,239,.6) 72%,rgba(63,207,158,0) 74%)}
 .cell.zero::after{content:"";position:absolute;left:10%;right:10%;top:52%;height:2px;background:var(--warm);opacity:.55;transform:rotate(-12deg) scaleX(var(--k));transform-origin:0 50%}
+
+/* audience: guess the score */
+.hook-r{position:relative}
+.guess{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center}
+.guess .gq{font-family:var(--f-d);font-weight:800;font-size:72px;line-height:1.04;letter-spacing:-.03em;color:var(--text);margin:14px 0 0!important;max-width:14ch}
+.guess .gs{font-size:24px;color:var(--muted);margin-top:24px!important}
+/* decision 2 on the map */
+.mon-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:56px;align-items:center}
+#monMap svg{width:100%;height:auto;display:block;overflow:visible}
+.mon-c{stroke:#06181a;stroke-width:1.2;vector-effect:non-scaling-stroke}
+.mon-dot{fill:var(--warm);stroke:#06181a;stroke-width:3}
+.mon-ring{fill:none;stroke:var(--warm);stroke-width:3}
+.mon-t{font-family:var(--f-d);font-weight:900;font-size:26px;fill:var(--text);paint-order:stroke;stroke:#06181a;stroke-width:6px}
+.mon-count{display:flex;align-items:baseline;gap:16px;margin-top:26px}
+.mon-count b{font-family:var(--f-d);font-size:140px;font-weight:900;letter-spacing:-.05em;line-height:.9;color:var(--cool);font-variant-numeric:tabular-nums;min-width:2ch}
+.mon-count span{font-size:22px;line-height:1.35;color:#c9dbd8;max-width:16ch}
+.s-monday h2{font-size:54px}

@@ -423,6 +423,14 @@
       tl.fromTo($$('.trail li.end strong', el), { scale: 3, rotate: -18, opacity: 0 }, { scale: 1, rotate: -4, opacity: 1, duration: 0.45, ease: 'back.out(2.2)', transformOrigin: '50% 50%' }, 0.9 + items.length * 0.75)
         .fromTo($$('.trail', el), { x: -6 }, { x: 6, duration: 0.05, repeat: 5, yoyo: true, clearProps: 'x' }, 1.3 + items.length * 0.75);
     },
+    monday: function (tl, el) {
+      var cs = $$('.mon-c', el), n = $('#monN'), o = { v: 0 };
+      tl.set(cs, { attr: { fill: 'url(#hatch2)' } }, 0)
+        .fromTo($$('.mon-pin', el), { scale: 0, transformOrigin: '50% 50%' }, { scale: 1, duration: 0.6, ease: 'back.out(3)' }, 0.8)
+        .fromTo($$('.mon-ring', el), { attr: { r: 9 }, opacity: 0.9 }, { attr: { r: 60 }, opacity: 0, duration: 1.4, ease: 'power2.out' }, 1.0);
+      cs.forEach(function (c, i) { tl.set(c, { attr: { fill: '#3fcf9e' } }, 1.4 + i * 0.085).fromTo(c, { opacity: 0.25 }, { opacity: 1, duration: 0.4, ease: 'power2.out', immediateRender: false }, 1.4 + i * 0.085); });
+      tl.to(o, { v: cs.length, duration: 0.085 * cs.length + 0.3, ease: 'none', onUpdate: function () { n.textContent = Math.round(o.v); } }, 1.4);
+    },
     ask2: function (tl, el) {
       tl.fromTo($$('.ak', el), { rotationY: -80, opacity: 0, transformPerspective: 1200, transformOrigin: '0% 50%' }, { rotationY: 0, opacity: 1, duration: 1, stagger: 0.28, ease: 'back.out(1.3)' }, 0.5);
       tl.fromTo($$('.ak .n', el), { scale: 0, rotate: -30 }, { scale: 1, rotate: 0, duration: 0.6, stagger: 0.25, ease: 'back.out(2.2)' }, 0.8);
@@ -446,6 +454,12 @@
     proof: function (tl, el) { counts(tl, el, 0.6); tl.fromTo($$('.methods i', el), { opacity: 0, y: 10 }, { opacity: 1, y: 0, stagger: 0.07, duration: 0.4 }, 1.2); },
     bonus: function (tl, el) {},
     hook: function (tl, el) {
+      var go = el.querySelector('.guess-go');
+      if (go && !go.classList.contains('visible')) { guessState(el, true); return; }
+      guessState(el, false); ANIM.hookPlay(tl, el);
+    },
+    hookPlay: function (tl, el) {
+      tl.set('#gVal', { opacity: 1 }, 0);
       tl.fromTo('.gauge-num', { scale: 1.35, filter: 'blur(12px)' }, { scale: 1, filter: 'blur(0px)', duration: 1.2, ease: 'expo.out' }, 0.1);
       var o = { v: 0 }, g = $('#gVal'), n = $('#hookNum');
       tl.fromTo(g, { strokeDashoffset: CIRC }, { strokeDashoffset: CIRC * (1 - W.score / 100), duration: 2.2, ease: 'power3.out' }, 0.2)
@@ -512,7 +526,7 @@
     $$('.draw', el).forEach(function (p) { var L = p.getTotalLength ? p.getTotalLength() || 2000 : 2000; tl.fromTo(p, { strokeDasharray: L, strokeDashoffset: L }, { strokeDashoffset: 0, duration: dur || 1.4, ease: 'power2.inOut', onComplete: function () { p.style.strokeDasharray = ''; } }, at); });
   }
 
-  var CHAP = { hook: 0, journey: 0, method: 0, basket: 0, ind1: 0, ind2: 0, ind3: 0, anatomy: 0, rules: 0, sure: 0, lab: 0, channels: 0, levels: 1, detective: 1, map: 1, lang: 1, frontier: 2, ai: 2, proof: 2, app: 2, t_eval: 2, t_explorer: 2, t_report: 2, scale: 2, path: 3, ask2: 3, close: 3 };
+  var CHAP = { hook: 0, journey: 0, method: 0, basket: 0, ind1: 0, ind2: 0, ind3: 0, anatomy: 0, rules: 0, sure: 0, lab: 0, channels: 0, levels: 1, detective: 1, map: 1, lang: 1, frontier: 2, ai: 2, proof: 2, app: 2, t_eval: 2, t_explorer: 2, t_report: 2, scale: 2, path: 3, ask2: 3, monday: 3, close: 3 };
   var CHN = ['The gap', 'What we found', 'What we built', 'What changes'];
   function chapter(name) {
     var c = CHAP[name], box = $('#chapter'); if (!box) return;
@@ -591,6 +605,32 @@
     });
   }
 
+  // the room guesses the score before it is shown
+  function guessState(el, on) {
+    if (!hasG) return;
+    gsap.set($$('.hook-txt', el), { autoAlpha: on ? 0 : 1 }); gsap.set($$('.guess', el), { autoAlpha: on ? 1 : 0, y: 0 });
+    if (on) { gsap.set('#gVal', { strokeDashoffset: CIRC, opacity: 0 }); gsap.set('#gBand', { opacity: 0 }); $('#hookNum').textContent = '?';
+      gsap.fromTo($$('.guess .gq', el), { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.9, ease: 'power3.out', delay: 0.3 });
+      gsap.fromTo('#hookNum', { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.8, ease: 'back.out(2)' }); }
+  }
+  // decision 2 on the map: counties fill from Cluj outwards (no values: none are published)
+  (function () {
+    var box = $('#monMap'); if (!box) return;
+    var xs = [], ys = [];
+    var cs = W.counties.map(function (c) { var n = c.d.match(/-?\d+(\.\d+)?/g).map(Number), sx = 0, sy = 0, m = 0; for (var i = 0; i + 1 < n.length; i += 2) { sx += n[i]; sy += n[i + 1]; m++; xs.push(n[i]); ys.push(n[i + 1]); } return { c: c, x: sx / m, y: sy / m }; });
+    var x0 = Math.min.apply(null, xs), x1 = Math.max.apply(null, xs), y0 = Math.min.apply(null, ys), y1 = Math.max.apply(null, ys), pad = 8;
+    var s = svgEl('svg', { viewBox: (x0 - pad) + ' ' + (y0 - pad) + ' ' + (x1 - x0 + 2 * pad) + ' ' + (y1 - y0 + 2 * pad), role: 'img', 'aria-label': 'Map of Romania filling county by county from Cluj' });
+    var defs = svgEl('defs', {}, s), pt = svgEl('pattern', { id: 'hatch2', width: 7, height: 7, patternUnits: 'userSpaceOnUse', patternTransform: 'rotate(45)' }, defs);
+    svgEl('rect', { width: 7, height: 7, fill: '#0f2b2e' }, pt); svgEl('line', { x1: 0, y1: 0, x2: 0, y2: 7, stroke: '#2a5256', 'stroke-width': 2.4 }, pt);
+    var cl = cs.filter(function (q) { return q.c.key === 'cluj'; })[0] || cs[0];
+    cs.sort(function (a, b) { return Math.hypot(a.x - cl.x, a.y - cl.y) - Math.hypot(b.x - cl.x, b.y - cl.y); });
+    cs.forEach(function (q) { svgEl('path', { d: q.c.d, class: 'mon-c', fill: 'url(#hatch2)' }, s); });
+    var pin = svgEl('g', { class: 'mon-pin', transform: 'translate(' + cl.x + ',' + cl.y + ')' }, s);
+    svgEl('circle', { r: 9, class: 'mon-dot' }, pin); svgEl('circle', { r: 9, class: 'mon-ring' }, pin);
+    var tx = svgEl('text', { x: 0, y: -18, 'text-anchor': 'middle', class: 'mon-t' }, pin); tx.textContent = 'Cluj';
+    box.appendChild(s);
+  })();
+
   var current;
   function enter(el) {
     var name = el.dataset.anim;
@@ -616,4 +656,12 @@
   Reveal.addKeyBinding({ keyCode: 68, key: 'D', description: 'Open the live app' }, function () { if (!live.hidden) return closeLive(); var s = Reveal.getCurrentSlide().querySelector('.shot.clickable .bar span'); openLive(LIVE[s ? s.textContent : 'harta3d']); });
   Reveal.on('ready', function (e) { enter(e.currentSlide); });
   Reveal.on('slidechanged', function (e) { enter(e.currentSlide); });
+  Reveal.on('fragmentshown', function (e) {
+    if (!e.fragment.classList.contains('guess-go') || !hasG) return;
+    var el = e.fragment.closest('section'), tl = gsap.timeline();
+    tl.to($$('.guess', el), { autoAlpha: 0, y: -30, duration: 0.4, ease: 'power2.in' }, 0)
+      .fromTo($$('.hook-txt', el), { autoAlpha: 0, y: 30 }, { autoAlpha: 1, y: 0, duration: 0.9, ease: 'power3.out' }, 2.2);
+    ANIM.hookPlay(tl, el); $$('h2 em', el).forEach(function (x) { tl.call(decode, [x], 2.6); });
+  });
+  Reveal.on('fragmenthidden', function (e) { if (e.fragment.classList.contains('guess-go')) guessState(e.fragment.closest('section'), true); });
 })();
