@@ -4,14 +4,14 @@ One sheet per indicator, with the fields of the UNHCR Global Data Service presen
 
 ## 1. The indicator set at a glance
 
-| | WHAT | HOW MUCH (Romania) | WHO and WHERE | WHEN |
-|---|---|---|---|---|
-| **Score** | how far official statistics on forcibly displaced and stateless persons are released in an accessible, open, documented, timely and disaggregated way | **35.5 / 100**, “low” (90% interval 19.2–51.4) | national statistical system of Romania; 6 EGRISS population statistics | evidence of 24 Nov–1 Dec 2026; releases of Nov 2024–Oct 2026 |
-| **I1** Availability and findability | whether each statistic is released by a national channel, and whether users can reach it | **58.4** | as above | as above |
-| **I2** Open and documented format | whether the releases are machine-readable, openly licensed, correctly described and coherent with the reference | **36.8** | as above | as above |
-| **I3** Timeliness and detail | how soon and how regularly the statistics are released, and how far they are broken down | **11.4** | as above | as above |
+| | QUESTION it answers | WHAT | HOW MUCH (Romania) | WHO and WHERE | WHEN |
+|---|---|---|---|---|---|
+| **Score** | Is the system effective at releasing these statistics? | how far official statistics on forcibly displaced and stateless persons are released in an accessible, open, documented, timely and disaggregated way | **35.5 / 100**, “low” (90% interval 19.2–51.4) | national statistical system of Romania; 6 EGRISS population statistics | evidence of 24 Nov–1 Dec 2026; releases of Nov 2024–Oct 2026 |
+| **I1** Availability and findability | Can users find statistics on forcibly displaced persons? | whether each statistic is released by a national channel, and whether users can reach it | **58.4** | as above | as above |
+| **I2** Open and documented format | Are they in an accessible and open format, correctly described? | whether the releases are machine-readable, openly licensed, correctly described and coherent with the reference | **36.8** | as above | as above |
+| **I3** Timeliness and detail | How often are they updated, and how far can they be disaggregated? | how soon and how regularly the statistics are released, and how far they are broken down | **11.4** | as above | as above |
 
-**Form of each measure** (the forms named in the presentation): D1 is a *proportion* (statistics released / 6); D2, D3 and D4 are coverage-weighted proportions; D5 and D7 are *scores* built from binary or partial elements; D6 is a proportion of reconciled slots; I1–I3 and the dimension score are *scores* on 0–100; the IncNav band (very high, high, low, very low) is a *category*. The do-no-harm flag beside D4 is a separate *proportion* (small cells / non-zero cells).
+**Form of each measure** (the forms named in the presentation): D1 is a *proportion* (statistics released / 6); D2, D3 and D4 are coverage-weighted proportions; D5 and D7 are *scores* built from binary or partial elements; D6 is a proportion of reconciled slots; I1–I3 and the dimension score are *scores* on 0–100; the IncNav band (very high, high, low, very low) is a *category*. The dimension score is meant to be one input to the presentation's example of an *index*, the Statistical Inclusion Index combining the six IncNav dimensions. The do-no-harm flag beside D4 is a separate *proportion* (small cells / non-zero cells).
 
 ## 2. Metadata, field by field
 
@@ -51,12 +51,35 @@ One sheet per indicator, with the fields of the UNHCR Global Data Service presen
 | **Interpretation and appropriate uses** | the score shows where a statistical system loses users between producing and releasing these statistics; read it with its interval, the indicator profile and the per-statistic codes. Categories are the IncNav non-ranking bands, conventions rather than calibrated thresholds; we report P(score ≥ 50) instead of a confidence label. Appropriate uses: diagnosis, dialogue with producers, tracking a country over time with the same codebook. |
 | **Not appropriate for** | ranking countries; judging the quality of the underlying data (that is Data Production); concluding that a statistic is wrong when two sources differ (D6 shows that a user cannot reconcile them, not which one is right) |
 | **Comparability** | across countries: same codebook and coding sheet; Romania and Bulgaria cannot be told apart (difference −7.5, 90% interval −14.8 to 3.0), Poland is above both. Over time: comparable if recoded with the same rules. With other frameworks: shares ODIN's openness elements and 0–100 scale, but counts coverage by EGRISS population instead of by sector, so the values are not interchangeable. |
-| **Data gaps, adjustments and limitations** | one unknown element in Romania (licence of the INS census table; bounds 35.1–36.0); the indicator weights explain about 90% of the uncertainty; the score alone rises if more small cells are published, so protection is reported beside it; codes not yet checked by two people; convergent validity not shown, since no external measure of dissemination for these populations exists |
+| **Data gaps, adjustments and limitations** | adjustments: an element that cannot be established is set to 0.5, with the bounds 0 and 1 reported; components are rounded to one decimal before the indicators are computed (from unrounded components I1 would be 58.3 and I2 36.9; the score is 35.5 either way); no other imputation, smoothing or weighting. Gaps and limitations: one unknown element in Romania (licence of the INS census table; bounds 35.1–36.0); the indicator weights explain about 90% of the uncertainty; the score alone rises if more small cells are published, so protection is reported beside it; codes not yet checked by two people; convergent validity not shown, since no external measure of dissemination for these populations exists |
 | **Related or complementary indicators** | the do-no-harm flag (small cells); the channel diagnostic C1–C4 (national against international channel) and language C5; the Background paper's illustrative indicators for Data Production (identification in censuses, surveys and registers) and Data Use; ODIN (SDG 17.18.1) and the World Bank SPI pillar 2 |
 
-## 3. The seven selection criteria
+## 3. Sources of data and evidence
 
-The presentation lists seven questions to ask before selecting an indicator. Our answers, with the evidence:
+The presentation groups sources in three families and notes that not every indicator needs new data collection. Ours needs none: every code comes from evidence that already exists.
+
+| Family (presentation) | What we use | Role |
+|---|---|---|
+| **Administrative and institutional** | IGI releases, reports and press releases; IGI open data on data.gov.ro; the National Statistical Programme 2025; Reg. 862/2007 and 2020/851 (required periodicity) | scored (national channel); periodicity rules |
+| **Statistical and research** | INS TEMPO; the 2021 Census (stateless persons); the national sustainable-development indicator set (scope check) | scored (S6); scope rule |
+| **Other and external** | Eurostat and the UNHCR API (international databases); ODIN, World Bank SPI and the data.europa.eu metadata quality score (statistical-system indices) | reference only: coherence (D6), the channel diagnostic, the 31-country screening and the validity checks; never scored as a national release |
+
+## 4. What the indicators enable, and how they are used
+
+| The presentation says indicators… | How ours do it, in Romania |
+|---|---|
+| **clarify commitments**: translate norms and standards into measurable concepts | IROSS §338 (“publish online, at regular intervals, with detailed metadata”) and the Background paper's definition become 7 components with explicit rules |
+| **track progress and disparities**: change over time, differences between groups and places | the per-statistic profile shows the gaps between populations: asylum applications are released monthly, while pending cases and the protection stock are not released at all; recoding with the same codebook tracks change over time |
+| **inform decisions**: priorities, action, allocation of resources | 18 proposals, each naming who acts, ranked by their simulated effect on the real codes |
+| **strengthen accountability**: visible results, transparent monitoring | every code links to an archived, fingerprinted source; the scores can be recomputed in the browser |
+| **compare** across time, places and groups | Romania, Bulgaria and Poland with the same coding sheet, with intervals for the differences |
+| **disaggregate**: look beneath averages | by statistic, component and breakdown (the D4 matrix), not only the headline |
+| **interpret** with context and other evidence | the channel diagnostic and the 22-month comparison with Eurostat explain *why* the asylum file scores low (it covers Ukrainian applicants only) |
+| **communicate** to different audiences | the web application, a key-figures page with a reading warning for each figure, and a summary in Ukrainian and English for the people the figures are about |
+
+## 5. The seven selection criteria
+
+The presentation lists seven questions to ask before selecting an indicator, and advises starting from what needs to be measured. We did so: the three questions of the Task Outline came first, and each indicator answers one of them. Our answers, with the evidence:
 
 | Criterion | Question | Our answer | Evidence |
 |---|---|---|---|

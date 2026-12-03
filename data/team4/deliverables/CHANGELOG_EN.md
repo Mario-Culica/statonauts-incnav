@@ -4,6 +4,7 @@
 
 ## 2026-12-03 · Indicator metadata sheets, following UNHCR's *Building indicators* session
 - New `INDICATOR_METADATA.md`: one metadata sheet per indicator (I1–I3 and the score) with the fields of the UNHCR Global Data Service presentation of 27 Nov 2026 (what is measured, how it is produced, when and where it applies, how it should be used), the form of each measure, and our answer to its seven selection criteria with the evidence. Its examples of dissemination indicators are mapped to our components; the “planned releases within the scheduled timeframe” rate cannot be computed for Romania because there is no release calendar (D7 = 0 on that element).
+- After a second, slide-by-slide reading of the presentation: the question each indicator answers; the three families of data sources, with ours placed in each; what the indicators enable (clarify commitments, track progress and disparities, inform decisions, strengthen accountability) and how they are used (compare, disaggregate, interpret, communicate); the adjustments (unknown = 0.5, rounding) stated in the metadata.
 - Referenced from the dimension card and the methodological rationale (both still one page). The scores do not change.
 
 ## 2026-12-03 · Claims checked against the evidence (the scores do not change)
