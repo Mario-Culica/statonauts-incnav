@@ -2,6 +2,20 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 35.5.*
 
+## 2026-12-03 · Indicator metadata sheets, following UNHCR's *Building indicators* session
+- New `INDICATOR_METADATA.md`: one metadata sheet per indicator (I1–I3 and the score) with the fields of the UNHCR Global Data Service presentation of 27 Nov 2026 (what is measured, how it is produced, when and where it applies, how it should be used), the form of each measure, and our answer to its seven selection criteria with the evidence. Its examples of dissemination indicators are mapped to our components; the “planned releases within the scheduled timeframe” rate cannot be computed for Romania because there is no release calendar (D7 = 0 on that element).
+- Referenced from the dimension card and the methodological rationale (both still one page). The scores do not change.
+
+## 2026-12-03 · Claims checked against the evidence (the scores do not change)
+- The submitted documents (card, rationale, pilot, replication, codebook, bonus) were searched for absolute claims (“never”, “always”, “cannot”, “confirms” and similar), and each was checked against its evidence. One was too strong: the one-page rationale said only that small cells are “never added”; it now also says that the score alone rises by up to +5 when more small cells are published, which is why the flag is shown beside every score.
+- **Rounding declared** (`CODEBOOK.md` §2, `4_REPLICATION.md`): components are rounded first, then the indicators are computed from them. From unrounded components I1 would be 58.3 and I2 36.9; the score is 35.5 either way.
+
+## 2026-12-03 · Conceptual boundaries made explicit (the scores do not change)
+- **Scope rule** (`2_METHODOLOGICAL_RATIONALE.md`, `2b_…_EXTENDED.md`, `CODEBOOK.md` §5): a statistic is in scope only if it identifies an EGRISS population by status; tables by citizenship or country of birth do not, and whether mainstream statistics can identify status is the Data Production question named in the Background paper. Evidence checked in TEMPO on 3 Dec 2026: of 418 national sustainable-development tables, 3 concern these populations (reception centres TCF0311 and TTP1733, aid paid TLA1013) and none counts them; the poverty tables (e.g. SAR114D) use citizenship and country of birth.
+- **Boundary table** with all six IncNav dimensions (Financing and Participation added), with a Romanian example for each; why D6 belongs to Dissemination; why protection is a signal, not a component.
+- **Adversarial evidence** added to the validity section, including the four attempts that do move the score.
+- **Prepared answer on confidentiality** (`JURY_DEFENCE.md` #53, `deck/REHEARSAL_EN.md`). `JURY_DEFENCE.md` #36 corrected: it said that small cells are not rewarded, but the adversarial test shows that the score alone rises by up to +5 when more small cells are published; the separate flag is what catches it.
+
 ## 2026-12-02, 20:30 · Information loss and privacy (new page and analysis)
 - **New page `informatie.html`** (menu: Method → Information loss and privacy), drawn from `analysis/informatie/rezultate_informatie.json`, which `analysis/informatie/informatie.py` computes from two Eurostat files downloaded on 2 Dec 2026 (`migr_asyappctzm`, Romania, first-time applicants, citizenship × sex × age × month, 2022-01 to 2026-10; SHA-256 in the results file).
 - **A · statistical invisibility, in bits.** Information is counted as produced only where independent evidence shows the full table exists (Romania sends it to Eurostat under Reg. 862/2007). Of the 7.91 bits per 2025 applicant in the full table, 2.0% reach national publication, 1.0% are findable and 1.0% machine-readable. Reading the Ukrainian-only sheet as the total misses 96.9% of applicants (Jensen-Shannon divergence 0.78 bits).

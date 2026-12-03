@@ -48,9 +48,24 @@ Dissemination for displaced populations is therefore also about whether the publ
 
 ## Boundaries with other IncNav dimensions
 
-- **Data Production** asks whether displaced persons are *identified* in sources. We start from whatever is produced and ask whether it is *released, readable and reachable*. If a statistic exists but is never released, it is a gap here. If it is never collected, it is a gap in Production. In Romania, S3 and S4 are produced (Eurostat receives them) but not published nationally.
-- **Governance** covers laws and mandates. The fact that INS has no legal mandate for these statistics belongs to Governance.
-- **Data Use** begins once a user has the number. Our D6 tests whether the number is coherent. Whether anyone uses it is Data Use (see the bonus extension).
+Each dimension of the Background paper answers a different question. We score only the release, and leave each other question to its dimension:
+
+| Dimension | Its question | What we leave to it | Romania example |
+|---|---|---|---|
+| **Governance and Standards** | Do laws, strategies and mandates include these populations? | mandates and responsibilities | INS has no legal mandate for these statistics; the National Statistical Programme 2025 sets the IGI goal as “transmission to Eurostat” |
+| **Data Financing** | Are there resources to produce and maintain the statistics? | budgets and aid flows | not coded; the cost of each proposal is not estimated |
+| **Data Production** | Are the populations identified and counted in censuses, surveys and registers? | whether a statistic is produced at all, and whether mainstream statistics can identify displacement status | the poverty and SDG tables identify citizenship and country of birth, not status (see the scope rule below) |
+| **Data Dissemination (ours)** | Is what is produced released, open, documented, timely, disaggregated and safe? | — | S3 and S4 are produced and sent to Eurostat, but not published nationally: a gap here, not in Production |
+| **Data Use** | Is the released number used in policy, media and services? | citation and use | 3 of 24 statistical statements in policy documents cite a source (bonus extension) |
+| **Meaningful Participation** | Do these persons and their organisations take part in the data lifecycle? | consultation and roles | RLO partnerships exist as consultation, not influence; language (C5) is reported as a diagnostic only |
+
+**The scope rule: what counts as a statistic on these populations.** A statistic is in scope when it identifies one of the EGRISS population groups by status (asylum-seeker, refugee or complementary protection, temporary protection, stateless person, IDP), whatever its source: register, census or survey. S6 comes from the census for this reason. A table that breaks a mainstream statistic down by citizenship or country of birth does not identify these persons: a Ukrainian citizen may or may not hold temporary protection, and EGRISS warns against citizenship as a proxy for status. Whether mainstream statistics can identify displacement status is therefore the Data Production question; the Background paper names it there (“proportion of relevant national SDG indicators … with disaggregation by forced displacement and/or statelessness status”). Scoring it again here would count one gap twice.
+
+*The Romanian evidence for this rule (TEMPO, checked 3 Dec 2026).* Of the 418 tables of the national sustainable-development indicator set, 3 concern these populations: two give the number and capacity of reception centres for asylum-seekers by county (TCF0311, TTP1733), one the monthly aid paid (TLA1013). None counts the people. The poverty tables (for example SAR114D, AROPE) are broken down by citizenship and country of birth, not by status. So Romania publishes no mainstream statistic on these populations, because none is produced: a Production gap, recorded here for the next dimension rather than scored.
+
+**Why D6 belongs to Dissemination.** D6 compares only *released* figures with the same figures released by the reference. It does not judge how a statistic was produced. A user who finds two official figures for the same thing cannot interpret either, so coherence is part of a *documented* release in the Background paper's sense.
+
+**Why protection is a flag and not a component.** The Background paper's definition includes “confidentiality-protected release”. Adding it to the score would make the index trade protection against disclosure: a country could raise its score by publishing more small cells, or by suppressing useful data. Protection is therefore reported beside every score as a separate signal, and justified suppression or rounding is never penalised.
 
 ## Where dissemination is held back: the four interoperability layers
 
@@ -71,6 +86,7 @@ Of 16 documented data flows, 3 structured ones go from IGI and INS to Eurostat a
 - **Criterion check (Romania).** The indicators flagged problems that we then confirmed independently: the Ukrainian-only sheet (H1, plus IGI's own report), the coherence gaps (H4), and the low metadata quality (confirmed by the official MQA score).
 - **Analytic properties.** The score is bounded, monotone, invariant to duplicated checks and to file splitting, and gives 0 to an empty country and 100 to a perfect one. The proofs and automated tests are in `METHODOLOGY_AUDIT_V2.md` §3.
 - **SPI comparison (30 countries).** Our cross-country score shows no clear correlation with any SPI pillar (data services ρ = −0.07, CI −0.42 to 0.32; data sources ρ = 0.15, CI −0.22 to 0.46). All intervals include zero and overlap, so this check shows neither convergent nor discriminant validity. SPI scores vary little across these 30 countries, which limits any correlation.
+- **Adversarial test (13 attempts to raise the score without making the data more useful, on Romania's real codes).** The score does not move when datasets are duplicated twenty times, split into daily files or padded with hundreds of irrelevant statistics, which add +70 points to a count of files. Legitimate rounding, justified suppression of small cells, a real population shock and an institutional reorganisation do not change it either, so the score does not penalise good practice. Four attempts do move it, and we report them: frequent but incomplete releases (+1.1), working links that cannot be discovered (+5.0), an API that does not return what it promises (−3.4 instead of a larger fall) and publishing small cells (+5.0). The last one is why protection is a separate signal (above). Results: `analysis/incnav_x/results/adversarial.json`.
 - **What is not yet shown.** Convergent validity against an external measure of dissemination for displaced populations; none exists yet. Inter-coder reliability: the codes have not yet been checked by two people.
 
 ## Alternatives we considered and rejected

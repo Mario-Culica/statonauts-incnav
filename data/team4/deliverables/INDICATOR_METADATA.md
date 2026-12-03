@@ -1,0 +1,71 @@
+# Indicator metadata sheets · IncNav Data Dissemination · Statonauts (Team 4)
+
+One sheet per indicator, with the fields of the UNHCR Global Data Service presentation *Indicators: Concepts, Methods and Use* (Romania Datathon, 27 Nov 2026): what is measured, how it is produced, when and where it applies, how it should be used. Values are those of `analysis/v2/rezultate_v2.json`; definitions and rules are in `CODEBOOK.md`.
+
+## 1. The indicator set at a glance
+
+| | WHAT | HOW MUCH (Romania) | WHO and WHERE | WHEN |
+|---|---|---|---|---|
+| **Score** | how far official statistics on forcibly displaced and stateless persons are released in an accessible, open, documented, timely and disaggregated way | **35.5 / 100**, “low” (90% interval 19.2–51.4) | national statistical system of Romania; 6 EGRISS population statistics | evidence of 24 Nov–1 Dec 2026; releases of Nov 2024–Oct 2026 |
+| **I1** Availability and findability | whether each statistic is released by a national channel, and whether users can reach it | **58.4** | as above | as above |
+| **I2** Open and documented format | whether the releases are machine-readable, openly licensed, correctly described and coherent with the reference | **36.8** | as above | as above |
+| **I3** Timeliness and detail | how soon and how regularly the statistics are released, and how far they are broken down | **11.4** | as above | as above |
+
+**Form of each measure** (the forms named in the presentation): D1 is a *proportion* (statistics released / 6); D2, D3 and D4 are coverage-weighted proportions; D5 and D7 are *scores* built from binary or partial elements; D6 is a proportion of reconciled slots; I1–I3 and the dimension score are *scores* on 0–100; the IncNav band (very high, high, low, very low) is a *category*. The do-no-harm flag beside D4 is a separate *proportion* (small cells / non-zero cells).
+
+## 2. Metadata, field by field
+
+### What is measured
+
+| Field | I1 Availability and findability | I2 Open and documented format | I3 Timeliness and detail |
+|---|---|---|---|
+| **Definition** | mean of D1 (share of the 6 core statistics with any national public release) and D7 (5 findability elements: link from the producer, open-data portal, release calendar, stable site, stable portal) | mean of D2 (structured format and open licence, weighted by population coverage), D5 (6 metadata elements present *and* correct) and D6 (agreement with Eurostat on 6 fixed slots) | mean of D3 (lag and regularity against the required periodicity, weighted by coverage) and D4 (share of the applicable breakdowns by sex, age, citizenship, location and disability, weighted by coverage) |
+| **Rationale** | Background paper, first illustrative indicator (“publicly available online through national statistical portals or official publications”); Task Outline: “can users find…” | Background paper, second illustrative indicator (“machine-readable formats with appropriate metadata”); Task Outline: “accessible and open format” | Task Outline: “how often are the statistics updated?” and “to what degree can the data be disaggregated?” |
+| **Concepts and population coverage** | the 6 core statistics, one per EGRISS group by status: S1 asylum applications, S2 first-instance decisions, S3 pending cases, S4 refugees and complementary protection, S5 temporary protection, S6 stateless persons; S7 IDPs where they exist. Citizenship is never used as status. | same | same; breakdowns as recommended by IRRS and IROSS, with disability added because the Task Outline names it |
+| **Classifications** | release channel: national (scored) or international (reference only) | format: structured (CSV, XLSX, API) or not; licence: open (CC BY, CC0, OGL) or not | periodicity from Reg. 862/2007 as amended by 2020/851: monthly S1, S3, S5; quarterly S2; annual S4, S6, S7 |
+| **Unit** | points, 0–100 | points, 0–100 | points, 0–100 |
+
+### How it is produced
+
+| Field | All indicators |
+|---|---|
+| **Method of computation** | each component on 0–100 with a fixed denominator of 6 statistics (unpublished = 0 on every element); a release is credited by the share of the population it covers, credit = max(coverage × quality of the structured release, quality of a full release); components rounded to one decimal, then indicators as means of their components, then the score as the mean of I1–I3. Unknown elements take 0.5, with bounds 0 and 1 reported. Uncertainty: 20,000 Monte Carlo draws, attributed with Sobol indices. |
+| **Data source and collection method** | desk review of public releases, archived with URL, date, HTTP status and SHA-256 (333 records): IGI website, reports and press releases; IGI open data on data.gov.ro (CKAN metadata read automatically); INS TEMPO and the 2021 Census. Reference for D6 and the diagnostic: Eurostat and the UNHCR API. No new data collection and no microdata. |
+| **Data provider and compiling organisation** | providers: IGI, INS, data.gov.ro; compiled by Statonauts (Team 4) for the UNHCR Datathon 2026. Not an official IncNav or national assessment. |
+| **Validation and quality assurance** | automated: Python tests (IncNav-X 35/35, properties 17/17, coding sheet 5/5) and in-browser checks (reproduction 4/4, audit 3/3 data checks), run on GitHub at every push; Python and JavaScript give identical results; the coding-sheet scorer reproduces every country. Codes are AI-assisted and labelled as such; the two-coder human check is prepared in the app (task V), not done. |
+
+### When and where it applies
+
+| Field | All indicators |
+|---|---|
+| **Reference period** | releases from November 2024 to October 2026 (24 months for regularity; 12 months for lag); evidence collected 24 Nov–1 Dec 2026 |
+| **Geographic coverage** | national. County is assessed as a breakdown (D4 location), not as a unit. Pilot: Romania; same codebook applied to Bulgaria and Poland (preliminary); the international channel computed automatically for 31 EU and EEA countries. |
+| **Frequency and release calendar** | proposed: recoding once a year, at a fixed date; the source watch (`scripts/observator_zilnic.py`) flags changes between recodings |
+| **Available disaggregations** | by statistic (S1–S6), by component (D1–D7) and by breakdown (the D4 matrix of statistic × breakdown); not by county or population subgroup, since the unit is the national system |
+| **Date of latest update** | 1 December 2026 (codes and results, methodology v2.2) |
+
+### How it should be used
+
+| Field | All indicators |
+|---|---|
+| **Interpretation and appropriate uses** | the score shows where a statistical system loses users between producing and releasing these statistics; read it with its interval, the indicator profile and the per-statistic codes. Categories are the IncNav non-ranking bands, conventions rather than calibrated thresholds; we report P(score ≥ 50) instead of a confidence label. Appropriate uses: diagnosis, dialogue with producers, tracking a country over time with the same codebook. |
+| **Not appropriate for** | ranking countries; judging the quality of the underlying data (that is Data Production); concluding that a statistic is wrong when two sources differ (D6 shows that a user cannot reconcile them, not which one is right) |
+| **Comparability** | across countries: same codebook and coding sheet; Romania and Bulgaria cannot be told apart (difference −7.5, 90% interval −14.8 to 3.0), Poland is above both. Over time: comparable if recoded with the same rules. With other frameworks: shares ODIN's openness elements and 0–100 scale, but counts coverage by EGRISS population instead of by sector, so the values are not interchangeable. |
+| **Data gaps, adjustments and limitations** | one unknown element in Romania (licence of the INS census table; bounds 35.1–36.0); the indicator weights explain about 90% of the uncertainty; the score alone rises if more small cells are published, so protection is reported beside it; codes not yet checked by two people; convergent validity not shown, since no external measure of dissemination for these populations exists |
+| **Related or complementary indicators** | the do-no-harm flag (small cells); the channel diagnostic C1–C4 (national against international channel) and language C5; the Background paper's illustrative indicators for Data Production (identification in censuses, surveys and registers) and Data Use; ODIN (SDG 17.18.1) and the World Bank SPI pillar 2 |
+
+## 3. The seven selection criteria
+
+The presentation lists seven questions to ask before selecting an indicator. Our answers, with the evidence:
+
+| Criterion | Question | Our answer | Evidence |
+|---|---|---|---|
+| **1. Conceptually relevant** | Does it clearly measure the concept we want to understand? | Each indicator answers one Task Outline question, and each word of the Background paper's definition maps to a component | `CODEBOOK.md` §4; boundary table with the six dimensions in `2b_METHODOLOGICAL_RATIONALE_EXTENDED.md` |
+| **2. Clear and measurable** | Is it precisely defined, with a clear unit, population, scope and method? | Numerator, denominator and coding scale for every component; the scope rule says which statistics count (by status, not citizenship) | `CODEBOOK.md` §0–§2; this document §2 |
+| **3. Methodologically sound** | Can it be measured consistently with agreed concepts, standards and methods? | EGRISS populations and breakdowns, ODIN openness, EU periodicities; the score is bounded, monotone and resists duplication, file splitting and irrelevant statistics | `METHODOLOGY_AUDIT_V2.md` §3; `incnav_x/results/adversarial.json` |
+| **4. Feasible** | Are data available without disproportionate cost or burden? | Public releases only, no new collection; one country can be coded in a day with the coding sheet | `ONBOARDING_NEW_COUNTRY.md`; Bulgaria and Poland coded with the same sheet |
+| **5. Comparable and can be disaggregated** | Can it support comparison over time, places and groups? | Same codebook for every country; results broken down by statistic, component and breakdown | `PILOT_INTERNATIONAL.md`; the D4 matrix in `rezultate_v2.json` |
+| **6. Sustainable and do no harm** | Can it be produced with quality and frequency over time? Could it create risks for these people? | Annual recoding plus an automated source watch; no microdata or personal data are used; small cells are flagged beside the score and justified suppression is never penalised | `scripts/observator_zilnic.py`; `3_FULL_ANALYSIS_EN.md` (H5) |
+| **7. Useful** | Will it inform decisions, dialogue, learning or accountability? | 18 proposals, each naming who acts, simulated on the real codes (35.5 → 86.3 with the first 12, mostly publishing what is already produced) | `politici.html`; `rezultate_v2.json` |
+
+**The presentation's own examples.** Two of its dissemination examples are covered directly: “statistics … available through the national statistical portal: yes / no” is the D7 portal element, and “extent to which official refugee statistics are routinely disseminated through national statistical products and platforms” is I1 together with D3 regularity. A third, “rate of publication of planned refugee-related statistical releases within the scheduled timeframe”, cannot be computed for Romania because no release calendar exists for these statistics; D7 records the missing calendar as 0. A fourth, “number of national statistical products that publish data disaggregated by forced displacement status”, needs the status to be identified in the source first, which is the Data Production question of the scope rule; for Romania its value would be 0, since none of the 418 national sustainable-development tables in TEMPO counts these persons.

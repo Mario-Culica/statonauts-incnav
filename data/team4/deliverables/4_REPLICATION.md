@@ -66,7 +66,7 @@ You fill one coding sheet and run one script. Copy `analysis/v2/coding_sheet_v2_
 | S6 | Stateless persons (stock) | Stateless (IROSS) | annual |
 | S7 | Internally displaced persons (stock) | IDPs (IRIS) | annual; add the row only where the country has IDPs (UNHCR or IDMC) |
 
-Periodicities follow Reg. 862/2007 (amended by 2020/851). Outside the EU, use the national statistical programme; if it sets none, annual. The denominator is always 6 (7 with S7), so publishing more can never lower the score. Citizenship is never used as a proxy for protection status.
+Periodicities follow Reg. 862/2007 (amended by 2020/851). Outside the EU, use the national statistical programme; if it sets none, annual. The denominator is always 6 (7 with S7), so publishing more can never lower the score. Components are rounded to one decimal (half up) before the indicators are computed; from unrounded components I1 would be 58.3 and I2 36.9, and the score is 35.5 either way. Citizenship is never used as a proxy for protection status.
 
 ### Step 2: map the national channels
 Up to three: the national statistics office (database and census), the producing ministry or agency, and the national open-data portal. Eurostat and UNHCR are reference sources, not national channels. Look on the authority's "statistics" or "reports" page, in the portal API (search by publisher), and in the census annex tables for stateless persons.

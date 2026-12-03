@@ -25,6 +25,8 @@
 | D3 Timeliness | Σ coverage × (0.5 lag + 0.5 regularity) / 6 (lag 30/45/90 days by periodicity) | 12.5 |
 | D4 Disaggregation | Σ coverage × share of sex, age, citizenship, location, disability / 6 | 10.3 |
 
+**Metadata:** one sheet per indicator (definition, population, unit, method, source, validation, period, frequency, disaggregations, uses, comparability, limitations) and a check against the seven selection criteria of UNHCR's *Building indicators* session: `INDICATOR_METADATA.md`.
+
 **Computation:** score = mean of I1–I3; uncertainty from 20,000 Monte Carlo draws (weights, thresholds, partial codes, unknowns), attributed with Sobol indices. **Limitations:** codes extracted with AI assistance; the two-coder human check is prepared, not done. About 90% of the score's uncertainty comes from how the three indicators are weighted (Sobol total index 0.90), not from the evidence. The one unknown moves the score only within 35.1–36.0. Valid 24 Nov–1 Dec 2026.
 
 **Romania result** (an exploratory test of the method, not an official IncNav assessment): **35.5 out of 100, "low"**; 90% interval 19.2–51.4; 93% of simulations fall below 50. **Confidence:** high for the category, low for the exact value until the human check is done.

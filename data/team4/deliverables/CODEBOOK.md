@@ -71,7 +71,7 @@ Codes from `analysis/v2/coduri_v2.json`; results from `analysis/v2/rezultate_v2.
 | **D7** | link 0 · portal 1 · calendar 0 · stable site 0.5 · stable portal 1 → 2.5 / 5 | **50.0** |
 
 **Indicators:** I1 = (66.7 + 50.0) / 2 = **58.4** · I2 = (18.9 + 58.3 + 33.3) / 3 = **36.8** · I3 = (12.5 + 10.3) / 2 = **11.4**.
-**Score v2.2:** (58.4 + 36.8 + 11.4) / 3 = **35.5**, “low”. Rounding is half up to one decimal, as in `team4-engine-v2.js`.
+**Score v2.2:** (58.4 + 36.8 + 11.4) / 3 = **35.5**, “low”. Rounding is half up to one decimal, as in `team4-engine-v2.js`. Each component is rounded first and the indicators are computed from the rounded components, so every table can be recomputed by hand from the values shown. Computed from unrounded components, I1 would be 58.3 and I2 36.9 (I3 stays 11.4); the score is 35.5 either way.
 **Uncertainty:** Monte Carlo 90% interval 19.2–51.4; P(≥ 50) = 0.07. Bounds for the one unknown (S6 licence): 35.1 (unknown = 0) to 36.0 (unknown = 1).
 
 ## 3. Why each choice was made
@@ -110,6 +110,9 @@ PARIS21 is relevant to the financing readout (SDG 17.18.3) in the bonus document
 ## 5. Boundaries with other IncNav dimensions (decision tree)
 
 ```
+Does the statistic identify an EGRISS population by status (not by citizenship or country of birth)?
+├─ no ───────────────────────────────────────► out of scope; whether mainstream statistics can identify status is Data Production
+└─ yes
 Is there evidence that the statistic is collected or compiled?
 ├─ no / unknown ─────────────────────────────► Data Production (do not penalise D1 twice; record “not produced” or “unknown”)
 └─ yes

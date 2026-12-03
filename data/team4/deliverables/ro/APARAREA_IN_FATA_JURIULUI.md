@@ -58,7 +58,7 @@ Metoda curentă: **v2.2** (România 35,5; valorile din `analysis/v2/rezultate_v2
 
 | # | Întrebare | Răspuns scurt | Detaliu tehnic | Dovezi | Nu afirmăm |
 |---|---|---|---|---|---|
-| 36 | Recompensați publicarea celulelor mici? | Nu; celulele mici sunt semnalate. | 81% din celulele nenule ale foii IGI de azil au 1–4 persoane (Wilson IC 67–90%) | `3_PILOTUL_ROMANIEI_ANALIZA_COMPLETA.md` | un risc de reidentificare demonstrat |
+| 36 | Recompensați publicarea celulelor mici? | Scorul singur poate: în testul de manipulare, mai multe celule mici adaugă până la +5 (prin D4). De aceea protecția e un semnal separat, afișat lângă fiecare scor, iar suprimarea sau rotunjirea justificată nu e penalizată niciodată. | 81% din celulele nenule ale foii IGI de azil au 1–4 persoane (Wilson IC 67–90%) | `3_PILOTUL_ROMANIEI_ANALIZA_COMPLETA.md` | un risc de reidentificare demonstrat |
 | 37 | Ce e experimentul confidențialitate–utilitate? | Un test sintetic al suprimării față de utilitate. | A4 | `RAPORT_AUDIT_INTERN.md` | rezultate pe date reale |
 | 38 | Apar nume personale în rezultate? | Nu; redactare automată, o imagine reținută. | listă de termeni amprentată | `analysis/input/redactare_termeni_sha256.txt` | — |
 | 39 | E penalizată suprimarea? | Nu: codul „protected” se numără complet când suprimarea urmează o regulă documentată. | L2 | `CODEBOOK.md` L2, `team4-engine.js` | că România suprimă (nu suprimă) |

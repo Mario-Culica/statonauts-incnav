@@ -49,6 +49,8 @@ Open `deck/en/index.html` and press “Speaker notes”. Time every rehearsal. T
 
 **“What do you do about small cells?”** The protection flag: cells under 5 persons should be rounded or suppressed before any new breakdown. Eurostat rounds to multiples of 5; IGI does not. Justified suppression is never penalised.
 
+**“Why is confidentiality not in the score? It is in the Background paper's definition.”** (the prepared answer) Protection is deliberately kept out of the score. Otherwise the index would trade protection against data: a country could raise its score by suppressing useful data, or by publishing small cells. The protection flag is shown beside every score; in Romania, 34 of the 42 non-zero cells in the IGI asylum sheet hold 1–4 persons. Our adversarial test shows exactly this case (publishing more small cells adds up to +5 to the score), and we report it.
+
 **“How can we check the figures ourselves?”** Open `reproducere.html`: with no installation, the page recomputes in the browser the scores and bounds for Romania, Bulgaria and Poland from the published files, checks that publishing more never lowers the score, recomputes the same result from the coding sheet alone, and checks the SHA-256 fingerprints of the project files. All 4 checks pass. For the whole pipeline: `bash data/team4/run_all.sh` and `python data/team4/analysis/v2/metodologie_v2.py`; the same checks run on GitHub at every push.
 
 **“Where do we find each criterion of the grid?”** In `juriu.html`: every question of the official grid, with the answer and the link to the evidence.

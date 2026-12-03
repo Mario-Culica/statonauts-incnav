@@ -58,7 +58,7 @@ Romania 35.5; values from `analysis/v2/rezultate_v2.json`.
 
 | # | Question | Short answer | Technical detail | Evidence | Do not claim |
 |---|---|---|---|---|---|
-| 36 | Do you reward publishing small cells? | No; small cells are flagged. | 81% of non-zero cells in the IGI asylum sheet are 1–4 persons (Wilson CI 67–90%) | `3_FULL_ANALYSIS_EN.md` | demonstrated re-identification risk |
+| 36 | Do you reward publishing small cells? | The score alone can: in the adversarial test, publishing more small cells adds up to +5 (through D4). That is why protection is a separate flag shown beside every score, and why justified suppression or rounding is never penalised. | 81% of non-zero cells in the IGI asylum sheet are 1–4 persons (Wilson CI 67–90%) | `3_FULL_ANALYSIS_EN.md` | demonstrated re-identification risk |
 | 37 | What is the privacy–utility experiment? | A synthetic test of suppression vs usefulness. | A4 | `AUDIT_REPORT.md` | real-data results |
 | 38 | Are personal names in outputs? | No; automatic redaction, one image withheld. | hashed term list | `analysis/input/redactare_termeni_sha256.txt` | — |
 | 39 | Is suppression penalised? | No: a “protected” code counts as full when suppression follows a documented rule. | L2 | `CODEBOOK.md` L2, `team4-engine.js` | that Romania suppresses (it does not) |
@@ -85,6 +85,7 @@ Romania 35.5; values from `analysis/v2/rezultate_v2.json`.
 | 50 | What is your biggest weakness? | One human coder so far; we built the tool to fix that. | R1 | `POINT_LOSS_REGISTER.md` | — |
 | 51 | What would change your score most? | Publishing the temporary-protection stock as a labelled stock (exact Shapley value +10.19), then the protection stock and pending cases (+8.79 each) and structured quarterly decisions (+5.94). | simulated on Romania's real codes, not a causal effect | `incnav_x/results/twin.json`, `incnavx.html` | causal effects; real costs |
 | 52 | How does Romania compare? | Poland (68.3) is above both Romania (35.5) and Bulgaria (43.0) in every common scenario. Romania and Bulgaria are not ranked: Romania − Bulgaria = −7.5, 90% interval −14.8 to 3.0. Against Bulgaria, Romania is lower on coherence (D6 33.3 vs 91.7), timeliness (D3 12.5 vs 32.6) and disaggregation (D4 10.3 vs 20.0); against Poland, on every component. | pilot codings preliminary, AI-assisted | `rezultate_v2.json → diferente_intre_tari`, `PILOT_INTERNATIONAL.md` §3b | a ranking; that two countries are a sample |
+| 53 | Why is confidentiality not in the score, when the Background paper's definition includes it? | Protection is deliberately kept out of the score. Otherwise the index would trade protection against data: a country could raise its score by suppressing useful data, or by publishing small cells. The protection flag is shown beside every score; in Romania, 34 of the 42 non-zero cells in the IGI asylum sheet hold 1–4 persons. Our adversarial test shows exactly this case (publishing more small cells adds up to +5 to the score), and we report it. | — | `2b_METHODOLOGICAL_RATIONALE_EXTENDED.md` (boundaries), `incnav_x/results/adversarial.json` (A15) | that the score alone guards against disclosure |
 
 ## Rapid sheet (one page)
 
