@@ -50,5 +50,4 @@ Analiza pe 31 de țări e o **triere automată pe portal**, nu o evaluare națio
 
 ## 6. Netestat
 
-- Compatibilitatea cu Python 3.9 (testat doar pe 3.12.10).
-- Rularea `run_all.sh` actualizat pe Linux/macOS (logica e portabilă, dar a fost rulată doar pe Windows).
+- Rularea completă a `run_all.sh` pe macOS (rulat local pe Windows; pe Linux, fiecare push pe GitHub rulează verificările cu Python 3.9 și 3.12).

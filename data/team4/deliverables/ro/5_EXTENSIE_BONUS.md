@@ -106,7 +106,7 @@ P1 = 2 din 5 = 40%; P2 = 1 din 5 = 20%. Lista trebuie completată cu anchetele I
 
 **Surse:** ODD 17.18.2 (legea statisticii conformă cu Principiile Fundamentale); Programul Statistic Național Anual, aprobat în fiecare an prin Hotărâre de Guvern; legea statisticii (Legea 226/2009); cadrul european (Regulamentul (CE) 862/2007).
 
-**Cum se transferă metoda:** pentru fiecare dintre cele 13 statistici din coș se codează trei elemente din program: e numit un producător; e declarat un format de diseminare națională (tabel, date deschise, calendar); e fixată o dată de publicare. Aceeași scală 0–3.
+**Cum se transferă metoda:** pentru fiecare dintre cele 6 statistici de bază (S1–S6; cele 13 statistici ale diagnosticului pe canale ca variantă extinsă) se codează trei elemente din program: e numit un producător; e declarat un format de diseminare națională (tabel, date deschise, calendar); e fixată o dată de publicare. Aceeași scală 0–3.
 
 **Dovezi verificate pentru România:**
 - Programul 2025 (Monitorul Oficial nr. 982 bis/24.10.2025, p. 281) are o intrare IGI, „Statistici privind migrația și protecția internațională”. Obiectivul ei e „colectarea și transmiterea datelor către EUROSTAT”, iar beneficiarul extern e Eurostat. Pentru diseminarea națională declară doar un comunicat de presă.

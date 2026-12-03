@@ -1,6 +1,6 @@
 # Point-loss register, adversarial reviews and institutional action plan
 
-Current method: **v2.2** (1 Dec 2026). Romania **35.5** (90% interval 19.2–51.4; I1 58.4, I2 36.8, I3 11.4), Bulgaria 43.0, Poland 68.3; values from `analysis/v2/rezultate_v2.json`. v1 figures (Romania 49.8) are labelled as the baseline.
+Current method (1 Dec 2026): Romania **35.5** (90% interval 19.2–51.4; I1 58.4, I2 36.8, I3 11.4), Bulgaria 43.0, Poland 68.3; values from `analysis/v2/rezultate_v2.json`. The earlier method’s figures (Romania 49.8) are labelled as the baseline.
 
 ## 1. Point-loss register
 
@@ -12,10 +12,10 @@ Where a demanding judge could still take points off, what we have done and what 
 | R2 | Scalability (20) | pilot countries coded with AI assistance only | Bulgaria and Poland coded with the unchanged codebook (`PILOT_INTERNATIONAL.md`, `pilot.html`); onboarding template | human check of the pilot cells | team 👤 |
 | R3 | Robustness (35) | NLP extraction not validated by humans (0 of 113 sampled sentences extracted) | reported as a finding, not hidden; tasks A–D prepared | tasks A–D | team 👤 |
 | R4 | Robustness (35) | thresholds 25/50/75 are conventions | classified in `CODEBOOK.md` §3; the score reports P(≥ 50) directly (Romania 0.07, “low”) | — | — |
-| R5 | Conceptual (25) | D1 overlaps with Production | decision tree and rule in `CODEBOOK.md` §5; for Romania S3/S4 are produced (sent to Eurostat) | one line in the pitch | speaker |
+| R5 | Conceptual (25) | D1 overlaps with Production | decision tree and rule in `CODEBOOK.md` §5; for Romania S3/S4 are produced (sent to Eurostat) | done: said on the “what is scored” slide | — |
 | R6 | Robustness (35) | unknown evidence | unknown = 0.5 with bounds 35.1–36.0; Monte Carlo interval 19.2–51.4 | — | — |
 | R7 | Robustness (35) | no code for justified suppression | do-no-harm flag; codebook L2; task G | — | — |
-| R8 | Clarity (20) | pitch not timed | 17 slides with timings, speaker notes, emergency version | **timed rehearsal** | team 👤 |
+| R8 | Clarity (20) | pitch not timed | two decks with per-slide timings and speaker notes (full, 30 slides; short, 25 slides, recommended for 15 minutes) | **timed rehearsal** | team 👤 |
 | R9 | Clarity (20) | H1 needed a clear figure | done: 22-month chart on the “trust” slide | — | — |
 | R10 | Robustness (35) | H3b not significant after Holm (p 0.077) | reported as not significant | — | — |
 | R11 | Reproducibility (20) | snapshot private (third-party PDFs) | SHA-256 manifest, URLs in `registru_surse.md` | — | — |
@@ -31,7 +31,7 @@ These are **simulated** reviews written by the team (with AI assistance) to stre
 | B · EGRISS expert | “Is your population list an EGRISS list?” | No: an operational selection of IRRS/ISRS concepts (IROSS §338–339). IDPs (S7) are added where they exist; not applicable to Romania. | expert sign-off pending |
 | C · data protection officer | “Do you reward publishing small cells?” | The score alone can (up to +5 through D4 in the adversarial test), so protection is a separate do-no-harm flag beside every score that marks cells 1–4; the privacy–utility experiment is synthetic and labelled as such. | done: “protected” code (L2) |
 | D · national statistician (INS/IGI) | “The IGI sheet is not wrong, you misread its scope.” | We say the scope is **undocumented**, not wrong; the deviation is temporary (Jul–Aug 2026); the questions for IGI are listed in `OUTSTANDING_VALIDATION.md` §2. | institutional answer not received |
-| E · reproducibility reviewer | “Can I run it?” | Fresh clone + release + one script → exit 0; in the browser, reproduction 4/4 and audit 3/3; on GitHub, every push runs the checks on Linux (Python 3.9 and 3.12, Node, Chromium). | Windows and Linux tested; macOS only partly |
+| E · reproducibility reviewer | “Can I run it?” | Fresh clone + release + one script → exit 0; in the browser, reproduction 4/4 and audit 3/3; on GitHub, every push runs the checks on Linux (Python 3.9 and 3.12, Node, Chromium). | Windows and Linux (CI) tested; macOS only partly |
 | F · policy user | “What should a ministry do on Monday?” | 18 proposals in order: 35.5 → 86.3 (first 12) → 92.7 (14) → 100 (18). The first 12 mostly publish and document statistics already produced. | real costs not estimated |
 
 ## 3. Institutional action plan (no response expected before submission)

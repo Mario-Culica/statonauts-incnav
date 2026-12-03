@@ -414,3 +414,8 @@ html,body{margin:0;height:100%;background:radial-gradient(120% 90% at 70% 10%,#0
 .pp-l1 span{display:block;font-family:var(--f-b);font-weight:500;font-size:26px;color:#c9dbd8;margin-top:12px}
 .pp-l2{font-size:30px;color:#c9dbd8;margin-top:40px!important}
 .pp-l2 b{display:inline-block;font-family:var(--f-d);font-size:56px;font-weight:900;color:var(--warm);vertical-align:-6px;margin-left:6px}
+
+/* grid items said on screen: scope boundary, do no harm */
+.bk-scope{font-size:19px;line-height:1.4;color:#c9dbd8;margin-top:10px!important;max-width:none}
+.bk-scope b,.ix-harm b{color:var(--text);font-weight:700}
+.ix-harm{font-size:19px;line-height:1.4;color:#c9dbd8;margin-top:14px!important;max-width:none}

@@ -49,5 +49,4 @@ The 31-country analysis is an automated **portal screening**, not a full nationa
 
 ## 6. Not tested
 
-- Python 3.9 compatibility (tested on 3.12.10 only).
-- Linux/macOS execution of the updated `run_all.sh` (the logic is portable but was run on Windows only).
+- macOS execution of the full `run_all.sh` (run on Windows locally; on Linux, every push to GitHub runs the checks with Python 3.9 and 3.12).
