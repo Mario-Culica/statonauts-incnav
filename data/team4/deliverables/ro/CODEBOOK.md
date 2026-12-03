@@ -173,7 +173,7 @@ Există dovezi că statistica e colectată sau compilată?
       Poate fi găsită pe rutele oficiale?        nu → D7                                           ex. fișierele data.gov.ro nelegate de pe pagina de statistici IGI
       Sunt declarate populația și conceptul?     nu → D5                                           ex. foaia de azil nu spune „doar cetățeni ucraineni”
       Se reconciliază cu referința?              nu → D6 (după verificarea comparabilității)       ex. totalul de azil 2024 +67 față de Eurostat
-      E folosită în documentele de politici?     → Data Use (nu Dissemination)                     ex. 3 din 24 de afirmații statistice citează o sursă
+      E folosită în documentele de politici?     → Data Use (nu Dissemination)                     ex. 4 din 24 de afirmații statistice citează o sursă
       Au fost implicate persoanele strămutate?   → Meaningful Participation                        ex. parteneriate cu RLO (consultare, nu influență)
 ```
 

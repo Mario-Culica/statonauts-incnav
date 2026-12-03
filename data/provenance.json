@@ -10,10 +10,11 @@
   {
    "source_path": "analysis/out/results.json",
    "site_path": "data/team4/analysis/out/results.json",
-   "sha256": "50211085a17e3409d2a58f5ea96097db12648620b8ff3a2415e8bd5bbceb4389",
+   "sha256": "a9f968be7a12383cf344542ea7519fb25953f5182cb091907c884a81950fec6d",
    "archive_match": false,
-   "redaction": "edited 2026-11-26: D3 in indicators capped at D1 (ODIN rule, 100 -> 66.7); added block sensitivity_capped_odin (JS port values); original uncapped sensitivity block kept unchanged · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/",
-   "sha256_inainte_de_audit": "b52fe1ef36c420aa3f56ea225e359fc3c1e5c4399da363063f6417cf87cdf0e5"
+   "redaction": "edited 2026-11-26: D3 in indicators capped at D1 (ODIN rule, 100 -> 66.7); added block sensitivity_capped_odin (JS port values); original uncapped sensitivity block kept unchanged · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · updated 03.12.2026: Data Use U+, U2, U3 corrected; see CHANGELOG",
+   "sha256_inainte_de_audit": "b52fe1ef36c420aa3f56ea225e359fc3c1e5c4399da363063f6417cf87cdf0e5",
+   "sha256_before_data_use_fix": "50211085a17e3409d2a58f5ea96097db12648620b8ff3a2415e8bd5bbceb4389"
   },
   {
    "source_path": "analysis/app/evidence.json",
@@ -112,34 +113,37 @@
   {
    "source_path": "deliverables/5_BONUS_EXTENSION.md",
    "site_path": "data/team4/deliverables/5_BONUS_EXTENSION.md",
-   "sha256": "c56599f48725d5d6b204a1a60aebd9948fce86fad952a5d50a346fe61b5a82a7",
+   "sha256": "dce5a7af97b5506dfb09ce461329e98f064e64f11ff7f0229a4177ee6eb64f63",
    "archive_match": false,
-   "redaction": "edited 2026-11-26/27: title set to Statonauts (Team 4); P1-P2 pilot added to Data Production; Governance and Financing readouts added; overview table added · editat la 29.11.2026 (noapte), răspunsul la recenzia STATON_2: neconcordanțe corectate, variante de robustețe, formule bonus; vezi CHANGELOG.md · edited 01.12.2026, chapter 5 review: no score or test changed; see CHANGELOG_EN.md 2 Dec 2026: version labels and earlier-version scores removed; only the published method is described. · updated 03.12.2026 after the source check (S4 and S6 for Romania corrected; Romania 35.5 → 42.5); see CHANGELOG · updated 03.12.2026: Data Use U1 and U4 computed; see CHANGELOG",
+   "redaction": "edited 2026-11-26/27: title set to Statonauts (Team 4); P1-P2 pilot added to Data Production; Governance and Financing readouts added; overview table added · editat la 29.11.2026 (noapte), răspunsul la recenzia STATON_2: neconcordanțe corectate, variante de robustețe, formule bonus; vezi CHANGELOG.md · edited 01.12.2026, chapter 5 review: no score or test changed; see CHANGELOG_EN.md 2 Dec 2026: version labels and earlier-version scores removed; only the published method is described. · updated 03.12.2026 after the source check (S4 and S6 for Romania corrected; Romania 35.5 → 42.5); see CHANGELOG · updated 03.12.2026: Data Use U1 and U4 computed; see CHANGELOG · updated 03.12.2026: Data Use U+, U2, U3 corrected; see CHANGELOG",
    "sha256_anterior": "299b01d31095e251f323bb26ad8bb7f4a0a60578b737b422c5cc961d8c187a0c",
    "sha256_before_source_check": "c94bf60287f1cef0633b39be3bb3e7ade7b5cbe378b25e9e24f772b4596705af",
-   "sha256_before_data_use_u1_u4": "63d53cacb915b1c14c1ba37087c05c407931874560eddf0d31ddf0ca92cc82af"
+   "sha256_before_data_use_u1_u4": "63d53cacb915b1c14c1ba37087c05c407931874560eddf0d31ddf0ca92cc82af",
+   "sha256_before_data_use_fix": "c56599f48725d5d6b204a1a60aebd9948fce86fad952a5d50a346fe61b5a82a7"
   },
   {
    "source_path": "deliverables/3_FULL_ANALYSIS_EN.md",
    "site_path": "data/team4/deliverables/3_FULL_ANALYSIS_EN.md",
-   "sha256": "655c76957188d7ceea74080864fbaa8b33a098bec5a35acee330c560738da5f0",
+   "sha256": "2566acd1ec6e11b4eb5b6e5fc4b9cae62b76ddad399435c2db980c8063861378",
    "archive_match": false,
-   "redaction": "edited 2026-11-26: headline scores updated to 49.8 with the ODIN cap; fix gains recomputed with the app engine; title set to Statonauts (Team 4) on 2026-11-26 · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · editat la 29.11.2026 (noapte), răspunsul la recenzia STATON_2: neconcordanțe corectate, variante de robustețe, formule bonus; vezi CHANGELOG.md · editat la 30.11.2026, recenzia runda a doua: SPI, D6 conceptual, D3 optimist, licența D2, sarcina R; vezi CHANGELOG.md · editat la 30.11.2026, auditul metodologic final: metodologia v2 principală, v1 păstrat ca baseline; vezi CHANGELOG.md · editat la 30.11.2026, v2.1: D6 pe locuri fixe, necunoscut = 0,5, teste de proprietăți, Sobol, benchmark; vezi CHANGELOG.md · editat la 30.11.2026, v2.1: D6 pe locuri fixe, necunoscut = 0,5, teste de proprietăți, Sobol, benchmark; vezi CHANGELOG.md · editat la 30.11.2026, v2.1: D6 pe locuri fixe, necunoscut = 0,5, teste de proprietăți, Sobol, benchmark; vezi CHANGELOG.md · editat la 30.11.2026, v2.1: D6 pe locuri fixe, necunoscut = 0,5, teste de proprietăți, Sobol, benchmark; vezi CHANGELOG.md · editat la 01.12.2026, v2.2: acoperirea populației, praguri pe periodicitate, S7, benchmark independent; vezi CHANGELOG.md · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/ · edited 01.12.2026, chapter 3 review, reorganised on v2.2: no score or test changed; see CHANGELOG_EN.md 2 Dec 2026: version labels and earlier-version scores removed; only the published method is described. · updated 03.12.2026 after the source check (S4 and S6 for Romania corrected; Romania 35.5 → 42.5); see CHANGELOG",
+   "redaction": "edited 2026-11-26: headline scores updated to 49.8 with the ODIN cap; fix gains recomputed with the app engine; title set to Statonauts (Team 4) on 2026-11-26 · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · editat la 29.11.2026 (noapte), răspunsul la recenzia STATON_2: neconcordanțe corectate, variante de robustețe, formule bonus; vezi CHANGELOG.md · editat la 30.11.2026, recenzia runda a doua: SPI, D6 conceptual, D3 optimist, licența D2, sarcina R; vezi CHANGELOG.md · editat la 30.11.2026, auditul metodologic final: metodologia v2 principală, v1 păstrat ca baseline; vezi CHANGELOG.md · editat la 30.11.2026, v2.1: D6 pe locuri fixe, necunoscut = 0,5, teste de proprietăți, Sobol, benchmark; vezi CHANGELOG.md · editat la 30.11.2026, v2.1: D6 pe locuri fixe, necunoscut = 0,5, teste de proprietăți, Sobol, benchmark; vezi CHANGELOG.md · editat la 30.11.2026, v2.1: D6 pe locuri fixe, necunoscut = 0,5, teste de proprietăți, Sobol, benchmark; vezi CHANGELOG.md · editat la 30.11.2026, v2.1: D6 pe locuri fixe, necunoscut = 0,5, teste de proprietăți, Sobol, benchmark; vezi CHANGELOG.md · editat la 01.12.2026, v2.2: acoperirea populației, praguri pe periodicitate, S7, benchmark independent; vezi CHANGELOG.md · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/ · edited 01.12.2026, chapter 3 review, reorganised on v2.2: no score or test changed; see CHANGELOG_EN.md 2 Dec 2026: version labels and earlier-version scores removed; only the published method is described. · updated 03.12.2026 after the source check (S4 and S6 for Romania corrected; Romania 35.5 → 42.5); see CHANGELOG · updated 03.12.2026: Data Use U+, U2, U3 corrected; see CHANGELOG",
    "sha256_inainte_de_audit": "1fa58dd134bc369688beeeb5b6a62ae3d29e39d38b1bdeac561a174ce253b36d",
    "sha256_anterior": "1c6efbc340055248ffb2a5e7d9660a73993066acd8a81411db97dff05cd29146",
    "sha256_before_english_pass": "e8574c8d8dbc4488a300bb4e855568a2138a2a05dafc44c444ffa7ed4215c16b",
-   "sha256_before_source_check": "7c2162e0c2953f823f86a3b5fe251d84b41fefa168b540b3ff16388b7521d86a"
+   "sha256_before_source_check": "7c2162e0c2953f823f86a3b5fe251d84b41fefa168b540b3ff16388b7521d86a",
+   "sha256_before_data_use_fix": "655c76957188d7ceea74080864fbaa8b33a098bec5a35acee330c560738da5f0"
   },
   {
    "source_path": "notebooks/IncNav_Dissemination_Romania.html",
    "site_path": "data/team4/notebooks/IncNav_Dissemination_Romania.html",
-   "sha256": "b866a5c8d90195307adfce2250d4cf258ddec2ba8dc0996a5d1acb27baf5cdef",
+   "sha256": "9cfa2fe436a6f273747dac011ee6c51407fb61eaaf4bc69c4d12d394d6fe2f76",
    "archive_match": false,
-   "redaction": "edited 2026-11-26: note added at the top that outputs predate the ODIN cap (54.6 uncapped, official 49.8); outputs unchanged · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · editat la 29.11.2026 (noapte), răspunsul la recenzia STATON_2: neconcordanțe corectate, variante de robustețe, formule bonus; vezi CHANGELOG.md · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/ · edited 01.12.2026: §35 link to a private app replaced by the repository app; no result changed · updated 03.12.2026 after the source check (S4 and S6 for Romania corrected; Romania 35.5 → 42.5); see CHANGELOG",
+   "redaction": "edited 2026-11-26: note added at the top that outputs predate the ODIN cap (54.6 uncapped, official 49.8); outputs unchanged · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · editat la 29.11.2026 (noapte), răspunsul la recenzia STATON_2: neconcordanțe corectate, variante de robustețe, formule bonus; vezi CHANGELOG.md · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/ · edited 01.12.2026: §35 link to a private app replaced by the repository app; no result changed · updated 03.12.2026 after the source check (S4 and S6 for Romania corrected; Romania 35.5 → 42.5); see CHANGELOG · updated 03.12.2026: Data Use U+, U2, U3 corrected; see CHANGELOG",
    "sha256_inainte_de_audit": "4b85f8afc4d57f4013aa3fc18fd569e891be7a7944e22dc8632b23b1abe02e59",
    "sha256_anterior": "5570e1a81282c379c4b340d1b938418f36d838b03e41aa7680d84dee931bd967",
    "sha256_before_english_pass": "8db9b0ce6e64a9ff70eb49141e05364f82e03ecb80ede42007746652a86c660e",
-   "sha256_before_source_check": "0fffe292e5e5e85e4748c69bcb4fb833b0e265b9f599475acf1dffe32c5e8c1a"
+   "sha256_before_source_check": "0fffe292e5e5e85e4748c69bcb4fb833b0e265b9f599475acf1dffe32c5e8c1a",
+   "sha256_before_data_use_fix": "b866a5c8d90195307adfce2250d4cf258ddec2ba8dc0996a5d1acb27baf5cdef"
   },
   {
    "source_path": "analysis/statistica/H2_tari_stoc_vs_cumul.csv",
@@ -625,16 +629,19 @@
   {
    "source_path": "analysis/pipeline.py",
    "site_path": "data/team4/analysis/pipeline.py",
-   "sha256": "ed38cc16d06fada00c982a500e7a51bda4664857f11053e5a0ac203265d1c83b",
+   "sha256": "daa81c1dfb4875dca4233674a55f81ea7d64756eec135328a3f2583415bbf549",
    "archive_match": false,
-   "redaction": "edited 2026-11-26: D3 <= D1 cap added to the indicator and to every Monte Carlo draw; d3_cap_odin block added to the output · edited 01.12.2026 (code review, second part): see CHANGELOG_EN.md; no result changed",
-   "sha256_anterior": "34c55789cd9f5adc4e433e5794b42f786bd0a324e4d1f9e534b152218606315e"
+   "redaction": "edited 2026-11-26: D3 <= D1 cap added to the indicator and to every Monte Carlo draw; d3_cap_odin block added to the output · edited 01.12.2026 (code review, second part): see CHANGELOG_EN.md; no result changed · updated 03.12.2026: Data Use U+, U2, U3 corrected; see CHANGELOG",
+   "sha256_anterior": "34c55789cd9f5adc4e433e5794b42f786bd0a324e4d1f9e534b152218606315e",
+   "sha256_before_data_use_fix": "ed38cc16d06fada00c982a500e7a51bda4664857f11053e5a0ac203265d1c83b"
   },
   {
    "source_path": "analysis/data_use_rules.py",
    "site_path": "data/team4/analysis/data_use_rules.py",
-   "sha256": "e564e516c1df2960bab3af73c7c8cbb2560bf8aed14633f16ca7eb8caeae9a08",
-   "archive_match": true
+   "sha256": "349e6c1310b7bcf624e14f5e292477140b2f51def8896238cbd6d7446e2c8b3e",
+   "archive_match": false,
+   "sha256_before_data_use_fix": "e564e516c1df2960bab3af73c7c8cbb2560bf8aed14633f16ca7eb8caeae9a08",
+   "redaction": " · updated 03.12.2026: Data Use U+, U2, U3 corrected; see CHANGELOG"
   },
   {
    "source_path": "analysis/validare_kappa.py",
@@ -651,13 +658,14 @@
   {
    "source_path": "notebooks/IncNav_Dissemination_Romania.ipynb",
    "site_path": "data/team4/notebooks/IncNav_Dissemination_Romania.ipynb",
-   "sha256": "2efb18b6a36fa2892829454d3734041e64bcb13a359e31a44a96dfb298fa0053",
+   "sha256": "7357f24c569df04a91648a8127105e682cc9abc24eae999a0836343e4767fe23",
    "archive_match": false,
-   "redaction": "edited 2026-11-26: first markdown cell added noting that outputs predate the ODIN cap; outputs unchanged · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/ · edited 01.12.2026: §35 link to a private app replaced by the repository app; no result changed · updated 03.12.2026 after the source check (S4 and S6 for Romania corrected; Romania 35.5 → 42.5); see CHANGELOG",
+   "redaction": "edited 2026-11-26: first markdown cell added noting that outputs predate the ODIN cap; outputs unchanged · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/ · edited 01.12.2026: §35 link to a private app replaced by the repository app; no result changed · updated 03.12.2026 after the source check (S4 and S6 for Romania corrected; Romania 35.5 → 42.5); see CHANGELOG · updated 03.12.2026: Data Use U+, U2, U3 corrected; see CHANGELOG",
    "sha256_inainte_de_audit": "2065dac1833a3a68e051a004b2a65573126a86b23ad017182699c55be74f832b",
    "sha256_before_english_pass": "38885567d4f7ef5c741dd7b88e8ccab1ce798e45ea75944925406df2cd95effa",
    "sha256_anterior": "a26afe00e0ff295b9f613916d714c3f8928097976ac0b10ead848732ecfcf32e",
-   "sha256_before_source_check": "8c4f1f22ae6b337722e60f31776fe7e50c6e621711d96529b9b164dcec23149e"
+   "sha256_before_source_check": "8c4f1f22ae6b337722e60f31776fe7e50c6e621711d96529b9b164dcec23149e",
+   "sha256_before_data_use_fix": "2efb18b6a36fa2892829454d3734041e64bcb13a359e31a44a96dfb298fa0053"
   },
   {
    "source_path": "deliverables/3b_ANALIZA_STATISTICA_RO.md",
@@ -671,12 +679,13 @@
   {
    "source_path": "deliverables/3_ANALIZA_COMPLETA_EDA_STATISTICA_ML_NLP.md",
    "site_path": "data/team4/deliverables/3_ANALIZA_COMPLETA_EDA_STATISTICA_ML_NLP.md",
-   "sha256": "d70851b57241877cdb67fad3f786d9604d25b0556326cd1bb361e0cd73ce733a",
+   "sha256": "e2c0bd7bfed45a62241eb6e50a8fbc4002414e58180f81f486ddbd30d588b399",
    "archive_match": false,
-   "redaction": "edited 2026-11-26: scores updated to 49.8 with the ODIN cap; title set to Statonauts (Team 4) on 2026-11-26 · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · editat la 29.11.2026 (noapte), răspunsul la recenzia STATON_2: neconcordanțe corectate, variante de robustețe, formule bonus; vezi CHANGELOG.md · updated 03.12.2026 after the source check (S4 and S6 for Romania corrected; Romania 35.5 → 42.5); see CHANGELOG",
+   "redaction": "edited 2026-11-26: scores updated to 49.8 with the ODIN cap; title set to Statonauts (Team 4) on 2026-11-26 · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · editat la 29.11.2026 (noapte), răspunsul la recenzia STATON_2: neconcordanțe corectate, variante de robustețe, formule bonus; vezi CHANGELOG.md · updated 03.12.2026 after the source check (S4 and S6 for Romania corrected; Romania 35.5 → 42.5); see CHANGELOG · updated 03.12.2026: Data Use U+, U2, U3 corrected; see CHANGELOG",
    "sha256_inainte_de_audit": "c8cbc7ba66037127e0f2999b693ca33cc4cc6a1ed3756e80905f681586e69b7a",
    "sha256_anterior": "fe68da21551ce3de6fbf5074b410c2beb78aa044f618116009af3e5a045bbcee",
-   "sha256_before_source_check": "85820c941352cbb60412ccae7bb34b2fa67ed565fcd5d8bd3b870c9c8a658ef4"
+   "sha256_before_source_check": "85820c941352cbb60412ccae7bb34b2fa67ed565fcd5d8bd3b870c9c8a658ef4",
+   "sha256_before_data_use_fix": "d70851b57241877cdb67fad3f786d9604d25b0556326cd1bb361e0cd73ce733a"
   },
   {
    "source_path": "analysis/out/igi_regularity_24m.csv",
@@ -733,13 +742,14 @@
   {
    "source_path": "analysis/app/template.html",
    "site_path": "data/team4/analysis/app/template.html",
-   "sha256": "4433c85a6cd463d68375c437b5934058e5c86a0924408889700633b9f10746dc",
+   "sha256": "aaf626d2a143a426827b2c4acef6ac01c72934f872ce11f38624ab795c971d01",
    "archive_match": false,
    "sha256_inainte_de_audit": "466b16a762dd81e2efa21d74fbfc13613404693dc2216bd8884d6f481c2a638c",
-   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · editat la 29.11.2026 (noapte), răspunsul la recenzia STATON_2: neconcordanțe corectate, variante de robustețe, formule bonus; vezi CHANGELOG.md · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/ · updated 03.12.2026 after the source check (S4 and S6 for Romania corrected; Romania 35.5 → 42.5); see CHANGELOG",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · editat la 29.11.2026 (noapte), răspunsul la recenzia STATON_2: neconcordanțe corectate, variante de robustețe, formule bonus; vezi CHANGELOG.md · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/ · updated 03.12.2026 after the source check (S4 and S6 for Romania corrected; Romania 35.5 → 42.5); see CHANGELOG · updated 03.12.2026: Data Use U+, U2, U3 corrected; see CHANGELOG",
    "sha256_anterior": "d9cadc198979b25cb88156f57eb8e5e80d0aa510cd07664ce408e8045564829e",
    "sha256_before_english_pass": "30d2cffc499fc360095f7e404c5bef6de2b9b4555aa624de687fac116d53997c",
-   "sha256_before_source_check": "d33dbcc80f6681283b6f7a8815af67d5b11ec13da64d2676be58a8dedbbd36f4"
+   "sha256_before_source_check": "d33dbcc80f6681283b6f7a8815af67d5b11ec13da64d2676be58a8dedbbd36f4",
+   "sha256_before_data_use_fix": "4433c85a6cd463d68375c437b5934058e5c86a0924408889700633b9f10746dc"
   },
   {
    "source_path": "SURSE.md",
@@ -752,13 +762,14 @@
   {
    "source_path": "analysis/build_notebook.py",
    "site_path": "data/team4/analysis/build_notebook.py",
-   "sha256": "c2de18b68a77013a879b85b638037b2b9058fb47b4186cf4ebf7948b340aa6a3",
+   "sha256": "816d261a1f341f09f5569a11b64ab03cb546281d756c28f4b751f4ec254c5eca",
    "archive_match": false,
-   "redaction": "edited 2026-11-26: ODIN cap D3 <= D1 added to the indicator and to score_state(); four text cells updated (49.8 instead of 54.6) · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · editat la 29.11.2026 (noapte), răspunsul la recenzia STATON_2: neconcordanțe corectate, variante de robustețe, formule bonus; vezi CHANGELOG.md · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/ · updated 03.12.2026 after the source check (S4 and S6 for Romania corrected; Romania 35.5 → 42.5); see CHANGELOG",
+   "redaction": "edited 2026-11-26: ODIN cap D3 <= D1 added to the indicator and to score_state(); four text cells updated (49.8 instead of 54.6) · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · editat la 29.11.2026 (noapte), răspunsul la recenzia STATON_2: neconcordanțe corectate, variante de robustețe, formule bonus; vezi CHANGELOG.md · translated to English on 01.12.2026 (text, labels and chart labels only; no result value changed); Romanian version in _legacy/app_ro_2026-12-01/ or data/team4/_legacy/charts_ro_2026-12-01/ · updated 03.12.2026 after the source check (S4 and S6 for Romania corrected; Romania 35.5 → 42.5); see CHANGELOG · updated 03.12.2026: Data Use U+, U2, U3 corrected; see CHANGELOG",
    "sha256_inainte_de_audit": "6cecb981a0ad1bfa64720e0df4529e65ab5fbceecbf31349f40cf9294a8e7be9",
    "sha256_anterior": "3b7f6fc72b07d806a3aeafbad5417dc84bfeaf5294a0e49ea9407f20f9852445",
    "sha256_before_english_pass": "2a56571d7f911c85762d2a5a90ef9d1f83f599119a1eb1f57c9c0cc09204d7b2",
-   "sha256_before_source_check": "9920dcb0edd66fca8924ce2a7557c4bba952e6900a73e2689521ca2a075ee17f"
+   "sha256_before_source_check": "9920dcb0edd66fca8924ce2a7557c4bba952e6900a73e2689521ca2a075ee17f",
+   "sha256_before_data_use_fix": "c2de18b68a77013a879b85b638037b2b9058fb47b4186cf4ebf7948b340aa6a3"
   }
  ],
  "audit_2026_11_28": {

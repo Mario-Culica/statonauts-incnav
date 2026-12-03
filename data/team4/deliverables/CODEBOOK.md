@@ -123,7 +123,7 @@ Is there evidence that the statistic is collected or compiled?
       Is it findable through official routes?   no → D7                                            e.g. data.gov.ro files not linked from the IGI statistics page
       Is the population/concept stated?         no → D5                                            e.g. the asylum sheet does not say “Ukrainian citizens only”
       Does it reconcile with the reference?     no → D6 (after checking comparability)              e.g. 2024 asylum total +67 vs Eurostat
-      Is it used in policy documents?           → Data Use (not Dissemination)                      e.g. 3 of 24 statistical statements cite a source
+      Is it used in policy documents?           → Data Use (not Dissemination)                      e.g. 4 of 24 statistical statements cite a source
       Were displaced persons involved?          → Meaningful Participation                          e.g. RLO partnerships (consultation, not influence)
 ```
 

@@ -11,9 +11,9 @@
 | Indicator | Definition | Romania |
 |---|---|---|
 | **U** document-level use (Background paper factor) | eligible policy documents with at least one substantive statistical use ÷ eligible documents | **75%** (3 of 4) |
-| **U+** strict variant | the same, but the statement also names its source | **25%** (1 of 4) |
-| **U2** source traceability | statistical statements that name a public source | **12.5%** (3 of 24) |
-| **U3** official-statistics reliance | statements citing the national statistical system or Eurostat | **8.3%** (2 of 24; INS 2, Eurostat 0) |
+| **U+** strict variant | the same, but the statement also names its source | **50%** (2 of 4) |
+| **U2** source traceability | statistical statements that name a public source | **16.7%** (4 of 24; IGI 3, Eurostat 1) |
+| **U3** official-statistics reliance | statements citing the national statistical system or Eurostat | **4.2%** (1 of 24; Eurostat 1, INS 0) |
 | **U1** statistical grounding | statistical statements per 10,000 words | **3.8** (24 in 63,395 words) |
 | **U4** monitoring link | AMIF Programme result indicators with a 2029 target and a named data source | **26.7%** (4 of 15; SIMS 3, Eurostat 1) |
 
@@ -23,7 +23,7 @@
 
 ## Reading for Romania
 
-- Most policy documents use figures (U 75%), but readers can rarely trace them: 3 of 24 statements name a source, and none cites Eurostat.
+- Most policy documents use figures (U 75%), but readers can rarely trace them: 4 of 24 statements name a source (IGI 3, Eurostat 1), and none cites INS.
 - With one statement in the 2021–2024 annex, the two strategies cannot be compared over time.
 - Of the AMIF Programme's 15 targets, 4 name a data source and 5 state that no data were identified.
 

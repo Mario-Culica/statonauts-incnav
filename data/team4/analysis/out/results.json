@@ -105,7 +105,9 @@
     "În același context, se poate menționa că un procent de 30,4% din totalul cererilor de azil depuse în anul 2024 a fost reprezentat de străini care aveau emise pe numele lor cel puțin un aviz de angajare în perioada 2020-2",
     "Astfel, de la începutul conflictului, la nivelul IGI au fost emise/reemise permise de ședere pentru un număr total de 162.147 beneficiari de protecție temporară, din care 160.526 (99.0%) au fost cetățeni ucraineni.",
     "În intervalul 01.01-31.12.2024, la nivelul IGI au fost înregistrate 47 cereri de azil ale cetățenilor ucraineni strămutați din cauza conflictului, o valoare apropiată celei din anul 2023 când au fost înregistrate 59 cere"
-   ]
+   ],
+   "eurostat_in_statements": 0,
+   "ins_in_statements": 0
   },
   "SNI 2021–2024": {
    "sentences": 509,
@@ -116,20 +118,24 @@
    "ins": 0,
    "examples": [
     "Pe linie de protecție internațională, în anul 2020, a fost atins maximul istoric, fiind înregistrate 6158 cereri, față de 2593 depuse în anul 2019 (creșterea fiind de 137,5%)."
-   ]
+   ],
+   "eurostat_in_statements": 0,
+   "ins_in_statements": 0
   },
   "PN AMIF 2021–2027 (v2.0)": {
    "sentences": 578,
    "fdp_mentions": 116,
    "stat_sentences": 8,
-   "attributed": 0,
-   "eurostat": 0,
+   "attributed": 1,
+   "eurostat": 2,
    "ins": 0,
    "examples": [
     "Conform EUROSTAT, în 2020 în RO au fost înregistrate 6155 cereri azil, dublu față de țările vecine și față de anii anteriori.",
     "Peste 10100 de solicitanți de azil (SA) au beneficiat de cazare în centrele regionale.",
     "Între 2018-2020, RO a soluționat peste 4200 cereri protecție internațională, și a primit peste 8700 cereri în baza Reg."
-   ]
+   ],
+   "eurostat_in_statements": 1,
+   "ins_in_statements": 0
   },
   "AMIF – raport performanță 2024": {
    "sentences": 237,
@@ -138,7 +144,9 @@
    "attributed": 0,
    "eurostat": 0,
    "ins": 0,
-   "examples": []
+   "examples": [],
+   "eurostat_in_statements": 0,
+   "ins_in_statements": 0
   }
  },
  "access_date": "2026-11-24",
@@ -1691,5 +1699,6 @@
   "p95": 58.8,
   "p_high_or_above": 0.503,
   "dimension_without_cap": 54.6
- }
+ },
+ "data_use_note": "3 Dec 2026: corrected by hand from the fixed rule (analysis/data_use_rules.py) and the counting in pipeline.py; the AMIF Programme statement \"Conform EUROSTAT, ...\" now counts as attributed. Other results in this file are unchanged."
 }

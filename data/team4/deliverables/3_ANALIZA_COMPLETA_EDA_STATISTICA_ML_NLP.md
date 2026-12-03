@@ -137,7 +137,7 @@ Detaliile sunt în `deliverables/3b_ANALIZA_STATISTICA_RO.md`. Corecția Holm s-
 | H3b | Publicarea lunară e mai regulată | ~ p = 0,026, Holm 0,077: nesemnificativ |
 | H4 | IGI ≠ Eurostat peste rotunjire (2023–2024) | ✅ +57 și +67, peste limita deterministă de ±24 (argument aritmetic) |
 | H5 | Celule mici neprotejate | ✅ descriptiv: 81% în foaia CA (semnal de triere) |
-| H6 | Atribuirea surselor a scăzut în SNI | ❌ **Retrasă**: regula număra „Responsabil: MAI prin IGI” ca sursă (κ = 0); cu regula corectată, 3 din 24 de afirmații statistice indică sursa |
+| H6 | Atribuirea surselor a scăzut în SNI | ❌ **Retrasă**: regula număra „Responsabil: MAI prin IGI” ca sursă (κ = 0); cu regula corectată, 4 din 24 de afirmații statistice indică sursa |
 | H7 | Sensibilitatea scorului | cu plafonul ODIN: D2 (ρ ≈ −0,55…−0,59) și D4 trag scorul în jos; P(≥ 50) ≈ 0,50 (fără plafon, D3 domina: ρ = +0,72) |
 
 ---

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-03 · Data Use: U+, U2 și U3 corectați
+- **De ce.** O verificare de mână a celor 24 de afirmații statistice, făcută după criteriile din sesiunea UNHCR *Building indicators* (asistată de AI), a găsit două erori. Regula rata „Conform EUROSTAT, în 2020 în RO au fost înregistrate 6155 cereri azil” din Programul AMIF. Vechiul „INS 2, Eurostat 0” număra cuvinte oriunde în document: INS apare în Strategia 2026–2030 doar în liste de instituții, iar numărarea sensibilă la majuscule rata „EUROSTAT”.
+- **Valori corectate.** U+ 25% → **50%** (2 din 4); U2 12,5% → **16,7%** (4 din 24: IGI 3, Eurostat 1); U3 8,3% → **4,2%** (1 din 24: Eurostat 1, INS 0). U, U1 și U4 nu se schimbă. „Niciuna nu citează Eurostat” era greșit și a fost scos peste tot.
+- **Regula.** `analysis/data_use_rules.py` acceptă și „conform/potrivit” urmat de un producător numit; pe eșantionul de 50 de propoziții rezultatul e același (50 din 50), iar comparația H6 dintre strategii nu se schimbă. `pipeline.py` numără acum citările din afirmații (`eurostat_in_statements`, `ins_in_statements`) și mențiunile fără a ține cont de majuscule; `out/results.json` a fost corectat de mână, pentru că pipeline-ul are nevoie de PDF-urile sursă. Ieșirile tipărite din notebook sunt dinainte de corecție; o notă sub ele dă cifra corectă.
+- **Actualizate:** fișa Data Use (markdown, HTML, PDF, LaTeX), `5_BONUS_EXTENSION.md`, `ro/5_EXTENSIE_BONUS.md`, pagina de analiză, laboratorul, aplicația, textul notebook-ului, codebook-urile, analizele complete și raționamentul extins.
+
 ## 2026-12-03 · Data Use: U1 și U4 calculați
 - **U1 fundamentarea statistică = 3,8** afirmații statistice la 10.000 de cuvinte (24 de afirmații în 63.395 de cuvinte; 0,5, 7,6, 4,6 și 0 pe documente). Afirmațiile sunt aceleași 24 găsite de `analysis/data_use_rules.py`.
 - **U4 legătura cu monitorizarea = 26,7%** (4 din 15): din cei 15 indicatori de rezultat ai Programului AMIF, toți cu țintă pentru 2029, 4 numesc o sursă de date (SIMS 3, Eurostat 1). E acoperit doar Programul AMIF: planul de acțiune 2021–2024 nu are câmp pentru țintă sau sursa datelor, iar planul 2026–2030 (Anexa 2) nu e încă colectat. Codarea e asistată de AI; verificarea umană e în așteptare.

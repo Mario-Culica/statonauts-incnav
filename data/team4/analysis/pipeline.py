@@ -405,7 +405,10 @@ def doc_stats(path):
     stat_sents = [s for s in sents if is_stat(s)]
     attributed = [s for s in stat_sents if is_attributed(s)]
     return {"sentences": len(sents), "fdp_mentions": len(re.findall(fdp, t)), "stat_sentences": len(stat_sents),
-            "attributed": len(attributed), "eurostat": t.count("Eurostat"), "ins": len(re.findall(r"Institutul Na[țţ]ional de Statistic", t)),
+            "attributed": len(attributed), "eurostat": len(re.findall(r"\bEurostat\b", t, re.I)), "ins": len(re.findall(r"Institutul Na[țţ]ional de Statistic", t)),
+            # citations inside statistical statements (U3); the two counts above are mentions anywhere, e.g. in lists of institutions
+            "eurostat_in_statements": sum(bool(re.search(r"\bEurostat\b", s, re.I)) for s in stat_sents),
+            "ins_in_statements": sum(bool(re.search(r"\bINS\b|Institutul Na[țţ]ional de Statistic", s)) for s in stat_sents),
             "examples": [s[:220] for s in stat_sents[:3]]}
 
 

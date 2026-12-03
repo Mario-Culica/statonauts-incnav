@@ -30,14 +30,16 @@ Niciuna nu e specifică diseminării. Mai jos: cum se transferă fiecare, ce am 
 | Document | Afirmații statistice despre FDP | Care numesc o sursă | Citări Eurostat / INS |
 |---|---|---|---|
 | Strategia Națională privind Imigrația 2021–2024 (Anexa 1) | 1 | 0 | 0 / 0 |
-| Strategia Națională privind Imigrația 2026–2030 (Anexa 1) | 15 | 3 | 0 / 2 |
-| Programul Național AMIF 2021–2027 (v2.0) | 8 | 0 | 0 / 0 |
+| Strategia Națională privind Imigrația 2026–2030 (Anexa 1) | 15 | 3 | 0 / 0 |
+| Programul Național AMIF 2021–2027 (v2.0) | 8 | 1 | 1 / 0 |
 | Raportul de performanță AMIF 2024 | 0 | 0 | 0 / 0 |
 
-- În cele patru documente, doar 3 din 24 de afirmații statistice spun de unde vine cifra (12,5%), iar niciuna nu citează Eurostat.
+- În cele patru documente, doar 4 din 24 de afirmații statistice spun de unde vine cifra (16,7%): trei citează IGI, una Eurostat, niciuna INS. INS apare în Strategia 2026–2030 doar în liste de instituții, niciodată lângă o cifră. Deci **U2 = 16,7%** și **U3 = 4,2%** (1 din 24).
 - Cu o singură afirmație în anexa 2021–2024, cele două strategii nu pot fi comparate.
 
 **U1 = 3,8** afirmații statistice la 10.000 de cuvinte (24 în 63.395 de cuvinte; pe documente 0,5, 7,6, 4,6 și 0). **U4 = 4 din 15 (26,7%)**: toți cei 15 indicatori de rezultat ai Programului AMIF au o țintă pentru 2029, dar doar 4 numesc o sursă de date (SIMS 3, Eurostat 1); 3 spun „baze de date naționale”, 2 citează cotele de transfer, 1 e o notă, iar 5 spun că nu s-au identificat date. U4 acoperă doar Programul AMIF: planul de acțiune 2021–2024 nu are câmp pentru țintă sau sursa datelor, iar planul 2026–2030 (Anexa 2) nu e încă colectat. Codarea U4 e asistată de AI și trebuie verificată de un om. Fișiere: `analysis/statistica/U1_U4_data_use.json`, `analysis/statistica/U4_AMIF_indicatori_rezultat.csv`.
+
+**Corectat pe 3 dec. 2026:** verificarea de mână a celor 24 de afirmații a arătat că regula rata „Conform EUROSTAT, în 2020 în RO au fost înregistrate 6155 cereri azil” (Programul AMIF), iar vechiul „INS 2” număra numele institutului oriunde în document. Regula acceptă acum și „conform/potrivit” urmat de un producător numit; pe eșantionul de 50 de propoziții dă același rezultat. Verificarea a fost asistată de AI.
 
 **Retras după a doua codare:** o regulă mai veche (v1) raporta 56% atribuire în 2021–2024 față de 8% în 2026–2030 (Fisher p < 10⁻⁹). Codarea manuală a 50 de propoziții aleatoare a arătat că rezultatul era un artefact:
 - toate cele 14 propoziții numărate de v1 ca „atribuite” erau câmpuri din planul de acțiune de forma *„Responsabil: MAI prin IGI”*, deci v1 față de codarea manuală dădea κ = 0;
@@ -143,7 +145,7 @@ Factorul din Background paper: „proportion of relevant national policy and pla
 - **Varianta strictă U+:** aceeași regulă, dar afirmația trebuie să-și numească și sursa.
 - **Exemple de codare:** „În 2025 au fost depuse 1.200 de cereri de azil (IGI)” = substanțial, cu sursă. „România găzduiește refugiați din Ucraina” = nesubstanțial. Un rând de plan de acțiune cu țintă și fără cifră = nesubstanțial.
 
-**Aplicarea pe România (4 documente, regula v2):** 3 din 4 documente conțin cel puțin o afirmație statistică, deci U = 75%. Doar Strategia 2026–2030 numește o sursă pentru vreuna, deci U+ = 25%. **Atenție:** regula v2 a fost ajustată pe aceleași 50 de propoziții pe care a fost verificată, iar a doua codare a fost asistată de AI. Sunt ilustrații până la codarea eșantionului uman nou (sarcina A).
+**Aplicarea pe România (4 documente, regula v2):** 3 din 4 documente conțin cel puțin o afirmație statistică, deci U = 75%. Strategia 2026–2030 și Programul AMIF numesc sursa pentru cel puțin una, deci U+ = 50%. **Atenție:** regula v2 a fost ajustată pe aceleași 50 de propoziții pe care a fost verificată, iar a doua codare a fost asistată de AI. Sunt ilustrații până la codarea eșantionului uman nou (sarcina A).
 
 ### 6.2 Data Production: ponderea surselor care permit identificarea
 

@@ -2,6 +2,12 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 42.5, after the source check of 3 December 2026.*
 
+## 2026-12-03 · Data Use: U+, U2 and U3 corrected
+- **Why.** A hand check of all 24 statistical statements, made after reading UNHCR's *Building indicators* criteria (AI-assisted), found two errors. The rule missed “Conform EUROSTAT, în 2020 în RO au fost înregistrate 6155 cereri azil” in the AMIF Programme. The earlier “INS 2, Eurostat 0” counted words anywhere in a document: INS appears in the 2026–2030 Strategy only in lists of institutions, and the case-sensitive count missed “EUROSTAT”.
+- **Corrected values.** U+ 25% → **50%** (2 of 4); U2 12.5% → **16.7%** (4 of 24: IGI 3, Eurostat 1); U3 8.3% → **4.2%** (1 of 24: Eurostat 1, INS 0). U, U1 and U4 do not change. “None cites Eurostat” was wrong and is removed everywhere.
+- **Rule.** `analysis/data_use_rules.py` also accepts “conform/potrivit” followed by a named producer; on the 50-sentence sample the result is the same (50 of 50), and the H6 comparison of the two strategies does not change. `pipeline.py` now counts citations inside statements (`eurostat_in_statements`, `ins_in_statements`) and mentions case-insensitively; `out/results.json` was corrected by hand, because the pipeline needs the source PDFs. The notebook's printed outputs predate the fix; a note under them gives the corrected figure.
+- **Updated:** the Data Use card (markdown, HTML, PDF, LaTeX), `5_BONUS_EXTENSION.md`, `ro/5_EXTENSIE_BONUS.md`, the analysis page, the laboratory page, the app, the notebook text, the codebooks, the full analyses and the extended rationale.
+
 ## 2026-12-03 · Data Use: U1 and U4 computed
 - **U1 statistical grounding = 3.8** statistical statements per 10,000 words (24 statements in 63,395 words; 0.5, 7.6, 4.6 and 0 by document). The statements are the same 24 found by `analysis/data_use_rules.py`.
 - **U4 monitoring link = 26.7%** (4 of 15): of the AMIF Programme's 15 result indicators, all with a 2029 target, 4 name a data source (SIMS 3, Eurostat 1). Only the AMIF Programme is covered: the 2021–2024 action plan has no target or data-source field, and the 2026–2030 plan (Annex 2) is not yet collected. The coding is AI-assisted; a human check is pending.

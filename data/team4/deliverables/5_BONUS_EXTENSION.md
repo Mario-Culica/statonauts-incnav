@@ -27,19 +27,21 @@ None of these is specific to dissemination. Below is how each transfers, what we
 - **U3 Official-statistics reliance**: share citing the national statistical system or Eurostat, rather than internal administrative counts.
 - **U4 Monitoring link**: share of action-plan targets that have a quantified indicator with a named data source.
 
-These statement-level measures describe *how well* statistics are used. The document-level ratio U (§6.1) answers the Background paper's factor, *whether* documents use them. Romania, four documents: **U2 = 3 of 24 statements (12.5%)**, **U3 = 2 of 24 (8.3%)**, all citing INS and none Eurostat. **U1 = 3.8** statistical statements per 10,000 words (24 in 63,395 words; by document 0.5, 7.6, 4.6 and 0). **U4 = 4 of 15 (26.7%)**: the AMIF Programme's 15 result indicators all have a 2029 target, but only 4 name a data source (SIMS 3, Eurostat 1); 3 say “national databases”, 2 cite transfer quotas, 1 is a note and 5 state that no data were identified. U4 covers the AMIF Programme only: the 2021–2024 action plan has no target or data-source field, and the 2026–2030 plan (Annex 2) is not yet collected. The U4 coding is AI-assisted and needs a human check. Files: `analysis/statistica/U1_U4_data_use.json`, `analysis/statistica/U4_AMIF_indicatori_rezultat.csv`.
+These statement-level measures describe *how well* statistics are used. The document-level ratio U (§6.1) answers the Background paper's factor, *whether* documents use them. Romania, four documents: **U2 = 4 of 24 statements (16.7%)**: 3 cite IGI and 1 cites Eurostat; **U3 = 1 of 24 (4.2%)**: Eurostat 1, INS 0. **U1 = 3.8** statistical statements per 10,000 words (24 in 63,395 words; by document 0.5, 7.6, 4.6 and 0). **U4 = 4 of 15 (26.7%)**: the AMIF Programme's 15 result indicators all have a 2029 target, but only 4 name a data source (SIMS 3, Eurostat 1); 3 say “national databases”, 2 cite transfer quotas, 1 is a note and 5 state that no data were identified. U4 covers the AMIF Programme only: the 2021–2024 action plan has no target or data-source field, and the 2026–2030 plan (Annex 2) is not yet collected. The U4 coding is AI-assisted and needs a human check. Files: `analysis/statistica/U1_U4_data_use.json`, `analysis/statistica/U4_AMIF_indicatori_rezultat.csv`.
 
 **Romania test (H6, corrected rule):**
 
 | Document | Statistical statements on FDP | Naming a source | Eurostat / INS citations |
 |---|---|---|---|
 | National Immigration Strategy 2021–2024 (Annex 1) | 1 | 0 | 0 / 0 |
-| National Immigration Strategy 2026–2030 (Annex 1) | 15 | 3 | 0 / 2 |
-| National AMIF Programme 2021–2027 (v2.0) | 8 | 0 | 0 / 0 |
+| National Immigration Strategy 2026–2030 (Annex 1) | 15 | 3 | 0 / 0 |
+| National AMIF Programme 2021–2027 (v2.0) | 8 | 1 | 1 / 0 |
 | AMIF performance report 2024 | 0 | 0 | 0 / 0 |
 
-- Across four documents, only 3 of 24 statistical statements say where the figure comes from (12.5%), and none cites Eurostat.
+- Across four documents, only 4 of 24 statistical statements say where the figure comes from (16.7%): three cite IGI, one cites Eurostat, none cites INS. INS appears in the 2026–2030 Strategy only in lists of institutions, never next to a figure.
 - With one statement in the 2021–2024 annex, the two strategies cannot be compared.
+
+**Corrected on 3 Dec 2026:** a hand check of all 24 statements found that the rule missed “Conform EUROSTAT, în 2020 în RO au fost înregistrate 6155 cereri azil” (AMIF Programme), and that the earlier “INS 2” counted the name of the institute anywhere in a document. The rule now also accepts “conform/potrivit” followed by a named producer; it gives the same result on the 50-sentence sample. This check was AI-assisted.
 
 **Withdrawn after second coding:** an initial rule reported 56% attribution in 2021–2024 against 8% in 2026–2030 (Fisher p < 10⁻⁹). Coding 50 random sentences by hand showed the result was an artefact:
 - all 14 sentences the initial rule counted as “attributed” were action-plan fields reading *“Responsabil: MAI prin IGI”*, so the initial rule vs hand coding gave κ = 0;
@@ -143,7 +145,7 @@ Background paper factor: “proportion of relevant national policy and planning 
 - **Strict variant U+:** the same rule, but the statement must also name its source.
 - **Coding examples:** “In 2025, 1,200 asylum applications were lodged (IGI)” = substantive, with source. “Romania hosts refugees from Ukraine” = not substantive. An action-plan row with a target and no figure = not substantive.
 
-**Romania application (4 documents, corrected rule):** 3 of 4 documents contain at least one statistical statement, so U = 75%. Only the 2026–2030 Strategy names a source for any of them, so U+ = 25%. **Caveat:** the corrected rule was tuned on the same 50 sentences it was checked on, and the second coding was AI-assisted. These are illustrations until the fresh human sample (lab task A) is coded.
+**Romania application (4 documents, corrected rule):** 3 of 4 documents contain at least one statistical statement, so U = 75%. The 2026–2030 Strategy and the AMIF Programme name a source for at least one, so U+ = 50%. **Caveat:** the corrected rule was tuned on the same 50 sentences it was checked on, and the second coding was AI-assisted. These are illustrations until the fresh human sample (lab task A) is coded.
 
 ### 6.2 Data Production: share of sources that allow identification
 

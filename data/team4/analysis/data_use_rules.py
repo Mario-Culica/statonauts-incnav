@@ -5,6 +5,8 @@ v1 counted any sentence with an FDP term and any number, and treated any mention
 Second coding of 50 sentences showed v1 was wrong: the 14 "attributed" sentences all matched
 "Responsabil: MAI prin IGI" (an action-plan field) and only 4 of 50 sentences were statistical statements.
 v2 below is validated on the same 50 coded sentences (see analysis/statistica/H6_esantion_dubla_codare.csv).
+3 Dec 2026: a hand check of all 24 statements found "Conform EUROSTAT, ..." (AMIF Programme) missed; the last SOURCE
+alternative ("conform/potrivit" + a named producer) was added. The 50-sentence sample gives the same result.
 """
 import re
 
@@ -17,7 +19,8 @@ SCAFFOLD = re.compile(r"Termen:|Responsabil:|Surse de finan|Indicator de monitor
 SOURCE = re.compile(r"\b(conform (datelor|statisticilor|informa[țţ]iilor|raport)|potrivit|sursa|surse(le)? de date|date(le)? (furnizate|publicate|statistice|raportate)|statisticil?e)\b.{0,80}"
                     r"(IGI|Inspectoratul|INS\b|Institutul Na[țţ]ional de Statistic|Eurostat|UNHCR|EUAA|OIM|IOM|ANOFM|Ministerul)|"
                     r"\b(IGI|INS|Eurostat|UNHCR|EUAA)\b.{0,30}\b(a|au)\s+(înregistrat|raportat|publicat|emis)|"
-                    r"la nivelul (structurilor .{0,40})?IGI au fost (înregistrate|emise|soluționate)", re.I)
+                    r"la nivelul (structurilor .{0,40})?IGI au fost (înregistrate|emise|soluționate)|"
+                    r"\b(conform|potrivit)\s+(EUROSTAT|INS|IGI|UNHCR|EUAA|OIM|IOM|ANOFM)\b", re.I)
 
 
 def split_sentences(text):

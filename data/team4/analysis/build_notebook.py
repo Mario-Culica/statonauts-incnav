@@ -936,12 +936,12 @@ md("The highest-value fixes are documentation and links, not new data collection
 
 md("## 29 · Bonus: extension to Data Use and Meaningful Participation")
 code(r"""
-du = pd.DataFrame(R["data_use"]).T[["stat_sentences", "attributed", "eurostat", "ins"]].astype(int)
+du = pd.DataFrame(R["data_use"]).T[["stat_sentences", "attributed", "eurostat_in_statements", "ins_in_statements"]].astype(int)
 du["share attributed"] = du.attributed / du.stat_sentences
 du["95% CI"] = [f"{a:.0%}–{b:.0%}" if n else "—" for (a, b), n in zip((wilson(k, max(n, 1)) for k, n in zip(du.attributed, du.stat_sentences)), du.stat_sentences)]
 display(du.rename(columns={"stat_sentences": "statistical statements", "attributed": "naming a source"}))
 a1, n1 = du.loc["SNI 2021–2024", ["attributed", "stat_sentences"]]; a2, n2 = du.loc["SNI 2026–2030", ["attributed", "stat_sentences"]]
-print(f"all four documents: {du.attributed.sum()} of {du.stat_sentences.sum()} statistical statements name a source ({du.attributed.sum() / du.stat_sentences.sum():.0%}); Eurostat cited {du.eurostat.sum()} times, INS {du.ins.sum()} times")
+print(f"all four documents: {du.attributed.sum()} of {du.stat_sentences.sum()} statistical statements name a source ({du.attributed.sum() / du.stat_sentences.sum():.0%}); statements citing Eurostat {du.eurostat_in_statements.sum()}, INS {du.ins_in_statements.sum()}")
 h6k = KAP["H6_data_use"]
 display(pd.DataFrame({"rule v1 · attributed": h6k["rule_v1_attributed_vs_coder2"], "rule v2 · statistical statement": h6k["rule_v2_statistical_vs_coder2"],
                       "rule v2 · attributed": h6k["rule_v2_attributed_vs_coder2"]}).T.rename_axis("automated rule vs coder 2 (50 sentences)"))
@@ -951,7 +951,7 @@ ax.barh(du.index, du["share attributed"] * 100, xerr=np.clip([(du["share attribu
 ax.set_xlabel("% of statistical statements naming a source (95% CI)"); ax.set_title("Data Use: how often policy documents say where their numbers come from"); plt.show()
 """)
 md(r"""
-**Data Use.** The national policy documents contain few statistical statements about displaced and stateless people: 24 across four documents. Only 3 name where the figure comes from, and none cites Eurostat.
+**Data Use.** The national policy documents contain few statistical statements about displaced and stateless people: 24 across four documents. Only 4 name where the figure comes from (IGI 3, Eurostat 1), and none cites INS. *Correction, 3 Dec 2026:* the printed outputs above predate a fix of the source rule; it had missed “Conform EUROSTAT, …” in the AMIF Programme and counted the words “Eurostat” and “INS” anywhere in a document (INS appears only in lists of institutions). Re-running the notebook gives 4 of 24.
 
 *Correction after second coding:* an earlier rule reported 56% attribution in the 2021–2024 strategy against 8% in the 2026–2030 one (Fisher p < 10⁻⁹). Second coding of 50 sentences showed it was an artefact. Every “attributed” sentence was an action-plan field, *“Responsabil: MAI prin IGI”*, and only 4 of the 50 were statistical statements. The corrected rule (`analysis/data_use_rules.py`) finds a single statistical statement in the 2021–2024 annex, so no comparison between the strategies is possible.
 
