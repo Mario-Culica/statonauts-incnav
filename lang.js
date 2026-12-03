@@ -1,6 +1,7 @@
 /* Statonauts · language switch EN / RO / UA.
    The pages are written in English; data/lang/ro.json and data/lang/uk.json map each English text to its translation.
-   Fully translated pages: Home, Key figures, Score a country, Daily observatory (and the menu and footer everywhere).
+   Fully translated pages: Home, Key figures, Score a country, Daily observatory (and the menu and footer everywhere);
+   the recoding form (recodare.html) also in Romanian, with its own text in the page.
    Other pages keep their English body and say so. The choice is remembered (localStorage) and can be set with ?lang=ro|uk|en. */
 (function () {
   'use strict';
@@ -65,7 +66,7 @@
     switcher();
     if (cur === 'en') return;
     document.documentElement.lang = cur;
-    if (FULL.indexOf(page) < 0) {
+    if (FULL.indexOf(page) < 0 && !(cur === 'ro' && page === 'recodare.html')) {
       var note = document.createElement('p'); note.className = 'lang-note'; note.lang = cur; note.textContent = NOTE[cur];
       var main = document.querySelector('main') || document.body; main.insertBefore(note, main.firstChild);
     }
