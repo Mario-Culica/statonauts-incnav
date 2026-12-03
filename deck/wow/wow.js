@@ -55,7 +55,7 @@
         var t = svgEl('text', { x: L + bw * b[0] / 100 + 16, y: y + b[2] + 26, class: 'val ' + b[1] + ' count', 'data-to': b[0] }, s); t.textContent = b[0];
       });
     });
-    $('#chChart').appendChild(s);
+    if ($('#chChart')) $('#chChart').appendChild(s);
   })();
 
   // ---------- 4 · method ----------
@@ -85,7 +85,7 @@
       t.textContent = f1(pct) + '%';
       var b = svgEl('text', { x: w, y: y + 42, class: 'ax', 'text-anchor': 'end' }, s); b.textContent = l.bits.toFixed(2) + ' bits';
     });
-    $('#lvChart').appendChild(s);
+    if ($('#lvChart')) $('#lvChart').appendChild(s);
   })();
 
   // ---------- discovery: IGI "asylum applications" file vs Eurostat (data/team4/analysis/out/results.json) ----------
@@ -122,7 +122,7 @@
       if (has) e.style.fillOpacity = (0.35 + 0.65 * Math.sqrt(vals[c.key] / max)).toFixed(2);
       var t = svgEl('title', {}, e); t.textContent = c.name + (has ? ': ' + fmt(vals[c.key]) : ': nothing published');
     });
-    $('#roMap').appendChild(s);
+    if ($('#roMap')) $('#roMap').appendChild(s);
     var top = keys.sort(function (a, b) { return vals[b] - vals[a]; }).slice(0, 2).map(function (k) { var c = W.counties.filter(function (x) { return x.key === k; })[0]; return (c ? c.name : k) + ' ' + fmt(vals[k]); });
     $('#mapN').textContent = keys.length + ' of 42'; $('#mapTop').textContent = top.join(', ');
   })();
@@ -152,7 +152,7 @@
       var t = svgEl('text', { x: X(p.p) + (right ? -24 : 24), y: Y(p.u) + (p.u > 0.95 ? -22 : 8), 'text-anchor': right ? 'end' : 'start', class: 'ref' + (warm ? ' warm' : '') }, s);
       t.textContent = (warm ? 'Eurostat practice: round to 5 · ' : /^full/.test(k) ? 'Full detail, cells of 1–4 published · ' : 'Suppress cells under 5 · ') + Math.round(100 * p.u) + '%';
     });
-    $('#frChart').appendChild(s);
+    if ($('#frChart')) $('#frChart').appendChild(s);
   })();
 
   // ---------- 10 · scale ----------
@@ -187,7 +187,7 @@
       svgEl('text', { x: X(m[0]) + (m[2] === 'start' ? 10 : 0), y: Y(P[m[0]]) + (below ? 52 : -24), 'text-anchor': m[2], class: 'milestone ms' }, s).textContent = m[1];
     });
     svgEl('text', { x: w - R, y: h - 8, class: 'ax', 'text-anchor': 'end' }, s).textContent = 'proposals applied, in order →';
-    $('#paChart').appendChild(s);
+    if ($('#paChart')) $('#paChart').appendChild(s);
   })();
 
   // ---------- where refugees look for information (UNHCR SEIS 2025, as on the language slide of the main deck) ----------
