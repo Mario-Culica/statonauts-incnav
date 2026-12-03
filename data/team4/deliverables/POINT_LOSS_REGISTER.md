@@ -15,7 +15,7 @@ Where a demanding judge could still take points off, what we have done and what 
 | R5 | Conceptual (25) | D1 overlaps with Production | decision tree and rule in `CODEBOOK.md` §5; for Romania S3/S4 are produced (sent to Eurostat) | done: said on the “what is scored” slide | — |
 | R6 | Robustness (35) | unknown evidence | unknown = 0.5 with bounds 35.1–36.0; Monte Carlo interval 19.2–51.4 | — | — |
 | R7 | Robustness (35) | no code for justified suppression | do-no-harm flag; codebook L2; task G | — | — |
-| R8 | Clarity (20) | pitch not timed | two decks with per-slide timings and speaker notes (full, 30 slides; short, 25 slides, recommended for 15 minutes) | **timed rehearsal** | team 👤 |
+| R8 | Clarity (20) | pitch not timed | 17-slide deck (EN and RO) and two extended decks (30 and 25 slides), all with per-slide timings and speaker notes | **timed rehearsal** | team 👤 |
 | R9 | Clarity (20) | H1 needed a clear figure | done: 22-month chart on the “trust” slide | — | — |
 | R10 | Robustness (35) | H3b not significant after Holm (p 0.077) | reported as not significant | — | — |
 | R11 | Reproducibility (20) | snapshot private (third-party PDFs) | SHA-256 manifest, URLs in `registru_surse.md` | — | — |

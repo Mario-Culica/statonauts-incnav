@@ -15,7 +15,7 @@ Unde un evaluator exigent ar putea încă să scadă puncte, ce am făcut și ce
 | R5 | Conceptual (25) | D1 se suprapune cu Production | arbore de decizie și regulă în `CODEBOOK.md` §5; pentru România S3/S4 sunt produse (trimise la Eurostat) | făcut: spus pe slide-ul „ce se notează” | — |
 | R6 | Robustețe (35) | dovezile necunoscute (metoda anterioară le nota 0 după reîncercare) | acum: necunoscut = 0,5, cu limitele 35,1–36,0; interval Monte Carlo 19,2–51,4 (metoda anterioară: 39,7–58,8, limitele 48,7–51,0) | — | — |
 | R7 | Robustețe (35) | niciun cod pentru suprimarea justificată | semnalul de protecție; codebook L2; sarcina G | — | — |
-| R8 | Claritate (20) | prezentarea necronometrată | două variante cu timpi pe slide și note pentru vorbitor (completă, 30 de slide-uri; scurtă, 25, recomandată pentru 15 minute) | **repetiție cronometrată** | echipa 👤 |
+| R8 | Claritate (20) | prezentarea necronometrată | deck de 17 slide-uri (EN și RO) și două variante extinse (30 și 25 de slide-uri), toate cu timpi pe slide și note pentru vorbitor | **repetiție cronometrată** | echipa 👤 |
 | R9 | Claritate (20) | H1 avea nevoie de o figură clară | făcut: graficul pe 22 de luni pe slide-ul „încredere” | — | — |
 | R10 | Robustețe (35) | H3b nesemnificativ după Holm (p 0,077) | raportat ca nesemnificativ | — | — |
 | R11 | Reproductibilitate (20) | instantaneul privat (PDF-uri ale unor terți) | manifest SHA-256, URL-urile în `registru_surse.md` | — | — |
