@@ -1,0 +1,386 @@
+{
+  "ancestors": [
+    {
+      "name": "home",
+      "code": "",
+      "childrenUrl": "context",
+      "comment": null,
+      "url": "context"
+    },
+    {
+      "name": "A. STATISTICA SOCIALA",
+      "code": "1",
+      "childrenUrl": "context",
+      "comment": null,
+      "url": "context"
+    },
+    {
+      "name": "POPULATIE SI STRUCTURA DEMOGRAFICA <a href=\"https://insse.ro/cms/ro/comunicate-de-presa-view?field_categorie_value_i18n%5B%5D=15&field_cuvinte_cheie_value=&created=All&items_per_page=10\" target=\"_blank\">Comunicate de presa</a>",
+      "code": "10",
+      "childrenUrl": "context",
+      "comment": null,
+      "url": "context"
+    },
+    {
+      "name": "POPULATIA REZIDENTA",
+      "code": "1010",
+      "childrenUrl": "context",
+      "comment": null,
+      "url": "context"
+    }
+  ],
+  "matrixName": "Populatia rezidenta la 1 ianuarie pe grupe de varste, sexe si indicele dezvoltarii umane al tarii de cetatenie",
+  "periodicitati": [
+    "Anuala"
+  ],
+  "surseDeDate": [
+    {
+      "nume": "Populatia rezidenta a Romaniei (la 1 ianuarie si 1 iulie) <<4057>>",
+      "tip": "Surse statistice (INS)",
+      "linkNumber": 4057,
+      "codTip": 1
+    }
+  ],
+  "definitie": "Populatia rezidenta reprezinta totalitatea persoanelor cu cetatenie romana, straini si fara cetatenie, care au resedinta obisnuita pe teritoriul Romaniei.\r\nResedinta obisnuita reprezinta locul in care o persoana isi petrece in mod obisnuit perioada zilnica de odihna, fara a tine seama de absentele temporare pentru recreere, vacante, vizite la prieteni si rude, afaceri, tratamente medicale sau pelerinaje religioase. Resedinta obisnuita poate sa fie aceeasi cu domiciliul sau poate sa difere, in cazul persoanelor care aleg sa-si stabileasca resedinta obisnuita in alta localitate decat cea de domiciliu din tara sau strainatate.\r\nSe considera ca isi au resedinta obisnuita intr-o zona geografica specifica doar persoanele care au locuit la resedinta obisnuita o perioada neintrerupta de cel putin 12 luni inainte de momentul de referinta.\r\nIn populatia rezidenta sunt incluse persoanele care au imigrat in Romania, dar sunt excluse persoanele care au emigrat din Romania.",
+  "metodologie": "Sursa datelor o constituie cercetarea statistica privind populatia rezidenta a Romaniei.\nIndicatorii privind populatia rezidenta au fost construiti utilizand date prelucrate din surse administrative, date primite de la institutele nationale de statistica ale Spaniei si Italiei, baza de date a Eurostat privind populatia si migratia internationala si rezultatele unui model econometric bazat pe tehnici de estimare pe domenii mici in vederea dimensionarii componentei de migratie internationala.\nVarsta este exprimata in ani impliniti (de exemplu, o persoana avand varsta de 24 ani si 11 luni este considerata ca avand varsta de 24 ani).\nIncepand cu RPL 2011, numarul populatiei rezidente a fost estimat in conformitate cu criteriul resedintei obisnuite utilizand metoda componentelor.\nIndicele Dezvoltarii Umane (IDU) este o masura sintetica a realizarilor medii in dimensiunile-cheie ale dezvoltarii umane: o viata lunga si sanatoasa, nivelul de cunostinte si un nivel de trai decent. IDU reprezinta media geometrica a indicilor normalizati pentru fiecare dintre cele trei dimensiuni.\nCetatenia desemneaza legatura juridica specifica dintre un individ si statul sau, dobandita prin nastere sau naturalizare - fie prin declaratie, optiune, casatorie sau alte mijloace, in conformitate cu legislatia nationala.\n\n<a href=\"https://insse.ro/cms/files/Rapoarte%20de%20calitate/populatie/Populatia-rezidenta-si-migratia-internationala-la-1ianuarie.pdf\" target=\"_blank\"> Raport de metadate si calitate </a>\n",
+  "ultimaActualizare": "19-10-2026",
+  "observatii": "Datele sunt disponibile incepand cu anul 2014.\r\nIn scopul realizarii de comparatii internationale, se va utiliza numai populatia rezidenta care se calculeaza conform regulamentelor europene (Regulamentul nr. 1260/2013 al Parlamentului European si al Consiliului privind statisticile europene pe demografie si Regulamentul nr. 205/2014 al Comisiei de implementare a Regulamentului nr. 1260/2013 privind statisticile europene pe demografie referitor la defalcare date, termene, revizuiri de date).\r\nIn scopuri nationale, se poate utiliza populatia dupa domiciliu, aceasta fiind necesara in special pentru cerintele impuse de legislatia nationala (Legea nr. 273/ 2006 privind finantele publice locale, cu modificarile si completarile ulterioare, OUG nr. 63/2010 pentru modificarea si completarea Legii nr. 273/2006 privind finantele publice locale, precum si pentru stabilirea unor masuri financiare, Hotararea nr. 410/1991 privind stabilirea categoriei judetelor, municipiilor si oraselor).\r\n\r\nDatele statistice sunt revizuite in mod constant, conform politicii de revizuire a datelor.\r\nAstfel, datele aferente anului 2023 au fost modificate si sunt de tip \"revizuit\".\r\nDatele anterioare anului 2023 nu vor mai fi revizuite.",
+  "persoaneResponsabile": null,
+  "dimensionsMap": [
+    {
+      "options": [
+        {
+          "label": "Total",
+          "nomItemId": 8023,
+          "offset": 1,
+          "parentId": null
+        },
+        {
+          "label": "0-  4 ani",
+          "nomItemId": 8024,
+          "offset": 2,
+          "parentId": null
+        },
+        {
+          "label": "5-  9 ani",
+          "nomItemId": 8025,
+          "offset": 3,
+          "parentId": null
+        },
+        {
+          "label": "10-14 ani",
+          "nomItemId": 8026,
+          "offset": 4,
+          "parentId": null
+        },
+        {
+          "label": "15-19 ani",
+          "nomItemId": 8027,
+          "offset": 5,
+          "parentId": null
+        },
+        {
+          "label": "20-24 ani",
+          "nomItemId": 8028,
+          "offset": 6,
+          "parentId": null
+        },
+        {
+          "label": "25-29 ani",
+          "nomItemId": 8029,
+          "offset": 7,
+          "parentId": null
+        },
+        {
+          "label": "30-34 ani",
+          "nomItemId": 8030,
+          "offset": 8,
+          "parentId": null
+        },
+        {
+          "label": "35-39 ani",
+          "nomItemId": 8031,
+          "offset": 9,
+          "parentId": null
+        },
+        {
+          "label": "40-44 ani",
+          "nomItemId": 8032,
+          "offset": 10,
+          "parentId": null
+        },
+        {
+          "label": "45-49 ani",
+          "nomItemId": 8033,
+          "offset": 11,
+          "parentId": null
+        },
+        {
+          "label": "50-54 ani",
+          "nomItemId": 8034,
+          "offset": 12,
+          "parentId": null
+        },
+        {
+          "label": "55- 59 ani",
+          "nomItemId": 8035,
+          "offset": 13,
+          "parentId": null
+        },
+        {
+          "label": "60-64 ani",
+          "nomItemId": 8036,
+          "offset": 14,
+          "parentId": null
+        },
+        {
+          "label": "65-69 ani",
+          "nomItemId": 8037,
+          "offset": 15,
+          "parentId": null
+        },
+        {
+          "label": "70-74 ani",
+          "nomItemId": 8038,
+          "offset": 16,
+          "parentId": null
+        },
+        {
+          "label": "75-79 ani",
+          "nomItemId": 8039,
+          "offset": 17,
+          "parentId": null
+        },
+        {
+          "label": "80-84 ani",
+          "nomItemId": 8040,
+          "offset": 18,
+          "parentId": null
+        },
+        {
+          "label": "85 ani si peste",
+          "nomItemId": 8041,
+          "offset": 19,
+          "parentId": null
+        }
+      ],
+      "dimCode": 1,
+      "label": "Grupe de varsta "
+    },
+    {
+      "options": [
+        {
+          "label": "Total ",
+          "nomItemId": 105,
+          "offset": 1,
+          "parentId": null
+        },
+        {
+          "label": "Masculin ",
+          "nomItemId": 106,
+          "offset": 2,
+          "parentId": null
+        },
+        {
+          "label": "Feminin ",
+          "nomItemId": 107,
+          "offset": 3,
+          "parentId": null
+        }
+      ],
+      "dimCode": 2,
+      "label": "Sexe"
+    },
+    {
+      "options": [
+        {
+          "label": "Total",
+          "nomItemId": 105315,
+          "offset": 1,
+          "parentId": null
+        },
+        {
+          "label": "Cetatenia romana",
+          "nomItemId": 105335,
+          "offset": 2,
+          "parentId": null
+        },
+        {
+          "label": "Cetatenia unui alt stat membru",
+          "nomItemId": 105336,
+          "offset": 3,
+          "parentId": null
+        },
+        {
+          "label": "Cetatenia unei tari care nu este membra a UE, din care:",
+          "nomItemId": 105337,
+          "offset": 4,
+          "parentId": null
+        },
+        {
+          "label": " - EFTA",
+          "nomItemId": 105338,
+          "offset": 5,
+          "parentId": null
+        },
+        {
+          "label": " - Tari candidate",
+          "nomItemId": 105339,
+          "offset": 6,
+          "parentId": null
+        },
+        {
+          "label": " - Alte tari non-UE, din care:",
+          "nomItemId": 105340,
+          "offset": 7,
+          "parentId": null
+        },
+        {
+          "label": " -- Tari non-UE cel mai inalt dezvoltate",
+          "nomItemId": 105341,
+          "offset": 8,
+          "parentId": null
+        },
+        {
+          "label": " -- Tari non-UE inalt dezvoltate",
+          "nomItemId": 105342,
+          "offset": 9,
+          "parentId": null
+        },
+        {
+          "label": " -- Tari non-UE mediu dezvoltate",
+          "nomItemId": 105343,
+          "offset": 10,
+          "parentId": null
+        },
+        {
+          "label": " -- Tari non-UE putin dezvoltate",
+          "nomItemId": 105344,
+          "offset": 11,
+          "parentId": null
+        },
+        {
+          "label": "Apatrid",
+          "nomItemId": 105345,
+          "offset": 12,
+          "parentId": null
+        },
+        {
+          "label": "Necunoscuta",
+          "nomItemId": 105346,
+          "offset": 13,
+          "parentId": null
+        }
+      ],
+      "dimCode": 3,
+      "label": "Grupe mari de tara de cetatenie"
+    },
+    {
+      "options": [
+        {
+          "label": "Anul 2014",
+          "nomItemId": 4703,
+          "offset": 1,
+          "parentId": null
+        },
+        {
+          "label": "Anul 2015",
+          "nomItemId": 4722,
+          "offset": 2,
+          "parentId": null
+        },
+        {
+          "label": "Anul 2016",
+          "nomItemId": 4741,
+          "offset": 3,
+          "parentId": null
+        },
+        {
+          "label": "Anul 2017",
+          "nomItemId": 4760,
+          "offset": 4,
+          "parentId": null
+        },
+        {
+          "label": "Anul 2018",
+          "nomItemId": 4779,
+          "offset": 5,
+          "parentId": null
+        },
+        {
+          "label": "Anul 2019",
+          "nomItemId": 4798,
+          "offset": 6,
+          "parentId": null
+        },
+        {
+          "label": "Anul 2020",
+          "nomItemId": 4817,
+          "offset": 7,
+          "parentId": null
+        },
+        {
+          "label": "Anul 2021",
+          "nomItemId": 4836,
+          "offset": 8,
+          "parentId": null
+        },
+        {
+          "label": "Anul 2022",
+          "nomItemId": 4855,
+          "offset": 9,
+          "parentId": null
+        },
+        {
+          "label": "Anul 2023",
+          "nomItemId": 4874,
+          "offset": 10,
+          "parentId": null
+        },
+        {
+          "label": "Anul 2024",
+          "nomItemId": 4893,
+          "offset": 11,
+          "parentId": null
+        },
+        {
+          "label": "Anul 2025",
+          "nomItemId": 4912,
+          "offset": 12,
+          "parentId": null
+        }
+      ],
+      "dimCode": 4,
+      "label": "Ani"
+    },
+    {
+      "options": [
+        {
+          "label": "Numar persoane",
+          "nomItemId": 9685,
+          "offset": 1,
+          "parentId": null
+        }
+      ],
+      "dimCode": 5,
+      "label": "UM: Numar persoane"
+    }
+  ],
+  "intrerupere": null,
+  "continuareSerie": null,
+  "details": {
+    "nomJud": 0,
+    "nomLoc": 0,
+    "matMaxDim": 5,
+    "matUMSpec": 0,
+    "matSiruta": 0,
+    "matCaen1": 0,
+    "matCaen2": 0,
+    "matRegJ": 0,
+    "matCharge": 0,
+    "matViews": 0,
+    "matDownloads": 0,
+    "matActive": 1,
+    "matTime": 4
+  }
+}

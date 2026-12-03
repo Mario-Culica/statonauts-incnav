@@ -1,7 +1,7 @@
 # Analiza completă: EDA, statistică, machine learning și NLP
 **UNHCR Datathon 2026 · Statonauts (echipa 4) · IncNav – Data Dissemination · România**
 
-> **Structura indicatorilor.** Scorul vine din 3 indicatori: I1 Disponibilitate și găsire (D1, D7) 58,4 · I2 Format deschis și documentat (D2, D5, D6) 45,2 · I3 Actualitate și detaliu (D3, D4) 48,4. Analiza de mai jos lucrează pe cele 7 componente D1–D7; scorul de 49,8 e media lor. Diagnosticul (canal C1–C4, limbă C5) nu intră în scor.
+> **Structura indicatorilor.** Scorul vine din 3 indicatori: I1 Disponibilitate și găsire (D1, D7) 66,7 · I2 Format deschis și documentat (D2, D5, D6) 45,2 · I3 Actualitate și detaliu (D3, D4) 48,4. Analiza de mai jos lucrează pe cele 7 componente D1–D7; scorul de 49,8 e media lor. Diagnosticul (canal C1–C4, limbă C5) nu intră în scor.
 
 Date accesate pe 24.11.2026. Totul se reconstruiește cu o singură comandă:
 ```bash
@@ -352,7 +352,7 @@ Am rulat 12 căutări pe care le-ar face un utilizator și am notat poziția pri
 - D3 e plafonat la D1, ca în ODIN: actualitatea nu poate depăși disponibilitatea. Fără plafon, scorul ar fi 54,6.
 - Monte Carlo: P(high sau peste) = 0,50, cu intervalul 90% de [39,7; 58,8] (motorul aplicației, valoarea folosită peste tot; pipeline.py dă 58,9 cu alt generator aleator). Fără plafon: 0,68 și [41,5; 69,2]. Intervalul e de incertitudine metodologică, nu un interval de încredere statistic.
 - **Date noi (a doua recoltare):**
-  - Eurostat **migr_pop1ctz** arată că INS transmite anual numărul de apatrizi (268–319; 297 la 1.1.2022), dar nu îl publică în TEMPO. Avem deci trei cifre oficiale (61 / 297 / 316) și o nouă verificare, C13 (INS vs INS).
+  - Eurostat **migr_pop1ctz** arată că INS transmite anual numărul de apatrizi (268–319; 297 la 1.1.2022), și îl publică în TEMPO (matricea POP105B, găsită la verificarea surselor din 3 decembrie 2026). Avem deci trei cifre oficiale (61 / 297 / 316) și o nouă verificare, C13 (INS vs INS).
   - **migr_resvalid** completează S4: 4.594 de permise valabile pentru refugiați și protecție subsidiară la finalul lui 2025.
   - **migr_asyunaa** adaugă minorii neînsoțiți.
   - **Demografia UNHCR** adaugă sexul și vârsta (grupe nestandard).

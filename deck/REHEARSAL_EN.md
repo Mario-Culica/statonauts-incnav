@@ -5,7 +5,7 @@ Open `deck/en/index.html` and press “Speaker notes”. Time every rehearsal. T
 | # | Slide | Time | Key sentence |
 |---|---|---|---|
 | 1 | Cover | 0:00–0:45 | Who we are and which dimension we chose |
-| 2 | Hook | 0:45–2:00 | “35.5 out of 100. The system is built for Eurostat.” |
+| 2 | Hook | 0:45–2:00 | “42.5 out of 100. The system is built for Eurostat.” |
 | 3 | What UNHCR asks | 2:00–3:00 | What the Task Outline asks: open format, timeliness, disaggregation |
 | 4 | The EGRISS basket | 3:00–4:00 | 6 core statistics, plus 13 in the diagnostic basket |
 | 5 | The method | 4:00–5:30 | 3 indicators (I1 = D1, D7; I2 = D2, D5, D6; I3 = D3, D4); one defect, one component; each release credited for the share of the population it covers |
@@ -17,7 +17,7 @@ Open `deck/en/index.html` and press “Speaker notes”. Time every rehearsal. T
 | 11 | Language | 9:50–10:15 | 0 of 7, and we gave the results back in Ukrainian |
 | 12 | Scale | 10:15–11:00 | 31 countries, automatically on the international channel |
 | 13 | AI | 11:00–11:30 | Demo: “What data does Timiș have?” |
-| 14 | Robustness | 11:30–12:30 | 19.2–51.4; “low” in 93% of the scenarios; said openly |
+| 14 | Robustness | 11:30–12:30 | 29.2–58.6; “low” in 93% of the scenarios; said openly |
 | 15 | Recommendations | 12:30–13:45 | “One line in the National Statistical Programme”, no new data |
 | 16 | Close | 13:45–15:00 | “The data exist. They just need to reach home.” |
 | 17 | Demo backup | — | Only if the live demo fails |
@@ -31,7 +31,7 @@ Open `deck/en/index.html` and press “Speaker notes”. Time every rehearsal. T
 
 ## Likely jury questions
 
-**“Why 35.5?” (the prepared answer, say it as it is)** Because Romania releases at home only part of what it produces, and a release gets credit only for the share of the population it covers. Four of the six core statistics have a national release; pending applications and the stock of protection holders are produced and sent to Eurostat, but not published in Romania. The releases that exist cover only part of the population: the open asylum sheet counts Ukrainian applicants only (38.5% of all applications), and the temporary-protection sheet counts permits issued, not the people under protection. Timeliness and detail are the weakest part (I3 11.4): decisions appear once a year in a PDF, and there are no county or disability breakdowns.
+**“Why 42.5?” (the prepared answer, say it as it is)** Because Romania releases at home only part of what it produces, and a release gets credit only for the share of the population it covers. Four of the six core statistics have a national release; pending applications and the stock of protection holders are produced and sent to Eurostat, but not published in Romania. The releases that exist cover only part of the population: the open asylum sheet counts Ukrainian applicants only (38.5% of all applications), and the temporary-protection sheet counts permits issued, not the people under protection. Timeliness and detail are the weakest part (I3 23.9): decisions appear once a year in a PDF, and there are no county or disability breakdowns.
 
 **“Who vouches for the hand-coded scores?”** Every code links to its archived evidence, and the codes are labelled as AI-assisted wherever they appear. The Task Outline treats our outputs as exploratory inputs for UNHCR's later review and validation; the Validation Lab in the app is ready for that step. Do not quote an agreement figure: none has been measured.
 
@@ -55,6 +55,6 @@ Open `deck/en/index.html` and press “Speaker notes”. Time every rehearsal. T
 
 **“Where do we find each criterion of the grid?”** In `juriu.html`: every question of the official grid, with the answer and the link to the evidence.
 
-**“What is IncNav-X?” (annex, only if asked)** The score measures whether the figures exist. IncNav-X measures whether people can find, reuse and read them correctly. Example: the “asylum applications” sheet actually counts Ukrainians, except in July–August 2026; the observatory saw the change in the month of release. The access figures come from a model, not from tests with users; the test is ready, without participants. The headline score stays 35.5.
+**“What is IncNav-X?” (annex, only if asked)** The score measures whether the figures exist. IncNav-X measures whether people can find, reuse and read them correctly. Example: the “asylum applications” sheet actually counts Ukrainians, except in July–August 2026; the observatory saw the change in the month of release. The access figures come from a model, not from tests with users; the test is ready, without participants. The headline score stays 42.5.
 
 **“Does your simulator use made-up costs?”** Yes, they are hypothetical and declared as such, with ranges. The conclusion holds across 400 cost draws: correct definitions (P1) appear in every optimal plan.

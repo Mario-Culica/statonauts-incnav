@@ -9,7 +9,7 @@ Istoricul versiunilor (toate sunt păstrate; niciuna nu a fost ștearsă):
 | v1 | 24 nov. | 49,8 | media celor 7 componente, D3 plafonat la D1 | `team4-engine.js`, fiecare raport v1 |
 | v2 | 30 nov. | 45,7 | un defect = o componentă, 3 indicatori | CHANGELOG |
 | v2.1 | 1 dec. | 43,7 | D6 pe 6 locuri fixe; necunoscut = 0,5 | `METHODOLOGY_AUDIT_V2_1_arhiva.md` |
-| **v2.2** | 1 dec. | **35,5** | publicările ponderate cu acoperirea populației; praguri de întârziere pe periodicitate; regula S7 pentru persoanele strămutate intern | acest document |
+| **v2.2** | 1 dec. | **42,5** | publicările ponderate cu acoperirea populației; praguri de întârziere pe periodicitate; regula S7 pentru persoanele strămutate intern | acest document |
 
 **Cod și teste.**
 - Scripturi: `analysis/v2/metodologie_v2.py` (Python) și `team4-engine-v2.js` (browser). Ambele citesc `analysis/v2/coduri_v2.json`, iar `reproducere.html` verifică că dau rezultate identice.
@@ -45,7 +45,7 @@ Nimic nu a fost adăugat pentru complexitate. Fiecare schimbare de regulă din v
 | dovezi insuficiente | necunoscut: mijlocul intervalului, 0,5, cu limitele 0 și 1 |
 
 **Statisticile nepublicate, pe țări:**
-- **România:** S3 și S4 produse, nepublicate.
+- **România:** S3 produsă, nepublicată (S4 a fost găsită într-un comunicat IGI la verificarea surselor din 3 decembrie 2026).
 - **Bulgaria:** S3 produsă, nepublicată; la S4 și S5 producția nu e verificată.
 - **Polonia:** S3 produsă, nepublicată.
 
@@ -213,17 +213,17 @@ Toate argumentele folosesc formulele din §2, cu o valoare fixă u ∈ [0, 1] pe
 
 | | România | Bulgaria* | Polonia* |
 |---|---|---|---|
-| D1 · D2 · D3 · D4 | 66,7 · 18,9 · 12,5 · 10,3 | 50,0 · 16,7 · 32,6 · 20,0 | 83,3 · 62,5 · 46,5 · 41,7 |
+| D1 · D2 · D3 · D4 | 83,3 · 18,9 · 33,3 · 14,4 | 50,0 · 16,7 · 32,6 · 20,0 | 83,3 · 62,5 · 46,5 · 41,7 |
 | D5 · D6 · D7 | 58,3 · 33,3 · 50,0 | 50,0 · 91,7 · 50,0 | 83,3 · 91,7 · 80,0 |
-| I1 · I2 · I3 | 58,4 · 36,8 · 11,4 | 50,0 · 52,8 · 26,3 | 81,7 · 79,2 · 44,1 |
-| **Scorul v2.2** | **35,5** | **43,0** | **68,3** |
-| interval 90% (20.000 de extrageri) · P(≥ 50) | 19,2–51,4 · 0,07 | 31,9–51,3 · 0,11 | 52,0–80,5 · 0,97 |
-| limitele pentru necunoscute | 35,1–36,0 | 42,1–44,0 | 64,2–72,5 |
+| I1 · I2 · I3 | 66,7 · 36,8 · 23,9 | 50,0 · 52,8 · 26,3 | 81,7 · 79,2 · 44,1 |
+| **Scorul v2.2** | **42,5** | **43,0** | **68,3** |
+| interval 90% (20.000 de extrageri) · P(≥ 50) | 29,2–58,6 · 0,21 | 32,1–51,3 · 0,11 | 52,0–80,4 · 0,97 |
+| limitele pentru necunoscute | 40,6–44,3 | 42,1–44,0 | 64,2–72,5 |
 | v2.1 · v1 | 43,7 · 49,8 | 43,0 · 53,4 | 68,3 · 76,5 |
 
 \* Coduri preliminare, asistate de AI. Și codurile pe statistică ale României sunt extrase cu asistență AI din fișierele arhivate. **Niciunul nu a fost încă verificat de doi oameni.**
 
-**De ce a scăzut România de la 43,7 la 35,5.**
+**De ce a scăzut România de la 43,7 la 35,5** (înainte de verificarea surselor din 3 decembrie 2026, care a dus-o la 42,5)**.**
 - v2.1 credita foile CA și PT ca și cum ar acoperi tot S1 și tot S5. Nu le acoperă: 38,5%, respectiv 0% (§2).
 - Publicările structurate ale Bulgariei și Poloniei acoperă toată populația, deci scorurile lor nu se schimbă.
 - E corectarea unei erori de validitate, făcută după ce un scenariu adversarial a scos-o la iveală („fișiere perfecte pentru 2% din populație” ieșeau mari în v2.1). Nu e o ajustare.
@@ -232,15 +232,15 @@ Toate argumentele folosesc formulele din §2, cu o valoare fixă u ∈ [0, 1] pe
 
 | | Media | Interval 90% | P(diferență > 0) |
 |---|---|---|---|
-| România − Bulgaria | −7,5 | −14,8 până la 3,0 | 0,13 |
-| Polonia − România | 32,8 | 25,9 până la 39,7 | 1,00 |
+| România − Bulgaria | −0,5 | −11,1 până la 11,0 | 0,45 |
+| Polonia − România | 25,9 | 17,0 până la 36,9 | 1,00 |
 | Polonia − Bulgaria | 25,3 | 19,3 până la 30,2 | 1,00 |
 
 - Polonia e clar peste celelalte două țări.
-- România e probabil sub Bulgaria (87% din scenarii), dar intervalul include 0, deci **nu le ordonăm**.
+- România și Bulgaria sunt practic la egalitate (România e sub în 55% din scenarii); intervalul include 0, deci **nu le ordonăm**.
 - Incertitudinea de codare nu e inclusă: Bulgaria și Polonia sunt preliminare.
 
-**Calea de politici (România, 18 propuneri):** 12 propuneri → 86,3; 14 → 92,7; toate 18 → 100. Calea completă: 38,3, 42,2, 49,6, 57,0, 66,3, 69,7, 73,0, 74,9, 77,8, 81,0, 82,7, 86,3, 91,8, 92,7, 96,3, 97,4, 98,1, 100,0.
+**Calea de politici (România, 18 propuneri):** 12 propuneri → 87,0; 14 → 93,4; toate 18 → 100. Calea completă: 45,3, 49,1, 51,7, 59,1, 68,4, 71,7, 75,1, 76,9, 79,9, 81,7, 83,4, 87,0, 92,5, 93,4, 97,0, 98,1, 98,1, 100,0.
 - Propunerea 2 (publicarea cererilor pentru toate cetățeniile) și propunerea 5 (publicarea stocului de protecție temporară, declarat ca stoc) ridică acoperirea la 1.
 - Eurostat primește deja deciziile, cererile în curs și protecția temporară pe cetățenie, sex și vârstă. Stocul de protecție (`migr_resvalid`) are doar cetățenia, deci sexul și vârsta ar fi acolo tabulări noi. Vârsta apatrizilor nu a fost verificată.
 
@@ -255,21 +255,21 @@ Toate argumentele folosesc formulele din §2, cu o valoare fixă u ∈ [0, 1] pe
 
 | | Media celor 3 (principal) | Geometrică | Mazziotta–Pareto | Minimul |
 |---|---|---|---|---|
-| România | 35,5 | 29,0 | 25,1 | 11,4 |
+| România | 42,5 | 38,9 | 34,9 | 23,9 |
 | Bulgaria | 43,0 | 41,1 | 39,7 | 26,3 |
 | Polonia | 68,3 | 65,8 | 64,0 | 44,1 |
 
 - **Aceeași ordine după fiecare regulă:** Polonia > Bulgaria > România.
-- **Profilul neuniform al României:** I1 58,4 față de I3 11,4. De aceea, regulile care limitează compensarea scad cel mai mult România (Mazziotta–Pareto −10,4, față de −3,3 pentru Bulgaria). Media aritmetică rămâne rezultatul principal, pentru transparență, și e regula *cea mai favorabilă* României.
+- **Profilul neuniform al României:** I1 66,7 față de I3 23,9. De aceea, regulile care limitează compensarea scad cel mai mult România (Mazziotta–Pareto −10,4, față de −3,3 pentru Bulgaria). Media aritmetică rămâne rezultatul principal, pentru transparență, și e regula *cea mai favorabilă* României.
 
 **Indicii Sobol de efect total** (N = 4.096 pe matrice):
 
 | Sursa | România | Bulgaria | Polonia |
 |---|---|---|---|
-| ponderile indicatorilor | 0,90 | 0,66 | 0,79 |
-| selecția statisticilor | 0,07 | 0,32 | 0,11 |
+| ponderile indicatorilor | 0,87 | 0,66 | 0,79 |
+| selecția statisticilor | 0,09 | 0,32 | 0,11 |
 | valoarea unui cod „parțial” | 0,01 | 0,02 | 0,03 |
-| valorile necunoscute | 0,00 | 0,01 | 0,07 |
+| valorile necunoscute | 0,02 | 0,01 | 0,07 |
 | selecția locurilor D6 | 0,01 | 0,01 | 0,00 |
 | pragurile de întârziere · toleranța D6 | 0,00 | 0,00 | 0,00 |
 

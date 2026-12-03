@@ -1,5 +1,5 @@
 {
- "versiune": "IncNav-X prototip · 01.12.2026 · scorul principal rămâne v2.2 (România 35,5)",
+ "versiune": "IncNav-X prototip · 01.12.2026 · scorul principal rămâne v2.2 (România 42,5)",
  "statusuri": {
   "empirical": "calculat din dovezi reale arhivate",
   "ai_assisted": "codat sau etichetat cu asistență AI; neverificat de oameni",
@@ -14,29 +14,29 @@
  "teza": "Statisticile publicate nu înseamnă, automat, incluziune statistică efectivă.",
  "tari": {
   "RO": {
-   "S_v2.2": 35.5,
-   "U_model": 0.7,
-   "SII": 79.0,
+   "S_v2.2": 42.5,
+   "U_model": 2.0,
+   "SII": 62.0,
    "SII_limite": [
-    79.0,
-    79.0
+    62.0,
+    74.0
    ],
    "gap": {
-    "disponibilitate_nominala": 66.7,
-    "acoperire_ajustata": 66.7,
-    "acces_efectiv_model (până la reutilizare)": 16.8,
-    "interpretat_corect_model": 0.7,
-    "decalaj_total": 66.0,
+    "disponibilitate_nominala": 83.3,
+    "acoperire_ajustata": 83.3,
+    "acces_efectiv_model (până la reutilizare)": 20.7,
+    "interpretat_corect_model": 2.0,
+    "decalaj_total": 81.3,
     "P_conditionat": {
-     "A disponibil": 0.66,
-     "Cov acoperă populația": 0.7238,
+     "A disponibil": 0.83,
+     "Cov acoperă populația": 0.7322,
      "F găsibil": 0.5,
-     "Acc accesibil": 0.8366,
-     "R reutilizabil": 0.8415,
-     "T la zi": 0.1635,
+     "Acc accesibil": 0.8222,
+     "R reutilizabil": 0.8282,
+     "T la zi": 0.3927,
      "C interpretat corect": 0.25
     },
-    "blocaj_dominant": "T la zi",
+    "blocaj_dominant": "C interpretat corect",
     "status": "model pe coduri; probabilitățile nu sunt calibrate pe utilizatori (pending_validation)"
    }
   },
@@ -259,6 +259,7 @@
    "A05 → doar disponibilitate",
    "A05 → doar format",
    "A05 → v2.1 (fără acoperire)",
+   "A06 → doar format",
    "A06 → v2.1 (fără acoperire)",
    "A07 → metadate prezente",
    "A09 → doar format",
@@ -270,25 +271,25 @@
    "redus": {
     "S": {
      "plan": [
-      3,
+      2,
       4,
       5,
       13
      ],
-     "S": 65.1,
-     "U": 5.8,
-     "risc": 18.2,
+     "S": 68.5,
+     "U": 7.0,
+     "risc": 31.8,
      "cost": 4.0
     },
     "U": {
      "plan": [
       1,
+      4,
       5,
-      6,
-      10
+      6
      ],
-     "S": 54.2,
-     "U": 20.2,
+     "S": 65.3,
+     "U": 26.3,
      "risc": 9.1,
      "cost": 4.0
     }
@@ -296,8 +297,8 @@
    "mediu": {
     "S": {
      "plan": [
+      1,
       2,
-      3,
       4,
       5,
       6,
@@ -305,15 +306,15 @@
       13,
       15
      ],
-     "S": 79.4,
-     "U": 13.9,
+     "S": 81.7,
+     "U": 55.3,
      "risc": 45.5,
      "cost": 8.0
     },
     "U": {
      "plan": [
       1,
-      3,
+      2,
       4,
       5,
       6,
@@ -321,9 +322,9 @@
       10,
       13
      ],
-     "S": 77.8,
-     "U": 52.6,
-     "risc": 18.2,
+     "S": 79.8,
+     "U": 56.9,
+     "risc": 31.8,
      "cost": 8.0
     }
    },
@@ -346,8 +347,8 @@
       15,
       18
      ],
-     "S": 94.6,
-     "U": 79.0,
+     "S": 95.3,
+     "U": 80.0,
      "risc": 72.7,
      "cost": 16.0
     },
@@ -368,8 +369,8 @@
       16,
       19
      ],
-     "S": 91.1,
-     "U": 87.0,
+     "S": 91.8,
+     "U": 88.0,
      "risc": 72.7,
      "cost": 16.0
     }
@@ -381,25 +382,25 @@
     "nume": "Definiții și populație declarate corect (IGI)",
     "tip": "diseminare",
     "Shapley_S": 2.78,
-    "Shapley_U": 27.11,
+    "Shapley_U": 30.22,
     "Shapley_risc": 0.0,
     "cost_ipotetic": 1.0
    },
    {
-    "interventie": 10,
-    "nume": "Apatrizii: licență și publicare la zi (INS)",
+    "interventie": 6,
+    "nume": "Linkuri directe către fișiere (IGI)",
     "tip": "diseminare",
-    "Shapley_S": 3.24,
-    "Shapley_U": 6.65,
+    "Shapley_S": 3.33,
+    "Shapley_U": 7.11,
     "Shapley_risc": 0.0,
     "cost_ipotetic": 1.0
    },
    {
-    "interventie": 3,
-    "nume": "Publicarea stocului de beneficiari de protecție internațională (IGI)",
+    "interventie": 7,
+    "nume": "Calendar de publicare (IGI)",
     "tip": "diseminare",
-    "Shapley_S": 8.79,
-    "Shapley_U": 6.61,
+    "Shapley_S": 3.33,
+    "Shapley_U": 7.11,
     "Shapley_risc": 0.0,
     "cost_ipotetic": 1.0
    },
@@ -413,11 +414,11 @@
     "cost_ipotetic": 1.0
    },
    {
-    "interventie": 6,
-    "nume": "Linkuri directe către fișiere (IGI)",
+    "interventie": 5,
+    "nume": "Stocul de protecție temporară ca date deschise, declarat stoc (IGI)",
     "tip": "diseminare",
-    "Shapley_S": 3.33,
-    "Shapley_U": 6.48,
+    "Shapley_S": 10.19,
+    "Shapley_U": 6.46,
     "Shapley_risc": 0.0,
     "cost_ipotetic": 1.0
    }
@@ -479,10 +480,10 @@
     "Adversarial": false,
     "Digital Twin": true
    },
-   "P7 S3 și S4 produse, dar nepublicate": {
+   "P7 S3 produsă, dar nepublicată": {
     "v2.2 (D1–D7)": true,
     "Knowledge Graph": false,
-    "Invisibility": true,
+    "Invisibility": false,
     "Observatory": false,
     "User Retrieval": "sarcină pregătită (U02), rezultat empiric în așteptare",
     "Adversarial": false,
@@ -544,7 +545,7 @@
     "pierdute_fara_modul": []
    },
    "Invisibility": {
-    "probleme_detectate": 7,
+    "probleme_detectate": 6,
     "pierdute_fara_modul": []
    },
    "Observatory": {
@@ -747,7 +748,7 @@
    "exact (enumerare)": {
     "plan": [
      1,
-     3,
+     2,
      4,
      5,
      6,
@@ -755,15 +756,15 @@
      10,
      13
     ],
-    "S": 77.8,
-    "U": 52.6,
-    "risc": 18.2,
+    "S": 79.8,
+    "U": 56.9,
+    "risc": 31.8,
     "cost": 8.0
    },
    "cautare_locala": {
     "plan": [
      1,
-     3,
+     2,
      4,
      5,
      6,
@@ -771,9 +772,9 @@
      10,
      13
     ],
-    "U": 52.6,
+    "U": 56.9,
     "cost": 8.0,
-    "S": 77.8
+    "S": 79.8
    },
    "diferenta_U": 0.0
   },
@@ -781,18 +782,18 @@
    "redus": {
     "plan": [
      1,
+     4,
      5,
-     7,
-     10
+     7
     ],
-    "U": 20.2,
+    "U": 26.3,
     "cost": 4.0,
-    "S": 54.2
+    "S": 65.3
    },
    "mediu": {
     "plan": [
      1,
-     3,
+     2,
      4,
      5,
      6,
@@ -800,9 +801,9 @@
      10,
      13
     ],
-    "U": 52.6,
+    "U": 56.9,
     "cost": 8.0,
-    "S": 77.8
+    "S": 79.8
    },
    "ridicat": {
     "plan": [
@@ -821,99 +822,96 @@
      19,
      26
     ],
-    "U": 96.0,
+    "U": 98.0,
     "cost": 14.5,
-    "S": 90.0
+    "S": 90.7
    }
   },
   "constrangeri": {
    "capacitate IGI ≤ 4 intervenții": {
     "plan": [
      1,
-     3,
+     4,
      5,
      7,
-     10,
-     17
+     10
     ],
-    "U": 27.9,
-    "cost": 7.0,
-    "S": 62.3
+    "U": 31.2,
+    "cost": 5.0,
+    "S": 67.2
    },
    "timp: ≤ 12 luni de lucru pe instituție": {
     "plan": [
      1,
-     3,
+     4,
      5,
      7,
-     10,
-     17
+     10
     ],
-    "U": 27.9,
-    "cost": 7.0,
-    "S": 62.3
+    "U": 31.2,
+    "cost": 5.0,
+    "S": 67.2
    },
    "ambele": {
     "plan": [
      1,
-     3,
+     4,
      5,
      7,
-     10,
-     17
+     10
     ],
-    "U": 27.9,
-    "cost": 7.0,
-    "S": 62.3
+    "U": 31.2,
+    "cost": 5.0,
+    "S": 67.2
    }
   },
   "cost_de_oportunitate": {
    "planul_optim_dupa_scor": {
-    "U": 13.9,
-    "U_pierdut_fata_de_optimul_dupa_acces": 38.7,
+    "U": 55.3,
+    "U_pierdut_fata_de_optimul_dupa_acces": 1.6,
     "la_acelasi_buget": 8.0
    },
    "pe_interventie (U pierdut dacă bugetul ei mergea la cea mai bună alternativă)": {
     "1": 0.0,
-    "2": 23.51,
-    "3": 21.92,
-    "4": 21.93,
-    "5": 21.99,
-    "6": 22.3,
-    "7": 21.74,
-    "8": 28.99,
-    "9": 55.11,
-    "10": 21.67,
-    "11": 25.62,
-    "12": 115.96,
-    "13": 22.56,
-    "14": 28.99,
-    "15": 26.42,
-    "16": 57.34,
-    "17": 57.39,
-    "18": 28.99,
-    "19": 26.76,
-    "20": 43.48,
-    "21": 43.48,
-    "22": 14.49,
-    "23": 28.88,
-    "24": 43.34,
-    "25": 57.98,
-    "26": 10.97
+    "2": 26.92,
+    "3": 28.92,
+    "4": 25.34,
+    "5": 25.4,
+    "6": 25.02,
+    "7": 24.47,
+    "8": 32.4,
+    "9": 61.65,
+    "10": 28.35,
+    "11": 28.71,
+    "12": 129.6,
+    "13": 25.97,
+    "14": 32.4,
+    "15": 29.69,
+    "16": 64.16,
+    "17": 64.8,
+    "18": 32.4,
+    "19": 29.97,
+    "20": 48.6,
+    "21": 48.6,
+    "22": 16.2,
+    "23": 32.15,
+    "24": 48.46,
+    "25": 64.8,
+    "26": 12.43
    }
   },
   "scenarii_suplimentare": {
    "fără șoc": {
-    "S": 77.8,
-    "U": 52.6
+    "S": 79.8,
+    "U": 56.9
    },
    "creștere bruscă a cererilor (+30 de zile întârziere, ipotetic)": {
-    "S": 77.4,
-    "U": 51.3
+    "S": 78.9,
+    "U": 54.1
    },
    "modificare legislativă: o statistică nouă obligatorie": {
-    "S": 71.4,
-    "U": 44.9
+    "S": 73.1,
+    "U": 48.7
    }
   },
   "planul_optim_U_e_mai_bun_in": 1.0

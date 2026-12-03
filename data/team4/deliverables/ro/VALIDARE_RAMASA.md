@@ -6,7 +6,7 @@ Aceste sarcini nu pot fi făcute de software. Niciuna nu a fost simulată sau co
 
 | Sarcina | Ce există | Ce lipsește | Unde |
 |---|---|---|---|
-| Recodarea canalului național (24 de celule: 6 statistici de bază × 4 canale) | fișa goală, instrucțiunile, scriptul kappa, formularul în browser | un al doilea codor uman, orb față de codarea echipei | `recodare/`, `recodare.html` |
+| Recodarea canalului național (24 de celule: 6 statistici de bază × 4 canale) | fișa goală, instrucțiunile, scriptul kappa, formularul în browser; un audit al surselor asistat de AI (nu e orb, 3 dec. 2026) | un al doilea codor uman, orb față de codarea echipei (planificat) | `recodare/`, `recodare.html` |
 | Extragerea afirmațiilor NLP și decizia de audit (regulile actuale) | un eșantion de 40 de cazuri codat pe o versiune mai veche a regulilor de un analist și o a doua trecere asistată de AI | un eșantion stratificat nou, pe regulile **actuale**, codat de doi oameni | protocolul de mai jos |
 | Regula Data Use v2 (afirmații statistice, atribuirea sursei) | regula v2 ajustată pe aceleași 24 de afirmații pe care e evaluată | un eșantion nou de afirmații din documente nefolosite la ajustare | protocolul de mai jos |
 | Codarea metodologiei v2.2 și IncNav-X | sarcinile V (108 itemi) și K, I, O, Q, X, Z, M din laborator | codori umani | `validare/utilizatori.html`, `START_HERE_HUMAN_VALIDATION.md` |
@@ -29,7 +29,7 @@ Aceste sarcini nu pot fi făcute de software. Niciuna nu a fost simulată sau co
 ## 2. Clarificările instituționale
 
 - **IGI:** de ce foaia de azil din datele deschise acoperă doar cetățenii ucraineni și de ce iulie–august 2026 urmează totalul; dacă „cumulat” (201.890) e gândit ca stoc; diferența din 2024 față de Eurostat (162.147 vs 179.735).
-- **INS:** dacă numărul apatrizilor transmis la Eurostat (297 la 1.1.2022) poate fi publicat în TEMPO și cum se leagă de recensământ (61).
+- **INS:** data de publicare și licența de reutilizare pentru matricea TEMPO POP105B (apatrizi, 293 la 1.1.2025, aceeași serie trimisă la Eurostat) și cum se leagă de recensământ (61).
 - **IGI / data.gov.ro:** datele originale de publicare ale fișierelor lunare (`metadata_created` din CKAN e folosit ca aproximare a publicării).
 - **Guvernul:** dacă raportul lunar de integrare (oprit după aprilie 2025) va fi reluat; de ce textul și tabelul 2 diferă (6.104 vs 6.112 contracte).
 

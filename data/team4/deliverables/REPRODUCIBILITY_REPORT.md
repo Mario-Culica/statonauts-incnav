@@ -7,7 +7,7 @@ Everything below was executed, not planned. Step-by-step log of the full run: `a
 | Test | How | Result |
 |---|---|---|
 | Full pipeline, working copy | `bash run_all.sh` (Windows 11, Python 3.12.10, `requirements-lock-py312-windows.txt`) | exit 0, ~6 min |
-| Scores | `python data/team4/analysis/v2/metodologie_v2.py` | writes `coduri_v2.json` and `rezultate_v2.json`: Romania 35.5, Bulgaria 43.0, Poland 68.3 |
+| Scores | `python data/team4/analysis/v2/metodologie_v2.py` | writes `coduri_v2.json` and `rezultate_v2.json`: Romania 42.5, Bulgaria 43.0, Poland 68.3 |
 | Determinism | two consecutive full runs | identical values |
 | Archived outputs | `analysis/audit/reproducere_comparatie.json`, tolerance 1e-6 relative | all differences explained (capped D3, AUD-01; NMF noise at the 4th decimal) |
 | **Fresh clone** | `git clone` of the repository + release asset `statonauts_instantaneu_complet_2026-11-24.zip` (SHA-256 `106516f1…d723464`, checked after download) + `run_all.sh` | exit 0, identical outputs. The NLP corpus has 113 instead of 116 documents when the 3 UNHCR documents are not downloaded; they are public on data.unhcr.org (identical SHA-256, checked 29.11.2026) and `analysis/input/descarca_documente_unhcr.py` fetches them |

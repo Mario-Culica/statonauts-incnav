@@ -175,13 +175,13 @@
     }
    ],
    "definition": "Three official figures measure different things: a census self-declaration, the resident population by citizenship that INS sends to Eurostat, and UNHCR's estimate.",
-   "warning": "The annual INS figure (293 for 2025) is sent to Eurostat but not published in Romania. The census says 61; IROSS warns that self-declaration undercounts statelessness. No publication explains the five-fold gap.",
+   "warning": "The annual INS figure (293 for 2025) is in TEMPO (matrix POP105B) and is sent to Eurostat, with no release date or licence statement. The census says 61; IROSS warns that self-declaration undercounts statelessness. No publication explains the five-fold gap.",
    "level": "conflict",
    "component": "D1, D3, D6",
    "producer": "INS",
    "report": {
-    "subject": "Apatrizi: publicarea în TEMPO a cifrei anuale transmise la Eurostat",
-    "body": "Bună ziua,\n\nINS transmite anual la Eurostat numărul persoanelor apatride din populația rezidentă (293 pentru 2025), dar cifra nu apare în TEMPO. Recensământul 2021 publică 61 de persoane apatride autodeclarate, iar UNHCR raportează 257 pentru 2025.\n\nVă rugăm să publicați în TEMPO cifra anuală, cu o notă care explică diferența față de recensământ, și să indicați licența de reutilizare a tabelelor recensământului.\n\nMulțumim."
+    "subject": "Apatrizi: data de publicare, licența și nota metodologică pentru matricea TEMPO POP105B",
+    "body": "Bună ziua,\n\nINS transmite anual la Eurostat numărul persoanelor apatride din populația rezidentă (293 pentru 2025) și îl publică în TEMPO, în matricea POP105B, dar fără dată de publicare și fără licență declarată pe pagină. Recensământul 2021 publică 61 de persoane apatride autodeclarate, iar UNHCR raportează 257 pentru 2025.\n\nVă rugăm să anunțați data publicării în calendarul INS, să adăugați în POP105B o notă care explică diferența față de recensământ și să indicați licența de reutilizare a tabelelor recensământului.\n\nMulțumim."
    },
    "i18n": {
     "ro": {
@@ -189,7 +189,7 @@
      "question": "Câte persoane apatride trăiesc în România?",
      "unit": "persoane",
      "definition": "Trei cifre oficiale măsoară lucruri diferite: autodeclararea la recensământ, populația rezidentă pe cetățenii transmisă de INS la Eurostat și estimarea UNHCR.",
-     "warning": "Cifra anuală INS (293 pentru 2025) e trimisă la Eurostat, dar nu e publicată în România. Recensământul spune 61; IROSS avertizează că autodeclararea subestimează apatridia. Nicio publicație nu explică diferența de cinci ori."
+     "warning": "Cifra anuală INS (293 pentru 2025) apare în TEMPO (matricea POP105B) și e trimisă la Eurostat, fără dată de publicare și fără licență declarată. Recensământul spune 61; IROSS avertizează că autodeclararea subestimează apatridia. Nicio publicație nu explică diferența de cinci ori."
     },
     "uk": {
      "title": "Особи без громадянства в Румунії",

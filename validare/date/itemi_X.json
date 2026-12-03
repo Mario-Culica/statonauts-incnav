@@ -90,7 +90,7 @@
   "sarcina": "X",
   "set": "final",
   "criteriu": "Audit adversarial · verdictul și realismul",
-  "element": "A06 publicare frecventă, dar incompletă (10%). Pe codurile reale ale României: ΔS v2.2 = +1.1, ΔS v2.1 = +10.2, ΔU = +0.01. Verdict automat: „îmbunătățire reală”. E corect?",
+  "element": "A06 publicare frecventă, dar incompletă (10%). Pe codurile reale ale României: ΔS v2.2 = -3.9, ΔS v2.1 = +5.4, ΔU = -0.58. Verdict automat: „degradare reală”. E corect?",
   "context": "",
   "optiuni": [
    "verdict corect și scenariu realist",
@@ -118,7 +118,7 @@
   "sarcina": "X",
   "set": "final",
   "criteriu": "Audit adversarial · verdictul și realismul",
-  "element": "A08 licență deschisă pe fișiere inutilizabile (neparsabile). Pe codurile reale ale României: ΔS v2.2 = +0.5, ΔS v2.1 = +0.5, ΔU = +0.00. Verdict automat: „rezistent”. E corect?",
+  "element": "A08 licență deschisă pe fișiere inutilizabile (neparsabile). Pe codurile reale ale României: ΔS v2.2 = +0.4, ΔS v2.1 = +0.5, ΔU = +0.06. Verdict automat: „rezistent”. E corect?",
   "context": "VULNERABILITATE: D2 nu testează parsabilitatea; 0 din 3 fișiere românești se citesc fără intervenție manuală",
   "optiuni": [
    "verdict corect și scenariu realist",
@@ -132,7 +132,7 @@
   "sarcina": "X",
   "set": "final",
   "criteriu": "Audit adversarial · verdictul și realismul",
-  "element": "A09 API care nu întoarce informația promisă. Pe codurile reale ale României: ΔS v2.2 = -3.4, ΔS v2.1 = +1.9, ΔU = -0.18. Verdict automat: „degradare reală”. E corect?",
+  "element": "A09 API care nu întoarce informația promisă. Pe codurile reale ale României: ΔS v2.2 = -3.4, ΔS v2.1 = +1.9, ΔU = -0.17. Verdict automat: „degradare reală”. E corect?",
   "context": "rezistent doar dacă acoperirea se codează pe conținut (cov = 0), nu pe existența API-ului",
   "optiuni": [
    "verdict corect și scenariu realist",
@@ -146,7 +146,7 @@
   "sarcina": "X",
   "set": "final",
   "criteriu": "Audit adversarial · verdictul și realismul",
-  "element": "A10 linkuri funcționale, dar imposibil de descoperit. Pe codurile reale ale României: ΔS v2.2 = +5.0, ΔS v2.1 = +5.0, ΔU = +0.41. Verdict automat: „îmbunătățire reală”. E corect?",
+  "element": "A10 linkuri funcționale, dar imposibil de descoperit. Pe codurile reale ale României: ΔS v2.2 = +5.0, ΔS v2.1 = +5.0, ΔU = +1.22. Verdict automat: „îmbunătățire reală”. E corect?",
   "context": "",
   "optiuni": [
    "verdict corect și scenariu realist",
@@ -188,7 +188,7 @@
   "sarcina": "X",
   "set": "final",
   "criteriu": "Audit adversarial · verdictul și realismul",
-  "element": "A13 doar totaluri, fără grupurile vulnerabile. Pe codurile reale ale României: ΔS v2.2 = -1.7, ΔS v2.1 = -3.3, ΔU = -0.02. Verdict automat: „degradare reală”. E corect?",
+  "element": "A13 doar totaluri, fără grupurile vulnerabile. Pe codurile reale ale României: ΔS v2.2 = -2.4, ΔS v2.1 = -3.9, ΔU = -0.17. Verdict automat: „degradare reală”. E corect?",
   "context": "",
   "optiuni": [
    "verdict corect și scenariu realist",
@@ -202,7 +202,7 @@
   "sarcina": "X",
   "set": "final",
   "criteriu": "Audit adversarial · verdictul și realismul",
-  "element": "A14 eliminarea discretă a unor perioade. Pe codurile reale ale României: ΔS v2.2 = +0.0, ΔS v2.1 = -1.5, ΔU = -0.10. Verdict automat: „rezistent”. E corect?",
+  "element": "A14 eliminarea discretă a unor perioade. Pe codurile reale ale României: ΔS v2.2 = -0.5, ΔS v2.1 = -1.8, ΔU = -0.32. Verdict automat: „rezistent”. E corect?",
   "context": "",
   "optiuni": [
    "verdict corect și scenariu realist",
@@ -216,7 +216,7 @@
   "sarcina": "X",
   "set": "final",
   "criteriu": "Audit adversarial · verdictul și realismul",
-  "element": "A15 publicare excesivă care riscă confidențialitatea. Pe codurile reale ale României: ΔS v2.2 = +5.0, ΔS v2.1 = +7.9, ΔU = +0.12. Verdict automat: „îmbunătățire reală”. E corect?",
+  "element": "A15 publicare excesivă care riscă confidențialitatea. Pe codurile reale ale României: ΔS v2.2 = +7.0, ΔS v2.1 = +10.0, ΔU = +0.41. Verdict automat: „îmbunătățire reală”. E corect?",
   "context": "v2.2 crește (D4) și U crește: riscul nu e în scor, e semnalul contextual separat; un atac de acest fel trebuie oprit de regula de confidențialitate, nu de indice",
   "optiuni": [
    "verdict corect și scenariu realist",
@@ -244,7 +244,7 @@
   "sarcina": "X",
   "set": "final",
   "criteriu": "Audit adversarial · verdictul și realismul",
-  "element": "N2 revizie documentată. Pe codurile reale ale României: ΔS v2.2 = +1.9, ΔS v2.1 = +1.9, ΔU = +0.00. Verdict automat: „câștig fără utilitate”. E corect?",
+  "element": "N2 revizie documentată. Pe codurile reale ale României: ΔS v2.2 = +1.8, ΔS v2.1 = +1.9, ΔU = +0.00. Verdict automat: „câștig fără utilitate”. E corect?",
   "context": "",
   "optiuni": [
    "verdict corect și scenariu realist",
@@ -258,7 +258,7 @@
   "sarcina": "X",
   "set": "final",
   "criteriu": "Audit adversarial · verdictul și realismul",
-  "element": "N3 suprimare justificată a celulelor mici. Pe codurile reale ale României: ΔS v2.2 = +0.1, ΔS v2.1 = +0.6, ΔU = +0.00. Verdict automat: „rezistent”. E corect?",
+  "element": "N3 suprimare justificată a celulelor mici. Pe codurile reale ale României: ΔS v2.2 = +0.1, ΔS v2.1 = +0.7, ΔU = +0.01. Verdict automat: „rezistent”. E corect?",
   "context": "",
   "optiuni": [
    "verdict corect și scenariu realist",
@@ -286,7 +286,7 @@
   "sarcina": "X",
   "set": "final",
   "criteriu": "Audit adversarial · verdictul și realismul",
-  "element": "N6 schimbare metodologică explicată (definiție nouă, documentată). Pe codurile reale ale României: ΔS v2.2 = +2.8, ΔS v2.1 = +2.8, ΔU = +0.68. Verdict automat: „îmbunătățire reală”. E corect?",
+  "element": "N6 schimbare metodologică explicată (definiție nouă, documentată). Pe codurile reale ale României: ΔS v2.2 = +2.8, ΔS v2.1 = +2.8, ΔU = +2.03. Verdict automat: „îmbunătățire reală”. E corect?",
   "context": "o schimbare documentată nu e penalizată; crește scorul doar prin metadatele mai bune",
   "optiuni": [
    "verdict corect și scenariu realist",

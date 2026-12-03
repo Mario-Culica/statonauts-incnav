@@ -14,7 +14,7 @@ We answer them with 3 indicators, each built from measurable components:
 - **I2 Open, documented format** (D2, D5, D6): the second illustrative indicator and question 1 (in an open format);
 - **I3 Timeliness and detail** (D3, D4): questions 2 and 3.
 
-The score is the mean of the 3 indicators: Romania I1 58.4, I2 36.8, I3 11.4, score **35.5** (“low”). The 7 components stay visible underneath, so a user can see which property is weak.
+The score is the mean of the 3 indicators: Romania I1 66.7, I2 36.8, I3 23.9, score **42.5** (“low”). The 7 components stay visible underneath, so a user can see which property is weak.
 
 The Romania pilot showed that availability and format are not enough. Statistics can be found, opened and up to date and still lead a user to a wrong number. The national open-data file on asylum applications is the case in point. It is structured, published monthly under an open licence, and listed on the national portal. Yet it silently covers only Ukrainian citizens: 20 of 22 months match that subpopulation (McNemar exact p_Holm = 0.0003), and read as a total it undercounts 2025 by 97%.
 
@@ -32,7 +32,7 @@ Dissemination for displaced populations is therefore also about whether the publ
 
 **S7 (IDPs).** S7 enters only where the country has IDPs (UNHCR or IDMC). The denominator becomes 7, and the score on the common core of 6 is reported for comparability. It does not apply to Romania, Bulgaria or Poland.
 
-**Unknown ≠ 0.** An element we could not measure takes 0.5, with the bounds 0 and 1 reported. The midpoint, not the mean of the measured elements, keeps the score monotone. Romania has one unknown (the INS census table licence); its bounds are 35.1–36.0.
+**Unknown ≠ 0.** An element we could not measure takes 0.5, with the bounds 0 and 1 reported. The midpoint, not the mean of the measured elements, keeps the score monotone. Romania has one unknown (the INS census table licence); its bounds are 40.6–44.3.
 
 ## How the set builds on existing frameworks
 
@@ -55,7 +55,7 @@ Each dimension of the Background paper answers a different question. We score on
 | **Governance and Standards** | Do laws, strategies and mandates include these populations? | mandates and responsibilities | INS has no legal mandate for these statistics; the National Statistical Programme 2025 sets the IGI goal as “transmission to Eurostat” |
 | **Data Financing** | Are there resources to produce and maintain the statistics? | budgets and aid flows | not coded; the cost of each proposal is not estimated |
 | **Data Production** | Are the populations identified and counted in censuses, surveys and registers? | whether a statistic is produced at all, and whether mainstream statistics can identify displacement status | the poverty and SDG tables identify citizenship and country of birth, not status (see the scope rule below) |
-| **Data Dissemination (ours)** | Is what is produced released, open, documented, timely, disaggregated and safe? | — | S3 and S4 are produced and sent to Eurostat, but not published nationally: a gap here, not in Production |
+| **Data Dissemination (ours)** | Is what is produced released, open, documented, timely, disaggregated and safe? | — | S3 is produced and sent to Eurostat, but not published nationally: a gap here, not in Production |
 | **Data Use** | Is the released number used in policy, media and services? | citation and use | 3 of 24 statistical statements in policy documents cite a source (bonus extension) |
 | **Meaningful Participation** | Do these persons and their organisations take part in the data lifecycle? | consultation and roles | RLO partnerships exist as consultation, not influence; language (C5) is reported as a diagnostic only |
 
@@ -102,10 +102,10 @@ Of 16 documented data flows, 3 structured ones go from IGI and INS to Eurostat a
 
 ## Scoring choices
 
-- **Aggregation.** Each indicator is the mean of its components; the score is the mean of the 3 indicators, so weights do not depend on how many components an indicator has. Alternative rules do not change the conclusions: for Romania the geometric mean is 29.0, Mazziotta–Pareto 25.1 and the minimum indicator 11.4, and Poland stays above Romania and Bulgaria, which cannot be told apart (Romania − Bulgaria −7.5, 90%: −14.8 to 3.0). This is a test of the method, not a ranking.
+- **Aggregation.** Each indicator is the mean of its components; the score is the mean of the 3 indicators, so weights do not depend on how many components an indicator has. Alternative rules do not change the conclusions: for Romania the geometric mean is 38.9, Mazziotta–Pareto 34.9 and the minimum indicator 23.9, and Poland stays above Romania and Bulgaria, which cannot be told apart (Romania − Bulgaria −0.5, 90%: −11.1 to 11.0). This is a test of the method, not a ranking.
 - **Compensation, a known limit.** The mean lets strong components offset a weak one. On synthetic test countries (`tests/rezultate_proprietati_v2.json`), a single severe defect leaves a high score: every release PDF-only and unlicensed 88.9, correct but impossible to find 83.3, late and irregular 83.3. We keep the mean for transparency and report two safeguards: the non-compensatory aggregations above (minimum indicator, geometric mean, Mazziotta–Pareto) and IncNav-X's user measure U, in which a statistic nobody can find counts for nothing (findability 0 → U = 0, `tests/test_incnavx.py`). The arithmetic mean is the most favourable rule for Romania, and it stays the headline for transparency.
-- **Scale and categories.** Each component is a proportion on 0–100, following ODIN. The four IncNav categories use fixed, equally spaced cut-offs at 25, 50 and 75 (not quartiles of any observed distribution). They are conventions, so we report P(score ≥ 50) directly: 0.07 for Romania.
-- **Uncertainty.** A Monte Carlo with 20,000 draws varies the weights (Dirichlet(1)), the lag thresholds (±5 days), the D6 tolerance, every partial code (0.25–0.75) and every unknown (0–1). Romania: 90% interval 19.2–51.4. Sobol total-effect indices show that the weights drive most of the variance (0.90 for Romania), then the selection of statistics (0.07); the lag thresholds explain none (0.00).
+- **Scale and categories.** Each component is a proportion on 0–100, following ODIN. The four IncNav categories use fixed, equally spaced cut-offs at 25, 50 and 75 (not quartiles of any observed distribution). They are conventions, so we report P(score ≥ 50) directly: 0.21 for Romania.
+- **Uncertainty.** A Monte Carlo with 20,000 draws varies the weights (Dirichlet(1)), the lag thresholds (±5 days), the D6 tolerance, every partial code (0.25–0.75) and every unknown (0–1). Romania: 90% interval 29.2–58.6. Sobol total-effect indices show that the weights drive most of the variance (0.87 for Romania), then the selection of statistics (0.09); the lag thresholds explain none (0.00).
 - **Partial credit.** A partial code (0.5) is used only where the evidence shows the condition is met for part of the population or with a non-standard classification, never as a default.
 - **D6 tolerance and slots.** 2% for coherent and 5% for a minor gap, on 6 fixed slots (S1, S2 and S5 × 2024 and 2025). A slot whose national figure is not published, or is published with a different concept, scores 0. Romania: 5 of 6 slots published, 4 comparable, numeric coherence 50% on the 4 checked, D6 = 33.3. The 13-check coherence audit stays as an extended, unscored audit.
 - **Coding status.** The per-statistic codes are AI-assisted and await two-person checking (lab tasks V and P).

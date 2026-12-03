@@ -1,6 +1,6 @@
 # Final methodological audit and methodology v2 · Statonauts (Team 4)
 
-> **Archived version (methodology v2.1, Romania 43.7).** Superseded by v2.2 on 1 Dec 2026. The current headline is methodology v2.2: Romania 35.5 (90% interval 19.2–51.4), Bulgaria 43.0, Poland 68.3; see `METHODOLOGY_AUDIT_V2.md`.
+> **Archived version (methodology v2.1, Romania 43.7).** Superseded by v2.2 on 1 Dec 2026. The current headline is methodology v2.2: Romania 42.5 (90% interval 29.2–58.6), Bulgaria 43.0, Poland 68.3; see `METHODOLOGY_AUDIT_V2.md`.
 
 Version 2.1, 1 December 2026.
 - **Code.** Scripts: `analysis/v2/metodologie_v2.py` (Python) and `team4-engine-v2.js` (browser). Both read the same codes in `analysis/v2/coduri_v2.json`, and `reproducere.html` checks that they give identical results.
@@ -80,7 +80,7 @@ The rejected alternative, with denominator = published statistics (the Backgroun
 |---|---|---|---|
 | D1 · D2 · D3 · D4 | 66.7 · 45.8 · 34.4 · 19.6 | 50.0 · 16.7 · 32.6 · 20.0 | 83.3 · 62.5 · 46.5 · 41.7 |
 | D5 · D6 · D7 | 58.3 · 33.3 · 50.0 | 50.0 · 91.7 · 50.0 | 83.3 · 91.7 · 80.0 |
-| I1 · I2 · I3 | 58.4 · 45.8 · 27.0 | 50.0 · 52.8 · 26.3 | 81.7 · 79.2 · 44.1 |
+| I1 · I2 · I3 | 66.7 · 45.8 · 27.0 | 50.0 · 52.8 · 26.3 | 81.7 · 79.2 · 44.1 |
 | **Score v2.1** | **43.7** | **43.0** | **68.3** |
 | 90% interval (Monte Carlo, 20,000 draws) · P(≥ 50) | 32.4–54.1 · 0.18 | 31.9–51.3 · 0.11 | 52.0–80.5 · 0.97 |
 | Bounds for unknown values | 43.3–44.2 | 42.1–44.0 | 64.2–72.5 |
@@ -92,7 +92,7 @@ The rejected alternative, with denominator = published statistics (the Backgroun
 - Romania is "low" in 82% of scenarios.
 - Romania and Bulgaria cannot be ranked: their intervals overlap almost entirely. Poland is clearly higher.
 - **Policy path (Romania):**
-  - the 14 proposals give 85.8 after 12 and 92.7 after 14;
+  - the 14 proposals give 85.8 after 12 and 93.4 after 14;
   - four more close the remaining gaps and give 100: tables by sex and standard age classes; pending cases and protection stocks by citizenship; stateless persons by age; decisions reconciled with Eurostat.
   - Eurostat already receives decisions, pending cases and temporary protection by citizenship, sex and age. The protection stock (`migr_resvalid`) has citizenship only, so sex and age there would be new tabulations. The age of stateless persons was not verified.
 

@@ -30,7 +30,7 @@ The data package does not contain the PDFs of other institutions, because we hav
 4. Run everything: `bash run_all.sh` (Python ≥ 3.9, tested only on 3.12.10; the packages are pinned in `analysis/requirements.txt`). This rebuilds the original (v1) pipeline.
 5. Compute the primary method: `python analysis/v2/metodologie_v2.py`. It writes `analysis/v2/rezultate_v2.json`.
 6. Expected results for Romania:
-   - **Methodology v2.2 (primary): 35.5**, with a 90% interval of 19.2–51.4 (Bulgaria 43.0, Poland 68.3).
+   - **Methodology v2.2 (primary): 42.5**, with a 90% interval of 29.2–58.6 (Bulgaria 43.0, Poland 68.3).
    - **v1 baseline of the `run_all.sh` pipeline: 49.8** (D3 capped at D1 under the ODIN rule), with a 90% interval of 39.7–58.8.
 
 **Check without Python:** from the repository root, run `node scripts/sensibilitate_plafon_odin.js` and `node --test tests/team4.test.cjs`. Both check the v1 baseline.

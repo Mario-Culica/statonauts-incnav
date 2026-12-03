@@ -81,7 +81,7 @@ The corrected rule (`analysis/data_use_rules.py`) matches the hand coding on tha
 
 **How the method transfers:**
 - Code each national source on whether it has a variable for protection status: the census, the labour force survey, EU-SILC and administrative registers (IGI, ANOFM, Ministry of Education).
-- The table-name search we ran on INS TEMPO (1,939 tables, 0 matches for asylum, refugee, protection or statelessness) is a direct, reproducible test.
+- The table-name search we ran on INS TEMPO (1,939 tables, 0 matches for asylum, refugee, protection or statelessness) is a direct, reproducible test. Its limit: a name search misses categories inside a table; stateless persons appear as a citizenship category in POP105B, found at the source check of 3 December 2026.
 - The statistical test of H1 (an undocumented subpopulation) also applies to production. It shows the administrative source *can* separate Ukrainian applicants. That is a production capacity the dissemination does not reveal.
 
 **Proposed indicators:** the two ratios of §6.2, which follow the Background paper: **P-SURV** (censuses and household surveys) and **P-ADM** (administrative systems). Romania: P-ADM = 66.7% with proxies and 33.3% by legal status only; P-SURV is not reported because the survey questionnaires were not checked.

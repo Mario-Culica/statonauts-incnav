@@ -1,6 +1,14 @@
 # Changelog
 
-*English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 35.5.*
+*English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 42.5, after the source check of 3 December 2026.*
+
+## 2026-12-03 · Source check: two codes corrected, Romania 35.5 → 42.5
+- **What was checked.** An AI-assisted audit of the coding sheet against the sources (not blind; 24 rows, 75% agreement, kappa 0.543; human recoding planned) left 6 disagreements. Each was checked by us on the official source. Two were confirmed and applied; four were rejected (proxies, or no effect on the score).
+- **S4 (international protection stock), Romania: now published.** The IGI press release of 17.07.2026 gives 4,634 beneficiaries of international protection with a valid right of residence at 7 July 2026. Coded as text, no table, no breakdowns, no open licence, annual, lag 10 days, regularity 0.5.
+- **S6 (stateless persons), Romania: structured, in INS TEMPO.** Matrix POP105B (resident population by citizenship) has the category “Apatrid”: 296 (2024), 293 (2025), an annual series 2014–2025 updated on 19.10.2026, read through the TEMPO API. Coded structured, sex, age and location yes; licence and lag stay unknown (no release date and no licence statement on the TEMPO page), regularity 0.5.
+- **Result.** Romania 42.5 (was 35.5): I1 66.7, I2 36.8, I3 23.9; D1 83.3, D3 33.3, D4 14.4. 90% interval 29.2–58.6; P(≥ 50) = 0.21; bounds 40.6–44.3. Romania − Bulgaria −0.5 (−11.1 to 11.0): practically level, not ranked. Poland − Romania 25.9 (17.0 to 36.9). The order PL > BG > RO holds under every aggregation rule. Intervention path 42.5 → 87.0 (12 proposals) → 93.4 (14) → 100 (18). Bulgaria (43.0) and Poland (68.3) do not change.
+- **Corrected findings.** “INS does not publish the stateless count in TEMPO” was wrong: a search of table names missed a category inside a table. The inconsistency stays (61 in the 2021 census, 296 in TEMPO, 316 at UNHCR, with no note explaining the gap). “S3 and S4 produced but not published” now reads S3 only.
+- **Everything regenerated** from the corrected sheet: `analysis/v2/rezultate_v2.json`, `coduri_v2.json`, IncNav-X results, the app, the analysis page, the decks, the notebook outputs, the validation reference files; documents and pages updated where they state the current result. Older entries below keep the figures of their date.
 
 ## 2026-12-03 · Pitch exported for the submission; claims on the slides checked
 - The animated pitch (`deck/wow/`) is exported slide by slide to `Statonauts_pitch_EN.pdf` (30 slides) and replaces the 30 Nov PDF in the submission.

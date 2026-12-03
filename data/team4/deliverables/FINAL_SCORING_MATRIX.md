@@ -2,7 +2,7 @@
 
 Official scoring sheet: *UNHCR Datathon 2026 – Counted in* (2 pages). The sheet gives weights per criterion only (25 / 35 / 20 / 20, bonus up to +5); it does **not** weight the individual questions, so none are invented here. Machine-readable version: `FINAL_SCORING_MATRIX.json`.
 
-**Result:** Romania **35.5** (90% interval 19.2–51.4), Bulgaria 43.0, Poland 68.3; values from `analysis/v2/rezultate_v2.json`. The per-sub-criterion state is also in `JURY_GUIDE_SCORING_MAP.md` §5.
+**Result:** Romania **42.5** (90% interval 29.2–58.6), Bulgaria 43.0, Poland 68.3; values from `analysis/v2/rezultate_v2.json`. The per-sub-criterion state is also in `JURY_GUIDE_SCORING_MAP.md` §5.
 
 **How evidence was checked:** each “evidence” entry was opened and verified in the repository on 28.11.2026 (file exists, value matches the regenerated outputs, page or test runs). A claim in a document was not accepted as evidence on its own.
 
@@ -21,9 +21,9 @@ Status: ✅ met with direct evidence · ◐ met with stated limitations · ☐ o
 |---|---|---|---|---|---|
 | 2.1 | Are definitions, numerator/denominator or coding rules explicit? | `CODEBOOK.md` §0 (rules) and §2 (worked Romania example, component by component); blank sheets `analysis/v2/coding_sheet_v2_blank.csv` and `recodare/` | two-coder test not done | Human Validation Lab, task E | ◐ 👤 |
 | 2.2 | Are innovative data approaches and alternative open data sources explored and critically assessed? | `metodologie.html#surse-alternative` (UNHCR TPD dashboard, SEIS 2025, portal series for 6 countries, DGASPC, Government report, ANOFM, MEC); NLP coherence audit; scope detection; automated 31-country screening | NLP validation pending | Lab tasks A–D | ◐ 👤 |
-| 2.3 | Are classifications and scoring rules justified? | `CODEBOOK.md` §3: every threshold classified (standard / convention / operational / judgement), none presented as calibrated; consequences reported (A5, D3 variants, Dirichlet α) | categories 25/50/75 are conventions; Romania “low”, P(≥ 50) = 0.07 | say so (already in deck and card) | ✅ |
+| 2.3 | Are classifications and scoring rules justified? | `CODEBOOK.md` §3: every threshold classified (standard / convention / operational / judgement), none presented as calibrated; consequences reported (A5, D3 variants, Dirichlet α) | categories 25/50/75 are conventions; Romania “low”, P(≥ 50) = 0.21 | say so (already in deck and card) | ✅ |
 | 2.4 | Are EGRISS recommendations (e.g. IRRS/ISRS) and other relevant statistical standards applied appropriately? | IRRS concepts for S1–S5; IROSS §338–339 (p. 108); “operational selection, not an official list”; ODIN hierarchical rule (unpublished = 0 on every property); required periodicities (Reg. 862/2007, 2020/851) for the lag thresholds | IRIS (IDPs): S7 rule, not applicable to Romania, Bulgaria or Poland | none | ✅ |
-| 2.5 | Are data gaps, missing evidence, and uncertainty acknowledged and handled transparently? | “nepublicat” ≠ 0 everywhere; Monte Carlo 19.2–51.4 and Sobol indices; `AUDIT_REPORT.md` (34 issues); `OUTSTANDING_VALIDATION.md` | unknown = 0.5, bounds 35.1–36.0 (one unknown: S6 licence) | — | ✅ |
+| 2.5 | Are data gaps, missing evidence, and uncertainty acknowledged and handled transparently? | “nepublicat” ≠ 0 everywhere; Monte Carlo 29.2–58.6 and Sobol indices; `AUDIT_REPORT.md` (34 issues); `OUTSTANDING_VALIDATION.md` | unknown = 0.5, bounds 40.6–44.3 (one unknown: S6 licence) | — | ✅ |
 | 2.6 | Are protection/confidentiality issues recognized? | do-no-harm flag (81% of non-zero cells in the IGI asylum sheet are 1–4 persons, Wilson CI 67–90%); synthetic privacy–utility experiment (A4); names redacted automatically in NLP; personal-name image withheld; Lab task G | “protected” code implemented (codebook L2); no Romanian code affected | — | ✅ |
 | 2.7 | Does the team avoid claims that exceed the evidence? | `AUDIT_REPORT.md`: over-strong wordings withdrawn (H2 “exits”, H2a, H3b, H1 permanent switch, E5, “no warning”, “official EGRISS list”); `FINAL_REVIEW.md` evidence hierarchy | NLP and Data Use validation not human | Lab | ◐ 👤 |
 
@@ -32,7 +32,7 @@ Status: ✅ met with direct evidence · ◐ met with stated limitations · ☐ o
 | # | Official question | Evidence (verified) | Remaining weakness | Action | Status |
 |---|---|---|---|---|---|
 | 3.1 | Is appropriate evidence available? | 333-record evidence inventory; `cod/registru_surse.md` (figure by figure, with URLs); archived snapshot (private release, 450 files, SHA-256 manifest); `data/provenance.json` | public redistribution limited (third-party PDFs) | documented | ✅ |
-| 3.2 | Can the approach reasonably be applied in other countries? | codebook applied unchanged to **Bulgaria and Poland** (`PILOT_INTERNATIONAL.md` §3b, `pilot.html`: 43.0 and 68.3 vs Romania 35.5); onboarding template `ONBOARDING_NEW_COUNTRY.md`; 31-country automated channel; UNHCR series for 6 countries | pilot coding is AI-assisted and not yet human-checked | human check of the pilot cells | ◐ 👤 |
+| 3.2 | Can the approach reasonably be applied in other countries? | codebook applied unchanged to **Bulgaria and Poland** (`PILOT_INTERNATIONAL.md` §3b, `pilot.html`: 43.0 and 68.3 vs Romania 42.5); onboarding template `ONBOARDING_NEW_COUNTRY.md`; 31-country automated channel; UNHCR series for 6 countries | pilot coding is AI-assisted and not yet human-checked | human check of the pilot cells | ◐ 👤 |
 | 3.3 | Is documentation/code/steps sufficient for another analyst to reproduce the result? | fresh clone + release asset + `run_all.sh` → exit 0, identical outputs (28.11.2026); `REPRODUCIBILITY_REPORT.md`; `reproducere.html` 4/4; `audit.html` 3/3; CI on Linux (Python 3.9 and 3.12, Node, Chromium) at every push | macOS only partly tested | — | ✅ |
 
 ## 4. Clarity and presentation (20%)
@@ -40,7 +40,7 @@ Status: ✅ met with direct evidence · ◐ met with stated limitations · ☐ o
 | # | Official question | Evidence (verified) | Remaining weakness | Action | Status |
 |---|---|---|---|---|---|
 | 4.1 | Is the work communicated clearly and convincingly within the time available? | 15-minute deck RO/EN (17 slides with timings and speaker notes, `deck/REHEARSAL_EN.md`); 3 indicators + 1 diagnostic; one-page card (PDF, 1 page) | not rehearsed with a timer | rehearsal | ☐ 👤 |
-| 4.2 | Is the narrative of the presentation clear, and are the visuals effective? | central case (undocumented scope, temporary Jul–Aug 2026); map; channel bars; policy path 35.5 → 86.3 (12) → 92.7 (14) → 100 (18) | done: 22-month IGI vs Eurostat chart on the “trust” slide (RO and EN), built by `scripts/build_fig_h1.py` | — | ✅ |
+| 4.2 | Is the narrative of the presentation clear, and are the visuals effective? | central case (undocumented scope, temporary Jul–Aug 2026); map; channel bars; policy path 42.5 → 87.0 (12) → 93.4 (14) → 100 (18) | done: 22-month IGI vs Eurostat chart on the “trust” slide (RO and EN), built by `scripts/build_fig_h1.py` | — | ✅ |
 
 ## 5. Bonus (max +5): methodological extension to additional dimensions
 

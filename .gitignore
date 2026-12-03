@@ -9,6 +9,12 @@ video/*.mp4
 # dosarul de predare (generat; se trimite separat)
 predare/
 
+# fișierele descărcate la auditul asistat de AI și la verificarea surselor (mari; rămân local)
+recodare/audit_Codex_AI_2026-12-03_v2/
+recodare/reverificare_2026-12-03/
+recodare/fisa_recodare_Codex_AI_2026-12-03.csv
+recodare/fisa_recodare_2026-12-03_v2.csv
+
 # adnotările din laborator rămân locale până termină ambii adnotatori (altfel testul nu mai e orb)
 validare/adnotari/*.json
 validare/adnotari/istoric/*.json

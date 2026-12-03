@@ -6,7 +6,7 @@ These tasks cannot be completed by software. None of them has been simulated or 
 
 | Task | What exists | What is missing | Where |
 |---|---|---|---|
-| Recoding of the national channel (24 cells: 6 core statistics × 4 channels) | blank sheet, instructions, kappa script, browser form | a second human coder, blind to the team’s coding | `recodare/`, `recodare.html` |
+| Recoding of the national channel (24 cells: 6 core statistics × 4 channels) | blank sheet, instructions, kappa script, browser form; an AI-assisted source audit (not blind, 3 Dec 2026) | a second human coder, blind to the team’s coding (planned) | `recodare/`, `recodare.html`, `recodare/audit_AI_Codex_2026-12-03/` |
 | NLP claim extraction and audit decision (current rules) | 40-case sample coded on an earlier rule version by one analyst and an AI-assisted second pass | a fresh stratified sample on the **current** rules, coded by two humans | protocol below |
 | Data Use corrected rule (statistical claims, source attribution) | corrected rule tuned on the same 24 statements it is evaluated on | a new sample of statements from documents not used for tuning | protocol below |
 
@@ -28,7 +28,7 @@ These tasks cannot be completed by software. None of them has been simulated or 
 ## 2. Institutional clarification
 
 - **IGI:** why the open-data asylum sheet covers Ukrainian citizens only, and why July–August 2026 follow the total; whether “cumulative” (201,890) is meant as a stock; the 2024 gap with Eurostat (162,147 vs 179,735).
-- **INS:** whether the stateless counts transmitted to Eurostat (297 on 1.1.2022) can be published in TEMPO, and how they relate to the census (61).
+- **INS:** the release date and the reuse licence of TEMPO matrix POP105B (stateless persons, 293 on 1.1.2025, the same series sent to Eurostat), and how it relates to the census (61).
 - **IGI / data.gov.ro:** the original release dates of the monthly files (CKAN `metadata_created` is used as a proxy for publication).
 - **Government:** whether the monthly integration report (stopped after April 2025) will resume; why its text and Table 2 differ (6,104 vs 6,112 contracts).
 

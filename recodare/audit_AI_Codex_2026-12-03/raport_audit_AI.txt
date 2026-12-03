@@ -1,0 +1,63 @@
+REVIZIA 2 — AUDITUL CELOR 24 DE RÂNDURI
+Verificat: 3 decembrie 2026, Europe/Bucharest.
+Autor: Codex (AI). Revizie după consultarea codării echipei; NU este o nouă recodare oarbă și NU este validare de către un al doilea codor uman.
+Fereastra metodei: noiembrie 2024–octombrie 2026. Data instantaneului echipei: 24 noiembrie 2026.
+Fișa principală: ../fisa_recodare_Codex_AI_2026-12-03_v2.csv
+Fișa inițială a fost păstrată pentru trasabilitate.
+
+CE S-A VERIFICAT
+1. INS Tempo: catalogul integral, 1.939 titluri; metadate și dimensiuni pentru 128 de matrice (toate POP și candidatele tematice). Nicio eroare la aceste 128 de cereri. Lista și răspunsurile sunt salvate local.
+2. POP105B a fost interogată efectiv în interfața oficială, selectând vârstă Total, sex Total, cetățenie Apatrid, anii 2014–2025 și număr persoane. Rezultatul este transcris în TEMPO_POP105B_apatrid_total.csv. Toate cele 12 totaluri sunt numerice, fără marcaje de lipsă/confidențialitate. Metadate actualizate 19.10.2026. Această categorie nu apare în titlul matricei: căutarea inițială numai în titluri o omisese.
+3. data.gov.ro: catalogul complet al IGI, 144 seturi; 162 resurse XLS/XLSX descărcate și citite, inclusiv istorice 2014–2022, nu doar titluri/metadate. Resursa 2014 a dat inițial 503 prin HTTP; accesul HTTPS a reușit și fișierul a fost inspectat. Nu au rămas resurse eșuate în inventarul final.
+4. Toate cele 24 de luni nov.2024–oct.2026 sunt prezente în seturile lunare. Foile PT/CA au fost citite; totalurile pe sexe și vârste coincid în fiecare lună. Dublura de resursă din oct.2025 nu a fost numărată ca lună suplimentară. Vezi acoperire_lunara_24_luni.csv.
+5. IGI web: rapoarte 2023, 2024, 2025 și ghid azil 2026; paginile relevante ale rapoartelor 2023/2024 inspectate și vizual. Căutări în comunicate prin API și motor de căutare; răspunsurile sunt arhivate. Căutările cu peste 100 de rezultate au fost limitate la prima pagină de 100; NU se susține că întregul site IGI a fost arhivat exhaustiv. Cele 11 rezultate la apatrid și cele 97 la refugiat au fost disponibile integral în căutările respective.
+6. Recensământ: catalogul rezultatelor definitive, conținutul XLS 1.18 și XLSX 4.4, metodologia oficială RPL2021, întrebările P2k și P2m, paginile 121–124. Nu s-au folosit manualele din 2011 pentru a interpreta chestionarul 2021.
+
+CONSTATĂRI FERME
+• INS Tempo S6 NU este „negăsit”: POP105B publică 296 apatrizi la 01.01.2024 și 293 la 01.01.2025. Fișa primește 3 pentru tabelul național al populației rezidente, cu limitele universului scrise explicit. Nu este numărul tuturor persoanelor prezente temporar în România.
+• IGI web S4 are o sursă din fereastra metodei: comunicatul din 17.07.2026 indică 4.634 beneficiari de protecție internațională cu drept de ședere valabil la 07.07.2026, respectiv 4.722 la 26.04.2026. Acesta înlocuiește în fișă sursa veche din 2021.
+• IGI web S2: raportul 2023, p.18, precizează faza administrativă și desparte 491 refugiați, 442 protecție subsidiară și 4.633 respingeri, total 5.566. Raportul 2024, p.9, are date mai recente, însă faza nu este explicită pe pagina respectivă. Am păstrat nivel 1 și am legat cea mai clară dovadă privind faza, menționând separat sursa mai nouă.
+• data.gov.ro S2: beneficiarii unor acordări de protecție din T1 2016 nu dovedesc decizii în primă instanță. Scorul 2 din prima fișă a fost retras; scor principal 0, candidat și alternativă documentate.
+• data.gov.ro S1: acoperirea temporală este acum verificată, 24/24 luni. Limitarea nivelului 2 este universul neprecizat explicit în foile CA și eticheta UCRAINA, nu lipsa lunilor. Faptul că o foaie este numită CA identifică evenimentul de azil; eticheta geografică singură nu demonstrează componența cetățeniilor.
+• La recensământ, Apatrid este o categorie explicită, nu o presupunere din cetățenie ucraineană. Identificarea a fost corectată în condiționat, pe baza întrebării P2m; 61 este numărul din tabel, nu estimarea administrativă actuală.
+
+DECIZII INTERPRETATIVE CARE TREBUIE DISCUTATE CU ECHIPA
+Rubrica formularului permite nivel 2 pentru „o subpopulație, o perioadă, alt concept”. Din acest motiv, fișa principală nu elimină automat orice tabel parțial. Dar fiecare proxy este numit explicit și NU este transformat într-un total juridic de stoc.
+• IGI web S5=1: comunicat cu beneficiari înregistrați cumulativ, fără reconciliere cu statutul activ. Dacă protocolul interzice cumulativul pentru S5-stoc, scorul este 0.
+• IGI open data S4=2: 75 înscriși la 31.03.2016 în programul de integrare, ca subpopulație/proxy. Identificare condiționată. Foaia nu certifică statutul individual; dacă se cer doar tabele cu PI explicit, scorul este 0. Pagina de înscriere leagă programul de dobândirea formei de protecție, dar alte activități de integrare includ și alți străini; nu se afirmă că toți cei 75 sunt un stoc național complet PI.
+• IGI open data S5=2: foaia PT măsoară permise emise în lună. Dacă fluxurile sunt excluse total pentru indicatorul de stoc, scorul este 0. Cele 24 de valori nu sunt însumate ca persoane unice sau ca stoc.
+• Recensământ S3 și S4=2: tabele de persoane după motivul ultimei mutări, filtrate de reședința anterioară în străinătate. Metodologia definește termenii juridici, dar întrebarea nu este un registru al statutului actual; sunt proxy-uri condiționate, nu stocuri administrative complete. Dacă astfel de proxy-uri sunt excluse, ambele scoruri sunt 0.
+• Recensământ S6=3: tabel complet pentru universul recenzat și momentul 2021, conform instrucțiunii de a admite publicări mai vechi. Asta nu certifică lipsa subacoperirii, clasificării greșite sau exhaustivitatea administrativă. Dacă „complet” înseamnă în schimb date în toată fereastra 2024–2026 ori universul administrativ EGRISS, alternativa este 2; aceeași cerință trebuie aplicată uniform și POP105B. Cele 1.062 persoane cu țară de cetățenie nedeclarată nu au fost repartizate artificial la Apatrid.
+Aceste alternative sunt pentru adjudecare metodologică, nu pentru alegerea variantei cu acordul cel mai mare. Nu am schimbat scorurile după recalcularea acordului.
+
+LIMITELE REZULTATELOR „NEGĂSIT”
+Pentru catalogul IGI de pe data.gov.ro, căutarea este susținută de inspectarea tuturor resurselor disponibile în catalogul consultat. Pentru IGI web, căutarea este amplă și documentată, dar neexhaustivă. Pentru INS au fost inspectate titlurile întregului catalog și dimensiunile subsetului tematic, nu toate celulele tuturor celor 1.939 de matrice. Niciun „negăsit” nu este prezentat ca demonstrație universală a inexistenței.
+
+SURSE PRINCIPALE ȘI REPRODUCERE
+INS catalog: http://statistici.insse.ro:8077/tempo-ins/matrix/matrices?lang=ro
+INS POP105B metadate: http://statistici.insse.ro:8077/tempo-ins/matrix/POP105B?lang=ro
+INS interfață: http://statistici.insse.ro:8077/tempo-online/ — căutați POP105B și aplicați selecția de mai sus.
+IGI catalog CKAN: https://data.gov.ro/api/3/action/package_search?fq=organization:inspectoratul-general-pentru-imigrari&rows=1000
+IGI stoc PI 2026: https://igi.mai.gov.ro/peste-242-000-de-straini-cu-documente-valabile-si-o-mobilitate-crescuta-pe-piata-fortei-de-munca/
+IGI decizii fază administrativă: https://igi.mai.gov.ro/wp-content/uploads/2024/06/Analiza_IGI_2023.pdf#page=18
+RPL rezultate definitive: https://www.recensamantromania.ro/rezultate-rpl-2021/rezultate-definitive/
+RPL metodologie: https://www.recensamantromania.ro/wp-content/uploads/2022/05/anexa_Hotararea-nr-7_CCRPL2021_Metodologie-recenzare_prelucrare-date.pdf
+Fiecare rând din fișă are sursa sau „negăsit”, perioada, data verificării și motivele încadrării.
+
+VERIFICAREA FIȘEI ȘI A ACORDULUI
+Fișa salvată a fost recitită și comparată cu rândurile construite: 24 combinații unice, niciun nivel lipsă, identificare/link/notă completate. Scriptul proiectului a fost rulat asupra CSV-ului revizuit. Rezultatul este acord_v2.json. Procentul din pagina web, observat inconsistent în prima rulare, nu a fost folosit ca rezultat autoritativ.
+
+SCHIMBĂRI DE NIVEL/IDENTIFICARE FAȚĂ DE PRIMA FIȘĂ
+S6 / INS_TEMPO: level: 0 → 3; identification: necunoscut → direct
+S2 / IGI_opendata: level: 2 → 0; identification: direct → necunoscut
+S4 / IGI_opendata: identification: direct → condiționat
+S6 / INS_census: identification: direct → condiționat
+
+ACORD DESCRIPTIV AL REVIZIEI (NU INDEPENDENT)
+{
+  "perechi_comparate": 24,
+  "necompletate": 0,
+  "acord_exact": 0.75,
+  "kappa_cohen": 0.543,
+  "kappa_ponderat_patratic": 0.452
+}

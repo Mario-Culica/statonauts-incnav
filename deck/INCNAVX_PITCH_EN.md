@@ -2,7 +2,7 @@
 
 **Central idea:** *Published statistics do not necessarily imply effective statistical inclusion.*
 
-**The main pitch** stays the 15-minute deck (17 slides, v2.2 score of 35.5). IncNav-X appears only in annex slide 18 and here. The mathematical details are in `data/team4/deliverables/INCNAVX_EN.md`.
+**The main pitch** stays the 15-minute deck (17 slides, v2.2 score of 42.5). IncNav-X appears only in annex slide 18 and here. The mathematical details are in `data/team4/deliverables/INCNAVX_EN.md`.
 
 ## 1. Short version (3 minutes, on request)
 

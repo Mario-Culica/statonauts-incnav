@@ -1,6 +1,6 @@
 # Matricea finală de conformitate cu fișa de evaluare
 
-**Metoda curentă:** v2.2 (1 dec. 2026), România **35,5** (interval 90% 19,2–51,4), Bulgaria 43,0, Polonia 68,3; valorile din `analysis/v2/rezultate_v2.json`. Afirmațiile despre scor de mai jos au fost actualizate la v2.2 pe 1 dec. 2026; cifrele v1 (România 49,8) sunt etichetate ca baseline. Starea pe subcriterii pentru v2.2 e și în `GHID_JURIU.md` §5.
+**Metoda curentă:** v2.2 (1 dec. 2026), România **42,5** (interval 90% 29,2–58,6), Bulgaria 43,0, Polonia 68,3; valorile din `analysis/v2/rezultate_v2.json`. Afirmațiile despre scor de mai jos au fost actualizate la v2.2 pe 1 dec. 2026; cifrele v1 (România 49,8) sunt etichetate ca baseline. Starea pe subcriterii pentru v2.2 e și în `GHID_JURIU.md` §5.
 
 Fișa oficială de evaluare: *UNHCR Datathon 2026 – Counted in* (2 pagini). Fișa dă ponderi doar pe criteriu (25 / 35 / 20 / 20, bonus până la +5); **nu** ponderează întrebările individuale, deci nu inventăm aici ponderi. Versiunea citibilă de mașină: `FINAL_SCORING_MATRIX.json`.
 
@@ -21,9 +21,9 @@ Stare: ✅ îndeplinit, cu dovadă directă · ◐ îndeplinit, cu limite declar
 |---|---|---|---|---|---|
 | 2.1 | Sunt explicite definițiile, numărătorul/numitorul sau regulile de codare? | `CODEBOOK.md` §0 (regulile v2.2) și §2b (exemplul lucrat v2.2 pe România, componentă cu componentă); §2 (specificația baseline v1); fișele goale `analysis/v2/coding_sheet_v2_blank.csv` și `recodare/` | testul cu doi codori nefăcut | Human Validation Lab, sarcina E | ◐ 👤 |
 | 2.2 | Sunt explorate și evaluate critic abordări inovatoare și surse alternative de date deschise? | `metodologie.html#surse-alternative` (dashboard-ul UNHCR TPD, SEIS 2025, serii de portal pentru 6 țări, DGASPC, raportul Guvernului, ANOFM, MEC); auditul de coerență NLP; detectarea domeniului; trierea automată pe 31 de țări | validarea NLP în așteptare | sarcinile A–D din laborator | ◐ 👤 |
-| 2.3 | Sunt justificate clasificările și regulile de scorare? | `CODEBOOK.md` §3: fiecare prag clasificat (standard / convenție / operațional / judecată), niciunul prezentat drept calibrat; consecințele raportate (A5, variantele D3, Dirichlet α) | categoriile 25/50/75 sunt convenții; v2.2: România „scăzut”, P(≥ 50) = 0,07 (în v1 era pe prag) | spus deschis (în prezentare și în fișă) | ✅ |
+| 2.3 | Sunt justificate clasificările și regulile de scorare? | `CODEBOOK.md` §3: fiecare prag clasificat (standard / convenție / operațional / judecată), niciunul prezentat drept calibrat; consecințele raportate (A5, variantele D3, Dirichlet α) | categoriile 25/50/75 sunt convenții; v2.2: România „scăzut”, P(≥ 50) = 0,21 (în v1 era pe prag) | spus deschis (în prezentare și în fișă) | ✅ |
 | 2.4 | Sunt aplicate corect recomandările EGRISS (de ex. IRRS/ISRS) și alte standarde statistice relevante? | concepte IRRS pentru S1–S5; IROSS §338–339 (p. 108); „selecție operațională, nu o listă oficială”; regula ierarhică ODIN (nepublicat = 0 pe fiecare proprietate); periodicitățile cerute (Reg. 862/2007, 2020/851) pentru pragurile de întârziere v2.2 | IRIS (IDP): regula S7 în v2.2, care nu se aplică României, Bulgariei sau Poloniei | niciuna | ✅ |
-| 2.5 | Sunt recunoscute și tratate transparent lipsurile de date, dovezile lipsă și incertitudinea? | „nepublicat” ≠ 0 peste tot; Monte Carlo v2.2 19,2–51,4 și indicii Sobol; `RAPORT_AUDIT_INTERN.md` (34 de probleme); `VALIDARE_RAMASA.md` | v2.2: necunoscut = 0,5, limitele 35,1–36,0 (o singură necunoscută: licența S6); limitele v1 erau 48,7–51,0 | — | ✅ |
+| 2.5 | Sunt recunoscute și tratate transparent lipsurile de date, dovezile lipsă și incertitudinea? | „nepublicat” ≠ 0 peste tot; Monte Carlo v2.2 29,2–58,6 și indicii Sobol; `RAPORT_AUDIT_INTERN.md` (34 de probleme); `VALIDARE_RAMASA.md` | v2.2: necunoscut = 0,5, limitele 40,6–44,3 (o singură necunoscută: licența S6); limitele v1 erau 48,7–51,0 | — | ✅ |
 | 2.6 | Sunt recunoscute problemele de protecție și confidențialitate? | semnalul de protecție (81% din celulele nenule ale foii IGI de azil au 1–4 persoane, Wilson IC 67–90%); experimentul sintetic confidențialitate–utilitate (A4); numele redactate automat în NLP; imaginea cu nume personale reținută; sarcina G | codul „protected” implementat (codebook L2); niciun cod al României afectat | — | ✅ |
 | 2.7 | Evită echipa afirmațiile care depășesc dovezile? | `RAPORT_AUDIT_INTERN.md`: formulările prea tari retrase (H2 „ieșiri”, H2a, H3b, schimbarea permanentă H1, E5, „fără avertisment”, „listă EGRISS oficială”); ierarhia dovezilor din `FINAL_REVIEW.md` | validarea NLP și Data Use nu e umană | laboratorul | ◐ 👤 |
 
@@ -32,7 +32,7 @@ Stare: ✅ îndeplinit, cu dovadă directă · ◐ îndeplinit, cu limite declar
 | # | Întrebarea oficială | Dovezi (verificate) | Slăbiciunea rămasă | Acțiune | Stare |
 |---|---|---|---|---|---|
 | 3.1 | Sunt disponibile dovezi potrivite? | inventarul de dovezi cu 333 de înregistrări; `cod/registru_surse.md` (cifră cu cifră, cu URL-uri); instantaneul arhivat (release privat, 450 de fișiere, manifest SHA-256); `data/provenance.json` | redistribuirea publică limitată (PDF-uri ale unor terți) | documentat | ✅ |
-| 3.2 | Poate abordarea să fie aplicată rezonabil în alte țări? | codebook-ul aplicat neschimbat **Bulgariei și Poloniei** (`PILOT_INTERNATIONAL.md` §3b, `pilot.html`: v2.2 43,0 și 68,3 față de România 35,5; baseline v1 53,4 și 76,5 față de 49,8); șablonul `GHID_TARA_NOUA.md`; canalul automat pe 31 de țări; seriile UNHCR pentru 6 țări | codarea pilot e asistată de AI și neverificată încă de oameni | verificarea umană a celulelor pilot | ◐ 👤 |
+| 3.2 | Poate abordarea să fie aplicată rezonabil în alte țări? | codebook-ul aplicat neschimbat **Bulgariei și Poloniei** (`PILOT_INTERNATIONAL.md` §3b, `pilot.html`: v2.2 43,0 și 68,3 față de România 42,5; baseline v1 53,4 și 76,5 față de 49,8); șablonul `GHID_TARA_NOUA.md`; canalul automat pe 31 de țări; seriile UNHCR pentru 6 țări | codarea pilot e asistată de AI și neverificată încă de oameni | verificarea umană a celulelor pilot | ◐ 👤 |
 | 3.3 | Sunt documentația, codul și pașii suficienți pentru ca alt analist să reproducă rezultatul? | clonă nouă + atașamentul de release + `run_all.sh` → exit 0, rezultate identice (28.11.2026); `RAPORT_REPRODUCTIBILITATE.md`; `reproducere.html` 13/13; `audit.html` 25/25 | Linux și Python 3.9 netestate | — | ✅ |
 
 ## 4. Claritate și prezentare (20%)
@@ -40,7 +40,7 @@ Stare: ✅ îndeplinit, cu dovadă directă · ◐ îndeplinit, cu limite declar
 | # | Întrebarea oficială | Dovezi (verificate) | Slăbiciunea rămasă | Acțiune | Stare |
 |---|---|---|---|---|---|
 | 4.1 | E comunicată munca clar și convingător în timpul disponibil? | prezentare de 15 minute RO/EN (17 slide-uri cu timpi și note pentru vorbitor, `deck/REPETITIE.md`); 3 indicatori + 1 diagnostic; fișa pe o pagină (PDF, 1 pagină) | necronometrată la repetiție | repetiție | ☐ 👤 |
-| 4.2 | E clară narațiunea prezentării, iar vizualizările sunt eficiente? | cazul central (domeniu nedocumentat, temporar iul.–aug. 2026); harta; barele pe canale; calea de politici v2.2 35,5 → 86,3 (12) → 92,7 (14) → 100 (18) | făcut: graficul IGI vs Eurostat pe 22 de luni pe slide-ul „încredere” (RO și EN), construit de `scripts/build_fig_h1.py` | — | ✅ |
+| 4.2 | E clară narațiunea prezentării, iar vizualizările sunt eficiente? | cazul central (domeniu nedocumentat, temporar iul.–aug. 2026); harta; barele pe canale; calea de politici v2.2 42,5 → 87,0 (12) → 93,4 (14) → 100 (18) | făcut: graficul IGI vs Eurostat pe 22 de luni pe slide-ul „încredere” (RO și EN), construit de `scripts/build_fig_h1.py` | — | ✅ |
 
 ## 5. Bonus (max. +5): extinderea metodologică la alte dimensiuni
 
@@ -67,7 +67,7 @@ Stare: ✅ îndeplinit, cu dovadă directă · ◐ îndeplinit, cu limite declar
 | 13 accesul juriului | repository-ul va fi făcut public de echipă la final | — | 👤 |
 | 15 întrebări grele | 12 întrebări noi (53–64) | `APARAREA_IN_FATA_JURIULUI.md` §G | ✅ |
 | Runda 2: verificarea D6 pentru apatrizi | diferența de concept declarată; benchmark doar pe azil adăugat, aceeași ordine | `VARIANTE_RECENZENT.md` | ✅ |
-| Runda 2: D3 optimist | cifra principală v1 declarată drept capătul optimist (45,1–49,8); înlocuit în v2 de D3 pe statistică (v2.2 D3 = 12,5) | analiza §6b-bis, întrebarea 54 | ✅ |
+| Runda 2: D3 optimist | cifra principală v1 declarată drept capătul optimist (45,1–49,8); înlocuit în v2 de D3 pe statistică (v2.2 D3 = 33,3) | analiza §6b-bis, întrebarea 54 | ✅ |
 | Runda 2: formularea SPI | toate afirmațiile categorice „nu prezice” eliminate (fișa, justificarea, analiza, documentele complete, pagina de metodologie) | — | ✅ |
 | Runda 2: recall NLP | sarcina R, 30 de pagini întregi eșantionate independent de extractor; recall-ul în `calculeaza_validare.py` | `validare/` | 👤 codare în așteptare |
 | Runda 2: licența D2 | verificarea de licență D2c pe statistică structurată (România), la nivel de țară pentru BG și PL | `VARIANTE_RECENZENT.md` | ◐ licența INS neverificată |

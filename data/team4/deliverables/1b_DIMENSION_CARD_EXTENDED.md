@@ -88,22 +88,22 @@ Outside the EU, the periodicity comes from the national statistical programme or
 
 | | Score | Category |
 |---|---|---|
-| **I1 Availability and findability** | **58.4** | **High** |
-| D1 | 66.7 | High |
+| **I1 Availability and findability** | **66.7** | **High** |
+| D1 | 83.3 | High |
 | D7 | 50.0 | High |
 | **I2 Open, documented format** | **36.8** | **Low** |
 | D2 | 18.9 | Very low |
 | D5 | 58.3 | High |
 | D6 | 33.3 | Low |
-| **I3 Timeliness and detail** | **11.4** | **Very low** |
-| D3 | 12.5 | Very low |
-| D4 | 10.3 | Very low (+ small-cell risk flag, outside the score) |
-| **Dimension** | **35.5** | **Low** |
+| **I3 Timeliness and detail** | **23.9** | **Very low** |
+| D3 | 33.3 | Very low |
+| D4 | 14.4 | Very low (+ small-cell risk flag, outside the score) |
+| **Dimension** | **42.5** | **Low** |
 
-- **Uncertainty:** 90% interval 19.2–51.4. The score reaches 50 or more in 7% of the draws (P(≥50) = 0.07).
-- **Bounds for unknown values:** 35.1–36.0. The only unknown is the licence of the INS census table (S6).
-- **What drives the uncertainty:** the indicator weights (Sobol total effect 0.90), then the selection of statistics (0.07). Lag thresholds explain none of it (0.00).
-- **Aggregation check:** geometric mean 29.0, Mazziotta–Pareto 25.1, minimum indicator 11.4. The arithmetic mean is the most favourable rule for Romania, because its profile is uneven (I1 58.4 against I3 11.4).
+- **Uncertainty:** 90% interval 29.2–58.6. The score reaches 50 or more in 21% of the draws (P(≥50) = 0.21).
+- **Bounds for unknown values:** 40.6–44.3. The only unknown is the licence of the INS census table (S6).
+- **What drives the uncertainty:** the indicator weights (Sobol total effect 0.87), then the selection of statistics (0.09). Lag thresholds explain none of it (0.00).
+- **Aggregation check:** geometric mean 38.9, Mazziotta–Pareto 34.9, minimum indicator 23.9. The arithmetic mean is the most favourable rule for Romania, because its profile is uneven (I1 66.7 against I3 23.9).
 - **Conditional variant** (denominator = published statistics only): 38.5. It is reported, not used, because it is not monotone.
 - **Confidence:** medium. The per-statistic codes are AI-assisted extractions from archived files. Two-person human checking is prepared (lab task V), not done.
 
@@ -111,16 +111,16 @@ Outside the EU, the periodicity comes from the national statistical programme or
 - The structured asylum sheet (CA) covers 1,122 of 2,915 applications (38.5%). The full population appears only in a press release.
 - The temporary-protection sheet (PT) counts permits issued per month, a flow. It covers 0% of the stock. The stock appears only in the IGI 2024 evaluation PDF.
 - First-instance decisions appear once in 8 required quarters, as a PDF about 105 days after the reference year.
-- Stateless persons appear only in the 2021 census, with no release in the window.
-- S3 (pending cases) and S4 (protection stock) are produced and sent to Eurostat, but not published nationally.
+- Stateless persons appear once a year in INS TEMPO (matrix POP105B), with no confirmed release date or licence.
+- S3 (pending cases) is produced and sent to Eurostat, but not published nationally. S4 (protection stock) appears only as one figure in an IGI press release (17.07.2026), with no table and no breakdowns.
 
-**Transferability test (preliminary, AI-assisted codes):** Bulgaria 43.0, Poland 68.3. On 20,000 common scenarios, Poland is above both other countries in every scenario. Romania − Bulgaria = −7.5 (90% interval −14.8 to 3.0), so the two are not ranked.
+**Transferability test (preliminary, AI-assisted codes):** Bulgaria 43.0, Poland 68.3. On 20,000 common scenarios, Poland is above both other countries in every scenario. Romania − Bulgaria = −0.5 (90% interval −11.1 to 11.0), so the two are not ranked.
 
 ## Key findings (all tested)
 
 1. The national open-data asylum sheet covers **Ukrainian citizens only**, and the file never says so (McNemar p_Holm = 0.0003). Read as a total, it undercounts 2025 by 97%. A change-point algorithm detects its undocumented coverage switch in July 2026 without supervision.
 2. **The same temporary-protection number carries two definitions.** IGI calls it a cumulative total, Eurostat an end-of-month stock. The 2024 values differ by 9.8%.
-3. **Stateless persons get three official numbers:** 61 in the 2021 Census (self-declared, small cells suppressed), 297 in the population statistics INS sends to Eurostat (1 January 2022, not published in TEMPO), and 316 from UNHCR. No metadata explains the gaps, and two of the numbers come from INS itself.
+3. **Stateless persons get three official numbers:** 61 in the 2021 Census (self-declared, small cells suppressed), 297 in the population statistics INS publishes in TEMPO (matrix POP105B) and sends to Eurostat (1 January 2022), and 316 from UNHCR. No metadata explains the gaps, and two of the numbers come from INS itself.
 4. **Published tables do not add up:** citizenship parts differ from the Eurostat total in 95% of months, because of rounding. The metadata pages we checked do not warn users about this.
 5. **Findability:** data.gov.ro is cited 0 times across 116 documents. Searching the portal for “refugiați” returns no IGI statistics in the top 50 results (MRR = 0.38 over 12 user queries).
 6. **Scalability:** the automatic components ran on 31 countries. Romania is second on volume (424 datasets) and 6th on coverage of core statistics, but 4th-lowest of 21 on metadata quality: 12% of its datasets reach MQA “good”, against a median of 92%. Its statistics office publishes none of them; in 10 of 31 countries the statistics office does.
@@ -128,7 +128,7 @@ Outside the EU, the periodicity comes from the national statistical programme or
 
 ## Top fixes for Romania
 
-The 18 proposals, applied in order to Romania's codes, give the path **35.5 → 86.3 (first 12) → 92.7 (14) → 100 (18)** (`rezultate_v2.json → interventii_RO_v2`). This is a counterfactual under the scoring rules, not a forecast.
+The 18 proposals, applied in order to Romania's codes, give the path **42.5 → 87.0 (first 12) → 93.4 (14) → 100 (18)** (`rezultate_v2.json → interventii_RO_v2`). This is a counterfactual under the scoring rules, not a forecast.
 
 The largest exact Shapley values on the score (`incnav_x/results/twin.json`; status: simulated on Romania's real codes, not a demonstrated causal effect):
 - publish the temporary-protection stock as open data, labelled as a stock (+10.19);

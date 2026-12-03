@@ -2,7 +2,7 @@
 
 **Status: preliminary.** The Bulgaria and Poland codings were made **with AI assistance** (Claude), from official files downloaded and read on 28.11.2026. They are **not human codings**. A person must check them (Human Validation Lab, task P, or the cell table in `pilot.html`) before they are reported as results. Romania's country-level coding is human; its per-statistic codes were extracted with AI assistance from those files and are also awaiting a two-person check (task V).
 
-**Result:** Bulgaria **43.0**, Poland **68.3**, Romania **35.5** (§3).
+**Result:** Bulgaria **43.0**, Poland **68.3**, Romania **42.5** (§3).
 
 **Goal:** test the scoring sheet's question 3.2, “can the approach reasonably be applied in other countries?”, by applying the unchanged codebook to two more countries.
 
@@ -29,23 +29,23 @@ Source: `analysis/v2/rezultate_v2.json`, written by `analysis/v2/metodologie_v2.
 
 | | Romania | Bulgaria (preliminary) | Poland (preliminary) |
 |---|---|---|---|
-| D1 Availability | 66.7 | 50.0 | 83.3 |
+| D1 Availability | 83.3 | 50.0 | 83.3 |
 | D2 Format and licence | 18.9 | 16.7 | 62.5 |
-| D3 Timeliness (thresholds by periodicity) | 12.5 | 32.6 | 46.5 |
-| D4 Disaggregation | 10.3 | 20.0 | 41.7 |
+| D3 Timeliness (thresholds by periodicity) | 33.3 | 32.6 | 46.5 |
+| D4 Disaggregation | 14.4 | 20.0 | 41.7 |
 | D5 Metadata (present and correct) | 58.3 | 50.0 | 83.3 |
 | D6 Coherence (6 fixed slots) | 33.3 | 91.7 | 91.7 |
 | D7 Findability (institution-neutral) | 50.0 | 50.0 | 80.0 |
-| **I1 Availability and findability** | 58.4 | 50.0 | 81.7 |
+| **I1 Availability and findability** | 66.7 | 50.0 | 81.7 |
 | **I2 Open, documented format** | 36.8 | 52.8 | 79.2 |
-| **I3 Timeliness and detail** | 11.4 | 26.3 | 44.1 |
-| **Score (mean of 3 indicators)** | **35.5** | **43.0** | **68.3** |
-| 90% interval · P(≥ 50) | 19.2–51.4 · 0.07 | 31.9–51.3 · 0.11 | 52.0–80.5 · 0.97 |
-| bounds for unknown values | 35.1–36.0 | 42.1–44.0 | 64.2–72.5 |
+| **I3 Timeliness and detail** | 23.9 | 26.3 | 44.1 |
+| **Score (mean of 3 indicators)** | **42.5** | **43.0** | **68.3** |
+| 90% interval · P(≥ 50) | 29.2–58.6 · 0.21 | 32.1–51.3 · 0.11 | 52.0–80.4 · 0.97 |
+| bounds for unknown values | 40.6–44.3 | 42.1–44.0 | 64.2–72.5 |
 | unknown elements | S6 licence | none | S4 and S5 timeliness, S6 licence |
 
 - **Why Romania is lowest:** its structured asylum file covers 38.5% of applicants, its temporary-protection file counts permits and not the stock, and decisions appear once in 8 quarters. The score credits each release by the share of the population it covers. Bulgaria's and Poland's structured releases cover their full populations.
-- **Paired differences** (20,000 common methodological scenarios): Poland − Romania 32.8 (90% interval 25.9 to 39.7), Poland − Bulgaria 25.3 (19.3 to 30.2), Romania − Bulgaria −7.5 (−14.8 to 3.0, positive in 13% of scenarios). Poland is above both other countries; Romania and Bulgaria are not ranked. These differences do not include coding uncertainty.
+- **Paired differences** (20,000 common methodological scenarios): Poland − Romania 25.9 (90% interval 17.0 to 36.9), Poland − Bulgaria 25.3 (19.3 to 30.2), Romania − Bulgaria −0.5 (−11.1 to 11.0, positive in 45% of scenarios). Poland is above both other countries; Romania and Bulgaria are not ranked. These differences do not include coding uncertainty.
 - **S7 (IDPs)** does not apply to any of the three countries, so N = 6 for all.
 
 ## 4. What the pilot shows

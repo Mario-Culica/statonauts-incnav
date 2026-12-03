@@ -1,6 +1,6 @@
 # Audit report · IncNav Data Dissemination · Statonauts (Team 4)
 
-> **Historical record (methodology v1, 27–28 Nov 2026).** This audit was run on the v1 version (49.8). The current headline is methodology v2.2: Romania 35.5 (90% interval 19.2–51.4), Bulgaria 43.0, Poland 68.3; see `METHODOLOGY_AUDIT_V2.md`.
+> **Historical record (methodology v1, 27–28 Nov 2026).** This audit was run on the v1 version (49.8). The current headline is methodology v2.2: Romania 42.5 (90% interval 29.2–58.6, after the source check of 3 December 2026), Bulgaria 43.0, Poland 68.3; see `METHODOLOGY_AUDIT_V2.md`.
 
 **Audit date:** 27–28 November 2026. **Scope:** the working version of the project (score 49.8 with the ODIN cap on D3; the 7 components D1–D7 grouped into 3 indicators I1–I3; channel and language diagnostic C1–C5).
 **Data:** the original snapshot accessed on 24.11.2026 (unchanged). **Execution:** Python 3.12.10 on Windows 11 (all 13 scripts of `run_all.sh`) and the browser audit `audit.html` (JavaScript, same engine as the app).

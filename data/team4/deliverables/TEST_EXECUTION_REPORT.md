@@ -1,6 +1,6 @@
 # Test execution report · 28 November 2026
 
-> **Historical record (methodology v1, 28 Nov 2026).** The tests listed here were run on v1. The current tests are listed in `REPRODUCIBILITY_REPORT.md`. The current headline is methodology v2.2: Romania 35.5 (90% interval 19.2–51.4), Bulgaria 43.0, Poland 68.3; see `METHODOLOGY_AUDIT_V2.md`.
+> **Historical record (methodology v1, 28 Nov 2026).** The tests listed here were run on v1. The current tests are listed in `REPRODUCIBILITY_REPORT.md`. The current headline is methodology v2.2: Romania 42.5 (90% interval 29.2–58.6, after the source check of 3 December 2026), Bulgaria 43.0, Poland 68.3; see `METHODOLOGY_AUDIT_V2.md`.
 
 **Environment:** Windows 11 Pro, Python 3.12.10 (installed with winget), virtual environment at a short path, packages from `analysis/requirements.txt` (exact versions in `analysis/requirements-lock-py312-windows.txt`: numpy 2.0.2, scipy 1.13.1, pandas 2.2.3, statsmodels 0.14.6, scikit-learn 1.5.2, ruptures 1.1.10, PyMuPDF 1.26.5). Browser checks: Microsoft Edge (headless) and the app's built-in browser, local server on port 8769.
 **Data:** archived snapshot of 24.11.2026, unchanged. The raw folders were linked read-only into a short-path working folder because of the Windows 260-character path limit.

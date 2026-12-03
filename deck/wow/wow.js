@@ -32,7 +32,7 @@
   // ---------- 2 · hook ----------
   var CIRC = 2 * Math.PI * 160;
   (function () {
-    var lo = 19.2, hi = 51.4; // 90% interval of the published score (rezultate_v2.json, sensitivity)
+    var lo = 29.2, hi = 58.6; // 90% interval of the published score (rezultate_v2.json, sensitivity)
     var a = function (p) { return 2 * Math.PI * p / 100; };
     var pt = function (p) { return (200 + 160 * Math.cos(a(p))).toFixed(2) + ',' + (200 + 160 * Math.sin(a(p))).toFixed(2); };
     $('#gBand').setAttribute('d', 'M' + pt(lo) + 'A160,160 0 0 1 ' + pt(hi));
@@ -229,7 +229,7 @@
     if (g) {
       g.innerHTML = ST.map(function (s, i) {
         return '<div class="bk ' + s.cls + '"><div class="bk-h"><span class="code">' + s.k + '</span><span class="chip">' + s.st + '</span></div><b>' + s.n + '</b><small>' + s.t + '</small><p>' + s.d + '</p>' +
-          '<div class="bk-p"><b class="count" data-to="' + pts[i].toFixed(2) + '" data-dec="1">0</b><span>of the 35.5 points</span></div></div>';
+          '<div class="bk-p"><b class="count" data-to="' + pts[i].toFixed(2) + '" data-dec="1">0</b><span>of the 42.5 points</span></div></div>';
       }).join('');
       $('#bkFoot').innerHTML = 'The release as a whole earns the rest: metadata (D5) and findability (D7), <b>' + f1(rel) + '</b> points. Total: ' + pts.map(function (p) { return f1(p); }).join(' + ') + ' + ' + f1(rel) + ' = <b>' + f1(W.score) + '</b>.';
     }
@@ -316,16 +316,16 @@
       var t = svgEl('text', { x: (x(b[1]) + x(b[2])) / 2, y: 172, 'text-anchor': 'middle', class: 'ax' }, sv); t.textContent = b[0];
     });
     [0, 25, 50, 75, 100].forEach(function (v) { var t = svgEl('text', { x: x(v), y: 200, 'text-anchor': 'middle', class: 'ax' }, sv); t.textContent = v; });
-    svgEl('rect', { x: x(19.2), y: 84, width: x(51.4) - x(19.2), height: 18, rx: 9, class: 'su-int grow' }, sv);
-    var a = svgEl('text', { x: x(19.2), y: 72, 'text-anchor': 'middle', class: 'su-t' }, sv); a.textContent = '19.2';
-    var b = svgEl('text', { x: x(51.4), y: 72, 'text-anchor': 'middle', class: 'su-t' }, sv); b.textContent = '51.4';
+    svgEl('rect', { x: x(29.2), y: 84, width: x(58.6) - x(29.2), height: 18, rx: 9, class: 'su-int grow' }, sv);
+    var a = svgEl('text', { x: x(29.2), y: 72, 'text-anchor': 'middle', class: 'su-t' }, sv); a.textContent = '29.2';
+    var b = svgEl('text', { x: x(58.6), y: 72, 'text-anchor': 'middle', class: 'su-t' }, sv); b.textContent = '58.6';
     svgEl('line', { x1: x(50), x2: x(50), y1: 4, y2: 150, class: 'su-50' }, sv);
-    var c50 = svgEl('text', { x: x(50) + 10, y: 18, class: 'ax' }, sv); c50.textContent = 'P(≥ 50) = 0.07';
+    var c50 = svgEl('text', { x: x(50) + 10, y: 18, class: 'ax' }, sv); c50.textContent = 'P(≥ 50) = 0.21';
     var dot = svgEl('circle', { cx: x(W.score), cy: 93, r: 13, class: 'su-dot' }, sv);
     var draw = svgEl('text', { x: L, y: 240, class: 'su-draw' }, sv); draw.textContent = '';
     sv.mcRun = function (p) {
       if (p >= 1) { dot.setAttribute('cx', x(W.score)); draw.textContent = '20,000 weightings · equal weights give ' + f1(W.score); return; }
-      var u = Math.random(), v = 19.2 + (51.4 - 19.2) * (Math.random() < 0.9 ? u : Math.random()) + (Math.random() < 0.07 ? 2 : 0);
+      var u = Math.random(), v = 29.2 + (58.6 - 29.2) * (Math.random() < 0.9 ? u : Math.random()) + (Math.random() < 0.07 ? 2 : 0);
       dot.setAttribute('cx', x(Math.min(56, v))); draw.textContent = 'weighting ' + Math.round(1 + p * 19999).toLocaleString('en-US') + ' → ' + f1(v);
     };
     var s = svgEl('text', { x: x(W.score), y: 32, 'text-anchor': 'middle', class: 'su-big' }, sv); s.textContent = f1(W.score);

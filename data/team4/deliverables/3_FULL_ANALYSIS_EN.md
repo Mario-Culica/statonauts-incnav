@@ -7,29 +7,29 @@ This is an exploratory test of the indicators and the method on public evidence.
 
 | | Romania | Bulgaria* | Poland* |
 |---|---|---|---|
-| D1 Availability | 66.7 | 50.0 | 83.3 |
+| D1 Availability | 83.3 | 50.0 | 83.3 |
 | D2 Format and licence, weighted by coverage | 18.9 | 16.7 | 62.5 |
-| D3 Timeliness, per statistic, thresholds by periodicity | 12.5 | 32.6 | 46.5 |
-| D4 Disaggregation, weighted by coverage | 10.3 | 20.0 | 41.7 |
+| D3 Timeliness, per statistic, thresholds by periodicity | 33.3 | 32.6 | 46.5 |
+| D4 Disaggregation, weighted by coverage | 14.4 | 20.0 | 41.7 |
 | D5 Metadata, present and correct | 58.3 | 50.0 | 83.3 |
 | D6 Coherence, 6 fixed slots | 33.3 | 91.7 | 91.7 |
 | D7 Findability | 50.0 | 50.0 | 80.0 |
-| I1 · I2 · I3 | 58.4 · 36.8 · 11.4 | 50.0 · 52.8 · 26.3 | 81.7 · 79.2 · 44.1 |
-| **Score (mean of the 3 indicators)** | **35.5, low** | **43.0, low** | **68.3, high** |
-| 90% interval · P(score ≥ 50) | 19.2–51.4 · 0.07 | 31.9–51.3 · 0.11 | 52.0–80.5 · 0.97 |
-| Bounds for unknown values | 35.1–36.0 | 42.1–44.0 | 64.2–72.5 |
+| I1 · I2 · I3 | 66.7 · 36.8 · 23.9 | 50.0 · 52.8 · 26.3 | 81.7 · 79.2 · 44.1 |
+| **Score (mean of the 3 indicators)** | **42.5, low** | **43.0, low** | **68.3, high** |
+| 90% interval · P(score ≥ 50) | 29.2–58.6 · 0.21 | 32.1–51.3 · 0.11 | 52.0–80.4 · 0.97 |
+| Bounds for unknown values | 40.6–44.3 | 42.1–44.0 | 64.2–72.5 |
 
 \* Preliminary, AI-assisted codes, to be checked by two people (lab tasks P and V).
 
 **Why Romania is low:**
 - decisions appear once in 8 expected quarters (PDF, about 105 days after the year);
-- stateless persons appear only in the 2021 census;
+- stateless persons appear once a year in INS TEMPO (POP105B), with no confirmed release date;
 - few statistics carry breakdowns;
 - the structured asylum file covers only 38.5% of applicants (Ukrainians), and the temporary-protection file counts permits issued, not the stock. The method credits a release only for the share of the population it covers.
 
-**Uncertainty.** About 90% of the variance of Romania's score comes from the weights between I1, I2 and I3 (Sobol total index 0.90), 7% from the choice of statistics, and none from the lag thresholds. Other aggregation rules keep Romania "low": geometric mean 29.0, Mazziotta–Pareto 25.1.
+**Uncertainty.** About 90% of the variance of Romania's score comes from the weights between I1, I2 and I3 (Sobol total index 0.87), 7% from the choice of statistics, and none from the lag thresholds. Other aggregation rules keep Romania "low": geometric mean 38.9, Mazziotta–Pareto 34.9.
 
-**Comparison.** On 20,000 common scenarios, Poland − Romania = +32.8 (90% interval 25.9 to 39.7) and Romania − Bulgaria = −7.5 (−14.8 to 3.0): Poland is above both, while Romania and Bulgaria cannot be told apart. This is a test of the method, not a ranking.
+**Comparison.** On 20,000 common scenarios, Poland − Romania = +25.9 (90% interval 17.0 to 36.9) and Romania − Bulgaria = −0.5 (−11.1 to 11.0): Poland is above both, while Romania and Bulgaria cannot be told apart. This is a test of the method, not a ranking.
 
 **Diagnostic (outside the score).** On the same 13 statistics the national channel scores 48 and the international channel (Eurostat, UNHCR) 66, a gap of 18 points (17–41 in sensitivity; `analysis/v2/diagnostic_channel_RO.json`). None of the 7 nationally published statistics is available in Ukrainian or English.
 
@@ -85,7 +85,7 @@ Each core statistic was coded from archived national releases (`analysis/v2/codu
 **Limitations.**
 - The per-statistic codes were extracted with AI assistance and have not yet been checked by two independent people (lab task V).
 - Timeliness thresholds are conventions, set from the legal periodicities.
-- The indicator weights are normative and drive most of the uncertainty (Sobol total effect 0.66–0.90 across the three countries).
+- The indicator weights are normative and drive most of the uncertainty (Sobol total effect 0.66–0.87 across the three countries).
 - The 6-statistic selection is ours, and the second largest source of uncertainty.
 - Results hold at the extraction date; Eurostat revises its monthly figures.
 
@@ -98,7 +98,7 @@ Each core statistic was coded from archived national releases (`analysis/v2/codu
    - Romania's stock-to-cumulative-grants ratio (0.93) is above 87% of countries (we do not call it retention: no persons are followed).
    - Zero monthly falls in 54 months looks rare under a pooled binomial (p = 0.001), but not under a beta-binomial that lets countries differ (P = 0.13); we treat it as exploratory. In a 31-country clustering (KMeans k = 3, silhouette 0.48), Romania sits with Hungary and Greece.
    - Conclusion: a definition conflict, not a data error.
-4. **Statelessness: three official numbers.** The 2021 Census publishes 61 stateless persons (self-declared, small cells suppressed). The population statistics INS transmits to Eurostat show 297 on 1 January 2022 (268–319 a year since 2015), but these are **not published in TEMPO**. UNHCR reports 316 for 2021. No metadata explains the gaps; IROSS warns that censuses based on self-declaration undercount statelessness.
+4. **Statelessness: three official numbers.** The 2021 Census publishes 61 stateless persons (self-declared, small cells suppressed). The population statistics INS transmits to Eurostat show 297 on 1 January 2022 (268–319 a year since 2015), and the same series is published in TEMPO (matrix POP105B; we missed it until the source check of 3 December 2026). UNHCR reports 316 for 2021. No metadata explains the gaps; IROSS warns that censuses based on self-declaration undercount statelessness.
 5. **Annual totals differ beyond rounding.** IGI and Eurostat annual asylum totals differ by +57 (2023) and +67 (2024). Both exceed the maximum gap rounding can produce: with integer values rounded to the nearest 5, each month is off by at most 2, so a year by at most ±24 (±30 under the continuous approximation). This is an arithmetic bound, not a probability; the original z-test (z = 11–13) is kept as a historical analysis. Eurostat's metadata explains the direction of the gap (Dublin cases are excluded) but not its size. UNHCR differs again, by up to −7.4%.
 6. **Published tables do not add up.** Every Eurostat value is rounded to 5. As a result, the citizenship parts differ from the total in 95% of months (up to 35 persons), the age groups in 40% of cells and the sex categories in 22%. Eurostat's dataset metadata (ESMS) does state that “Data are rounded to the nearest 5”; in the metadata we checked (the ESMS pages of the asylum datasets used here), it does not state the consequence, that parts may not add up to totals.
 7. **Small cells are published unprotected.** In IGI's monthly asylum sheet, 81% of non-zero cells contain 1–4 persons (95% Wilson CI 67–90%). The Census, by contrast, suppresses 387 small cells with “*”.
@@ -127,7 +127,7 @@ H1 was formulated after we had looked at the data, so it is a post-hoc test. Its
 | H4 | IGI ≠ Eurostat beyond rounding (2024) | deterministic rounding bound (z-test historical) | +67 > ±24 bound | – (arithmetic) | Supported |
 | H5 | Small cells unprotected | Wilson; Fisher CA vs PT | 81% of non-zero asylum cells | binomial vs 0 not meaningful | Supported descriptively (screening flag) |
 | H6 | Source attribution fell (Data Use) | Fisher; Newcombe CI | initial rule invalid (κ = 0); corrected rule: 0/1 → 3/15 | 1.0 | **Withdrawn** |
-| H7 | What drives the score | Monte Carlo (20,000 draws); Sobol indices | weights total effect 0.90, choice of statistics 0.07, lag thresholds 0.00; P(score ≥ 50) = 0.07 | – | Descriptive |
+| H7 | What drives the score | Monte Carlo (20,000 draws); Sobol indices | weights total effect 0.87, choice of statistics 0.09, lag thresholds 0.00; P(score ≥ 50) = 0.21 | – | Descriptive |
 
 ## 6. Exploratory analysis (context for the indicators)
 
@@ -174,7 +174,7 @@ We ran an exploratory convergent and discriminant validity check across 30 count
 
 ## 10. Recommendations for Romania, ranked by contribution to the score
 
-Each proposal is applied to Romania's real codes and re-scored with the scoring engine. The table gives the exact Shapley value of each proposal on the score (`analysis/incnav_x/results/twin.json`): its average contribution over all orders in which the proposals could be adopted. The values add up to 64.5 = 100 − 35.5. They are simulations on the coding model, not causal effects. The cumulative path in the order of the policy page is 35.5 → 86.3 (first 12) → 92.7 (14) → 100 (18).
+Each proposal is applied to Romania's real codes and re-scored with the scoring engine. The table gives the exact Shapley value of each proposal on the score (`analysis/incnav_x/results/twin.json`): its average contribution over all orders in which the proposals could be adopted. The values add up to 57.5 = 100 − 42.5. They are simulations on the coding model, not causal effects. The cumulative path in the order of the policy page is 42.5 → 87.0 (first 12) → 93.4 (14) → 100 (18).
 
 | # | Who | Proposal | Type | Shapley (points) |
 |---|---|---|---|---|
@@ -210,7 +210,7 @@ Only one proposal needs new data collection (disability). Three are new tabulati
 | Small cells published unprotected (H5) | Do-no-harm flag beside D4, outside the score; justified suppression never penalised |
 | Disability named in the Task Outline | D4 has 5 breakdowns |
 | The Census publishes stateless persons | INS Census counted as a national channel for S6 |
-| S3 and S4 reach Eurostat but are not published nationally | D1 counts them as dissemination gaps; the diagnostic separates "produced but not published" |
+| S3 reaches Eurostat but is not published nationally | D1 counts them as dissemination gaps; the diagnostic separates "produced but not published" |
 | Annual statistics judged by a monthly threshold | D3 thresholds by legal periodicity (30/45/90 days) |
 | IGI site reachable only on retry | D7 stable site = partial, not 0 |
 | Search vocabulary mismatch (MRR 0.38) | Kept as a diagnostic, not scored: search results are not reproducible |
@@ -244,7 +244,7 @@ The raw data are not in git; `data/team4/DATE_BRUTE.md` explains where they are 
 
 | What | Command (from the repository root) | Expected |
 |---|---|---|
-| Scores | `cd data/team4 && python analysis/v2/metodologie_v2.py` | Romania 35.5, Bulgaria 43.0, Poland 68.3 in `analysis/v2/rezultate_v2.json` |
+| Scores | `cd data/team4 && python analysis/v2/metodologie_v2.py` | Romania 42.5, Bulgaria 43.0, Poland 68.3 in `analysis/v2/rezultate_v2.json` |
 | Tests, EDA, ML, NLP, 31 countries, validity, accessibility | `bash data/team4/run_all.sh` | outputs in `data/team4/analysis/*/` |
 | The app | `python -m http.server 8765 --bind 127.0.0.1`, then open http://127.0.0.1:8765/ | the Analysis page (`analiza.html`) shows the analysis with all charts |
 

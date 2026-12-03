@@ -97,14 +97,16 @@ RO = {
                "sursa": "data.gov.ro, foaia CA (CC-BY-4.0 în catalogul CKAN); întârziere mediană 14 zile, 24/24 luni; acoperă doar 38,5% din cereri; analiza IGI 2025 nu dă cererile pe cetățenii"},
         "S2": {"p": 1, "f": 0, "lic": 0, "lag": 105, "reg": 1 / 8, "t": tim(105, 1 / 8), "d4": {"sex": "no", "age": "no", "cit": "no", "loc": "no", "dis": "no"},
                "sursa": "doar Evaluarea IGI 2024 (PDF creat pe 15.04.2025, ≈105 zile după anul de referință; 1 publicare din 8 trimestre așteptate); decizii doar pe tip; site „Copyright © DGCTI”, fără licență deschisă"},
-        "S3": {"p": 0}, "S4": {"p": 0},
+        "S3": {"p": 0},
+        "S4": {"p": 1, "f": 0, "lic": 0, "lag": 10, "reg": 0.5, "t": tim(10, 0.5), "d4": {"sex": "no", "age": "no", "cit": "no", "loc": "no", "dis": "no"},
+               "sursa": "comunicatul IGI din 17.07.2026: 4.634 de beneficiari de protecție internațională cu drept de ședere valabil la 7 iulie 2026 (4.722 la 26 aprilie); text, fără tabel, fără defalcări, site fără licență deschisă; o publicare confirmată în fereastră din două anuale (găsit la verificarea surselor din 03.12.2026)"},
         "S5": {"p": 1, "f": 1, "lic": 1, "lag": 14, "reg": 1.0, "t": tim(14, 1.0), "d4": {"sex": "yes", "age": "partial", "cit": "n/a", "loc": "no", "dis": "no"},
                "cov": 0.0,  # sheet PT counts the permits issued in the month (a flow), not the stock: it does not cover statistic S5 (stock)
                "full": {"f": 0, "lic": 0, "lag": 105, "reg": 1 / 24, "d4": {"sex": "no", "age": "no", "cit": "n/a", "loc": "no", "dis": "no"},
                         "sursa": "stocul apare doar în Evaluarea IGI 2024 (162.147, PDF din 15.04.2025); analiza 2025 (21.05.2026) dă doar cumulul 201.890"},
                "sursa": "data.gov.ro, foaia PT (CC-BY-4.0): permise emise lunar, nu stocul; cetățenia nu se aplică"},
-        "S6": {"p": 1, "f": 1, "lic": U, "lag": None, "reg": 0, "t": 0.0, "d4": {"sex": "yes", "age": "no", "cit": "n/a", "loc": "yes", "dis": "no"},
-               "sursa": "recensământul 2021, tabelul 1.18 (pe sexe și județe); nicio publicare națională în fereastră (Eurostat primește anual cifra de la INS); licența neconfirmată: site-ul INS (insse.ro/cms/ro/content/copyrightro-0) permite reutilizarea „conform licenței pentru o guvernare deschisă”, dar site-ul recensământului, unde e tabelul, nu declară nicio licență (verificat pe 01.12.2026); rămâne necunoscut"},
+        "S6": {"p": 1, "f": 1, "lic": U, "lag": None, "reg": 0.5, "t": None, "d4": {"sex": "yes", "age": "yes", "cit": "n/a", "loc": "yes", "dis": "no"},
+               "sursa": "INS TEMPO, matricea POP105B (populația rezidentă la 1 ianuarie pe vârste, sexe și cetățenie), categoria „Apatrid”: 296 (2024), 293 (2025), serie anuală 2014–2025, actualizată pe 19.10.2026 (găsit la verificarea surselor din 03.12.2026); data primei publicări a fiecărei valori nu e confirmată, deci întârzierea rămâne necunoscută; regularitate 0,5. Defalcarea pe județe vine din recensământul 2021, tabelul 1.18. Licența: insse.ro permite reutilizarea „conform licenței pentru o guvernare deschisă”, dar pagina TEMPO și site-ul recensământului nu o repetă; rămâne necunoscută"},
     },
     "meta": {"pop": "no", "concept": "partial", "period": "yes", "producer": "yes", "date": "yes", "method": "no"},
     "meta_corectitudine": "pop testat și greșit (H1: foaia CA are doar ucraineni, titlul nu spune); concept parțial (H2: „cumulat” prezentat ca beneficiari); celelalte elemente nu au un test de corectitudine",
@@ -377,7 +379,7 @@ out["interventii_RO_v2"] = {"scor_dupa_fiecare_cumulat": path, "nota": "aceeași
 #     with a note that we do not know whether data exist · temporarily inaccessible → retry after ≥ 24 h; if it persists, unavailable to the user
 #     · insufficient evidence → unknown, with bounds.
 STARE = {
-    "RO": {"S1": "publicat", "S2": "publicat", "S3": "produs_nepublicat", "S4": "produs_nepublicat", "S5": "publicat", "S6": "publicat"},
+    "RO": {"S1": "publicat", "S2": "publicat", "S3": "produs_nepublicat", "S4": "publicat", "S5": "publicat", "S6": "publicat"},  # S4: IGI release of 17.07.2026, found in the source check of 03.12.2026
     "BG": {"S1": "publicat", "S2": "publicat", "S3": "produs_nepublicat", "S4": "nepublicat_productie_neverificata", "S5": "nepublicat_productie_neverificata", "S6": "publicat"},
     "PL": {"S1": "publicat", "S2": "publicat", "S3": "produs_nepublicat", "S4": "publicat", "S5": "publicat", "S6": "publicat"},
 }

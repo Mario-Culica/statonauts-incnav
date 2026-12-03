@@ -23720,7 +23720,7 @@
    "evidence": "definiție"
   },
   {
-   "from": "tp_cumulative",
+   "from": "tp_permits_month",
    "to": "tp_stock",
    "type": "incompatibleWith",
    "weight": 1.0,
@@ -23729,7 +23729,7 @@
    "evidence": "definiție"
   },
   {
-   "from": "tp_permits_month",
+   "from": "tp_cumulative",
    "to": "tp_stock",
    "type": "incompatibleWith",
    "weight": 1.0,

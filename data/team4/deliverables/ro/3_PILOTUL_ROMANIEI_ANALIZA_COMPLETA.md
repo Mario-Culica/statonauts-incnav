@@ -1,23 +1,23 @@
 # Pilotul României: analiza completă
 **UNHCR Datathon 2026 · Statonauts (Team 4) · IncNav – Data Dissemination**
 
-> **Metodologia v2.2 e principală din 1 dec. 2026** (`METHODOLOGY_AUDIT_V2.md`): România **35,5** (interval 90%: 19,2–51,4). Versiunile anterioare sunt păstrate: v1 49,8, v2 45,7, v2.1 43,7. Secțiunile 1–9 au fost scrise cu v1 și sunt păstrate ca baseline; testele și constatările lor nu se schimbă. S-au schimbat doar formulele de scor.
+> **Metodologia v2.2 e principală din 1 dec. 2026** (`METHODOLOGY_AUDIT_V2.md`): România **42,5** (interval 90%: 29,2–58,6). Versiunile anterioare sunt păstrate: v1 49,8, v2 45,7, v2.1 43,7. Secțiunile 1–9 au fost scrise cu v1 și sunt păstrate ca baseline; testele și constatările lor nu se schimbă. S-au schimbat doar formulele de scor.
 
 ## 0. Rezultatele în metodologia v2.2
 
 | | România | Bulgaria* | Polonia* |
 |---|---|---|---|
-| D1 Disponibilitate | 66,7 | 50,0 | 83,3 |
+| D1 Disponibilitate | 83,3 | 50,0 | 83,3 |
 | D2 Format și licență, ponderat cu acoperirea | 18,9 | 16,7 | 62,5 |
-| D3 Actualitate, pe statistică, praguri pe periodicitate | 12,5 | 32,6 | 46,5 |
-| D4 Dezagregare, matrice, ponderată cu acoperirea | 10,3 | 20,0 | 41,7 |
+| D3 Actualitate, pe statistică, praguri pe periodicitate | 33,3 | 32,6 | 46,5 |
+| D4 Dezagregare, matrice, ponderată cu acoperirea | 14,4 | 20,0 | 41,7 |
 | D5 Metadate, prezente și corecte | 58,3 | 50,0 | 83,3 |
 | D6 Coerență, 6 locuri fixe | 33,3 | 91,7 | 91,7 |
 | D7 Găsibilitate, neutră instituțional | 50,0 | 50,0 | 80,0 |
-| I1 · I2 · I3 | 58,4 · 36,8 · 11,4 | 50,0 · 52,8 · 26,3 | 81,7 · 79,2 · 44,1 |
-| **Scorul v2.2 (media celor 3 indicatori)** | **35,5** | **43,0** | **68,3** |
-| interval 90% · P(≥ 50) | 19,2–51,4 · 0,07 | 31,9–51,3 · 0,11 | 52,0–80,5 · 0,97 |
-| limitele pentru valorile necunoscute | 35,1–36,0 | 42,1–44,0 | 64,2–72,5 |
+| I1 · I2 · I3 | 66,7 · 36,8 · 23,9 | 50,0 · 52,8 · 26,3 | 81,7 · 79,2 · 44,1 |
+| **Scorul v2.2 (media celor 3 indicatori)** | **42,5** | **43,0** | **68,3** |
+| interval 90% · P(≥ 50) | 29,2–58,6 · 0,21 | 32,1–51,3 · 0,11 | 52,0–80,4 · 0,97 |
+| limitele pentru valorile necunoscute | 40,6–44,3 | 42,1–44,0 | 64,2–72,5 |
 | v2.1 (1 dec., înainte de ponderea cu acoperirea) | 43,7 | 43,0 | 68,3 |
 | baseline v1 (media celor 7) | 49,8 | 53,4 | 76,5 |
 
@@ -25,13 +25,13 @@
 
 România coboară de la „la limită” (v1) la „scăzut”. Motivele principale:
 - deciziile apar o dată în 8 trimestre cerute (PDF, la circa 105 zile după an);
-- apatrizii apar doar în recensământul din 2021;
+- apatrizii apar o dată pe an în INS TEMPO (POP105B), fără o dată de publicare confirmată;
 - puține statistici au defalcări;
 - fișierul structurat de azil acoperă doar 38,5% din solicitanți (ucrainenii), iar fișierul de protecție temporară numără permisele emise, nu stocul. v2.2 creditează o publicare doar pentru partea din populație pe care o acoperă, ceea ce scade D2–D4. Bulgaria și Polonia nu se schimbă, pentru că publicările lor structurate acoperă toată populația.
 
-Pe 20.000 de scenarii comune, Polonia e peste celelalte două țări (P = 1,00). România − Bulgaria = −7,5 (interval 90%: −14,8 până la 3,0), deci cele două nu se ordonează.
+Pe 20.000 de scenarii comune, Polonia e peste celelalte două țări (P = 1,00). România − Bulgaria = −0,5 (interval 90%: −11,1 până la 11,0), deci cele două nu se ordonează.
 
-În v2.2, propunerile duc România la 86,3 (primele 12), 92,7 (14) și 100 (18). Ultimele patru adaugă defalcări (sex și clase standard de vârstă, cetățenie pentru cererile în curs și stocurile de protecție, vârstă pentru apatrizi) și reconciliază deciziile în primă instanță cu Eurostat. Eurostat primește deja deciziile, cererile în curs și protecția temporară pe cetățenie, sex și vârstă (`migr_asydcfstq`, `migr_asypenctzm`, `migr_asytpsm`). Stocul de protecție (`migr_resvalid`) are cetățenia, dar nu sexul și vârsta, deci partea aceea ar fi o tabulare nouă. Vârsta apatrizilor nu e în extrasul nostru Eurostat.
+În v2.2, propunerile duc România la 87,0 (primele 12), 93,4 (14) și 100 (18). Ultimele patru adaugă defalcări (sex și clase standard de vârstă, cetățenie pentru cererile în curs și stocurile de protecție, vârstă pentru apatrizi) și reconciliază deciziile în primă instanță cu Eurostat. Eurostat primește deja deciziile, cererile în curs și protecția temporară pe cetățenie, sex și vârstă (`migr_asydcfstq`, `migr_asypenctzm`, `migr_asytpsm`). Stocul de protecție (`migr_resvalid`) are cetățenia, dar nu sexul și vârsta, deci partea aceea ar fi o tabulare nouă. Vârsta apatrizilor nu e în extrasul nostru Eurostat.
 
 ## 0b. Disponibilitatea datelor, fezabilitatea și limitele (Task Outline, livrabilul 3)
 
@@ -42,7 +42,7 @@ E un test exploratoriu al indicatorilor și al metodei. Nu e o evaluare IncNav o
 | Ce | Constatare | Sursa |
 |---|---|---|
 | statistici de bază publicate național | 4 din 6 (S1, S2, S5, S6) | `analysis/v2/coduri_v2.json` |
-| produse, dar nepublicate | 2 (S3 cereri în curs, S4 stocul de protecție): ambele sunt transmise la Eurostat | Eurostat `migr_asypenctzm`, `migr_resvalid` |
+| produse, dar nepublicate | 1 (S3 cereri în curs), transmisă la Eurostat; S4 apare doar într-un comunicat IGI (17.07.2026) | Eurostat `migr_asypenctzm`, `migr_resvalid` |
 | publicate ca date structurate | 3 din 6 | fișa de codare |
 | publicări structurate care acoperă toată populația | 33,3%: foaia de azil acoperă doar ucrainenii, iar foaia de protecție temporară numără permise, nu stocul | `rezultate_v2.json → diagnostice_v2` |
 | licență deschisă declarată | 2 din 3 verificate (data.gov.ro CC-BY-4.0); tabelul INS din recensământ nu e verificat; site-ul IGI declară doar „Copyright” | catalogul CKAN, paginile arhivate |
@@ -68,11 +68,11 @@ E un test exploratoriu al indicatorilor și al metodei. Nu e o evaluare IncNav o
 **Limite.**
 - Codurile v2 pe statistică au fost extrase cu asistență AI și nu au fost încă verificate de doi oameni independenți (sarcina V din laborator).
 - Pragurile de actualitate sunt convenții.
-- Ponderile indicatorilor sunt normative și conduc cea mai mare parte a incertitudinii metodologice (efectul total Sobol 0,66–0,90).
+- Ponderile indicatorilor sunt normative și conduc cea mai mare parte a incertitudinii metodologice (efectul total Sobol 0,66–0,87).
 - Selecția celor 6 statistici ne aparține și e a doua sursă de incertitudine.
 - Rezultatele sunt valabile la data extragerii; Eurostat își revizuiește cifrele lunare.
 
-> **Structura baseline-ului v1.** Scorul venea din 3 indicatori: I1 Disponibilitate și găsire (D1, D7) 58,4 · I2 Format deschis și documentat (D2, D5, D6) 45,2 · I3 Actualitate și detaliu (D3, D4) 48,4. Analiza de mai jos lucrează pe cele 7 componente D1–D7; scorul de 49,8 e media lor. Diagnosticul (canalul C1–C4, limba C5) e în afara scorului.
+> **Structura baseline-ului v1.** Scorul venea din 3 indicatori: I1 Disponibilitate și găsire (D1, D7) 66,7 · I2 Format deschis și documentat (D2, D5, D6) 45,2 · I3 Actualitate și detaliu (D3, D4) 48,4. Analiza de mai jos lucrează pe cele 7 componente D1–D7; scorul de 49,8 e media lor. Diagnosticul (canalul C1–C4, limba C5) e în afara scorului.
 
 Date accesate pe 24.11.2026. Fiecare cifră din acest raport e refăcută de o singură comandă:
 ```bash
@@ -97,7 +97,7 @@ Versiunea interactivă este aplicația [IncNav Dissemination Lab](https://claude
 
 ## 1. Rezultatele pe scurt (baseline v1)
 
-*Cifra principală curentă e v2.2 (§0): România 35,5, „scăzut”. Acest tabel e baseline-ul v1.*
+*Cifra principală curentă e v2.2 (§0): România 42,5, „scăzut”. Acest tabel e baseline-ul v1.*
 
 | | D1 Disponibilitate | D2 Format deschis | D3 Actualitate | D4 Dezagregare | D5 Metadate | D6 Coerență | D7 Găsibilitate | **Dimensiunea** |
 |---|---|---|---|---|---|---|---|---|
@@ -115,7 +115,7 @@ D3 e plafonat la D1, ca în ODIN: actualitatea nu poate depăși disponibilitate
    - Raportul dintre stoc și acordările cumulate al României (0,93) e peste 87% dintre țări (nu îl numim retenție: nu sunt urmărite persoane).
    - Zero scăderi lunare în 54 de luni pare rar într-un binomial cumulat (p = 0,001), dar nu într-un beta-binomial care lasă țările să difere (P = 0,13); îl tratăm ca exploratoriu. Într-o grupare a 31 de țări (KMeans k = 3, silhouette 0,48), România stă cu Ungaria și Grecia.
    - Concluzie: un conflict de definiție, nu o eroare de date.
-4. **Apatridia: trei cifre oficiale.** Recensământul 2021 publică 61 de apatrizi (autodeclarare, celule mici suprimate). Statisticile de populație transmise de INS la Eurostat arată 297 la 1 ianuarie 2022 (268–319 pe an din 2015), dar acestea **nu sunt publicate în TEMPO**. UNHCR raportează 316 pentru 2021. Nicio metadată nu explică diferențele; IROSS avertizează că recensămintele bazate pe autodeclarare subestimează apatridia.
+4. **Apatridia: trei cifre oficiale.** Recensământul 2021 publică 61 de apatrizi (autodeclarare, celule mici suprimate). Statisticile de populație transmise de INS la Eurostat arată 297 la 1 ianuarie 2022 (268–319 pe an din 2015), iar aceeași serie apare în TEMPO (matricea POP105B; am ratat-o până la verificarea surselor din 3 decembrie 2026). UNHCR raportează 316 pentru 2021. Nicio metadată nu explică diferențele; IROSS avertizează că recensămintele bazate pe autodeclarare subestimează apatridia.
 5. **Totalurile anuale diferă peste rotunjire.** Totalurile anuale de azil ale IGI și Eurostat diferă cu +57 (2023) și +67 (2024). Ambele depășesc diferența maximă pe care o poate produce rotunjirea: cu valori întregi rotunjite la cel mai apropiat multiplu de 5, fiecare lună diferă cu cel mult 2, deci un an cu cel mult ±24 (±30 în aproximarea continuă). E o limită aritmetică, nu o probabilitate; testul z inițial (z = 11–13) e păstrat ca analiză istorică. Metadatele Eurostat explică direcția diferenței (cazurile Dublin sunt excluse), dar nu mărimea ei. UNHCR diferă din nou, cu până la −7,4%.
 6. **Tabelele publicate nu se adună.** Fiecare valoare Eurostat e rotunjită la 5. De aceea, părțile pe cetățenii diferă de total în 95% din luni (cu până la 35 de persoane), grupele de vârstă în 40% din celule și categoriile de sex în 22%. Metadatele seturilor (ESMS) spun că „Data are rounded to the nearest 5”; în metadatele verificate (paginile ESMS ale seturilor de azil folosite aici) nu apare consecința: părțile pot să nu se adune la total.
 7. **Celulele mici sunt publicate neprotejate.** În foaia lunară de azil a IGI, 81% din celulele nenule au 1–4 persoane (IC Wilson 95%: 67–90%). Recensământul, în schimb, suprimă 387 de celule mici cu „*”.
@@ -214,7 +214,7 @@ Ordinea țărilor (Polonia > Bulgaria > România) e aceeași după fiecare regul
 
 Fiecare corectură e aplicată datelor României și rescorată cu același motor (calculat live în aplicație). Câștigurile din tabel sunt cele din v1; calea v2.2 e în §0.
 
-**În v2.2**, cele 18 propuneri dau 35,5 → 86,3 (primele 12) → 92,7 (14) → 100 (18) (`analysis/v2/rezultate_v2.json`). Cele mai mari valori Shapley exacte pe scorul v2.2 (`incnav_x/results/twin.json`, simulat pe codurile reale ale României, nu un efect cauzal): stocul de protecție temporară ca date deschise, declarat stoc (+10,19); stocul de protecție (+8,79); cererile în curs (+8,79); deciziile trimestriale structurate pe cetățenie (+5,94); cererile de azil pentru toate cetățeniile, cu vârstă (+4,16).
+**În v2.2**, cele 18 propuneri dau 42,5 → 87,0 (primele 12) → 93,4 (14) → 100 (18) (`analysis/v2/rezultate_v2.json`). Cele mai mari valori Shapley exacte pe scorul v2.2 (`incnav_x/results/twin.json`, simulat pe codurile reale ale României, nu un efect cauzal): stocul de protecție temporară ca date deschise, declarat stoc (+10,19); stocul de protecție (+8,79); cererile în curs (+8,79); deciziile trimestriale structurate pe cetățenie (+5,94); cererile de azil pentru toate cetățeniile, cu vârstă (+4,16).
 
 | # | Cine | Corectura | Câștig (v1) |
 |---|---|---|---|
@@ -243,7 +243,7 @@ Toate cele 14 corecturi duceau România în v1 **de la 49,8 la 100** (primele 12
 | celule mici (H5) | semnal de protecție lângă D4 |
 | dizabilitatea, numită în Task Outline | D4 are acum 5 defalcări |
 | recensământul publică apatrizii | recensământul INS adăugat ca canal național; D1 a crescut de la 50 la 67 |
-| INS trimite numărul apatrizilor la Eurostat, dar nu în TEMPO | o nouă verificare încrucișată, C13 (INS vs INS); Eurostat completează S4 (permise) și S6 |
+| INS trimite numărul apatrizilor la Eurostat și îl publică în TEMPO (POP105B, găsit la verificarea surselor din 3 decembrie 2026) | o nouă verificare încrucișată, C13 (INS vs INS); Eurostat completează S4 (permise) și S6 |
 | site-ul IGI revine la reîncercare | D7 acces stabil = 0,5 (intermitent), nu 0 |
 | vocabularul de căutare nu se potrivește (MRR 0,38) | D7 primește un test automat de găsibilitate |
 | cifre fragmentate (NLP) | D6 se scalează prin extragerea afirmațiilor |

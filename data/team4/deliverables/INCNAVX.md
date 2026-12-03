@@ -3,7 +3,7 @@
 **Prototip de cercetare · Statonauts (Team 4) · 1 decembrie 2026, versiunea a doua · extensie metodologică a dimensiunii Data Dissemination**
 
 **Ce rămâne neschimbat:**
-- Scorul principal al dimensiunii rămâne cel publicat: **România 35,5**, Bulgaria 43,0, Polonia 68,3.
+- Scorul principal al dimensiunii rămâne cel publicat: **România 42,5**, Bulgaria 43,0, Polonia 68,3.
 - IncNav-X nu îl înlocuiește. Adaugă ce un scor static nu poate vedea.
 
 **Unde găsești totul:**

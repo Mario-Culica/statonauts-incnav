@@ -14,24 +14,24 @@
 
 | Indicator · component | Numerator / denominator | Romania |
 |---|---|---|
-| **I1 Availability and findability** | mean of D1, D7 | **58.4** |
+| **I1 Availability and findability** | mean of D1, D7 | **66.7** |
 | D1 Availability | statistics with any national public release / 6 | 66.7 |
 | D7 Findability | 5 elements: links, portal, calendar, stable site, stable portal | 50.0 |
 | **I2 Open, documented format** | mean of D2, D5, D6 | **36.8** |
 | D2 Format and licence | Σ coverage × (structured + open licence) / 2 / 6 | 18.9 |
 | D5 Metadata | 6 elements present *and* correct (population, concept, period, producer, date, method) | 58.3 |
 | D6 Coherence | S1, S2, S5 × 2024–25 vs Eurostat (≤ 2% = 1, ≤ 5% = 0.5, else 0) | 33.3 |
-| **I3 Timeliness and detail** | mean of D3, D4 | **11.4** |
-| D3 Timeliness | Σ coverage × (0.5 lag + 0.5 regularity) / 6 (lag 30/45/90 days by periodicity) | 12.5 |
-| D4 Disaggregation | Σ coverage × share of sex, age, citizenship, location, disability / 6 | 10.3 |
+| **I3 Timeliness and detail** | mean of D3, D4 | **23.9** |
+| D3 Timeliness | Σ coverage × (0.5 lag + 0.5 regularity) / 6 (lag 30/45/90 days by periodicity) | 33.3 |
+| D4 Disaggregation | Σ coverage × share of sex, age, citizenship, location, disability / 6 | 14.4 |
 
 **Metadata:** one sheet per indicator (definition, population, unit, method, source, validation, period, frequency, disaggregations, uses, comparability, limitations) and a check against the seven selection criteria of UNHCR's *Building indicators* session: `INDICATOR_METADATA.md`.
 
-**Computation:** score = mean of I1–I3; uncertainty from 20,000 Monte Carlo draws (weights, thresholds, partial codes, unknowns), attributed with Sobol indices. **Limitations:** codes extracted with AI assistance; the two-coder human check is prepared, not done. About 90% of the score's uncertainty comes from how the three indicators are weighted (Sobol total index 0.90), not from the evidence. The one unknown moves the score only within 35.1–36.0. Valid 24 Nov–1 Dec 2026.
+**Computation:** score = mean of I1–I3; uncertainty from 20,000 Monte Carlo draws (weights, thresholds, partial codes, unknowns), attributed with Sobol indices. **Limitations:** codes extracted with AI assistance; the two-coder human check is prepared, not done. About 90% of the score's uncertainty comes from how the three indicators are weighted (Sobol total index 0.87), not from the evidence. The one unknown moves the score only within 40.6–44.3. Valid 24 Nov–1 Dec 2026.
 
-**Romania result** (an exploratory test of the method, not an official IncNav assessment): **35.5 out of 100, "low"**; 90% interval 19.2–51.4; 93% of simulations fall below 50. **Confidence:** high for the category, low for the exact value until the human check is done.
-- **What pulls it down:** decisions published once in 8 expected quarters (PDF, ~105 days late); stateless persons only in the 2021 census; the open asylum file covers 38.5% of applicants (Ukrainians only, unstated); the temporary-protection file counts permits, not the stock.
+**Romania result** (an exploratory test of the method, not an official IncNav assessment): **42.5 out of 100, "low"**; 90% interval 29.2–58.6; 93% of simulations fall below 50. **Confidence:** high for the category, low for the exact value until the human check is done.
+- **What pulls it down:** decisions published once in 8 expected quarters (PDF, ~105 days late); stateless persons once a year in INS TEMPO (POP105B), with no confirmed release date or licence; the open asylum file covers 38.5% of applicants (Ukrainians only, unstated); the temporary-protection file counts permits, not the stock.
 - **Protection (do no harm):** 34 of the 42 non-zero cells in the IGI asylum sheet (81%, 95% CI 67–90%) are 1–4 persons, unrounded; a flag, not in the score.
 - **Diagnostic:** national channel 48 vs international 66 (gap 18 points, 17–41 in sensitivity); none of the 7 nationally published statistics is available in Ukrainian or English.
-- **Other countries (same codebook, preliminary AI-assisted codes):** Bulgaria 43.0, Poland 68.3; Poland − Romania +32.8 (90%: 25.9–39.7); Romania − Bulgaria −7.5 (90%: −14.8 to 3.0), not distinguishable.
-- **Policy path:** 18 proposals naming who acts, simulated on the real codes: 35.5 → 86.3 (12) → 100 (18).
+- **Other countries (same codebook, preliminary AI-assisted codes):** Bulgaria 43.0, Poland 68.3; Poland − Romania +25.9 (90%: 17.0–36.9); Romania − Bulgaria −0.5 (90%: −11.1 to 11.0), not distinguishable.
+- **Policy path:** 18 proposals naming who acts, simulated on the real codes: 42.5 → 87.0 (12) → 100 (18).

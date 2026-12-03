@@ -48,8 +48,8 @@
   "deficit": 1.0
  },
  "I-013": {
-  "cod_ai": "da, invizibilă din acest motiv",
-  "deficit": 1.0
+  "cod_ai": "nu",
+  "deficit": 0.0
  },
  "I-014": {
   "cod_ai": "da, invizibilă din acest motiv",
@@ -64,12 +64,12 @@
   "deficit": 0.0
  },
  "I-017": {
-  "cod_ai": "da, invizibilă din acest motiv",
-  "deficit": 1.0
+  "cod_ai": "parțial",
+  "deficit": 0.5
  },
  "I-018": {
-  "cod_ai": "da, invizibilă din acest motiv",
-  "deficit": 1.0
+  "cod_ai": "parțial",
+  "deficit": 0.5
  },
  "I-019": {
   "cod_ai": "parțial",
@@ -80,8 +80,8 @@
   "deficit": 0.5
  },
  "I-021": {
-  "cod_ai": "parțial",
-  "deficit": 0.312
+  "cod_ai": "nu",
+  "deficit": 0.188
  },
  "I-022": {
   "cod_ai": "da, invizibilă din acest motiv",
@@ -96,8 +96,8 @@
   "deficit": 1.0
  },
  "I-025": {
-  "cod_ai": "da, invizibilă din acest motiv",
-  "deficit": 1.0
+  "cod_ai": "parțial",
+  "deficit": 0.5
  },
  "I-026": {
   "cod_ai": "da, invizibilă din acest motiv",
@@ -108,8 +108,8 @@
   "deficit": 0.0
  },
  "I-028": {
-  "cod_ai": "da, invizibilă din acest motiv",
-  "deficit": 1.0
+  "cod_ai": "nu",
+  "deficit": 0
  },
  "I-029": {
   "cod_ai": "da, invizibilă din acest motiv",

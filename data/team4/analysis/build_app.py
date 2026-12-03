@@ -25,8 +25,8 @@ NOTES = {
            "IGI_opendata": "Monthly XLSX, sheet PT: permits issued (a flow), not a stock; concept not stated.",
            "Eurostat": "SDMX-CSV monthly, end-of-month stock.", "UNHCR_RDF": "Included in the refugee total, not separate."},
     "S6": {"INS_census": "Census 2021, table 1.18 (XLS): 61 stateless persons by sex and county, small cells suppressed (*). Self-declared, decennial.",
-           "INS_TEMPO": "No TEMPO table.", "IGI_web": "No figure in 2022–2025 reports or press releases.",
-           "IGI_opendata": "Not published.", "Eurostat": "migr_pop1ctz: stateless population on 1 January (293 in 2025), transmitted by INS but not published in TEMPO.", "UNHCR_RDF": "Stateless stock, annual."},
+           "INS_TEMPO": "Matrix POP105B: resident population by citizenship, category “Apatrid”, annual 2014–2025 (293 in 2025); found at the source check of 03.12.2026.", "IGI_web": "No figure in 2022–2025 reports or press releases.",
+           "IGI_opendata": "Not published.", "Eurostat": "migr_pop1ctz: stateless population on 1 January (293 in 2025), transmitted by INS; the same series is in TEMPO POP105B.", "UNHCR_RDF": "Stateless stock, annual."},
 }
 R["coding"] = NOTES
 I = {i["code"]: i for i in R["indicators"]}
@@ -39,7 +39,7 @@ R["ind_en"] = {
     "D4": "Sex = 1; age = 0.5 (classes differ from Eurostat); citizenship = 0; location = 0; disability = 0.",
     "D5": "Period, producer, date and CC-BY licence present; population covered and method absent; concept partial.",
     "D6": f"{len(coh)} checks: {sum(1 for c in coh if c['puncte']==1)} coherent, {sum(1 for c in coh if c['puncte']==0.5)} minor gap, {sum(1 for c in coh if c['puncte']==0.25)} undocumented definition, {sum(1 for c in coh if c['puncte']==0)} conflict or unexplained.",
-    "D7": "Listed on data.gov.ro and stable there; no link from IGI's statistics page; INS publishes only the census count of stateless persons (0.5); no release calendar; IGI site intermittently unavailable (502 for ~15 minutes, then 200) (0.5). Portal search MRR = 0.38.",
+    "D7": "Listed on data.gov.ro and stable there; no link from IGI's statistics page; INS publishes the stateless count in the census and, once a year, in TEMPO POP105B (0.5); no release calendar; IGI site intermittently unavailable (502 for ~15 minutes, then 200) (0.5). Portal search MRR = 0.38.",
 }
 import csv as _csv
 R["stats"] = json.load(open("analysis/statistica/rezultate.json", encoding="utf-8"))

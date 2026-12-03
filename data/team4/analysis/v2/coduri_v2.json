@@ -64,7 +64,20 @@
      "p": 0
     },
     "S4": {
-     "p": 0
+     "p": 1,
+     "f": 0,
+     "lic": 0,
+     "lag": 10,
+     "reg": 0.5,
+     "t": 0.75,
+     "d4": {
+      "sex": "no",
+      "age": "no",
+      "cit": "no",
+      "loc": "no",
+      "dis": "no"
+     },
+     "sursa": "comunicatul IGI din 17.07.2026: 4.634 de beneficiari de protecție internațională cu drept de ședere valabil la 7 iulie 2026 (4.722 la 26 aprilie); text, fără tabel, fără defalcări, site fără licență deschisă; o publicare confirmată în fereastră din două anuale (găsit la verificarea surselor din 03.12.2026)"
     },
     "S5": {
      "p": 1,
@@ -103,16 +116,16 @@
      "f": 1,
      "lic": null,
      "lag": null,
-     "reg": 0,
-     "t": 0.0,
+     "reg": 0.5,
+     "t": null,
      "d4": {
       "sex": "yes",
-      "age": "no",
+      "age": "yes",
       "cit": "n/a",
       "loc": "yes",
       "dis": "no"
      },
-     "sursa": "recensământul 2021, tabelul 1.18 (pe sexe și județe); nicio publicare națională în fereastră (Eurostat primește anual cifra de la INS); licența neconfirmată: site-ul INS (insse.ro/cms/ro/content/copyrightro-0) permite reutilizarea „conform licenței pentru o guvernare deschisă”, dar site-ul recensământului, unde e tabelul, nu declară nicio licență (verificat pe 01.12.2026); rămâne necunoscut"
+     "sursa": "INS TEMPO, matricea POP105B (populația rezidentă la 1 ianuarie pe vârste, sexe și cetățenie), categoria „Apatrid”: 296 (2024), 293 (2025), serie anuală 2014–2025, actualizată pe 19.10.2026 (găsit la verificarea surselor din 03.12.2026); data primei publicări a fiecărei valori nu e confirmată, deci întârzierea rămâne necunoscută; regularitate 0,5. Defalcarea pe județe vine din recensământul 2021, tabelul 1.18. Licența: insse.ro permite reutilizarea „conform licenței pentru o guvernare deschisă”, dar pagina TEMPO și site-ul recensământului nu o repetă; rămâne necunoscută"
     }
    },
    "meta": {

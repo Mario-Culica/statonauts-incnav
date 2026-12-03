@@ -6,12 +6,12 @@ Team **Statonauts** (Team 4), UNHCR Datathon 2026 “Counted in”. IncNav dimen
 
 ## The result
 
-**Romania scores 35.5 out of 100: “low”.**
-- 90% interval: 19.2–51.4.
-- The score reaches 50 or more in 7% of 20,000 simulations (P(≥ 50) = 0.07).
-- The 3 indicators: I1 Availability and findability **58.4**, I2 Open, documented format **36.8**, I3 Timeliness and detail **11.4**.
+**Romania scores 42.5 out of 100: “low”.**
+- 90% interval: 29.2–58.6.
+- The score reaches 50 or more in 21% of 20,000 simulations (P(≥ 50) = 0.21).
+- The 3 indicators: I1 Availability and findability **66.7**, I2 Open, documented format **36.8**, I3 Timeliness and detail **23.9**.
 - The same method applied to two more countries (preliminary, AI-assisted coding): Bulgaria **43.0**, Poland **68.3**.
-- The policy path for Romania: 35.5 → 86.3 after 12 proposals → 92.7 after 14 → 100 after 18. These are simulated scenarios on the real codes, not forecasts.
+- The policy path for Romania: 42.5 → 87.0 after 12 proposals → 93.4 after 14 → 100 after 18. These are simulated scenarios on the real codes, not forecasts.
 
 **Why the score is low:** the data exist, but they reach the public mostly through international channels. A diagnostic outside the score compares the channels on the same 13 statistics: **48** for the national channel, **66** for the international one (Eurostat, UNHCR).
 
@@ -73,7 +73,7 @@ Other pages:
 The raw data are not in git. [`data/team4/DATE_BRUTE.md`](data/team4/DATE_BRUTE.md) explains where they are and how to get them.
 
 1. **The evidence pipeline:** `bash data/team4/run_all.sh`. It rebuilds the evidence inventory, the D1–D7 components, the statistical tests, EDA, ML, NLP, the 31-country comparison, the app data and the notebook. It needs Python ≥ 3.9 and `data/team4/analysis/requirements.txt`. It was tested on Windows 11 with Python 3.12.10.
-2. **The score:** from `data/team4/`, run `python analysis/v2/metodologie_v2.py`. It writes `analysis/v2/rezultate_v2.json`. Expected: Romania 35.5, Bulgaria 43.0, Poland 68.3.
+2. **The score:** from `data/team4/`, run `python analysis/v2/metodologie_v2.py`. It writes `analysis/v2/rezultate_v2.json`. Expected: Romania 42.5, Bulgaria 43.0, Poland 68.3.
 3. **IncNav-X:** `python data/team4/analysis/incnav_x/integrate.py`, then `python tests/test_incnavx.py` (35 of 35 tests pass). The end-to-end test, `python scripts/e2e_incnavx.py`, copies the inputs to a clean, short temporary path, reruns `integrate.py` and the tests, and compares the results. Its last result is in `data/team4/analysis/incnav_x/results/e2e.json`: exit 0, identical results for RO, BG and PL.
 4. **Other checks:**
    - `node --test tests/team4.test.cjs`: the app engines and the SHA-256 register.
@@ -124,7 +124,7 @@ The raw data are not in git. [`data/team4/DATE_BRUTE.md`](data/team4/DATE_BRUTE.
   - One defect is scored in one component only.
   - The denominator is always the 6 statistics, so publishing more never lowers the score.
   - Each release is credited by the share of the population it covers.
-  - “Unknown” is not 0: it takes 0.5, and the bounds are reported (Romania 35.1–36.0).
+  - “Unknown” is not 0: it takes 0.5, and the bounds are reported (Romania 40.6–44.3).
 - **The diagnostic** (outside the score): channel C1–C4 (national vs international, on 13 statistics) and language C5. It explains the gaps and is not added to the score.
 - **Do no harm:** small cells are a separate flag, not part of the score.
 
@@ -136,7 +136,7 @@ IncNav-X extends the Data Dissemination dimension with six modules: Knowledge Gr
 - The app: `incnavx.html`.
 - The code: `data/team4/analysis/incnav_x/`.
 - The documentation: `data/team4/deliverables/INCNAVX_EN.md`.
-- The headline score stays the published one (Romania 35.5). IncNav-X does not replace it.
+- The headline score stays the published one (Romania 42.5). IncNav-X does not replace it.
 - The user-centred measure U is a model. It is not calibrated, and no user data have been collected yet.
 
 ## Limits

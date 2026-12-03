@@ -88,39 +88,39 @@ Inventarul de dovezi are 333 de înregistrări, fiecare cu URL, data accesării 
 
 | | Scor | Categorie |
 |---|---|---|
-| **I1 Disponibilitate și găsire** | **58,4** | **Ridicat** |
-| D1 | 66,7 | Ridicat |
+| **I1 Disponibilitate și găsire** | **66,7** | **Ridicat** |
+| D1 | 83,3 | Ridicat |
 | D7 | 50,0 | Ridicat |
 | **I2 Format deschis și documentat** | **36,8** | **Scăzut** |
 | D2 | 18,9 | Foarte scăzut |
 | D5 | 58,3 | Ridicat |
 | D6 | 33,3 | Scăzut |
-| **I3 Actualitate și detaliu** | **11,4** | **Foarte scăzut** |
-| D3 | 12,5 | Foarte scăzut |
-| D4 | 10,3 | Foarte scăzut (+ semnal de risc pentru celulele mici, în afara scorului) |
-| **Dimensiunea** | **35,5** | **Scăzut** |
+| **I3 Actualitate și detaliu** | **23,9** | **Foarte scăzut** |
+| D3 | 33,3 | Foarte scăzut |
+| D4 | 14,4 | Foarte scăzut (+ semnal de risc pentru celulele mici, în afara scorului) |
+| **Dimensiunea** | **42,5** | **Scăzut** |
 
-- **Incertitudine:** interval 90%: 19,2–51,4. Scorul ajunge la 50 sau mai mult în 7% din extrageri (P(≥ 50) = 0,07).
-- **Limitele pentru valorile necunoscute:** 35,1–36,0. Singura necunoscută e licența tabelului INS din recensământ (S6).
-- **Ce conduce incertitudinea:** ponderile indicatorilor (efectul total Sobol 0,90), apoi selecția statisticilor (0,07). Pragurile de întârziere nu explică nimic (0,00).
-- **Verificarea agregării:** media geometrică 29,0, Mazziotta–Pareto 25,1, indicatorul minim 11,4. Media aritmetică e regula cea mai favorabilă pentru România, pentru că profilul ei e neuniform (I1 58,4 față de I3 11,4).
-- **Varianta condiționată** (numitorul = doar statisticile publicate): 38,5. E raportată, nu folosită, pentru că nu e monotonă.
+- **Incertitudine:** interval 90%: 29,2–58,6. Scorul ajunge la 50 sau mai mult în 21% din extrageri (P(≥ 50) = 0,21).
+- **Limitele pentru valorile necunoscute:** 40,6–44,3. Singura necunoscută e licența tabelului INS din recensământ (S6).
+- **Ce conduce incertitudinea:** ponderile indicatorilor (efectul total Sobol 0,87), apoi selecția statisticilor (0,09). Pragurile de întârziere nu explică nimic (0,00).
+- **Verificarea agregării:** media geometrică 38,9, Mazziotta–Pareto 34,9, indicatorul minim 23,9. Media aritmetică e regula cea mai favorabilă pentru România, pentru că profilul ei e neuniform (I1 66,7 față de I3 23,9).
+- **Varianta condiționată** (numitorul = doar statisticile publicate): 44,5. E raportată, nu folosită, pentru că nu e monotonă.
 - **Încredere:** medie. Codurile v2.2 pe statistică sunt extrase cu asistență AI din fișierele arhivate. Verificarea de către doi oameni e pregătită (sarcina V din laborator), nu e făcută.
 
 **Ce trage scorul în jos:**
 - Foaia structurată de azil (CA) acoperă 1.122 din 2.915 cereri (38,5%). Toată populația apare doar într-un comunicat de presă.
 - Foaia de protecție temporară (PT) numără permisele emise în fiecare lună, adică un flux. Acoperă 0% din stoc. Stocul apare doar în PDF-ul Evaluării IGI 2024.
 - Deciziile în primă instanță apar o dată în 8 trimestre cerute, ca PDF, la circa 105 zile după anul de referință.
-- Apatrizii apar doar în recensământul 2021, fără nicio publicare în fereastră.
-- S3 (cereri în curs) și S4 (stocul de protecție) sunt produse și trimise la Eurostat, dar nepublicate național.
+- Apatrizii apar o dată pe an în INS TEMPO (matricea POP105B), fără o dată de publicare sau o licență confirmate.
+- S3 (cereri în curs) e produsă și trimisă la Eurostat, dar nepublicată național. S4 (stocul de protecție) apare doar ca o cifră într-un comunicat IGI (17.07.2026), fără tabel și fără defalcări.
 
-**Testul de transferabilitate (coduri preliminare, asistate de AI):** Bulgaria 43,0, Polonia 68,3. Pe 20.000 de scenarii comune, Polonia e peste celelalte două țări în fiecare scenariu. România − Bulgaria = −7,5 (interval 90%: −14,8 până la 3,0), deci cele două nu se ordonează.
+**Testul de transferabilitate (coduri preliminare, asistate de AI):** Bulgaria 43,0, Polonia 68,3. Pe 20.000 de scenarii comune, Polonia e peste celelalte două țări în fiecare scenariu. România − Bulgaria = −0,5 (interval 90%: −11,1 până la 11,0), deci cele două nu se ordonează.
 
 ## Constatări-cheie (toate testate)
 
 1. Foaia națională de date deschise despre azil acoperă **doar cetățenii ucraineni**, iar fișierul nu o spune niciodată (McNemar p_Holm = 0,0003). Citită ca total, subestimează anul 2025 cu 97%. Un algoritm de detectare a rupturilor găsește, nesupervizat, schimbarea nedocumentată de acoperire din iulie 2026.
 2. **Aceeași cifră a protecției temporare are două definiții.** IGI o numește total cumulat, Eurostat stoc la sfârșitul lunii. Valorile din 2024 diferă cu 9,8%.
-3. **Apatrizii au trei cifre oficiale:** 61 la recensământul 2021 (autodeclarare, celule mici suprimate), 297 în statisticile de populație trimise de INS la Eurostat (1 ianuarie 2022, nepublicate în TEMPO) și 316 la UNHCR. Nicio metadată nu explică diferențele, iar două dintre cifre vin chiar de la INS.
+3. **Apatrizii au trei cifre oficiale:** 61 la recensământul 2021 (autodeclarare, celule mici suprimate), 297 în statisticile de populație pe care INS le publică în TEMPO (matricea POP105B) și le trimite la Eurostat (1 ianuarie 2022) și 316 la UNHCR. Nicio metadată nu explică diferențele, iar două dintre cifre vin chiar de la INS.
 4. **Tabelele publicate nu se adună:** părțile pe cetățenii diferă de totalul Eurostat în 95% din luni, din cauza rotunjirii. Paginile de metadate verificate nu avertizează utilizatorii.
 5. **Găsibilitate:** data.gov.ro e citat de 0 ori în 116 documente. Căutarea „refugiați” pe portal nu întoarce nicio statistică IGI în primele 50 de rezultate (MRR = 0,38 pe 12 interogări de utilizator).
 6. **Scalabilitate:** componentele automate au rulat pe 31 de țări. România e a doua după volum (424 de seturi) și a 6-a după acoperirea statisticilor de bază, dar a 4-a cea mai slabă din 21 la calitatea metadatelor: 12% din seturi ating nivelul „bun” MQA, față de o mediană de 92%. Institutul de statistică nu publică niciunul; în 10 din 31 de țări, institutul de statistică publică.
@@ -128,7 +128,7 @@ Inventarul de dovezi are 333 de înregistrări, fiecare cu URL, data accesării 
 
 ## Primele corecturi pentru România (v2.2)
 
-Cele 18 propuneri, aplicate în ordine pe codurile v2.2 ale României, dau calea **35,5 → 86,3 (primele 12) → 92,7 (14) → 100 (18)** (`rezultate_v2.json → interventii_RO_v2`). E un contrafactual după regulile de scor v2.2, nu o prognoză.
+Cele 18 propuneri, aplicate în ordine pe codurile v2.2 ale României, dau calea **42,5 → 87,0 (primele 12) → 93,4 (14) → 100 (18)** (`rezultate_v2.json → interventii_RO_v2`). E un contrafactual după regulile de scor v2.2, nu o prognoză.
 
 Cele mai mari valori Shapley exacte pe scor (`incnav_x/results/twin.json`; statut: simulat pe codurile reale ale României, nu un efect cauzal demonstrat):
 - publicarea stocului de protecție temporară ca date deschise, declarat stoc (+10,19);
@@ -143,7 +143,7 @@ Cele mai multe propuneri publică sau documentează date pe care instituțiile l
 
 ## Istoricul versiunilor
 
-Metoda s-a schimbat de patru ori; fiecare versiune e păstrată. **v1** (24 nov. 2026, 49,8) era media cu ponderi egale a celor 7 componente, cu D3 plafonat la D1. **v2** (30 nov., 45,7) a introdus regula „un defect, o componentă”, D3 și D4 pe statistică și media celor 3 indicatori. **v2.1** (1 dec., 43,7) a trecut D6 pe 6 locuri fixe și a fixat necunoscut = 0,5. **v2.2** (1 dec., 35,5) creditează fiecare publicare cu populația pe care o acoperă, fixează pragurile de întârziere pe periodicitate și adaugă regula S7. Tabelele v1 rămân ca baseline în `CODEBOOK.md` §2, `PILOT_INTERNATIONAL.md` §3 și `3_PILOTUL_ROMANIEI_ANALIZA_COMPLETA.md` §1. Detalii: `AUDIT_METODOLOGIC_V2.md`.
+Metoda s-a schimbat de patru ori; fiecare versiune e păstrată. **v1** (24 nov. 2026, 49,8) era media cu ponderi egale a celor 7 componente, cu D3 plafonat la D1. **v2** (30 nov., 45,7) a introdus regula „un defect, o componentă”, D3 și D4 pe statistică și media celor 3 indicatori. **v2.1** (1 dec., 43,7) a trecut D6 pe 6 locuri fixe și a fixat necunoscut = 0,5. **v2.2** (1 dec., 42,5) creditează fiecare publicare cu populația pe care o acoperă, fixează pragurile de întârziere pe periodicitate și adaugă regula S7. Tabelele v1 rămân ca baseline în `CODEBOOK.md` §2, `PILOT_INTERNATIONAL.md` §3 și `3_PILOTUL_ROMANIEI_ANALIZA_COMPLETA.md` §1. Detalii: `AUDIT_METODOLOGIC_V2.md`.
 
 ## Limite
 

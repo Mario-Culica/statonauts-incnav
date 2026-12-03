@@ -20,7 +20,7 @@ România obține **49,8/100 (scăzut, la limita cu „ridicat”)** la dimensiun
 
 | Indicator · componentă | Scor | Categorie |
 | --- | --- | --- |
-| **I1 Disponibilitate și găsire** | **58,4** | **ridicat** |
+| **I1 Disponibilitate și găsire** | **66,7** | **ridicat** |
 | D1 Disponibilitate publică | 67 | ridicat |
 | D7 Găsibilitate și acces | 50 | ridicat |
 | **I2 Format deschis și documentat** | **45,2** | **scăzut** |

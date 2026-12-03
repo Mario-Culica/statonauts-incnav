@@ -15,7 +15,7 @@ python analysis/v2/metodologie_v2.py         # scores, Monte Carlo, Sobol, diagn
 bash run_all.sh                              # tests, EDA, ML, NLP, 31 countries, validity, app data, notebook
 ```
 
-**Expected result** (`analysis/v2/rezultate_v2.json`): Romania **35.5** (90% interval 19.2–51.4, P(≥ 50) = 0.07; unknowns bounded 35.1–36.0), Bulgaria 43.0, Poland 68.3; policy path 86.3 after 12 proposals, 92.7 after 14, 100 after 18.
+**Expected result** (`analysis/v2/rezultate_v2.json`): Romania **42.5** (90% interval 29.2–58.6, P(≥ 50) = 0.21; unknowns bounded 40.6–44.3), Bulgaria 43.0, Poland 68.3; policy path 87.0 after 12 proposals, 93.4 after 14, 100 after 18.
 
 Tested with Python 3.12.10 on Windows 11 (`analysis/requirements-lock-py312-windows.txt`); Python ≥ 3.9 required. The first run of `run_all.sh` creates `analysis/.venv` with the pinned packages in `analysis/requirements.txt` (numpy 2.0.2, scipy 1.13.1, statsmodels 0.14.6, matplotlib 3.9.4, PyMuPDF 1.26.5). Random seeds are fixed (2026). `metodologie_v2.py` needs only numpy; the coding-sheet scorer needs only the Python standard library.
 
@@ -66,7 +66,7 @@ You fill one coding sheet and run one script. Copy `analysis/v2/coding_sheet_v2_
 | S6 | Stateless persons (stock) | Stateless (IROSS) | annual |
 | S7 | Internally displaced persons (stock) | IDPs (IRIS) | annual; add the row only where the country has IDPs (UNHCR or IDMC) |
 
-Periodicities follow Reg. 862/2007 (amended by 2020/851). Outside the EU, use the national statistical programme; if it sets none, annual. The denominator is always 6 (7 with S7), so publishing more can never lower the score. Components are rounded to one decimal (half up) before the indicators are computed; from unrounded components I1 would be 58.3 and I2 36.9, and the score is 35.5 either way. Citizenship is never used as a proxy for protection status.
+Periodicities follow Reg. 862/2007 (amended by 2020/851). Outside the EU, use the national statistical programme; if it sets none, annual. The denominator is always 6 (7 with S7), so publishing more can never lower the score. Components are rounded to one decimal (half up) before the indicators are computed; from unrounded components I2 would be 36.9 (I1 and I3 stay 66.7 and 23.9), and the score is 42.5 either way. Citizenship is never used as a proxy for protection status.
 
 ### Step 2: map the national channels
 Up to three: the national statistics office (database and census), the producing ministry or agency, and the national open-data portal. Eurostat and UNHCR are reference sources, not national channels. Look on the authority's "statistics" or "reports" page, in the portal API (search by publisher), and in the census annex tables for stateless persons.

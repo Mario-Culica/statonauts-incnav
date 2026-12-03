@@ -14,23 +14,23 @@
 
 | Indicator · componentă | Numărător / numitor | România |
 |---|---|---|
-| **I1 Disponibilitate și găsire** | media D1, D7 | **58,4** |
+| **I1 Disponibilitate și găsire** | media D1, D7 | **66,7** |
 | D1 Disponibilitate | statistici cu o publicare națională / 6 | 66,7 |
 | D7 Găsibilitate | 5 elemente: linkuri, portal, calendar, site stabil, portal stabil (neutru instituțional) | 50,0 |
 | **I2 Format deschis și documentat** | media D2, D5, D6 | **36,8** |
 | D2 Format și licență | Σ acoperire × (structurat + licență deschisă) / 2 / 6 | 18,9 |
 | D5 Metadate | 6 elemente, fiecare prezent *și* corect: populație, concept, perioadă, producător, dată, metodă | 58,3 |
 | D6 Coerență | 6 locuri fixe, S1, S2, S5 × 2024–25, față de Eurostat (≤ 2% = 1, ≤ 5% = 0,5; nepublicat sau necomparabil = 0) | 33,3 |
-| **I3 Actualitate și detaliu** | media D3, D4 | **11,4** |
-| D3 Actualitate | Σ acoperire × (0,5 întârziere + 0,5 regularitate), praguri pe periodicitate (30/45/90 de zile) / 6 | 12,5 |
-| D4 Dezagregare | Σ acoperire × ponderea defalcărilor aplicabile (sex, vârstă, cetățenie, localizare, dizabilitate) / 6, plus semnalul de risc pentru celulele mici | 10,3 + semnal |
+| **I3 Actualitate și detaliu** | media D3, D4 | **23,9** |
+| D3 Actualitate | Σ acoperire × (0,5 întârziere + 0,5 regularitate), praguri pe periodicitate (30/45/90 de zile) / 6 | 33,3 |
+| D4 Dezagregare | Σ acoperire × ponderea defalcărilor aplicabile (sex, vârstă, cetățenie, localizare, dizabilitate) / 6, plus semnalul de risc pentru celulele mici | 14,4 + semnal |
 
-**Limite:** codurile v2 pe statistică au fost extrase cu asistență AI din fișierele arhivate; verificarea de doi oameni e pregătită, nu făcută. Licența tabelului INS din recensământ e neverificată (limite 35,1–36,0). Valabil la 24 nov.–1 dec. 2026. Detalii: `METHODOLOGY_AUDIT_V2.md`.
+**Limite:** codurile v2 pe statistică au fost extrase cu asistență AI din fișierele arhivate; verificarea de doi oameni e pregătită, nu făcută. Licența tabelului INS din recensământ e neverificată (limite 40,6–44,3). Valabil la 24 nov.–1 dec. 2026. Detalii: `METHODOLOGY_AUDIT_V2.md`.
 
-**Rezultatul României (test exploratoriu al metodei, nu o evaluare IncNav oficială sau un clasament): 35,5 din 100, „scăzut”** (interval 90%: 19,2–51,4; „ridicat” sau mai bine în 7% din 20.000 de simulări). **Încredere: medie.**
+**Rezultatul României (test exploratoriu al metodei, nu o evaluare IncNav oficială sau un clasament): 42,5 din 100, „scăzut”** (interval 90%: 29,2–58,6; „ridicat” sau mai bine în 7% din 20.000 de simulări). **Încredere: medie.**
 
-- **Ce îl trage în jos:** deciziile sunt publicate o dată în 8 trimestre cerute, ca PDF, la circa 105 zile după an. Apatrizii apar doar în recensământul din 2021. Fișierul structurat de azil acoperă 38,5% din solicitanți; cel de protecție temporară numără permise, nu stocul.
+- **Ce îl trage în jos:** deciziile sunt publicate o dată în 8 trimestre cerute, ca PDF, la circa 105 zile după an. Apatrizii apar o dată pe an în INS TEMPO (POP105B), fără o dată de publicare sau o licență confirmate. Fișierul structurat de azil acoperă 38,5% din solicitanți; cel de protecție temporară numără permise, nu stocul.
 - **Dovezi-cheie:** fișierul deschis de azil acoperă doar ucrainenii, fără să o spună; protecția temporară e „cumulat” la IGI și „stoc” la Eurostat; apatrizi: 61 (recensământ) față de 297 (INS către Eurostat).
 - **Diagnostic:** canalul național 48, cel internațional 66; 0 din 7 statistici publicate național (din 13 în diagnostic) în ucraineană sau engleză.
-- **Test de transferabilitate (preliminar, asistat de AI):** Bulgaria 43,0, Polonia 68,3; Polonia e peste ambele, România și Bulgaria nu se ordonează (diferența −7,5, interval 90%: −14,8 până la 3,0).
-- **Calea de politici:** 18 propuneri, fiecare cu cine acționează: 35,5 → 86,3 (12) → 92,7 (14) → 100 (18).
+- **Test de transferabilitate (preliminar, asistat de AI):** Bulgaria 43,0, Polonia 68,3; Polonia e peste ambele, România și Bulgaria nu se ordonează (diferența −0,5, interval 90%: −11,1 până la 11,0).
+- **Calea de politici:** 18 propuneri, fiecare cu cine acționează: 42,5 → 87,0 (12) → 93,4 (14) → 100 (18).

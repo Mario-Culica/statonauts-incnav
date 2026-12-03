@@ -62,17 +62,17 @@ Codes from `analysis/v2/coduri_v2.json`; results from `analysis/v2/rezultate_v2.
 
 | | Calculation | Value |
 |---|---|---|
-| **D1** | S1 max(0.385, 1) = 1 · S2 1 · S3 0 · S4 0 · S5 max(0, 1) = 1 · S6 1 → 4 / 6 | **66.7** |
+| **D1** | S1 max(0.385, 1) = 1 · S2 1 · S3 0 · S4 1 (IGI release, 17.07.2026) · S5 max(0, 1) = 1 · S6 1 → 5 / 6 | **83.3** |
 | **D2** | q = (format + licence) / 2. S1 max(0.385 × 1, 0) = 0.385 · S2 0 · S5 max(0 × 1, 0) = 0 · S6 (1 + 0.5 unknown) / 2 = 0.75 → 1.135 / 6 | **18.9** |
-| **D3** | q = 0.5 × lag score + 0.5 × regularity. S1: structured 1 × 0.385 = 0.385; press release 0.5 × 1 + 0.5 × 0 = 0.5 → 0.5 · S2: quarterly, D = 45, 105 days ≤ 135 → ⅓; 0.5 × ⅓ + 0.5 × 0.125 = 0.229 · S5: structured × 0 = 0; PDF: monthly, D = 30, 105 days > 90 → 0; 0.5 × 0 + 0.5 × 1/24 = 0.021 · S6: no release in the window → 0 → 0.750 / 6 | **12.5** |
-| **D4** | q = applicable breakdowns published / applicable. S1: sex 1, age 0.5, citizenship 0, location 0, disability 0 → 0.3; × 0.385 = 0.116 · S2 0 · S5: 4 applicable (citizenship n/a) → 0.375; × 0 = 0 · S6: sex 1, age 0, location 1, disability 0 → 0.5 → 0.616 / 6 | **10.3** |
+| **D3** | q = 0.5 × lag score + 0.5 × regularity. S1: structured 1 × 0.385 = 0.385; press release 0.5 × 1 + 0.5 × 0 = 0.5 → 0.5 · S2: quarterly, D = 45, 105 days ≤ 135 → ⅓; 0.5 × ⅓ + 0.5 × 0.125 = 0.229 · S5: structured × 0 = 0; PDF: monthly, D = 30, 105 days > 90 → 0; 0.5 × 0 + 0.5 × 1/24 = 0.021 · S4: annual, D = 90, 10 days → 1; 0.5 × 1 + 0.5 × 0.5 = 0.75 · S6: lag unknown, regularity 0.5 → unknown, counted at the midpoint 0.5 → 2.000 / 6 | **33.3** |
+| **D4** | q = applicable breakdowns published / applicable. S1: sex 1, age 0.5, citizenship 0, location 0, disability 0 → 0.3; × 0.385 = 0.116 · S2 0 · S5: 4 applicable (citizenship n/a) → 0.375; × 0 = 0 · S4: no breakdowns → 0 · S6: sex 1, age 1, location 1, disability 0 (citizenship n/a) → 0.75 → 0.866 / 6 | **14.4** |
 | **D5** | population 0 (H1: the CA sheet holds only Ukrainians, the title does not say so) · concept 0.5 (H2: “cumulative” presented as beneficiaries) · period 1 · producer 1 · date 1 · method 0 → 3.5 / 6 | **58.3** |
 | **D6** | S1 2024: 2,467 vs 2,400 (+2.8%) → 0.5 · S1 2025: 1,200 vs 1,185 (+1.3%) → 1 · S2 2024: 724 vs 745 (−2.8%) → 0.5 · S5 2024: 162,147 vs 179,735 (−9.8%) → 0 · S2 2025: not published → 0 · S5 2025: cumulative, not a stock (not comparable) → 0 → 2 / 6 | **33.3** |
 | **D7** | link 0 · portal 1 · calendar 0 · stable site 0.5 · stable portal 1 → 2.5 / 5 | **50.0** |
 
-**Indicators:** I1 = (66.7 + 50.0) / 2 = **58.4** · I2 = (18.9 + 58.3 + 33.3) / 3 = **36.8** · I3 = (12.5 + 10.3) / 2 = **11.4**.
-**Score v2.2:** (58.4 + 36.8 + 11.4) / 3 = **35.5**, “low”. Rounding is half up to one decimal, as in `team4-engine-v2.js`. Each component is rounded first and the indicators are computed from the rounded components, so every table can be recomputed by hand from the values shown. Computed from unrounded components, I1 would be 58.3 and I2 36.9 (I3 stays 11.4); the score is 35.5 either way.
-**Uncertainty:** Monte Carlo 90% interval 19.2–51.4; P(≥ 50) = 0.07. Bounds for the one unknown (S6 licence): 35.1 (unknown = 0) to 36.0 (unknown = 1).
+**Indicators:** I1 = (83.3 + 50.0) / 2 = **66.7** · I2 = (18.9 + 58.3 + 33.3) / 3 = **36.8** · I3 = (33.3 + 14.4) / 2 = **23.9**.
+**Score v2.2:** (66.7 + 36.8 + 23.9) / 3 = **42.5**, “low”. Rounding is half up to one decimal, as in `team4-engine-v2.js`. Each component is rounded first and the indicators are computed from the rounded components, so every table can be recomputed by hand from the values shown. Computed from unrounded components, I2 would be 36.9 (I1 and I3 stay 66.7 and 23.9); the score is 42.5 either way.
+**Uncertainty:** Monte Carlo 90% interval 29.2–58.6; P(≥ 50) = 0.21. Bounds for the one unknown (S6 licence): 35.1 (unknown = 0) to 36.0 (unknown = 1).
 
 ## 3. Why each choice was made
 
@@ -81,15 +81,15 @@ Classification: **S** internationally established standard · **C** convention i
 | Choice | Value | Class | Source or reason | What happens if it changes |
 |---|---|---|---|---|
 | Scale | 0–100 | C | ODIN and SPI report 0–100 | none (linear rescaling) |
-| Categories | 25 / 50 / 75 | O | IncNav proposes four levels; equal-width cut-offs are a convention, not a validated standard | Romania: P(≥ 50) = 0.07 |
-| Equal weights | 1/3 per indicator | C | no published evidence for unequal weights; the ODIN and SPI aggregates are unweighted means | Dirichlet sensitivity: 19.2–51.4 |
+| Categories | 25 / 50 / 75 | O | IncNav proposes four levels; equal-width cut-offs are a convention, not a validated standard | Romania: P(≥ 50) = 0.21 |
+| Equal weights | 1/3 per indicator | C | no published evidence for unequal weights; the ODIN and SPI aggregates are unweighted means | Dirichlet sensitivity: 29.2–58.6 |
 | Partial code | 0.5 | O | midpoint between absent and present; used only with evidence of partial coverage | Sobol total effect 0.01 |
 | Delay thresholds | D, 2D, 3D (D = 30 monthly, 45 quarterly, 90 annual) | O | one, two, three reporting periods; not a published standard | ±5 days: 0% of the variance (Sobol) |
 | Window | 24 months (regularity), 12 months (delay) | O | two full annual cycles; recent behaviour | per-release delay score 97.2 instead of 100 (audit D3 variants) |
 | Coherence tolerance | 2% / 5% | J | wider than the rounding error for annual totals (≤ ±24 on ≥ 1,000) | 2024 asylum (+2.8%) moves between 0.5 and 0 |
 | Small-cell screening | non-zero cells < 5 | C | common screening rule in disclosure control; not a universal disclosure threshold | it is a flag, not part of the score |
 | Dirichlet concentration | α = 1 | C | uniform over weight vectors; α = 0.5, 2, 5, 20 also reported | SD of the score 7.6 (α = 0.5) to 1.4 (α = 20); mean unchanged |
-| Category confidence | none | — | the project uses **no** confidence threshold: it reports P(score ≥ 50) directly (Romania: 0.07, “low”) | a fixed threshold such as 0.8 would only change the label; it is not used |
+| Category confidence | none | — | the project uses **no** confidence threshold: it reports P(score ≥ 50) directly (Romania: 0.21, “low”) | a fixed threshold such as 0.8 would only change the label; it is not used |
 
 ## 4. Conceptual mapping (primary sources, archived)
 
@@ -131,7 +131,7 @@ Is there evidence that the statistic is collected or compiled?
 
 ## 6. Limitations of the codebook
 
-- **L1 Missing evidence:** “unknown” and “temporarily inaccessible” are recorded and scored after retries. Unknowns take 0.5, with the bounds 0 and 1 reported: Romania 35.1–36.0.
+- **L1 Missing evidence:** “unknown” and “temporarily inaccessible” are recorded and scored after retries. Unknowns take 0.5, with the bounds 0 and 1 reported: Romania 40.6–44.3.
 - **L2 Justified suppression:** a separate code **“protected”** now exists (`team4-engine.js`): a breakdown published with cells suppressed under a documented rule counts as “yes”, so protection is never penalised. In the Romania coding no breakdown is partial because of suppression (age is partial because the classes are not standard), so the score does not change; a test in `audit.html` checks the rule.
 - **L3 Judgement:** partial codes and D6 tolerances involve judgement; inter-rater reliability is pending (Human Validation Lab, task E).
 - **L4 One country:** the codebook has been applied fully to Romania only; the 31-country analysis is an automated portal screening.

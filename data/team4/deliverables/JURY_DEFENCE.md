@@ -2,14 +2,14 @@
 
 Each answer gives the short reply (say this), the technical detail (if asked again), the evidence file and what **not** to claim. Rapid sheet at the end (one page).
 
-Romania 35.5; values from `analysis/v2/rezultate_v2.json`.
+Romania 42.5; values from `analysis/v2/rezultate_v2.json`.
 
 ## A. Concept and scope
 
 | # | Question | Short answer | Technical detail | Evidence | Do not claim |
 |---|---|---|---|---|---|
 | 1 | What exactly do you measure? | Whether official statistics about forcibly displaced and stateless people in Romania are released in a usable, documented, coherent and safe way. | 7 components grouped in 3 indicators (I1 Availability and findability = D1 + D7; I2 Open, documented format = D2 + D5 + D6; I3 Timeliness and detail = D3 + D4) | `CODEBOOK.md` §0, §2 | that we measure inclusion of people themselves |
-| 2 | Why 3 indicators and not 7? | The mentor recommended fewer headline indicators; the 7 components stay visible underneath. | score = mean of the 3 indicators (58.4, 36.8, 11.4) = 35.5, so weights do not depend on component counts | `CODEBOOK.md` §2 | that the aggregation rule does not matter |
+| 2 | Why 3 indicators and not 7? | The mentor recommended fewer headline indicators; the 7 components stay visible underneath. | score = mean of the 3 indicators (66.7, 36.8, 23.9) = 42.5, so weights do not depend on component counts | `CODEBOOK.md` §2 | that the aggregation rule does not matter |
 | 3 | Why is the language/channel part a “diagnostic” and not an indicator? | It explains *why* scores are low (national channels 48 vs international 66; 0 of 7 in Romanian+English) but would double-count D2–D5. | decision tree §5 | `CODEBOOK.md` §5 | that it is scored |
 | 4 | Which populations? | S1–S7: refugees, asylum seekers, temporary protection, subsidiary protection, stateless, returnees; IDPs not applicable to Romania. | IRRS/ISRS concepts; citizenship never used as status | `CODEBOOK.md` §1 | “official EGRISS list” |
 | 5 | How is this different from Data Production? | Production asks whether a statistic exists; Dissemination asks whether an existing one is released usably. | S3/S4 are produced (sent to Eurostat) but not released nationally, so D1 penalises dissemination | `CODEBOOK.md` §5 | that there is zero overlap in other countries |
@@ -25,16 +25,16 @@ Romania 35.5; values from `analysis/v2/rezultate_v2.json`.
 |---|---|---|---|---|---|
 | 11 | How is each cell coded? | Per statistic: published (yes/no), structured format, open licence, lag and regularity, each breakdown, and the share of the population the release covers; reason and archived evidence mandatory. | blank sheet `analysis/v2/coding_sheet_v2_blank.csv` | `CODEBOOK.md` §0, §2 | — |
 | 12 | Why are thresholds 25/50/75? | Conventions, labelled as such; not calibrated. | class C in threshold table | `CODEBOOK.md` §3 | that they are validated |
-| 13 | Why equal weights? | No evidence for unequal weights; ODIN and SPI also use unweighted means. | equal weights on the 3 indicators; Dirichlet(1) 90% range 19.2–51.4. The weights drive most of the variance (Sobol total effect 0.90) | `CODEBOOK.md` §3, `METHODOLOGY_AUDIT_V2.md` §5 | that weights are optimal |
-| 14 | Can timeliness be high when little is published? | No. D3 is measured per statistic with the fixed denominator, so an unpublished statistic gives 0 and D3 cannot exceed availability (the ODIN rule: openness cannot exceed coverage). | D3 = 12.5, with lag thresholds by periodicity (30 / 45 / 90 days) | `CODEBOOK.md` §2 | — |
-| 15 | How uncertain is the score? | Monte Carlo 19.2–51.4, P(≥ 50) = 0.07; bounds for the one unknown 35.1–36.0. | Python and the browser engine agree | `METHODOLOGY_AUDIT_V2.md` | a precise rank |
-| 16 | What does “nepublicat” vs 0 mean? | Not published is a finding and scores 0. What we could not measure is unknown: it takes 0.5, with bounds. Romania has one unknown (S6 licence): 35.1–36.0. | — | `CODEBOOK.md` L1, `rezultate_v2.json` | that unknown = 0 is ideal |
+| 13 | Why equal weights? | No evidence for unequal weights; ODIN and SPI also use unweighted means. | equal weights on the 3 indicators; Dirichlet(1) 90% range 29.2–58.6. The weights drive most of the variance (Sobol total effect 0.87) | `CODEBOOK.md` §3, `METHODOLOGY_AUDIT_V2.md` §5 | that weights are optimal |
+| 14 | Can timeliness be high when little is published? | No. D3 is measured per statistic with the fixed denominator, so an unpublished statistic gives 0 and D3 cannot exceed availability (the ODIN rule: openness cannot exceed coverage). | D3 = 33.3, with lag thresholds by periodicity (30 / 45 / 90 days) | `CODEBOOK.md` §2 | — |
+| 15 | How uncertain is the score? | Monte Carlo 29.2–58.6, P(≥ 50) = 0.21; bounds for the one unknown 40.6–44.3. | Python and the browser engine agree | `METHODOLOGY_AUDIT_V2.md` | a precise rank |
+| 16 | What does “nepublicat” vs 0 mean? | Not published is a finding and scores 0. What we could not measure is unknown: it takes 0.5, with bounds. Romania has one unknown (S6 licence): 40.6–44.3. | — | `CODEBOOK.md` L1, `rezultate_v2.json` | that unknown = 0 is ideal |
 | 17 | What is the main finding? | The IGI monthly sheet's scope is undocumented; it diverged from Eurostat in Jul–Aug 2026. | H1: 20 of 22 months consistent; McNemar p_Holm 3.0e-4 | `3_FULL_ANALYSIS_EN.md`, `audit.html` | that IGI is wrong or switched permanently |
 | 18 | Is H2 significant? | Yes, jointly (F 25.8, p 1.7e-8); the beta-binomial check is weaker (P 0.13). | both reported | `AUDIT_REPORT.md` | “exits” wording (withdrawn) |
 | 19 | And H3b? | Not significant after Holm (p 0.077). | — | `AUDIT_REPORT.md` | that it is confirmed |
 | 20 | How much of differences is composition? | About 78% (Kitagawa decomposition). | — | `audit_v2.py` A-section | — |
-| 21 | What are the interventions? | 18 ordered proposals, each naming who acts. They take Romania 35.5 → 86.3 (first 12) → 92.7 (14) → 100 (18). | full path 38.3, 42.2, 49.6, 57.0, 66.3, 69.7, 73.0, 74.9, 77.8, 81.0, 82.7, 86.3, 91.8, 92.7, 96.3, 97.4, 98.1, 100.0 | `rezultate_v2.json → interventii_RO_v2`, `METHODOLOGY_AUDIT_V2.md` §4 | costs or timelines; a forecast |
-| 22 | Why do the last ones matter? | 13 (decisions quarterly, structured, by citizenship) and 14 (asylum totals reconciled) take 86.3 to 92.7. 15–18 add breakdowns that Eurostat mostly already receives and reconcile decisions with Eurostat, closing the gap to 100. | sex and age for the protection stock would be a new tabulation | `rezultate_v2.json` | that all 18 are free |
+| 21 | What are the interventions? | 18 ordered proposals, each naming who acts. They take Romania 42.5 → 87.0 (first 12) → 93.4 (14) → 100 (18). | full path 45.3, 49.1, 51.7, 59.1, 68.4, 71.7, 75.1, 76.9, 79.9, 81.7, 83.4, 87.0, 92.5, 93.4, 97.0, 98.1, 98.1, 100.0 | `rezultate_v2.json → interventii_RO_v2`, `METHODOLOGY_AUDIT_V2.md` §4 | costs or timelines; a forecast |
+| 22 | Why do the last ones matter? | 13 (decisions quarterly, structured, by citizenship) and 14 (asylum totals reconciled) take 87.0 to 93.4. 15–18 add breakdowns that Eurostat mostly already receives and reconcile decisions with Eurostat, closing the gap to 100. | sex and age for the protection stock would be a new tabulation | `rezultate_v2.json` | that all 18 are free |
 | 23 | Did you audit yourselves? | Yes: 34 issues logged, over-strong claims withdrawn. | AUD-01…AUD-34 | `AUDIT_REPORT.md` | that the audit was external |
 | 24 | What about EGRISS IROSS? | Used for source-quality concepts (§338–339, p. 108). | — | `CODEBOOK.md` §4 | — |
 | 25 | Are the D-components independent? | No; correlations are expected; we avoid double-counting by the decision tree. | — | `CODEBOOK.md` §5 | statistical independence |
@@ -70,7 +70,7 @@ Romania 35.5; values from `analysis/v2/rezultate_v2.json`.
 |---|---|---|---|---|---|
 | 41 | Can I rerun it? | Clone, add the snapshot, run one script: exit 0 in ~6 minutes. | tested from a fresh clone | `REPRODUCIBILITY_REPORT.md` | Linux tested |
 | 42 | Tests? | In the browser: reproduction 4/4, audit 3/3 data checks. In Python: IncNav-X 35/35, properties 17/17, coding sheet 5/5; all of them, and the Node tests, run on GitHub at every push. | — | `reproducere.html`, `audit.html`, `.github/workflows/checks.yml` | that a human checked the codes |
-| 43 | Another country? | Yes: the same rules give Bulgaria 43.0 and Poland 68.3 ; Romania is 35.5. | same 6 statistics, 3 national channels, same rules; Python and browser engines read the same codes | `PILOT_INTERNATIONAL.md`, `pilot.html` | that the pilot codings are human or a ranking |
+| 43 | Another country? | Yes: the same rules give Bulgaria 43.0 and Poland 68.3 ; Romania is 42.5. | same 6 statistics, 3 national channels, same rules; Python and browser engines read the same codes | `PILOT_INTERNATIONAL.md`, `pilot.html` | that the pilot codings are human or a ranking |
 | 44 | What does a new country need? | Its source list, the 7-step template and two coders; roughly 2.5–4 hours per country for one coder. | onboarding template | `ONBOARDING_NEW_COUNTRY.md` | a measured cost for a coder without AI |
 | 45 | Inter-coder reliability? | Not established yet; Lab ready for two blind coders. | κ, weighted κ, α, AC1, bootstrap by document | `validare/`, `calculeaza_validare.py` | a κ value before it exists |
 | 46 | Is the sample locked? | Yes: seed 20261128, document-level splits, hashes. | `cadru_esantionare.json` | `validare/date/` | — |
@@ -79,20 +79,20 @@ Romania 35.5; values from `analysis/v2/rezultate_v2.json`.
 
 | # | Question | Short answer | Technical detail | Evidence | Do not claim |
 |---|---|---|---|---|---|
-| 47 | One sentence for a minister? | The first 12 proposals take Romania from 35.5 to 86.3, mostly by publishing and documenting statistics that are already produced. | the path; all 18 reach 100 | `rezultate_v2.json → interventii_RO_v2` | that it is free |
+| 47 | One sentence for a minister? | The first 12 proposals take Romania from 42.5 to 87.0, mostly by publishing and documenting statistics that are already produced. | the path; all 18 reach 100 | `rezultate_v2.json → interventii_RO_v2` | that it is free |
 | 48 | What is the first step? | Document the IGI sheet's scope and publish it as open data. | — | action plan | — |
 | 49 | Why should UNHCR adopt this? | It is short, reproducible and separates dissemination from production and use. | — | card | that it is adopted |
 | 50 | What is your biggest weakness? | One human coder so far; we built the tool to fix that. | R1 | `POINT_LOSS_REGISTER.md` | — |
 | 51 | What would change your score most? | Publishing the temporary-protection stock as a labelled stock (exact Shapley value +10.19), then the protection stock and pending cases (+8.79 each) and structured quarterly decisions (+5.94). | simulated on Romania's real codes, not a causal effect | `incnav_x/results/twin.json`, `incnavx.html` | causal effects; real costs |
-| 52 | How does Romania compare? | Poland (68.3) is above both Romania (35.5) and Bulgaria (43.0) in every common scenario. Romania and Bulgaria are not ranked: Romania − Bulgaria = −7.5, 90% interval −14.8 to 3.0. Against Bulgaria, Romania is lower on coherence (D6 33.3 vs 91.7), timeliness (D3 12.5 vs 32.6) and disaggregation (D4 10.3 vs 20.0); against Poland, on every component. | pilot codings preliminary, AI-assisted | `rezultate_v2.json → diferente_intre_tari`, `PILOT_INTERNATIONAL.md` §3b | a ranking; that two countries are a sample |
+| 52 | How does Romania compare? | Poland (68.3) is above both Romania (42.5) and Bulgaria (43.0) in every common scenario. Romania and Bulgaria are not ranked: Romania − Bulgaria = −0.5, 90% interval −11.1 to 11.0. Against Bulgaria, Romania is lower on coherence (D6 33.3 vs 91.7) and disaggregation (D4 14.4 vs 20.0), level on timeliness (D3 33.3 vs 32.6) and higher on availability (D1 83.3 vs 50.0); against Poland, on every component. | pilot codings preliminary, AI-assisted | `rezultate_v2.json → diferente_intre_tari`, `PILOT_INTERNATIONAL.md` §3b | a ranking; that two countries are a sample |
 | 53 | Why is confidentiality not in the score, when the Background paper's definition includes it? | Protection is deliberately kept out of the score. Otherwise the index would trade protection against data: a country could raise its score by suppressing useful data, or by publishing small cells. The protection flag is shown beside every score; in Romania, 34 of the 42 non-zero cells in the IGI asylum sheet hold 1–4 persons. Our adversarial test shows exactly this case (publishing more small cells adds up to +5 to the score), and we report it. | — | `2b_METHODOLOGICAL_RATIONALE_EXTENDED.md` (boundaries), `incnav_x/results/adversarial.json` (A15) | that the score alone guards against disclosure |
 
 ## Rapid sheet (one page)
 
-- **Score 35.5** (mean of 3 indicators, releases weighted by population coverage); interval 19.2–51.4; I1 58.4 · I2 36.8 · I3 11.4.
-- **Why 35.5, in one sentence:** Romania releases at home only part of what it produces, and a release gets credit only for the share of the population it covers (the open asylum sheet covers 38.5% of applicants; the temporary-protection sheet counts permits, not people; pending applications and the protection stock are sent to Eurostat but not published nationally).
+- **Score 42.5** (mean of 3 indicators, releases weighted by population coverage); interval 29.2–58.6; I1 66.7 · I2 36.8 · I3 23.9.
+- **Why 42.5, in one sentence:** Romania releases at home only part of what it produces, and a release gets credit only for the share of the population it covers (the open asylum sheet covers 38.5% of applicants; the temporary-protection sheet counts permits, not people; pending applications and the protection stock are sent to Eurostat but not published nationally).
 - **Main finding:** IGI monthly scope undocumented; diverged from Eurostat Jul–Aug 2026 (temporary). Never say “IGI is wrong”.
-- **Path:** 35.5 → 86.3 (12 proposals) → 92.7 (14) → 100 (18: more breakdowns, mostly already at Eurostat; decisions reconciled).
+- **Path:** 42.5 → 87.0 (12 proposals) → 93.4 (14) → 100 (18: more breakdowns, mostly already at Eurostat; decisions reconciled).
 - **Diagnostic:** national 48 vs international 66; language 0 of 7.
 - **Standards:** IRRS/ISRS concepts, IROSS §338–339, ODIN cap (SDG 17.18.1).
 - **Pilot:** Bulgaria 43.0, Poland 68.3 (AI-assisted, to be checked). Romania and Bulgaria cannot be ranked.

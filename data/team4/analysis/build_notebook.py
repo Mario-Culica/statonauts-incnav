@@ -41,7 +41,7 @@ md(r"""
 | **VIII · Closing** | 36 Withdrawn claims, limitations, replication |
 """)
 md(r"""
-> **Current result: methodology v2.2 (primary, 1 Dec 2026).** Romania **35.5** out of 100, “low” (90% interval 19.2–51.4; I1 Availability and findability 58.4, I2 Open, documented format 36.8, I3 Timeliness and detail 11.4). Bulgaria 43.0, Poland 68.3. Earlier versions, kept for comparison: v1 49.8, v2 45.7, v2.1 43.7.
+> **Current result: methodology v2.2 (primary, 1 Dec 2026).** Romania **42.5** out of 100, “low” (90% interval 29.2–58.6; I1 Availability and findability 66.7, I2 Open, documented format 36.8, I3 Timeliness and detail 23.9). Bulgaria 43.0, Poland 68.3. Earlier versions, kept for comparison: v1 49.8, v2 45.7, v2.1 43.7.
 >
 > **This notebook runs the v1 engine** (seven indicators D1–D7, dimension = equal-weight mean, D3 capped at D1). Every dimension score computed below, including 49.8, is the **v1 baseline**, not the v2.2 result. The v2.2 results are in `analysis/v2/rezultate_v2.json` (produced by `analysis/v2/metodologie_v2.py`) and are read in §6.
 """)
@@ -388,7 +388,7 @@ fig, ax = plt.subplots(1, 2, figsize=(13, 3.5), gridspec_kw={"width_ratios": [1,
 vals = {"INS · Census 2021\n(self-declared)": census_stls, "INS → Eurostat\n1 Jan 2022": int(pop.loc[2022]), "UNHCR\nend 2021": int(unhcr.loc[2021])}
 ax[0].bar(list(vals), list(vals.values()), color=[ORANGE, BLUE, GREEN]); [ax[0].text(i, v + 5, v, ha="center") for i, v in enumerate(vals.values())]
 ax[0].set_title("Stateless persons in Romania, around end-2021")
-ax[1].plot(pop.index, pop.values, marker="o", color=BLUE, label="INS → Eurostat (not published in TEMPO)")
+ax[1].plot(pop.index, pop.values, marker="o", color=BLUE, label="INS (TEMPO POP105B, also sent to Eurostat)")
 ax[1].plot(unhcr.index, unhcr.values, marker="s", color=GREEN, label="UNHCR"); ax[1].scatter([2021], [census_stls], color=ORANGE, s=60, zorder=3, label="Census 2021")
 ax[1].set_title("Stateless persons over time"); ax[1].legend(fontsize=8); plt.tight_layout(); plt.show()
 display(pd.DataFrame({"INS → Eurostat": pop, "UNHCR": unhcr}).dropna(how="all").T)
@@ -396,7 +396,7 @@ print(f"Census table 1.18 suppresses {suppressed} small cells with '*', the prot
 """)
 md(r"""
 **Finding C.**
-- INS **produces** an annual stateless count (268–319 since 2015) and sends it to Eurostat, but does **not** publish it in TEMPO.
+- INS **produces** an annual stateless count (268–319 since 2015) sends it to Eurostat and publishes it in TEMPO (matrix POP105B), with no release date.
 - Its own census reports 61, and UNHCR reports 316.
 - No publication explains the five-fold gap. IROSS notes that self-declared citizenship in censuses undercounts statelessness.
 

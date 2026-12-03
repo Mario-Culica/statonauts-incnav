@@ -7582,7 +7582,7 @@ a.anchor-link {
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <blockquote>
-<p><strong>Current result: methodology v2.2 (primary, 1 Dec 2026).</strong> Romania <strong>35.5</strong> out of 100, “low” (90% interval 19.2–51.4; I1 Availability and findability 58.4, I2 Open, documented format 36.8, I3 Timeliness and detail 11.4). Bulgaria 43.0, Poland 68.3. Earlier versions, kept for comparison: v1 49.8, v2 45.7, v2.1 43.7.</p>
+<p><strong>Current result: methodology v2.2 (primary, 1 Dec 2026).</strong> Romania <strong>42.5</strong> out of 100, “low” (90% interval 29.2–58.6; I1 Availability and findability 66.7, I2 Open, documented format 36.8, I3 Timeliness and detail 23.9). Bulgaria 43.0, Poland 68.3. Earlier versions, kept for comparison: v1 49.8, v2 45.7, v2.1 43.7.</p>
 <p><strong>This notebook runs the v1 engine</strong> (seven indicators D1–D7, dimension = equal-weight mean, D3 capped at D1). Every dimension score computed below, including 49.8, is the <strong>v1 baseline</strong>, not the v2.2 result. The v2.2 results are in <code>analysis/v2/rezultate_v2.json</code> (produced by <code>analysis/v2/metodologie_v2.py</code>) and are read in §6.</p>
 </blockquote>
 </div>
@@ -8728,11 +8728,11 @@ D1 = 66.7   D2 = 25.0
 <tbody>
 <tr>
 <th>RO</th>
-<td>35.5</td>
-<td>58.4</td>
+<td>42.5</td>
+<td>66.7</td>
 <td>36.8</td>
-<td>11.4</td>
-<td>19.2–51.4</td>
+<td>23.9</td>
+<td>29.2–58.6</td>
 <td>49.8</td>
 </tr>
 <tr>
@@ -8741,7 +8741,7 @@ D1 = 66.7   D2 = 25.0
 <td>50.0</td>
 <td>52.8</td>
 <td>26.3</td>
-<td>31.9–51.3</td>
+<td>32.1–51.3</td>
 <td>53.4</td>
 </tr>
 <tr>
@@ -8750,7 +8750,7 @@ D1 = 66.7   D2 = 25.0
 <td>81.7</td>
 <td>79.2</td>
 <td>44.1</td>
-<td>52.0–80.5</td>
+<td>52.0–80.4</td>
 <td>76.5</td>
 </tr>
 </tbody>
@@ -8761,7 +8761,7 @@ D1 = 66.7   D2 = 25.0
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Romania, methodology v2.2: 35.5 → Low · v1 baseline 49.8
+<pre>Romania, methodology v2.2: 42.5 → Low · v1 baseline 49.8
 </pre>
 </div>
 </div>
@@ -9324,7 +9324,7 @@ stock-to-cumulative-grants ratio (final stock ÷ cumulative grants; not person-l
 <span class="n">vals</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"INS · Census 2021</span><span class="se">\n</span><span class="s2">(self-declared)"</span><span class="p">:</span> <span class="n">census_stls</span><span class="p">,</span> <span class="s2">"INS → Eurostat</span><span class="se">\n</span><span class="s2">1 Jan 2022"</span><span class="p">:</span> <span class="nb">int</span><span class="p">(</span><span class="n">pop</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="mi">2022</span><span class="p">]),</span> <span class="s2">"UNHCR</span><span class="se">\n</span><span class="s2">end 2021"</span><span class="p">:</span> <span class="nb">int</span><span class="p">(</span><span class="n">unhcr</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="mi">2021</span><span class="p">])}</span>
 <span class="n">ax</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">bar</span><span class="p">(</span><span class="nb">list</span><span class="p">(</span><span class="n">vals</span><span class="p">),</span> <span class="nb">list</span><span class="p">(</span><span class="n">vals</span><span class="o">.</span><span class="n">values</span><span class="p">()),</span> <span class="n">color</span><span class="o">=</span><span class="p">[</span><span class="n">ORANGE</span><span class="p">,</span> <span class="n">BLUE</span><span class="p">,</span> <span class="n">GREEN</span><span class="p">]);</span> <span class="p">[</span><span class="n">ax</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="n">i</span><span class="p">,</span> <span class="n">v</span> <span class="o">+</span> <span class="mi">5</span><span class="p">,</span> <span class="n">v</span><span class="p">,</span> <span class="n">ha</span><span class="o">=</span><span class="s2">"center"</span><span class="p">)</span> <span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="n">v</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">vals</span><span class="o">.</span><span class="n">values</span><span class="p">())]</span>
 <span class="n">ax</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="s2">"Stateless persons in Romania, around end-2021"</span><span class="p">)</span>
-<span class="n">ax</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">pop</span><span class="o">.</span><span class="n">index</span><span class="p">,</span> <span class="n">pop</span><span class="o">.</span><span class="n">values</span><span class="p">,</span> <span class="n">marker</span><span class="o">=</span><span class="s2">"o"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="n">BLUE</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"INS → Eurostat (not published in TEMPO)"</span><span class="p">)</span>
+<span class="n">ax</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">pop</span><span class="o">.</span><span class="n">index</span><span class="p">,</span> <span class="n">pop</span><span class="o">.</span><span class="n">values</span><span class="p">,</span> <span class="n">marker</span><span class="o">=</span><span class="s2">"o"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="n">BLUE</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"INS (TEMPO POP105B, also sent to Eurostat)"</span><span class="p">)</span>
 <span class="n">ax</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">unhcr</span><span class="o">.</span><span class="n">index</span><span class="p">,</span> <span class="n">unhcr</span><span class="o">.</span><span class="n">values</span><span class="p">,</span> <span class="n">marker</span><span class="o">=</span><span class="s2">"s"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="n">GREEN</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"UNHCR"</span><span class="p">);</span> <span class="n">ax</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">scatter</span><span class="p">([</span><span class="mi">2021</span><span class="p">],</span> <span class="p">[</span><span class="n">census_stls</span><span class="p">],</span> <span class="n">color</span><span class="o">=</span><span class="n">ORANGE</span><span class="p">,</span> <span class="n">s</span><span class="o">=</span><span class="mi">60</span><span class="p">,</span> <span class="n">zorder</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"Census 2021"</span><span class="p">)</span>
 <span class="n">ax</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="s2">"Stateless persons over time"</span><span class="p">);</span> <span class="n">ax</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">legend</span><span class="p">(</span><span class="n">fontsize</span><span class="o">=</span><span class="mi">8</span><span class="p">);</span> <span class="n">plt</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">();</span> <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 <span class="n">display</span><span class="p">(</span><span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span><span class="s2">"INS → Eurostat"</span><span class="p">:</span> <span class="n">pop</span><span class="p">,</span> <span class="s2">"UNHCR"</span><span class="p">:</span> <span class="n">unhcr</span><span class="p">})</span><span class="o">.</span><span class="n">dropna</span><span class="p">(</span><span class="n">how</span><span class="o">=</span><span class="s2">"all"</span><span class="p">)</span><span class="o">.</span><span class="n">T</span><span class="p">)</span>
@@ -9427,7 +9427,7 @@ stock-to-cumulative-grants ratio (final stock ÷ cumulative grants; not person-l
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><strong>Finding C.</strong></p>
 <ul>
-<li>INS <strong>produces</strong> an annual stateless count (268–319 since 2015) and sends it to Eurostat, but does <strong>not</strong> publish it in TEMPO.</li>
+<li>INS <strong>produces</strong> an annual stateless count (268–319 since 2015) sends it to Eurostat and publishes it in TEMPO (matrix POP105B), with no release date.</li>
 <li>Its own census reports 61, and UNHCR reports 316.</li>
 <li>No publication explains the five-fold gap. IROSS notes that self-declared citizenship in censuses undercounts statelessness.</li>
 </ul>

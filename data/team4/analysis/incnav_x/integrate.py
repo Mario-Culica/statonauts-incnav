@@ -50,7 +50,7 @@ def detection_matrix():
         "P6 decizii publicate o dată în 8 trimestre, PDF": {
             "v2.2 (D1–D7)": v22["D3"] < 50, "Knowledge Graph": False, "Invisibility": heat["S2"]["7 temporală"] > .5, "Observatory": False, "User Retrieval": False, "Adversarial": False,
             "Digital Twin": any(x["interventie"] == 13 and x["Shapley_U"] > 1 for x in tw["shapley"])},
-        "P7 S3 și S4 produse, dar nepublicate": {
+        "P7 S3 produsă, dar nepublicată": {
             "v2.2 (D1–D7)": v22["D1"] < 100, "Knowledge Graph": False, "Invisibility": heat["S3"]["2 publicare"] == 1 and heat["S4"]["2 publicare"] == 1,
             "Observatory": False, "User Retrieval": True, "Adversarial": False, "Digital Twin": any(x["interventie"] in (3, 4) and x["Shapley_U"] > 1 for x in tw["shapley"])},
         "P8 celule mici neprotejate (81% din celulele nenule)": {
@@ -118,7 +118,7 @@ def main(argv=()):
     kg, inv, ad, tw, ob, rt = res("kg.json"), res("invisibility.json"), res("adversarial.json"), res("twin.json"), res("observatory.json"), res("retrieval.json")
     v22 = core.rd("v2", "rezultate_v2.json")
     summary = {
-        "versiune": "IncNav-X prototip · 01.12.2026 · scorul principal rămâne v2.2 (România 35,5)",
+        "versiune": "IncNav-X prototip · 01.12.2026 · scorul principal rămâne v2.2 (România " + f"{v22['tari']['RO']['scor']:.1f}".replace(".", ",") + ")",
         "statusuri": core.STATUS,
         "teza": "Statisticile publicate nu înseamnă, automat, incluziune statistică efectivă.",
         "tari": {c: {"S_v2.2": v22["tari"][c]["scor"], "U_model": round(core.task_success(core.country(c))["U"], 1), "SII": inv["tari"][c]["SII"], "SII_limite": inv["tari"][c]["SII_limite"],

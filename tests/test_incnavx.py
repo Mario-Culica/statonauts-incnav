@@ -72,7 +72,7 @@ test("Kaplan-Meier (synthetic): S(10) = 0.8, S(30) = 0.533, censoring respected"
 tw = res("twin.json"); tb = res("twin_tables.json")
 dec = lambda s, sc: np.frombuffer(base64.b64decode(s), dtype=np.uint16) / sc  # noqa: E731
 S = dec(tb["S_x10"], 10); U0 = dec(tb["U0_x100"], 100); U1 = dec(tb["U1_x100"], 100)
-test("Twin: empty plan = 35.5 and all 18 = 100", abs(S[0] - 35.5) < .05 and abs(S[-1] - 100) < .05)
+test("Twin: empty plan = 42.5 and all 18 = 100", abs(S[0] - 42.5) < .05 and abs(S[-1] - 100) < .05)
 phiS = sum(x["Shapley_S"] for x in tw["shapley"])
 test("Shapley: efficiency (sum of phi = v(N) - v(empty)) for S", abs(phiS - (S[-1] - S[0])) < .2, (round(phiS, 2), round(S[-1] - S[0], 2)))
 phiU = sum(x["Shapley_U"] for x in tw["shapley"])

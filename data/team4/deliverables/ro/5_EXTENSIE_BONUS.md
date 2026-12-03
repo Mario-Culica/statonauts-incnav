@@ -77,7 +77,7 @@ Regula corectată (`analysis/data_use_rules.py`) se potrivește cu codarea manua
 
 **Cum se transferă metoda:**
 - Se codează fiecare sursă națională după existența unei variabile pentru statutul de protecție: recensământul, ancheta forței de muncă, EU-SILC și registrele administrative (IGI, ANOFM, Ministerul Educației).
-- Căutarea pe numele tabelelor din INS TEMPO (1.939 de tabele, 0 potriviri pentru azil, refugiat, protecție sau apatridie) e un test direct și reproductibil.
+- Căutarea pe numele tabelelor din INS TEMPO (1.939 de tabele, 0 potriviri pentru azil, refugiat, protecție sau apatridie) e un test direct și reproductibil. Limita lui: o căutare pe nume nu vede categoriile din interiorul unui tabel; apatrizii apar ca o categorie de cetățenie în POP105B, găsită la verificarea surselor din 3 decembrie 2026.
 - Testul statistic H1 (o subpopulație nedocumentată) se aplică și producției. Arată că sursa administrativă *poate* separa solicitanții ucraineni. E o capacitate de producție pe care diseminarea nu o arată.
 
 **Indicatorii propuși:**

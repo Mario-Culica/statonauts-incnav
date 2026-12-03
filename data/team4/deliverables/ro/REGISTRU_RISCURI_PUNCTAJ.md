@@ -1,6 +1,6 @@
 # Registrul punctelor care se pot pierde, recenziile adversariale și planul de acțiune instituțional
 
-Metoda curentă (1 dec. 2026): România **35,5** (interval 90% 19,2–51,4; I1 58,4, I2 36,8, I3 11,4), Bulgaria 43,0, Polonia 68,3; valorile din `analysis/v2/rezultate_v2.json`. Cifrele metodei anterioare (România 49,8) sunt etichetate ca baseline.
+Metoda curentă (1 dec. 2026): România **42,5** (interval 90% 29,2–58,6; I1 66,7, I2 36,8, I3 23,9), Bulgaria 43,0, Polonia 68,3; valorile din `analysis/v2/rezultate_v2.json`. Cifrele metodei anterioare (România 49,8) sunt etichetate ca baseline.
 
 ## 1. Registrul punctelor care se pot pierde
 
@@ -8,12 +8,12 @@ Unde un evaluator exigent ar putea încă să scadă puncte, ce am făcut și ce
 
 | # | Criteriu | Risc | Atenuare deja făcută | Ce rămâne deschis | Responsabil |
 |---|---|---|---|---|---|
-| R1 | Robustețe (35) | o singură codare umană; a doua trecere asistată de AI | declarat peste tot; Validation Lab pregătit (sarcina E, doi codori orbi, adjudecare, κ/α/AC1) | **două codări umane** | echipa (A + B) 👤 |
+| R1 | Robustețe (35) | o singură codare umană; a doua trecere asistată de AI; audit al surselor asistat de AI (nu e orb), 3 dec. 2026; recodarea umană e planificată | declarat peste tot; Validation Lab pregătit (sarcina E, doi codori orbi, adjudecare, κ/α/AC1) | **două codări umane** | echipa (A + B) 👤 |
 | R2 | Scalabilitate (20) | țările pilot codate doar cu asistență AI | Bulgaria și Polonia codate cu codebook-ul neschimbat (`PILOT_INTERNATIONAL.md`, `pilot.html`); șablonul pentru o țară nouă | verificarea umană a celulelor pilot | echipa 👤 |
 | R3 | Robustețe (35) | extragerea NLP nevalidată de oameni (0 din 113 propoziții eșantionate extrase) | raportat ca rezultat, nu ascuns; sarcinile A–D pregătite | sarcinile A–D | echipa 👤 |
-| R4 | Robustețe (35) | pragurile 25/50/75 sunt convenții | clasificate în `CODEBOOK.md` §3; metoda curentă raportează direct P(≥ 50) (România 0,07, „scăzut”); în metoda anterioară stătea pe un prag, spus deschis | — | — |
+| R4 | Robustețe (35) | pragurile 25/50/75 sunt convenții | clasificate în `CODEBOOK.md` §3; metoda curentă raportează direct P(≥ 50) (România 0,21, „scăzut”); în metoda anterioară stătea pe un prag, spus deschis | — | — |
 | R5 | Conceptual (25) | D1 se suprapune cu Production | arbore de decizie și regulă în `CODEBOOK.md` §5; pentru România S3/S4 sunt produse (trimise la Eurostat) | făcut: spus pe slide-ul „ce se notează” | — |
-| R6 | Robustețe (35) | dovezile necunoscute (metoda anterioară le nota 0 după reîncercare) | acum: necunoscut = 0,5, cu limitele 35,1–36,0; interval Monte Carlo 19,2–51,4 (metoda anterioară: 39,7–58,8, limitele 48,7–51,0) | — | — |
+| R6 | Robustețe (35) | dovezile necunoscute (metoda anterioară le nota 0 după reîncercare) | acum: necunoscut = 0,5, cu limitele 40,6–44,3; interval Monte Carlo 29,2–58,6 (metoda anterioară: 39,7–58,8, limitele 48,7–51,0) | — | — |
 | R7 | Robustețe (35) | niciun cod pentru suprimarea justificată | semnalul de protecție; codebook L2; sarcina G | — | — |
 | R8 | Claritate (20) | prezentarea necronometrată | deck de 17 slide-uri (EN și RO) și două variante extinse (30 și 25 de slide-uri), toate cu timpi pe slide și note pentru vorbitor | **repetiție cronometrată** | echipa 👤 |
 | R9 | Claritate (20) | H1 avea nevoie de o figură clară | făcut: graficul pe 22 de luni pe slide-ul „încredere” | — | — |
@@ -27,12 +27,12 @@ Sunt recenzii **simulate**, scrise de echipă (cu asistență AI) ca test de rez
 
 | Recenzent | Obiecția principală | Răspunsul nostru | Rest |
 |---|---|---|---|
-| A · statistician | „Ponderile egale sunt arbitrare.” | Ponderile egale pe cei 3 indicatori sunt o convenție declarată. Raportăm sensibilitatea Dirichlet la ponderi (interval 90% 19,2–51,4; ponderile explică cea mai mare parte a varianței, efectul total Sobol 0,90) și alte agregări: media geometrică 29,0, Mazziotta–Pareto 25,1, minimul 11,4. Ordinea țărilor e aceeași în toate. | ponderile nu au fost cerute utilizatorilor |
+| A · statistician | „Ponderile egale sunt arbitrare.” | Ponderile egale pe cei 3 indicatori sunt o convenție declarată. Raportăm sensibilitatea Dirichlet la ponderi (interval 90% 29,2–58,6; ponderile explică cea mai mare parte a varianței, efectul total Sobol 0,87) și alte agregări: media geometrică 38,9, Mazziotta–Pareto 34,9, minimul 23,9. Ordinea țărilor e aceeași în toate. | ponderile nu au fost cerute utilizatorilor |
 | B · expert EGRISS | „Lista voastră de populații e o listă EGRISS?” | Nu: e o selecție operațională din conceptele IRRS/IROSS (IROSS §338–339); IDP nu se aplică României (S7 se adaugă unde se aplică). | aprobarea unui expert în așteptare |
 | C · responsabil cu protecția datelor | „Recompensați publicarea celulelor mici?” | Scorul singur poate (până la +5 prin D4 în testul de manipulare), de aceea protecția e un semnal separat, lângă fiecare scor, care marchează celulele 1–4; experimentul confidențialitate–utilitate e sintetic și etichetat ca atare. | făcut: codul „protected” (L2) |
 | D · statistician național (INS/IGI) | „Foaia IGI nu e greșită, ați citit greșit domeniul.” | Spunem că domeniul e **nedocumentat**, nu greșit; abaterea e temporară (iul.–aug. 2026); întrebările pentru IGI sunt în `OUTSTANDING_VALIDATION.md` §2. | răspunsul instituțional neprimit |
 | E · recenzent de reproductibilitate | „Pot să-l rulez?” | Clonă nouă + release + un script → exit 0; 25/25 teste în browser; IncNav-X: copie curată, rezultate identice, 35/35 teste. | Linux netestat |
-| F · utilizator din politici | „Ce ar trebui să facă un minister luni dimineață?” | 18 propuneri în ordine: 35,5 → 86,3 (primele 12) → 92,7 (14) → 100 (18). Primele 12 publică și documentează mai ales statistici deja produse. În IncNav-X, planurile optime cu constrângeri de capacitate și timp. | costurile reale neestimate |
+| F · utilizator din politici | „Ce ar trebui să facă un minister luni dimineață?” | 18 propuneri în ordine: 42,5 → 87,0 (primele 12) → 93,4 (14) → 100 (18). Primele 12 publică și documentează mai ales statistici deja produse. În IncNav-X, planurile optime cu constrângeri de capacitate și timp. | costurile reale neestimate |
 
 ## 3. Planul de acțiune instituțional (niciun răspuns așteptat înainte de predare)
 
