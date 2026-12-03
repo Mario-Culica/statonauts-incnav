@@ -401,7 +401,7 @@ Each has a type (dissemination, new tabulation, new collection), an institution,
 
 **The alerts** have all the required fields and states (new, under review, confirmed, legitimate revision, false positive, resolved, insufficient evidence). They are checked in task O.
 
-**Scheduled monitoring (since 1 Dec 2026):** `scripts/observator_zilnic.py` reuses these connectors and is scheduled on GitHub by `.github/workflows/observatory.yml` every day at 05:15 UTC; it commits `observator/` (latest.json, registry.jsonl, an RSS feed) only when a source changes, and the app shows it on `observator.html`. **State on 2 Dec 2026:** one run so far, started by hand on 1 Dec 2026 at 17:40 UTC (it recorded that data.gov.ro does not answer GitHub's servers); the first scheduled run, 2 Dec 2026 at 05:15 UTC, did not start, so the schedule still has to be confirmed. The local commands below remain available.
+**Scheduled monitoring (since 1 Dec 2026):** `scripts/observator_zilnic.py` reuses these connectors and is scheduled on GitHub by `.github/workflows/observatory.yml` every day at 05:15 UTC; it commits `observator/` (latest.json, registry.jsonl, an RSS feed) only when a source changes, and the app shows it on `observator.html`. **State on 3 Dec 2026:** a first run by hand on 1 Dec 2026 at 17:40 UTC, then the first scheduled runs on 3 Dec 2026 at 05:00 UTC, completed successfully (the scheduled run of 2 Dec did not start). data.gov.ro still does not answer GitHub's servers, so the IGI catalogue is watched only from local runs; Eurostat and UNHCR answer. The local commands below remain available.
 
 **How to schedule it** (run from the repository root; the frequencies per source are in `observatory_config.json`, so a daily run only queries the sources that are due):
 - **Collect and version the evidence:** `python data/team4/analysis/incnav_x/observatory.py collect`, then `python data/team4/analysis/incnav_x/observatory_ext.py --colectare` (the extended connectors, Eurostat checks, snapshot and historical reproduction). Add `--force` to query every source regardless of its frequency.
@@ -535,7 +535,7 @@ The exact steps are in `START_HERE_HUMAN_VALIDATION.md` (English: `START_HERE_HU
 6. On Poland, numeric errors are caught in only 53% of cases. On Romania, the “cumulative as stock” case cannot be tested.
 7. The interventions are applied mechanically for Bulgaria and Poland.
 8. The non-EU screening is not a national audit. Relevance is judged by keywords.
-9. The observatory is scheduled daily on GitHub, but only one run (by hand) has happened so far and data.gov.ro does not answer GitHub's servers; the post-intervention loop is demonstrated only synthetically.
+9. The observatory runs daily on GitHub (scheduled runs since 3 Dec 2026), but data.gov.ro does not answer GitHub's servers, so the IGI catalogue is watched only from local runs; the post-intervention loop is demonstrated only synthetically.
 10. We did not run a systematic literature search.
 11. We tested only on Windows.
 

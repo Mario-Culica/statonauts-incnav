@@ -2,6 +2,11 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 35.5.*
 
+## 2026-12-03 · Pitch exported for the submission; claims on the slides checked
+- The animated pitch (`deck/wow/`) is exported slide by slide to `Statonauts_pitch_EN.pdf` (30 slides) and replaces the 30 Nov PDF in the submission.
+- Corrected on the slides, in both copies (`deck/wow/`, `deck/wow-short/`): “the same 13 statistics for every country” and “Fill the 13 statistics” now say the 6 core statistics (13 is the channel diagnostic, not the score); “a person checks every code” now says that every code links to its evidence for a person to check, and that a second coder *can* recode in the app (no human check has been done yet); the knowledge-graph result 24/24 is marked as a development set; “the code and the data are public” now says open to reuse (the repositories are private).
+- Observatory: the scheduled runs on GitHub started on 3 Dec 2026 at 05:00 UTC and completed; data.gov.ro still does not answer GitHub's servers (`INCNAVX_EN.md` §8 and limitation 9).
+
 ## 2026-12-03 · Indicator metadata sheets, following UNHCR's *Building indicators* session
 - New `INDICATOR_METADATA.md`: one metadata sheet per indicator (I1–I3 and the score) with the fields of the UNHCR Global Data Service presentation of 27 Nov 2026 (what is measured, how it is produced, when and where it applies, how it should be used), the form of each measure, and our answer to its seven selection criteria with the evidence. Its examples of dissemination indicators are mapped to our components; the “planned releases within the scheduled timeframe” rate cannot be computed for Romania because there is no release calendar (D7 = 0 on that element).
 - After a second, slide-by-slide reading of the presentation: the question each indicator answers; the three families of data sources, with ours placed in each; what the indicators enable (clarify commitments, track progress and disparities, inform decisions, strengthen accountability) and how they are used (compare, disaggregate, interpret, communicate); the adjustments (unknown = 0.5, rounding) stated in the metadata.

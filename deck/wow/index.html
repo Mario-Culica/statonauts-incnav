@@ -80,7 +80,7 @@
   <h2 class="a-up">Three indicators. One defect, one component. Credit only for the people a release covers.</h2>
   <div class="ind-grid" id="indGrid"></div>
   <p class="formula a-up"><span>score = (I1 + I2 + I3) / 3</span><span>release credit × share of the population covered</span><span>more published ⇒ never lower</span></p>
-  <p class="note a-up">Built on UNHCR’s own questions and the EGRISS basket, and opened one indicator at a time on the next three slides: the same 13 statistics for every country, so nobody is scored only on what they chose to publish. The weakest part is timeliness and detail: decisions once a year in a PDF, nothing by county or disability.</p>
+  <p class="note a-up">Built on UNHCR’s own questions and the EGRISS basket, and opened one indicator at a time on the next three slides: the same 6 core statistics for every country, so nobody is scored only on what they chose to publish. The weakest part is timeliness and detail: decisions once a year in a PDF, nothing by county or disability.</p>
   
   <aside class="notes">1:45–2:00. I1 availability and findability (D1, D7), I2 open, documented format (D2, D5, D6), I3 timeliness and detail (D3, D4). Each defect is scored once. A release gets credit only for the share of the population it covers. The weakest part is I3, 11.4: decisions once a year in a PDF, no county, no disability.</aside>
 </section>
@@ -242,12 +242,12 @@
 <!-- AI and people -->
 <section data-anim="ai" class="s-ai">
   <p class="kicker a-up">AI-assisted assessment, as IncNav asks</p>
-  <h2 class="a-up">AI searches and explains; <em>a person checks every code.</em></h2>
+  <h2 class="a-up">AI searches and explains; <em>a person has the last word.</em></h2>
   <div class="steps">
     <div class="st a-up"><b>Agent</b><span>Searches each statistic in public sources and proposes a code, with a link. The protocol is public.</span></div>
     <div class="st a-up"><b>Scanner</b><span>Crawls INS Tempo and data.gov.ro; the collector recomputes the international channel for 31 countries.</span></div>
     <div class="st a-up"><b>Assistant</b><span>Answers in Romanian and English, by voice too, with the source of every figure, for a mayor or an NGO that does not read tables.</span></div>
-    <div class="st a-up warmb"><b>Person</b><span>Checks every code. A second coder recodes in the app, and Cohen’s kappa is computed on the spot.</span></div>
+    <div class="st a-up warmb"><b>Person</b><span>Every code links to its evidence for a person to check. A second coder can recode in the app, and Cohen’s kappa is computed on the spot.</span></div>
   </div>
   <div class="chat a-up"><p class="qq">“What data exist for Timiș?”</p><p class="aa"><b>3 of 5</b> official facts are published. IGI centre Timișoara, 250 places · Ukrainians at ANOFM 644 · Temporary-protection beneficiaries in the county: <i>not published</i>.</p></div>
   <aside class="notes">9:15–9:45. Live demo, 30 seconds: open the assistant and ask “What data exist for Timiș?”. Point out that every figure has its source, and where nothing exists it says “not published” instead of inventing. The codes are labelled AI-assisted everywhere they appear.</aside>
@@ -258,7 +258,7 @@
   <p class="kicker a-up">What we built</p>
   <h2 class="a-up">We built a system that <em>watches the sources, checks itself and explains every figure.</em></h2>
   <div class="tiles">
-    <div class="tl a-up"><b>24/24</b><span>real data problems typed correctly by our knowledge graph. A plain numeric comparison: 1 of 24.</span></div>
+    <div class="tl a-up"><b>24/24</b><span>real data problems typed correctly by our knowledge graph (development set). A plain numeric comparison: 1 of 24.</span></div>
     <div class="tl a-up"><b>0</b><span>months to detect the asylum file switching population, replayed month by month on real data, with no false alarm. The observatory now runs daily on GitHub.</span></div>
     <div class="tl a-up"><b class="count" data-to="4">4</b><span>of 4 reproduction checks pass in any browser, no installation: scores, bounds, monotonicity, SHA-256 fingerprints</span></div>
     <div class="tl a-up"><b class="count" data-to="31">31</b><span>countries recomputed automatically from Eurostat and the UNHCR API, every year from 2022</span></div>
@@ -289,7 +289,7 @@
   <div class="tour-l">
     <p class="kicker a-up">In the app · score any country <span class="live-hint">Click to open it live</span></p>
     <h2 class="a-up">Any country can score itself: <em>fill in the sheet, the score computes live.</em></h2>
-    <ul class="feat"><li><b>Start from a country</b>Load Romania, Bulgaria or Poland, or start blank with any country code.</li><li><b>Fill the 13 statistics</b>Published, coverage, format, licence, lag, breakdowns: one row each.</li><li><b>Live result</b>Score, the three indicators, the seven components and the uncertainty update on every change.</li><li><b>Take it with you</b>Download the sheet as CSV and the result as JSON. A test checks it gives the published scores.</li></ul>
+    <ul class="feat"><li><b>Start from a country</b>Load Romania, Bulgaria or Poland, or start blank with any country code.</li><li><b>Fill the 6 core statistics</b>Published, coverage, format, licence, lag, breakdowns: one row each.</li><li><b>Live result</b>Score, the three indicators, the seven components and the uncertainty update on every change.</li><li><b>Take it with you</b>Download the sheet as CSV and the result as JSON. A test checks it gives the published scores.</li></ul>
   </div>
   <div class="stage"><figure class="shot main"><div class="bar"><i></i><i></i><i></i><span>evaluare</span></div><div class="pic"><img src="img/tour-evaluare-1.jpg" alt="Scoring form with live result" loading="eager"></div></figure><figure class="shot back"><div class="bar"><i></i><i></i><i></i><span>evaluare</span></div><div class="pic"><img src="img/tour-evaluare-2.jpg" alt="Coherence checks against Eurostat" loading="eager"></div></figure></div>
   </div>
@@ -370,7 +370,7 @@
 <!-- Close -->
 <section data-anim="close" class="s-close">
   <h1 class="a-words">The data exist.<br><em>They just need to reach home.</em></h1>
-  <p class="sub a-up">The app, the method, the code and the data are public and reusable for any country and any year.</p>
+  <p class="sub a-up">The app, the method, the code and the data are open to reuse for any country and any year.</p>
   <p class="note a-up">An open app in English, Romanian and Ukrainian · every score recomputed in the browser · a coding sheet any country can fill in · 18 proposals, each naming who acts · the same method ready for the other five IncNav dimensions.</p>
   <p class="team a-up"><b>Statonauts</b> · Thank you</p>
   <aside class="notes">14:00–15:00. Close, then questions. If asked about validation: independent recoding with Cohen’s kappa is ready in the app. If asked about other countries: the international channel already runs for 31.</aside>
