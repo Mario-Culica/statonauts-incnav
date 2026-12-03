@@ -11,7 +11,7 @@ None of these is specific to dissemination. Below is how each transfers, what we
 |---|---|---|---|
 | Data Use | Dissemination is only useful if published figures reach policy; our document corpus and rule-based extraction already exist | piloted on Romania (H6) | 1 |
 | Meaningful Participation | EGRISS asks that displaced persons take part in the data cycle; our pilot already found who sits on the relevant committees | readout with evidence | 2 |
-| Data Production | Our pilot showed statistics that are produced but not published (S3, S4), so the line between producing and releasing must be measurable | readout with an illustrative pilot | 3 |
+| Data Production | Our pilot showed statistics that are produced but not published (S3), so the line between producing and releasing must be measurable | readout with an illustrative pilot | 3 |
 | Governance and Standards | The Romanian programme assigns IGI's statistics to Eurostat transmission, which explains the dissemination gap | readout with evidence | 4 |
 | Data Financing | Funding decides whether national releases can be sustained | readout (feasibility) | 5 |
 
