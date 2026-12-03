@@ -379,3 +379,14 @@ html,body{margin:0;height:100%;background:radial-gradient(120% 90% at 70% 10%,#0
 #spot{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(520px circle at var(--mx,70%) var(--my,30%),rgba(63,207,158,.07),transparent 65%)}
 #alarmVig{position:fixed;inset:0;z-index:39;pointer-events:none;opacity:0;background:radial-gradient(ellipse at center,transparent 45%,rgba(255,138,92,.32) 100%)}
 @media (prefers-reduced-motion: reduce){#alarmVig{display:none}}
+
+/* new motion */
+.chart .run-dot{fill:var(--cool);stroke:#06181a;stroke-width:4}
+.chart .run-tag{fill:var(--cool)}
+.chart .run-t{font-family:var(--f-d);font-size:24px;font-weight:900;fill:#04211a;font-variant-numeric:tabular-nums}
+.chart .su-draw{font-family:ui-monospace,Menlo,monospace;font-size:17px;fill:var(--cool)}
+.an-dot{fill:#e8f1ef;pointer-events:none}
+.trail li.end strong{display:inline-block;border:3px solid var(--warm);border-radius:8px;padding:2px 12px;text-transform:uppercase;letter-spacing:.02em;font-size:28px}
+#roMap{position:relative;overflow:hidden}
+#roMap .scan{position:absolute;top:0;bottom:0;left:-12%;width:10%;opacity:0;pointer-events:none;background:linear-gradient(90deg,rgba(63,207,158,0),rgba(63,207,158,.35) 70%,rgba(232,241,239,.6) 72%,rgba(63,207,158,0) 74%)}
+.cell.zero::after{content:"";position:absolute;left:10%;right:10%;top:52%;height:2px;background:var(--warm);opacity:.55;transform:rotate(-12deg) scaleX(var(--k));transform-origin:0 50%}

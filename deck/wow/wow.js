@@ -122,7 +122,7 @@
       if (has) e.style.fillOpacity = (0.35 + 0.65 * Math.sqrt(vals[c.key] / max)).toFixed(2);
       var t = svgEl('title', {}, e); t.textContent = c.name + (has ? ': ' + fmt(vals[c.key]) : ': nothing published');
     });
-    if ($('#roMap')) $('#roMap').appendChild(s);
+    if ($('#roMap')) { $('#roMap').appendChild(s); var sc = document.createElement('i'); sc.className = 'scan'; $('#roMap').appendChild(sc); }
     var top = keys.sort(function (a, b) { return vals[b] - vals[a]; }).slice(0, 2).map(function (k) { var c = W.counties.filter(function (x) { return x.key === k; })[0]; return (c ? c.name : k) + ' ' + fmt(vals[k]); });
     $('#mapN').textContent = keys.length + ' of 42'; $('#mapTop').textContent = top.join(', ');
   })();
@@ -187,6 +187,9 @@
       svgEl('text', { x: X(m[0]) + (m[2] === 'start' ? 10 : 0), y: Y(P[m[0]]) + (below ? 52 : -24), 'text-anchor': m[2], class: 'milestone ms' }, s).textContent = m[1];
     });
     svgEl('text', { x: w - R, y: h - 8, class: 'ax', 'text-anchor': 'end' }, s).textContent = 'proposals applied, in order →';
+    var rg = svgEl('g', { class: 'runner', opacity: 0 }, s); svgEl('circle', { r: 13, class: 'run-dot' }, rg);
+    svgEl('rect', { x: -44, y: -62, width: 88, height: 38, rx: 10, class: 'run-tag' }, rg); var rt = svgEl('text', { x: 0, y: -35, 'text-anchor': 'middle', class: 'run-t' }, rg);
+    s.pathRun = function (k) { var i = Math.min(P.length - 2, Math.floor(k)), f = k - i, v = P[i] + (P[i + 1] - P[i]) * f; rg.setAttribute('transform', 'translate(' + (X(i) + (X(i + 1) - X(i)) * f) + ',' + Y(v) + ')'); rt.textContent = f1(v); };
     if ($('#paChart')) $('#paChart').appendChild(s);
   })();
 
@@ -286,6 +289,21 @@
     });
     var hd = [['Statistic', 270], ['Component', 760], ['Indicator', 1110], ['Score', 1400]];
     hd.forEach(function (x) { var t = svgEl('text', { x: x[1], y: 14, class: 'an-hd', 'text-anchor': x[0] === 'Statistic' ? 'end' : 'start' }, sv); t.textContent = x[0].toUpperCase(); });
+    var dg = svgEl('g', { class: 'an-dots' }, sv), DOTS = [];
+    links.forEach(function (l) {
+      var a = N[l.s], b2 = N[l.t], h = l.v * k, x0 = a.x + NW, x1 = b2.x, xm = (x0 + x1) / 2, ya = l.y0 + h / 2, yb = l.y1 + h / 2;
+      var cp = svgEl('path', { d: 'M' + x0 + ',' + ya + 'C' + xm + ',' + ya + ' ' + xm + ',' + yb + ' ' + x1 + ',' + yb, fill: 'none', stroke: 'none' }, dg), Lc = 0;
+      var n = Math.max(1, Math.round(l.v * 0.8));
+      for (var q = 0; q < n; q++) DOTS.push({ p: cp, o: q / n + Math.random() * 0.1, c: svgEl('circle', { r: 3.2, class: 'an-dot' }, dg) });
+    });
+    var t0 = performance.now(), anOn = false;
+    function tick(now) {
+      if (!anOn) return;
+      var t = (now - t0) / 2600;
+      DOTS.forEach(function (d) { var L2 = d.L || (d.L = d.p.getTotalLength()), u = (t + d.o) % 1, pt = d.p.getPointAtLength(u * L2); d.c.setAttribute('cx', pt.x); d.c.setAttribute('cy', pt.y); d.c.setAttribute('opacity', Math.sin(u * Math.PI).toFixed(2)); });
+      requestAnimationFrame(tick);
+    }
+    window.addEventListener('wow:slide', function (e) { var on = e.detail.name === 'anatomy' && !reduced; if (on && !anOn) { anOn = true; t0 = performance.now(); requestAnimationFrame(tick); } else if (!on) anOn = false; });
     box.appendChild(sv);
   })();
   // ---------- how sure: interval on the band scale + Sobol total effects (rezultate_v2.json) ----------
@@ -303,7 +321,13 @@
     var b = svgEl('text', { x: x(51.4), y: 72, 'text-anchor': 'middle', class: 'su-t' }, sv); b.textContent = '51.4';
     svgEl('line', { x1: x(50), x2: x(50), y1: 4, y2: 150, class: 'su-50' }, sv);
     var c50 = svgEl('text', { x: x(50) + 10, y: 18, class: 'ax' }, sv); c50.textContent = 'P(≥ 50) = 0.07';
-    svgEl('circle', { cx: x(W.score), cy: 93, r: 13, class: 'su-dot' }, sv);
+    var dot = svgEl('circle', { cx: x(W.score), cy: 93, r: 13, class: 'su-dot' }, sv);
+    var draw = svgEl('text', { x: L, y: 240, class: 'su-draw' }, sv); draw.textContent = '';
+    sv.mcRun = function (p) {
+      if (p >= 1) { dot.setAttribute('cx', x(W.score)); draw.textContent = '20,000 weightings · equal weights give ' + f1(W.score); return; }
+      var u = Math.random(), v = 19.2 + (51.4 - 19.2) * (Math.random() < 0.9 ? u : Math.random()) + (Math.random() < 0.07 ? 2 : 0);
+      dot.setAttribute('cx', x(Math.min(56, v))); draw.textContent = 'weighting ' + Math.round(1 + p * 19999).toLocaleString('en-US') + ' → ' + f1(v);
+    };
     var s = svgEl('text', { x: x(W.score), y: 32, 'text-anchor': 'middle', class: 'su-big' }, sv); s.textContent = f1(W.score);
     box.appendChild(sv);
     var F = [['Weights of the 3 indicators', 0.9], ['Which statistics are in the basket', 0.068], ['Which Eurostat checks count', 0.009], ['Partial code = 0.5', 0.007], ['Unknown codes', 0.001], ['Delay thresholds ± 5 days', 0], ['Coherence tolerance 2% / 5%', 0]];
@@ -361,6 +385,7 @@
       counts(tl, el, 1.0);
     },
     anatomy: function (tl, el) {
+      tl.fromTo($$('.an-dots', el), { opacity: 0 }, { opacity: 1, duration: 0.8 }, 3.3);
       tl.fromTo('#anClipR', { attr: { width: 0 } }, { attr: { width: 1520 }, duration: 3.2, ease: 'power2.inOut' }, 0.5)
         .fromTo($$('.an-node, .an-lab', el), { opacity: 0 }, { opacity: 1, duration: 0.5, stagger: 0.04 }, 0.4)
         .fromTo($$('.an-score', el), { scaleY: 0, transformOrigin: '50% 50%', transformBox: 'fill-box' }, { scaleY: 1, duration: 0.8, ease: 'back.out(1.6)' }, 3.2);
@@ -369,6 +394,8 @@
     rules: function (tl, el) { tl.fromTo($$('.ru .n', el), { scale: 0 }, { scale: 1, duration: 0.5, stagger: 0.12, ease: 'back.out(2.4)' }, 0.6); },
     sure: function (tl, el) {
       grow(tl, el, 0.6, 0.12);
+      var svm = $('#suScale svg'), mc = { p: 0 };
+      if (svm && svm.mcRun) tl.fromTo(mc, { p: 0 }, { p: 1, duration: 2.6, ease: 'power1.in', onUpdate: function () { svm.mcRun(mc.p); }, onComplete: function () { svm.mcRun(1); } }, 0.8);
       tl.fromTo($$('.su-dot', el), { scale: 0, transformOrigin: '50% 50%', transformBox: 'fill-box' }, { scale: 1, duration: 0.6, ease: 'back.out(2.5)' }, 1.6);
     },
     ind: function (tl, el) {
@@ -393,7 +420,8 @@
         tl.fromTo(li, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.5, ease: 'power2.out' }, 0.9 + i * 0.75)
           .fromTo(li.querySelector('span'), { opacity: 0 }, { opacity: 1, duration: 0.4 }, 1.2 + i * 0.75);
       });
-      tl.fromTo($$('.trail li.end', el), { scale: 1 }, { scale: 1.06, duration: 0.4, yoyo: true, repeat: 1, transformOrigin: '50% 50%' }, 0.9 + items.length * 0.75);
+      tl.fromTo($$('.trail li.end strong', el), { scale: 3, rotate: -18, opacity: 0 }, { scale: 1, rotate: -4, opacity: 1, duration: 0.45, ease: 'back.out(2.2)', transformOrigin: '50% 50%' }, 0.9 + items.length * 0.75)
+        .fromTo($$('.trail', el), { x: -6 }, { x: 6, duration: 0.05, repeat: 5, yoyo: true, clearProps: 'x' }, 1.3 + items.length * 0.75);
     },
     ask2: function (tl, el) {
       tl.fromTo($$('.ak', el), { rotationY: -80, opacity: 0, transformPerspective: 1200, transformOrigin: '0% 50%' }, { rotationY: 0, opacity: 1, duration: 1, stagger: 0.28, ease: 'back.out(1.3)' }, 0.5);
@@ -440,6 +468,7 @@
         .fromTo(on, { scale: 1 }, { scale: 1.25, duration: 0.5, yoyo: true, repeat: 1 }, 4.2);
     },
     map: function (tl, el) {
+      tl.fromTo('#roMap .scan', { left: '-12%', opacity: 1 }, { left: '104%', duration: 1.9, ease: 'power1.inOut' }, 0.15).set('#roMap .scan', { opacity: 0 });
       tl.fromTo($$('.county.none', el), { opacity: 0 }, { opacity: 1, duration: 0.6, stagger: { each: 0.025, from: 'center' } }, 0.2)
         .fromTo($$('.county.has', el), { opacity: 0, scale: 0.6, transformOrigin: '50% 50%', transformBox: 'fill-box' }, { opacity: 1, scale: 1, duration: 0.7, stagger: 0.12, ease: 'back.out(2)' }, 1.4);
     },
@@ -461,6 +490,8 @@
       tl.to(o, { v: 31, duration: 1.6, ease: 'power2.out', onUpdate: function () { n.textContent = Math.round(o.v); } }, 1.2);
     },
     path: function (tl, el) {
+      var ps = $('#paChart svg'), run = { k: 0 };
+      if (ps && ps.pathRun) { ps.pathRun(0); tl.set('.runner', { opacity: 1 }, 0.4).to(run, { k: 18, duration: 3, ease: 'none', onUpdate: function () { ps.pathRun(Math.min(17.999, run.k)); } }, 0.4).to('.runner', { opacity: 0, duration: 0.5 }, 3.5); }
       draw(tl, el, 0.4, 3); tl.fromTo('.s-path .area', { opacity: 0 }, { opacity: 1, duration: 1.5 }, 1.2)
         .fromTo($$('.step', el), { scale: 0, transformOrigin: '50% 50%', transformBox: 'fill-box' }, { scale: 1, stagger: 0.15, duration: 0.3 }, 0.4)
         .fromTo($$('.ms', el), { opacity: 0, y: 10 }, { opacity: 1, y: 0, stagger: 0.6, duration: 0.6 }, 1.0);
