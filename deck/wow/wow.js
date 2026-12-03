@@ -548,14 +548,12 @@
     f.addEventListener('keydown', function (e) { if (e.key === 'Enter') openLive(LIVE[key]); });
   });
 
-  // ---------- stage effects: light sweep between slides, chapter card, 3D tilt ----------
-  var sweep = document.createElement('div'); sweep.id = 'sweep'; sweep.setAttribute('aria-hidden', 'true'); document.body.appendChild(sweep);
+  // ---------- stage effects: chapter card, 3D tilt ----------
   var flash = document.createElement('div'); flash.id = 'chapFlash'; flash.setAttribute('aria-hidden', 'true');
   flash.innerHTML = '<b id="cfNum"></b><span id="cfName"></span>'; document.body.appendChild(flash);
   var lastChap = null, firstSlide = true;
   function stageFx(name) {
     if (!hasG || reduced) return;
-    if (!firstSlide) gsap.fromTo(sweep, { xPercent: -120, opacity: 1 }, { xPercent: 260, duration: 0.95, ease: 'power2.inOut', onComplete: function () { gsap.set(sweep, { opacity: 0 }); } });
     var c = CHAP[name];
     if (c != null && lastChap != null && c !== lastChap) {
       $('#cfNum').textContent = '0' + (c + 1); $('#cfName').textContent = CHN[c];
