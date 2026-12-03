@@ -2,6 +2,11 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 42.5, after the source check of 3 December 2026.*
 
+## 2026-12-03 · Data Use: U1 and U4 computed
+- **U1 statistical grounding = 3.8** statistical statements per 10,000 words (24 statements in 63,395 words; 0.5, 7.6, 4.6 and 0 by document). The statements are the same 24 found by `analysis/data_use_rules.py`.
+- **U4 monitoring link = 26.7%** (4 of 15): of the AMIF Programme's 15 result indicators, all with a 2029 target, 4 name a data source (SIMS 3, Eurostat 1). Only the AMIF Programme is covered: the 2021–2024 action plan has no target or data-source field, and the 2026–2030 plan (Annex 2) is not yet collected. The coding is AI-assisted; a human check is pending.
+- Evidence: `analysis/statistica/U1_U4_data_use.json`, `analysis/statistica/U4_AMIF_indicatori_rezultat.csv`. Updated: `5_BONUS_EXTENSION.md`, `ro/5_EXTENSIE_BONUS.md`, the Data Use card (markdown, HTML, PDF, LaTeX). The Data Dissemination score does not change.
+
 ## 2026-12-03 · Source check: two codes corrected, Romania 35.5 → 42.5
 - **What was checked.** An AI-assisted audit of the coding sheet against the sources (not blind; 24 rows, 75% agreement, kappa 0.543; human recoding planned) left 6 disagreements. Each was checked by us on the official source. Two were confirmed and applied; four were rejected (proxies, or no effect on the score).
 - **S4 (international protection stock), Romania: now published.** The IGI press release of 17.07.2026 gives 4,634 beneficiaries of international protection with a valid right of residence at 7 July 2026. Coded as text, no table, no breakdowns, no open licence, annual, lag 10 days, regularity 0.5.

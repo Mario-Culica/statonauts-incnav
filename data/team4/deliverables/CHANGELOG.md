@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-03 · Data Use: U1 și U4 calculați
+- **U1 fundamentarea statistică = 3,8** afirmații statistice la 10.000 de cuvinte (24 de afirmații în 63.395 de cuvinte; 0,5, 7,6, 4,6 și 0 pe documente). Afirmațiile sunt aceleași 24 găsite de `analysis/data_use_rules.py`.
+- **U4 legătura cu monitorizarea = 26,7%** (4 din 15): din cei 15 indicatori de rezultat ai Programului AMIF, toți cu țintă pentru 2029, 4 numesc o sursă de date (SIMS 3, Eurostat 1). E acoperit doar Programul AMIF: planul de acțiune 2021–2024 nu are câmp pentru țintă sau sursa datelor, iar planul 2026–2030 (Anexa 2) nu e încă colectat. Codarea e asistată de AI; verificarea umană e în așteptare.
+- Dovezi: `analysis/statistica/U1_U4_data_use.json`, `analysis/statistica/U4_AMIF_indicatori_rezultat.csv`. Actualizate: `5_BONUS_EXTENSION.md`, `ro/5_EXTENSIE_BONUS.md`, fișa Data Use (markdown, HTML, PDF, LaTeX). Scorul Data Dissemination nu se schimbă.
+
 ## 2026-12-03 · Verificarea surselor: două coduri corectate, România 35,5 → 42,5
 - **Ce s-a verificat.** Un audit al foii de codare față de surse, asistat de AI (nu e orb; 24 de rânduri, acord 75%, kappa 0,543; recodarea umană e planificată), a lăsat 6 dezacorduri. Pe fiecare l-am verificat noi pe sursa oficială. Două au fost confirmate și aplicate; patru au fost respinse (proxy-uri sau fără efect asupra scorului).
 - **S4 (stocul de protecție internațională), România: acum publicat.** Comunicatul IGI din 17.07.2026 dă 4.634 de beneficiari de protecție internațională cu drept de ședere valabil la 7 iulie 2026. Codat ca text, fără tabel, fără defalcări, fără licență deschisă, anual, întârziere 10 zile, regularitate 0,5.

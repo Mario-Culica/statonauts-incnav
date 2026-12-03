@@ -37,6 +37,8 @@ Niciuna nu e specifică diseminării. Mai jos: cum se transferă fiecare, ce am 
 - În cele patru documente, doar 3 din 24 de afirmații statistice spun de unde vine cifra (12,5%), iar niciuna nu citează Eurostat.
 - Cu o singură afirmație în anexa 2021–2024, cele două strategii nu pot fi comparate.
 
+**U1 = 3,8** afirmații statistice la 10.000 de cuvinte (24 în 63.395 de cuvinte; pe documente 0,5, 7,6, 4,6 și 0). **U4 = 4 din 15 (26,7%)**: toți cei 15 indicatori de rezultat ai Programului AMIF au o țintă pentru 2029, dar doar 4 numesc o sursă de date (SIMS 3, Eurostat 1); 3 spun „baze de date naționale”, 2 citează cotele de transfer, 1 e o notă, iar 5 spun că nu s-au identificat date. U4 acoperă doar Programul AMIF: planul de acțiune 2021–2024 nu are câmp pentru țintă sau sursa datelor, iar planul 2026–2030 (Anexa 2) nu e încă colectat. Codarea U4 e asistată de AI și trebuie verificată de un om. Fișiere: `analysis/statistica/U1_U4_data_use.json`, `analysis/statistica/U4_AMIF_indicatori_rezultat.csv`.
+
 **Retras după a doua codare:** o regulă mai veche (v1) raporta 56% atribuire în 2021–2024 față de 8% în 2026–2030 (Fisher p < 10⁻⁹). Codarea manuală a 50 de propoziții aleatoare a arătat că rezultatul era un artefact:
 - toate cele 14 propoziții numărate de v1 ca „atribuite” erau câmpuri din planul de acțiune de forma *„Responsabil: MAI prin IGI”*, deci v1 față de codarea manuală dădea κ = 0;
 - doar 4 din cele 50 de propoziții erau afirmații statistice.

@@ -1,0 +1,16 @@
+id,indicator,target_2029,source_of_data_as_published,named_source,reason
+R.1.5,Number of participants who consider the training useful for their work,"1,200",nu am identificat date istorice,0,no data identified
+R.1.6,Number of participants who report three months after the training activity that they are using the skills and competences acquired during the training,"1,200",nu am identificat date istorice,0,no data identified
+R.1.7,Number of persons placed in alternatives to detention,"1,000",SIMS,1,named system
+R.1.7.1,of which number of unaccompanied minors placed in alternatives to detention,100,SIMS,1,named system
+R.1.7.2,of which number of families placed in alternatives to detention,150,SIMS,1,named system
+R.2.8,Number of participants in language courses who have improved their proficiency level in the host-country language upon leaving the language course by at least one level in the Common European Framework of Reference for Languages or national equivalent,"5,000",Nu am identificat date statistice relevante,0,no data identified
+R.2.9,Number of participants who report that the activity was helpful for their integration,"15,000",Nu am identificat date statistice relevante,0,no data identified
+R.2.10,Number of participants who applied for their qualification or skills acquired in a third country to be recognised / assessed,700,Nu am identificat date statistice relevante,0,no data identified
+R.2.11,Number of participants who applied for a long-term residence status,"1,000",Baze de date naționale,0,generic: national databases
+R.3.6,Number of returnees voluntarily returned,500,"Referința este media anuală, confom bazelor de date naționale",0,generic: national databases
+R.3.7,Number of returnees who were removed,"3,000","Referința este media anuală, confom bazelor de date naționale, EUROSTAT, SFC2014",1,names Eurostat
+R.3.8,Number of returnees subject to alternatives to detention,400,"Referința este media anuală, confom bazelor de date naționale",0,generic: national databases
+R.4.3,Number of applicants for and beneficiaries of international protection transferred from one Member State to another,500,"Referința este media anuală, conform cotelor de transfer stabilite la nivel național",0,"transfer quotas, not a data source"
+R.4.4,Number of persons resettled,700,"Referința este media anuală, conform cotelor de transfer stabilite la nivel național",0,"transfer quotas, not a data source"
+R.4.5,Number of persons admitted through humanitarian admission,197,"În perioada de referință, nu au fost adminisii umanitare",0,"a note, not a data source"

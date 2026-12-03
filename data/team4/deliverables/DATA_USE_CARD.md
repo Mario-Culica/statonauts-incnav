@@ -14,8 +14,8 @@
 | **U+** strict variant | the same, but the statement also names its source | **25%** (1 of 4) |
 | **U2** source traceability | statistical statements that name a public source | **12.5%** (3 of 24) |
 | **U3** official-statistics reliance | statements citing the national statistical system or Eurostat | **8.3%** (2 of 24; INS 2, Eurostat 0) |
-| U1 statistical grounding | statements per 10,000 words | not computed (needs word counts) |
-| U4 monitoring link | action-plan targets with a quantified indicator and a named source | not computed (needs coding of targets) |
+| **U1** statistical grounding | statistical statements per 10,000 words | **3.8** (24 in 63,395 words) |
+| **U4** monitoring link | AMIF Programme result indicators with a 2029 target and a named data source | **26.7%** (4 of 15; SIMS 3, Eurostat 1) |
 
 **Documents (in force, 2021–2030):** National Immigration Strategies 2021–2024 and 2026–2030 (Annex 1), National AMIF Programme 2021–2027, AMIF performance report 2024.
 
@@ -25,10 +25,12 @@
 
 - Most policy documents use figures (U 75%), but readers can rarely trace them: 3 of 24 statements name a source, and none cites Eurostat.
 - With one statement in the 2021–2024 annex, the two strategies cannot be compared over time.
+- Of the AMIF Programme's 15 targets, 4 name a data source and 5 state that no data were identified.
 
 ## Limits
 
-- Four documents only; no composite score is given, because U1 and U4 are missing.
+- Four documents only; no composite score is given.
+- U4 covers the AMIF Programme only: the 2021–2024 action plan has no target or data-source field, and the 2026–2030 plan (Annex 2) is not yet collected. The U4 coding is AI-assisted and needs a human check.
 - The extraction rule was corrected after a hand check showed the first rule counted responsibility fields (κ = 0); the corrected rule was tuned on the same 50 sentences, and the second coding was AI-assisted. These are illustrations until a fresh human-coded sample (lab task A) is done.
 
 **Details:** `5_BONUS_EXTENSION.md` §1 and §6.1; rules in `analysis/data_use_rules.py`.

@@ -27,7 +27,7 @@ None of these is specific to dissemination. Below is how each transfers, what we
 - **U3 Official-statistics reliance**: share citing the national statistical system or Eurostat, rather than internal administrative counts.
 - **U4 Monitoring link**: share of action-plan targets that have a quantified indicator with a named data source.
 
-These statement-level measures describe *how well* statistics are used. The document-level ratio U (§6.1) answers the Background paper's factor, *whether* documents use them. Romania, four documents: **U2 = 3 of 24 statements (12.5%)**, **U3 = 2 of 24 (8.3%)**, all citing INS and none Eurostat. U1 and U4 are not computed: they need word counts per document and a coding of the action-plan targets, which we have not done.
+These statement-level measures describe *how well* statistics are used. The document-level ratio U (§6.1) answers the Background paper's factor, *whether* documents use them. Romania, four documents: **U2 = 3 of 24 statements (12.5%)**, **U3 = 2 of 24 (8.3%)**, all citing INS and none Eurostat. **U1 = 3.8** statistical statements per 10,000 words (24 in 63,395 words; by document 0.5, 7.6, 4.6 and 0). **U4 = 4 of 15 (26.7%)**: the AMIF Programme's 15 result indicators all have a 2029 target, but only 4 name a data source (SIMS 3, Eurostat 1); 3 say “national databases”, 2 cite transfer quotas, 1 is a note and 5 state that no data were identified. U4 covers the AMIF Programme only: the 2021–2024 action plan has no target or data-source field, and the 2026–2030 plan (Annex 2) is not yet collected. The U4 coding is AI-assisted and needs a human check. Files: `analysis/statistica/U1_U4_data_use.json`, `analysis/statistica/U4_AMIF_indicatori_rezultat.csv`.
 
 **Romania test (H6, corrected rule):**
 

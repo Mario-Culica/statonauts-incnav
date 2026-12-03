@@ -1,0 +1,48 @@
+{
+ "what": "Data Use U1 (statistical statements per 10,000 words) and U4 (AMIF Programme result indicators with a 2029 target and a named data source), Romania",
+ "date": "2026-12-03",
+ "method_U1": "statements found by analysis/data_use_rules.py (is_stat) on the PDF text; words = \\w+ tokens of the same text. Text extracted with macOS PDFKit; the rule gives the same 1/15/8/0 statements as statistica.py (PyMuPDF).",
+ "documents": [
+  {
+   "document": "National Immigration Strategy 2021-2024 (Annex 1)",
+   "file": "DATA_USE/Strategii_nationale/SNI_2021-2024_Anexa1_Strategia_accesat_2026-11-24.pdf",
+   "statements": 1,
+   "words": 20031,
+   "per_10000_words": 0.5
+  },
+  {
+   "document": "National Immigration Strategy 2026-2030 (Annex 1)",
+   "file": "DATA_USE/Strategii_nationale/SNI_2026-2030_Anexa_1.pdf",
+   "statements": 15,
+   "words": 19664,
+   "per_10000_words": 7.6
+  },
+  {
+   "document": "National AMIF Programme 2021-2027 (v2.0)",
+   "file": "DATA_USE/Programul_National_AMIF/sfc2021-PRG-2021RO65AMPR001-2.0-aprobatCM.pdf",
+   "statements": 8,
+   "words": 17484,
+   "per_10000_words": 4.6
+  },
+  {
+   "document": "AMIF performance report 2024",
+   "file": "DATA_USE/Programul_National_AMIF/FAMI2024-rap.-anual-performanta.pdf",
+   "statements": 0,
+   "words": 6216,
+   "per_10000_words": 0.0
+  }
+ ],
+ "U1": {
+  "statements": 24,
+  "words": 63395,
+  "per_10000_words": 3.8
+ },
+ "U4": {
+  "named": 4,
+  "result_indicators": 15,
+  "share": 0.267,
+  "file": "U4_AMIF_indicatori_rezultat.csv",
+  "scope": "AMIF Programme only: the 2021-2024 action plan has no target or data-source field; the 2026-2030 action plan (Annex 2) is not yet collected.",
+  "coding": "AI-assisted; human check pending"
+ }
+}

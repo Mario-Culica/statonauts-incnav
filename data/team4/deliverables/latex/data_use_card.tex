@@ -1,101 +1,96 @@
 % Dimension card: IncNav Data Use (bonus) · Statonauts (Team 4)
-% Compile: tectonic data_use_card.tex
+% Same field structure as the Data Dissemination dimension card. Compile: tectonic data_use_card.tex
 \documentclass[10pt,a4paper]{article}
-\usepackage[a4paper,margin=17mm,top=15mm,bottom=16mm]{geometry}
+\usepackage[a4paper,margin=15mm,top=11mm,bottom=13mm]{geometry}
 \usepackage{fontspec}
+\setmainfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
 \usepackage{microtype}
 \usepackage[english]{babel}
-\usepackage{booktabs,tabularx,array}
-\usepackage{xcolor}
+\usepackage[table]{xcolor}
+\usepackage{tabularx,array}
 \usepackage{pgfplots}
 \pgfplotsset{compat=1.18}
-\usepackage{titlesec}
 \usepackage{enumitem}
 \usepackage{fancyhdr}
 \usepackage{hyperref}
 
-\definecolor{accent}{HTML}{0B6F60}
+\definecolor{accent}{HTML}{2E6B5E}
 \definecolor{warm}{HTML}{B45E3D}
 \definecolor{soft}{HTML}{5B7074}
-\definecolor{rule}{HTML}{DCE5E6}
+\definecolor{rule}{HTML}{D9DEE0}
+\definecolor{head}{HTML}{F3F5F6}
 \hypersetup{colorlinks,urlcolor=accent,linkcolor=accent,pdftitle={Dimension card: IncNav Data Use},pdfauthor={Statonauts (Team 4)}}
 
-\titleformat{\section}{\normalfont\large\bfseries\color{accent}}{\thesection}{0.6em}{}
-\titlespacing*{\section}{0pt}{9pt}{3pt}
-\setlist{itemsep=1pt,topsep=2pt,leftmargin=1.3em}
+\setlist{itemsep=1.5pt,topsep=2pt,leftmargin=1.2em}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{4pt}
-\renewcommand{\arraystretch}{1.25}
+\setlength{\parskip}{3.8pt}
+\newcommand{\field}[1]{\textbf{#1}\enspace}
+\newcommand{\q}[1]{{\color{soft}\itshape #1}}
 
 \pagestyle{fancy}\fancyhf{}
 \renewcommand{\headrulewidth}{0pt}
-\fancyfoot[L]{\footnotesize\color{soft}Statonauts (Team 4) · UNHCR Datathon 2026 “Counted in”}
-\fancyfoot[R]{\footnotesize\color{soft}IncNav Data Use · bonus dimension}
+\fancyfoot[L]{\scriptsize\color{soft}Statonauts (Team 4) · UNHCR Datathon 2026 “Counted in”}
+\fancyfoot[R]{\scriptsize\color{soft}Bonus dimension · details in \texttt{5\_BONUS\_EXTENSION.md} §1, §6.1}
 
 \begin{document}
+\small
 
-{\footnotesize\color{soft}\textsc{IncNav · Data Use · bonus dimension · Romania pilot}}\par\vspace{2pt}
-{\LARGE\bfseries Dimension card: IncNav Data Use}\par\vspace{3pt}
-{\color{accent}\rule{\linewidth}{1.2pt}}\par\vspace{2pt}
+{\Large\bfseries\color{accent} Dimension card · IncNav Data Use · Statonauts (Team 4)}\par\vspace{-1pt}
+{\color{accent}\rule{\linewidth}{1.1pt}}\par
 
-\textbf{Question.} Are statistics on forcibly displaced and stateless persons used in national policy, and can a reader trace where each figure comes from?
+\field{Indicator name:} Use of statistics on forcibly displaced and stateless persons in national policy: the document-level ratio \textbf{U} (the Background paper's factor) and its strict variant \textbf{U+}, plus four statement-level measures \textbf{U1--U4} that describe \emph{how well} figures are used. Romania pilot, bonus dimension.
 
-\textbf{Why this dimension.} Dissemination only matters if the published figures reach decisions. It reuses our evidence inventory, rule-based coding and document corpus, so it is the natural next step after Data Dissemination.
+\field{Questions it answers:} \q{Are statistics on these populations used in policy?} $\rightarrow$ \textbf{U, U1} · \q{Can a reader trace where each figure comes from?} $\rightarrow$ \textbf{U+, U2} · \q{Do documents rely on official statistics?} $\rightarrow$ \textbf{U3} · \q{Are policy targets measurable from a named source?} $\rightarrow$ \textbf{U4}.
 
-\textbf{Boundary.} Dissemination asks whether a statistic is released usably; Data Use starts once a number is in a policy document. A fact is scored once per dimension.
+\field{What it measures:} whether national policy, planning or programming documents use a number, rate or trend about these populations to justify, target or monitor an action, whether each statistical statement names a public source, and whether the targets they set can be measured from a named data source.
 
-\section{Indicators}
+\field{Anchor and added value:} the Background paper's illustrative factor (p.~2), “proportion of relevant national policy and planning documents that substantively reference or use statistics on forcibly displaced and stateless populations”. \textbf{Added:} statistical density (U1), source traceability (U2), reliance on official statistics (U3), measurable targets (U4) and the strict variant U+. It reuses the evidence inventory, rule-based coding and document corpus of Data Dissemination. \textbf{Boundary:} Dissemination asks whether a statistic is released usably; Data Use starts once a number is in a policy document. A fact is scored once per dimension.
 
-\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{44mm}X>{\raggedleft\arraybackslash}p{38mm}@{}}
-\toprule
-\textbf{Indicator} & \textbf{Definition} & \textbf{Romania}\\
-\midrule
-\textbf{U} document-level use (Background paper factor) & eligible policy documents with at least one substantive statistical use $\div$ eligible documents & \textbf{75\%} (3 of 4)\\
-\textbf{U+} strict variant & the same, but the statement also names its source & \textbf{\color{warm}25\%} (1 of 4)\\
-\textbf{U2} source traceability & statistical statements that name a public source & \textbf{\color{warm}12.5\%} (3 of 24)\\
-\textbf{U3} official-statistics reliance & statements citing the national statistical system or Eurostat & \textbf{\color{warm}8.3\%} (2 of 24; INS 2, Eurostat 0)\\
-\addlinespace[2pt]
-{\color{soft}U1 statistical grounding} & {\color{soft}statements per 10,000 words} & {\color{soft}not computed (needs word counts)}\\
-{\color{soft}U4 monitoring link} & {\color{soft}action-plan targets with a quantified indicator and a named source} & {\color{soft}not computed (needs coding of targets)}\\
-\bottomrule
-\end{tabularx}
+\field{Data sources:} \q{in the measure:} National Immigration Strategies 2021--2024 and 2026--2030 (Annex~1), National AMIF Programme 2021--2027 (v2.0), AMIF performance report 2024. \q{Mapped for extension:} AMIF performance reports 2022--2023, the 2026--2030 action plan (Annex~2), ANOFM integration report (31.10.2026), Ministry of Education report 2024--2025, UNHCR RRP 2025--2026, AIDA country reports 2022--2025. ANOFM and the Ministry of Education identify people by Ukrainian citizenship, not protection status, so under EGRISS they are not refugee statistics.
 
-\textbf{Substantive use:} a number, rate or trend used to justify, target or monitor an action. A mention without a figure does not count, nor does a responsibility field (“Responsabil: MAI prin IGI”).
+\field{Eligibility and coding:} eligible documents are national policy, planning or programming documents in force in the window whose subject includes asylum, migration, integration, temporary protection or statelessness; press releases, non-state project reports and drafts are excluded. \emph{Substantive use:} a figure used to justify, target or monitor an action. A mention without a figure does not count, nor does a responsibility field (“Responsabil: MAI prin IGI”).
 
-\section{Statistical statements, by document}
+{\arrayrulecolor{rule}\renewcommand{\arraystretch}{1.3}%
+\begin{tabularx}{\linewidth}{|>{\raggedright\arraybackslash}p{48mm}|X|>{\raggedleft\arraybackslash}p{21mm}|}
+\hline
+\rowcolor{head}\textbf{Indicator} & \textbf{Numerator / denominator} & \textbf{Romania}\\\hline
+\textbf{U Document-level use} & documents with at least one substantive statistical use / eligible documents & \textbf{75\%} (3/4)\\\hline
+U+ Strict variant & the same, and the statement names its source & \textcolor{warm}{25\%} (1/4)\\\hline
+\textbf{Statement level} & 24 statistical statements in 4 documents (63,395 words) & \\\hline
+U1 Statistical grounding & statistical statements per 10,000 words & 3.8\\\hline
+U2 Source traceability & statements naming a public source / statements & \textcolor{warm}{12.5\%} (3/24)\\\hline
+U3 Official-statistics reliance & statements citing INS or Eurostat / statements & \textcolor{warm}{8.3\%} (2/24)\\\hline
+U4 Monitoring link & AMIF Programme result indicators with a 2029 target and a named data source / result indicators & \textcolor{warm}{26.7\%} (4/15)\\\hline
+\end{tabularx}}
 
-\begin{minipage}[c]{0.56\linewidth}
+\field{Computation:} U = documents with substantive use ÷ eligible documents × 100; U2 and U3 are shares of the 24 statements found by the corrected rule in \texttt{analysis/data\_use\_rules.py}; U1 divides them by the words in the PDF text. U4 reads the “Source of data” column of the 15 result indicators: SIMS (3) and Eurostat (1) count as named; “national databases” (3), transfer quotas (2), a note (1) and “no data identified” (5) do not. \textbf{Withdrawn result:} an initial rule reported 56\% attribution in 2021--2024 against 8\% in 2026--2030 (Fisher p < 10\textsuperscript{−9}); hand-coding 50 random sentences showed it was an artefact (the rule counted responsibility fields; $\kappa = 0$), so it was dropped. \textbf{Limitations:} four documents only and no composite score; the rule was tuned on the same 50 sentences and the second coding was AI-assisted; U4 covers only the AMIF Programme, because the 2021--2024 action plan has no target or data-source field and the 2026--2030 plan (Annex~2) is not yet collected.
+
+\begin{minipage}[t]{0.47\linewidth}
+\vspace{0pt}
 \begin{tikzpicture}
 \begin{axis}[
-  xbar stacked, scale only axis, width=0.55\linewidth, height=36mm, bar width=7pt,
-  xmin=0, xmax=16, xtick={0,5,10,15}, tick label style={font=\footnotesize},
+  xbar stacked, scale only axis, width=0.56\linewidth, height=24mm, bar width=6pt,
+  xmin=0, xmax=16, xtick={0,5,10,15}, tick label style={font=\scriptsize},
   symbolic y coords={AMIF report 2024,AMIF Programme 2021--27,Strategy 2026--30,Strategy 2021--24},
   ytick=data, axis x line*=bottom, axis y line*=left,
-  enlarge y limits=0.18, xmajorgrids, grid style={rule},
-  legend columns=2, legend style={at={(0.5,1.03)},anchor=south,font=\footnotesize,draw=none,fill=white,fill opacity=0.85,text opacity=1},
-  xlabel={statistical statements}, xlabel style={font=\footnotesize,color=soft}]
+  enlarge y limits=0.2, xmajorgrids, grid style={rule},
+  legend columns=2, legend style={at={(0.5,1.04)},anchor=south,font=\scriptsize,draw=none},
+  xlabel={statistical statements per document}, xlabel style={font=\scriptsize,color=soft}]
 \addplot[fill=accent,draw=none] coordinates {(0,Strategy 2021--24) (3,Strategy 2026--30) (0,AMIF Programme 2021--27) (0,AMIF report 2024)};
 \addplot[fill=rule,draw=none] coordinates {(1,Strategy 2021--24) (12,Strategy 2026--30) (8,AMIF Programme 2021--27) (0,AMIF report 2024)};
-\legend{names its source, no source}
+\legend{names its source,\ no source}
 \end{axis}
 \end{tikzpicture}
 \end{minipage}\hfill
-\begin{minipage}[c]{0.40\linewidth}\small
-\textbf{Documents} (in force 2021--2030): National Immigration Strategies 2021--2024 and 2026--2030 (Annex~1), National AMIF Programme 2021--2027, AMIF performance report 2024.
-
-\smallskip\textbf{Reading for Romania.}
-\begin{itemize}
-\item Most policy documents use figures (U 75\%), but readers can rarely trace them: 3 of 24 statements name a source, and none cites Eurostat.
-\item With one statement in the 2021--2024 annex, the two strategies cannot be compared over time.
-\end{itemize}
+\begin{minipage}[t]{0.5\linewidth}
+\vspace{0pt}
+\field{Romania result} (an exploratory test of the method, not an official IncNav assessment): \textbf{U = 75\%, U+ = 25\%}. Per 10,000 words: 0.5 (Strategy 2021--2024), 7.6 (Strategy 2026--2030), 4.6 (AMIF Programme), 0 (AMIF report 2024). \textbf{Confidence:} the figures are illustrations until a fresh human-coded sample (lab task A) is done.
 \end{minipage}
 
-\section{Limits}
 \begin{itemize}
-\item Four documents only; no composite score is given, because U1 and U4 are missing.
-\item The extraction rule was corrected after a hand check showed the first rule counted responsibility fields ($\kappa = 0$); the corrected rule was tuned on the same 50 sentences, and the second coding was AI-assisted. These are illustrations until a fresh human-coded sample (lab task A) is done.
+\item \textbf{What pulls it down:} most documents use figures, but readers can rarely trace them: 3 of 24 statements name a source, all of them in the 2026--2030 Strategy, and none cites Eurostat (INS 2, Eurostat 0). Of the AMIF Programme's 15 targets, 5 state that no data were identified.
+\item \textbf{Over time:} with one statement in the 2021--2024 annex, the two strategies cannot be compared.
+\item \textbf{Next step:} a fresh, human-coded sample of statements from documents not used to tune the rule, a human check of the U4 coding, and U4 on the 2026--2030 action plan.
 \end{itemize}
-
-{\small\color{soft}\textbf{Details:} \texttt{5\_BONUS\_EXTENSION.md} §1 and §6.1; rules in \texttt{analysis/data\_use\_rules.py}.}
 
 \end{document}
