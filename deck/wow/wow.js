@@ -396,6 +396,7 @@
       tl.fromTo($$('.trail li.end', el), { scale: 1 }, { scale: 1.06, duration: 0.4, yoyo: true, repeat: 1, transformOrigin: '50% 50%' }, 0.9 + items.length * 0.75);
     },
     ask2: function (tl, el) {
+      tl.fromTo($$('.ak', el), { rotationY: -80, opacity: 0, transformPerspective: 1200, transformOrigin: '0% 50%' }, { rotationY: 0, opacity: 1, duration: 1, stagger: 0.28, ease: 'back.out(1.3)' }, 0.5);
       tl.fromTo($$('.ak .n', el), { scale: 0, rotate: -30 }, { scale: 1, rotate: 0, duration: 0.6, stagger: 0.25, ease: 'back.out(2.2)' }, 0.8);
     },
     app: function (tl, el) {
@@ -405,7 +406,9 @@
     detective: function (tl, el) {
       $$('.ln', el).forEach(function (p, i) { var Ln = p.getTotalLength() || 3000; tl.fromTo(p, { strokeDasharray: Ln, strokeDashoffset: Ln }, { strokeDashoffset: 0, duration: 2.2, ease: 'power1.inOut', onComplete: function () { p.style.strokeDasharray = ''; } }, 0.4 + i * 0.9); });
       tl.fromTo($$('.callout', el), { opacity: 0, y: 10 }, { opacity: 1, y: 0, stagger: 0.4, duration: 0.6 }, 2.6)
-        .fromTo($$('.alarm', el), { opacity: 0 }, { opacity: 1, duration: 0.25, repeat: 3, yoyo: true }, 3.4).set($$('.alarm', el), { opacity: 1 });
+        .fromTo($$('.alarm', el), { opacity: 0 }, { opacity: 1, duration: 0.25, repeat: 3, yoyo: true }, 3.4).set($$('.alarm', el), { opacity: 1 })
+        .fromTo('#alarmVig', { opacity: 0 }, { opacity: 1, duration: 0.18, repeat: 3, yoyo: true }, 3.4).set('#alarmVig', { opacity: 0 })
+        .fromTo($$('.chart', el), { x: -7 }, { x: 7, duration: 0.05, repeat: 7, yoyo: true, clearProps: 'x' }, 3.4);
     },
     ask: function (tl, el) { tl.fromTo($$('.bg i', el), { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.4, stagger: 0.06, ease: 'power2.out' }, 1.0); },
     disagg: function (tl, el) { tl.fromTo($$('.cell', el), { opacity: 0, scale: 0.4, transformOrigin: '50% 50%', transformBox: 'fill-box' }, { opacity: 1, scale: 1, duration: 0.5, stagger: { each: 0.05, grid: [4, 5], from: 'start' }, ease: 'back.out(1.8)' }, 0.5); },
@@ -548,6 +551,17 @@
     });
   }
 
+  // cursor spotlight and alarm vignette
+  var spot = document.createElement('div'); spot.id = 'spot'; spot.setAttribute('aria-hidden', 'true'); document.body.appendChild(spot);
+  var vig = document.createElement('div'); vig.id = 'alarmVig'; vig.setAttribute('aria-hidden', 'true'); document.body.appendChild(vig);
+  if (!reduced) {
+    var sx = 50, sy = 40, raf = 0;
+    addEventListener('pointermove', function (e) {
+      sx = e.clientX / innerWidth * 100; sy = e.clientY / innerHeight * 100;
+      if (!raf) raf = requestAnimationFrame(function () { spot.style.setProperty('--mx', sx + '%'); spot.style.setProperty('--my', sy + '%'); raf = 0; });
+    });
+  }
+
   var current;
   function enter(el) {
     var name = el.dataset.anim;
@@ -555,6 +569,7 @@
     window.dispatchEvent(new CustomEvent('wow:slide', { detail: { name: name } }));
     if (!hasG) return;
     if (current) current.progress(1).kill();
+    if (window.gsap) gsap.set('#alarmVig', { opacity: 0 });
     if (window.gsap) gsap.killTweensOf('#uaImg');
     var tl = gsap.timeline();
     var words = $$('.word', el), ups = $$('.a-up', el);

@@ -374,3 +374,8 @@ html,body{margin:0;height:100%;background:radial-gradient(120% 90% at 70% 10%,#0
 .tilt{transform-style:preserve-3d;will-change:transform;background-image:radial-gradient(420px circle at var(--gx,50%) var(--gy,50%),rgba(232,241,239,.07),transparent 60%)}
 .shot.tilt{background-image:none}
 @media (prefers-reduced-motion: reduce){#sweep,#chapFlash{display:none!important}}
+
+/* spotlight and alarm */
+#spot{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(520px circle at var(--mx,70%) var(--my,30%),rgba(63,207,158,.07),transparent 65%)}
+#alarmVig{position:fixed;inset:0;z-index:39;pointer-events:none;opacity:0;background:radial-gradient(ellipse at center,transparent 45%,rgba(255,138,92,.32) 100%)}
+@media (prefers-reduced-motion: reduce){#alarmVig{display:none}}
