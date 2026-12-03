@@ -67,8 +67,11 @@ const MODES = {
   ind1: { morph: 0, op: 0.25, hiOp: 0.3, hiSize: 0.2, flow: 0.35 }, ind2: { morph: 0, op: 0.25, hiOp: 0.3, hiSize: 0.2, flow: 0.35 }, ind3: { morph: 0, op: 0.25, hiOp: 0.3, hiSize: 0.2, flow: 0.35 },
   anatomy: { morph: 0, op: 0.55, hiOp: 0.7, hiSize: 0.24, flow: 1.4 },
   path: { morph: 0, op: 0.55, hiOp: 0.8, hiSize: 0.22, rise: 1.2 },
-  ask2: { morph: 0, op: 0.35, hiOp: 0.5, hiSize: 0.2, rise: 0.4 }
+  ask2: { morph: 0, op: 0.35, hiOp: 0.5, hiSize: 0.2, rise: 0.4 },
+  people: { morph: 0, op: 1, hiOp: 0.95, hiSize: 0.24 }
 };
+// a slide can ask the field for a state change mid-slide (the people slide fades the dots)
+window.addEventListener('wow:field', (e) => { if (window.gsap && !reduced) gsap.to(S, { ...e.detail, duration: 2.4, ease: 'power2.inOut' }); else Object.assign(S, e.detail); });
 const DIM = { morph: 0, op: 0.2, hiOp: 0.2, hiSize: 0.2 };
 let first = true;
 window.addEventListener('wow:slide', (e) => {

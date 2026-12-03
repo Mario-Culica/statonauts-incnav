@@ -431,6 +431,15 @@
       cs.forEach(function (c, i) { tl.set(c, { attr: { fill: '#3fcf9e' } }, 1.4 + i * 0.085).fromTo(c, { opacity: 0.25 }, { opacity: 1, duration: 0.4, ease: 'power2.out', immediateRender: false }, 1.4 + i * 0.085); });
       tl.to(o, { v: cs.length, duration: 0.085 * cs.length + 0.3, ease: 'none', onUpdate: function () { n.textContent = Math.round(o.v); } }, 1.4);
     },
+    people: function (tl, el) {
+      var o = { v: 0 }, n = $('#ppN');
+      tl.fromTo('.pp-num', { scale: 0.7, opacity: 0, filter: 'blur(16px)' }, { scale: 1, opacity: 1, filter: 'blur(0px)', duration: 1.2, ease: 'expo.out' }, 0.2)
+        .to(o, { v: 226710, duration: 2.4, ease: 'power3.out', onUpdate: function () { n.textContent = Math.round(o.v).toLocaleString('en-US'); } }, 0.2)
+        .fromTo('.pp-l1', { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.9, ease: 'power3.out' }, 1.6)
+        .call(function () { window.dispatchEvent(new CustomEvent('wow:field', { detail: { op: 0.07, hiOp: 0.07 } })); }, null, 5.2)
+        .fromTo('.pp-l2', { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.9, ease: 'power3.out' }, 5.8)
+        .fromTo('.pp-l2 b', { scale: 2.4 }, { scale: 1, duration: 0.6, ease: 'back.out(2.5)' }, 6.1);
+    },
     ask2: function (tl, el) {
       tl.fromTo($$('.ak', el), { rotationY: -80, opacity: 0, transformPerspective: 1200, transformOrigin: '0% 50%' }, { rotationY: 0, opacity: 1, duration: 1, stagger: 0.28, ease: 'back.out(1.3)' }, 0.5);
       tl.fromTo($$('.ak .n', el), { scale: 0, rotate: -30 }, { scale: 1, rotate: 0, duration: 0.6, stagger: 0.25, ease: 'back.out(2.2)' }, 0.8);
@@ -526,7 +535,7 @@
     $$('.draw', el).forEach(function (p) { var L = p.getTotalLength ? p.getTotalLength() || 2000 : 2000; tl.fromTo(p, { strokeDasharray: L, strokeDashoffset: L }, { strokeDashoffset: 0, duration: dur || 1.4, ease: 'power2.inOut', onComplete: function () { p.style.strokeDasharray = ''; } }, at); });
   }
 
-  var CHAP = { hook: 0, journey: 0, method: 0, basket: 0, ind1: 0, ind2: 0, ind3: 0, anatomy: 0, rules: 0, sure: 0, lab: 0, channels: 0, levels: 1, detective: 1, map: 1, lang: 1, frontier: 2, ai: 2, proof: 2, app: 2, t_eval: 2, t_explorer: 2, t_report: 2, scale: 2, path: 3, ask2: 3, monday: 3, close: 3 };
+  var CHAP = { hook: 0, journey: 0, people: 0, method: 0, basket: 0, ind1: 0, ind2: 0, ind3: 0, anatomy: 0, rules: 0, sure: 0, lab: 0, channels: 0, levels: 1, detective: 1, map: 1, lang: 1, frontier: 2, ai: 2, proof: 2, app: 2, t_eval: 2, t_explorer: 2, t_report: 2, scale: 2, path: 3, ask2: 3, monday: 3, close: 3 };
   var CHN = ['The gap', 'What we found', 'What we built', 'What changes'];
   function chapter(name) {
     var c = CHAP[name], box = $('#chapter'); if (!box) return;

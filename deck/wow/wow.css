@@ -406,3 +406,11 @@ html,body{margin:0;height:100%;background:radial-gradient(120% 90% at 70% 10%,#0
 .mon-count b{font-family:var(--f-d);font-size:140px;font-weight:900;letter-spacing:-.05em;line-height:.9;color:var(--cool);font-variant-numeric:tabular-nums;min-width:2ch}
 .mon-count span{font-size:22px;line-height:1.35;color:#c9dbd8;max-width:16ch}
 .s-monday h2{font-size:54px}
+
+/* the people behind the numbers */
+.s-people{justify-content:center!important}
+.pp-num b{display:block;font-family:var(--f-d);font-weight:900;font-size:260px;line-height:.9;letter-spacing:-.06em;color:var(--text);font-variant-numeric:tabular-nums;paint-order:stroke;-webkit-text-stroke:0}
+.pp-l1{font-family:var(--f-d);font-weight:800;font-size:40px;line-height:1.2;color:var(--text);margin-top:18px!important;max-width:30ch}
+.pp-l1 span{display:block;font-family:var(--f-b);font-weight:500;font-size:26px;color:#c9dbd8;margin-top:12px}
+.pp-l2{font-size:30px;color:#c9dbd8;margin-top:40px!important}
+.pp-l2 b{display:inline-block;font-family:var(--f-d);font-size:56px;font-weight:900;color:var(--warm);vertical-align:-6px;margin-left:6px}
