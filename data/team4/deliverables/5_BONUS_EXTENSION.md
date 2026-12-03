@@ -169,11 +169,11 @@ Dissemination databases such as TEMPO are not sources and are excluded. This dif
 
 **Coding examples:**
 - IGI registers record the legal status (1).
-- The 2021 Census records citizenship and country of birth, but not protection status (0.5).
+- The 2021 Census records citizenship and country of birth, but not protection status: 0.5 for refugees and other protection holders. For stateless persons it is 1, because “Apatrid” is a category of the citizenship question, which is how IROSS recommends identifying them.
 - ANOFM and the Ministry of Education identify Ukrainians by citizenship only (0.5 as a proxy). Under EGRISS they do **not** count as refugee statistics without a status variable, so P-ADM is reported both with and without proxies.
 
 **Romania application:**
-- P-SURV = 0.5 of 1 verified operation. The labour force survey and EU-SILC questionnaires were not checked, so **P-SURV is incomplete and not reported as a measurement**.
+- P-SURV, 1 verified operation: 0.5 for refugees, 1 for stateless persons. The labour force survey and EU-SILC questionnaires were not checked, so **P-SURV is incomplete and not reported as a measurement**.
 - P-ADM, over the 3 verified systems (IGI, ANOFM, Ministry of Education): (1 + 0.5 + 0.5) ÷ 3 = 66.7% with proxies, 1 ÷ 3 = 33.3% by legal status only.
 
 ### 6.3 Meaningful Participation: share of statistical operations with formal consultation

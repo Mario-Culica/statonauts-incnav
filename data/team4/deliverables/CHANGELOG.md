@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-03 · Indicatorii verificați după criteriile UNHCR *Building indicators* (scorurile nu se schimbă)
+- **Afirmații învechite corectate.** După verificarea surselor, România are două coduri necunoscute, licența și întârzierea S6 în INS TEMPO, cu limitele 40,6–44,3. În circa douăzeci de locuri scria încă „o singură necunoscută, licența recensământului”, iar în șase apăreau limitele vechi 35,1–36,0, inclusiv pe un slide din pitch-ul complet. Rândul S6 din analiza completă, din codebook și din pagina laboratorului numește acum INS TEMPO (POP105B), nu recensământul. Datele de valabilitate: 24 nov.–3 dec. 2026.
+- **Lista necunoscutelor completată.** `metodologie_v2.py` listează acum și sloturile D6 pe care nu le-am verificat: Bulgaria și Polonia au câte unul (S5 2024). Limitele îl includeau deja; se schimbă doar lista, nu scorurile, intervalele sau limitele.
+- **Formularul de recodare.** O statistică publicată, dar fără dată confirmată, apare acum cu „lag unknown”, nu cu „no release in the window”.
+- **Fișa de metadate.** `INDICATOR_METADATA.md` spune că media compensează (un singur defect grav lasă 83,3–85,2 pe țările sintetice) și trimite la agregările cu compensare limitată; datele și sursele S6 actualizate.
+- **Data Production (§6.2).** Recensământul 2021 e codat 1 pentru apatrizi, pentru că „Apatrid” e o categorie a întrebării despre cetățenie, cum recomandă IROSS; rămâne 0,5 pentru refugiați.
+
 ## 2026-12-03 · Data Use: U+, U2 și U3 corectați
 - **De ce.** O verificare de mână a celor 24 de afirmații statistice, făcută după criteriile din sesiunea UNHCR *Building indicators* (asistată de AI), a găsit două erori. Regula rata „Conform EUROSTAT, în 2020 în RO au fost înregistrate 6155 cereri azil” din Programul AMIF. Vechiul „INS 2, Eurostat 0” număra cuvinte oriunde în document: INS apare în Strategia 2026–2030 doar în liste de instituții, iar numărarea sensibilă la majuscule rata „EUROSTAT”.
 - **Valori corectate.** U+ 25% → **50%** (2 din 4); U2 12,5% → **16,7%** (4 din 24: IGI 3, Eurostat 1); U3 8,3% → **4,2%** (1 din 24: Eurostat 1, INS 0). U, U1 și U4 nu se schimbă. „Niciuna nu citează Eurostat” era greșit și a fost scos peste tot.

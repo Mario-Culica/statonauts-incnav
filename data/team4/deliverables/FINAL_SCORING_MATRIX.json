@@ -116,7 +116,7 @@
             "OUTSTANDING_VALIDATION.md",
             "analysis/v2/rezultate_v2.json"
           ],
-          "weakness": "v2.2: unknown = 0.5, bounds 35.1-36.0 (one unknown: S6 licence); v1 bounds were 48.7-51.0",
+          "weakness": "v2.2: unknown = 0.5, bounds 40.6-44.3 (two unknowns (licence and release lag of S6 in INS TEMPO)); v1 bounds were 48.7-51.0",
           "action": null
         },
         {

@@ -59,7 +59,7 @@ All results are an **exploratory test of the indicators and the method**. They a
 
 | Official question | Where it is answered | Evidence | Limitation we state |
 |---|---|---|---|
-| Is appropriate evidence available? | evidence register; pilot §0b | every figure traces to a public source with URL, date, HTTP status and SHA-256; 93 project files are fingerprinted and checked in the browser | the licence of the INS census table is unverified |
+| Is appropriate evidence available? | evidence register; pilot §0b | every figure traces to a public source with URL, date, HTTP status and SHA-256; 93 project files are fingerprinted and checked in the browser | the licence and release lag of S6 in INS TEMPO are unverified |
 | Can the approach reasonably be applied in other countries? | `07_Supporting/` (Bulgaria and Poland; onboarding); methodology audit §6 | the same rules give Bulgaria 43.0 and Poland 68.3. Paired differences: Poland is above both (P = 1.00); Romania and Bulgaria are not ranked (Romania − Bulgaria −0.5, 90% interval −11.1 to 11.0); about 2.5–4 hours per country for one coder; what can be automated is listed | pilots are AI-assisted and preliminary; outside the EU the coherence check needs another external reference (UNHCR Refugee Data Finder) |
 | Is documentation/code/steps sufficient for another analyst to reproduce the result? | `04_Replication/`; in-browser reproduction page | Python and browser engines give identical results (checked automatically); coding sheets; fresh-clone run tested | tested on Windows only; the code repository becomes public at submission |
 
@@ -125,7 +125,7 @@ For each sub-criterion, the table gives:
 | 2e · uncertainty | **"no inter-coder reliability"** | lab ready, analysis script tested | **lab tasks V and E by two people (about 1.5 hours each)** | **open: largest gap** |
 | 2f · confidentiality | "a threshold of 5 is not a standard" | contextual flag with 4 factors; justified suppression not penalised | — | answered |
 | 2g · claims vs evidence | "AI-assisted coding" | labelled everywhere; never shown as human | human tasks V, E, P | open |
-| 3a · evidence | "INS and GUS census licences unverified" | treated as unknown, with bounds | check the INS and GUS sites (10 minutes) | open |
+| 3a · evidence | "INS TEMPO (S6) licence and release date, GUS census licence unverified" | treated as unknown, with bounds | ask INS; check the GUS site (10 minutes) | open |
 | 3b · other countries | "Bulgaria and Poland are AI-assisted" | same rules; paired differences | task P | open |
 | 3b · other countries | "outside the EU there is no Eurostat reference" | non-EU periodicity default; UNHCR reference | a non-EU pilot | open |
 | 3c · reproducible | "Windows only; repository private" | in-browser reproduction; identical Python and JS results | make the repository public; one Linux run | open (user, at submission) |

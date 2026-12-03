@@ -44,7 +44,7 @@ Each core statistic was coded from archived national releases (`analysis/v2/codu
 | S3 Pending cases | none (produced: IGI sends it to Eurostat) | – | – | – | – |
 | S4 International protection stock | none (produced: Eurostat `migr_resvalid`) | – | – | – | – |
 | S5 Temporary protection | IGI monthly XLSX (sheet PT) counts permits issued, not the stock; the stock appears only in the IGI Evaluation 2024 (PDF, 162,147) | file yes · CC BY 4.0 | 0% of the stock in the file | file 14 days; stock about 105 days · 1 of 24 months | sex yes; age non-standard (file) |
-| S6 Stateless persons | INS Census 2021, table 1.18 (XLS) | yes · not verified (the one unknown) | full (self-declared) | no release in the window | sex, county |
+| S6 Stateless persons | INS TEMPO, matrix POP105B, category “Apatrid” (annual series 2014–2025, updated 19.10.2026); county from the 2021 Census, table 1.18 | yes · not verified (unknown) | full | lag unknown · regularity 0.5 | sex, age, county |
 
 **Country-level elements.**
 - **D5 metadata** (present and correct): population no (tested and wrong, H1); concept partial (cumulative presented as beneficiaries, H2); reference period, producer and release date yes; method no → 58.3.

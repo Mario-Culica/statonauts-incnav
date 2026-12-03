@@ -32,7 +32,7 @@ Dissemination for displaced populations is therefore also about whether the publ
 
 **S7 (IDPs).** S7 enters only where the country has IDPs (UNHCR or IDMC). The denominator becomes 7, and the score on the common core of 6 is reported for comparability. It does not apply to Romania, Bulgaria or Poland.
 
-**Unknown ≠ 0.** An element we could not measure takes 0.5, with the bounds 0 and 1 reported. The midpoint, not the mean of the measured elements, keeps the score monotone. Romania has one unknown (the INS census table licence); its bounds are 40.6–44.3.
+**Unknown ≠ 0.** An element we could not measure takes 0.5, with the bounds 0 and 1 reported. The midpoint, not the mean of the measured elements, keeps the score monotone. Romania has two unknowns (licence and release lag of S6 in INS TEMPO); their bounds are 40.6–44.3.
 
 ## How the set builds on existing frameworks
 

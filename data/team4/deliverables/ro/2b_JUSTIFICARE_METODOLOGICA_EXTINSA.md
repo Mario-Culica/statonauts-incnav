@@ -32,7 +32,7 @@ De aceea, diseminarea pentru populațiile strămutate înseamnă și dacă cifra
 
 **S7 (IDP).** S7 intră doar unde țara are persoane strămutate intern (UNHCR sau IDMC). Numitorul devine 7, iar scorul pe nucleul comun de 6 se raportează pentru comparabilitate. Nu se aplică României, Bulgariei sau Poloniei.
 
-**Necunoscut ≠ 0.** Un element pe care nu l-am putut măsura ia 0,5, cu limitele 0 și 1 raportate. În v2, o necunoscută lua media elementelor măsurate; asta strica monotonia, deci v2.1 a înlocuit-o cu mijlocul intervalului. România are o singură necunoscută (licența tabelului INS din recensământ); limitele ei sunt 40,6–44,3.
+**Necunoscut ≠ 0.** Un element pe care nu l-am putut măsura ia 0,5, cu limitele 0 și 1 raportate. În v2, o necunoscută lua media elementelor măsurate; asta strica monotonia, deci v2.1 a înlocuit-o cu mijlocul intervalului. România are două necunoscute (licența și întârzierea S6 în INS TEMPO); limitele lor sunt 40,6–44,3.
 
 ## Cum se sprijină setul pe cadrele existente
 

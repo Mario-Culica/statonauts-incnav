@@ -56,7 +56,7 @@ Codes from `analysis/v2/coduri_v2.json`; results from `analysis/v2/rezultate_v2.
 | S3 pending cases | no (produced, sent to Eurostat) | — | — | — |
 | S4 protection stock | no (produced, sent to Eurostat) | — | — | — |
 | S5 temporary protection | yes | PT sheet, XLSX, CC-BY-4.0, lag 14 days; counts permits issued (a flow), not the stock | 0 | stock only in the IGI 2024 evaluation PDF (lag ≈105 days, 1 of 24 months) |
-| S6 stateless persons | yes | census 2021, table 1.18, by sex and county; licence **unknown**; no release in the window | 1 | — |
+| S6 stateless persons | yes | INS TEMPO, matrix POP105B, category “Apatrid” (annual 2014–2025, updated 19.10.2026), by sex and age; county from the census 2021, table 1.18; licence and lag **unknown**; regularity 0.5 | 1 | — |
 
 **Component by component.** N = 6 (S7 does not apply). Credit on property k = p · max(cov × q_k(structured), q_k(full)).
 
@@ -72,7 +72,7 @@ Codes from `analysis/v2/coduri_v2.json`; results from `analysis/v2/rezultate_v2.
 
 **Indicators:** I1 = (83.3 + 50.0) / 2 = **66.7** · I2 = (18.9 + 58.3 + 33.3) / 3 = **36.8** · I3 = (33.3 + 14.4) / 2 = **23.9**.
 **Score v2.2:** (66.7 + 36.8 + 23.9) / 3 = **42.5**, “low”. Rounding is half up to one decimal, as in `team4-engine-v2.js`. Each component is rounded first and the indicators are computed from the rounded components, so every table can be recomputed by hand from the values shown. Computed from unrounded components, I2 would be 36.9 (I1 and I3 stay 66.7 and 23.9); the score is 42.5 either way.
-**Uncertainty:** Monte Carlo 90% interval 29.2–58.6; P(≥ 50) = 0.21. Bounds for the one unknown (S6 licence): 35.1 (unknown = 0) to 36.0 (unknown = 1).
+**Uncertainty:** Monte Carlo 90% interval 29.2–58.6; P(≥ 50) = 0.21. Bounds for the two unknowns (licence and release lag of S6 in INS TEMPO): 40.6 (unknown = 0) to 44.3 (unknown = 1).
 
 ## 3. Why each choice was made
 

@@ -2,6 +2,13 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 42.5, after the source check of 3 December 2026.*
 
+## 2026-12-03 · Indicators checked against UNHCR's *Building indicators* criteria (the scores do not change)
+- **Stale statements fixed.** After the source check, Romania has two unknown codes, the licence and the release lag of S6 in INS TEMPO, with bounds 40.6–44.3. About twenty places still said “one unknown, the census licence”, and six gave the old bounds 35.1–36.0, including a slide of the full pitch. The S6 row of the full analysis, the codebook and the laboratory page now names INS TEMPO (POP105B) instead of the census. Validity dates read 24 Nov–3 Dec 2026.
+- **Unknown list completed.** `metodologie_v2.py` now also lists the D6 slots we did not check: Bulgaria and Poland each have one (S5 2024). The bounds were already computed with it; only the list changes, so no score, interval or bound changes.
+- **Recoding form.** A statistic with a release but no confirmed date now shows “lag unknown” instead of “no release in the window”.
+- **Metadata sheet.** `INDICATOR_METADATA.md` states that the mean compensates (a single severe defect still leaves 83.3–85.2 on synthetic countries) and points to the less compensatory aggregations; dates and S6 sources updated.
+- **Data Production (§6.2).** The 2021 Census is coded 1 for stateless persons, because “Apatrid” is a category of the citizenship question, as IROSS recommends; it stays 0.5 for refugees.
+
 ## 2026-12-03 · Data Use: U+, U2 and U3 corrected
 - **Why.** A hand check of all 24 statistical statements, made after reading UNHCR's *Building indicators* criteria (AI-assisted), found two errors. The rule missed “Conform EUROSTAT, în 2020 în RO au fost înregistrate 6155 cereri azil” in the AMIF Programme. The earlier “INS 2, Eurostat 0” counted words anywhere in a document: INS appears in the 2026–2030 Strategy only in lists of institutions, and the case-sensitive count missed “EUROSTAT”.
 - **Corrected values.** U+ 25% → **50%** (2 of 4); U2 12.5% → **16.7%** (4 of 24: IGI 3, Eurostat 1); U3 8.3% → **4.2%** (1 of 24: Eurostat 1, INS 0). U, U1 and U4 do not change. “None cites Eurostat” was wrong and is removed everywhere.

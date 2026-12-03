@@ -95,7 +95,7 @@ Codurile vin din `analysis/v2/coduri_v2.json`, rezultatele din `analysis/v2/rezu
 | S3 cereri în curs | nu (produsă, trimisă la Eurostat) | — | — | — |
 | S4 stocul de protecție | nu (produsă, trimisă la Eurostat) | — | — | — |
 | S5 protecție temporară | da | foaia PT, XLSX, CC-BY-4.0, întârziere 14 zile; numără permisele emise (un flux), nu stocul | 0 | stocul doar în PDF-ul Evaluării IGI 2024 (întârziere ≈105 zile, 1 din 24 de luni) |
-| S6 apatrizi | da | recensământul 2021, tabelul 1.18, pe sexe și județe; licența **necunoscută**; nicio publicare în fereastră | 1 | — |
+| S6 apatrizi | da | INS TEMPO, matricea POP105B, categoria „Apatrid” (anual 2014–2025, actualizată pe 19.10.2026), pe sexe și vârste; județele din recensământul 2021, tabelul 1.18; licența și întârzierea **necunoscute**; regularitate 0,5 | 1 | — |
 
 **Componentă cu componentă.** N = 6 (S7 nu se aplică). Creditul pe proprietatea k = p · max(cov × q_k(structurat), q_k(completă)).
 
@@ -111,7 +111,7 @@ Codurile vin din `analysis/v2/coduri_v2.json`, rezultatele din `analysis/v2/rezu
 
 **Indicatorii:** I1 = (83,3 + 50,0) / 2 = **66,7** · I2 = (18,9 + 58,3 + 33,3) / 3 = **36,8** · I3 = (33,3 + 14,4) / 2 = **23,9**.
 **Scorul v2.2:** (66,7 + 36,8 + 23,9) / 3 = **42,5**, „scăzut”. Rotunjirea e la o zecimală, jumătatea în sus, ca în `team4-engine-v2.js`.
-**Incertitudinea:** interval Monte Carlo 90% 29,2–58,6; P(≥ 50) = 0,21. Limitele pentru singura necunoscută (licența S6): 35,1 (necunoscut = 0) până la 36,0 (necunoscut = 1).
+**Incertitudinea:** interval Monte Carlo 90% 29,2–58,6; P(≥ 50) = 0,21. Limitele pentru cele două necunoscute (licența și întârzierea S6 în INS TEMPO): 40,6 (necunoscut = 0) până la 44,3 (necunoscut = 1).
 
 ## 3. De ce a fost făcută fiecare alegere
 

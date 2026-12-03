@@ -16,7 +16,7 @@ Do them in this order. The first two have the largest effect on the score (the �
 | 4 | **Adjudication** | A and B, together | 15–30 min | `validare/adjudecare.html`, then `python data/team4/analysis/validare/calculeaza_validare.py A B`. The v2.2 score is recomputed automatically on each coder's codes, with the same engine as the published score. |
 | 5 | **A · statistical claims** (60) and **R · recall** (30 pages) | A and B | ≈ 25 + 60 min each | tasks A and R |
 | 6 | **Relevance of portal search results** (D7, diagnostic) | anyone | 15 min | open `data/team4/analysis/v2/cautare_portaluri.json`; for each statistic, look at the top 3 titles and note whether the automatic relevance rule judged them correctly. |
-| 7 | **Licence of the INS and GUS census tables** | anyone | 10 min | search the INS pages (Table 1.18) and the GUS pages for “licencja” or “terms of use”; send me the link and the text. |
+| 7 | **Licence of INS TEMPO (POP105B) and the GUS census tables** | anyone | 10 min | search the INS TEMPO pages and the GUS pages for a licence or “licencja” / “terms of use”; send me the link and the text. |
 | 8 | **Timeliness of S4 and S5 for Poland** | anyone | 15 min | on gov.pl/udsc and dane.gov.pl, note the date of the latest release of the stock of valid documents and of temporary protection. |
 | 9 | **Pitch rehearsal** with the v2.2 figures (42.5 → 87.0 → 93.4 → 100) and one sentence on the coverage correction | the whole team | 1 hour | `deck/REPETITIE.md`; time it: the planned timing leaves no slack. |
 | 10 | Make the repository public, then put the link in the README | you | 5 min | at the end |

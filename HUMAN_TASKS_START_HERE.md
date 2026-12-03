@@ -14,7 +14,7 @@ Fă-le în ordinea asta. Primele două au cel mai mare efect asupra punctajului 
 | 4 | **Adjudecarea** | A și B, împreună | 15–30 min | `validare/adjudecare.html`, apoi `python data/team4/analysis/validare/calculeaza_validare.py A B`. Scorul v2.2 se recalculează automat pe codurile fiecăruia, cu același motor ca scorul publicat. |
 | 5 | **A · afirmații statistice** (60) și **R · recall** (30 de pagini) | A și B | ≈ 25 + 60 min fiecare | sarcinile A și R |
 | 6 | **Relevanța rezultatelor căutării pe portaluri** (D7, diagnostic) | oricine | 15 min | deschide `data/team4/analysis/v2/cautare_portaluri.json`; pentru fiecare statistică, uită-te la primele 3 titluri și notează în note dacă regula automată de relevanță a judecat corect. |
-| 7 | **Licența tabelelor de recensământ INS și GUS** | oricine | 10 min | caută pe paginile INS (Tabel 1.18) și GUS „licencja” sau „termeni de utilizare”; trimite-mi linkul și textul. |
+| 7 | **Licența INS TEMPO (POP105B) și a tabelelor de recensământ GUS** | oricine | 10 min | caută pe paginile INS TEMPO o licență și pe paginile GUS „licencja” sau „termeni de utilizare”; trimite-mi linkul și textul. |
 | 8 | **Actualitatea S4 și S5 pentru Polonia** | oricine | 15 min | pe gov.pl/udsc și dane.gov.pl notează data ultimei publicări a stocului de documente valabile și a protecției temporare. |
 | 9 | **Repetiția pitch-ului** cu cifrele v2.2 (42,5 → 87,0 → 93,4 → 100) și o frază despre corecția acoperirii | toată echipa | 1 oră | `deck/REPETITIE.md`; cronometrează: timpul planificat nu lasă rezervă. |
 | 10 | Repository-ul public, apoi linkul în README | tu | 5 min | la final |
@@ -111,7 +111,7 @@ Rezultatele validării nu se scriu în niciun raport până nu există ambele fi
 | Codarea D1–D7 (E), adnotatorul A | tu | **P0** | ≈ 55 min | de făcut |
 | Codurile v2.2 (V), adnotatorul A | tu | **P0** | ≈ 35 min (România), ≈ 90 min (toate) | de făcut |
 | Codurile v2.2 (V), adnotatorul B | un coleg | **P0** | la fel | de făcut |
-| Licența tabelelor de recensământ INS și GUS | oricine | P1 | 10 min | de făcut |
+| Licența INS TEMPO (POP105B) și a tabelelor de recensământ GUS | oricine | P1 | 10 min | de făcut |
 | Verificarea pilotului (P), adnotatorul A | tu | **P0** | ≈ 65 min | de făcut |
 | Validarea NLP (A, 60 de pasaje), adnotatorul A | tu | **P0** | ≈ 25 min | de făcut |
 | Codarea D1–D7 (E), adnotatorul B | un coleg | **P0** | ≈ 55 min | de făcut |

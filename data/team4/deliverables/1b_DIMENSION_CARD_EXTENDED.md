@@ -101,7 +101,7 @@ Outside the EU, the periodicity comes from the national statistical programme or
 | **Dimension** | **42.5** | **Low** |
 
 - **Uncertainty:** 90% interval 29.2–58.6. The score reaches 50 or more in 21% of the draws (P(≥50) = 0.21).
-- **Bounds for unknown values:** 40.6–44.3. The only unknown is the licence of the INS census table (S6).
+- **Bounds for unknown values:** 40.6–44.3. Two codes are unknown, both for S6 in INS TEMPO: the licence and the release lag.
 - **What drives the uncertainty:** the indicator weights (Sobol total effect 0.87), then the selection of statistics (0.09). Lag thresholds explain none of it (0.00).
 - **Aggregation check:** geometric mean 38.9, Mazziotta–Pareto 34.9, minimum indicator 23.9. The arithmetic mean is the most favourable rule for Romania, because its profile is uneven (I1 66.7 against I3 23.9).
 - **Conditional variant** (denominator = published statistics only): 38.5. It is reported, not used, because it is not monotone.

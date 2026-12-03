@@ -101,7 +101,7 @@ Inventarul de dovezi are 333 de înregistrări, fiecare cu URL, data accesării 
 | **Dimensiunea** | **42,5** | **Scăzut** |
 
 - **Incertitudine:** interval 90%: 29,2–58,6. Scorul ajunge la 50 sau mai mult în 21% din extrageri (P(≥ 50) = 0,21).
-- **Limitele pentru valorile necunoscute:** 40,6–44,3. Singura necunoscută e licența tabelului INS din recensământ (S6).
+- **Limitele pentru valorile necunoscute:** 40,6–44,3. Două coduri sunt necunoscute, ambele pentru S6 în INS TEMPO: licența și întârzierea.
 - **Ce conduce incertitudinea:** ponderile indicatorilor (efectul total Sobol 0,87), apoi selecția statisticilor (0,09). Pragurile de întârziere nu explică nimic (0,00).
 - **Verificarea agregării:** media geometrică 38,9, Mazziotta–Pareto 34,9, indicatorul minim 23,9. Media aritmetică e regula cea mai favorabilă pentru România, pentru că profilul ei e neuniform (I1 66,7 față de I3 23,9).
 - **Varianta condiționată** (numitorul = doar statisticile publicate): 44,5. E raportată, nu folosită, pentru că nu e monotonă.

@@ -103,7 +103,9 @@
    },
    "varianta_conditionata_pe_publicate": 53.7,
    "baseline_v1": 53.4,
-   "necunoscute": [],
+   "necunoscute": [
+    "D6 S5 2024"
+   ],
    "d4_matrice": {
     "S1": 60.0,
     "S2": 60.0,
@@ -187,7 +189,8 @@
    "necunoscute": [
     "S4 t",
     "S5 t",
-    "S6 lic"
+    "S6 lic",
+    "D6 S5 2024"
    ],
    "d4_matrice": {
     "S1": 40.0,

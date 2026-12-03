@@ -42,7 +42,7 @@ Source: `analysis/v2/rezultate_v2.json`, written by `analysis/v2/metodologie_v2.
 | **Score (mean of 3 indicators)** | **42.5** | **43.0** | **68.3** |
 | 90% interval · P(≥ 50) | 29.2–58.6 · 0.21 | 32.1–51.3 · 0.11 | 52.0–80.4 · 0.97 |
 | bounds for unknown values | 40.6–44.3 | 42.1–44.0 | 64.2–72.5 |
-| unknown elements | S6 licence | none | S4 and S5 timeliness, S6 licence |
+| unknown elements | S6 licence and lag | D6 check of S5 2024 | S4 and S5 timeliness, S6 licence, D6 check of S5 2024 |
 
 - **Why Romania is lowest:** its structured asylum file covers 38.5% of applicants, its temporary-protection file counts permits and not the stock, and decisions appear once in 8 quarters. The score credits each release by the share of the population it covers. Bulgaria's and Poland's structured releases cover their full populations.
 - **Paired differences** (20,000 common methodological scenarios): Poland − Romania 25.9 (90% interval 17.0 to 36.9), Poland − Bulgaria 25.3 (19.3 to 30.2), Romania − Bulgaria −0.5 (−11.1 to 11.0, positive in 45% of scenarios). Poland is above both other countries; Romania and Bulgaria are not ranked. These differences do not include coding uncertainty.

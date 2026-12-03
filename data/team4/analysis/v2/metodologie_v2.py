@@ -298,7 +298,8 @@ for c, T in TARI.items():
     r["limite_necunoscute"] = {"necunoscut = 0": comp(T, 0)["scor"], "necunoscut = 1": comp(T, 1)["scor"]}
     r["varianta_conditionata_pe_publicate"] = comp(T, conditional=True)["scor"]
     r["baseline_v1"] = BASE[c]
-    r["necunoscute"] = [f"{k} {f}" for k in S for f in ("lic", "t") if T["statistici"][k].get("p") and T["statistici"][k].get(f) is None]
+    r["necunoscute"] = [f"{k} {f}" for k in S for f in ("lic", "t") if T["statistici"][k].get("p") and T["statistici"][k].get(f) is None] \
+        + [f"D6 {x[0]} {x[1]}" for x in T.get("d6_lipsa", []) if x[2] == "neverificat"]  # D6 slots we did not check also take 0.5, with bounds
     r["d4_matrice"] = {k: round(100 * d4_stat(T["statistici"][k]), 1) for k in S if T["statistici"][k].get("p")}
     r["d6_nucleu"] = [{"statistica": s, "an": y, "national": n, "eurostat": rf, "puncte": pts(n, rf), "nota": note} for s, y, n, rf, note in T["d6_nucleu"]]
     r["d6_exclus_in_auditul_extins"] = T["d6_exclus"]

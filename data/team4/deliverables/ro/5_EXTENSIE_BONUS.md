@@ -169,11 +169,11 @@ Bazele de date de diseminare, ca TEMPO, nu sunt surse și sunt excluse. Asta dif
 
 **Exemple de codare:**
 - registrele IGI înregistrează statutul legal (1);
-- recensământul 2021 înregistrează cetățenia și țara nașterii, dar nu statutul de protecție (0,5);
+- recensământul 2021 înregistrează cetățenia și țara nașterii, dar nu statutul de protecție: 0,5 pentru refugiați și ceilalți beneficiari de protecție. Pentru apatrizi e 1, pentru că „Apatrid” e o categorie a întrebării despre cetățenie, cum recomandă IROSS;
 - ANOFM și Ministerul Educației identifică ucrainenii doar după cetățenie (0,5, ca aproximare). Conform EGRISS, ele **nu** se numără ca statistici despre refugiați fără o variabilă de statut, deci P-ADM se raportează cu și fără aproximări.
 
 **Aplicarea pe România:**
-- P-SURV = 0,5 din 1 operațiune verificată. Chestionarele anchetei forței de muncă și EU-SILC nu au fost verificate, deci **P-SURV e incomplet și nu se raportează ca măsurătoare**.
+- P-SURV, 1 operațiune verificată: 0,5 pentru refugiați, 1 pentru apatrizi. Chestionarele anchetei forței de muncă și EU-SILC nu au fost verificate, deci **P-SURV e incomplet și nu se raportează ca măsurătoare**.
 - P-ADM, pe cele 3 sisteme verificate (IGI, ANOFM, Ministerul Educației): (1 + 0,5 + 0,5) ÷ 3 = 66,7% cu aproximări, 1 ÷ 3 = 33,3% doar după statutul legal.
 
 ### 6.3 Meaningful Participation: ponderea operațiunilor statistice cu consultare formală

@@ -27,7 +27,7 @@
       var x = k.statistici[s];
       if (!x.p) { h += '<tr><td>' + s + ' ' + STAT[s] + '</td><td>no</td><td colspan="5">0 on every element' + (r.d4_matrice && s in r.d4_matrice ? '' : '') + '</td></tr>'; return; }
       var d4 = x.d4 || {}, br = Object.keys(d4).filter(function (d) { return d4[d] === 'yes' || d4[d] === 'partial' || d4[d] === 'protected'; }).map(function (d) { return { sex: 'sex', age: 'age', cit: 'citizenship', loc: 'location', dis: 'disability' }[d] + (d4[d] === 'partial' ? ' (partial)' : ''); });
-      h += '<tr><td>' + s + ' ' + STAT[s] + (x.full ? '<br><small>+ a separate full-population release</small>' : '') + '</td><td>yes</td><td>' + yn(x.f) + '</td><td>' + yn(x.lic) + '</td><td>' + Math.round((x.cov == null ? 1 : x.cov) * 1000) / 10 + '%</td><td>' + (x.lag == null && x.reg == null ? 'not measured (unknown)' : (x.lag == null ? 'no release in the window' : x.lag + ' days') + ' · ' + (x.reg == null ? '–' : Math.round(x.reg * 100) + '%')) + '</td><td>' + (br.join(', ') || 'none') + '</td></tr>';
+      h += '<tr><td>' + s + ' ' + STAT[s] + (x.full ? '<br><small>+ a separate full-population release</small>' : '') + '</td><td>yes</td><td>' + yn(x.f) + '</td><td>' + yn(x.lic) + '</td><td>' + Math.round((x.cov == null ? 1 : x.cov) * 1000) / 10 + '%</td><td>' + (x.lag == null && x.reg == null ? 'not measured (unknown)' : (x.lag == null ? (x.reg ? 'lag unknown' : 'no release in the window') : x.lag + ' days') + ' · ' + (x.reg == null ? '–' : Math.round(x.reg * 100) + '%')) + '</td><td>' + (br.join(', ') || 'none') + '</td></tr>';
     });
     h += '</tbody></table>';
     var M = { pop: 'population', concept: 'concept', period: 'period', producer: 'producer', date: 'date', method: 'method' };

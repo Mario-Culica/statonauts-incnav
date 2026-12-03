@@ -25,7 +25,7 @@
 | D3 Actualitate | Σ acoperire × (0,5 întârziere + 0,5 regularitate), praguri pe periodicitate (30/45/90 de zile) / 6 | 33,3 |
 | D4 Dezagregare | Σ acoperire × ponderea defalcărilor aplicabile (sex, vârstă, cetățenie, localizare, dizabilitate) / 6, plus semnalul de risc pentru celulele mici | 14,4 + semnal |
 
-**Limite:** codurile v2 pe statistică au fost extrase cu asistență AI din fișierele arhivate; verificarea de doi oameni e pregătită, nu făcută. Licența tabelului INS din recensământ e neverificată (limite 40,6–44,3). Valabil la 24 nov.–1 dec. 2026. Detalii: `METHODOLOGY_AUDIT_V2.md`.
+**Limite:** codurile v2 pe statistică au fost extrase cu asistență AI din fișierele arhivate; verificarea de doi oameni e pregătită, nu făcută. Licența și întârzierea S6 în INS TEMPO sunt neverificate (limite 40,6–44,3). Valabil la 24 nov.–3 dec. 2026. Detalii: `METHODOLOGY_AUDIT_V2.md`.
 
 **Rezultatul României (test exploratoriu al metodei, nu o evaluare IncNav oficială sau un clasament): 42,5 din 100, „scăzut”** (interval 90%: 29,2–58,6; „ridicat” sau mai bine în 7% din 20.000 de simulări). **Încredere: medie.**
 

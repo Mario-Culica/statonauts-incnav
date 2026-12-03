@@ -240,7 +240,7 @@ For temporary protection:
 **Results (Romania):**
 - Score 42.5; 90% interval 29.2–58.6; P(score ≥ 50, that is “high”) = 0.21.
 - The weights of the three indicators explain about 87% of the variance (total index 0.87); the choice of statistics about 9%; the lag thresholds and the D6 tolerance almost nothing.
-- Unknown codes move the score only between 35.1 and 36.0.
+- Unknown codes move the score only between 40.6 and 44.3.
 
 **Interpretation:**
 - The category is robust: Romania stays “low” in 79% of the draws, and other aggregations (geometric mean 38.9, Mazziotta–Pareto 34.9) also keep it “low”.
