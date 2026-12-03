@@ -64,6 +64,7 @@
     var spec = [['I1', 'Availability and findability', [['D1', 'Availability'], ['D7', 'Findability']]],
       ['I2', 'Open, documented format', [['D2', 'Format and licence'], ['D5', 'Metadata'], ['D6', 'Coherence']]],
       ['I3', 'Timeliness and detail', [['D3', 'Timeliness'], ['D4', 'Disaggregation']]]];
+    if (!$('#indGrid')) return;
     $('#indGrid').innerHTML = spec.map(function (s) {
       return '<div class="ind' + (I[s[0]] < 25 ? ' low' : '') + '"><div class="code">' + s[0] + '</div><h3>' + s[1] + '</h3><div class="num count" data-to="' + I[s[0]] + '" data-dec="1">' + f1(I[s[0]]) + '</div><div class="comps">' +
         s[2].map(function (d) { return '<div class="comp" title="' + d[1] + '"><span>' + d[0] + '</span><i style="--w:' + C[d[0]] + '%"></i><b>' + f1(C[d[0]]) + '</b></div>'; }).join('') + '</div></div>';
@@ -102,7 +103,7 @@
     svgEl('text', { x: X(i0) - 34, y: T + 34, 'text-anchor': 'end', class: 'callout warm' }, sv).textContent = 'Observatory alert · same month';
     svgEl('text', { x: X(4), y: Y(165) - 20, class: 'callout' }, sv).textContent = 'Real total: 50–150 a month';
     svgEl('text', { x: X(4), y: Y(6) - 16, class: 'callout warm' }, sv).textContent = 'The “asylum” file: 1–6 a month';
-    $('#dtChart').appendChild(sv);
+    if ($('#dtChart')) $('#dtChart').appendChild(sv);
     $('#detPct').textContent = f1(W.undercount) + '%';
   })();
 
@@ -166,7 +167,7 @@
       svgEl('rect', { x: L, y: y + 10, width: bw * r[1] / 100, height: 44, rx: 10, class: 'bar-' + r[2] + ' grow' }, s);
       svgEl('text', { x: L + bw * r[1] / 100 + 18, y: y + 44, class: 'val ' + r[2] + ' count', 'data-to': r[1], 'data-dec': 1 }, s).textContent = f1(r[1]);
     });
-    $('#scChart').appendChild(s);
+    if ($('#scChart')) $('#scChart').appendChild(s);
   })();
 
   // ---------- 11 · path ----------
