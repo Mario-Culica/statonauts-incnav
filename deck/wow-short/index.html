@@ -37,7 +37,7 @@
     </div>
     <div>
       <p class="kicker a-up">Data Dissemination score · Romania</p>
-      <h2 class="a-up">“Low”.<br>Because the system is built for <em>Eurostat</em>.</h2>
+      <h2 class="a-up">“Low”.<br>Romania reports to <em>Luxembourg</em>, not to Cluj.</h2>
       <p class="a-up lead">The 2025 National Statistical Programme states the purpose of the immigration statistics: <q>transmission to Eurostat</q>. For the public at home, it provides a press release.</p>
       <p class="a-up small">90% interval <b id="hookCi"></b> · “low” in 93% of 20,000 simulations · 3 indicators · real data, 24–26 Nov 2026</p>
     </div>
@@ -64,7 +64,7 @@
 <!-- The basket -->
 <section data-anim="basket" class="s-basket">
   <p class="kicker a-up">What is scored · the EGRISS core basket, identical for every country</p>
-  <h2 class="a-up">Six statistics, the same for every country. <em class="warm">Two of them Romania never publishes.</em></h2>
+  <h2 class="a-up">Six statistics, one list for every country. <em class="warm">Two go to Eurostat and never reach the Romanian public.</em></h2>
   <div class="bk-grid" id="bkGrid"></div>
   <p class="bk-foot a-up" id="bkFoot"></p>
   <aside class="notes">1:50–2:30. This is what the score is made of. Six statistics from the EGRISS recommendations, the same list for every country, so no one is scored only on what they chose to publish. Read the two warm cards: pending applications and the protection stock are produced and sent to Eurostat, never published at home. The number on each card is how many of the 35.5 points that statistic earns.</aside>
@@ -73,7 +73,7 @@
 <!-- Indicator 1 -->
 <section data-anim="ind1" class="s-ind" data-ind="I1">
   <p class="kicker a-up">Indicator 1 of 3 · Availability and findability</p>
-  <h2 class="a-up">Does a national institution <em>publish</em> the figure, and can a person find it?</h2>
+  <h2 class="a-up">Is it published at home, and can anyone <em>find it?</em></h2>
   <div class="indx" id="indx1"></div>
   <aside class="notes">2:30–3:05. I1 has two components. D1: of the six core statistics, four have a national release; pending cases and the protection stock are produced and sent to Eurostat, never published at home. D7: the files sit on data.gov.ro under a stable address, but the IGI page does not point to them and there is no release calendar. Point at the two zero cells: these are the cheapest gains in the whole index.</aside>
 </section>
@@ -81,7 +81,7 @@
 <!-- Indicator 2 -->
 <section data-anim="ind2" class="s-ind" data-ind="I2">
   <p class="kicker a-up">Indicator 2 of 3 · Open, documented format</p>
-  <h2 class="a-up">Can a machine read it, does it say what it counts, and does it <em>match Eurostat?</em></h2>
+  <h2 class="a-up">Can a machine read it, and does it <em>count the right people?</em></h2>
   <div class="indx" id="indx2"></div>
   <aside class="notes">3:05–3:40. I2 has three components. D2: only the asylum sheet is an open XLSX with a licence, and it covers 38.5% of applications; decisions exist only in a PDF marked Copyright. D5: period, producer and date are present; the population is wrong, the concept ambiguous, no method note. D6: six fixed checks against Eurostat; applications agree within 3%, temporary protection does not.</aside>
 </section>
@@ -89,7 +89,7 @@
 <!-- Indicator 3 -->
 <section data-anim="ind3" class="s-ind" data-ind="I3">
   <p class="kicker a-up">Indicator 3 of 3 · Timeliness and detail · the weakest</p>
-  <h2 class="a-up">Does it arrive <em class="warm">on time</em>, every period, and split the way decisions need?</h2>
+  <h2 class="a-up">Does it arrive <em class="warm">on time</em>, and down to the county?</h2>
   <div class="indx" id="indx3"></div>
   <aside class="notes">3:40–4:15. I3 is where Romania loses most: 11.4. D3: decisions once a year in a PDF, about 105 days late, so 1 of 8 quarters; the temporary-protection stock 1 of 24 months. D4: sex yes, age in non-standard bands; citizenship, county and disability are missing, except stateless people by county in the 2021 census. The monthly tables already exist for Eurostat: this is the cheapest indicator to fix.</aside>
 </section>
@@ -97,7 +97,7 @@
 <!-- Anatomy of the score -->
 <section data-anim="anatomy" class="s-anat">
   <p class="kicker a-up">Anatomy of the score · statistics → components → indicators → score</p>
-  <h2 class="a-up">Every one of the <em>35.5</em> points, traced to the statistic that earned it.</h2>
+  <h2 class="a-up">Where the 35.5 comes from, <em>point by point.</em></h2>
   <div id="anChart" class="chart an-chart"></div>
   <p class="an-legend a-up"><span><i class="c1"></i>I1 Availability and findability</span><span><i class="c2"></i>I2 Open, documented format</span><span><i class="c3"></i>I3 Timeliness and detail</span><span class="dim">Band width = points. Hover a band for its value.</span></p>
   <aside class="notes">4:15–5:05. Read left to right. Each band is points: from a statistic, into a component, into an indicator, into the score. Asylum applications earn the most; pending applications and the protection stock earn nothing because they are not published. The release-level elements, metadata and findability, are a third of what Romania earns. Nothing here is estimated: the same numbers come out of the Python and the JavaScript code.</aside>
@@ -106,7 +106,7 @@
 <!-- How sure -->
 <section data-anim="sure" class="s-sure">
   <p class="kicker a-up">Every assumption tested · Monte Carlo and Sobol, 7 factors</p>
-  <h2 class="a-up">How sure is 35.5? <em>Below 50 under 93% of possible weightings.</em></h2>
+  <h2 class="a-up">Reweight it 20,000 times: <em>below 50 in 93% of them.</em></h2>
   <div class="su-wrap">
     <div class="su-l"><div id="suScale" class="chart"></div>
       <p class="su-cap a-up">Weights drawn at random (Dirichlet, α = 1): the 90% interval is <b>19.2–51.4</b>, and the chance of reaching “high” is <b>0.07</b>. The one unknown code moves it only <b>35.1–36.0</b>.</p></div>
@@ -121,7 +121,7 @@
   <div class="tour-wrap">
   <div class="tour-l">
     <p class="kicker a-up">In the app · the Statonauts Lab <span class="live-hint">Click to open it live</span></p>
-    <h2 class="a-up">Every indicator opens down to <em>the statistic and the source</em> behind it.</h2>
+    <h2 class="a-up">Every number in the Lab opens down to <em>its statistic and its source.</em></h2>
     <ul class="feat"><li><b>Score, interval and band</b>Romania 35.5, 90% interval 19.2–51.4, low band, on one panel.</li><li><b>Seven components, explained</b>Each with “how it is calculated” and the evidence it rests on.</li><li><b>Statistic by statistic</b>National release, open licence, population covered, lag, regularity, breakdowns.</li><li><b>Move the weights</b>Change how the three indicators are weighted and watch the score respond.</li></ul>
   </div>
   <div class="stage"><figure class="shot main"><div class="bar"><i></i><i></i><i></i><span>laborator</span></div><div class="pic"><img src="../wow/img/tour-laborator-1.jpg" alt="The Lab: dimension score and components" loading="eager"></div></figure><figure class="shot back"><div class="bar"><i></i><i></i><i></i><span>laborator</span></div><div class="pic"><img src="../wow/img/tour-laborator-2.jpg" alt="The Lab: statistic by statistic" loading="eager"></div></figure></div>
@@ -145,7 +145,7 @@
     <div id="roMap" class="ro-map"></div>
     <div>
       <p class="kicker a-up">Where local decisions are made</p>
-      <h2 class="a-up">No institution publishes how many people under protection live in each county.</h2>
+      <h2 class="a-up">In 42 counties, no one publishes <em class="warm">how many protected people live there.</em></h2>
       <p class="lead a-up">The only county figure: Ukrainians registered with the employment agency, for <b id="mapN"></b> counties. Highest: <b id="mapTop"></b>.</p>
       <p class="note a-up">A mayor in Cluj cannot find out how many children with temporary protection live in the county. County totals rounded to 5 would fill this map, with no identification risk. Nationally, only 6 of 19 breakdowns exist; by disability, none.</p>
       <p class="small a-up">Hatched: nothing published. Boundaries: Eurostat GISCO NUTS 3. ANOFM, cumulative 24 Feb 2022 – 31 Oct 2026.</p>
@@ -202,7 +202,7 @@
 <!-- The app -->
 <section data-anim="app" class="s-app">
   <p class="kicker a-up">The app · open in any browser, no installation <span class="live-hint">Click a screen, or press D, to open it live</span></p>
-  <h2 class="a-up">And it is all live: <em>an app anyone can open tomorrow morning.</em></h2>
+  <h2 class="a-up">Everything you just saw is live: <em>open it tomorrow morning, in any browser.</em></h2>
   <div class="bento">
     <figure class="shot big"><div class="bar"><i></i><i></i><i></i><span>harta3d</span></div><div class="pic"><img src="../wow/img/app-harta3d.jpg" alt="Romania in 3D" loading="eager"></div><figcaption><b>Romania in 3D</b>every county rises with its data, or stays flat where nothing is published</figcaption></figure>
     <figure class="shot "><div class="bar"><i></i><i></i><i></i><span>explorer</span></div><div class="pic"><img style="--o:22% 70%;--z:1.9" src="../wow/img/app-explorer.jpg" alt="Explorer" loading="eager"></div><figcaption><b>Explorer</b>31 countries, two channels, maps, CSV export</figcaption></figure>
@@ -219,7 +219,7 @@
   <div class="tour-wrap">
   <div class="tour-l">
     <p class="kicker a-up">In the app · score any country <span class="live-hint">Click to open it live</span></p>
-    <h2 class="a-up">The same coding sheet, <em>in the browser</em>: fill it in, the score computes itself.</h2>
+    <h2 class="a-up">Any country can score itself: <em>fill in the sheet, the score computes live.</em></h2>
     <ul class="feat"><li><b>Start from a country</b>Load Romania, Bulgaria or Poland, or start blank with any country code.</li><li><b>Fill the 13 statistics</b>Published, coverage, format, licence, lag, breakdowns: one row each.</li><li><b>Live result</b>Score, the three indicators, the seven components and the uncertainty update on every change.</li><li><b>Take it with you</b>Download the sheet as CSV and the result as JSON. A test checks it gives the published scores.</li></ul>
   </div>
   <div class="stage"><figure class="shot main"><div class="bar"><i></i><i></i><i></i><span>evaluare</span></div><div class="pic"><img src="../wow/img/tour-evaluare-1.jpg" alt="Scoring form with live result" loading="eager"></div></figure><figure class="shot back"><div class="bar"><i></i><i></i><i></i><span>evaluare</span></div><div class="pic"><img src="../wow/img/tour-evaluare-2.jpg" alt="Coherence checks against Eurostat" loading="eager"></div></figure></div>
@@ -245,7 +245,7 @@
   <div class="tour-wrap">
   <div class="tour-l">
     <p class="kicker a-up">In the app · the report builder <span class="live-hint">Click to open it live</span></p>
-    <h2 class="a-up">A one-page brief for a mayor, <em>printed in a minute.</em></h2>
+    <h2 class="a-up">The mayor from Cluj gets <em>one printable page.</em></h2>
     <ul class="feat"><li><b>Choose the reader</b>A mayor, a ministry, an NGO or a journalist: the wording adapts.</li><li><b>Choose the county and the blocks</b>Score, where the data reach the public, the path to 86.3, key figures with the small print.</li><li><b>Every figure sourced</b>Each number carries its table, date and caveat, so it is read correctly.</li><li><b>Print or save as PDF</b>In Romanian, English or Ukrainian.</li></ul>
   </div>
   <div class="stage"><figure class="shot main"><div class="bar"><i></i><i></i><i></i><span>raport</span></div><div class="pic"><img src="../wow/img/tour-raport-1.jpg" alt="Report builder with preview" loading="eager"></div></figure><figure class="shot back"><div class="bar"><i></i><i></i><i></i><span>raport</span></div><div class="pic"><img src="../wow/img/tour-raport-0.jpg" alt="Report builder start" loading="eager"></div></figure></div>
@@ -256,7 +256,7 @@
 <!-- Scale -->
 <section data-anim="scale" class="s-scale">
   <p class="kicker a-up">Any country, any year</p>
-  <h2 class="a-up">Same rules, three countries. All send the same data to Eurostat. <em>What differs is what they release at home.</em></h2>
+  <h2 class="a-up">Same Eurostat data, three countries. <em>The difference is what they publish at home.</em></h2>
   <div id="scChart" class="chart"></div>
   <p class="foot a-up"><b class="big-inline" id="n31">0</b> EU and EEA countries computed automatically on the international channel, from 10 Eurostat tables and the UNHCR API, for 2022–2026. The national channel is coded once a year with the same sheet, in the app. Bulgaria and Poland: preliminary, AI-assisted coding, to be checked by a person.</p>
   <aside class="notes">10:50–11:20. The international channel runs by itself for 31 countries from Eurostat and the UNHCR API. The national channel is coded once a year with the same sheet, directly in the app. Demo, if time: switch the country and the year in the Explorer.</aside>
@@ -265,7 +265,7 @@
 <!-- Path -->
 <section data-anim="path" class="s-path">
   <p class="kicker a-up">With data the state already holds</p>
-  <h2 class="a-up">From <em class="warm">35.5</em> to <em>86.3</em> with 12 proposals, using data already collected.</h2>
+  <h2 class="a-up">From <em class="warm">35.5</em> to <em>86.3</em>: 12 proposals, 11 of them with data already collected.</h2>
   <div id="paChart" class="chart"></div>
   <p class="foot a-up">First: one line in the National Statistical Programme, a monthly table with a calendar date (IGI, INS). Then: the stocks already sent to Eurostat, temporary protection by county, definitions, rounding to 5, a summary in Ukrainian. 14 proposals reach 92.7; all 18 reach 100. Only one needs new collection: disability. A scenario, not a forecast.</p>
   <aside class="notes">11:20–12:25. Eighteen ordered proposals, each naming who acts. The first twelve take Romania from 35.5 to 86.3. Fourteen reach 92.7, all eighteen reach 100, mostly with breakdowns already sent to Eurostat. Only one needs new collection: disability. A scenario, not a forecast.</aside>
