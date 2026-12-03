@@ -372,7 +372,7 @@ The results are reported as supporting evidence for D7's "portal" element.
 | AI-assisted extraction of codes | "AI did the coding" | stated everywhere; task V | team |
 | Bulgaria and Poland preliminary | transferability | task P | team |
 | Benchmarks built by us | "self-fulfilling" | independent test set, frozen rules, limits stated | — |
-| Weights drive 66–90% of the variance | arbitrariness | the order is the same under 4 aggregation rules | — |
+| Weights drive 66–87% of the variance | arbitrariness | the order is the same under 4 aggregation rules | — |
 
 ## 11. Final adversarial evaluation per official sub-criterion (point 14)
 

@@ -15,7 +15,7 @@
 | Indicator · componentă | Numărător / numitor | România |
 |---|---|---|
 | **I1 Disponibilitate și găsire** | media D1, D7 | **66,7** |
-| D1 Disponibilitate | statistici cu o publicare națională / 6 | 66,7 |
+| D1 Disponibilitate | statistici cu o publicare națională / 6 | 83,3 |
 | D7 Găsibilitate | 5 elemente: linkuri, portal, calendar, site stabil, portal stabil (neutru instituțional) | 50,0 |
 | **I2 Format deschis și documentat** | media D2, D5, D6 | **36,8** |
 | D2 Format și licență | Σ acoperire × (structurat + licență deschisă) / 2 / 6 | 18,9 |

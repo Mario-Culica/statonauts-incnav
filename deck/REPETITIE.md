@@ -17,7 +17,7 @@ Deschide `deck/ro/index.html` și apasă „Note vorbitor”. Cronometrează fie
 | 11 | Limba | 9:50–10:15 | 0 din 7, și am întors rezultatele în ucraineană |
 | 12 | Scalare | 10:15–11:00 | 31 de țări, automat pe canalul internațional |
 | 13 | AI | 11:00–11:30 | Demo: „Ce date are Timiș?” |
-| 14 | Robustețe | 11:30–12:30 | 29,2–58,6; „scăzut” în 93% din scenarii; spunem deschis |
+| 14 | Robustețe | 11:30–12:30 | 29,2–58,6; „scăzut” în 79% din scenarii; spunem deschis |
 | 15 | Recomandări | 12:30–13:45 | „O linie în PSNA”, fără date noi |
 | 16 | Închidere | 13:45–15:00 | „Datele există. Trebuie doar să ajungă acasă.” |
 | 17 | Rezervă demo | — | Doar dacă demo-ul live nu merge |

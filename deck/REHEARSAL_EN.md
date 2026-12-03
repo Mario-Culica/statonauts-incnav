@@ -17,7 +17,7 @@ Open `deck/en/index.html` and press “Speaker notes”. Time every rehearsal. T
 | 11 | Language | 9:50–10:15 | 0 of 7, and we gave the results back in Ukrainian |
 | 12 | Scale | 10:15–11:00 | 31 countries, automatically on the international channel |
 | 13 | AI | 11:00–11:30 | Demo: “What data does Timiș have?” |
-| 14 | Robustness | 11:30–12:30 | 29.2–58.6; “low” in 93% of the scenarios; said openly |
+| 14 | Robustness | 11:30–12:30 | 29.2–58.6; “low” in 79% of the scenarios; said openly |
 | 15 | Recommendations | 12:30–13:45 | “One line in the National Statistical Programme”, no new data |
 | 16 | Close | 13:45–15:00 | “The data exist. They just need to reach home.” |
 | 17 | Demo backup | — | Only if the live demo fails |

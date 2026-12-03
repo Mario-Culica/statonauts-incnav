@@ -15,7 +15,7 @@
 | Indicator · component | Numerator / denominator | Romania |
 |---|---|---|
 | **I1 Availability and findability** | mean of D1, D7 | **66.7** |
-| D1 Availability | statistics with any national public release / 6 | 66.7 |
+| D1 Availability | statistics with any national public release / 6 | 83.3 |
 | D7 Findability | 5 elements: links, portal, calendar, stable site, stable portal | 50.0 |
 | **I2 Open, documented format** | mean of D2, D5, D6 | **36.8** |
 | D2 Format and licence | Σ coverage × (structured + open licence) / 2 / 6 | 18.9 |
@@ -27,9 +27,9 @@
 
 **Metadata:** one sheet per indicator (definition, population, unit, method, source, validation, period, frequency, disaggregations, uses, comparability, limitations) and a check against the seven selection criteria of UNHCR's *Building indicators* session: `INDICATOR_METADATA.md`.
 
-**Computation:** score = mean of I1–I3; uncertainty from 20,000 Monte Carlo draws (weights, thresholds, partial codes, unknowns), attributed with Sobol indices. **Limitations:** codes extracted with AI assistance; the two-coder human check is prepared, not done. About 90% of the score's uncertainty comes from how the three indicators are weighted (Sobol total index 0.87), not from the evidence. The one unknown moves the score only within 40.6–44.3. Valid 24 Nov–1 Dec 2026.
+**Computation:** score = mean of I1–I3; uncertainty from 20,000 Monte Carlo draws (weights, thresholds, partial codes, unknowns), attributed with Sobol indices. **Limitations:** codes extracted with AI assistance; the two-coder human check is prepared, not done. About 87% of the score's uncertainty comes from how the three indicators are weighted (Sobol total index 0.87), not from the evidence. The one unknown moves the score only within 40.6–44.3. Valid 24 Nov–1 Dec 2026.
 
-**Romania result** (an exploratory test of the method, not an official IncNav assessment): **42.5 out of 100, "low"**; 90% interval 29.2–58.6; 93% of simulations fall below 50. **Confidence:** high for the category, low for the exact value until the human check is done.
+**Romania result** (an exploratory test of the method, not an official IncNav assessment): **42.5 out of 100, "low"**; 90% interval 29.2–58.6; 79% of simulations fall below 50. **Confidence:** high for the category, low for the exact value until the human check is done.
 - **What pulls it down:** decisions published once in 8 expected quarters (PDF, ~105 days late); stateless persons once a year in INS TEMPO (POP105B), with no confirmed release date or licence; the open asylum file covers 38.5% of applicants (Ukrainians only, unstated); the temporary-protection file counts permits, not the stock.
 - **Protection (do no harm):** 34 of the 42 non-zero cells in the IGI asylum sheet (81%, 95% CI 67–90%) are 1–4 persons, unrounded; a flag, not in the score.
 - **Diagnostic:** national channel 48 vs international 66 (gap 18 points, 17–41 in sensitivity); none of the 7 nationally published statistics is available in Ukrainian or English.

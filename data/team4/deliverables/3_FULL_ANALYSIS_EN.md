@@ -27,7 +27,7 @@ This is an exploratory test of the indicators and the method on public evidence.
 - few statistics carry breakdowns;
 - the structured asylum file covers only 38.5% of applicants (Ukrainians), and the temporary-protection file counts permits issued, not the stock. The method credits a release only for the share of the population it covers.
 
-**Uncertainty.** About 90% of the variance of Romania's score comes from the weights between I1, I2 and I3 (Sobol total index 0.87), 7% from the choice of statistics, and none from the lag thresholds. Other aggregation rules keep Romania "low": geometric mean 38.9, Mazziotta–Pareto 34.9.
+**Uncertainty.** About 87% of the variance of Romania's score comes from the weights between I1, I2 and I3 (Sobol total index 0.87), 7% from the choice of statistics, and none from the lag thresholds. Other aggregation rules keep Romania "low": geometric mean 38.9, Mazziotta–Pareto 34.9.
 
 **Comparison.** On 20,000 common scenarios, Poland − Romania = +25.9 (90% interval 17.0 to 36.9) and Romania − Bulgaria = −0.5 (−11.1 to 11.0): Poland is above both, while Romania and Bulgaria cannot be told apart. This is a test of the method, not a ranking.
 

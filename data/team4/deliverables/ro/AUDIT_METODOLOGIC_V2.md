@@ -372,7 +372,7 @@ Rezultatele sunt raportate ca dovadă de sprijin pentru elementul „portal” d
 | extragerea codurilor asistată de AI | „AI-ul a făcut codarea” | declarat peste tot; sarcina V | echipa |
 | Bulgaria și Polonia preliminare | transferabilitate | sarcina P | echipa |
 | benchmark-uri construite de noi | „autoconfirmare” | set de test independent, reguli înghețate, limite declarate | — |
-| ponderile explică 66–90% din varianță | arbitrar | ordinea e aceeași după 4 reguli de agregare | — |
+| ponderile explică 66–87% din varianță | arbitrar | ordinea e aceeași după 4 reguli de agregare | — |
 
 ## 11. Evaluarea adversarială finală pe subcriterii oficiale (punctul 14)
 

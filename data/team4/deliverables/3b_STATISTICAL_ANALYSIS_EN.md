@@ -2,7 +2,7 @@
 
 *English translation of `3b_ANALIZA_STATISTICA_RO.md`.*
 
-> **Methodology note.** The hypothesis tests H1–H6 test facts about the published data, so they do not depend on the scoring method. Only H7 (sensitivity of the score) and the D3 remark under H3 depend on it; they use the published method: Romania 42.5, 90% interval 29.2–58.6, P(≥ 50) = 0.21; the weights between the three indicators explain about 90% of the variance, the choice of statistics 7%, the lag thresholds none (`analysis/v2/rezultate_v2.json`, `3_FULL_ANALYSIS_EN.md` §1 and §5).
+> **Methodology note.** The hypothesis tests H1–H6 test facts about the published data, so they do not depend on the scoring method. Only H7 (sensitivity of the score) and the D3 remark under H3 depend on it; they use the published method: Romania 42.5, 90% interval 29.2–58.6, P(≥ 50) = 0.21; the weights between the three indicators explain about 87% of the variance, the choice of statistics 9%, the lag thresholds none (`analysis/v2/rezultate_v2.json`, `3_FULL_ANALYSIS_EN.md` §1 and §5).
 
 > **Indicator structure.** The score comes from 3 indicators: I1 Availability and findability (D1, D7), I2 Open, documented format (D2, D5, D6), I3 Timeliness and detail (D3, D4). The tests below work on the 7 components D1–D7.
 
