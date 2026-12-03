@@ -2,6 +2,9 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 42.5, after the source check of 3 December 2026.*
 
+## 2026-12-04 · Deliverables 1–4 as PDF
+- All four deliverables are now PDFs: the dimension card and the rationale (one page each), the Romania pilot (8 pages) and the replication guide (4 pages). The print style (`print.html`) is plain: black text, no coloured rule under the title, no lines or shading in tables. The text does not change.
+
 ## 2026-12-04 · Romania pilot: figures left from before the source check
 - S4 (international protection stock) is published, as one figure in an IGI press release (17.07.2026), so 5 of 6 statistics have a national release, not 4. Fixed in the full analysis (EN), the RO pilot (§0b) and the app. "Produced but not published" is now S3 only.
 - In the full analysis (EN): the choice of statistics explains 9% of the variance (Sobol total index 0.089), not 7%; the unverified licence is that of S6 in INS TEMPO, not of the census table; the S6 release lag is unknown. Scores do not change.

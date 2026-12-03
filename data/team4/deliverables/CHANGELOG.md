@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-04 · Livrabilele 1–4 ca PDF
+- Toate cele patru livrabile sunt acum PDF-uri: fișa și justificarea, câte o pagină fiecare, pilotul României (8 pagini) și ghidul de replicare (4 pagini). Stilul de tipărire (`print.html`) e simplu: text negru, fără linia colorată de sub titlu și fără linii sau fundal în tabele. Textul nu se schimbă.
+
 ## 2026-12-04 · Pilotul României: cifre rămase dinaintea verificării surselor
 - S4 (stocul de protecție internațională) e publicat, ca o singură cifră într-un comunicat IGI (17.07.2026), deci sunt 5 din 6 statistici publicate național, nu 4. Corectat în analiza completă EN, în pilotul RO (§0b) și în aplicație. „Produse, dar nepublicate” rămâne doar S3.
 - În analiza completă EN: alegerea statisticilor explică 9% din varianță (indicele Sobol total 0,089), nu 7%; licența neverificată e cea a S6 în INS TEMPO, nu a tabelului de recensământ; întârzierea S6 e necunoscută. Scorurile nu se schimbă.
