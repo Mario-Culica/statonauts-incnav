@@ -1,5 +1,7 @@
 # Statonauts – IncNav Data Dissemination
 
+> **Document istoric (documentul complet anterior, scris pentru metodologia v1, 24–28 nov. 2026).** Cifrele lui (49,8 și componentele) sunt baza v1. Rezultatul curent e metodologia v2.2: România 42,5 (interval 90% 29,2–58,6), Bulgaria 43,0, Polonia 68,3; vezi `METHODOLOGY_AUDIT_V2.md`. Documentele curente sunt în `data/team4/deliverables/`.
+
 Nov 24, 2026 · Echipa Statonauts
 
 ## 1. Fișa dimensiunii

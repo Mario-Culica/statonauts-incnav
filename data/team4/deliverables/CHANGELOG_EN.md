@@ -2,6 +2,11 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 42.5, after the source check of 3 December 2026.*
 
+## 2026-12-03 · Full check: stale figures left in the Romanian documents
+- **Full analysis (RO).** The opening note and the “updated scores” section still gave 49.8 (I2 45.2, I3 48.4) and the interval 39.7–58.8. Now: 42.5 (I1 66.7 · I2 36.8 · I3 23.9), interval 29.2–58.6, P(≥ 50) = 0.21, bounds 40.6–44.3. “46 AMIF statements, 3 sourced” could not be reproduced and was replaced by the corrected rule's value (AMIF Programme: 8 statements, 1 sourced). The link to the N5 RO figure, withheld because it contains personal names, was replaced by a note.
+- **Statistical analysis (RO), H7.** The table row and the H7 section still described the old Dirichlet simulation (P = 0.51); they now translate the English version (Sobol, weights ~87%, choice of statistics ~9%). The methodology note of the English version was added.
+- **Other.** The earlier full document in `docs/` (RO) now carries the same historical-record note as the EN one; the jury page no longer presents it as current; `recodare/README.md` points to the current cards; the RO replication guide also gives the bounds for the unknowns.
+
 ## 2026-12-03 · Indicators checked against UNHCR's *Building indicators* criteria (the scores do not change)
 - **Stale statements fixed.** After the source check, Romania has two unknown codes, the licence and the release lag of S6 in INS TEMPO, with bounds 40.6–44.3. About twenty places still said “one unknown, the census licence”, and six gave the old bounds 35.1–36.0, including a slide of the full pitch. The S6 row of the full analysis, the codebook and the laboratory page now names INS TEMPO (POP105B) instead of the census. Validity dates read 24 Nov–3 Dec 2026.
 - **Unknown list completed.** `metodologie_v2.py` now also lists the D6 slots we did not check: Bulgaria and Poland each have one (S5 2024). The bounds were already computed with it; only the list changes, so no score, interval or bound changes.

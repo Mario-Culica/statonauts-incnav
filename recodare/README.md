@@ -6,7 +6,7 @@ Scop: să arătăm că notele canalului național nu depind de o singură persoa
 
 **Cel mai simplu:** deschide aplicația și intră în `recodare.html`. Completezi cele 24 de rânduri, apeși „Calculează acordul” abia la final și descarci fișa CSV. Trimite echipei CSV-ul și cele trei cifre: acordul exact, kappa Cohen și kappa ponderat. Pașii de mai jos sunt varianta fără aplicație.
 
-**După recodare** (o face echipa): trece rezultatul în `docs/incnav_data_dissemination_ro.md` și `_en.md` (secțiunea „Recodarea umană”), în `data/team4/deliverables/1_DIMENSION_CARD.md` (rândul „Limitations”) și în slide-ul `robust` din pitch. Dezacordurile discutate se notează cu decizia luată.
+**După recodare** (o face echipa): trece rezultatul în `data/team4/deliverables/1_DIMENSION_CARD.md` (rândul „Limitations”), în `data/team4/deliverables/ro/1_FISA_DIMENSIUNII.md`, în `data/team4/deliverables/OUTSTANDING_VALIDATION.md` și în slide-ul `robust` din pitch. Dezacordurile discutate se notează cu decizia luată.
 
 ## Pași
 

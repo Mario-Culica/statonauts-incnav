@@ -144,7 +144,7 @@ Pentru fiecare acces eșuat se notează statusul HTTP și ora.
 ### Pasul 9: scorul și testarea
 - **v2.2 (principal):**
   - comanda: `python analysis/v2/metodologie_v2.py` → `analysis/v2/rezultate_v2.json`;
-  - rezultatele așteptate: România **42,5** (interval 90%: 29,2–58,6, P(≥ 50) = 0,21), Bulgaria 43,0, Polonia 68,3;
+  - rezultatele așteptate: România **42,5** (interval 90%: 29,2–58,6, P(≥ 50) = 0,21; necunoscutele limitate la 40,6–44,3), Bulgaria 43,0, Polonia 68,3;
   - calea de politici: 87,0 după 12 propuneri, 93,4 după 14 și 100 după 18;
   - `reproducere.html` recalculează v2.2 în browser din `analysis/v2/coduri_v2.json` și o compară cu rezultatul Python.
 - **Fișele de codare v2.2:** `analysis/v2/coding_sheet_v2_blank.csv` (pentru orice țară nouă), `coding_sheet_v2_RO_BG_PL_ai_assisted.csv` (completată; asistată de AI, preliminară) și `coding_sheet_v2_instructions.txt`. Se regenerează cu `python analysis/v2/export_fisa_codare_v2.py analysis/v2/coduri_v2.json analysis/v2`.

@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-03 · Verificare completă: cifre vechi rămase în documentele în română
+- **Analiza completă (RO).** Nota de început și secțiunea „Scorurile actualizate” dădeau încă 49,8 (I2 45,2, I3 48,4) și intervalul 39,7–58,8. Acum: 42,5 (I1 66,7 · I2 36,8 · I3 23,9), interval 29,2–58,6, P(≥ 50) = 0,21, limite 40,6–44,3. „46 de afirmații AMIF, 3 cu sursă” nu se putea reproduce; a fost înlocuit cu valoarea regulii corectate (Programul AMIF: 8 afirmații, 1 cu sursă). Linkul spre figura N5 RO, retrasă pentru că are nume de persoane, a fost înlocuit cu o notă.
+- **Analiza statistică (RO), H7.** Rândul din tabel și secțiunea H7 descriau încă simularea Dirichlet veche (P = 0,51); acum sunt traducerea versiunii în engleză (Sobol, ponderile ~87%, alegerea statisticilor ~9%). A fost adăugată și nota de metodologie din versiunea în engleză.
+- **Alte.** Documentul complet vechi din `docs/` (RO) are acum aceeași notă de document istoric ca varianta EN; pagina pentru juriu nu îl mai prezintă ca document curent; `recodare/README.md` trimite la fișele curente; ghidul de replicare RO dă și limitele necunoscutelor.
+
 ## 2026-12-03 · Indicatorii verificați după criteriile UNHCR *Building indicators* (scorurile nu se schimbă)
 - **Afirmații învechite corectate.** După verificarea surselor, România are două coduri necunoscute, licența și întârzierea S6 în INS TEMPO, cu limitele 40,6–44,3. În circa douăzeci de locuri scria încă „o singură necunoscută, licența recensământului”, iar în șase apăreau limitele vechi 35,1–36,0, inclusiv pe un slide din pitch-ul complet. Rândul S6 din analiza completă, din codebook și din pagina laboratorului numește acum INS TEMPO (POP105B), nu recensământul. Datele de valabilitate: 24 nov.–3 dec. 2026.
 - **Lista necunoscutelor completată.** `metodologie_v2.py` listează acum și sloturile D6 pe care nu le-am verificat: Bulgaria și Polonia au câte unul (S5 2024). Limitele îl includeau deja; se schimbă doar lista, nu scorurile, intervalele sau limitele.

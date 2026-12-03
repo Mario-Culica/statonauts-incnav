@@ -1,7 +1,7 @@
 # Analiza completă: EDA, statistică, machine learning și NLP
 **UNHCR Datathon 2026 · Statonauts (echipa 4) · IncNav – Data Dissemination · România**
 
-> **Structura indicatorilor.** Scorul vine din 3 indicatori: I1 Disponibilitate și găsire (D1, D7) 66,7 · I2 Format deschis și documentat (D2, D5, D6) 45,2 · I3 Actualitate și detaliu (D3, D4) 48,4. Analiza de mai jos lucrează pe cele 7 componente D1–D7; scorul de 49,8 e media lor. Diagnosticul (canal C1–C4, limbă C5) nu intră în scor.
+> **Structura indicatorilor.** Scorul vine din 3 indicatori: I1 Disponibilitate și găsire (D1, D7) 66,7 · I2 Format deschis și documentat (D2, D5, D6) 36,8 · I3 Actualitate și detaliu (D3, D4) 23,9. Scorul de 42,5 e media celor trei indicatori. Analiza de mai jos lucrează pe cele 7 componente D1–D7. Diagnosticul (canal C1–C4, limbă C5) nu intră în scor.
 
 Date accesate pe 24.11.2026. Totul se reconstruiește cu o singură comandă:
 ```bash
@@ -265,7 +265,8 @@ Pentru D7, asta e o dovadă directă: datele structurate există, dar nu sunt le
   - educație (sistem).
 - **Utilitate:** arată că documentele de politici (strategii) acoperă finanțare și acțiuni, nu indicatori statistici. Asta susține extensia Data Use (H6).
 
-![N5 RO](../analysis/nlp/N5_topicuri_ro.png)
+*Figura topicurilor pe corpusul românesc (N5 RO) nu e publicată: una dintre teme e formată din nume de persoane dintr-o listă de autori (vezi `DATE_BRUTE.md`).*
+
 ![N5 EN](../analysis/nlp/N5_topicuri_en.png)
 
 ---
@@ -305,12 +306,12 @@ Pentru D7, asta e o dovadă directă: datele structurate există, dar nu sunt le
 ### E-R. Recensământul 2021: INS publică totuși apatrizii (corecție)
 - **Sursa:** tabelul 1.18 (XLS), „Populația rezidentă după cetățenie”, are o coloană **„Apatrid”**.
 - **Ce conține:** **61 de persoane** (30 bărbați, 31 femei), pe macroregiuni și județe. **387 de celule** sunt ascunse cu „*” pentru confidențialitate, exact practica care lipsește din fișierele IGI.
-- **Corecție:** S6 primește nivelul 2 pe canalul „INS · recensământ”, deci D1 crește de la 50 la 67, iar D2 de la 17 la 25. D7 primește 0,5 la „INS publică”.
+- **Corecție:** apatrizii nu mai sunt notați ca nepublicați de INS: S6 intră în D1 și D2. Seria anuală completă e în INS TEMPO, matricea POP105B (vezi mai jos).
 - **Coerență (C12):** recensământul dă 61, UNHCR dă 316 pentru 2021, adică **de 5,2 ori mai mulți**. Conceptele diferă: recensământul folosește cetățenia autodeclarată, UNHCR evidența administrativă. IROSS documentează că recensămintele subestimează apatridia. Diferența nu e explicată în metadatele niciunei surse.
 
 ### E-D. Dizabilitatea (cerută explicit în Task Outline)
 - Am adăugat-o ca a cincea dimensiune la D4.
-- Nicio sursă națională despre persoanele strămutate nu oferă dezagregare pe dizabilitate, deci D4 scade de la 37,5 la 30.
+- Nicio sursă națională despre persoanele strămutate nu oferă dezagregare pe dizabilitate, deci dizabilitatea nu aduce puncte în D4.
 - Pentru replicare propunem setul scurt **Washington Group** drept standard.
 
 ### E-A. Accesibilitatea tehnică a PDF-urilor (`analysis/accesibilitate.py`)
@@ -347,19 +348,19 @@ Am rulat 12 căutări pe care le-ar face un utilizator și am notat poziția pri
 
 | D1 | D2 | D3 | D4 | D5 | D6 | D7 | Dimensiune |
 |---|---|---|---|---|---|---|---|
-| 67 | 25 | 67 (calculat 100, plafonat la D1) | 30 | 64 | 46 | 50 | **49,8** |
+| 83,3 | 18,9 | 33,3 | 14,4 | 58,3 | 33,3 | 50,0 | **42,5** |
 
-- D3 e plafonat la D1, ca în ODIN: actualitatea nu poate depăși disponibilitatea. Fără plafon, scorul ar fi 54,6.
-- Monte Carlo: P(high sau peste) = 0,50, cu intervalul 90% de [39,7; 58,8] (motorul aplicației, valoarea folosită peste tot; pipeline.py dă 58,9 cu alt generator aleator). Fără plafon: 0,68 și [41,5; 69,2]. Intervalul e de incertitudine metodologică, nu un interval de încredere statistic.
+- Indicatori: I1 66,7 · I2 36,8 · I3 23,9; scorul e media celor trei (`analysis/v2/rezultate_v2.json`).
+- Analiza de sensibilitate Sobol: interval 90% 29,2–58,6, P(scor ≥ 50) = 0,21; codurile necunoscute mută scorul doar între 40,6 și 44,3. Intervalul e de incertitudine metodologică, nu un interval de încredere statistic.
 - **Date noi (a doua recoltare):**
   - Eurostat **migr_pop1ctz** arată că INS transmite anual numărul de apatrizi (268–319; 297 la 1.1.2022), și îl publică în TEMPO (matricea POP105B, găsită la verificarea surselor din 3 decembrie 2026). Avem deci trei cifre oficiale (61 / 297 / 316) și o nouă verificare, C13 (INS vs INS).
   - **migr_resvalid** completează S4: 4.594 de permise valabile pentru refugiați și protecție subsidiară la finalul lui 2025.
   - **migr_asyunaa** adaugă minorii neînsoțiți.
   - **Demografia UNHCR** adaugă sexul și vârsta (grupe nestandard).
 - **La reîncercare** (01:22 UTC), site-urile IGI și fed.mai.gov.ro au răspuns cu 200. Erorile 502 au fost intermitente, deci D7 primește 0,5 la acces stabil. Au fost recuperate arhiva evaluărilor și documentele AMIF.
-- **Documentele AMIF:** 46 de afirmații statistice, doar 3 cu sursă.
+- **Documentele AMIF:** cu regula corectată, Programul Național AMIF 2021–2027 are 8 afirmații statistice, dintre care 1 cu sursă (Eurostat); raportul de performanță 2024 nu are niciuna (`5_EXTENSIE_BONUS.md`). Cifra anterioară (46 de afirmații, 3 cu sursă) nu se poate reproduce cu regula actuală și a fost înlocuită.
 - **Comitetul de Monitorizare AMIF:** UNHCR e membru, dar nicio organizație a refugiaților nu e.
-- Cu D3 plafonat, niciun indicator nu mai domină: ponderea lui D2 mișcă scorul cel mai mult (ρ = −0,55), apoi D4 (ρ = −0,45). Fără plafon, D3 ar domina (ρ = 0,72).
+- Ponderile celor trei indicatori explică aproximativ 87% din varianța scorului (Sobol); alegerea statisticilor, aproximativ 9%.
 
 ## Ce schimbă analiza în propunerea IncNav
 

@@ -1,6 +1,8 @@
 # Scenariul turului video al aplicației Statonauts (pentru cineva care o vede prima dată).
 # Fiecare scenă: capitol (eticheta din colț), pagina și o listă de pași (text subtitrare/narațiune + acțiune pe pagină).
 # Cifrele sunt cele din aplicație (verificate pe 28.11.2026); nu se inventează nimic aici.
+# ISTORIC: cifrele de mai jos (49,8) au fost înlocuite. Videoul final (scripts/video_final) nu folosește acest fișier.
+# Cifrele curente: 42,5; I1 66,7 · I2 36,8 · I3 23,9; interval 90% 29,2–58,6.
 
 SCENE = [
     ("Bun venit", "index.html", [
