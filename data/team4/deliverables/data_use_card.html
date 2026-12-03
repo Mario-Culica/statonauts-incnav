@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data Use · dimension card · Statonauts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap">
+<style>
+@page{size:A4;margin:0}
+:root{--ink:#193738;--muted:#5b7074;--green:#0b6f60;--dark:#103c3b;--mint:#b8e8cf;--line:#dce5e6;--tint:#eef5f3;--warm:#b45e3d}
+*{box-sizing:border-box}
+html,body{margin:0;background:#e9eeef;color:var(--ink);font:9.4pt/1.45 'Public Sans',system-ui,sans-serif}
+.page{width:210mm;min-height:297mm;margin:0 auto;background:#fff;display:flex;flex-direction:column}
+h1,h2,.big{font-family:Archivo,system-ui,sans-serif}
+header{background:var(--dark);color:#fff;padding:12mm 14mm 9mm}
+.kicker{font-size:7.6pt;font-weight:600;color:var(--mint);margin:0 0 3mm}
+h1{font-size:21pt;line-height:1.08;margin:0 0 3mm;font-weight:800}
+.q{font-size:10.4pt;line-height:1.45;color:#dbe9e6;margin:0;max-width:150mm}
+main{padding:8mm 14mm 6mm;flex:1}
+.figs{display:grid;grid-template-columns:repeat(4,1fr);gap:4mm;margin:0 0 7mm}
+.fig{border:1px solid var(--line);border-radius:3mm;padding:3.5mm 4mm 4mm}
+.fig .big{font-size:22pt;font-weight:800;line-height:1;color:var(--green)}
+.fig .name{font-weight:700;margin:2mm 0 .5mm;font-size:8.8pt}
+.fig .def{color:var(--muted);font-size:7.8pt;line-height:1.35;min-height:8mm}
+.meter{height:2.2mm;background:var(--tint);border-radius:2mm;margin-top:3mm;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--green);border-radius:2mm}
+.fig.low .big{color:var(--warm)} .fig.low .meter i{background:var(--warm)}
+.cols{display:grid;grid-template-columns:1.25fr 1fr;gap:8mm}
+h2{font-size:10.6pt;margin:0 0 2.5mm;color:var(--dark);font-weight:700}
+p{margin:0 0 2.6mm}
+table{border-collapse:collapse;width:100%;font-size:8.4pt}
+th{font-size:7.4pt;font-weight:600;color:var(--muted);text-align:left;padding:0 0 1.5mm;border-bottom:1px solid var(--line)}
+td{padding:2mm 0;border-bottom:1px solid var(--line);vertical-align:middle}
+td.n{text-align:right;font-variant-numeric:tabular-nums;width:12mm;font-weight:600}
+.dots{display:flex;gap:.8mm;flex-wrap:wrap;max-width:46mm}
+.dots b{width:2.2mm;height:2.2mm;border-radius:50%;background:var(--line)}
+.dots b.s{background:var(--green)}
+.legend{font-size:7.4pt;color:var(--muted);margin-top:2mm;display:flex;gap:4mm;align-items:center}
+.legend b{display:inline-block;width:2.2mm;height:2.2mm;border-radius:50%;margin-right:1mm;vertical-align:-.2mm}
+.box{background:var(--tint);border-radius:3mm;padding:4mm 4.5mm;margin-bottom:4mm}
+.box p:last-child,.box ul:last-child{margin-bottom:0}
+ul{margin:0 0 2.6mm;padding-left:4.2mm} li{margin:0 0 1.4mm}
+.missing{color:var(--muted);font-size:8.2pt}
+footer{padding:3mm 0 8mm;color:var(--muted);font-size:7.6pt;border-top:1px solid var(--line);margin:0 14mm}
+footer code,p code{font:7.6pt Consolas,monospace;background:#f2f5f6;padding:0 1mm;border-radius:1mm}
+@media screen{.page{margin:8mm auto;box-shadow:0 1px 3px rgba(0,0,0,.12)}}
+@media print{html,body{background:#fff}.page{height:297mm;overflow:hidden}}
+</style></head><body>
+<div class="page">
+<header>
+  <p class="kicker">IncNav · Data Use · bonus dimension · Romania pilot · Statonauts (Team 4)</p>
+  <h1>Figures reach policy.<br>Their sources do not.</h1>
+  <p class="q">Are statistics on forcibly displaced and stateless persons used in national policy, and can a reader trace where each figure comes from?</p>
+</header>
+<main>
+  <section class="figs" aria-label="Indicators for Romania">
+    <div class="fig"><div class="big">75%</div><div class="name">U · document-level use</div><div class="def">3 of 4 policy documents use at least one figure substantively</div><div class="meter"><i style="width:75%"></i></div></div>
+    <div class="fig low"><div class="big">25%</div><div class="name">U+ · strict variant</div><div class="def">1 of 4 documents also names the source</div><div class="meter"><i style="width:25%"></i></div></div>
+    <div class="fig low"><div class="big">12.5%</div><div class="name">U2 · source traceability</div><div class="def">3 of 24 statistical statements name a public source</div><div class="meter"><i style="width:12.5%"></i></div></div>
+    <div class="fig low"><div class="big">8.3%</div><div class="name">U3 · official statistics</div><div class="def">2 of 24 cite the national statistical system (INS 2, Eurostat 0)</div><div class="meter"><i style="width:8.3%"></i></div></div>
+  </section>
+  <div class="cols">
+    <section>
+      <h2>Statistical statements, by document</h2>
+      <table>
+        <thead><tr><th>Document (in force 2021–2030)</th><th>Statements</th><th class="n">Sourced</th></tr></thead>
+        <tbody>
+          <tr><td>National Immigration Strategy 2021–2024 (Annex 1)</td><td><div class="dots"><b></b></div></td><td class="n">0</td></tr>
+          <tr><td>National Immigration Strategy 2026–2030 (Annex 1)</td><td><div class="dots"><b class="s"></b><b class="s"></b><b class="s"></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div></td><td class="n">3</td></tr>
+          <tr><td>National AMIF Programme 2021–2027</td><td><div class="dots"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div></td><td class="n">0</td></tr>
+          <tr><td>AMIF performance report 2024</td><td class="missing">none</td><td class="n">0</td></tr>
+        </tbody>
+      </table>
+      <div class="legend"><span><b style="background:var(--green)"></b>names its source</span><span><b style="background:var(--line)"></b>no source</span></div>
+      <h2 style="margin-top:6mm">Reading for Romania</h2>
+      <ul>
+        <li>Most policy documents use figures (U 75%), but readers can rarely trace them: 3 of 24 statements name a source, and none cites Eurostat.</li>
+        <li>With one statement in the 2021–2024 annex, the two strategies cannot be compared over time.</li>
+      </ul>
+      <h2 style="margin-top:5mm">Limits</h2>
+      <ul>
+        <li>Four documents only; no composite score is given, because U1 and U4 are missing.</li>
+        <li>The extraction rule was corrected after a hand check showed the first rule counted responsibility fields (κ = 0); the corrected rule was tuned on the same 50 sentences, and the second coding was AI-assisted. These are illustrations until a fresh human-coded sample (lab task A) is done.</li>
+      </ul>
+    </section>
+    <section>
+      <div class="box">
+        <h2>Why this dimension</h2>
+        <p>Dissemination only matters if the published figures reach decisions. It reuses our evidence inventory, rule-based coding and document corpus, so it is the natural next step after Data Dissemination.</p>
+        <p><b>Boundary:</b> Dissemination asks whether a statistic is released usably; Data Use starts once a number is in a policy document. A fact is scored once per dimension.</p>
+      </div>
+      <h2>What counts</h2>
+      <p><b>Substantive use:</b> a number, rate or trend used to justify, target or monitor an action. A mention without a figure does not count, nor does a responsibility field (“Responsabil: MAI prin IGI”).</p>
+      <p class="missing"><b>Not computed:</b> U1 statistical grounding (statements per 10,000 words; needs word counts) and U4 monitoring link (targets with a quantified indicator and a named source; needs coding of targets).</p>
+    </section>
+  </div>
+</main>
+<footer>Details: <code>5_BONUS_EXTENSION.md</code> §1 and §6.1 · rules in <code>analysis/data_use_rules.py</code> · Statonauts · UNHCR Datathon 2026 “Counted in”</footer>
+</div>
+</body></html>
