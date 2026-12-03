@@ -372,6 +372,7 @@
       tl.fromTo($$('.su-dot', el), { scale: 0, transformOrigin: '50% 50%', transformBox: 'fill-box' }, { scale: 1, duration: 0.6, ease: 'back.out(2.5)' }, 1.6);
     },
     ind: function (tl, el) {
+      tl.fromTo($$('.ix-num', el), { scale: 1.45, opacity: 0, filter: 'blur(14px)', transformOrigin: '0% 60%' }, { scale: 1, opacity: 1, filter: 'blur(0px)', duration: 1.1, ease: 'expo.out' }, 0.25);
       tl.fromTo($$('.dc', el), { opacity: 0, x: 60 }, { opacity: 1, x: 0, duration: 0.8, stagger: 0.25, ease: 'power3.out' }, 0.4);
       $$('.dc', el).forEach(function (dc, d) {
         tl.fromTo($$('.cell', dc), { '--k': 0 }, { '--k': 1, duration: 0.7, stagger: 0.09, ease: 'power2.out' }, 0.9 + d * 0.45)
@@ -414,6 +415,7 @@
     proof: function (tl, el) { counts(tl, el, 0.6); tl.fromTo($$('.methods i', el), { opacity: 0, y: 10 }, { opacity: 1, y: 0, stagger: 0.07, duration: 0.4 }, 1.2); },
     bonus: function (tl, el) {},
     hook: function (tl, el) {
+      tl.fromTo('.gauge-num', { scale: 1.35, filter: 'blur(12px)' }, { scale: 1, filter: 'blur(0px)', duration: 1.2, ease: 'expo.out' }, 0.1);
       var o = { v: 0 }, g = $('#gVal'), n = $('#hookNum');
       tl.fromTo(g, { strokeDashoffset: CIRC }, { strokeDashoffset: CIRC * (1 - W.score / 100), duration: 2.2, ease: 'power3.out' }, 0.2)
         .to(o, { v: W.score, duration: 2.2, ease: 'power3.out', onUpdate: function () { n.textContent = f1(o.v); } }, 0.2)
@@ -512,10 +514,44 @@
     f.addEventListener('keydown', function (e) { if (e.key === 'Enter') openLive(LIVE[key]); });
   });
 
+  // ---------- stage effects: light sweep between slides, chapter card, 3D tilt ----------
+  var sweep = document.createElement('div'); sweep.id = 'sweep'; sweep.setAttribute('aria-hidden', 'true'); document.body.appendChild(sweep);
+  var flash = document.createElement('div'); flash.id = 'chapFlash'; flash.setAttribute('aria-hidden', 'true');
+  flash.innerHTML = '<b id="cfNum"></b><span id="cfName"></span>'; document.body.appendChild(flash);
+  var lastChap = null, firstSlide = true;
+  function stageFx(name) {
+    if (!hasG || reduced) return;
+    if (!firstSlide) gsap.fromTo(sweep, { xPercent: -120, opacity: 1 }, { xPercent: 260, duration: 0.95, ease: 'power2.inOut', onComplete: function () { gsap.set(sweep, { opacity: 0 }); } });
+    var c = CHAP[name];
+    if (c != null && lastChap != null && c !== lastChap) {
+      $('#cfNum').textContent = '0' + (c + 1); $('#cfName').textContent = CHN[c];
+      gsap.timeline().set(flash, { display: 'flex' })
+        .fromTo(flash, { opacity: 0 }, { opacity: 1, duration: 0.25 })
+        .fromTo('#cfNum', { yPercent: 60, opacity: 0 }, { yPercent: 0, opacity: 1, duration: 0.5, ease: 'expo.out' }, 0.05)
+        .fromTo('#cfName', { y: 30, opacity: 0, letterSpacing: '0.4em' }, { y: 0, opacity: 1, letterSpacing: '0.02em', duration: 0.6, ease: 'expo.out' }, 0.12)
+        .to(flash, { opacity: 0, duration: 0.35, delay: 0.55 })
+        .set(flash, { display: 'none' });
+    }
+    if (c != null) lastChap = c;
+    firstSlide = false;
+  }
+  if (hasG && !reduced && window.matchMedia('(hover: hover)').matches) {
+    $$('.bk, .ak, .shot, .ru, .tl, .qc').forEach(function (card) {
+      if (card.closest('.stage')) return;
+      card.addEventListener('pointermove', function (e) {
+        var r = card.getBoundingClientRect(), px = (e.clientX - r.left) / r.width - 0.5, py = (e.clientY - r.top) / r.height - 0.5;
+        gsap.to(card, { rotationY: px * 10, rotationX: -py * 10, transformPerspective: 900, duration: 0.4, ease: 'power2.out' });
+        card.style.setProperty('--gx', (px + 0.5) * 100 + '%'); card.style.setProperty('--gy', (py + 0.5) * 100 + '%');
+      });
+      card.addEventListener('pointerleave', function () { gsap.to(card, { rotationY: 0, rotationX: 0, duration: 0.6, ease: 'power3.out' }); });
+      card.classList.add('tilt');
+    });
+  }
+
   var current;
   function enter(el) {
     var name = el.dataset.anim;
-    window.__wowSlide = name; chapter(name);
+    window.__wowSlide = name; chapter(name); stageFx(name);
     window.dispatchEvent(new CustomEvent('wow:slide', { detail: { name: name } }));
     if (!hasG) return;
     if (current) current.progress(1).kill();
@@ -526,7 +562,7 @@
     if (ups.length) tl.fromTo(ups, { y: 36, opacity: 0 }, { y: 0, opacity: 1, duration: 0.9, stagger: 0.12, ease: 'power3.out' }, words.length ? 0.6 : 0.05);
     var kind = el.classList.contains('s-ind') ? 'ind' : el.classList.contains('s-tour') ? 'tour' : name;
     if (ANIM[kind]) ANIM[kind](tl, el);
-    $$('h2 em', el).forEach(function (e, i) { tl.call(decode, [e], 0.7 + i * 0.2); });
+    $$('h2 em', el).forEach(function (e, i) { tl.call(decode, [e], 0.7 + i * 0.2); tl.fromTo(e, { '--u': '0%' }, { '--u': '100%', duration: 0.9, ease: 'power3.inOut' }, 0.9 + i * 0.2); });
     if (reduced) tl.progress(1);
     current = tl;
   }
