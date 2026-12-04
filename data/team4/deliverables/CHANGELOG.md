@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-04 · Data Use pe documente noi (sarcina U, pregătită, necodată)
+- Regula Data Use a fost reglată pe strategiile naționale și documentele AMIF. Pentru un test în afara eșantionului am arhivat 6 documente publice noi (note de fundamentare pentru planul privind persoanele strămutate din Ucraina și rapoarte ale Avocatului Poporului; `data/team4/_evidenta/data_use_nou/`, cu SHA-256 în `manifest.csv`; DU03 exclus ca altă versiune a DU02). `analysis/validare/pregateste_data_use_nou.py` extrage toate frazele cu un termen de populație-țintă și o cifră (84, toate se codează) și ascunde decizia regulii până la blocarea sarcinii (`validare/date/cadru_esantionare_U.json` îngheață setul). În laborator: sarcina U; `calculeaza_validare.py` raportează acordul între codori și precizia/recall-ul regulii. Regula marchează 7 fraze ca statistice, 0 atribuite; până la codarea umană nu se raportează niciun rezultat.
+
 ## 2026-12-04 · Chestionarul de ponderi (pregătit, fără răspunsuri încă)
 - Ponderile indicatorilor determină circa 87% din incertitudine și sunt o convenție a echipei. `validare/ponderi.html` cere unui respondent să împartă 100 de puncte între I1, I2 și I3 (ordine aleatoare, fără valorile vreunei țări, fără date personale; membrii echipei separați). `analysis/v2/ponderi_elicitate.py` raportează ponderile medii și mediane cu intervale bootstrap, acordul (Kendall's W), scorurile României, Bulgariei și Poloniei cu ponderile primite și P(scor ≥ 50) când variază doar ponderile. Sub 5 respondenți din afara echipei, rezultatul e marcat „pilot”. Testat doar pe date sintetice; nu s-au strâns răspunsuri, deci nu se raportează niciun rezultat.
 

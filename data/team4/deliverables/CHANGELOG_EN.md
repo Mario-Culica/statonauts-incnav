@@ -2,6 +2,9 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 42.5, after the source check of 3 December 2026.*
 
+## 2026-12-04 · Data Use on new documents (task U, prepared, not coded)
+- The Data Use rule was tuned on the national strategies and the AMIF documents. For an out-of-sample test, 6 new public documents were archived (government explanatory notes on the plan for people displaced from Ukraine and reports of the Ombudsman; `data/team4/_evidenta/data_use_nou/`, SHA-256 in `manifest.csv`; DU03 left out as another version of DU02). `analysis/validare/pregateste_data_use_nou.py` takes every sentence with a target-population term and a digit (84, all coded) and hides the rule's decision until the task is locked (`validare/date/cadru_esantionare_U.json` freezes the set). In the lab: task U; `calculeaza_validare.py` reports coder agreement and the rule's precision and recall. The rule flags 7 sentences as statistical and 0 as attributed; no result is reported until people have coded them.
+
 ## 2026-12-04 · Weights survey (prepared, no answers yet)
 - The indicator weights drive about 87% of the uncertainty and are a team convention. `validare/ponderi.html` asks a respondent to share 100 points among I1, I2 and I3 (random order, no country values shown, no personal data; team members kept apart). `analysis/v2/ponderi_elicitate.py` reports the mean and median weights with bootstrap intervals, agreement (Kendall's W), the scores of Romania, Bulgaria and Poland under the elicited weights and P(score ≥ 50) when only the weights vary. Below 5 respondents outside the team the output is marked as a pilot. Tested on synthetic inputs only; no answers have been collected, so no result is reported.
 

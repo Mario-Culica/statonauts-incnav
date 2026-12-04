@@ -63,6 +63,8 @@
          guide: 'Read <b>the whole page</b> (the text below or the PDF, from the link). Add one row for <b>each statistical claim about a relevant population</b> (asylum seekers, refugees, temporary protection beneficiaries, stateless persons, migrants): the value, the year, the population and the other fields you can fill in. Same rules as A: no laws, sums of money, targets or calendar dates. If the page has no such claim, tick “none”. What the model extracted appears only after you lock the task.' },
     B: { t: 'B · Source attribution', sec: 30, prio: 3, why: 'Checks the Data Use indicator: do policy documents say where their figures come from?',
          guide: 'The question: <b>does the sentence say where the statistical information comes from</b>? Note: “Responsible: IGI” or “Funding: AMIF” are not statistical sources, they are roles. Also choose the <b>purpose</b> of the figure: context description, identifying a problem, justifying a measure, a target, monitoring, evaluation.' },
+    U: { t: 'U · Data Use on new documents', sec: 30, prio: 3, why: 'Tests the Data Use rule out of sample: five public Romanian policy documents it was never tuned on (government explanatory notes on the plan for people displaced from Ukraine, and reports of the Ombudsman). Every sentence that mentions a target population and contains a number is included, so the test shows what the rule misses as well as what it gets wrong.',
+         guide: 'Same question as B: <b>is it a statistical claim, and does it say where the figure comes from</b>? Many sentences contain only a law number, a date or a sum of money: choose “Not a statistical claim” for those. “Responsible: IGI” is a role, not a source. Some items are long because the PDF text runs on; judge the whole passage as one unit, as the rule does. What the automatic rule decided appears only after you lock the task.' },
     C: { t: 'C · Value extraction', sec: 55, prio: 4, why: 'Measures the correctness of the extracted values, years and populations, on relevant passages.',
          guide: 'For each statistical claim in the passage, fill in a row: the exact value, the year and reference period (not the document year), population, geography, unit, concept (stock, flow, cumulative) and the cited source. Add as many rows as needed. If the passage contains no statistical claim, tick “none”.' },
     D: { t: 'D · Comparability', sec: 40, prio: 5, why: 'Checks the comparability step of the coherence audit (D6): two figures can be compared numerically only if they measure the same thing.',
@@ -79,12 +81,12 @@
     F: { t: 'F · Findability (small pilot)', sec: 240, prio: 7, why: 'Direct, user-centred evidence for D7. It is a small pilot: team members do not represent all users.',
          guide: 'Press <b>Start</b>, search the internet for the requested information like an ordinary user (any search engine), then <b>Stop</b>. Note whether you succeeded, how many clicks, what you searched for, where you ended up, whether you understood the figure correctly and whether it can be downloaded.' }
   };
-  const ORDER = ['E', 'V', 'P', 'A', 'R', 'Q', 'K', 'B', 'C', 'D', 'G', 'F', 'I', 'O', 'X', 'Z', 'M'];
+  const ORDER = ['E', 'V', 'P', 'A', 'R', 'Q', 'K', 'B', 'U', 'C', 'D', 'G', 'F', 'I', 'O', 'X', 'Z', 'M'];
   const WORKLOADS = {
     minim: { t: 'minimum', d: '≈ 60–70 min: E (all 42 D1–D7 items) + A (30 passages)', n: { E: 42, A: 30 }, practice: true, calib: false, chal: false },
     esential: { t: 'essential', d: '≈ 2 h 50: E (42) + V (the per-statistic codes for Romania, 36) + P (the BG and PL pilot, 50) + A (60 passages): the critical validations', n: { E: 42, V: 36, P: 50, A: 60 }, practice: true, calib: true, chal: false },
-    recomandat: { t: 'recommended', d: '≈ 6 h, over several sessions: E 42, V 108, P 50, A 60, R 30 (whole pages), Q 14, K 35, B 30, D 20, C 8, G 6, F 6, I 30, O 3, X 20, Z 18, M 6', n: { E: 42, V: 108, P: 50, A: 60, R: 30, Q: 14, K: 35, B: 30, C: 8, D: 20, G: 6, F: 6, I: 30, O: 3, X: 20, Z: 18, M: 6 }, practice: true, calib: true, chal: false },
-    extins: { t: 'extended', d: '≈ 6 hours: all items, including the challenge set', n: { E: 999, V: 999, P: 999, A: 999, R: 999, Q: 999, K: 999, B: 999, C: 999, D: 999, G: 999, F: 999, I: 999, O: 999, X: 999, Z: 999, M: 999 }, practice: true, calib: true, chal: true }
+    recomandat: { t: 'recommended', d: '≈ 6 h 40, over several sessions: E 42, V 108, P 50, A 60, R 30 (whole pages), Q 14, K 35, B 30, U 84, D 20, C 8, G 6, F 6, I 30, O 3, X 20, Z 18, M 6', n: { E: 42, V: 108, P: 50, A: 60, R: 30, Q: 14, K: 35, B: 30, U: 84, C: 8, D: 20, G: 6, F: 6, I: 30, O: 3, X: 20, Z: 18, M: 6 }, practice: true, calib: true, chal: false },
+    extins: { t: 'extended', d: '≈ 6 hours: all items, including the challenge set', n: { E: 999, V: 999, P: 999, A: 999, R: 999, Q: 999, K: 999, B: 999, U: 999, C: 999, D: 999, G: 999, F: 999, I: 999, O: 999, X: 999, Z: 999, M: 999 }, practice: true, calib: true, chal: true }
   };
   const wlName = k => (WORKLOADS[k] && WORKLOADS[k].t) || k;
   const ITEMS = {}, REF = {};
@@ -146,7 +148,7 @@
     if (i.sarcina === 'V') return CRIT_V[i.id.split('-').pop()] || '';
     if ('KIOQXZM'.includes(i.sarcina) && i.criteriu) return L(i.criteriu);
     if (i.sarcina === 'E' || i.sarcina === 'P') return i.tip === 'statistica_canal' ? 'D1 and D2 · is the statistic published on this channel, and in what format?' : (i.componenta || '') + ' · ' + (i.element || '');
-    return { A: 'NLP · extraction precision (is it a statistical claim?)', R: 'NLP · recall (which claims are on the page?)', B: 'Data Use · source attribution', C: 'NLP · correctness of the extracted values', D: 'D6 · comparability of two figures', G: 'data protection · screening (practice tables)', F: 'D7 · findability, user test' }[i.sarcina] || '';
+    return { A: 'NLP · extraction precision (is it a statistical claim?)', R: 'NLP · recall (which claims are on the page?)', B: 'Data Use · source attribution', U: 'Data Use · new documents, out of sample', C: 'NLP · correctness of the extracted values', D: 'D6 · comparability of two figures', G: 'data protection · screening (practice tables)', F: 'D7 · findability, user test' }[i.sarcina] || '';
   }
   const OPT_HELP = {
     '0 nepublicat': 'you cannot find the statistic on this channel (after a careful search)',
@@ -214,7 +216,7 @@
       case 'A': return `<fieldset><legend>Is it a statistical claim about a relevant population?</legend>${opt('raspuns', ['Da', 'Nu', 'Nesigur'])}</fieldset>
         <fieldset data-if="raspuns=Nu"><legend>If not, why?</legend>${sel('motiv_nu', ['referință legală', 'responsabilitate administrativă', 'sumă de bani', 'țintă de politică fără date observate', 'dată calendaristică', 'alt număr (pagină, cod, telefon)', 'populație nerelevantă'])}</fieldset>
         <fieldset data-if="raspuns=Da"><legend>If yes</legend>${claimRow(0)}<label>is it clear enough? ${sel('claritate', ['clară', 'ambiguă'])}</label></fieldset>`;
-      case 'B': return `<fieldset><legend>Does the sentence say where the statistical information comes from?</legend>${opt('atribuire', ['Nicio sursă', 'Instituție menționată, sursa neclară', 'Publicație sau set de date identificabil', 'Sursă statistică exactă, verificabilă', 'Nesigur', 'Nu e o afirmație statistică'])}</fieldset>
+      case 'B': case 'U': return `<fieldset><legend>Does the sentence say where the statistical information comes from?</legend>${opt('atribuire', ['Nicio sursă', 'Instituție menționată, sursa neclară', 'Publicație sau set de date identificabil', 'Sursă statistică exactă, verificabilă', 'Nesigur', 'Nu e o afirmație statistică'])}</fieldset>
         <fieldset><legend>Role of the institution mentioned</legend>${sel('rol', ['sursa datelor', 'instituție responsabilă', 'instituție care implementează', 'finanțator', 'autoritate legală', 'nicio instituție'])}</fieldset>
         <fieldset><legend>Purpose of the figure</legend>${sel('scop', ['descriere de context', 'identificarea unei probleme', 'justificarea unei măsuri', 'stabilirea unei ținte', 'monitorizare', 'evaluare', 'altul'])}</fieldset>`;
       case 'R':
@@ -265,7 +267,7 @@
     if (i.sarcina === 'F' && f.dataset.sec) v.secunde = +f.dataset.sec;
     return v;
   }
-  function mainAnswered(i, v) { const m = { A: 'raspuns', B: 'atribuire', D: 'verdict', E: 'cod', F: 'reusit', K: 'cod', I: 'cod', O: 'cod', Q: 'cod', X: 'cod', Z: 'cod', M: 'cod' }[i.sarcina]; if (m) return !!v[m]; if (i.sarcina === 'C' || i.sarcina === 'R') return v.niciuna || (v.afirmatii || []).length > 0; if (i.sarcina === 'G') return ['celule_mici', 'suprimate', 'rotunjite'].every(k => v[k]); return true; }
+  function mainAnswered(i, v) { const m = { A: 'raspuns', B: 'atribuire', U: 'atribuire', D: 'verdict', E: 'cod', F: 'reusit', K: 'cod', I: 'cod', O: 'cod', Q: 'cod', X: 'cod', Z: 'cod', M: 'cod' }[i.sarcina]; if (m) return !!v[m]; if (i.sarcina === 'C' || i.sarcina === 'R') return v.niciuna || (v.afirmatii || []).length > 0; if (i.sarcina === 'G') return ['celule_mici', 'suprimate', 'rotunjite'].every(k => v[k]); return true; }
 
   function openTask(t, startAt) {
     curTask = t; curList = listFor(t);
@@ -318,11 +320,12 @@
       if ((t === 'V' || 'KIOQXZM'.includes(t)) && r && a.v && a.v.cod) isDiff = a.v.cod !== r.cod_ai;
       if (t === 'P' && r && a.v && a.v.cod) isDiff = r.nivel_ai != null ? String(a.v.cod)[0] !== String(r.nivel_ai) : a.v.cod !== r.cod_ai;
       if (t === 'A' && r && a.v) isDiff = (a.v.raspuns === 'Da') !== !!r.model_a_extras_afirmatie;
+      if (t === 'U' && r && a.v && a.v.atribuire && a.v.atribuire !== 'Nesigur') { const hs = a.v.atribuire !== 'Nu e o afirmație statistică'; isDiff = hs !== !!r.regula_statistica || (hs && ['Publicație sau set de date identificabil', 'Sursă statistică exactă, verificabilă'].includes(a.v.atribuire) !== !!r.regula_atribuita); }
       if (isDiff) diff++;
       rows += `<tr><td>${esc(i.id)}</td><td>${esc(mine)}</td><td>${esc(theirs)}</td><td class="${isDiff ? 'diff' : ''}">${isDiff ? 'different' : ''}</td></tr>`;
     }
     $('#tasks').hidden = true; $('#compare').hidden = false;
-    $('#compareBody').innerHTML = `<p>${ref ? 'Reference: ' + (t === 'E' ? 'the team coding' : t === 'P' || t === 'V' ? 'the preliminary, AI-assisted coding' : t === 'A' || t === 'R' ? 'the automatic extraction (nlp.py)' : 'the automatic classification') : 'There is no automatic reference for this task; the result is compared only between annotators.'} · obvious differences: <b>${diff}</b>. The full statistics are computed with <code>calculeaza_validare.py</code>. Stored values are shown in their original (Romanian) form.</p><table class="cmp"><tr><th>item</th><th>your answer</th><th>reference</th><th></th></tr>${rows}</table>`;
+    $('#compareBody').innerHTML = `<p>${ref ? 'Reference: ' + (t === 'E' ? 'the team coding' : t === 'P' || t === 'V' ? 'the preliminary, AI-assisted coding' : t === 'A' || t === 'R' ? 'the automatic extraction (nlp.py)' : t === 'U' ? 'the Data Use rule (data_use_rules.py)' : 'the automatic classification') : 'There is no automatic reference for this task; the result is compared only between annotators.'} · obvious differences: <b>${diff}</b>. The full statistics are computed with <code>calculeaza_validare.py</code>. Stored values are shown in their original (Romanian) form.</p><table class="cmp"><tr><th>item</th><th>your answer</th><th>reference</th><th></th></tr>${rows}</table>`;
   }
 
   /* ---------------- export / import ---------------- */
