@@ -2,6 +2,9 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 42.5, after the source check of 3 December 2026.*
 
+## 2026-12-04, 17:00 · Project book rebuilt from the current main
+- `Statonauts_IncNav_Data_Dissemination_complete_project_EN.pdf` is rebuilt from the current `main`: every English document re-rendered with the current print style, the four deliverables, the current pitch (30 slides) and the Data Use material. 234 pages; the cover gives Romania 42.5 (90% interval 29.2–58.6; I1 66.7 · I2 36.8 · I3 23.9). The “out of date” page is no longer needed. 35.5 now appears only where the changelog and the methodology audit describe the history.
+
 ## 2026-12-04 · Lab table and pitch screenshots brought up to the source check
 - **Lab** (`laborator.html`, “Statistic by statistic”): the S4 row still said “none (sent to Eurostat)”. It now gives the IGI press release of 17.07.2026 (one figure, 4,634 beneficiaries, text, no open licence, lag 10 days, regularity 0.5, no breakdowns), as coded in `coduri_v2.json`. Scores do not change.
 - **Pitch screenshots** (`deck/wow/img/`): nine app screenshots still showed 35.5 (Explorer, scenario studio, the scoring form, the Lab, the report builder, the Explorer's statistics table). They are recaptured from the current app, at the same size and on the same sections.
