@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-04 · Fișa Data Use în același format ca fișa dimensiunii
+- `DATA_USE_CARD.pdf` este acum generat din `DATA_USE_CARD.md` cu pagina de tipărire folosită pentru `1_DIMENSION_CARD.pdf` (o pagină A4, aceeași tipografie și același stil de tabel). Textul și cifrele nu se schimbă; verificate cu `analysis/statistica/U1_U4_data_use.json`. Varianta grafică anterioară se poate obține în continuare din `data_use_card.html`.
+
 ## 2026-12-04 · Diagnosticul de canal: S4 numărat ca publicare națională (48 → 49, decalaj 18 → 17)
 - Exploratorul codifica încă stocul persoanelor cu protecție (S4) ca nepublicat. După verificarea surselor, e acum o publicare text: comunicatul IGI din 17.07.2026 (nota 1, neprelucrabil, metadate 3 din 4 verificări: populația, data de referință, data publicării, fără licență; ocazional; întârziere 10 zile), în `explorer.js` și `cod/codare_echipa_RO_2026.csv`. Comunicatul e doar în română, iar cifra nu apare pe site-ul IGI în engleză (verificat 04.12.2026).
 - Recalculat cu motorul exploratorului: canalul național **49** (C1 62, C2 50, C3 54, C4 32; era 48), cel internațional 66 (neschimbat), decalaj **17** puncte (era 18). Sensibilitate: național 25–52 (era 25–50; „accent pe acces” dă acum 52, „ridicat”), decalaj 15–41 (era 17–41). Statistici publicate național: 8 din 13 (erau 7), deci diagnosticul de limbă e 0 din 8 (era 0 din 7). Scorul dimensiunii nu se schimbă (42,5): îl număra deja pe S4.

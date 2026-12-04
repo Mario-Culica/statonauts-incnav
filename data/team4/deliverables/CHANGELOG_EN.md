@@ -2,6 +2,9 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 42.5, after the source check of 3 December 2026.*
 
+## 2026-12-04 · Data Use card in the same layout as the Dimension card
+- `DATA_USE_CARD.pdf` is now rendered from `DATA_USE_CARD.md` with the print page used for `1_DIMENSION_CARD.pdf` (one A4 page, same type and table style). Text and figures unchanged; checked against `analysis/statistica/U1_U4_data_use.json`. The earlier designed layout can still be produced from `data_use_card.html`.
+
 ## 2026-12-04 · Channel diagnostic: S4 counted as a national release (48 → 49, gap 18 → 17)
 - The explorer still coded the stock of persons with protection (S4) as unpublished. Following the source check, it is now a text release: IGI press release of 17.07.2026 (score 1, not machine-readable, metadata 3 of 4 checks: population, reference date, publication date, no licence; occasional; delay 10 days), in `explorer.js` and `cod/codare_echipa_RO_2026.csv`. The release is in Romanian only, and the figure is not on IGI's English site (checked 04.12.2026).
 - Recomputed with the explorer engine: national channel **49** (C1 62, C2 50, C3 54, C4 32; was 48), international 66 (unchanged), gap **17** points (was 18). Sensitivity: national 25–52 (was 25–50; “focus on access” now gives 52, “high”), gap 15–41 (was 17–41). Nationally published statistics: 8 of 13 (was 7), so the language diagnostic is 0 of 8 (was 0 of 7). The dimension score is unchanged (42.5): it already counted S4.
