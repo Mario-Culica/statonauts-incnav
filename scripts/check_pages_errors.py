@@ -13,8 +13,7 @@ PAGES = ["index.html", "explorator.html", "laborator.html", "evaluare.html", "ci
          "harta3d.html", "harta3d.html?layer=an", "scenarii.html", "scenarii.html?plan=0:2027,11:2030", "compara.html", "compara.html?c=RO,RO12", "raport.html", "downloads.html", "informatie.html",
          "ua.html", "validare/index.html", "validare/utilizatori.html", "validare/adjudecare.html",
          "mentor/indicatori_explicati.html", "mentor/intalnire_mentor.html", "mentor/intalnire_mentor_complet.html",
-         "deck/en/index.html", "data/team4/analysis/app/index.html", "data/team4/notebooks/IncNav_Dissemination_Romania.html",
-         "data/team4/deliverables/evaluare_interna.html", "data/team4/deliverables/print.html?doc=1_DIMENSION_CARD.md"]
+         "deck/en/index.html", "data/team4/analysis/app/index.html", "data/team4/notebooks/IncNav_Dissemination_Romania.html", "data/team4/deliverables/print.html?doc=1_DIMENSION_CARD.md"]
 IGNORE = ("favicon.ico",)
 # Web fonts come from Google Fonts; when that third-party host refuses a request the page still works with the
 # fallback font, so these are reported as a note, not as a page problem (they made CI fail intermittently).

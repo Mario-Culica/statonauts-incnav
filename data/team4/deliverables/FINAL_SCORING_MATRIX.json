@@ -1,7 +1,7 @@
 {
   "source": "UNHCR Datathon 2026 - Counted in, official scoring sheet",
   "checked": "2026-11-28",
-  "note": "Weights per criterion only; questions are not weighted. Assessment ranges are team judgement, not official scores. Current method: v2.2 (1 Dec 2026), Romania 42.5 (90% interval 29.2-58.6), Bulgaria 43.0, Poland 68.3; values from analysis/v2/rezultate_v2.json. Score statements updated to v2.2 on 2026-12-01; v1 figures (Romania 49.8) are the baseline. Evidence checked on 2026-11-28.",
+  "note": "Weights per criterion only; questions are not weighted. Current method: v2.2 (1 Dec 2026), Romania 42.5 (90% interval 29.2-58.6), Bulgaria 43.0, Poland 68.3; values from analysis/v2/rezultate_v2.json. Score statements updated to v2.2 on 2026-12-01; v1 figures (Romania 49.8) are the baseline. Evidence checked on 2026-11-28.",
   "status_codes": {
     "met": "direct evidence",
     "partial": "met with stated limitations",
@@ -13,14 +13,6 @@
       "id": "1",
       "name": "Conceptual validity and coherence",
       "weight": 25,
-      "before": [
-        18,
-        21
-      ],
-      "now": [
-        20,
-        23
-      ],
       "questions": [
         {
           "id": "1.1",
@@ -51,14 +43,6 @@
       "id": "2",
       "name": "Methodological robustness and limitations",
       "weight": 35,
-      "before": [
-        24,
-        28
-      ],
-      "now": [
-        27,
-        31
-      ],
       "questions": [
         {
           "id": "2.1",
@@ -148,14 +132,6 @@
       "id": "3",
       "name": "Reproducibility and scalability",
       "weight": 20,
-      "before": [
-        14,
-        16
-      ],
-      "now": [
-        17,
-        19
-      ],
       "questions": [
         {
           "id": "3.1",
@@ -201,14 +177,6 @@
       "id": "4",
       "name": "Clarity and presentation",
       "weight": 20,
-      "before": [
-        14,
-        17
-      ],
-      "now": [
-        15,
-        18
-      ],
       "questions": [
         {
           "id": "4.1",
@@ -239,14 +207,6 @@
       "id": "bonus",
       "name": "Extension to additional dimensions",
       "weight": 5,
-      "before": [
-        3,
-        4
-      ],
-      "now": [
-        3,
-        4
-      ],
       "questions": [
         {
           "id": "B.1",

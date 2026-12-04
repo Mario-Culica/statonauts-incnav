@@ -21,7 +21,7 @@ PAGES = ["index.html", "explorator.html", "laborator.html", "evaluare.html", "ci
          "politici.html", "incnavx.html", "pilot.html", "reproducere.html", "audit.html", "juriu.html",
          "recodare.html", "ua.html", "validare/utilizatori.html", "validare/index.html",
          "mentor/indicatori_explicati.html", "mentor/intalnire_mentor.html",
-         "data/team4/analysis/app/index.html", "data/team4/deliverables/evaluare_interna.html"]
+         "data/team4/analysis/app/index.html"]
 
 ro = V2["tari"]["RO"]
 f1 = lambda x: f"{x:.1f}"

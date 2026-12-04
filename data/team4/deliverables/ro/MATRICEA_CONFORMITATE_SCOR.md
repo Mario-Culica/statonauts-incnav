@@ -75,15 +75,3 @@ Stare: ✅ îndeplinit, cu dovadă directă · ◐ îndeplinit, cu limite declar
 ## Verificarea finală pe grilă după metodologia v2 (30 nov. 2026)
 
 Vezi `GHID_JURIU.md` §5 (actualizat pentru v2.2, 1 dec. 2026): fiecare subcriteriu oficial cu motivul concret pentru care am putea încă pierde puncte, dovezile și remediul. Cel mai mare risc: fiabilitatea între codori nu e stabilită. Codurile v2 pe statistică sunt extrase cu AI și trebuie verificate în sarcina V.
-
-## Evaluare prudentă (judecata echipei, nu un scor oficial)
-
-Sunt estimările noastre prudente despre cum ar putea nota un evaluator exigent. Nu sunt predicții, iar notarea organizatorilor poate fi diferită.
-
-| Criteriu | Înainte de audit (27.11) | După audit (28.11) | Acum (04.12) | Ce l-ar ridica |
-|---|---|---|---|---|
-| Validitate conceptuală (25) | 18–21 | 20–23 | 21–23 | revizuirea S1–S7 de către un expert; o frază despre granița D1/Production în prezentare |
-| Robustețe metodologică (35) | 24–28 | 27–31 | 28–31 | două codări umane independente (sarcina E) și validarea NLP |
-| Reproductibilitate și scalabilitate (20) | 14–16 | 17–19 | 17–19 | verificarea umană a codărilor pilot pentru Bulgaria și Polonia |
-| Claritate și prezentare (20) | 14–17 | 15–18 | 16–18 | repetiție cronometrată (figura H1 e acum în prezentare) |
-| Bonus (5) | 3–4 | 3–4 | 3–4 | un indicator Data Use validat uman |
