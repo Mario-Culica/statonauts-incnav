@@ -10,7 +10,7 @@ python -m playwright install chromium
 python scripts/book/build_book.py
 ```
 
-It takes about 5–10 minutes. It starts `validare/server.py` on port 8770 if it is not already running, renders every document through `data/team4/deliverables/print.html`, exports the pitch (`deck/wow`) slide by slide, and assembles the book. The result goes to `build/book/` and is copied to `data/team4/deliverables/`.
+It takes about 5–10 minutes. It starts `validare/server.py` on port 8770 if it is not already running, renders every document through `data/team4/deliverables/print.html` and assembles the book. The book holds the finished documents only: the pitch, the changelog and the team's working guides are left out (the pitch is exported slide by slide only if a part lists `PITCH`). The result goes to `build/book/` and is copied to `data/team4/deliverables/`.
 
 Faster runs:
 

@@ -10,7 +10,8 @@ The documents are rendered through data/team4/deliverables/print.html, served by
 on http://localhost:8770 (started here if it is not already running).
 
 Output: build/book/Statonauts_IncNav_Data_Dissemination_complete_project_EN.pdf, copied to
-data/team4/deliverables/. The pitch export is also written to build/book/Statonauts_pitch_EN.pdf.
+data/team4/deliverables/. The book holds the finished documents only: the pitch, the changelog and the team's
+working guides are not part of it. Add ("Pitch slides", "PITCH") to a part to export the pitch into the book again.
 To edit the book, edit the Markdown documents (or the PARTS list below) and run the script again.
 The cover figures are read from data/team4/analysis/v2/rezultate_v2.json, so they follow the results.
 """
@@ -68,8 +69,8 @@ PARTS = [
       ("Codebook", D + "CODEBOOK.md"),
       ("Indicator metadata sheets", D + "INDICATOR_METADATA.md"),
       ("Reproducibility report", D + "REPRODUCIBILITY_REPORT.md")]),
-    ("5", "Pitch", "The 15-minute presentation, one slide per page.",
-     [("Pitch slides", "PITCH")]),
+    ("5", "The application", "Every page and feature of the web application, with a screenshot and what it does.",
+     [("The application: a guided tour", D + "APP_GUIDE_EN.md")]),
     ("6", "Bonus: other IncNav dimensions", "Data Use (piloted), Meaningful Participation, Data Production, Governance, Financing.",
      [("Bonus extension", D + "5_BONUS_EXTENSION.md"),
       ("Data Use card", D + "DATA_USE_CARD.pdf")]),
@@ -78,17 +79,12 @@ PARTS = [
       ("Onboarding a new country", D + "ONBOARDING_NEW_COUNTRY.md")]),
     ("8", "IncNav-X: research extension", "From published statistics to effective statistical inclusion: knowledge graph, invisibility index, adversarial audit, user-centric retrieval, digital twin, continuous observatory.",
      [("IncNav-X: documentation", D + "INCNAVX_EN.md"),
-      ("IncNav-X: literature, originality, hypotheses", D + "INCNAVX_RESEARCH_EN.md"),
-      ("IncNav-X: presentation materials", "deck/INCNAVX_PITCH_EN.md")]),
-    ("9", "Review, compliance and open work", "How each scoring question is met, the answers to hard questions, what can still lose points, and the human validation still to do.",
+      ("IncNav-X: literature, originality, hypotheses", D + "INCNAVX_RESEARCH_EN.md")]),
+    ("9", "Review and open work", "Where each question of the Task Outline is answered, the answers to hard questions, and the validation still to do.",
      [("Guide for the jury: where each criterion is answered", D + "JURY_GUIDE_SCORING_MAP.md"),
       ("Scoring compliance matrix", D + "FINAL_SCORING_MATRIX.md"),
       ("Jury defence", D + "JURY_DEFENCE.md"),
-      ("Point-loss register", D + "POINT_LOSS_REGISTER.md"),
-      ("Outstanding validation", D + "OUTSTANDING_VALIDATION.md"),
-      ("Human validation: start here", "START_HERE_HUMAN_VALIDATION_EN.md"),
-      ("Human tasks: detailed guide", "HUMAN_TASKS_START_HERE_EN.md"),
-      ("Changelog", D + "CHANGELOG_EN.md")]),
+      ("Outstanding validation", D + "OUTSTANDING_VALIDATION.md")]),
 ]
 ONE_PAGE = {"1_DIMENSION_CARD.md", "2_METHODOLOGICAL_RATIONALE.md"}
 CHART_LIST = [("H1_subpopulatie.png", "H1 · The IGI open-data asylum sheet follows Ukrainian applications, not the total"),
@@ -121,10 +117,12 @@ def ensure_server():
 
 
 def launch(p):
-    try:
-        return p.chromium.launch(headless=True)
-    except Exception:
-        return p.chromium.launch(channel="msedge", headless=True)  # Windows without a downloaded Chromium
+    for ch in (None, "chrome", "msedge"):  # downloaded Chromium, else an installed Chrome or Edge
+        try:
+            return p.chromium.launch(headless=True, channel=ch) if ch else p.chromium.launch(headless=True)
+        except Exception:
+            continue
+    raise SystemExit("no Chromium, Chrome or Edge found for Playwright")
 
 
 def render_docs(p, sources):
@@ -137,6 +135,8 @@ def render_docs(p, sources):
     try:
         for src in sources:
             shutil.copyfile(P(src), os.path.join(tmp, os.path.basename(src)))
+        if os.path.isdir(P(D, "app_guide")):  # screenshots used by APP_GUIDE_EN.md
+            shutil.copytree(P(D, "app_guide"), os.path.join(tmp, "app_guide"), dirs_exist_ok=True)
         b = launch(p)
         pg = b.new_page()
         for src in sources:
@@ -219,7 +219,8 @@ def main():
                 print("rendering documents")
                 render_docs(p, md)
             pitch = os.path.join(BUILD, "Statonauts_pitch_EN.pdf")
-            if not (a.skip_pitch or a.only_assemble) or not os.path.exists(pitch):
+            wants_pitch = any(src == "PITCH" for _, _, _, items in PARTS for _, src in items)
+            if wants_pitch and (not (a.skip_pitch or a.only_assemble) or not os.path.exists(pitch)):
                 print("exporting the pitch")
                 pitch = export_pitch(p)
 
@@ -280,7 +281,7 @@ def main():
             toc = fitz.open(html_pdf(p, f"""<div class="pg" style="padding:13mm 24mm 18mm">
 <div style="font:800 26pt sans-serif;margin-bottom:4mm">Contents</div>
 <table style="width:100%;border-collapse:collapse">{trs}</table>
-<div style="margin-top:4mm;font-size:9pt;color:#4F656C;line-height:1.5">The interactive application (explorer, map, simulator, in-browser reproduction, automated checks, IncNav-X) runs from the code repository; see Part 4. All sources are public; every figure traces to the evidence register and its SHA-256 fingerprints.</div>
+<div style="margin-top:4mm;font-size:9pt;color:#4F656C;line-height:1.5">The interactive application (explorer, map, simulator, in-browser reproduction, automated checks, IncNav-X) runs from the code repository; Part 5 shows every page, and Part 4 how to run it. All sources are public; every figure traces to the evidence register and its SHA-256 fingerprints.</div>
 </div>""", "contents"))
             if toc.page_count != 1:
                 print("warning: the contents page runs to", toc.page_count, "pages")

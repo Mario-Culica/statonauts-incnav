@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-04 · Cartea proiectului: turul ghidat al aplicației
+- `APP_GUIDE_EN.md` nou, cu 30 de capturi de ecran (`deliverables/app_guide/`, făcute pe 4.12.2026, în engleză): funcțiile comune tuturor paginilor (limbi, căutare rapidă, scurtături, ajutoare de citire, asistentul) și fiecare pagină a aplicației, în ordinea meniului, cu ce face. Este partea 5 a cărții proiectului (180 de pagini).
+- `data/provenance.json`: amprentele SHA-256 ale `1_DIMENSION_CARD.md`, `3_FULL_ANALYSIS_EN.md` și `4_REPLICATION.md` actualizate după schimbarea canalului (49, decalaj 17); pagina de reproducere trece din nou 4 din 4 verificări.
+
+## 2026-12-04 · Cartea proiectului: doar documentele finale
+- `Statonauts_IncNav_Data_Dissemination_complete_project_EN.pdf` e refăcută fără pitch, notele de prezentare IncNav-X, jurnalul de modificări, registrul de riscuri de punctaj și cele două ghiduri pentru sarcinile umane: 159 de pagini în 8 părți (erau 234). Lista părților e în `scripts/book/build_book.py`. Documentele în engleză au fost verificate cu instrumentele de igienă a textului: niciun caracter Unicode ascuns, densitate de stil AI scăzută în toate 23, deci niciun text nu a fost rescris; PDF-ul nu are metadate AI sau C2PA.
+
 ## 2026-12-04 · Fișa Data Use în același format ca fișa dimensiunii
 - `DATA_USE_CARD.pdf` este acum generat din `DATA_USE_CARD.md` cu pagina de tipărire folosită pentru `1_DIMENSION_CARD.pdf` (o pagină A4, aceeași tipografie și același stil de tabel). Textul și cifrele nu se schimbă; verificate cu `analysis/statistica/U1_U4_data_use.json`. Varianta grafică anterioară se poate obține în continuare din `data_use_card.html`.
 

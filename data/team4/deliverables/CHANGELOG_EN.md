@@ -2,6 +2,13 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 42.5, after the source check of 3 December 2026.*
 
+## 2026-12-04 · Project book: a guided tour of the application
+- New `APP_GUIDE_EN.md` with 30 screenshots (`deliverables/app_guide/`, taken on 4 Dec 2026 in English): the features on every page (languages, quick search, shortcuts, reading aids, the assistant) and every page of the app, in menu order, with what it does. It is Part 5 of the project book (180 pages).
+- `data/provenance.json`: the SHA-256 fingerprints of `1_DIMENSION_CARD.md`, `3_FULL_ANALYSIS_EN.md` and `4_REPLICATION.md` brought up to date after the channel change (49, gap 17); the reproduction page again passes 4 of 4 checks.
+
+## 2026-12-04 · Project book: finished documents only
+- `Statonauts_IncNav_Data_Dissemination_complete_project_EN.pdf` is rebuilt without the pitch, the IncNav-X presentation notes, the changelog, the point-loss register and the two human-task guides: 159 pages in 8 parts (was 234). `scripts/book/build_book.py` lists the new parts. The English documents were checked with the text-hygiene tools: no hidden Unicode characters, AI-style density low in all 23, so no text was rewritten; the PDF carries no AI or C2PA metadata.
+
 ## 2026-12-04 · Data Use card in the same layout as the Dimension card
 - `DATA_USE_CARD.pdf` is now rendered from `DATA_USE_CARD.md` with the print page used for `1_DIMENSION_CARD.pdf` (one A4 page, same type and table style). Text and figures unchanged; checked against `analysis/statistica/U1_U4_data_use.json`. The earlier designed layout can still be produced from `data_use_card.html`.
 
