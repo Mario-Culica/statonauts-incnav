@@ -174,11 +174,11 @@
 <!-- Two channels -->
 <section data-anim="channels" class="s-channels">
   <p class="kicker a-up">The same 13 statistics, two doors</p>
-  <h2 class="a-up">A mayor at home sees <em class="warm">48</em>. An analyst in Luxembourg sees <em>66</em>.</h2>
+  <h2 class="a-up">A mayor at home sees <em class="warm">49</em>. An analyst in Luxembourg sees <em>66</em>.</h2>
   <div id="chChart" class="chart"></div>
   <div class="legend a-up"><span><i class="sw warm"></i>National portals (IGI, INS, data.gov.ro)</span><span><i class="sw cool"></i>Eurostat and UNHCR</span></div>
-  <p class="note a-up">Nationally, only 7 of the 13 statistics are officially published, 3 are machine-readable, and 6 of 19 breakdowns exist. The data are not missing: they leave the country before they reach home.</p>
-  <aside class="notes">6:05–6:30. The diagnostic, not a second score. Same 13 statistics, scored once on Romanian sites and once at Eurostat and UNHCR. Availability, format, timeliness, disaggregation: home loses on every one. The biggest gap is format and metadata: 52 against 100.</aside>
+  <p class="note a-up">Nationally, only 8 of the 13 statistics are officially published, 3 are machine-readable, and 6 of 19 breakdowns exist. The data are not missing: they leave the country before they reach home.</p>
+  <aside class="notes">6:05–6:30. The diagnostic, not a second score. Same 13 statistics, scored once on Romanian sites and once at Eurostat and UNHCR. Availability, format, timeliness, disaggregation: home loses on every one. The biggest gap is format and metadata: 50 against 100.</aside>
 </section>
 
 <!-- Information that reaches people -->
@@ -253,6 +253,19 @@
   </div>
   <div class="chat a-up"><p class="qq">“What data exist for Timiș?”</p><p class="aa"><b>3 of 5</b> official facts are published. IGI centre Timișoara, 250 places · Ukrainians at ANOFM 644 · Temporary-protection beneficiaries in the county: <i>not published</i>.</p></div>
   <aside class="notes">9:15–9:45. Live demo, 30 seconds: open the assistant and ask “What data exist for Timiș?”. Point out that every figure has its source, and where nothing exists it says “not published” instead of inventing. The codes are labelled AI-assisted everywhere they appear.</aside>
+</section>
+
+<!-- The assistant, live -->
+<section data-anim="t_ai" class="s-tour">
+  <div class="tour-wrap">
+  <div class="tour-l">
+    <p class="kicker a-up">The Statonaut AI Assistant <span class="live-hint">Click the map to open it live</span></p>
+    <h2 class="a-up">Ask in plain words: <em>every answer comes with its source.</em></h2>
+    <ul class="feat"><li><b>Only verified data</b>It answers from the project's result files and says “not published” where nothing exists, instead of guessing.</li><li><b>It acts in the app</b>Flies the 3D map to a county, switches the country in the Explorer, ticks proposals and recomputes the score with the same engine.</li><li><b>Speaks and listens</b>Voice questions and spoken answers, in English or Romanian, through the browser.</li><li><b>Nothing leaves the browser</b>No API keys and no server: the questions are sent nowhere.</li></ul>
+  </div>
+  <div class="stage"><figure class="shot main"><div class="bar"><i></i><i></i><i></i><span>harta3d</span></div><div class="pic"><img src="img/ai-timis.jpg" alt="The assistant answers what data exist for Timiș, with sources" loading="eager"></div></figure><figure class="shot back"><div class="bar"><i></i><i></i><i></i><span>index</span></div><div class="pic"><img src="img/ai-channel.jpg" alt="The assistant explains the channel gap, 49 against 66" loading="eager"></div></figure></div>
+  </div>
+  <aside class="notes">About 20 seconds. Click the map screen to open it live and ask “What data exist for Timiș?”. The answer lists the published facts with their sources and marks the county count of protected people as not published. Then say: it runs in the browser, with no keys and no server, so nothing is sent anywhere.</aside>
 </section>
 
 <!-- Proof -->
@@ -331,6 +344,35 @@
   <div id="scChart" class="chart"></div>
   <p class="foot a-up"><b class="big-inline" id="n31">0</b> EU and EEA countries computed automatically on the international channel, from 10 Eurostat tables and the UNHCR API, for 2022–2026. The national channel is coded once a year with the same sheet, in the app. Bulgaria and Poland: preliminary, AI-assisted coding, to be checked by a person.</p>
   <aside class="notes">11:30–11:55. The international channel runs by itself for 31 countries from Eurostat and the UNHCR API. The national channel is coded once a year with the same sheet, directly in the app. Demo, if time: switch the country and the year in the Explorer.</aside>
+</section>
+
+<!-- Feasible and accessible -->
+<section data-anim="feasible" class="s-proof">
+  <p class="kicker a-up">Feasible for any office, open to anyone</p>
+  <h2 class="a-up">Public sources, a browser, a few hours: <em>no account, no server, no installation.</em></h2>
+  <div class="tiles">
+    <div class="tl a-up"><b>2.5–4 h</b><span>per country for one coder: the six-statistic sheet and a step-by-step guide</span></div>
+    <div class="tl a-up"><b>0</b><span>accounts needed: every source is public and searched without logging in</span></div>
+    <div class="tl a-up"><b>1</b><span>command runs the whole app from a copy of the repository, offline</span></div>
+    <div class="tl a-up"><b>3</b><span>languages: menus and main pages in English, Romanian and Ukrainian, and a page for refugees in Ukrainian</span></div>
+  </div>
+  <div class="methods a-up" aria-label="Accessibility"><i>Any browser, no installation</i><i>Keyboard: skip link, Ctrl K, / for the assistant</i><i>Respects reduced motion</i><i>Dark mode</i><i>Voice questions and answers</i><i>One-page printable brief</i><i>Tables as CSV and JSON</i><i>Daily source check, automatic</i></div>
+  <p class="note a-up">The score sheet, the scorer and the guide are the same for every country; the international channel is recomputed automatically. What it takes is one person who knows where the national sources are, and a second person to check the codes.</p>
+  <aside class="notes">About 20 seconds. This answers “is it realistic?”. A statistics office or an NGO can score a country in an afternoon with public sources only. The app is plain web pages: it opens in any browser, works offline from a copy, and reads in three languages. Keep it short and move to the proposals.</aside>
+</section>
+
+<!-- Limitations -->
+<section data-anim="limits" class="s-proof s-limits">
+  <p class="kicker a-up">Limitations, stated openly</p>
+  <h2 class="a-up">“Low” in 79% of weightings. <em>The exact decimal is not settled yet.</em></h2>
+  <div class="tiles">
+    <div class="tl a-up"><b>AI</b><span>The codes per statistic were extracted with AI help and are not yet checked by two independent people (Lab task V).</span></div>
+    <div class="tl a-up"><b>0.66–0.87</b><span>Sobol total effect of the weights in the three countries: they are a normative choice and drive most of the uncertainty.</span></div>
+    <div class="tl a-up"><b>6</b><span>statistics, chosen by us: the second largest source of uncertainty. An EGRISS or UNHCR statistician should review the list.</span></div>
+    <div class="tl a-up"><b>BG · PL</b><span>Bulgaria and Poland are preliminary, AI-assisted codes, still to be checked by a person.</span></div>
+  </div>
+  <p class="note a-up">Small samples (22 months for the monthly tests), so we used exact and non-parametric tests. Eurostat values are rounded and can be revised: the results hold at the extraction date. Eight countries have no matching dataset on data.europa.eu.</p>
+  <aside class="notes">About 20 seconds. Say it before the jury asks. Romania stays below 50 in 79% of the weightings, but the exact value depends on two choices we made, the weights and the six statistics, and on codes that a second person still has to check. Everything needed for that check is already in the Lab.</aside>
 </section>
 
 <!-- Path -->

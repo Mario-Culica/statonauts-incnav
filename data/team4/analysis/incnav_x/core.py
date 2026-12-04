@@ -181,7 +181,7 @@ def stage_values(T, s, n, u, users=USERS, lang_ok=None):
     The stages are conjunctive: a task that fails at A cannot go on to F. The 0.5 values come from "partial" or unknown codes."""
     st = T["statistici"][s]; prof = users[u]
     if lang_ok is None:
-        lang_ok = T.get("limba_straina", 0.0)  # C5: statistics also published in Ukrainian or English (Romania: 0 of 7)
+        lang_ok = T.get("limba_straina", 0.0)  # C5: statistics also published in Ukrainian or English (Romania: 0 of 8)
     rel = [st] + ([st["full"]] if st.get("full") else [])
 
     def best(q):  # the best publication for property q, weighted by coverage (as in v2.2)

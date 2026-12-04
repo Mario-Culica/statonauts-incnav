@@ -61,7 +61,7 @@ Cursul din cadrul datathonului (S. Fierăscu, *From Counting People to Making Pe
 | T | formatul și licența sunt o componentă slabă (D2 = 18,9): 3 din 6 statistici au un fișier structurat, dar fișierul de azil acoperă 38,5% din solicitanți, iar cel de protecție temporară 0% din stoc; deciziile sunt doar în PDF; erori 502 intermitente pe site-ul IGI | frânează |
 | S | foaia deschisă de azil acoperă doar ucrainenii, fără să o spună (20 din 22 de luni); aceeași cifră a protecției temporare e „cumulat” la IGI și „stoc” la Eurostat; apatrizi 61 vs 297 | **cel mai puternic** |
 | O | Programul statistic național 2025 fixează ca obiectiv IGI „transmiterea către Eurostat”, cu doar un comunicat pentru public; niciun link de pe pagina IGI către propriile seturi; niciun calendar | **puternic** |
-| L | licență deschisă pe data.gov.ro, dar site-ul IGI declară doar „Copyright”; celule mici publicate neprotejate; 0 din 7 statistici naționale în ucraineană sau engleză | parțial |
+| L | licență deschisă pe data.gov.ro, dar site-ul IGI declară doar „Copyright”; celule mici publicate neprotejate; 0 din 8 statistici naționale în ucraineană sau engleză | parțial |
 
 Din 16 fluxuri de date documentate, 3 structurate merg de la IGI și INS la Eurostat și UNHCR, 6 ajung la public în România (3 dintre ele incomplete sau nedocumentate) și unul rămâne intern. Harta interactivă e în `metodologie.html#fluxuri`; aliații posibili pentru fiecare propunere (Grupul național de lucru pentru date, o taxonomie comună de tip CIVITAS, un Living Lab cu organizații conduse de refugiați) sunt în `politici.html#propuneri`.
 

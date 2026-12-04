@@ -41,7 +41,7 @@
   })();
 
   // ---------- 3 · channels ----------
-  var CH = [['C1 Availability', 54, 69], ['C2 Format and metadata', 52, 100], ['C3 Timeliness', 54, 69], ['C4 Disaggregation', 32, 58]];
+  var CH = [['C1 Availability', 62, 69], ['C2 Format and metadata', 50, 100], ['C3 Timeliness', 54, 69], ['C4 Disaggregation', 32, 58]];
   function svgEl(tag, attrs, parent) { var e = document.createElementNS(NS, tag); for (var k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
   (function () {
     var w = 1500, rowH = 108, h = CH.length * rowH, L = 380, R = 110, bw = w - L - R;
@@ -535,7 +535,7 @@
     $$('.draw', el).forEach(function (p) { var L = p.getTotalLength ? p.getTotalLength() || 2000 : 2000; tl.fromTo(p, { strokeDasharray: L, strokeDashoffset: L }, { strokeDashoffset: 0, duration: dur || 1.4, ease: 'power2.inOut', onComplete: function () { p.style.strokeDasharray = ''; } }, at); });
   }
 
-  var CHAP = { hook: 0, journey: 0, people: 0, method: 0, basket: 0, ind1: 0, ind2: 0, ind3: 0, anatomy: 0, rules: 0, sure: 0, lab: 0, channels: 0, levels: 1, detective: 1, map: 1, lang: 1, frontier: 2, ai: 2, proof: 2, app: 2, t_eval: 2, t_explorer: 2, t_report: 2, scale: 2, path: 3, ask2: 3, monday: 3, close: 3 };
+  var CHAP = { hook: 0, journey: 0, people: 0, method: 0, basket: 0, ind1: 0, ind2: 0, ind3: 0, anatomy: 0, rules: 0, sure: 0, lab: 0, channels: 0, levels: 1, detective: 1, map: 1, lang: 1, frontier: 2, ai: 2, proof: 2, app: 2, t_ai: 2, t_eval: 2, t_explorer: 2, t_report: 2, scale: 2, feasible: 2, limits: 2, path: 3, ask2: 3, monday: 3, close: 3 };
   var CHN = ['The gap', 'What we found', 'What we built', 'What changes'];
   function chapter(name) {
     var c = CHAP[name], box = $('#chapter'); if (!box) return;

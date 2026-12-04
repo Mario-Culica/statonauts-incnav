@@ -182,7 +182,7 @@ Un singur scor ascunde cât depinde de alegerile noastre. Pentru analiza incerti
 
 ### Diagnosticul (în afara scorului)
 
-Diagnosticul are două părți. Partea de **canal** (C1–C4) pune aceleași întrebări despre 13 statistici de două ori, o dată pentru canalul național și o dată pentru cel internațional, ca să arate dacă un utilizator află mai mult din surse naționale sau internaționale; se calculează în `explorator.html` (România: 48 față de 66; `analysis/v2/diagnostic_channel_RO.json`). Partea de **limbă** (C5) numără câte statistici publicate național sunt disponibile în limbile principalelor grupuri strămutate (România: 0 din 7 în ucraineană sau engleză).
+Diagnosticul are două părți. Partea de **canal** (C1–C4) pune aceleași întrebări despre 13 statistici de două ori, o dată pentru canalul național și o dată pentru cel internațional, ca să arate dacă un utilizator află mai mult din surse naționale sau internaționale; se calculează în `explorator.html` (România: 49 față de 66; `analysis/v2/diagnostic_channel_RO.json`). Partea de **limbă** (C5) numără câte statistici publicate național sunt disponibile în limbile principalelor grupuri strămutate (România: 0 din 8 în ucraineană sau engleză).
 
 ## C. Actualizarea datelor pentru o ediție ulterioară
 

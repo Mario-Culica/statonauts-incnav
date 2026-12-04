@@ -6,7 +6,7 @@ Nov 24, 2026 · Echipa Statonauts
 
 ## 1. Fișa dimensiunii
 
-România obține **49,8/100 (scăzut, la limita cu „ridicat”)** la dimensiunea Data Dissemination, pentru anul de referință 2026. Intervalul de sensibilitate 90% este 39,7–58,8. Acesta este singurul scor al dimensiunii și vine din **3 indicatori**: I1 Disponibilitate și găsire (58,4), I2 Format deschis și documentat (45,2), I3 Actualitate și detaliu (48,4), cu 7 componente D1–D7. **De ce nu e mai mare (diagnosticul):** pe aceleași 13 statistici, partea de canal (C1–C4) dă 48 pentru canalul național și 66 pentru cel internațional (Eurostat, UNHCR), un decalaj de 18 puncte. Datele există, dar ajung public mai ales prin canale internaționale. Instrumentul interactiv este site-ul din acest repository (`index.html`).
+România obține **49,8/100 (scăzut, la limita cu „ridicat”)** la dimensiunea Data Dissemination, pentru anul de referință 2026. Intervalul de sensibilitate 90% este 39,7–58,8. Acesta este singurul scor al dimensiunii și vine din **3 indicatori**: I1 Disponibilitate și găsire (58,4), I2 Format deschis și documentat (45,2), I3 Actualitate și detaliu (48,4), cu 7 componente D1–D7. **De ce nu e mai mare (diagnosticul):** pe aceleași 13 statistici, partea de canal (C1–C4) dă 49 pentru canalul național și 66 pentru cel internațional (Eurostat, UNHCR), un decalaj de 17 puncte. Datele există, dar ajung public mai ales prin canale internaționale. Instrumentul interactiv este site-ul din acest repository (`index.html`).
 
 | Câmp | Conținut |
 | --- | --- |
@@ -45,9 +45,9 @@ Aceleași 13 statistici sunt notate o dată pe canalul național și o dată pe 
 | C3 Actualitate | lunar sau trimestrial, publicat în cel mult o lună | 54; în indice 54 | 69 |
 | C4 Dezagregare | cel puțin 15 din 19 celule | 32 (6 din 19) | 58 (11 din 19) |
 | Poarta de protecție | fără celule sub 5 persoane neprotejate | nu trece (5 celule din 38 în fișierele IGI) | trece (rotunjire la 5) |
-| **Indicele de canal** | media celor patru, C2 și C3 plafonate la C1; plafon 74 dacă poarta nu trece | **48** (25–50 la sensibilitate) | **66** (65–67) |
+| **Indicele de canal** | media celor patru, C2 și C3 plafonate la C1; plafon 74 dacă poarta nu trece | **49** (25–52 la sensibilitate) | **66** (65–67) |
 
-Decalajul de canal este de 18 puncte și rămâne între 17 și 41 în toate scenariile de sensibilitate.
+Decalajul de canal este de 17 puncte și rămâne între 15 și 41 în toate scenariile de sensibilitate.
 
 ## 2. Raționament metodologic
 
@@ -97,10 +97,10 @@ Porniți de la indicatorii propuși de UNHCR și îi facem măsurabili, compara�
 - Scorul ODIN aplicat direct: e comparabil, dar nu are definiții EGRISS și nici verificarea celulelor mici.
 - Un sondaj printre utilizatori: e foarte valid, dar nu se poate reproduce și nu se poate face în timpul datathonului.
 - Două scoruri ale dimensiunii (național și internațional): am respins varianta, pentru că IncNav evaluează sistemul național. Păstrăm un singur scor, din 3 indicatori, iar canalul internațional rămâne termen de comparație.
-- Pentru indicele de canal, media simplă fără plafon: am respins-o, pentru că o țară care publică puține statistici, dar bine, ar urca. Cu plafonul ODIN, canalul național al României are 48; după adăugarea datelor Ministerului Educației, plafonul aproape nu mai schimbă acest indice. Aceeași regulă se aplică scorului dimensiunii: D3 nu poate depăși D1, deci România are 49,8 în loc de 54,6.
+- Pentru indicele de canal, media simplă fără plafon: am respins-o, pentru că o țară care publică puține statistici, dar bine, ar urca. Cu plafonul ODIN, canalul național al României are 49; după adăugarea datelor Ministerului Educației și a comunicatului IGI pentru S4, plafonul nu mai schimbă acest indice. Aceeași regulă se aplică scorului dimensiunii: D3 nu poate depăși D1, deci România are 49,8 în loc de 54,6.
 - Media celor 3 indicatori în locul mediei celor 7 componente: dă 50,7 („ridicat”). Am păstrat regula inițială, fixată înainte de grupare, ca să nu schimbăm metoda după ce am văzut rezultatul.
 - Media geometrică în locul celei aritmetice pentru cele 7 componente: dă 46,9 (scăzut) și o raportăm la sensibilitate; cu D3 plafonat, opt din cele 13 variante de agregare dau „scăzut” și cinci „ridicat”.
-- Ponderi diferite între indicatori: le-am testat în analiza de sensibilitate: scorul iese „ridicat” în aproximativ jumătate din simulări, deci e la limită, iar decalajul de canal rămâne între 17 și 41 de puncte în toate scenariile, așa că am păstrat ponderile egale.
+- Ponderi diferite între indicatori: le-am testat în analiza de sensibilitate: scorul iese „ridicat” în aproximativ jumătate din simulări, deci e la limită, iar decalajul de canal rămâne între 15 și 41 de puncte în toate scenariile, așa că am păstrat ponderile egale.
 
 ## 3. Pilotul România
 
@@ -127,7 +127,7 @@ Indicatorul e fezabil cu date publice: toate cele 13 statistici au putut fi coda
 **Constatări.**
 
 - Scorul dimensiunii este 49,8 (scăzut, la limită): publicarea IGI e rapidă și regulată odată găsită (D3 calculat = 100, plafonat la D1 = 66,7, pentru că doar 4 din 6 statistici sunt publicate), dar slabă la format deschis (D2 = 25), dezagregare (D4 = 30), coerență (D6 = 46) și găsibilitate (D7 = 50).
-- Decalajul de canal explică o parte din acest profil: 18 puncte (48 național, 66 internațional), între 17 și 41 în toate scenariile de sensibilitate.
+- Decalajul de canal explică o parte din acest profil: 17 puncte (49 național, 66 internațional), între 15 și 41 în toate scenariile de sensibilitate.
 - Fișierul lunar IGI cu „cererile de azil” numără, în cele mai multe luni, doar cetățenii ucraineni, iar fișierul nu spune asta. În ianuarie 2025–iunie 2026 are 1–6 cereri pe lună, cât raportează Eurostat pentru ucraineni (0–5), în timp ce totalul Eurostat e de 50–150. În septembrie și octombrie 2026 are 303 și 201, față de 305 și 200 cereri ucrainene la Eurostat. Citit ca total, subestimează cererile cu peste 90%.
 - Aceeași cifră de protecție temporară are două definiții. Analiza IGI 2025 descrie 201.890 drept permise emise sau reemise de la începutul conflictului (cumulat), iar Eurostat publică exact 201.890 ca stoc la 31.12.2025.
 - Apatrizii au trei cifre oficiale fără nicio notă care să le lege: 61 autodeclarați la recensământul din 2021, 297 în datele trimise de INS la Eurostat pentru 1.1.2022 și 316 la UNHCR pentru 2021. Recensământul e singura statistică națională pe județe din coș.
@@ -209,7 +209,7 @@ Un alt analist poate reface tot rezultatul din API-uri publice, cu scripturile �
   - beneficiarul extern e Eurostat, cu termene L+60, T+60, A+90 și A+180;
   - pentru difuzarea națională, fișa prevede doar un „comunicat de presă”, fără tabel, calendar sau format deschis.
 
-  Decalajul de 18 puncte nu arată, deci, o lipsă de date. Arată un sistem construit să raporteze în afară.
+  Decalajul de 17 puncte nu arată, deci, o lipsă de date. Arată un sistem construit să raporteze în afară.
 - **Calendarul INS 2026** (al comunicatelor de presă și al publicațiilor) nu are nicio lucrare despre azil sau protecție. Asta confirmă nota D7 existentă: fișierele IGI nu au calendar de publicare.
 - **Constatare nouă.**
   - INS include beneficiarii ucraineni de protecție temporară în populația rezidentă, după ghidul Eurostat, cu date de la IGI.
@@ -241,8 +241,8 @@ Un alt analist poate reface tot rezultatul din API-uri publice, cu scripturile �
 
 IncNav cere „formate accesibile (de exemplu limba...)”. Limba e a doua parte a diagnosticului și nu intră în scor: o raportăm separat, ca să nu schimbăm metoda după calcul și pentru că limba relevantă diferă de la o țară la alta.
 
-- **C5a** = statistici publicate național disponibile și în engleză sau ucraineană, împărțite la statisticile publicate național: **0 din 7**.
-- **C5b** = aceleași statistici, disponibile în ucraineană: **0 din 7**.
+- **C5a** = statistici publicate național disponibile și în engleză sau ucraineană, împărțite la statisticile publicate național: **0 din 8**.
+- **C5b** = aceleași statistici, disponibile în ucraineană: **0 din 8**.
 - **Ce am verificat:**
   - seturile IGI de pe data.gov.ro au titlurile și foile doar în română;
   - site-ul IGI are o versiune în engleză, dar fără statistici;

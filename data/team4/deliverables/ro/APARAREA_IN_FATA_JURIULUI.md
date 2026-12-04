@@ -10,7 +10,7 @@ Metoda curentă: **v2.2** (România 42,5; valorile din `analysis/v2/rezultate_v2
 |---|---|---|---|---|---|
 | 1 | Ce măsurați exact? | Dacă statisticile oficiale despre persoanele strămutate forțat și apatride din România sunt publicate într-un mod utilizabil, documentat, coerent și sigur. | 7 componente grupate în 3 indicatori (I1 Disponibilitate și găsire = D1 + D7; I2 Format deschis și documentat = D2 + D5 + D6; I3 Actualitate și detaliu = D3 + D4) | `CODEBOOK.md` §0, §2b | că măsurăm includerea persoanelor înseși |
 | 2 | De ce 3 indicatori și nu 7? | Mentorul a recomandat mai puțini indicatori principali; cele 7 componente rămân vizibile dedesubt. | v2.2: scorul = media celor 3 indicatori (66,7, 36,8, 23,9) = 42,5, deci ponderile nu depind de numărul de componente. Baseline v1: media celor 7 componente, 49,8 | `CODEBOOK.md` §2b | că regula de agregare nu contează |
-| 3 | De ce partea de limbă și canal e un „diagnostic”, nu un indicator? | Explică *de ce* scorurile sunt mici (canalele naționale 48 față de cele internaționale 66; 0 din 7 în română și engleză), dar ar număra de două ori D2–D5. | arborele de decizie, §5 | `CODEBOOK.md` §5 | că e notată |
+| 3 | De ce partea de limbă și canal e un „diagnostic”, nu un indicator? | Explică *de ce* scorurile sunt mici (canalele naționale 49 față de cele internaționale 66; 0 din 8 în română și engleză), dar ar număra de două ori D2–D5. | arborele de decizie, §5 | `CODEBOOK.md` §5 | că e notată |
 | 4 | Ce populații? | S1–S7: solicitanți de azil, decizii, cereri în curs, refugiați și beneficiari de protecție, protecție temporară, apatrizi; IDP nu se aplică României. | concepte IRRS/IROSS; cetățenia nu e folosită niciodată ca statut | `CODEBOOK.md` §1 | „listă EGRISS oficială” |
 | 5 | Prin ce diferă de Data Production? | Production întreabă dacă o statistică există; Dissemination întreabă dacă una existentă e publicată utilizabil. | S3 e produsă (trimisă la Eurostat), dar nepublicată național, deci D1 penalizează diseminarea | `CODEBOOK.md` §5 | că în alte țări nu există nicio suprapunere |
 | 6 | Și de Data Use? | Use întreabă dacă cifrele publicate informează deciziile; pilotăm asta separat, în bonus. | indicator la nivel de document; 3 din 4 documente de politici conțin afirmații statistice despre FDP | `5_EXTENSIE_BONUS.md` §1 | că folosirea a fost validată de oameni |
@@ -122,7 +122,7 @@ Metoda curentă: **v2.2** (România 42,5; valorile din `analysis/v2/rezultate_v2
 - **Scorul 42,5** (metodologia v2.2, media celor 3 indicatori, publicările ponderate cu acoperirea populației); interval 29,2–58,6; I1 66,7 · I2 36,8 · I3 23,9. Păstrate: v1 49,8, v2 45,7, v2.1 43,7.
 - **Rezultatul principal:** domeniul foii lunare IGI e nedocumentat; s-a despărțit de Eurostat în iul.–aug. 2026 (temporar). Nu spunem niciodată „IGI greșește”.
 - **Traseul (v2.2):** 42,5 → 87,0 (12 propuneri) → 93,4 (14) → 100 (18: mai multe defalcări, majoritatea deja la Eurostat; decizii reconciliate). Traseul v1: 49,8 → 100.
-- **Diagnosticul:** canalele naționale 48 față de cele internaționale 66; limba 0 din 7.
+- **Diagnosticul:** canalele naționale 49 față de cele internaționale 66; limba 0 din 8.
 - **Standarde:** concepte IRRS/IROSS, IROSS §338–339, plafonul ODIN (ODD 17.18.1).
 - **Pilotul (v2.2):** Bulgaria 43,0, Polonia 68,3 (asistat de AI, de verificat). România și Bulgaria nu pot fi ordonate.
 - **Limite oneste:** un singur codor uman; NLP nevalidat; pragurile sunt convenții; codările pilot neverificate încă de oameni.

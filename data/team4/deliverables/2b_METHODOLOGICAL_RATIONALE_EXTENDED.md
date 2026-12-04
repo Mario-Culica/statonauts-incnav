@@ -76,7 +76,7 @@ The datathon course (S. Fierăscu, *From Counting People to Making People Count*
 | T | format and licence is a weak component (D2 = 18.9): 3 of 6 statistics have a structured file, but the asylum file covers 38.5% of applicants and the temporary-protection file 0% of the stock; decisions are PDF only; intermittent 502 errors on the IGI site | holds back |
 | S | the open-data asylum sheet covers Ukrainians only without saying so (20 of 22 months); the same temporary-protection figure is “cumulative” at IGI and a “stock” at Eurostat; stateless persons 61 vs 297 | **strongest** |
 | O | the National Statistical Programme 2025 sets the IGI goal as “transmission to Eurostat”, with only a press release for the public; no link from the IGI page to its own datasets; no release calendar | **strong** |
-| L | open licence on data.gov.ro, but the IGI site states only “Copyright”; small cells published unprotected; 0 of 7 national statistics in Ukrainian or English | partial |
+| L | open licence on data.gov.ro, but the IGI site states only “Copyright”; small cells published unprotected; 0 of 8 national statistics in Ukrainian or English | partial |
 
 Of 16 documented data flows, 3 structured ones go from IGI and INS to Eurostat and UNHCR, 6 reach the public in Romania (3 of them incomplete or undocumented) and 1 stays internal. The interactive map is in `metodologie.html#fluxuri`; the possible allies per proposal (National Working Group on Data, a CIVITAS-type shared taxonomy, a Living Lab with refugee-led organisations) are in `politici.html#propuneri`.
 

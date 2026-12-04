@@ -6,7 +6,7 @@ Nov 24, 2026 · Team Statonauts
 
 ## 1. Dimension card
 
-Romania scores **49.8/100 (low, on the threshold with high)** on the Data Dissemination dimension for reference year 2026 (90% sensitivity range 39.7–58.8). This is the single dimension score, and it comes from **3 indicators**: I1 Availability and findability (58.4), I2 Open, documented format (45.2), I3 Timeliness and detail (48.4), with 7 components D1–D7. **Why it is not higher (the diagnostic):** on the same 13 statistics, the channel part (C1–C4) gives 48 for the national channel and 66 for the international channel (Eurostat, UNHCR), a 18-point gap. The data exist, but reach the public mainly through international channels.
+Romania scores **49.8/100 (low, on the threshold with high)** on the Data Dissemination dimension for reference year 2026 (90% sensitivity range 39.7–58.8). This is the single dimension score, and it comes from **3 indicators**: I1 Availability and findability (58.4), I2 Open, documented format (45.2), I3 Timeliness and detail (48.4), with 7 components D1–D7. **Why it is not higher (the diagnostic):** on the same 13 statistics, the channel part (C1–C4) gives 49 for the national channel and 66 for the international channel (Eurostat, UNHCR), a 17-point gap. The data exist, but reach the public mainly through international channels.
 
 | Field | Content |
 | --- | --- |
@@ -49,9 +49,9 @@ We operationalise the indicators UNHCR already proposed and make them comparable
 | GSBPM, phase 7 (Disseminate) | release, metadata | the do-no-harm gate |
 | SDG target 17.18 | disaggregation by migratory status, age, sex, disability, location | D4 on five dimensions; the 19-cell C4 matrix |
 
-**Three methodological choices.** (1) One dimension score, from 3 indicators, with the channel gap as its diagnostic: what a local user finds on national portals versus what an analyst finds at Eurostat explains why components D1, D2 and D4 are low. (2) Protection as a flag, not a score: more data cannot compensate for identification risk, so small cells are reported separately; in the channel index a failing gate caps the value at 74. (3) Quality is capped at coverage, following ODIN, in both measures: in the dimension score D3 cannot exceed D1 (without the cap Romania would score 54.6 instead of 49.8), and in the channel index C2 and C3 cannot exceed C1 (it hardly binds now: 48).
+**Three methodological choices.** (1) One dimension score, from 3 indicators, with the channel gap as its diagnostic: what a local user finds on national portals versus what an analyst finds at Eurostat explains why components D1, D2 and D4 are low. (2) Protection as a flag, not a score: more data cannot compensate for identification risk, so small cells are reported separately; in the channel index a failing gate caps the value at 74. (3) Quality is capped at coverage, following ODIN, in both measures: in the dimension score D3 cannot exceed D1 (without the cap Romania would score 54.6 instead of 49.8), and in the channel index C2 and C3 cannot exceed C1 (it does not bind now: 49).
 
-**Alternatives considered.** Counting published tables (rewards quantity, not coverage); applying ODIN directly (no EGRISS definitions, no small-cell check); a user survey (valid but not reproducible within the datathon); two dimension scores, national and international (rejected: IncNav assesses the national system; the international channel is a benchmark); the mean of the 3 indicators instead of the 7 components (50.7, “high”; rejected because the rule was fixed before grouping and we do not change the method after seeing the result); unequal weights (tested: the score comes out “high” in about half of the draws, so it sits on the threshold and the channel gap stays at 17–41 points, so equal weights are kept); a geometric mean (46.9, low; reported as sensitivity; with D3 capped, 8 of 13 aggregation variants give “low” and 5 give “high”).
+**Alternatives considered.** Counting published tables (rewards quantity, not coverage); applying ODIN directly (no EGRISS definitions, no small-cell check); a user survey (valid but not reproducible within the datathon); two dimension scores, national and international (rejected: IncNav assesses the national system; the international channel is a benchmark); the mean of the 3 indicators instead of the 7 components (50.7, “high”; rejected because the rule was fixed before grouping and we do not change the method after seeing the result); unequal weights (tested: the score comes out “high” in about half of the draws, so it sits on the threshold and the channel gap stays at 15–41 points, so equal weights are kept); a geometric mean (46.9, low; reported as sensitivity; with D3 capped, 8 of 13 aggregation variants give “low” and 5 give “high”).
 
 ## 3. Romania pilot
 
@@ -66,9 +66,9 @@ The indicators are feasible with public data: all 13 statistics could be coded f
 | C3 Timeliness | 54; 54 in the index | 69 |
 | C4 Disaggregation | 32 (6 of 19 cells) | 58 (11 of 19 cells) |
 | Gate | fails (5 of 38 non-zero cells under 5 persons in IGI files) | passes (rounded to 5) |
-| Channel index | **48, low** (25–50) | **66, high** (65–67) |
+| Channel index | **49, low** (25–52) | **66, high** (65–67) |
 
-The channel gap is 18 points and stays within 17–41 in every sensitivity scenario.
+The channel gap is 17 points and stays within 15–41 in every sensitivity scenario.
 
 **Findings.**
 
@@ -137,7 +137,7 @@ Every result can be rebuilt from public APIs with the scripts and rules below, f
   - its external beneficiary is Eurostat, with deadlines M+60, Q+60, Y+90 and Y+180;
   - for national dissemination it provides only a “press release”, with no table, calendar or open format.
 
-  So the 18-point gap does not show a lack of data. It shows a system built to report outward.
+  So the 17-point gap does not show a lack of data. It shows a system built to report outward.
 - **The 2026 INS calendars** (press releases and publications) contain no release on asylum or protection. This confirms the existing D7 coding: IGI files have no release calendar.
 - **New finding.**
   - INS includes Ukrainian temporary protection holders in the resident population, following Eurostat guidance and using IGI data.
@@ -169,8 +169,8 @@ Every result can be rebuilt from public APIs with the scripts and rules below, f
 
 IncNav asks for “accessible formats (e.g. language...)”. Language is the second part of the diagnostic and is not part of the score: we report it separately, so that the method is not changed after the calculation and because the relevant language differs by country.
 
-- **C5a** = nationally published statistics also available in English or Ukrainian, divided by nationally published statistics: **0 of 7**.
-- **C5b** = the same statistics, available in Ukrainian: **0 of 7**.
+- **C5a** = nationally published statistics also available in English or Ukrainian, divided by nationally published statistics: **0 of 8**.
+- **C5b** = the same statistics, available in Ukrainian: **0 of 8**.
 - **What we checked:**
   - the IGI datasets on data.gov.ro have Romanian-only titles and sheets;
   - the IGI site has an English version, but no statistics in it;

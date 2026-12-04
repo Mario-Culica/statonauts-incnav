@@ -419,3 +419,5 @@ html,body{margin:0;height:100%;background:radial-gradient(120% 90% at 70% 10%,#0
 .bk-scope{font-size:19px;line-height:1.4;color:#c9dbd8;margin-top:10px!important;max-width:none}
 .bk-scope b,.ix-harm b{color:var(--text);font-weight:700}
 .ix-harm{font-size:19px;line-height:1.4;color:#c9dbd8;margin-top:14px!important;max-width:none}
+
+.s-limits .tl b{font-size:56px;color:var(--warm,#e8a15a)}

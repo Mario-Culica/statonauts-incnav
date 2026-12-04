@@ -139,7 +139,7 @@ Cele mai mari valori Shapley exacte pe scor (`incnav_x/results/twin.json`; statu
 
 Cele mai multe propuneri publică sau documentează date pe care instituțiile le au deja. Eurostat primește deja deciziile, cererile în curs și protecția temporară pe cetățenie, sex și vârstă. Stocul de protecție (`migr_resvalid`) are doar cetățenia, deci sexul și vârsta ar fi acolo tabulări noi.
 
-**De ce există decalajul:** în Programul statistic național 2025 (Monitorul Oficial nr. 982 bis/24.10.2025, p. 281), lucrarea IGI despre migrație și protecție internațională are ca obiectiv „transmiterea către Eurostat” și prevede doar un comunicat de presă pentru diseminarea națională. INS include și beneficiarii protecției temporare în populația rezidentă, fără să publice câți sunt. **Limba:** niciuna dintre cele 7 statistici publicate național nu e disponibilă în ucraineană sau engleză (diagnosticul de limbă C5, în afara scorului).
+**De ce există decalajul:** în Programul statistic național 2025 (Monitorul Oficial nr. 982 bis/24.10.2025, p. 281), lucrarea IGI despre migrație și protecție internațională are ca obiectiv „transmiterea către Eurostat” și prevede doar un comunicat de presă pentru diseminarea națională. INS include și beneficiarii protecției temporare în populația rezidentă, fără să publice câți sunt. **Limba:** niciuna dintre cele 8 statistici publicate național nu e disponibilă în ucraineană sau engleză (diagnosticul de limbă C5, în afara scorului).
 
 ## Istoricul versiunilor
 

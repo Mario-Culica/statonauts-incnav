@@ -42,4 +42,4 @@ Sunt recenzii **simulate**, scrise de echipă (cu asistență AI) ca test de rez
 | INS | publicarea tabelelor de apatrizi și azil deja trimise la Eurostat | acoperirea D1 pentru S3; S4 ca tabel structurat | cresc D1–D4 |
 | data.gov.ro | CSV cu URL-uri stabile pentru seturile IGI existente | D3, D5 | cresc componentele de accesibilitate |
 | Guvernul (deținătorii strategiilor) | citarea surselor pentru afirmațiile statistice din documentele de politici | Data Use (bonus) | indicatorul de utilizare la nivel de document |
-| Toate | metadate în română și engleză și un câmp de limbă | diagnostic (limba 0/7) | diagnosticul se îmbunătățește |
+| Toate | metadate în română și engleză și un câmp de limbă | diagnostic (limba 0/8) | diagnosticul se îmbunătățește |

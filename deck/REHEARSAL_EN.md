@@ -9,12 +9,12 @@ Open `deck/en/index.html` and press “Speaker notes”. Time every rehearsal. T
 | 3 | What UNHCR asks | 2:00–3:00 | What the Task Outline asks: open format, timeliness, disaggregation |
 | 4 | The EGRISS basket | 3:00–4:00 | 6 core statistics, plus 13 in the diagnostic basket |
 | 5 | The method | 4:00–5:30 | 3 indicators (I1 = D1, D7; I2 = D2, D5, D6; I3 = D3, D4); one defect, one component; each release credited for the share of the population it covers |
-| 6 | The result | 5:30–7:00 | The profile and the channel gap, 48 against 66 |
+| 6 | The result | 5:30–7:00 | The profile and the channel gap, 49 against 66 |
 | 7 | Disaggregation | 7:00–8:00 | Sex and age yes, counties and disability no |
 | 8 | The map | 8:00–8:45 | Where local decisions are made, the data are missing |
 | 9 | Time | 8:45–9:30 | More regular, not faster |
 | 10 | Trust | 9:30–9:50 | The asylum file counts only Ukrainians, without saying so |
-| 11 | Language | 9:50–10:15 | 0 of 7, and we gave the results back in Ukrainian |
+| 11 | Language | 9:50–10:15 | 0 of 8, and we gave the results back in Ukrainian |
 | 12 | Scale | 10:15–11:00 | 31 countries, automatically on the international channel |
 | 13 | AI | 11:00–11:30 | Demo: “What data does Timiș have?” |
 | 14 | Robustness | 11:30–12:30 | 29.2–58.6; “low” in 79% of the scenarios; said openly |
@@ -45,7 +45,7 @@ Open `deck/en/index.html` and press “Speaker notes”. Time every rehearsal. T
 
 **“Can it be applied in another country?”** The international channel already runs automatically for 31 countries. Bulgaria and Poland were coded with the same codebook (preliminary, AI-assisted). The national channel is coded with the same protocol and sheet, directly in the app.
 
-**“And refugee participation?”** It is a separate dimension. We measured whether refugees can read the data (0 of 7 in Ukrainian) and gave the results back. Validation with a refugee organisation is the next step; we report no results we do not have.
+**“And refugee participation?”** It is a separate dimension. We measured whether refugees can read the data (0 of 8 in Ukrainian) and gave the results back. Validation with a refugee organisation is the next step; we report no results we do not have.
 
 **“What do you do about small cells?”** The protection flag: cells under 5 persons should be rounded or suppressed before any new breakdown. Eurostat rounds to multiples of 5; IGI does not. Justified suppression is never penalised.
 

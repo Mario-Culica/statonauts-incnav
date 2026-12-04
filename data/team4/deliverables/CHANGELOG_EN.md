@@ -2,6 +2,11 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 42.5, after the source check of 3 December 2026.*
 
+## 2026-12-04 · Channel diagnostic: S4 counted as a national release (48 → 49, gap 18 → 17)
+- The explorer still coded the stock of persons with protection (S4) as unpublished. Following the source check, it is now a text release: IGI press release of 17.07.2026 (score 1, not machine-readable, metadata 3 of 4 checks: population, reference date, publication date, no licence; occasional; delay 10 days), in `explorer.js` and `cod/codare_echipa_RO_2026.csv`. The release is in Romanian only, and the figure is not on IGI's English site (checked 04.12.2026).
+- Recomputed with the explorer engine: national channel **49** (C1 62, C2 50, C3 54, C4 32; was 48), international 66 (unchanged), gap **17** points (was 18). Sensitivity: national 25–52 (was 25–50; “focus on access” now gives 52, “high”), gap 15–41 (was 17–41). Nationally published statistics: 8 of 13 (was 7), so the language diagnostic is 0 of 8 (was 0 of 7). The dimension score is unchanged (42.5): it already counted S4.
+- Updated in `analysis/v2/diagnostic_channel_RO.json` and everywhere the figures are cited: the site (home, Lab, methodology, jury page, UA page, assistant, downloads, report builder, translations), the pitch (channel slide and chart, 8 of 13, 50 against 100) and its two explorer screenshots, the older decks, the deliverables in EN and RO (PDFs rebuilt) and the docs. Historical notes (meeting notes, the tour video, earlier changelog entries, “from 43 to 48”) are left as they were.
+
 ## 2026-12-04, 17:00 · Project book rebuilt from the current main
 - `Statonauts_IncNav_Data_Dissemination_complete_project_EN.pdf` is rebuilt from the current `main`: every English document re-rendered with the current print style, the four deliverables, the current pitch (30 slides) and the Data Use material. 234 pages; the cover gives Romania 42.5 (90% interval 29.2–58.6; I1 66.7 · I2 36.8 · I3 23.9). The “out of date” page is no longer needed. 35.5 now appears only where the changelog and the methodology audit describe the history.
 

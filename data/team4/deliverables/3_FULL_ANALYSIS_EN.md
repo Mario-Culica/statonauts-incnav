@@ -156,7 +156,7 @@ The comparison uses the same 20,000 simulated scenarios for all three countries.
 
 ### 5.6 Beside the score: diagnostic and protection
 
-The diagnostic explains where the gaps are. When the same 13 statistics are judged through the national channel (the Romanian institutions' own websites and files), they score 48; through the international channel (Eurostat, UNHCR) they score 66. The gap is 18 points, and between 17 and 41 in the sensitivity runs (`analysis/v2/diagnostic_channel_RO.json`). A user therefore learns more about Romania from Eurostat and UNHCR than from Romanian sources. None of the 7 nationally published statistics is available in Ukrainian or English (diagnostic C5).
+The diagnostic explains where the gaps are. When the same 13 statistics are judged through the national channel (the Romanian institutions' own websites and files), they score 49; through the international channel (Eurostat, UNHCR) they score 66. The gap is 17 points, and between 15 and 41 in the sensitivity runs (`analysis/v2/diagnostic_channel_RO.json`). A user therefore learns more about Romania from Eurostat and UNHCR than from Romanian sources. None of the 8 nationally published statistics is available in Ukrainian or English (diagnostic C5).
 
 The do-no-harm flag is raised: 34 of the 42 non-zero cells in the IGI asylum sheet hold 1–4 persons (81%, 95% CI 67–90%), without rounding or suppression.
 
@@ -172,7 +172,7 @@ The table below summarises what Romania's national channels release, and the par
 | Structured releases covering the full population | 33.3%: the asylum sheet covers Ukrainians only, and the temporary-protection sheet counts permits, not the stock | `rezultate_v2.json → diagnostice_v2` |
 | Open licence declared | 2 of 3 verified (data.gov.ro CC-BY-4.0); the INS TEMPO licence (S6) is not verified; the IGI site states only "Copyright" | CKAN catalogue, archived pages |
 | Reusable without manual work | 0 of 3 structured files. The IGI series is split across 156 files, each sheet holds two tables side by side, and the census table (county breakdown of S6) has a title and blank rows above the header. | parsing test with `pandas` |
-| Available in Ukrainian or English | 0 of 7 nationally published statistics | diagnostic C5 |
+| Available in Ukrainian or English | 0 of 8 nationally published statistics | diagnostic C5 |
 
 Availability in Romania is a problem of form more than of existence. Five of six statistics are released in some form, and the sixth is produced and sent to Eurostat. But only three are machine-readable, none of the structured files can be read by software without manual cleaning, and only a third of the structured releases cover the population they appear to describe. A researcher who wanted the monthly series of asylum applications would have to download 156 files and separate the two tables in each sheet, and would then find that the files count only one citizenship.
 

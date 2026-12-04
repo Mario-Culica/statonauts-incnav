@@ -182,7 +182,7 @@ Before the result is reported, a second person should code the same cells blind 
 
 ### The diagnostic (outside the score)
 
-The diagnostic has two parts. The **channel** part (C1–C4) asks the same questions about 13 statistics twice, once for the national channel and once for the international one, to show whether a user learns more from national or from international sources; it is computed in `explorator.html` (Romania: 48 against 66; `analysis/v2/diagnostic_channel_RO.json`). The **language** part (C5) counts how many nationally published statistics are available in the languages of the main displaced groups (Romania: 0 of 7 in Ukrainian or English).
+The diagnostic has two parts. The **channel** part (C1–C4) asks the same questions about 13 statistics twice, once for the national channel and once for the international one, to show whether a user learns more from national or from international sources; it is computed in `explorator.html` (Romania: 49 against 66; `analysis/v2/diagnostic_channel_RO.json`). The **language** part (C5) counts how many nationally published statistics are available in the languages of the main displaced groups (Romania: 0 of 8 in Ukrainian or English).
 
 ## C. Refreshing the data for a later edition
 

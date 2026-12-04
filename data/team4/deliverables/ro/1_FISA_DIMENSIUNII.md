@@ -31,6 +31,6 @@
 
 - **Ce îl trage în jos:** deciziile sunt publicate o dată în 8 trimestre cerute, ca PDF, la circa 105 zile după an. Apatrizii apar o dată pe an în INS TEMPO (POP105B), fără o dată de publicare sau o licență confirmate. Fișierul structurat de azil acoperă 38,5% din solicitanți; cel de protecție temporară numără permise, nu stocul.
 - **Dovezi-cheie:** fișierul deschis de azil acoperă doar ucrainenii, fără să o spună; protecția temporară e „cumulat” la IGI și „stoc” la Eurostat; apatrizi: 61 (recensământ) față de 297 (INS către Eurostat).
-- **Diagnostic:** canalul național 48, cel internațional 66; 0 din 7 statistici publicate național (din 13 în diagnostic) în ucraineană sau engleză.
+- **Diagnostic:** canalul național 49, cel internațional 66; 0 din 8 statistici publicate național (din 13 în diagnostic) în ucraineană sau engleză.
 - **Test de transferabilitate (preliminar, asistat de AI):** Bulgaria 43,0, Polonia 68,3; Polonia e peste ambele, România și Bulgaria nu se ordonează (diferența −0,5, interval 90%: −11,1 până la 11,0).
 - **Calea de politici:** 18 propuneri, fiecare cu cine acționează: 42,5 → 87,0 (12) → 93,4 (14) → 100 (18).

@@ -10,7 +10,7 @@ Romania 42.5; values from `analysis/v2/rezultate_v2.json`.
 |---|---|---|---|---|---|
 | 1 | What exactly do you measure? | Whether official statistics about forcibly displaced and stateless people in Romania are released in a usable, documented, coherent and safe way. | 7 components grouped in 3 indicators (I1 Availability and findability = D1 + D7; I2 Open, documented format = D2 + D5 + D6; I3 Timeliness and detail = D3 + D4) | `CODEBOOK.md` §0, §2 | that we measure inclusion of people themselves |
 | 2 | Why 3 indicators and not 7? | The mentor recommended fewer headline indicators; the 7 components stay visible underneath. | score = mean of the 3 indicators (66.7, 36.8, 23.9) = 42.5, so weights do not depend on component counts | `CODEBOOK.md` §2 | that the aggregation rule does not matter |
-| 3 | Why is the language/channel part a “diagnostic” and not an indicator? | It explains *why* scores are low (national channels 48 vs international 66; 0 of 7 in Romanian+English) but would double-count D2–D5. | decision tree §5 | `CODEBOOK.md` §5 | that it is scored |
+| 3 | Why is the language/channel part a “diagnostic” and not an indicator? | It explains *why* scores are low (national channels 49 vs international 66; 0 of 8 in Romanian+English) but would double-count D2–D5. | decision tree §5 | `CODEBOOK.md` §5 | that it is scored |
 | 4 | Which populations? | S1–S7: refugees, asylum seekers, temporary protection, subsidiary protection, stateless, returnees; IDPs not applicable to Romania. | IRRS/ISRS concepts; citizenship never used as status | `CODEBOOK.md` §1 | “official EGRISS list” |
 | 5 | How is this different from Data Production? | Production asks whether a statistic exists; Dissemination asks whether an existing one is released usably. | S3 is produced (sent to Eurostat) but not released nationally, so D1 penalises dissemination | `CODEBOOK.md` §5 | that there is zero overlap in other countries |
 | 6 | Different from Data Use? | Use asks whether released numbers inform decisions; we pilot that separately in the bonus. | document-level indicator, 3 of 4 policy documents contain FDP statistical statements | `5_BONUS_EXTENSION.md` §1 | that use was validated by humans |
@@ -93,7 +93,7 @@ Romania 42.5; values from `analysis/v2/rezultate_v2.json`.
 - **Why 42.5, in one sentence:** Romania releases at home only part of what it produces, and a release gets credit only for the share of the population it covers (the open asylum sheet covers 38.5% of applicants; the temporary-protection sheet counts permits, not people; pending applications and the protection stock are sent to Eurostat but not published nationally).
 - **Main finding:** IGI monthly scope undocumented; diverged from Eurostat Jul–Aug 2026 (temporary). Never say “IGI is wrong”.
 - **Path:** 42.5 → 87.0 (12 proposals) → 93.4 (14) → 100 (18: more breakdowns, mostly already at Eurostat; decisions reconciled).
-- **Diagnostic:** national 48 vs international 66; language 0 of 7.
+- **Diagnostic:** national 49 vs international 66; language 0 of 8.
 - **Standards:** IRRS/ISRS concepts, IROSS §338–339, ODIN cap (SDG 17.18.1).
 - **Pilot:** Bulgaria 43.0, Poland 68.3 (AI-assisted, to be checked). Romania and Bulgaria cannot be ranked.
 - **Honest limits:** one human coder; NLP unvalidated; thresholds are conventions; pilot codings not yet human-checked.

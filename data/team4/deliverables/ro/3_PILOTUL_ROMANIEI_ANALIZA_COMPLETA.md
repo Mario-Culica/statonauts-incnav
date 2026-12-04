@@ -156,7 +156,7 @@ Comparația folosește aceleași 20.000 de scenarii simulate pentru toate trei �
 
 ### 5.6 Lângă scor: diagnosticul și protecția
 
-Diagnosticul explică unde sunt golurile. Când aceleași 13 statistici sunt judecate prin canalul național (site-urile și fișierele instituțiilor românești), obțin 48; prin canalul internațional (Eurostat, UNHCR) obțin 66. Diferența e de 18 puncte, și între 17 și 41 în rulările de sensibilitate (`analysis/v2/diagnostic_channel_RO.json`). Un utilizator află deci mai multe despre România de la Eurostat și UNHCR decât din surse românești. Niciuna dintre cele 7 statistici publicate național nu e disponibilă în ucraineană sau engleză (diagnosticul C5).
+Diagnosticul explică unde sunt golurile. Când aceleași 13 statistici sunt judecate prin canalul național (site-urile și fișierele instituțiilor românești), obțin 49; prin canalul internațional (Eurostat, UNHCR) obțin 66. Diferența e de 17 puncte, și între 15 și 41 în rulările de sensibilitate (`analysis/v2/diagnostic_channel_RO.json`). Un utilizator află deci mai multe despre România de la Eurostat și UNHCR decât din surse românești. Niciuna dintre cele 8 statistici publicate național nu e disponibilă în ucraineană sau engleză (diagnosticul C5).
 
 Semnalul „do no harm” e ridicat: 34 dintre cele 42 de celule nenule din foaia de azil IGI conțin 1–4 persoane (81%, IÎ 95% 67–90%), fără rotunjire sau suprimare.
 
@@ -172,7 +172,7 @@ Tabelul de mai jos rezumă ce publică canalele naționale ale României, iar pa
 | Publicări structurate care acoperă întreaga populație | 33,3%: foaia de azil acoperă doar ucrainenii, iar foaia de protecție temporară numără permise, nu stocul | `rezultate_v2.json → diagnostice_v2` |
 | Licență deschisă declarată | 2 din 3 verificate (data.gov.ro CC-BY-4.0); licența INS TEMPO (S6) nu e verificată; site-ul IGI spune doar „Copyright” | catalogul CKAN, paginile arhivate |
 | Refolosibile fără muncă manuală | 0 din 3 fișiere structurate. Seria IGI e împărțită în 156 de fișiere, fiecare foaie are două tabele alăturate, iar tabelul recensământului (S6 pe județe) are un titlu și rânduri goale deasupra antetului. | test de citire cu `pandas` |
-| Disponibile în ucraineană sau engleză | 0 din 7 statistici publicate național | diagnosticul C5 |
+| Disponibile în ucraineană sau engleză | 0 din 8 statistici publicate național | diagnosticul C5 |
 
 În România, disponibilitatea e mai mult o problemă de formă decât de existență. Cinci din șase statistici sunt publicate într-o formă sau alta, iar a șasea e produsă și trimisă la Eurostat. Dar doar trei pot fi citite de calculator, niciunul dintre fișierele structurate nu poate fi citit de un program fără curățare manuală, iar doar o treime dintre publicările structurate acoperă populația pe care par să o descrie. Un cercetător care ar vrea seria lunară a cererilor de azil ar trebui să descarce 156 de fișiere și să separe cele două tabele din fiecare foaie, iar apoi ar afla că fișierele numără o singură cetățenie.
 

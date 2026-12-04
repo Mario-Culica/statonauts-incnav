@@ -139,7 +139,7 @@ The largest exact Shapley values on the score (`incnav_x/results/twin.json`; sta
 
 Most proposals publish or document data the institutions already hold. Eurostat already receives decisions, pending cases and temporary protection by citizenship, sex and age. The protection stock (`migr_resvalid`) has citizenship only, so sex and age there would be new tabulations.
 
-**Why the gap exists:** in the 2025 National Statistical Programme (Official Gazette no. 982 bis/24.10.2025, p. 281), the IGI work on migration and international protection aims at “transmission to Eurostat” and provides only a press release for national dissemination. INS also counts temporary protection holders in the resident population without publishing how many. **Language:** none of the 7 nationally published statistics is available in Ukrainian or English (language diagnostic C5, not in the score).
+**Why the gap exists:** in the 2025 National Statistical Programme (Official Gazette no. 982 bis/24.10.2025, p. 281), the IGI work on migration and international protection aims at “transmission to Eurostat” and provides only a press release for national dissemination. INS also counts temporary protection holders in the resident population without publishing how many. **Language:** none of the 8 nationally published statistics is available in Ukrainian or English (language diagnostic C5, not in the score).
 
 ## Limitations
 

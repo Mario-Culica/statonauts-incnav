@@ -32,6 +32,6 @@
 **Romania result** (an exploratory test of the method, not an official IncNav assessment): **42.5 out of 100, "low"**; 90% interval 29.2–58.6; 79% of simulations fall below 50. **Confidence:** high for the category, low for the exact value until the human check is done.
 - **What pulls it down:** decisions published once in 8 expected quarters (PDF, ~105 days late); stateless persons once a year in INS TEMPO (POP105B), with no confirmed release date or licence; the open asylum file covers 38.5% of applicants (Ukrainians only, unstated); the temporary-protection file counts permits, not the stock.
 - **Protection (do no harm):** 34 of the 42 non-zero cells in the IGI asylum sheet (81%, 95% CI 67–90%) are 1–4 persons, unrounded; a flag, not in the score.
-- **Diagnostic:** national sources 48 vs Eurostat and UNHCR 66 (gap 18 points, 17–41 in sensitivity); none of the 7 nationally published statistics is available in Ukrainian or English.
+- **Diagnostic:** national sources 49 vs Eurostat and UNHCR 66 (gap 17 points, 15–41 in sensitivity); none of the 8 nationally published statistics is available in Ukrainian or English.
 - **Other countries (same codebook, preliminary AI-assisted codes):** Bulgaria 43.0, Poland 68.3; Poland − Romania +25.9 (90%: 17.0–36.9); Romania − Bulgaria −0.5 (90%: −11.1 to 11.0), not distinguishable.
 - **Policy path:** 18 proposals naming who acts, simulated on the real codes: 42.5 → 87.0 (12) → 100 (18).

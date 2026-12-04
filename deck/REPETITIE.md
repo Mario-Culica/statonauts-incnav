@@ -9,12 +9,12 @@ Deschide `deck/ro/index.html` și apasă „Note vorbitor”. Cronometrează fie
 | 3 | Întrebările UNHCR | 2:00–3:00 | Ce cere Task Outline: format deschis, actualitate, dezagregare |
 | 4 | Coșul EGRISS | 3:00–4:00 | 6 statistici de bază, plus 13 în coșul de diagnostic |
 | 5 | Metoda | 4:00–5:30 | 3 indicatori (I1 = D1, D7; I2 = D2, D5, D6; I3 = D3, D4), fiecare componentă cu numărător și numitor; D3 plafonat la D1 |
-| 6 | Rezultatul | 5:30–7:00 | Profilul și decalajul de canal, 48 față de 66 |
+| 6 | Rezultatul | 5:30–7:00 | Profilul și decalajul de canal, 49 față de 66 |
 | 7 | Dezagregare | 7:00–8:00 | Sex și vârstă da, județe și dizabilitate nu |
 | 8 | Harta | 8:00–8:45 | Unde se iau deciziile locale, datele lipsesc |
 | 9 | Timpul | 8:45–9:30 | Mai regulat, nu mai rapid |
 | 10 | Încrederea | 9:30–9:50 | Fișierul de azil numără doar ucrainenii, fără să spună |
-| 11 | Limba | 9:50–10:15 | 0 din 7, și am întors rezultatele în ucraineană |
+| 11 | Limba | 9:50–10:15 | 0 din 8, și am întors rezultatele în ucraineană |
 | 12 | Scalare | 10:15–11:00 | 31 de țări, automat pe canalul internațional |
 | 13 | AI | 11:00–11:30 | Demo: „Ce date are Timiș?” |
 | 14 | Robustețe | 11:30–12:30 | 29,2–58,6; „scăzut” în 79% din scenarii; spunem deschis |
@@ -56,7 +56,7 @@ Nu. PSNA 2025 spune că lucrarea IGI e făcută ca să transmită datele la Euro
 Canalul internațional rulează deja automat pentru 31 de țări. Canalul național se codează cu același protocol și aceeași fișă, direct în aplicație (secțiunea „Codează o țară”).
 
 **„Și participarea refugiaților?”**
-E o dimensiune separată. Noi am măsurat dacă pot citi datele (0 din 7 în ucraineană) și le-am întors rezultatele. Validarea cu o organizație de refugiați e pasul următor; nu raportăm rezultate pe care nu le avem.
+E o dimensiune separată. Noi am măsurat dacă pot citi datele (0 din 8 în ucraineană) și le-am întors rezultatele. Validarea cu o organizație de refugiați e pasul următor; nu raportăm rezultate pe care nu le avem.
 
 **„Ce faceți cu celulele mici?”**
 Semnalul de protecție de la D4: celulele sub 5 persoane trebuie rotunjite sau suprimate înainte de orice dezagregare nouă. Eurostat rotunjește la multiplu de 5, IGI nu.

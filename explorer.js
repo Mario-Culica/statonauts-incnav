@@ -49,7 +49,7 @@ const EG={
  social:"IRRS: basic needs, living conditions and integration; IROSS, section C"
 };
 const RO_NAT={
- bpi_stoc:{a:0,ev:"Not found in national sources. AIDA: detailed statistics are missing from the IGI reports.",url:"https://asylumineurope.org/wp-content/uploads/2026/06/AIDA-RO_2025-Update.pdf"},
+ bpi_stoc:{a:1,mr:0,md:3,fq:0,lg:3,dims:[],ev:"IGI press release of 17 Jul 2026: 4,634 beneficiaries of international protection with a valid right of residence at 7 Jul 2026 (4,722 at 26 Apr 2026). Text only, no table, no breakdowns, no open licence; one release, not a regular series. Found at the source check of 3 Dec 2026; AIDA notes that detailed statistics are missing from the IGI reports.",url:"https://igi.mai.gov.ro/peste-242-000-de-straini-cu-documente-valabile-si-o-mobilitate-crescuta-pe-piata-fortei-de-munca/"},
  decizii:{a:1,mr:0,md:2,fq:1,lg:1,dims:[],ev:"IGI evaluation for 2024 (PDF, April 2025): 1,932 applications decided, 724 positive (242 refugee status, 482 subsidiary protection). The analysis for 2025 no longer gives them.",url:"https://igi.mai.gov.ro/wp-content/uploads/2025/04/Evaluare.pdf"},
  naturalizari:{a:0,ev:"ANC has only 2010–2015 datasets on data.gov.ro, with no protection status."},
  cereri:{a:2,mr:1,md:3,fq:"igi",lg:"igi",dims:["age","sex"],ev:"IGI, monthly XLSX on data.gov.ro (sheet CA), by sex and age. From Jan 2025 to Jun 2026 it contains only the applications of Ukrainian citizens (1–6 a month, matching Eurostat for UA), without saying so; from July 2026 the coverage varies. The annual total appears only in press releases.",url:"https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari"},

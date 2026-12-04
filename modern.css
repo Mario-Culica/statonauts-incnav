@@ -198,9 +198,9 @@ p code,li code{overflow-wrap:anywhere}
 .home-anim .score-scale .ss-band{transform:scaleX(0);transition:transform .9s .15s var(--st-ease)}
 .home-anim .score-scale .ss-mark{left:0!important;opacity:0;transition:left 1.1s var(--st-ease),opacity .3s}
 .home-anim .score-scale.is-on .ss-band{transform:none}
-.home-anim .score-scale.is-on .ss-mark{left:35.5%!important;opacity:1}
+.home-anim .score-scale.is-on .ss-mark{left:42.5%!important;opacity:1}
 
-/* channel bars: national 48 vs international 66, with the gap marked */
+/* channel bars: national 49 vs international 66, with the gap marked */
 .gap-bars{position:relative;display:grid;gap:6px;margin:16px 0 26px}
 .gb-row{height:10px;border-radius:5px;background:#eef3f2;overflow:hidden}
 .gb-row i{display:block;height:100%;border-radius:5px;transform-origin:left center}

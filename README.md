@@ -13,7 +13,7 @@ Team **Statonauts** (Team 4), UNHCR Datathon 2026 “Counted in”. IncNav dimen
 - The same method applied to two more countries (preliminary, AI-assisted coding): Bulgaria **43.0**, Poland **68.3**.
 - The policy path for Romania: 42.5 → 87.0 after 12 proposals → 93.4 after 14 → 100 after 18. These are simulated scenarios on the real codes, not forecasts.
 
-**Why the score is low:** the data exist, but they reach the public mostly through international channels. A diagnostic outside the score compares the channels on the same 13 statistics: **48** for the national channel, **66** for the international one (Eurostat, UNHCR).
+**Why the score is low:** the data exist, but they reach the public mostly through international channels. A diagnostic outside the score compares the channels on the same 13 statistics: **49** for the national channel, **66** for the international one (Eurostat, UNHCR).
 
 
 The source of truth for every v2.2 figure is `data/team4/analysis/v2/rezultate_v2.json`.

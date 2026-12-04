@@ -17,7 +17,7 @@ Written as an attempt to falsify our own conclusions, not to defend them.
 | Dirichlet analytical check | mean 49.84, SD 5.67 (simulated 5.69) | — |
 | Alternative aggregations | geometric mean 46.9; median 50; minimum 25; mean of the 3 indicators 50.7 | — |
 | D3 variants | 100 (original) → 66.7 capped; 97.2 per release; 50 over all 6 series (score 47.5) | all “low” |
-| Diagnostic | channel 48 national vs 66 international (gap 18, range 17–41); language 0 of 7 | — |
+| Diagnostic | channel 49 national vs 66 international (gap 17, range 15–41); language 0 of 8 | — |
 
 The corrected result is the same as before the audit. That is not a choice: no rule was changed to keep it. The category sits on the 50 threshold, so we report the profile, not the category alone.
 
@@ -51,8 +51,8 @@ The corrected result is the same as before the audit. That is not a choice: no r
 | The same TP figure is called cumulative by IGI and a stock by Eurostat | **strongly supported** (documents) |
 | The UNHCR portal series for Romania changes definition in July 2024 without a note | **supported** (series and Eurostat comparison; the same series has one-month jumps above 20% in 5 of 6 countries checked; the absence of a note was checked on the country pages only) |
 | Refugees prefer Telegram (67%) to official websites (12%) for information | **supported with limitations** (UNHCR SEIS 2025 survey; methodology not in the dashboard) |
-| Data reach the public better through Eurostat/UNHCR than national channels (gap 18) | **supported with limitations** (coding judgement; sensitivity 17–41) |
-| 0 of 7 national statistics in Ukrainian or English | **supported** (checked at source) |
+| Data reach the public better through Eurostat/UNHCR than national channels (gap 17) | **supported with limitations** (coding judgement; sensitivity 15–41) |
+| 0 of 8 national statistics in Ukrainian or English | **supported** (checked at source) |
 | Small cells (1–4) published in the IGI asylum sheet | **supported**, descriptive |
 | Romania’s TP stock never falls, unusually | **exploratory** (beta-binomial P = 0.13) |
 | Monthly files are faster or more regular than weekly | **inconclusive** |

@@ -42,4 +42,4 @@ These are **simulated** reviews written by the team (with AI assistance) to stre
 | INS | publish the stateless/asylum tables already sent to Eurostat | D1 coverage S3; S4 as a structured table | D1 to D4 rise |
 | data.gov.ro | CSV with stable URLs for the existing IGI datasets | D3, D5 | accessibility components rise |
 | Government (strategy owners) | cite sources for statistical statements in policy documents | Data Use (bonus) | document-level use indicator |
-| All | Romanian + English metadata and a language field | diagnostic (language 0/7) | diagnostic improves |
+| All | Romanian + English metadata and a language field | diagnostic (language 0/8) | diagnostic improves |
