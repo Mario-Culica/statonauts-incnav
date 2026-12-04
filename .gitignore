@@ -21,3 +21,7 @@ validare/adnotari/istoric/*.json
 
 # fișiere de sistem macOS
 .DS_Store
+
+# carte: fișierele intermediare ale scripts/book/build_book.py
+build/
+_print_tmp/
