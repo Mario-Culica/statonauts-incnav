@@ -12,7 +12,7 @@ Where a demanding judge could still take points off, what we have done and what 
 | R2 | Scalability (20) | pilot countries coded with AI assistance only | Bulgaria and Poland coded with the unchanged codebook (`PILOT_INTERNATIONAL.md`, `pilot.html`); onboarding template | human check of the pilot cells | team 👤 |
 | R3 | Robustness (35) | NLP extraction not validated by humans (0 of 113 sampled sentences extracted) | reported as a finding, not hidden; tasks A–D prepared | tasks A–D | team 👤 |
 | R4 | Robustness (35) | thresholds 25/50/75 are conventions | classified in `CODEBOOK.md` §3; the score reports P(≥ 50) directly (Romania 0.21, “low”) | — | — |
-| R5 | Conceptual (25) | D1 overlaps with Production | decision tree and rule in `CODEBOOK.md` §5; for Romania S3/S4 are produced (sent to Eurostat) | done: said on the “what is scored” slide | — |
+| R5 | Conceptual (25) | D1 overlaps with Production | decision tree and rule in `CODEBOOK.md` §5; for Romania S3 is produced (sent to Eurostat) but not published | done: said on the “what is scored” slide | — |
 | R6 | Robustness (35) | unknown evidence | unknown = 0.5 with bounds 40.6–44.3; Monte Carlo interval 29.2–58.6 | — | — |
 | R7 | Robustness (35) | no code for justified suppression | do-no-harm flag; codebook L2; task G | — | — |
 | R8 | Clarity (20) | pitch not timed | 17-slide deck (EN and RO) and two extended decks (30 and 25 slides), all with per-slide timings and speaker notes | **timed rehearsal** | team 👤 |
@@ -39,7 +39,7 @@ These are **simulated** reviews written by the team (with AI assistance) to stre
 | Institution | Request | Why | Effect on score if done |
 |---|---|---|---|
 | IGI | document the scope of the monthly sheet (“cumulat” vs stock), publish it as open data with metadata | central finding (D2, D6) | coherence and documentation components rise (phase 1 of the simulator) |
-| INS | publish the stateless/asylum tables already sent to Eurostat | D1 coverage S3, S4 | D1 to D4 rise |
+| INS | publish the stateless/asylum tables already sent to Eurostat | D1 coverage S3; S4 as a structured table | D1 to D4 rise |
 | data.gov.ro | CSV with stable URLs for the existing IGI datasets | D3, D5 | accessibility components rise |
 | Government (strategy owners) | cite sources for statistical statements in policy documents | Data Use (bonus) | document-level use indicator |
 | All | Romanian + English metadata and a language field | diagnostic (language 0/7) | diagnostic improves |

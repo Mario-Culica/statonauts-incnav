@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-04 · Documentele de sprijin: S4 e publicat
+- Codebook-ul (tabelul de intrări și exemplul din arborele de decizie), apărarea în fața juriului, registrul de riscuri, matricea de conformitate și descrierea IncNav-X spuneau încă că S4 e „produs, trimis la Eurostat, nepublicat național”. S4 e publicat, ca o singură cifră (4.634 de beneficiari) în comunicatul IGI din 17.07.2026; doar S3 e produsă, dar nepublicată. Corectat în engleză și în română. Scorurile nu se schimbă (D1 = 83,3 număra deja 5 din 6).
+
 ## 2026-12-04 · Livrabilele 1–4 rescrise pentru cititori
 - **Pilotul României** (19 pagini) e acum un raport continuu: introducere, cum se citește, metoda pas cu pas (statisticile evaluate, dovezile, codarea, scorul, incertitudinea), ce publică România, rezultatele cu calculul complet D1–D7, disponibilitatea datelor, fezabilitatea, constatările, recomandările, limitele și un glosar. **Ghidul de replicare** (8 pagini): reproducerea României cu verificări, unsprezece pași pentru o țară nouă cu durate și exemple din România, actualizarea datelor, testele statistice, limitele și un glosar. Fișa dimensiunii și justificarea explică fiecare abreviere pe loc.
 - Cifrele, căile de fișiere și declarațiile despre folosirea AI nu se schimbă; singura referință scoasă e rândul S4 învechit (`migr_resvalid`), deja corectat mai sus. Stil de tipărire: tabele în stil booktabs (trei linii subțiri), rapoartele lungi la 11 pt, cu margini mai largi și numere de pagină.

@@ -308,7 +308,7 @@ The absence of a relation does not mean falsity.
 - the users.
 
 **Romania's bottlenecks:**
-- S3 and S4 reach Eurostat, but do not reach the public;
+- S3 reaches Eurostat, but not the public; S4 reaches the public only as one figure in a press release;
 - S1 is published as structured data for only 38% of the population;
 - S5 is published as structured data for 0% of the population.
 

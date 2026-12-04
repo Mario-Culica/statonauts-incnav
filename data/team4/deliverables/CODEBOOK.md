@@ -54,7 +54,7 @@ Codes from `analysis/v2/coduri_v2.json`; results from `analysis/v2/rezultate_v2.
 | S1 applications | yes | CA sheet, data.gov.ro, XLSX, CC-BY-4.0; median lag 14 days; 24 of 24 months | 0.385 | IGI press release of 20.01.2026 (total only, no licence, lag 20 days, no series) |
 | S2 decisions | yes | none: IGI 2024 evaluation PDF only, ≈105 days after the year, 1 of 8 quarters, “Copyright” | 1 (PDF) | — |
 | S3 pending cases | no (produced, sent to Eurostat) | — | — | — |
-| S4 protection stock | no (produced, sent to Eurostat) | — | — | — |
+| S4 protection stock | yes | none: one figure (4,634 beneficiaries) in an IGI press release of 17.07.2026, lag 10 days, 1 of 2 years, no licence, no breakdowns | 1 (press release) | — |
 | S5 temporary protection | yes | PT sheet, XLSX, CC-BY-4.0, lag 14 days; counts permits issued (a flow), not the stock | 0 | stock only in the IGI 2024 evaluation PDF (lag ≈105 days, 1 of 24 months) |
 | S6 stateless persons | yes | INS TEMPO, matrix POP105B, category “Apatrid” (annual 2014–2025, updated 19.10.2026), by sex and age; county from the census 2021, table 1.18; licence and lag **unknown**; regularity 0.5 | 1 | — |
 
@@ -117,7 +117,7 @@ Is there evidence that the statistic is collected or compiled?
 ├─ no / unknown ─────────────────────────────► Data Production (do not penalise D1 twice; record “not produced” or “unknown”)
 └─ yes
    Is it released publicly by a national channel?
-   ├─ no ────────────────────────────────────► D1 = 0 for this statistic (Dissemination)            e.g. S4 refugee stock: sent to Eurostat, not published nationally
+   ├─ no ────────────────────────────────────► D1 = 0 for this statistic (Dissemination)            e.g. S3 pending cases: sent to Eurostat, not published nationally
    └─ yes
       Is it machine-readable and complete?      no → D2 partial/0                                   e.g. decisions only in the IGI 2024 evaluation PDF
       Is it findable through official routes?   no → D7                                            e.g. data.gov.ro files not linked from the IGI statistics page

@@ -93,7 +93,7 @@ Codurile vin din `analysis/v2/coduri_v2.json`, rezultatele din `analysis/v2/rezu
 | S1 cereri | da | foaia CA, data.gov.ro, XLSX, CC-BY-4.0; întârziere mediană 14 zile; 24 din 24 de luni | 0,385 | comunicatul IGI din 20.01.2026 (doar totalul, fără licență, întârziere 20 de zile, fără serie) |
 | S2 decizii | da | niciuna: doar PDF-ul Evaluării IGI 2024, la ≈105 zile după an, 1 din 8 trimestre, „Copyright” | 1 (PDF) | — |
 | S3 cereri în curs | nu (produsă, trimisă la Eurostat) | — | — | — |
-| S4 stocul de protecție | nu (produsă, trimisă la Eurostat) | — | — | — |
+| S4 stocul de protecție | da | niciuna: o singură cifră (4.634 de beneficiari) într-un comunicat IGI din 17.07.2026, întârziere 10 zile, 1 din 2 ani, fără licență, fără dezagregări | 1 (comunicat) | — |
 | S5 protecție temporară | da | foaia PT, XLSX, CC-BY-4.0, întârziere 14 zile; numără permisele emise (un flux), nu stocul | 0 | stocul doar în PDF-ul Evaluării IGI 2024 (întârziere ≈105 zile, 1 din 24 de luni) |
 | S6 apatrizi | da | INS TEMPO, matricea POP105B, categoria „Apatrid” (anual 2014–2025, actualizată pe 19.10.2026), pe sexe și vârste; județele din recensământul 2021, tabelul 1.18; licența și întârzierea **necunoscute**; regularitate 0,5 | 1 | — |
 
@@ -167,7 +167,7 @@ Există dovezi că statistica e colectată sau compilată?
 ├─ nu / necunoscut ─────────────────────────────► Data Production (D1 nu se penalizează de două ori; se notează „neprodus” sau „necunoscut”)
 └─ da
    E publicată de un canal național?
-   ├─ nu ────────────────────────────────────► D1 = 0 pentru această statistică (Dissemination)      ex. S4, stocul de refugiați: trimis la Eurostat, nepublicat național
+   ├─ nu ────────────────────────────────────► D1 = 0 pentru această statistică (Dissemination)      ex. S3, cererile în curs: trimise la Eurostat, nepublicate național
    └─ da
       E citibilă de mașină și completă?          nu → D2 parțial/0 (v2.2: × acoperire)             ex. deciziile doar în PDF-ul Evaluării IGI 2024
       Poate fi găsită pe rutele oficiale?        nu → D7                                           ex. fișierele data.gov.ro nelegate de pe pagina de statistici IGI

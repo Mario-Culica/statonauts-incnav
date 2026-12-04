@@ -306,7 +306,7 @@ Lipsa unei relații nu înseamnă falsitate.
 - utilizatorii.
 
 **Blocajele României:**
-- S3 și S4 ajung la Eurostat, dar nu ajung la public;
+- S3 ajunge la Eurostat, dar nu la public; S4 ajunge la public doar ca o cifră într-un comunicat;
 - S1 e publicat structurat doar pentru 38% din populație;
 - S5 e publicat structurat pentru 0% din populație.
 

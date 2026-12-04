@@ -12,7 +12,7 @@ Unde un evaluator exigent ar putea încă să scadă puncte, ce am făcut și ce
 | R2 | Scalabilitate (20) | țările pilot codate doar cu asistență AI | Bulgaria și Polonia codate cu codebook-ul neschimbat (`PILOT_INTERNATIONAL.md`, `pilot.html`); șablonul pentru o țară nouă | verificarea umană a celulelor pilot | echipa 👤 |
 | R3 | Robustețe (35) | extragerea NLP nevalidată de oameni (0 din 113 propoziții eșantionate extrase) | raportat ca rezultat, nu ascuns; sarcinile A–D pregătite | sarcinile A–D | echipa 👤 |
 | R4 | Robustețe (35) | pragurile 25/50/75 sunt convenții | clasificate în `CODEBOOK.md` §3; metoda curentă raportează direct P(≥ 50) (România 0,21, „scăzut”); în metoda anterioară stătea pe un prag, spus deschis | — | — |
-| R5 | Conceptual (25) | D1 se suprapune cu Production | arbore de decizie și regulă în `CODEBOOK.md` §5; pentru România S3/S4 sunt produse (trimise la Eurostat) | făcut: spus pe slide-ul „ce se notează” | — |
+| R5 | Conceptual (25) | D1 se suprapune cu Production | arbore de decizie și regulă în `CODEBOOK.md` §5; pentru România S3 e produsă (trimisă la Eurostat), dar nepublicată | făcut: spus pe slide-ul „ce se notează” | — |
 | R6 | Robustețe (35) | dovezile necunoscute (metoda anterioară le nota 0 după reîncercare) | acum: necunoscut = 0,5, cu limitele 40,6–44,3; interval Monte Carlo 29,2–58,6 (metoda anterioară: 39,7–58,8, limitele 48,7–51,0) | — | — |
 | R7 | Robustețe (35) | niciun cod pentru suprimarea justificată | semnalul de protecție; codebook L2; sarcina G | — | — |
 | R8 | Claritate (20) | prezentarea necronometrată | deck de 17 slide-uri (EN și RO) și două variante extinse (30 și 25 de slide-uri), toate cu timpi pe slide și note pentru vorbitor | **repetiție cronometrată** | echipa 👤 |
@@ -39,7 +39,7 @@ Sunt recenzii **simulate**, scrise de echipă (cu asistență AI) ca test de rez
 | Instituție | Cerere | De ce | Efectul asupra scorului, dacă se face |
 |---|---|---|---|
 | IGI | documentarea domeniului foii lunare („cumulat” vs stoc), publicarea ca date deschise cu metadate | rezultatul central (D2, D6) | cresc componentele de coerență și documentare (faza 1 din simulator) |
-| INS | publicarea tabelelor de apatrizi și azil deja trimise la Eurostat | acoperirea D1 pentru S3, S4 | cresc D1–D4 |
+| INS | publicarea tabelelor de apatrizi și azil deja trimise la Eurostat | acoperirea D1 pentru S3; S4 ca tabel structurat | cresc D1–D4 |
 | data.gov.ro | CSV cu URL-uri stabile pentru seturile IGI existente | D3, D5 | cresc componentele de accesibilitate |
 | Guvernul (deținătorii strategiilor) | citarea surselor pentru afirmațiile statistice din documentele de politici | Data Use (bonus) | indicatorul de utilizare la nivel de document |
 | Toate | metadate în română și engleză și un câmp de limbă | diagnostic (limba 0/7) | diagnosticul se îmbunătățește |
