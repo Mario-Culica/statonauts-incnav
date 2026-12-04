@@ -79,10 +79,10 @@ See `JURY_GUIDE_SCORING_MAP.md` §5 : each official sub-criterion with the concr
 
 These are our own cautious estimates of how a demanding judge might score the project. They are not predictions and the organisers' scoring may differ.
 
-| Criterion | Before the audit (27.11) | Now (28.11) | What would raise it further |
-|---|---|---|---|
-| Conceptual validity (25) | 18–21 | 20–23 | expert review of S1–S7; one line on the D1/Production boundary in the pitch |
-| Methodological robustness (35) | 24–28 | 27–31 | two independent human codings (task E) and NLP validation |
-| Reproducibility and scalability (20) | 14–16 | 17–19 | human check of the Bulgaria and Poland pilot codings |
-| Clarity and presentation (20) | 14–17 | 15–18 | timed rehearsal (the H1 figure is now in the deck) |
-| Bonus (5) | 3–4 | 3–4 | human-validated Data Use indicator |
+| Criterion | Before the audit (27.11) | After the audit (28.11) | Now (04.12) | What would raise it further |
+|---|---|---|---|---|
+| Conceptual validity (25) | 18–21 | 20–23 | 21–23 | expert review of S1–S7; one line on the D1/Production boundary in the pitch |
+| Methodological robustness (35) | 24–28 | 27–31 | 28–31 | two independent human codings (task E) and NLP validation |
+| Reproducibility and scalability (20) | 14–16 | 17–19 | 17–19 | human check of the Bulgaria and Poland pilot codings |
+| Clarity and presentation (20) | 14–17 | 15–18 | 16–18 | timed rehearsal (the H1 figure is now in the deck) |
+| Bonus (5) | 3–4 | 3–4 | 3–4 | human-validated Data Use indicator |

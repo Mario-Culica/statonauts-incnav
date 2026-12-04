@@ -214,14 +214,14 @@
   (function () {
     var C = W.components, WT = { D1: 1 / 6, D7: 1 / 6, D2: 1 / 9, D5: 1 / 9, D6: 1 / 9, D3: 1 / 6, D4: 1 / 6 };
     var IND = { D1: 'I1', D7: 'I1', D2: 'I2', D5: 'I2', D6: 'I2', D3: 'I3', D4: 'I3' };
-    var CR = { D1: [1, 1, 0, 0, 1, 1], D2: [0.385, 0, 0, 0, 0, 0.75], D3: [0.5, 0.229, 0, 0, 0.021, 0], D4: [0.116, 0, 0, 0, 0, 0.5], D6: [1.5, 0.5, 0, 0, 0, 0] };
+    var CR = { D1: [1, 1, 0, 1, 1, 1], D2: [0.385, 0, 0, 0, 0, 0.75], D3: [0.5, 0.229, 0, 0.75, 0.021, 0.5], D4: [0.116, 0, 0, 0, 0, 0.75], D6: [1.5, 0.5, 0, 0, 0, 0] };
     var ST = [
       { k: 'S1', n: 'Asylum applications', t: 'flow · monthly', st: 'Published, partly', cls: 'part', d: 'Open XLSX on data.gov.ro, CC BY, 14 days after each month, 24 of 24 months. It covers 38.5% of applicants; the full total is only in a press release.' },
       { k: 'S2', n: 'First-instance decisions', t: 'flow · quarterly', st: 'PDF only', cls: 'part', d: 'Only in the IGI annual evaluation, a PDF marked “Copyright”, about 105 days after the year ends. 1 of 8 quarters.' },
       { k: 'S3', n: 'Pending applications', t: 'stock · monthly', st: 'Not published', cls: 'no', d: 'Produced and sent to Eurostat every month. Never published in Romania.' },
-      { k: 'S4', short: 'Protection stock', n: 'Refugees and international protection', t: 'stock · annual', st: 'Not published', cls: 'no', d: 'Produced and sent to Eurostat every year. Never published in Romania.' },
+      { k: 'S4', short: 'Protection stock', n: 'Refugees and international protection', t: 'stock · annual', st: 'One figure', cls: 'part', d: 'One figure in an IGI press release (17.07.2026: 4,634 people), 10 days after the reference date; no table, no licence, no breakdowns.' },
       { k: 'S5', n: 'Temporary protection', t: 'stock · monthly · 226,710 people', st: 'Wrong concept', cls: 'part', d: 'The open sheet counts permits issued, not the people protected now. The stock appears once, in a PDF: 1 of 24 months.' },
-      { k: 'S6', n: 'Stateless persons', t: 'stock · annual', st: 'Census only', cls: 'part', d: '2021 census, by sex and county; licence not stated; nothing new in the 24-month window.' }
+      { k: 'S6', n: 'Stateless persons', t: 'stock · annual', st: 'Table, terms unclear', cls: 'part', d: 'INS TEMPO table POP105B, annual 2014–2025, by sex and age; county from the 2021 census. Licence and release delay not stated.' }
     ];
     var pts = ST.map(function (s, i) { var p = 0; ['D1', 'D2', 'D3', 'D4', 'D6'].forEach(function (d) { p += CR[d][i] / 6 * 100 * WT[d]; }); return p; });
     var rel = C.D5 * WT.D5 + C.D7 * WT.D7;
@@ -346,15 +346,15 @@
     var S6 = ['S1 Applications', 'S2 Decisions', 'S3 Pending', 'S4 Protection stock', 'S5 Temporary protection', 'S6 Stateless'];
     var D = {
       I1: { f: 'I1 = (D1 + D7) / 2', ask: 'Is there a national release at all, and can a mayor, a journalist or an NGO reach it from the institution’s own site?', comps: [
-        { c: 'D1', n: 'Published nationally', cells: S6, v: [1, 1, 0, 0, 1, 1], ev: '4 of 6 core statistics have a national release. <b>Pending cases and the protection stock are produced and sent to Eurostat, but never published at home.</b>' },
+        { c: 'D1', n: 'Published nationally', cells: S6, v: [1, 1, 0, 1, 1, 1], ev: '5 of 6 core statistics have a national release. <b>Pending cases are produced and sent to Eurostat, but never published at home</b>; the protection stock appears only as one figure in a press release.' },
         { c: 'D7', n: 'Findable', cells: ['Linked from the IGI page', 'On the national portal', 'Release calendar', 'Stable site address', 'Stable portal address'], v: [0, 1, 0, 0.5, 1], ev: 'The files sit on data.gov.ro at a stable address, <b>but the IGI statistics page does not point to them and there is no release calendar</b>: you have to know where to look.' }] },
       I2: { f: 'I2 = (D2 + D5 + D6) / 3', ask: 'Can software reuse it under an open licence, does it say exactly who it counts, and does it agree with what Eurostat publishes?', comps: [
         { c: 'D2', n: 'Open format and licence', cells: S6, v: [0.385, 0, 0, 0, 0, 0.75], ev: 'Only the asylum sheet is an open XLSX under CC BY, and it covers 38.5% of applications. <b>Decisions exist only in a PDF marked “Copyright”.</b>' },
         { c: 'D5', n: 'Metadata', cells: ['Population covered', 'Concept', 'Reference period', 'Producer', 'Release date', 'Method note'], v: [0, 0.5, 1, 1, 1, 0], ev: 'Period, producer and date are there. <b>The file called “asylum applications” counts Ukrainian citizens only</b>, the concept is ambiguous, and there is no method note.' },
         { c: 'D6', n: 'Coherence with Eurostat', cells: ['S1 · 2024', 'S1 · 2025', 'S2 · 2024', 'S2 · 2025', 'S5 · 2024', 'S5 · 2025'], v: [0.5, 1, 0.5, 0, 0, 0], ev: 'Applications agree within 3%. <b>Temporary protection differs by 9.8% in 2024, and in 2025 it is a cumulative count of permits, not a stock.</b>' }] },
       I3: { f: 'I3 = (D3 + D4) / 2', ask: 'Does each release arrive within the period Eurostat expects, every period, with the breakdowns that local decisions need?', comps: [
-        { c: 'D3', n: 'Timely and regular', cells: S6, v: [0.5, 0.229, 0, 0, 0.021, 0], ev: 'Decisions appear once a year in a PDF, about 105 days late: <b>1 of 8 quarters</b>. The temporary-protection stock: <b>1 of 24 months</b>. Applications in full: a press-release total, no series.' },
-        { c: 'D4', n: 'Breakdowns', cells: S6, v: [0.116, 0, 0, 0, 0, 0.5], ev: 'Sex, yes; age, in non-standard bands. <b>Citizenship, county and disability are missing</b>, except stateless people by county in the 2021 census.' }] }
+        { c: 'D3', n: 'Timely and regular', cells: S6, v: [0.5, 0.229, 0, 0.75, 0.021, 0.5], ev: 'Decisions appear once a year in a PDF, about 105 days late: <b>1 of 8 quarters</b>. The temporary-protection stock: <b>1 of 24 months</b>. Applications in full: a press-release total, no series.' },
+        { c: 'D4', n: 'Breakdowns', cells: S6, v: [0.116, 0, 0, 0, 0, 0.75], ev: 'Sex, yes; age, in non-standard bands. <b>Citizenship, county and disability are missing</b>, except for stateless people (sex and age in INS TEMPO, county in the 2021 census).' }] }
     };
     var LOW = { I1: false, I2: true, I3: true };
     function fmt(x) { return x === 1 ? '1' : x === 0 ? '0' : x === 0.5 ? '½' : x.toFixed(2).replace(/^0/, ''); }

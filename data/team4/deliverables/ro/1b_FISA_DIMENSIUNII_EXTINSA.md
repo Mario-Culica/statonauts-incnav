@@ -143,7 +143,7 @@ Cele mai multe propuneri publică sau documentează date pe care instituțiile l
 
 ## Istoricul versiunilor
 
-Metoda s-a schimbat de patru ori; fiecare versiune e păstrată. **v1** (24 nov. 2026, 49,8) era media cu ponderi egale a celor 7 componente, cu D3 plafonat la D1. **v2** (30 nov., 45,7) a introdus regula „un defect, o componentă”, D3 și D4 pe statistică și media celor 3 indicatori. **v2.1** (1 dec., 43,7) a trecut D6 pe 6 locuri fixe și a fixat necunoscut = 0,5. **v2.2** (1 dec., 42,5) creditează fiecare publicare cu populația pe care o acoperă, fixează pragurile de întârziere pe periodicitate și adaugă regula S7. Tabelele v1 rămân ca baseline în `CODEBOOK.md` §2, `PILOT_INTERNATIONAL.md` §3 și `3_PILOTUL_ROMANIEI_ANALIZA_COMPLETA.md` §1. Detalii: `AUDIT_METODOLOGIC_V2.md`.
+Metoda s-a schimbat de patru ori; fiecare versiune e păstrată. **v1** (24 nov. 2026, 49,8) era media cu ponderi egale a celor 7 componente, cu D3 plafonat la D1. **v2** (30 nov., 45,7) a introdus regula „un defect, o componentă”, D3 și D4 pe statistică și media celor 3 indicatori. **v2.1** (1 dec., 43,7) a trecut D6 pe 6 locuri fixe și a fixat necunoscut = 0,5. **v2.2** (1 dec., 42,5) creditează fiecare publicare cu populația pe care o acoperă, fixează pragurile de întârziere pe periodicitate și adaugă regula S7. Tabelele v1 rămân ca baseline în `CODEBOOK.md` §2 și `PILOT_INTERNATIONAL.md` §3. Detalii: `AUDIT_METODOLOGIC_V2.md`.
 
 ## Limite
 

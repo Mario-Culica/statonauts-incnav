@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-04 · Pitch-ul corectat; pilotul și ghidul de replicare în română rescrise
+- **Pitch-ul** (`deck/wow`, `deck/wow-short`) spunea încă 4 din 6 statistici publicate și că stocul de protecție (S4) nu ajunge niciodată la public. Acum 5 din 6; S4 apare ca o cifră în comunicatul IGI din 17.07.2026; S6 e descris din INS TEMPO (POP105B). Creditele pe statistici din slide-ul „șase statistici” se potrivesc acum cu codebook-ul, deci punctele se adună la 42,5 (8,0 + 4,3 + 0,0 + 4,9 + 2,8 + 7,6 + 14,8). Notele vorbitorului actualizate în ambele prezentări.
+- **Pilotul și ghidul de replicare în română** (`ro/3_PILOTUL_ROMANIEI_ANALIZA_COMPLETA.md`, `ro/4_GHID_REPLICARE.md`) sunt acum traducerile rapoartelor rescrise în engleză; tabelele v1 pe care le mai aveau au dispărut (v1 rămâne documentat în `AUDIT_METODOLOGIC_V2.md`). Trimiterile la secțiuni din apărarea în fața juriului au fost actualizate. Pagina de tipărire afișează și documentele din `ro/`.
+- **Matricea de punctaj:** o coloană cu estimarea echipei la 4 decembrie 2026 (EN și RO). Scorurile nu se schimbă.
+
 ## 2026-12-04 · Documentele de sprijin: S4 e publicat
 - Codebook-ul (tabelul de intrări și exemplul din arborele de decizie), apărarea în fața juriului, registrul de riscuri, matricea de conformitate și descrierea IncNav-X spuneau încă că S4 e „produs, trimis la Eurostat, nepublicat național”. S4 e publicat, ca o singură cifră (4.634 de beneficiari) în comunicatul IGI din 17.07.2026; doar S3 e produsă, dar nepublicată. Corectat în engleză și în română. Scorurile nu se schimbă (D1 = 83,3 număra deja 5 din 6).
 

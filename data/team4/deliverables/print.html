@@ -48,9 +48,9 @@ body.report{font:11pt/1.48 'Times New Roman',Times,serif;max-width:none;page:rep
 <script>
 (function(){
   var p=new URLSearchParams(location.search).get('doc')||'1_DIMENSION_CARD.md';
-  if(!/^[\w.-]+\.md$/.test(p)){document.getElementById('doc').innerHTML='<p id="err">Invalid document name.</p>';return;}
+  if(!/^(ro\/)?[\w.-]+\.md$/.test(p)){document.getElementById('doc').innerHTML='<p id="err">Invalid document name.</p>';return;}
   fetch(p).then(function(r){if(!r.ok)throw new Error(r.status);return r.text();}).then(function(t){
-    if(!/^[12]_/.test(p))document.body.className='report';document.getElementById('doc').innerHTML=marked.parse(t);document.title=p.replace('.md','')+' · Statonauts';document.body.setAttribute('data-ready','1');
+    if(!/^(ro\/)?[12]_/.test(p))document.body.className='report';document.getElementById('doc').innerHTML=marked.parse(t);document.title=p.replace(/^ro\//,'').replace('.md','')+' · Statonauts';document.body.setAttribute('data-ready','1');
   }).catch(function(e){document.getElementById('doc').innerHTML='<p id="err">Could not load '+p+' ('+e.message+').</p>';});
 })();
 </script>
