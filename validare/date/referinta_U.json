@@ -1,0 +1,422 @@
+{
+ "U-DU01-p01-000": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p01-001": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p01-005": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p01-006": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p02-013": {
+  "regula_statistica": true,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p02-014": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p03-000": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p03-005": {
+  "regula_statistica": true,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p04-004": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p04-008": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p05-003": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p05-005": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p05-008": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p06-008": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p06-013": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p06-017": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p07-005": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p07-012": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p07-016": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p08-001": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p08-004": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p08-008": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p09-006": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p09-008": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p09-009": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p11-006": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p12-000": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p13-000": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p14-002": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p15-007": {
+  "regula_statistica": true,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p16-006": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p17-006": {
+  "regula_statistica": true,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p18-000": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p18-006": {
+  "regula_statistica": true,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p19-003": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p19-005": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p20-001": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p21-001": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p21-004": {
+  "regula_statistica": true,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p21-007": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p22-002": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p22-003": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p24-004": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p25-000": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p25-004": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p30-004": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p30-006": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p30-008": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p31-001": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p32-015": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p33-010": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p34-009": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p35-010": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p35-011": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p36-011": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU01-p36-012": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU02-p01-001": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU02-p01-006": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU02-p01-008": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU02-p01-009": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU02-p01-010": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU02-p02-001": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU02-p02-003": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU02-p02-005": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU02-p02-006": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU02-p02-010": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU02-p02-012": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU02-p03-000": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU02-p03-011": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU02-p04-003": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU02-p04-004": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU02-p05-005": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU02-p05-010": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU02-p05-013": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU02-p09-001": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU04-p01-003": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU04-p01-006": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU04-p01-009": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU04-p06-009": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU06-p01-000": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU06-p01-007": {
+  "regula_statistica": true,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU06-p02-000": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU06-p02-003": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ },
+ "U-DU06-p04-018": {
+  "regula_statistica": false,
+  "regula_atribuita": false,
+  "versiune_regula": "data_use_rules.py, 3 Dec 2026"
+ }
+}

@@ -16,6 +16,7 @@ Without bash, run `python validare/server.py`.
 
 Then open:
 - the annotation lab: http://localhost:8770/validare/
+- task U (Data Use on new documents, 84 sentences, ≈ 42 min per coder) is in the lab, in the “recommended” and “extended” workloads
 - the weights survey (5–10 minutes, 5–10 people outside the team): http://localhost:8770/validare/ponderi.html; then `python data/team4/analysis/v2/ponderi_elicitate.py`
 - the IncNav-X app, for context: http://localhost:8770/incnavx.html
 

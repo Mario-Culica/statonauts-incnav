@@ -1,0 +1,30 @@
+{
+ "creat": "2026-12-04",
+ "documente": [
+  "DU01",
+  "DU02",
+  "DU04",
+  "DU05",
+  "DU06"
+ ],
+ "exclus": {
+  "DU03": "exclus: altă versiune a DU02 (similaritate 0,815 pe cuvinte); se păstrează doar copia de pe site-ul oficial"
+ },
+ "criteriu": "sentence of >= 30 characters with an FDP term (data_use_rules.FDP) and any digit; deduplicated; all coded",
+ "n_itemi": 84,
+ "regula_statistica": 7,
+ "regula_atribuita": 0,
+ "pe_document": {
+  "DU01": 56,
+  "DU02": 19,
+  "DU03": 0,
+  "DU04": 4,
+  "DU05": 0,
+  "DU06": 5
+ },
+ "blocat": true,
+ "sha256": {
+  "itemi_U.json": "74ab00e00474a22cca47de5455e8edc8cd8e08ba8ad9592f7bba7381a854739f",
+  "referinta_U.json": "2bb27ef2df8cb5c3d298747c11777f056d65c7e105629e056f52fffdbb26f808"
+ }
+}

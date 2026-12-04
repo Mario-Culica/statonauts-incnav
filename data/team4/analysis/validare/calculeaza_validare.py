@@ -317,7 +317,7 @@ def main():
     except Exception:
         pass
     pair = list(anns)[:2]
-    for t in "ABCDEFGPRVKIOQXZM":
+    for t in "ABUCDEFGPRVKIOQXZM":
         I = items(t)
         if not I:
             continue
@@ -327,7 +327,7 @@ def main():
         T["nesigure"] = {n: sum(1 for a in v.values() if a.get("nesigur")) for n, v in per.items()}
         T["ghid_neclar"] = {n: sum(1 for a in v.values() if a.get("ghid_neclar")) for n, v in per.items()}
         T["secunde_mediane_pe_item"] = {n: (sorted(a.get("secunde_pe_item", 0) for a in v.values())[len(v) // 2] if v else None) for n, v in per.items()}
-        main_key = {"A": "raspuns", "B": "atribuire", "D": "verdict", "E": "cod", "F": "reusit", "P": "cod", "V": "cod", "K": "cod", "I": "cod", "O": "cod", "Q": "cod", "X": "cod", "Z": "cod", "M": "cod"}.get(t)
+        main_key = {"A": "raspuns", "B": "atribuire", "U": "atribuire", "D": "verdict", "E": "cod", "F": "reusit", "P": "cod", "V": "cod", "K": "cod", "I": "cod", "O": "cod", "Q": "cod", "X": "cod", "Z": "cod", "M": "cod"}.get(t)
         if len(pair) == 2 and main_key:
             a_, b_ = per[pair[0]], per[pair[1]]
             common = [i for i in a_ if i in b_]
@@ -346,7 +346,7 @@ def main():
             elif t in "KIOQXZM":
                 # IncNav-X: nominal categories; human–human agreement on all variants (“insufficient evidence” included as a variant)
                 T["om_om_nominal"] = agree_block(xa, xb, grp)
-            elif t == "B":
+            elif t in ("B", "U"):
                 ok = [k for k in range(len(common)) if xa[k] in ORD_B and xb[k] in ORD_B]
                 T["om_om_atribuire_ordinal"] = agree_block([ORD_B[xa[k]] for k in ok], [ORD_B[xb[k]] for k in ok], [grp[k] for k in ok], "ordinal", [0, 1, 2, 3])
                 T["om_om_nominal_toate"] = agree_block(xa, xb, grp)
@@ -374,6 +374,23 @@ def main():
                 w = [1 / I[i]["p_includere"] if I[i].get("p_includere") else 1.0 for i in ids]
                 T.setdefault("model_vs_om", {})[n] = {"neponderat": prf(y, p), "ponderat_cu_1_pe_p_includere": prf(y, p, weights=w),
                                                        "nota": "Modelul (nlp.py) extrage doar cereri de azil și beneficiari PT; recall-ul mic pe afirmații statistice generale e așteptat și nu e o eroare de implementare."}
+        if t == "U":
+            # Data Use rule out of sample (documents it was never tuned on): the rule against each human coder.
+            # Statistical: any answer other than "not a statistical claim". Attributed: an identifiable publication or an exact source (levels 2-3).
+            rf = ref("U")
+            for n, v in per.items():
+                ids = [i for i in v if i in rf and v[i]["v"].get("atribuire") not in (None, "Nesigur")]
+                if not ids:
+                    continue
+                hs = {i: v[i]["v"]["atribuire"] != "Nu e o afirmație statistică" for i in ids}
+                st_ids = [i for i in ids if hs[i]]
+                T.setdefault("regula_vs_om", {})[n] = {
+                    "itemi": len(ids), "statistice_dupa_om": len(st_ids),
+                    "detectare_afirmatie_statistica": prf([hs[i] for i in ids], [bool(rf[i]["regula_statistica"]) for i in ids]),
+                    "atribuire_pe_afirmatiile_statistice_ale_omului": prf([ORD_B.get(v[i]["v"]["atribuire"], 0) >= 2 for i in st_ids], [bool(rf[i]["regula_atribuita"]) for i in st_ids]) if st_ids else None,
+                    "share_atribuit_dupa_om": r3(sum(ORD_B.get(v[i]["v"]["atribuire"], 0) >= 2 for i in st_ids) / len(st_ids)) if st_ids else None,
+                    "share_atribuit_dupa_regula": r3(sum(bool(rf[i]["regula_atribuita"]) for i in st_ids) / len(st_ids)) if st_ids else None,
+                    "nota": "All sentences in the frame are coded (p_includere = 1), so no weighting is needed. Frame and hashes: validare/date/cadru_esantionare_U.json."}
         if t == "E":
             rf = ref("E").get("celule", {})
             rel = ref("E").get("elemente_cod", {})
