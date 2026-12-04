@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-04 · Tasta / deschide doar asistentul
+- Pe paginile cu asistent, / deschidea și asistentul, și căutarea rapidă. Acum / deschide acolo asistentul, iar căutarea doar pe paginile fără asistent; Ctrl K (⌘K) deschide căutarea peste tot (`palette.js`). Lista de scurtături (`product.js`, EN/RO/UA) și ghidul aplicației din carte spun asta.
+
 ## 2026-12-04 · Cartea proiectului: turul ghidat al aplicației
 - `APP_GUIDE_EN.md` nou, cu 30 de capturi de ecran (`deliverables/app_guide/`, făcute pe 4.12.2026, în engleză): funcțiile comune tuturor paginilor (limbi, căutare rapidă, scurtături, ajutoare de citire, asistentul) și fiecare pagină a aplicației, în ordinea meniului, cu ce face. Este partea 5 a cărții proiectului (180 de pagini).
 - `data/provenance.json`: amprentele SHA-256 ale `1_DIMENSION_CARD.md`, `3_FULL_ANALYSIS_EN.md` și `4_REPLICATION.md` actualizate după schimbarea canalului (49, decalaj 17); pagina de reproducere trece din nou 4 din 4 verificări.

@@ -1,4 +1,4 @@
-/* Statonauts · quick search across the site (Ctrl+K or ⌘K, or "/"): pages, key figures and tools, in EN / RO / UA. */
+/* Statonauts · quick search across the site (Ctrl+K or ⌘K; "/" only on pages without the assistant): pages, key figures and tools, in EN / RO / UA. */
 (function () {
   'use strict';
   var LG = window.STA_LANG || localStorage.getItem('sta-lang') || 'en';
@@ -96,7 +96,7 @@
     document.addEventListener('keydown', function (e) {
       var typing = /^(INPUT|TEXTAREA|SELECT)$/.test((e.target || {}).nodeName || '');
       if ((e.key === 'k' || e.key === 'K') && (e.ctrlKey || e.metaKey)) { e.preventDefault(); box.hidden ? open() : close(); }
-      else if (e.key === '/' && !typing && box.hidden) { e.preventDefault(); open(); }
+      else if (e.key === '/' && !typing && box.hidden && !document.querySelector('.sta-launch')) { e.preventDefault(); open(); }  // where the assistant is on the page, / opens the assistant only
     });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();

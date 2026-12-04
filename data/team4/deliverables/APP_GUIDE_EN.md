@@ -12,7 +12,7 @@ The menu at the top of every page groups the pages under **Results**, **Tools**,
 
 - **Three languages.** The EN, RO and UA buttons switch the menus and the main pages between English, Romanian and Ukrainian. The choice is remembered.
 - **Quick search.** Ctrl K (⌘K on a Mac) opens a search box over pages, key figures and tools, in all three languages. Arrow keys choose a result and Enter opens it.
-- **Keyboard shortcuts.** T switches between light and dark theme; G then H, F or L goes to the home page, the key figures or the Lab; J and K move to the next or previous section; ? lists every shortcut.
+- **Keyboard shortcuts.** / opens the assistant (on the few pages without it, quick search); T switches between light and dark theme; G then H, F or L goes to the home page, the key figures or the Lab; J and K move to the next or previous section; ? lists every shortcut.
 - **Reading aids.** Long pages get an "On this page" contents list and a back-to-top button. Technical terms on the English pages show a short definition on hover, focus or tap. Animations stop when the system asks for reduced motion.
 - **What changed.** If the daily observatory recorded changes in the sources since your last visit, a short notice says how many and links to them.
 

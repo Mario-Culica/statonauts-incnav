@@ -2,6 +2,9 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 42.5, after the source check of 3 December 2026.*
 
+## 2026-12-04 · The / key opens only the assistant
+- On pages with the assistant, / opened both the assistant and the quick search. Now / opens the assistant there, and the quick search only on pages without it; Ctrl K (⌘K) still opens the search everywhere (`palette.js`). The shortcut list (`product.js`, EN/RO/UA) and the app guide in the book say so.
+
 ## 2026-12-04 · Project book: a guided tour of the application
 - New `APP_GUIDE_EN.md` with 30 screenshots (`deliverables/app_guide/`, taken on 4 Dec 2026 in English): the features on every page (languages, quick search, shortcuts, reading aids, the assistant) and every page of the app, in menu order, with what it does. It is Part 5 of the project book (180 pages).
 - `data/provenance.json`: the SHA-256 fingerprints of `1_DIMENSION_CARD.md`, `3_FULL_ANALYSIS_EN.md` and `4_REPLICATION.md` brought up to date after the channel change (49, gap 17); the reproduction page again passes 4 of 4 checks.
