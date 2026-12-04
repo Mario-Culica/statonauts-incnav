@@ -2,6 +2,9 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 42.5, after the source check of 3 December 2026.*
 
+## 2026-12-04 · Weights survey (prepared, no answers yet)
+- The indicator weights drive about 87% of the uncertainty and are a team convention. `validare/ponderi.html` asks a respondent to share 100 points among I1, I2 and I3 (random order, no country values shown, no personal data; team members kept apart). `analysis/v2/ponderi_elicitate.py` reports the mean and median weights with bootstrap intervals, agreement (Kendall's W), the scores of Romania, Bulgaria and Poland under the elicited weights and P(score ≥ 50) when only the weights vary. Below 5 respondents outside the team the output is marked as a pilot. Tested on synthetic inputs only; no answers have been collected, so no result is reported.
+
 ## 2026-12-04 · Pitch corrected; Romanian pilot and replication guide rewritten
 - **Pitch** (`deck/wow`, `deck/wow-short`): it still said 4 of 6 statistics are published and that the protection stock (S4) never reaches the public. Now 5 of 6; S4 appears as one figure in the IGI press release of 17.07.2026; S6 is described from INS TEMPO (POP105B). The per-statistic credits on the “six statistics” slide now match the codebook, so the points add up to 42.5 (8.0 + 4.3 + 0.0 + 4.9 + 2.8 + 7.6 + 14.8). Speaker notes updated in both decks.
 - **Romanian pilot and replication guide** (`ro/3_PILOTUL_ROMANIEI_ANALIZA_COMPLETA.md`, `ro/4_GHID_REPLICARE.md`) are now translations of the rewritten English reports; the v1 tables they still carried are gone (v1 stays documented in `AUDIT_METODOLOGIC_V2.md`). Section references in the jury defence updated. The print view also renders documents in `ro/`.

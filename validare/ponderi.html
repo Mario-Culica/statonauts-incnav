@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Weights survey · IncNav Data Dissemination</title>
+<link rel="stylesheet" href="lab.css">
+<style>
+  .ut{max-width:860px;margin:24px auto;padding:0 16px}
+  .ut .card{background:#fff;border:1px solid #d8e0e2;border-radius:10px;padding:20px;margin:14px 0}
+  .ut label{display:block;margin:10px 0 4px;font-weight:600}
+  .ut input[type=text],.ut textarea,.ut select{width:100%;padding:8px;border:1px solid #b9c6c9;border-radius:6px;font:inherit}
+  .ut .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  .ut button{padding:9px 16px;border-radius:6px;border:1px solid #0b6e69;background:#0b6e69;color:#fff;font:inherit;cursor:pointer}
+  .ut button:disabled{opacity:.5;cursor:default}
+  .ut button.sec{background:#fff;color:#0b6e69}
+  .ut .muted{color:#5b6b6f;font-size:.92em}
+  .ut .opt{display:inline-block;margin:4px 8px 4px 0;font-weight:400}
+  .ind{border-top:1px solid #e3e9ea;padding:14px 0}
+  .ind:first-child{border-top:0}
+  .ind h3{margin:0 0 4px;font-size:1.05em}
+  .ind p{margin:0 0 8px}
+  .alloc{display:flex;gap:12px;align-items:center}
+  .alloc input[type=number]{width:90px;padding:8px;border:1px solid #b9c6c9;border-radius:6px;font:inherit}
+  .sum{font:700 20px/1.2 system-ui}
+  .sum.bad{color:#B4361B}.sum.ok{color:#0b6e69}
+</style>
+</head>
+<body>
+<header class="top"><div class="brand"><b>Weights survey</b><span>IncNav Data Dissemination · how much each indicator should count</span></div><div class="save" id="saveState" aria-live="polite">not saved yet</div></header>
+<main class="ut">
+  <section class="card" id="consent">
+    <h1>Before you start</h1>
+    <p>Our score for Data Dissemination is built from <b>three indicators</b>. Today each one counts for a third. We want to know how much <b>you</b> think each one should count, from your own experience as a user, producer or subject of these statistics. There are no right answers.</p>
+    <ul class="muted">
+      <li>It takes about 5–10 minutes.</li>
+      <li>We do not ask for your name, e-mail or any other personal data. You get a random code.</li>
+      <li>Only your answers below are recorded. They are saved in your browser and, if the server is running, in <code>validare/adnotari/</code>.</li>
+      <li>You can stop at any time. We report only summaries (for example the median weight), never single answers with a profile that could identify you.</li>
+    </ul>
+    <label for="profil">What describes you best (optional)?</label>
+    <select id="profil">
+      <option value="">prefer not to say</option>
+      <option value="statistician">official statistician (national office or ministry)</option>
+      <option value="international">international organisation (UNHCR, IOM, EU agency)</option>
+      <option value="ngo">NGO or service provider</option>
+      <option value="displaced">person with experience of displacement or statelessness</option>
+      <option value="journalist">journalist</option>
+      <option value="researcher">researcher or academic</option>
+      <option value="official">public official or policy maker</option>
+      <option value="student">student</option>
+      <option value="other">other</option>
+    </select>
+    <label for="echipa">Did you work on this project?</label>
+    <select id="echipa"><option value="">choose</option><option value="nu">no</option><option value="da">yes, I am a team member</option></select>
+    <label><input type="checkbox" id="isTest"> This is a trial run (not included in the results)</label>
+    <label><input type="checkbox" id="ok"> I agree to take part under these conditions</label>
+    <div class="row" style="margin-top:12px"><button id="go" disabled>Start</button><span class="muted" id="codeTxt"></span></div>
+  </section>
+
+  <section class="card" id="task" hidden>
+    <h2>Share 100 points among the three indicators</h2>
+    <p class="muted">Give more points to what matters more for someone who needs statistics on refugees, asylum-seekers and stateless people. Equal points are a valid answer too. The three numbers must add up to 100.</p>
+    <div id="inds"></div>
+    <div class="row" style="justify-content:space-between;margin-top:8px"><span>Total</span><span class="sum bad" id="sum">0 / 100</span></div>
+    <label>How sure are you about this split? (1 = not at all, 5 = very)</label>
+    <div id="conf"></div>
+    <label for="why">Why did you split the points this way? (optional, no names please)</label>
+    <textarea id="why" rows="3"></textarea>
+    <div class="row" style="margin-top:14px"><button id="submit" disabled>Submit</button></div>
+  </section>
+
+  <section class="card" id="done" hidden>
+    <h2>Thank you!</h2><p>Your answer is saved. Your code: <b id="codeEnd"></b>.</p>
+    <div class="row"><button id="export">Download the answer (anonymised JSON)</button></div>
+  </section>
+</main>
+<script>
+(function () {
+  'use strict';
+  const $ = s => document.querySelector(s);
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  /* The descriptions say what each indicator asks, without any country's values, so that the answers are not anchored on a result. */
+  const IND = {
+    I1: { n: 'Availability and findability', q: 'Is each statistic published by a national source at all, and can a user reach it from the producer’s own website or the national portal?', c: 'components D1 (published nationally) and D7 (easy to find)' },
+    I2: { n: 'Open and documented format', q: 'Can software reuse the data under an open licence, does the release say correctly who and what it counts, and does it agree with the international reference figures?', c: 'components D2 (open format and licence), D5 (correct metadata) and D6 (coherence with Eurostat or UNHCR)' },
+    I3: { n: 'Timeliness and detail', q: 'Does each statistic appear on time and every period, and is it broken down by sex, age, citizenship, location and disability?', c: 'components D3 (on time and regular) and D4 (breakdowns)' }
+  };
+  const code = 'w' + Math.random().toString(36).slice(2, 8);
+  const S = { cod: code, versiune: 'ponderi-2026-12-04', profil: '', echipa: '', consimtamant: false, test: false, inceput: new Date().toISOString(), ordine: [], puncte: null, incredere: 0, motiv: '', terminat: null };
+  let conf = 0;
+  $('#codeTxt').textContent = 'your code: ' + code;
+  function seeded(seed) { let h = 0; for (const c of seed) h = (h * 31 + c.charCodeAt(0)) >>> 0; return () => ((h = (h * 1103515245 + 12345) >>> 0) / 4294967296); }
+  function okToStart() { $('#go').disabled = !($('#ok').checked && $('#echipa').value); }
+  $('#ok').addEventListener('change', okToStart); $('#echipa').addEventListener('change', okToStart);
+  async function save() {
+    try { localStorage.setItem('w-' + code, JSON.stringify(S)); } catch (e) {}
+    try { const r = await fetch('/api/save', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ adnotator: 'ponderi_' + code, date: S }) });
+      $('#saveState').textContent = r.ok ? 'saved on the server' : 'saved in the browser'; } catch (e) { $('#saveState').textContent = 'saved in the browser'; }
+  }
+  function vals() { const o = {}; S.ordine.forEach(k => { const v = $('#p_' + k).value.trim(); o[k] = v === '' ? null : Number(v); }); return o; }
+  function check() {
+    const v = vals(), ks = Object.keys(v), valid = ks.every(k => v[k] !== null && Number.isInteger(v[k]) && v[k] >= 0 && v[k] <= 100);
+    const s = ks.reduce((a, k) => a + (v[k] || 0), 0), good = valid && s === 100;
+    $('#sum').textContent = s + ' / 100'; $('#sum').className = 'sum ' + (good ? 'ok' : 'bad');
+    $('#submit').disabled = !(good && conf > 0); return good;
+  }
+  function renderConf() { $('#conf').innerHTML = [1, 2, 3, 4, 5].map(n => '<label class="opt"><input type="radio" name="c" value="' + n + '"' + (n === conf ? ' checked' : '') + '> ' + n + '</label>').join('');
+    document.querySelectorAll('[name=c]').forEach(r => r.addEventListener('change', e => { conf = +e.target.value; check(); })); }
+  $('#go').addEventListener('click', () => {
+    S.consimtamant = true; S.profil = $('#profil').value; S.echipa = $('#echipa').value; S.test = $('#isTest').checked;
+    const rnd = seeded(code); S.ordine = ['I1', 'I2', 'I3'].sort(() => rnd() - .5);  // random order per respondent (order effect)
+    $('#inds').innerHTML = S.ordine.map(k => '<div class="ind"><h3>' + esc(IND[k].n) + '</h3><p>' + esc(IND[k].q) + '</p><p class="muted">' + esc(IND[k].c) + '</p>' +
+      '<div class="alloc"><label for="p_' + k + '" style="margin:0;font-weight:400">points</label><input type="number" id="p_' + k + '" min="0" max="100" step="1" inputmode="numeric"></div></div>').join('');
+    S.ordine.forEach(k => $('#p_' + k).addEventListener('input', check));
+    renderConf(); $('#consent').hidden = true; $('#task').hidden = false; save();
+  });
+  $('#submit').addEventListener('click', () => {
+    if (!check()) return;
+    S.puncte = vals(); S.incredere = conf; S.motiv = $('#why').value.trim(); S.terminat = new Date().toISOString();
+    $('#task').hidden = true; $('#done').hidden = false; $('#codeEnd').textContent = code; save();
+  });
+  $('#export').addEventListener('click', () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(S, null, 1)], { type: 'application/json' })); a.download = 'ponderi_' + code + '.json'; a.click(); });
+})();
+</script>
+</body>
+</html>

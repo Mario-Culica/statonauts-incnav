@@ -15,6 +15,7 @@ Fără bash, rulează `python validare/server.py`.
 Apoi deschizi:
 - laboratorul de adnotare: http://localhost:8770/validare/
 - testul cu utilizatori: http://localhost:8770/validare/utilizatori.html
+- chestionarul de ponderi (5–10 minute, 5–10 persoane din afara echipei): http://localhost:8770/validare/ponderi.html; apoi `python data/team4/analysis/v2/ponderi_elicitate.py`
 - aplicația IncNav-X, ca să vezi contextul: http://localhost:8770/incnavx.html
 
 ## 2. Ordinea sarcinilor (după impactul asupra validității)
