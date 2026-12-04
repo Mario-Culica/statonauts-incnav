@@ -9,14 +9,18 @@
 html,body{margin:0;background:#fff;color:var(--ink)}
 body{font:10.5pt/1.32 'Times New Roman',Times,serif;max-width:180mm;margin:0 auto;padding:0;hyphens:auto}
 h1{font-size:14pt;line-height:1.25;margin:0 0 8pt;font-weight:bold}
-h2{font-size:11.5pt;margin:11pt 0 4pt}
+h2{font-size:11.5pt;margin:9pt 0 3pt}
 h3{font-size:10.5pt;margin:9pt 0 3pt}
 p{margin:0 0 5pt}
 ul,ol{margin:0 0 5pt;padding-left:16pt}
 li{margin:0 0 2pt}
-table{border-collapse:collapse;width:100%;margin:3pt 0 7pt;font-size:9.2pt}
-th,td{border:0;padding:1.5pt 8pt 1.5pt 0;text-align:left;vertical-align:top}
-th{font-weight:bold;padding-bottom:3pt}
+table{border-collapse:collapse;width:100%;margin:5pt 0 9pt;font-size:9pt;line-height:1.25;border-top:1.1pt solid #000;border-bottom:1.1pt solid #000}
+th,td{border:0;padding:1.1pt 9pt 1.1pt 0;text-align:left;vertical-align:top}
+th:last-child,td:last-child{padding-right:0}
+thead th{font-weight:normal;font-style:normal;padding:3.5pt 9pt 3pt 0;border-bottom:.5pt solid #000}
+thead th:last-child{padding-right:0}
+tbody tr:first-child td{padding-top:4pt}
+tbody tr:last-child td{padding-bottom:3.5pt}
 th,td{hyphens:manual}
 code{font:8.8pt Menlo,Consolas,monospace;hyphens:none}
 pre{margin:3pt 0 6pt;padding-left:4pt;white-space:pre;break-inside:avoid}
@@ -26,6 +30,18 @@ tr,li{break-inside:avoid}
 img{max-width:100%}
 a{color:inherit;text-decoration:none}
 hr{border:0;margin:6pt 0}
+body.report{font:11pt/1.48 'Times New Roman',Times,serif;max-width:none;page:report}
+@page report{size:A4;margin:22mm 24mm 22mm}
+.report h1{font-size:16pt;margin:0 0 4pt}
+.report h1+p{margin-bottom:14pt}
+.report h2{font-size:13pt;margin:20pt 0 6pt}
+.report h3{font-size:11.5pt;font-style:italic;font-weight:normal;margin:14pt 0 4pt}
+.report p{margin:0 0 8pt;text-align:justify}
+.report li{margin:0 0 4pt}
+.report table{font-size:9.6pt;line-height:1.32;margin:8pt 0 14pt}
+.report th,.report td{padding-top:1.8pt;padding-bottom:1.8pt}
+.report pre{margin:6pt 0 12pt}
+.report pre code{font-size:7.8pt}
 #err{color:#B4361B}
 </style></head><body>
 <main id="doc">Loading…</main>
@@ -34,7 +50,7 @@ hr{border:0;margin:6pt 0}
   var p=new URLSearchParams(location.search).get('doc')||'1_DIMENSION_CARD.md';
   if(!/^[\w.-]+\.md$/.test(p)){document.getElementById('doc').innerHTML='<p id="err">Invalid document name.</p>';return;}
   fetch(p).then(function(r){if(!r.ok)throw new Error(r.status);return r.text();}).then(function(t){
-    document.getElementById('doc').innerHTML=marked.parse(t);document.title=p.replace('.md','')+' · Statonauts';document.body.setAttribute('data-ready','1');
+    if(!/^[12]_/.test(p))document.body.className='report';document.getElementById('doc').innerHTML=marked.parse(t);document.title=p.replace('.md','')+' · Statonauts';document.body.setAttribute('data-ready','1');
   }).catch(function(e){document.getElementById('doc').innerHTML='<p id="err">Could not load '+p+' ('+e.message+').</p>';});
 })();
 </script>

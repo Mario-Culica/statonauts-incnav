@@ -1,12 +1,30 @@
-# Replication documentation · IncNav Data Dissemination · Statonauts (Team 4)
+# Replication documentation: reproducing the Romania pilot and applying the indicators to another country
+**UNHCR Datathon 2026 · Statonauts (Team 4) · IncNav – Data Dissemination**
 
-This guide lets another analyst (a) reproduce every Romania number and (b) apply the indicators to another country. All inputs are public.
+**Summary.** This guide is for an analyst who wants to do one of two things: reproduce every number of the Romania pilot, or apply the same indicators to another country. Part A explains how to rebuild the Romania results from the public inputs and how to check that the reproduction worked. Part B walks through a new country step by step, from finding the national sources to computing the score and its uncertainty, with the Romania codes as a worked example at every step. Parts C and D describe how to refresh the data later and which statistical tests the Romania analysis used, and Part E lists the known limits. Every input we used is public, and a new country takes one coder about 2.5–4 hours.
 
-**Structure.** 6 core statistics (S1–S6; S7 where IDPs exist) are coded on 7 components (D1–D7). The components form 3 indicators: I1 Availability and findability = mean(D1, D7); I2 Open, documented format = mean(D2, D5, D6); I3 Timeliness and detail = mean(D3, D4). **The dimension score is the mean of the 3 indicators.** A diagnostic outside the score (channel C1–C4, language C5) explains the gaps, and a do-no-harm flag sits beside D4.
+## How the indicators fit together
+
+We code **6 core statistics** about forcibly displaced and stateless people: S1 asylum applications, S2 first-instance asylum decisions, S3 pending asylum cases, S4 people with international protection, S5 people with temporary protection and S6 stateless persons. A seventh, S7 internally displaced persons, is added only where a country has them.
+
+Each statistic is checked on **7 components**, which ask whether it is available (D1), open in format and licence (D2), on time (D3), broken down by sex, age and other characteristics (D4), described correctly (D5), consistent with Eurostat (D6) and easy to find (D7). The components are grouped into **3 indicators**: I1 Availability and findability is the mean of D1 and D7; I2 Open, documented format is the mean of D2, D5 and D6; I3 Timeliness and detail is the mean of D3 and D4. **The dimension score is the mean of the 3 indicators**, from 0 to 100.
+
+Next to the score we report a diagnostic (channel C1–C4, language C5), which explains where the gaps are, and a do-no-harm flag beside D4, which warns when published tables could identify people. Neither enters the score.
+
+All the work for a country goes into one **coding sheet**, a CSV table with one row per thing to check and a column for the evidence behind each code; a script turns it into the score. Abbreviations, column names and statistical terms are explained in the glossary at the end (§F).
+
+## What you need
+
+- **The repository**, with the code, the outputs and the documents produced by the team.
+- **The raw inputs**, if you want to reproduce the full Romania analysis. They are too large for the repository (549 files, about 970 MB) and are published separately; `data/team4/DATE_BRUTE.md` explains where each group of files comes from, and `DATE_BRUTE_manifest.csv` lists every file with its size, SHA-256 and public URL. To score a new country you do not need them.
+- **Python ≥ 3.9.** We tested the full pipeline with Python 3.12.10 on Windows 11 (`analysis/requirements-lock-py312-windows.txt`). The scoring script needs only numpy, and the coding-sheet scorer needs only the Python standard library.
+- **A second person** for the blind check of the codes, if the result is to be reported.
 
 ## A. Reproduce the Romania pilot
 
-The raw inputs (549 files, about 970 MB) are not in the repository. `data/team4/DATE_BRUTE.md` explains where each group comes from, and `DATE_BRUTE_manifest.csv` lists every file with its size, SHA-256 and public URL. From `data/team4/`:
+### A.1 Run the pipeline
+
+From `data/team4/`, four commands rebuild everything:
 
 ```bash
 unzip statonauts_date_brute_2026-11-24.zip   # open-data package, published separately
@@ -15,9 +33,15 @@ python analysis/v2/metodologie_v2.py         # scores, Monte Carlo, Sobol, diagn
 bash run_all.sh                              # tests, EDA, ML, NLP, 31 countries, validity, app data, notebook
 ```
 
-**Expected result** (`analysis/v2/rezultate_v2.json`): Romania **42.5** (90% interval 29.2–58.6, P(≥ 50) = 0.21; unknowns bounded 40.6–44.3), Bulgaria 43.0, Poland 68.3; policy path 87.0 after 12 proposals, 93.4 after 14, 100 after 18.
+The first command unpacks the open-data files we archived on 24 November 2026. The second downloads the public PDFs and web pages and checks each against its fingerprint in the manifest, so you know you have exactly the files we used. The third computes the scores, and the fourth runs every other analysis.
 
-Tested with Python 3.12.10 on Windows 11 (`analysis/requirements-lock-py312-windows.txt`); Python ≥ 3.9 required. The first run of `run_all.sh` creates `analysis/.venv` with the pinned packages in `analysis/requirements.txt` (numpy 2.0.2, scipy 1.13.1, statsmodels 0.14.6, matplotlib 3.9.4, PyMuPDF 1.26.5). Random seeds are fixed (2026). `metodologie_v2.py` needs only numpy; the coding-sheet scorer needs only the Python standard library.
+The first run of `run_all.sh` creates `analysis/.venv` with the pinned packages in `analysis/requirements.txt` (numpy 2.0.2, scipy 1.13.1, statsmodels 0.14.6, matplotlib 3.9.4, PyMuPDF 1.26.5). Random seeds are fixed (2026), so two runs give identical values.
+
+### A.2 What you should get
+
+In `analysis/v2/rezultate_v2.json` you should find Romania **42.5** (90% interval 29.2–58.6, P(≥ 50) = 0.21; unknowns bounded 40.6–44.3), Bulgaria 43.0 and Poland 68.3. The policy path reaches 87.0 after 12 proposals, 93.4 after 14 and 100 after 18.
+
+The scripts run in this order, and each writes its results to its own folder:
 
 | Step | Script | Output |
 |---|---|---|
@@ -29,13 +53,13 @@ Tested with Python 3.12.10 on Windows 11 (`analysis/requirements-lock-py312-wind
 | 6 | `analysis/comparatie_tari.py`, `analysis/validitate.py`, `analysis/accesibilitate.py` | `analysis/tari/`, `analysis/validitate/`, `analysis/accesibilitate/` |
 | 7 | `analysis/incnav_x/integrate.py` | `analysis/incnav_x/results/` (including `twin.json`, the Shapley values of the proposals) |
 
-**Checks.**
-- `python tests/test_score_coding_sheet_v2.py` (repository root): the coding-sheet scorer reproduces Romania, Bulgaria and Poland exactly, and gives 100 to a perfect and 0 to an empty country.
-- `reproducere.html` recomputes the scores in the browser from `analysis/v2/coduri_v2.json` and checks them against the Python output.
+### A.3 Check that the reproduction worked
 
-Raw inputs are Eurostat SDMX-CSV extracts, IGI PDFs and XLSX, the data.gov.ro catalogue (JSON), INS TEMPO metadata, UNHCR API extracts and EGRISS/ODIN/SPI documents. Each item is listed with its source URL in `SURSE.md` and `cod/registru_surse.md`. To refresh them, re-run the calls below; results change if the sources have been revised.
+Two checks tell you whether you have the same results as we do. From the repository root, `python tests/test_score_coding_sheet_v2.py` confirms that the coding-sheet scorer reproduces Romania, Bulgaria and Poland exactly, and gives 100 to a perfect country and 0 to an empty one. In the browser, `reproducere.html` recomputes the scores from `analysis/v2/coduri_v2.json` and compares them with the Python output.
 
-### Data access calls used
+### A.4 Where the inputs come from
+
+The raw inputs are Eurostat SDMX-CSV extracts, IGI PDFs and XLSX files, the data.gov.ro catalogue (JSON), INS TEMPO metadata, UNHCR API extracts and the EGRISS, ODIN and SPI documents. Each item is listed with its source URL in `SURSE.md` and `cod/registru_surse.md`. To refresh them, re-run the calls below; if the sources have been revised since, the results will change.
 
 | Source | Call |
 |---|---|
@@ -50,11 +74,13 @@ Raw inputs are Eurostat SDMX-CSV extracts, IGI PDFs and XLSX, the data.gov.ro ca
 | World Bank SPI (validity check) | `https://api.worldbank.org/v2/country/AUT;BEL;…/indicator/IQ.SPI.PIL2?format=json&date=2019:2025` (also IQ.SPI.OVRL, PIL1–PIL5), saved in `comparatie_tari/worldbank_SPI_31_tari_accesat_2026-11-24.csv` |
 | INS TEMPO | `http://statistici.insse.ro:8077/tempo-ins/matrix/matrices?lang=ro` (table list) and `.../matrix/<CODE>` (metadata). The web interface works only at `http://statistici.insse.ro:8077/tempo-online/` |
 
-## B. Apply to another country
+## B. Apply the indicators to another country
 
-You fill one coding sheet and run one script. Copy `analysis/v2/coding_sheet_v2_blank.csv` (instructions in `coding_sheet_v2_instructions.txt`; a filled example for Romania, Bulgaria and Poland is `coding_sheet_v2_RO_BG_PL_ai_assisted.csv`), replace `<country>` with the ISO code, and follow steps 1–8. Step 9 scores it. One coder needs about 2.5–4 hours per country (`ONBOARDING_NEW_COUNTRY.md`).
+For a new country you fill in one coding sheet and run one script. Copy `analysis/v2/coding_sheet_v2_blank.csv`; the instructions for every column are in `coding_sheet_v2_instructions.txt`, and a filled example for Romania, Bulgaria and Poland is `coding_sheet_v2_RO_BG_PL_ai_assisted.csv`. Replace `<country>` with the ISO code and follow the steps below. This is the procedure we used for the Bulgaria and Poland pilots (`ONBOARDING_NEW_COUNTRY.md`), and the times are those it took one coder; add more time for a language you do not read.
 
-### Step 1: the core statistics (one `statistic` row each)
+### Step 1: list the core statistics (one `statistic` row each)
+
+Start by adding one row for each statistic. The list is fixed, so that countries can be compared.
 
 | ID | Statistic | EGRISS population | Required periodicity (EU) |
 |---|---|---|---|
@@ -66,28 +92,51 @@ You fill one coding sheet and run one script. Copy `analysis/v2/coding_sheet_v2_
 | S6 | Stateless persons (stock) | Stateless (IROSS) | annual |
 | S7 | Internally displaced persons (stock) | IDPs (IRIS) | annual; add the row only where the country has IDPs (UNHCR or IDMC) |
 
-Periodicities follow Reg. 862/2007 (amended by 2020/851). Outside the EU, use the national statistical programme; if it sets none, annual. The denominator is always 6 (7 with S7), so publishing more can never lower the score. Components are rounded to one decimal (half up) before the indicators are computed; from unrounded components I2 would be 36.9 (I1 and I3 stay 66.7 and 23.9), and the score is 42.5 either way. Citizenship is never used as a proxy for protection status.
+The periodicities follow Reg. 862/2007, as amended by 2020/851. Outside the EU, use the national statistical programme, and if it sets none, assume annual. The denominator is always 6 (7 with S7), so publishing more can never lower the score. Citizenship is never used as a proxy for protection status: a table of Ukrainian citizens is not a table of people under temporary protection.
 
-### Step 2: map the national channels
-Up to three: the national statistics office (database and census), the producing ministry or agency, and the national open-data portal. Eurostat and UNHCR are reference sources, not national channels. Look on the authority's "statistics" or "reports" page, in the portal API (search by publisher), and in the census annex tables for stateless persons.
+### Step 2: map the national channels (30–45 minutes)
 
-### Step 3: availability and coverage (D1)
-For each statistic set `status` (published, produced_not_published, not_produced, …) and `published` = 1 if any national public release exists in the last 24 months. Set `coverage_share` = the share of the statistic's population that the structured release covers: 1 for all, 0.385 if the file covers only one citizenship (Romania S1), 0 if it counts another concept (Romania S5 counts permits issued, not the stock). If a separate release covers the full population (a PDF report, a press release), add a `full_release` row for it.
+A country has up to three national channels: the national statistics office (its database and the census), the ministry or agency that produces the data, and the national open-data portal. Eurostat and UNHCR are used as references, not as national channels, because the question is what a country releases itself.
 
-**D1** = 100 × Σ max(coverage_share, 1 if a full release exists) / 6.
+| Channel | Romania | Bulgaria | Poland |
+|---|---|---|---|
+| Statistics office | INS (TEMPO, census) | NSI (census) | GUS (census) |
+| Asylum or migration authority | IGI website | ДАБ website | UdSC on gov.pl and migracje.gov.pl |
+| Open-data portal | data.gov.ro | data.egov.bg | dane.gov.pl |
 
-### Step 4: format and licence (D2)
-`structured` = 1 for CSV, XLSX, JSON or an API (0 for PDF or web text); `open_licence` = 1 for a declared open licence (CC BY, CC0, OGL), 0 for none ("Copyright" = 0), blank if it cannot be established (scored 0.5, with bounds).
+To find the releases, look at the authority's “statistics”, “current information” or “reports” page, search the portal API for the authority as publisher (`/institutions` or `organization`), and check the census annex tables for stateless persons.
 
-**D2** = 100 × Σ credit((structured + open_licence) / 2) / 6, where **credit(q) = max(coverage_share × q(statistic row), q(full_release row))**. The same credit rule is used in D3 and D4.
+### Step 3: download and fingerprint the evidence (20 minutes)
 
-### Step 5: timeliness and regularity (D3)
-`lag_days` = days from the end of the reference period to the latest release (portal `metadata_created`, the site's publication date, or HTTP Last-Modified; say which). `regularity_share` = periods with a national release ÷ periods required in the last 24 months.
+Save every file that holds one of the statistics, and record its SHA-256 fingerprint in `manifest_dovezi.csv`. The fingerprint lets anyone check later that a file has not changed. Never overwrite an older snapshot: if a source changes, save the new version beside the old one. This is what makes every code traceable to a file.
 
-Timeliness = 0.5 × lag score + 0.5 × regularity. The lag score is 1 up to D days, ⅔ up to 2D, ⅓ up to 3D and 0 above, with **D = 30 (monthly), 45 (quarterly), 90 (annual)**. No release in the window (lag blank, regularity 0) = 0. **D3** = 100 × Σ credit(timeliness) / 6.
+### Step 4: availability and coverage (D1)
 
-### Step 6: disaggregation (D4) and the do-no-harm flag
-For each published statistic, code the five breakdowns: `yes` or `protected` = 1, `partial` = 0.5, `no` = 0, `n/a` excluded (for example citizenship for stateless persons).
+For each statistic, set `status` (published, produced_not_published, not_produced, …) and set `published` = 1 if any national public release exists in the last 24 months. A statistic that is sent to Eurostat but not released nationally is `produced_not_published`, with `published` = 0; in Romania this is S3.
+
+Then set `coverage_share`, the share of the statistic's population that the structured release covers: 1 if it covers everyone, 0.385 if the file covers only one citizenship (as for Romania S1, where the open file holds 1,122 of 2,915 applications), and 0 if it counts a different concept (Romania S5 counts permits issued, not the stock). If a separate release covers the full population, such as a PDF report or a press release, add a `full_release` row for it; in Romania, the asylum total appears in an IGI press release. Put the file and a one-line reason in `evidence`.
+
+**D1** = 100 × Σ max(coverage_share, 1 if a full release exists) / 6. Romania: 5 of 6 statistics have a release, so D1 = 83.3.
+
+### Step 5: format and licence (D2)
+
+Code `structured` = 1 for CSV, XLSX, JSON or an API, and 0 for PDF or web text, because only the first can be read by software. Code `open_licence` = 1 for a declared open licence (CC BY, CC0, OGL) and 0 for none ("Copyright" counts as 0). Leave it blank if the licence cannot be established; a blank is scored 0.5, with bounds. In Romania the INS TEMPO licence could not be established, so it is blank.
+
+**D2** = 100 × Σ credit((structured + open_licence) / 2) / 6, where **credit(q) = max(coverage_share × q(statistic row), q(full_release row))**. The credit rule takes the better of the main release, weighted by the share of the population it covers, and a separate full release. D3 and D4 use the same rule. Romania: D2 = 18.9.
+
+Steps 4 and 5 together take 30–60 minutes.
+
+### Step 6: timeliness and regularity (D3, 15 minutes)
+
+`lag_days` is the number of days from the end of the reference period to the latest release. Take the date from the portal's `metadata_created`, from the publication date on the site, or from the HTTP Last-Modified header, and say which one you used. `regularity_share` is the number of periods with a national release divided by the number of periods required in the last 24 months.
+
+Timeliness = 0.5 × lag score + 0.5 × regularity. The lag score is 1 up to D days, ⅔ up to 2D, ⅓ up to 3D and 0 beyond, with **D = 30 (monthly), 45 (quarterly), 90 (annual)**. The base delay grows with the periodicity because an annual statistic cannot reasonably be expected within a month. A statistic with no release in the window (lag blank, regularity 0) scores 0. **D3** = 100 × Σ credit(timeliness) / 6.
+
+Romania example: decisions (S2, quarterly) appeared about 105 days after the year, which is within 3 × 45 days, so the lag score is ⅓; they appeared in 1 of 8 quarters, so regularity is 0.125, and timeliness is 0.5 × ⅓ + 0.5 × 0.125 = 0.229. Romania's D3 is 33.3.
+
+### Step 7: disaggregation (D4) and the do-no-harm flag
+
+For each published statistic, code the five breakdowns: `yes` or `protected` = 1, `partial` = 0.5, `no` = 0, and `n/a` is left out (for example citizenship for stateless persons).
 
 | Breakdown | yes | partial | no |
 |---|---|---|---|
@@ -97,35 +146,57 @@ For each published statistic, code the five breakdowns: `yes` or `protected` = 1
 | Sub-national location | NUTS 2/3 or equivalent | some regions or institutions | absent |
 | Disability | Washington Group short set or equivalent | any other disability variable | absent |
 
-**D4** = 100 × Σ credit(mean of the applicable breakdowns) / 6. **Do-no-harm flag** (outside the score): raise it if any published non-zero cell has 1–4 persons without rounding, suppression or aggregation. A breakdown withheld for confidentiality is coded `protected` and is never penalised.
+**D4** = 100 × Σ credit(mean of the applicable breakdowns) / 6. Romania example: the asylum file has sex (1), age in non-standard classes (0.5) and nothing else, so its mean is 0.3, and because it covers 38.5% of applicants it earns 0.3 × 0.385 = 0.116. Romania's D4 is 14.4.
 
-### Step 7: metadata and findability (D5, D7)
-Six `metadata` rows, each `yes` only if present **and correct**, `partial`, or `no` (missing or wrong): population covered, concept (flow or stock), reference period, producer, release date, method. Correctness needs a reference: Romania's population element is "no" because the open file silently covers Ukrainians only. **D5** = 100 × mean of the 6 codes.
+The **do-no-harm flag** stays outside the score: raise it if any published non-zero cell has 1–4 persons without rounding, suppression or aggregation, and note it. A breakdown withheld for confidentiality is coded `protected` and is never penalised, so a country is never pushed to publish risky tables. In Romania 81% of the non-zero cells in the asylum file hold 1–4 persons, so the flag is raised.
 
-Five `findability` rows: the producer's statistics page links to the datasets; the datasets are listed on the national portal; a release calendar is announced; the producer's site is reachable on repeated checks; the portal is reachable on repeated checks. Log the HTTP status and a timestamp for every failed access. **D7** = 100 × mean of the 5 codes.
+### Step 8: metadata and findability (D5, D7)
 
-### Step 8: coherence (D6)
-Six fixed `d6_slot` rows: S1, S2 and S5 × the last two complete years. For each, enter the national annual total and the reference total for the **same concept** (Eurostat in the EU and EFTA, UNHCR RDF elsewhere) with `status` = checked; or `not_published` (0), `not_comparable` (0, for example a cumulative count against a stock) or `not_checked` (unknown, 0.5). Align concepts first: Eurostat first-instance decisions exclude discontinued procedures, and Eurostat counts persons, not applications.
+Fill six `metadata` rows: population covered, concept (flow or stock), reference period, producer, release date and method. Each is `yes` only if it is present **and correct**, `partial`, or `no` if it is missing or wrong. Checking correctness needs a reference: Romania's population element is "no" because the open file silently covers Ukrainians only, and its concept is "partial" because a cumulative count is presented as the number of beneficiaries. **D5** = 100 × mean of the 6 codes. Romania: 58.3.
 
-Points: |difference| ≤ 2% = 1, ≤ 5% = 0.5, otherwise 0. **D6** = 100 × points / 6. To tell a real difference from rounding: with monthly values rounded to the nearest 5, each month is off by at most 2, so an annual sum by at most ±24; a larger gap cannot be rounding.
+Then fill five `findability` rows: the producer's statistics page links to the datasets; the datasets are listed on the national portal; a release calendar is announced; the producer's site is reachable on repeated checks; and the portal is reachable on repeated checks. Log the HTTP status and a timestamp for every failed access. **D7** = 100 × mean of the 5 codes. Romania: 50.0, because the IGI page does not link to its files, there is no calendar and the IGI site answered only on retry.
 
-### Step 9: score, bounds and uncertainty
+Steps 7 and 8 together take about 20 minutes.
+
+### Step 9: coherence (D6, 30 minutes)
+
+Fill six fixed `d6_slot` rows: S1, S2 and S5 for each of the last two complete years. For each slot, enter the national annual total and the reference total for the **same concept** (Eurostat in the EU and EFTA, the UNHCR Refugee Data Finder elsewhere) with `status` = checked. You can pull the Eurostat references with `analysis/pilot/descarca_eurostat.py <ISO2>`, and the UNHCR API for stateless persons. If a comparison is not possible, use `not_published` (0), `not_comparable` (0, for example a cumulative count against a stock) or `not_checked` (unknown, 0.5). Align the concepts first: Eurostat first-instance decisions exclude discontinued procedures, and Eurostat counts persons, not applications.
+
+A difference of at most 2% earns 1 point, at most 5% earns 0.5, and anything larger earns 0. **D6** = 100 × points / 6. To tell a real difference from rounding, remember that with monthly values rounded to the nearest 5, each month is off by at most 2, so an annual sum is off by at most ±24; a larger gap cannot be rounding. Romania example: asylum applications 2024 differ by +2.8% (0.5) and 2025 by +1.3% (1), decisions 2024 by −2.8% (0.5), temporary protection 2024 by −9.8% (0); decisions 2025 were not published and temporary protection 2025 is not comparable. D6 = 2 / 6 = 33.3.
+
+### Step 10: score and bounds (10 minutes)
 
 ```bash
 python analysis/v2/score_coding_sheet_v2.py <your_sheet>.csv
 ```
 
-It prints D1–D7, I1–I3, the score, the category and the bounds when every unknown is set to 0 or 1, and writes `<your_sheet>_scores.json`. Categories are the IncNav bands, used as conventions: very high ≥ 75, high 50–74.9, low 25–49.9, very low < 25.
+The script prints D1–D7, I1–I3, the score, the category, and the bounds you get by setting every unknown to 0 or to 1. It also writes `<your_sheet>_scores.json`. The categories are the IncNav bands, used as conventions: very high ≥ 75, high 50–74.9, low 25–49.9, very low < 25. Components are rounded to one decimal (half up) before the indicators are computed. From unrounded components Romania's I2 would be 36.9 (I1 and I3 stay 66.7 and 23.9), and the score is 42.5 either way.
 
-**The coding sheet is the authority for the codes.** `metodologie_v2.py` reads `coding_sheet_v2_RO_BG_PL_ai_assisted.csv` and, where a code there differs from the value embedded in the script (for example after the human check), uses the sheet and prints the change. To correct a code, edit the sheet and re-run the script.
+**The coding sheet is the authority for the codes.** `metodologie_v2.py` reads `coding_sheet_v2_RO_BG_PL_ai_assisted.csv`, and where a code there differs from the value embedded in the script (for example after the human check), it uses the sheet and prints the change. To correct a code, edit the sheet and run the script again. To show the country in `pilot.html`, add its block to `analysis/pilot/pilot_tari.json` and to the page's list.
 
-For uncertainty, add the country's block to `analysis/v2/metodologie_v2.py` (`TARI`) and its rows to the sheet, then run it: 20,000 Monte Carlo draws (Dirichlet weights, lag thresholds, D6 tolerance, partial codes 0.25–0.75, unknowns 0–1) and Sobol indices. Report P(score ≥ 50) rather than a single category whenever it is between 0.2 and 0.8. A second person codes the same cells blind (`recodare/`, Human Validation Lab task E) before the result is reported; report Cohen's κ.
+### Step 11: uncertainty and the second coder
+
+A single score hides how much it depends on our choices. For the uncertainty analysis, add the country's block to `analysis/v2/metodologie_v2.py` (`TARI`) and its rows to the sheet, then run it. It draws 20,000 Monte Carlo scenarios (Dirichlet weights, lag thresholds, D6 tolerance, partial codes 0.25–0.75, unknowns 0–1) and computes Sobol indices, which say which choice drives the uncertainty. Whenever P(score ≥ 50) is between 0.2 and 0.8, report it instead of a single category, because the category is then not settled.
+
+Before the result is reported, a second person should code the same cells blind (`recodare/`, Human Validation Lab task E), and you should report Cohen's κ, the agreement between the two coders beyond chance. Codes where the two disagree are discussed and the decision is noted.
 
 ### The diagnostic (outside the score)
-- **Channel C1–C4:** the same questions on 13 statistics, coded once for the national channel and once for the international one; computed in `explorator.html` (Romania: 48 vs 66; `analysis/v2/diagnostic_channel_RO.json`).
-- **Language C5:** how many nationally published statistics are available in the languages of the main displaced groups (Romania: 0 of 7 in Ukrainian or English).
 
-## C. Statistical tests (Romania analysis)
+The diagnostic has two parts. The **channel** part (C1–C4) asks the same questions about 13 statistics twice, once for the national channel and once for the international one, to show whether a user learns more from national or from international sources; it is computed in `explorator.html` (Romania: 48 against 66; `analysis/v2/diagnostic_channel_RO.json`). The **language** part (C5) counts how many nationally published statistics are available in the languages of the main displaced groups (Romania: 0 of 7 in Ukrainian or English).
+
+## C. Refreshing the data for a later edition
+
+The indicators are meant to be repeated. To produce a new edition for the same country:
+
+1. Download the same sources again (`cod/registru_surse.md` lists every URL) into a new dated snapshot, without overwriting the old one.
+2. Run `_evidenta/build_inventar.py` to rebuild the evidence inventory and the fingerprints.
+3. Re-code the cells that changed in the blank sheet in `recodare/`, with two coders.
+4. Run `bash run_all.sh` and `python data/team4/analysis/v2/metodologie_v2.py`, compare with the previous run, and record every changed value in `CHANGELOG_EN.md`.
+5. Keep unknown evidence as “unpublished / unknown”, never 0 by default before a retry.
+
+## D. Statistical tests (Romania analysis)
+
+The Romania analysis used the following tests. Each was chosen for the kind of data it had to handle, as the last column explains.
 
 | Hypothesis | Test | Why this test |
 |---|---|---|
@@ -137,11 +208,41 @@ For uncertainty, add the country's block to `analysis/v2/metodologie_v2.py` (`TA
 | H6 data use | Corrected rule (`analysis/data_use_rules.py`); Cohen's κ on a hand-coded sample | initial rule withdrawn (κ = 0); validate the corrected rule on a fresh sample |
 | H7 sensitivity | Monte Carlo (20,000 draws), Sobol indices (Saltelli 2010, Jansen 1999) | Attributes the uncertainty to weights, thresholds, codes and the choice of statistics |
 
-Holm correction is applied across the family of 8 tests (H1 is post-hoc): `analysis/statistica/teste_primare_holm.csv`.
+Because eight tests were run, the Holm correction is applied across the whole family (H1 is post-hoc, because it was formulated after looking at the data): `analysis/statistica/teste_primare_holm.csv`.
 
-## D. Known limits for replication
+## E. Known limits for replication
 
-- Eurostat revises data, so values may differ from ours after 24.11.2026.
-- Some national websites block automated access (403/502). Log each failure with a timestamp and retry from a browser.
-- Partial codes and the correctness of metadata need judgement. Use two coders and report κ.
-- The full pipeline with raw data was tested on Windows 11 with Python 3.12. Everything that needs no raw data runs in CI on Linux (Python 3.9 and 3.12, Node, Chromium) and was run on macOS (Python 3.9); see `REPRODUCIBILITY_REPORT.md`.
+Eurostat revises its data, so values may differ from ours after 24.11.2026. Some national websites block automated access (403/502); log each failure with a timestamp and retry from a browser. Partial codes and the correctness of metadata need judgement, so use two coders and report κ.
+
+The full pipeline with raw data was tested on Windows 11 with Python 3.12. Everything that needs no raw data runs in CI on Linux (Python 3.9 and 3.12, Node, Chromium) and was also run on macOS (Python 3.9); see `REPRODUCIBILITY_REPORT.md`. The pipeline has not yet been reproduced by a person outside the team.
+
+## F. Glossary
+
+| Term | Meaning |
+|---|---|
+| S1–S6 (S7) | The core statistics (Step 1); S7 internally displaced persons, only where a country has them |
+| D1–D7, I1–I3 | The 7 components and the 3 indicators built from them; the score is the mean of I1–I3 |
+| C1–C5 | The diagnostic outside the score: national against international channel (C1–C4), languages (C5) |
+| H1–H7 | The hypotheses tested in the Romania analysis (§D) |
+| IGI, INS, TEMPO | Romania's General Inspectorate for Immigration; its National Institute of Statistics; the online database of INS |
+| NSI, ДАБ, GUS, UdSC | Bulgaria's statistics institute and State Agency for Refugees; Poland's statistics office and Office for Foreigners |
+| data.gov.ro, CKAN, data.europa.eu | Romania's open-data portal; the software it runs on; the European data portal |
+| Eurostat, UNHCR, UNHCR RDF | The EU statistical office; the UN Refugee Agency; its Refugee Data Finder database |
+| EGRISS: IRRS, IROSS, IRIS | The UN expert group on refugee, IDP and statelessness statistics, and its recommendations for refugees, stateless persons and internally displaced persons (IDPs) |
+| ODIN, SPI | Open Data Inventory; the World Bank's Statistical Performance Indicators |
+| Reg. 862/2007 | The EU regulation on migration and international protection statistics, which sets their periodicity |
+| SDMX, SDMX-CSV | A standard format for exchanging statistics, and its table version |
+| Coding sheet | The CSV file in which a coder records every code, with its evidence |
+| `coverage_share` | The share of a statistic's population that a release covers (1 = everyone) |
+| credit(q) | The points a statistic earns: the best of its main release weighted by coverage and a separate full release |
+| Lag, regularity | Days from the end of the period to publication; share of required releases that appeared |
+| NUTS 2/3 | The EU's regions and counties |
+| Washington Group short set | Six standard questions used to identify people with disabilities |
+| Do-no-harm flag | A warning that published cells of 1–4 persons could identify people; outside the score |
+| Unknown, bounds | A code that could not be established, scored 0.5; the scores with all unknowns set to 0 and to 1 |
+| Monte Carlo, Sobol | Recomputing the score many times with varied choices; splitting its variation among those choices |
+| P(score ≥ 50) | The share of simulated runs in which the score reaches the “high” band |
+| Cohen's κ | Agreement between two coders beyond chance (1 = perfect, 0 = chance) |
+| Holm correction, post-hoc | A stricter reading of p-values when several tests are run; a hypothesis formed after seeing the data |
+| SHA-256 | A digital fingerprint that shows a file has not changed |
+| CI | Continuous integration: the tests run automatically on every change |

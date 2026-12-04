@@ -2,6 +2,10 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 42.5, after the source check of 3 December 2026.*
 
+## 2026-12-04 · Deliverables 1–4 rewritten for readers
+- **Romania pilot** (19 pages) is now a continuous report: introduction, how to read it, the method step by step (statistics assessed, evidence, coding, scoring, uncertainty), what Romania publishes, the results with the full D1–D7 calculation, data availability, feasibility, findings, recommendations, limitations and a glossary. **Replication guide** (8 pages): reproducing Romania with checks, eleven steps for a new country with timings and Romania examples, refreshing the data, the statistical tests, limits and a glossary. The dimension card and the rationale explain each abbreviation in place.
+- Figures, file paths and AI-use disclosures do not change; the only reference dropped is the stale S4 row (`migr_resvalid`), already corrected above. Print style: tables in the booktabs style (three thin rules), long reports in 11 pt with wider margins and page numbers.
+
 ## 2026-12-04 · Deliverables 1–4 as PDF
 - All four deliverables are now PDFs: the dimension card and the rationale (one page each), the Romania pilot (8 pages) and the replication guide (4 pages). The print style (`print.html`) is plain: black text, no coloured rule under the title, no lines or shading in tables. The text does not change.
 

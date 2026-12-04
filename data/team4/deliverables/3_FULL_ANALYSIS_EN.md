@@ -1,9 +1,114 @@
-# Romania pilot: full analysis
+# Romania pilot: testing the Data Dissemination indicators on public evidence
 **UNHCR Datathon 2026 · Statonauts (Team 4) · IncNav – Data Dissemination**
 
-This is an exploratory test of the indicators and the method on public evidence. It is not an official IncNav assessment or classification of Romania. Values come from `analysis/v2/rezultate_v2.json` and `analysis/v2/coduri_v2.json`. Data accessed 24–30 Nov 2026; sources checked again on 3 Dec 2026.
+**Summary.** We applied our Data Dissemination indicators to Romania, using only evidence that any member of the public can reach. The question was simple: can someone in Romania find, from official national sources, how many refugees, asylum-seekers and stateless people live in the country, and what is known about them? Romania scores **42.5 out of 100**, in the “low” band (90% interval 29.2–58.6). Most of the core statistics exist and five of six are published nationally in some form, but they reach users late, in formats that are hard to reuse, with few breakdowns and with descriptions that are sometimes wrong. The open asylum file, for example, counts Ukrainian applicants only and does not say so. The method could be applied with public evidence alone, in a few hours per country, and the same coding sheet also separated Poland (68.3) from Romania and Bulgaria (43.0). This is an exploratory test of the method, not an official IncNav assessment of Romania.
 
-## 1. Result
+## 1. Introduction
+
+IncNav asks how well national statistical systems include forcibly displaced and stateless people. Our team worked on one of its dimensions, **Data Dissemination**: whether the statistics that exist about these people are released in a way that others can find, understand and use. The Task Outline asks three questions for this dimension: can users find the statistics in an accessible and open format, how often are they updated, and to what degree can they be disaggregated.
+
+We designed seven measurable components that answer these questions, grouped them into three indicators and combined them into a single score. A design is only useful if it works on a real country, so we tested it on Romania. The pilot had three aims:
+
+- to see whether every component can be coded from public evidence, and how long it takes;
+- to see whether the result says something true and useful about Romania;
+- to find the weak points of the method and correct them before others use it.
+
+This report describes how the pilot was done, what it found and what it could not establish. All values come from `analysis/v2/rezultate_v2.json` and `analysis/v2/coduri_v2.json`. The evidence was collected between 24 and 30 November 2026, and the sources were checked again on 3 December 2026.
+
+## 2. How to read this report
+
+The method works in three layers. At the bottom are **6 core statistics** that a country should publish about forcibly displaced and stateless people, labelled S1 to S6: S1 asylum applications, S2 first-instance asylum decisions, S3 pending asylum cases, S4 people with international protection, S5 people with temporary protection and S6 stateless persons. Each statistic is checked on **7 components**, D1 to D7: is it available (D1), in an open format and under an open licence (D2), published on time (D3), broken down by sex, age and other characteristics (D4), described correctly (metadata, D5), consistent with Eurostat (D6) and easy to find (D7). The components are grouped into **3 indicators**: I1 availability and findability, I2 open and documented format, and I3 timeliness and detail. The final **score** is the average of the three indicators, from 0 (nothing usable is published) to 100 (everything is published well).
+
+The main Romanian sources are **IGI**, the General Inspectorate for Immigration, which handles asylum and publishes most of the figures, and **INS**, the National Institute of Statistics, whose online database is called **TEMPO**. **data.gov.ro** is the national open-data portal. **Eurostat**, the statistical office of the EU, and **UNHCR**, the UN Refugee Agency, publish the same figures internationally; we use them as references, not as national sources. Other abbreviations and the statistical terms are explained in the glossary at the end (§14).
+
+## 3. Method
+
+### 3.1 What is assessed
+
+The unit of assessment is the national statistical system of one country at one extraction date. For Romania, the national channels are the INS database and census outputs, the website of IGI, and the national open-data portal. Eurostat and UNHCR are reference channels: they are used to check national figures (D6) and to compare what a user can learn nationally and internationally (the diagnostic), but they never earn points for the country.
+
+The six core statistics are an operational selection informed by the international recommendations on refugee statistics (IRRS) and on statelessness statistics (IROSS), written by the UN expert group EGRISS. EGRISS does not publish an official list of “core” statistics for dissemination, so the selection is ours; the table shows the population group each statistic covers.
+
+| ID | Statistic | Population (EGRISS) | Romanian category | Required periodicity |
+|---|---|---|---|---|
+| S1 | Asylum applications (flow) | Asylum-seekers (IRRS) | applications lodged with IGI | monthly |
+| S2 | First-instance decisions | Asylum-seekers / refugees (IRRS) | IGI decisions: refugee status, subsidiary protection, rejection | quarterly |
+| S3 | Pending applications (stock) | Asylum-seekers (IRRS) | cases pending at the end of the month | monthly |
+| S4 | International protection (stock) | Refugees and persons with complementary protection (IRRS) | valid residence permits for protection reasons | annual |
+| S5 | Temporary protection (stock) | Other persons in need of international protection (IRRS) | temporary-protection residence permits | monthly |
+| S6 | Stateless persons (stock) | Stateless persons (IROSS) | “Apatrid” in INS population statistics and the 2021 Census | annual |
+
+A seventh statistic, internally displaced persons (S7, from the IRIS recommendations), is added only for countries that have them; it does not apply to Romania. The periodicities follow the EU regulation on migration and international protection statistics (Reg. 862/2007, amended by 2020/851). Citizenship is never used as a substitute for protection status: Ukrainian citizens without temporary protection are not counted in S5.
+
+### 3.2 How the evidence was collected
+
+Every file and web page that holds one of the six statistics was downloaded, archived and fingerprinted with SHA-256 so that anyone can check that it has not changed. The result is a public evidence register of 333 records, and every figure in this report can be traced back to one of them. Older snapshots are never overwritten. Where a website failed to respond, the failure was logged with a timestamp and the request was repeated later.
+
+For each statistic we looked where a user would look: the “statistics” and “reports” pages of IGI, the IGI datasets on data.gov.ro (found through the portal's search interface), the INS TEMPO database and the census annex tables. We also downloaded the matching Eurostat and UNHCR series for comparison.
+
+### 3.3 How the evidence was coded
+
+The coding is recorded in one table, the coding sheet. Each statistic gets one row with its status (published, produced but not published, not produced), the share of its population that the release covers, its format and licence, its delay and regularity, and its breakdowns. Six further rows record the metadata elements, five the findability elements and six the coherence checks against Eurostat. Every code is accompanied by the file it comes from and a one-line reason.
+
+The per-statistic codes for Romania were extracted from the archived files with AI assistance. They have not yet been checked by two independent people; that check is prepared in our Human Validation Lab (task V) and is the most important piece of remaining work. Where a code could not be established from the evidence, it is recorded as **unknown** and counted as 0.5, halfway between absent and present, and we report how far the score would move if it were 0 or 1. For Romania two codes are unknown, both for S6: the licence and the release date of the INS TEMPO series.
+
+### 3.4 How the score is computed
+
+Four rules shape the score.
+
+- **One defect counts in one component only.** Format and licence are judged in D2, lateness in D3, missing breakdowns in D4, a wrong description in D5, a differing figure in D6 and findability in D7. This avoids punishing the same problem twice.
+- **The denominator is always the 6 statistics.** An unpublished statistic scores 0 on every element, as in ODIN, the Open Data Inventory. If only published statistics were counted, publishing one more weak release could lower the score; with a fixed denominator, publishing more can never hurt.
+- **A release earns credit for the share of the population it covers.** A file that covers 38.5% of applicants counts as 38.5% of a release. If a separate release covers everyone, for example a PDF report or a press release, the statistic earns the better of the two.
+- **Timeliness depends on how often a statistic should appear.** The delay is compared with a base of 30 days for monthly statistics, 45 for quarterly and 90 for annual ones. A release within one base delay scores 1, within two ⅔, within three ⅓, and later 0. Timeliness is half this delay score and half regularity, the share of expected releases that actually appeared in the last 24 months.
+
+Each component is scored from 0 to 100 and rounded to one decimal. The indicators are the means of their components (I1 of D1 and D7; I2 of D2, D5 and D6; I3 of D3 and D4), and the score is the mean of the three indicators, so each indicator weighs the same regardless of how many components it has. The score is read in the four IncNav bands, which are conventions rather than calibrated thresholds: very high from 75, high from 50, low from 25 and very low below 25.
+
+Protection is treated separately. If published tables contain cells of 1–4 persons that are not rounded or suppressed, a **do-no-harm flag** is raised beside D4. The flag never enters the score, because more data cannot make up for a risk of identifying people, and justified suppression or rounding is never penalised.
+
+### 3.5 How uncertainty is measured
+
+Several choices in the method are ours: the equal weights of the indicators, the delay thresholds, the 2% and 5% tolerances in D6, the value of partial codes and the selection of statistics. To see how much the score depends on them, we recomputed it 20,000 times, each time varying these choices at random within reasonable ranges (a Monte Carlo simulation). The **90% interval** is the range in which the score fell in 90% of those runs, and **P(score ≥ 50)** is the share of runs in which it reached the “high” band. A **Sobol analysis** then splits the variation of the score among its sources, so that we can say which choice matters most. Finally, we computed the score with two less forgiving ways of averaging, the geometric mean and the Mazziotta–Pareto index, which penalise uneven profiles.
+
+## 4. What Romania publishes
+
+Before looking at the score, it helps to see what a user actually finds for each statistic.
+
+**S1 Asylum applications.** IGI publishes a monthly Excel file on data.gov.ro (the “CA” sheet) under an open licence (CC BY 4.0), about 14 days after the end of the month and without gaps over the last 24 months. On its face this is an excellent release. The problem is what it counts: the sheet holds only applications by Ukrainian citizens, 1,122 of 2,915 applications, or 38.5%, and its title does not say so (§8, finding 1). The total appears separately, in an IGI press release of 20.01.2026, about 20 days after the year, as text and under “Copyright”. The file gives sex and age in non-standard classes, but no citizenship, location or disability.
+
+**S2 First-instance decisions.** Decisions appear only in the IGI Evaluation 2024, a PDF created on 15.04.2025, about 105 days after the reference year. This is one release in the 8 quarters a user should expect, with no open licence and no breakdown other than the outcome.
+
+**S3 Pending cases.** IGI produces this statistic and sends it to Eurostat (`migr_asypenctzm`), but it is not published nationally. A user in Romania can learn it only from Eurostat.
+
+**S4 International protection stock.** The stock appears once, as a number in an IGI press release of 17.07.2026: 4,634 beneficiaries of international protection with a valid right of residence on 7 July 2026. It was published 10 days after the reference date, but as text only, without a table, breakdowns or an open licence.
+
+**S5 Temporary protection.** The monthly Excel file (the “PT” sheet) is open and timely, but it counts permits issued, a flow, not the number of people currently protected. The stock, 162,147, appears only in the IGI Evaluation 2024, about 105 days after the year, which is one release in the 24 months a user should expect.
+
+**S6 Stateless persons.** INS publishes an annual series in TEMPO (matrix POP105B, category “Apatrid”, 2014–2025, updated on 19.10.2026), by sex and age; the 2021 Census adds a county breakdown (table 1.18). We could not confirm the release date or the licence of the TEMPO series, so both are coded as unknown.
+
+The table summarises these codes.
+
+| Statistic | National release used | Structured · open licence | Population covered | Lag · regularity | Breakdowns published |
+|---|---|---|---|---|---|
+| S1 Asylum applications | IGI monthly XLSX on data.gov.ro (sheet CA); annual total in an IGI press release | yes · CC BY 4.0 (the press release: no, "Copyright") | 38.5% (Ukrainian citizens only, not stated) | 14 days · 24 of 24 months | sex yes; age in non-standard classes; citizenship, location, disability no |
+| S2 First-instance decisions | IGI Evaluation 2024 (PDF) | no · no | full, 2024 only | about 105 days · 1 of 8 quarters | none (outcome only) |
+| S3 Pending cases | none (produced: IGI sends it to Eurostat, `migr_asypenctzm`) | – | – | – | – |
+| S4 International protection stock | IGI press release of 17.07.2026: 4,634 beneficiaries with a valid right of residence at 7 July 2026, as text | no · no | full | 10 days · 0.5 | none |
+| S5 Temporary protection | IGI monthly XLSX (sheet PT) counts permits issued, not the stock; the stock appears only in the IGI Evaluation 2024 (PDF, 162,147) | file yes · CC BY 4.0 | 0% of the stock in the file | file 14 days; stock about 105 days · 1 of 24 months | sex yes; age non-standard (file) |
+| S6 Stateless persons | INS TEMPO, matrix POP105B, category “Apatrid” (annual series 2014–2025, updated 19.10.2026); county from the 2021 Census, table 1.18 | yes · not verified (unknown) | full | lag unknown · regularity 0.5 | sex, age, county |
+
+Three components are coded once for the whole country rather than per statistic.
+
+For **metadata (D5)**, an element counts only if it is present and correct. The population covered is coded “no”, because the tests showed that the asylum file describes the wrong population (H1). The concept is partial, since a cumulative count is presented as the number of beneficiaries (H2). The reference period, the producer and the release date are present and correct, and no method is described.
+
+For **coherence (D6)**, six fixed comparisons are made with Eurostat: asylum applications, decisions and temporary protection, each for 2024 and 2025. Applications differ by +2.8% in 2024 and +1.3% in 2025. Decisions differ by −2.8% in 2024 and were not published for 2025. Temporary protection differs by −9.8% in 2024, and in 2025 a cumulative count would have to be compared with a stock, which is not comparable.
+
+For **findability (D7)**, the IGI statistics page does not link to its datasets, but the datasets are listed on the national portal. There is no release calendar. The IGI site is only partly stable, with intermittent 502 errors, while the portal is stable.
+
+## 5. Results
+
+### 5.1 The score
+
+The table shows Romania's components, indicators and score. To see whether the method can tell countries apart, we coded Bulgaria and Poland in the same way, from the same coding sheet.
 
 | | Romania | Bulgaria* | Poland* |
 |---|---|---|---|
@@ -21,40 +126,43 @@ This is an exploratory test of the indicators and the method on public evidence.
 
 \* Preliminary, AI-assisted codes, to be checked by two people (lab tasks P and V).
 
-**Why Romania is low:**
-- decisions appear once in 8 expected quarters (PDF, about 105 days after the year);
-- stateless persons appear once a year in INS TEMPO (POP105B), with no confirmed release date;
-- few statistics carry breakdowns;
-- the structured asylum file covers only 38.5% of applicants (Ukrainians), and the temporary-protection file counts permits issued, not the stock. The method credits a release only for the share of the population it covers.
+### 5.2 How Romania's score was computed
 
-**Uncertainty.** About 87% of the variance of Romania's score comes from the weights between I1, I2 and I3 (Sobol total index 0.87), 9% from the choice of statistics, and none from the lag thresholds. Other aggregation rules keep Romania "low": geometric mean 38.9, Mazziotta–Pareto 34.9.
+Every value in the table can be recomputed by hand from the codes in §4. The credit of a statistic on a property is the better of its main release weighted by coverage and a separate full release.
 
-**Comparison.** On 20,000 common scenarios, Poland − Romania = +25.9 (90% interval 17.0 to 36.9) and Romania − Bulgaria = −0.5 (−11.1 to 11.0): Poland is above both, while Romania and Bulgaria cannot be told apart. This is a test of the method, not a ranking.
+| Component | Calculation | Value |
+|---|---|---|
+| D1 | S1: the press release covers everyone, so 1 · S2 1 · S3 0 · S4 1 · S5 1 (the PDF stock) · S6 1 → 5 / 6 | 83.3 |
+| D2 | (format + licence) / 2: S1 0.385 × 1 = 0.385 · S2 0 · S3 0 · S4 0 · S5 0 × 1 = 0 · S6 (1 + 0.5 unknown) / 2 = 0.75 → 1.135 / 6 | 18.9 |
+| D3 | 0.5 × delay score + 0.5 × regularity: S1 0.5 (the press release; the file earns only 0.385) · S2 0.229 (105 days, quarterly → ⅓; 1 of 8 quarters) · S3 0 · S4 0.75 (10 days, annual → 1; regularity 0.5) · S5 0.021 (the PDF stock: 105 days, monthly → 0; 1 of 24 months) · S6 0.5 (unknown) → 2.000 / 6 | 33.3 |
+| D4 | share of applicable breakdowns: S1 0.3 × 0.385 = 0.116 · S2 0 · S3 0 · S4 0 · S5 0 (the file covers 0% of the stock) · S6 0.75 (sex, age, county; no disability) → 0.866 / 6 | 14.4 |
+| D5 | population 0 · concept 0.5 · period 1 · producer 1 · date 1 · method 0 → 3.5 / 6 | 58.3 |
+| D6 | S1 2024 +2.8% → 0.5 · S1 2025 +1.3% → 1 · S2 2024 −2.8% → 0.5 · S2 2025 not published → 0 · S5 2024 −9.8% → 0 · S5 2025 not comparable → 0 → 2 / 6 | 33.3 |
+| D7 | links 0 · portal 1 · calendar 0 · stable site 0.5 · stable portal 1 → 2.5 / 5 | 50.0 |
 
-**Diagnostic (outside the score).** On the same 13 statistics the national channel scores 48 and the international channel (Eurostat, UNHCR) 66, a gap of 18 points (17–41 in sensitivity; `analysis/v2/diagnostic_channel_RO.json`). None of the 7 nationally published statistics is available in Ukrainian or English.
+The indicators follow: I1 = (83.3 + 50.0) / 2 = 66.7, I2 = (18.9 + 58.3 + 33.3) / 3 = 36.8 and I3 = (33.3 + 14.4) / 2 = 23.9, so the score is (66.7 + 36.8 + 23.9) / 3 = 42.5. Computed from unrounded components, I2 would be 36.9; the score is 42.5 either way.
 
-## 2. How Romania was coded
+### 5.3 Why Romania scores low
 
-Each core statistic was coded from archived national releases (`analysis/v2/coduri_v2.json`; per-statistic codes extracted with AI assistance, awaiting two-person checking).
+The profile tells the story better than the score. Availability is good: five of six statistics have some national release, so D1 is 83.3. Almost everything after that is weak. Decisions appear once in 8 expected quarters, in a PDF published about 105 days after the year. Stateless persons appear once a year in INS TEMPO (POP105B), with no confirmed release date. Few statistics carry breakdowns. The structured asylum file covers only 38.5% of applicants, because it counts Ukrainians only, and the temporary-protection file counts permits issued rather than the number of people currently protected. Because the method credits a release only for the share of the population it actually covers, these two open files, which look good on paper, count for little. Timeliness and detail (I3, 23.9) is the weakest indicator.
 
-| Statistic | National release used | Structured · open licence | Population covered | Lag · regularity | Breakdowns published |
-|---|---|---|---|---|---|
-| S1 Asylum applications | IGI monthly XLSX on data.gov.ro (sheet CA); annual total in an IGI press release | yes · CC BY 4.0 (the press release: no, "Copyright") | 38.5% (Ukrainian citizens only, not stated) | 14 days · 24 of 24 months | sex yes; age in non-standard classes; citizenship, location, disability no |
-| S2 First-instance decisions | IGI Evaluation 2024 (PDF) | no · no | full, 2024 only | about 105 days · 1 of 8 quarters | none (outcome only) |
-| S3 Pending cases | none (produced: IGI sends it to Eurostat) | – | – | – | – |
-| S4 International protection stock | none (produced: Eurostat `migr_resvalid`) | – | – | – | – |
-| S5 Temporary protection | IGI monthly XLSX (sheet PT) counts permits issued, not the stock; the stock appears only in the IGI Evaluation 2024 (PDF, 162,147) | file yes · CC BY 4.0 | 0% of the stock in the file | file 14 days; stock about 105 days · 1 of 24 months | sex yes; age non-standard (file) |
-| S6 Stateless persons | INS TEMPO, matrix POP105B, category “Apatrid” (annual series 2014–2025, updated 19.10.2026); county from the 2021 Census, table 1.18 | yes · not verified (unknown) | full | lag unknown · regularity 0.5 | sex, age, county |
+### 5.4 How certain the result is
 
-**Country-level elements.**
-- **D5 metadata** (present and correct): population no (tested and wrong, H1); concept partial (cumulative presented as beneficiaries, H2); reference period, producer and release date yes; method no → 58.3.
-- **D6 coherence** (6 fixed slots against Eurostat): S1 2024 +2.8% (0.5), S1 2025 +1.3% (1), S2 2024 −2.8% (0.5), S2 2025 not published (0), S5 2024 −9.8% (0), S5 2025 cumulative vs stock, not comparable (0) → 33.3.
-- **D7 findability:** IGI statistics page links to its datasets no; listed on the national portal yes; release calendar no; producer site stable partial (intermittent 502 errors); portal stable yes → 50.0.
-- **Do-no-harm flag:** 34 of 42 non-zero cells in the asylum sheet are 1–4 persons (81%, 95% CI 67–90%).
+About 87% of the variance of Romania's score comes from how the three indicators are weighted (Sobol total index 0.87). The choice of statistics explains another 9%, and the delay thresholds explain nothing. In other words, the uncertainty comes from a normative choice, the weights, and hardly at all from the evidence. The category is robust: Romania stays below 50 in 79% of the runs (P(score ≥ 50) = 0.21), and the two less forgiving averages keep it “low” as well, with 38.9 for the geometric mean and 34.9 for the Mazziotta–Pareto index. The two unknown codes move the score only between 40.6 and 44.3. We are therefore confident about the category, and less confident about the exact value until the human check is done.
 
-## 3. Data availability, feasibility and limitations
+### 5.5 Comparison with Bulgaria and Poland
 
-**Data availability (national channels).**
+The comparison uses the same 20,000 simulated scenarios for all three countries. Poland is above Romania by 25.9 points (90% interval 17.0 to 36.9), while Romania and Bulgaria differ by only −0.5 (−11.1 to 11.0). Poland is therefore clearly above both, but Romania and Bulgaria cannot be told apart. The order Poland, Bulgaria, Romania stays the same under every way of averaging we tried. This is a test of the method's ability to discriminate, not a ranking of countries.
+
+### 5.6 Beside the score: diagnostic and protection
+
+The diagnostic explains where the gaps are. When the same 13 statistics are judged through the national channel (the Romanian institutions' own websites and files), they score 48; through the international channel (Eurostat, UNHCR) they score 66. The gap is 18 points, and between 17 and 41 in the sensitivity runs (`analysis/v2/diagnostic_channel_RO.json`). A user therefore learns more about Romania from Eurostat and UNHCR than from Romanian sources. None of the 7 nationally published statistics is available in Ukrainian or English (diagnostic C5).
+
+The do-no-harm flag is raised: 34 of the 42 non-zero cells in the IGI asylum sheet hold 1–4 persons (81%, 95% CI 67–90%), without rounding or suppression.
+
+## 6. Data availability
+
+The table below summarises what Romania's national channels release, and the paragraph after it explains what it means for a user.
 
 | What | Finding | Source |
 |---|---|---|
@@ -66,7 +174,11 @@ Each core statistic was coded from archived national releases (`analysis/v2/codu
 | Reusable without manual work | 0 of 3 structured files. The IGI series is split across 156 files, each sheet holds two tables side by side, and the census table (county breakdown of S6) has a title and blank rows above the header. | parsing test with `pandas` |
 | Available in Ukrainian or English | 0 of 7 nationally published statistics | diagnostic C5 |
 
-**Feasibility, component by component.**
+Availability in Romania is a problem of form more than of existence. Five of six statistics are released in some form, and the sixth is produced and sent to Eurostat. But only three are machine-readable, none of the structured files can be read by software without manual cleaning, and only a third of the structured releases cover the population they appear to describe. A researcher who wanted the monthly series of asylum applications would have to download 156 files and separate the two tables in each sheet, and would then find that the files count only one citizenship.
+
+## 7. Feasibility
+
+The pilot shows that the method can be applied with public evidence alone. Each component has a part that a script can do and a part that needs a person, as the table shows.
 
 | Component | Can be automated | Needs a person | Romania pilot |
 |---|---|---|---|
@@ -78,45 +190,41 @@ Each core statistic was coded from archived national releases (`analysis/v2/codu
 | D6 Coherence | comparison with Eurostat (SDMX) | which national figure matches which concept | 6 of 6 slots coded |
 | D7 Findability | stability (repeated HTTP checks) | links and calendars on producer pages | coded |
 
-- **Access:** all evidence is public and needs no login; every figure is traceable to a 333-record evidence register with SHA-256 hashes.
-- **Effort:** one coder needs about 2.5–4 hours per country (Bulgaria and Poland pilots).
-- **Outside the EU:** without Eurostat, D6 needs another external reference. The benchmark shows that internal checks alone produce false alarms on every negative control.
+All the evidence is public and needs no login. In the Bulgaria and Poland pilots, one coder needed about 2.5–4 hours per country, more for a language the coder does not read. The automatable parts of D1, D2, D3 and D5 also ran on 31 countries through the European data portal at no cost (§8, finding 12), which makes a first screening possible for the whole of Europe.
 
-**Limitations.**
-- The per-statistic codes were extracted with AI assistance and have not yet been checked by two independent people (lab task V).
-- Timeliness thresholds are conventions, set from the legal periodicities.
-- The indicator weights are normative and drive most of the uncertainty (Sobol total effect 0.66–0.87 across the three countries).
-- The 6-statistic selection is ours, and the second largest source of uncertainty.
-- Results hold at the extraction date; Eurostat revises its monthly figures.
+Two conditions limit feasibility. First, the most informative codes, such as whether metadata are *correct*, need a reference and a person's judgement; this is where two coders and an agreement measure are needed. Second, outside the EU there is no Eurostat, so D6 needs another external reference, such as UNHCR; our benchmark shows that internal checks alone produce false alarms on every negative control.
 
-## 4. Twelve findings, all backed by a test or a reproducible count
+## 8. What the tests found
 
-1. **An undocumented subpopulation.** IGI's monthly open-data sheet on asylum applications matches Eurostat's figure for *Ukrainian citizens* in 20 of 22 months, and the total in only 2 (McNemar exact, one-sided p = 6.1·10⁻⁵, two-sided 1.2·10⁻⁴, p_Holm = 3.0·10⁻⁴; concordance CCC 0.99 with Ukrainians vs 0.79 with the total). The direction was chosen after looking at the data, so the test is post-hoc. IGI's own 2025 report confirms it: “37 applications by Ukrainian citizens”, exactly the sum of the twelve files. Read as a total, the file undercounts 2025 by 97% and October 2026 by 44%.
-2. **The coverage changes temporarily, without notice.** In July–August 2026 the same sheet tracks the total, then returns to Ukrainians in September and October. PELT finds the July switch with no supervision (stable for penalties 0.5×–2×), but a single change point describes the episode as permanent; a temporary-window model describes it exactly (audit 28.11.2026, A1).
-3. **One number, two definitions.** The December 2025 temporary-protection value (201,890) is described by IGI as permits issued since 2022 (cumulative) and by Eurostat as an end-of-month stock. In 2024 the two sources differ by 9.8% (162,147 vs 179,735).
-   - We tested whether the series is in fact cumulative and **rejected** it: the OLS regression ΔStock = a + b·Grants gives a = −419 (95% CI −569 to −269) and b = 1.02; the joint test a = 0 and b = 1 gives F(2, 52) = 25.8, p = 1.7·10⁻⁸, robust to HAC errors. From the stock–flow identity, aggregate data identify only G − ΔS ≈ 419 − 0.02·G a month: net outflows after revisions and adjustments, not exits as such.
-   - Romania's stock-to-cumulative-grants ratio (0.93) is above 87% of countries (we do not call it retention: no persons are followed).
-   - Zero monthly falls in 54 months looks rare under a pooled binomial (p = 0.001), but not under a beta-binomial that lets countries differ (P = 0.13); we treat it as exploratory. In a 31-country clustering (KMeans k = 3, silhouette 0.48), Romania sits with Hungary and Greece.
-   - Conclusion: a definition conflict, not a data error.
-4. **Statelessness: three official numbers.** The 2021 Census publishes 61 stateless persons (self-declared, small cells suppressed). The population statistics INS transmits to Eurostat show 297 on 1 January 2022 (268–319 a year since 2015), and the same series is published in TEMPO (matrix POP105B; we missed it until the source check of 3 December 2026). UNHCR reports 316 for 2021. No metadata explains the gaps; IROSS warns that censuses based on self-declaration undercount statelessness.
-5. **Annual totals differ beyond rounding.** IGI and Eurostat annual asylum totals differ by +57 (2023) and +67 (2024). Both exceed the maximum gap rounding can produce: with integer values rounded to the nearest 5, each month is off by at most 2, so a year by at most ±24 (±30 under the continuous approximation). This is an arithmetic bound, not a probability; the original z-test (z = 11–13) is kept as a historical analysis. Eurostat's metadata explains the direction of the gap (Dublin cases are excluded) but not its size. UNHCR differs again, by up to −7.4%.
-6. **Published tables do not add up.** Every Eurostat value is rounded to 5. As a result, the citizenship parts differ from the total in 95% of months (up to 35 persons), the age groups in 40% of cells and the sex categories in 22%. Eurostat's dataset metadata (ESMS) does state that “Data are rounded to the nearest 5”; in the metadata we checked (the ESMS pages of the asylum datasets used here), it does not state the consequence, that parts may not add up to totals.
-7. **Small cells are published unprotected.** In IGI's monthly asylum sheet, 81% of non-zero cells contain 1–4 persons (95% Wilson CI 67–90%). The Census, by contrast, suppresses 387 small cells with “*”.
-8. **More regular, not faster.** Monthly files are not published significantly faster than the earlier weekly files (Mann–Whitney p = 0.27, Cliff's δ = 0.08). Regularity looks better (27/27 months vs 83/97 weeks, Fisher p = 0.026), but not after Holm correction over the 8-test family (p_Holm = 0.077). Non-significance is not evidence of equality: the delay difference is 7 days with a batch-bootstrap 95% CI of −8 to +18.
-9. **Hard to find.** Over 12 realistic searches on data.gov.ro, the mean reciprocal rank (MRR) is 0.38. “refugiați” returns 482 results and no IGI statistics in the top 50, “solicitanți azil” returns none, and “apatrizi” finds nothing. Across 116 documents (3,654 pages), **data.gov.ro is cited 0 times**.
-10. **Headline totals are coherent, but figures are fragmented.** Our NLP audit extracted 103 figures:
-    - all 10 that can be compared with Eurostat are within 5%;
-    - 49 describe a subgroup or another country, and 28 a partial period or no year, mostly with no total alongside;
-    - hand validation on 40 cases: value precision 85% (CI 71–93%), audit decision 97.5%. The sample was coded on a preliminary set of rules and the second coder was AI-assisted; class imbalance is strong (28 of 40 “not comparable”), so we also report balanced accuracy (0.99) and PABAK (0.75 for value correctness, κ = 0.25). Fresh human validation on the current rules is pending.
-11. **Policy documents rarely say where their numbers come from.** Four national policy documents contain 24 statistical statements on displaced and stateless people. Only 4 name a source (IGI 3, Eurostat 1), and none cites INS. An earlier finding that attribution fell from 56% to 8% between the two strategies was **withdrawn**: second coding showed the rule had counted “Responsabil: MAI prin IGI” as a source (κ = 0).
-12. **Scalable at zero cost.** The automatable parts of D1, D2, D3 and D5 ran on 31 countries via data.europa.eu:
-    - Romania is 2nd on volume (424 datasets) and 6th on coverage, but 4th-lowest of 21 on metadata quality (12% of datasets at MQA “good”, against a median of 92%);
-    - 38% of its datasets are operational records (transit centres, payments);
-    - its statistics office publishes none of them, while in 10 of 31 countries the statistics office does.
+The coding was accompanied by statistical tests, because several codes depend on claims that should be proven rather than assumed. Twelve findings came out of this work, each backed by a test or by a count that anyone can reproduce.
 
-## 5. Statistical tests (one family of 8, Holm-adjusted)
+**1. An undocumented subpopulation.** IGI's monthly open-data sheet on asylum applications matches Eurostat's figure for *Ukrainian citizens* in 20 of 22 months, and the total in only 2 (McNemar exact, one-sided p = 6.1·10⁻⁵, two-sided 1.2·10⁻⁴, p_Holm = 3.0·10⁻⁴). The concordance is 0.99 with Ukrainians and 0.79 with the total (CCC). We chose the direction of the test after looking at the data, so it is post-hoc. IGI's own 2025 report confirms the finding: it mentions “37 applications by Ukrainian citizens”, exactly the sum of the twelve files. Read as a total, the file undercounts 2025 by 97% and October 2026 by 44%. In plain terms, a file that looks like the total number of asylum applications in fact counts Ukrainian applicants only, and nothing in it says so.
 
-H1 was formulated after we had looked at the data, so it is a post-hoc test. Its p-value describes how strong the pattern is; it is not a pre-registered confirmation. The other tests check claims we made before testing them. H1–H6 do not depend on the scoring method.
+**2. The coverage changes for a while, without notice.** In July–August 2026 the same sheet follows the total, then goes back to Ukrainians in September and October. PELT, an algorithm that finds the points where a series changes, detects the July switch on its own, and the result is stable for penalties from 0.5× to 2×. A single change point, however, makes the episode look permanent; a model with a temporary window describes it exactly (audit 28.11.2026, A1).
+
+**3. One number, two definitions.** IGI describes the December 2025 temporary-protection value (201,890) as permits issued since 2022, a cumulative count. Eurostat publishes it as an end-of-month stock. In 2024 the two sources differ by 9.8% (162,147 against 179,735). The difference matters: a stock counts the people protected on a given date, while a cumulative count adds up every permit ever issued, including people who have since left.
+
+We tested whether the series really is cumulative, and **rejected** it. If it were a running total of permits, each month's increase would equal the permits granted that month. The OLS regression ΔStock = a + b·Grants gives a = −419 (95% CI −569 to −269) and b = 1.02, and the joint test of a = 0 and b = 1 gives F(2, 52) = 25.8, p = 1.7·10⁻⁸, robust to HAC errors. From the stock–flow identity, aggregate data identify only G − ΔS ≈ 419 − 0.02·G a month: net outflows after revisions and adjustments, not exits as such. Romania's ratio of stock to cumulative grants (0.93) is above that of 87% of countries; we do not call this retention, because no persons are followed. The stock never fell in 54 months. Under a pooled binomial this looks rare (p = 0.001), but not under a beta-binomial that lets countries differ (P = 0.13), so we treat it as exploratory. In a clustering of 31 countries (KMeans k = 3, silhouette 0.48), Romania sits with Hungary and Greece. Our conclusion is that this is a conflict of definitions, not an error in the data.
+
+**4. Statelessness: three official numbers.** The 2021 Census publishes 61 stateless persons, self-declared, with small cells suppressed. The population statistics that INS sends to Eurostat show 297 on 1 January 2022 (between 268 and 319 a year since 2015), and the same series is published in TEMPO (matrix POP105B), which we missed until the source check of 3 December 2026. UNHCR reports 316 for 2021. No metadata explains the gaps, and IROSS warns that censuses based on self-declaration undercount statelessness.
+
+**5. Annual totals differ by more than rounding allows.** The IGI and Eurostat annual asylum totals differ by +57 (2023) and +67 (2024). Both gaps are larger than rounding can produce. With integer values rounded to the nearest 5, each month is off by at most 2, so a year is off by at most ±24 (±30 under the continuous approximation). This is an arithmetic bound, not a probability; the original z-test (z = 11–13) is kept as a historical analysis. Eurostat's metadata explains the direction of the gap, because Dublin cases are excluded, but not its size. UNHCR differs again, by up to −7.4%.
+
+**6. Published tables do not add up.** Every Eurostat value is rounded to 5. As a result, the parts by citizenship differ from the total in 95% of months (by up to 35 persons), the age groups in 40% of cells and the sex categories in 22%. Eurostat's dataset metadata (ESMS) does say that “Data are rounded to the nearest 5”. In the metadata we checked (the ESMS pages of the asylum datasets used here), it does not mention the consequence, that the parts may not add up to the totals.
+
+**7. Small cells are published without protection.** In IGI's monthly asylum sheet, 81% of the non-zero cells contain 1–4 persons (95% Wilson CI 67–90%). The Census, by contrast, suppresses 387 small cells with “*”.
+
+**8. More regular, but not faster.** The monthly files are not published significantly faster than the earlier weekly files (Mann–Whitney p = 0.27, Cliff's δ = 0.08). Regularity looks better (27/27 months against 83/97 weeks, Fisher p = 0.026), but not after the Holm correction, which adjusts the p-values because we ran 8 tests together (p_Holm = 0.077). A non-significant result is not proof that the two are equal: the difference in delay is 7 days, with a batch-bootstrap 95% CI of −8 to +18.
+
+**9. Hard to find.** Over 12 realistic searches on data.gov.ro, the mean reciprocal rank (MRR) is 0.38. MRR averages 1 divided by the position of the first useful result, so 1 would mean the IGI statistics always come first and 0.5 that they come second. A search for “refugiați” returns 482 results but no IGI statistics in the top 50, “solicitanți azil” returns none, and “apatrizi” finds nothing. Across 116 documents (3,654 pages), **data.gov.ro is cited 0 times**.
+
+**10. Headline totals agree, but figures are scattered.** Our NLP audit, an automatic extraction of figures from the text of reports, extracted 103 figures. All 10 that can be compared with Eurostat are within 5% of it. Of the rest, 49 describe a subgroup or another country, and 28 a partial period or no year, usually with no total next to them. A hand check of 40 cases gave a value precision of 85% (CI 71–93%) and 97.5% agreement on the audit decision. Two caveats apply: the sample was coded with a preliminary set of rules, and the second coder was AI-assisted. The classes are also very unbalanced (28 of 40 “not comparable”), so we report the balanced accuracy (0.99) and PABAK (0.75 for value correctness, κ = 0.25) as well. A fresh human check on the current rules is still to be done.
+
+**11. Policy documents rarely say where their numbers come from.** Four national policy documents contain 24 statistical statements about displaced and stateless people. Only 4 name a source (IGI 3, Eurostat 1), and none cites INS. We **withdrew** an earlier finding that attribution fell from 56% to 8% between the two strategies: a second coding showed that the rule had counted “Responsabil: MAI prin IGI” as a source (κ = 0).
+
+**12. The screening part costs nothing to scale.** We ran the automatable parts of D1, D2, D3 and D5 on 31 countries through data.europa.eu. Romania is 2nd on volume (424 datasets) and 6th on coverage, but 4th-lowest of 21 on metadata quality: 12% of its datasets are rated “good” by MQA, the portal's own metadata quality rating, against a median of 92%. Moreover, 38% of its datasets are operational records, such as transit centres and payments, and its statistics office publishes none of them. In 10 of the 31 countries, the statistics office does.
+
+The tests form one family of eight, adjusted together with the Holm correction. A p-value is the probability of seeing a pattern at least this strong if it were due to chance alone; values below 0.05 are conventionally read as evidence, and the Holm correction makes each test stricter because several were run. We formulated H1 after looking at the data, so it is a post-hoc test: its p-value describes how strong the pattern is, not a pre-registered confirmation. The other tests check claims we made before testing them. H1–H6 test facts about the published data and do not depend on the scoring method.
 
 | | Hypothesis | Test | Effect | p (Holm) | Verdict |
 |---|---|---|---|---|---|
@@ -129,7 +237,11 @@ H1 was formulated after we had looked at the data, so it is a post-hoc test. Its
 | H6 | Source attribution fell (Data Use) | Fisher; Newcombe CI | initial rule invalid (κ = 0); corrected rule: 0/1 → 3/15 | 1.0 | **Withdrawn** |
 | H7 | What drives the score | Monte Carlo (20,000 draws); Sobol indices | weights total effect 0.87, choice of statistics 0.09, lag thresholds 0.00; P(score ≥ 50) = 0.21 | – | Descriptive |
 
-## 6. Exploratory analysis (context for the indicators)
+## 9. Supporting analyses
+
+### 9.1 Who is behind the statistics
+
+The exploratory analysis does not enter the score. It describes the population behind the statistics, which helps to read the indicators: a breakdown matters more when the population changes quickly. The statistical terms are explained in the glossary (§14).
 
 | | Topic | Result |
 |---|---|---|
@@ -140,7 +252,11 @@ H1 was formulated after we had looked at the data, so it is a post-hoc test. Its
 | E6 | Pending cases | The backlog relative to inflow rose from 0.8 to 2.6 months (Kendall τ = 0.66, p = 7·10⁻¹²). |
 | E8 | Seasonality | No clear seasonal pattern detected in applications (STL seasonal strength 0.14; Kruskal–Wallis p = 0.73), with few years and limited power. This is about the number of applications; publication delays were not modelled against workload. |
 
-## 7. Machine learning: what it adds
+The recognition result (E5) is a good example of why breakdowns belong in the method. Without the citizenship breakdown, a reader would conclude that recognition rose; with it, the change turns out to come mainly from who applied.
+
+### 9.2 Machine learning
+
+We used machine learning where it can do a job that a person would do badly at scale: watching published series for silent changes.
 
 | | Method | Result | Use for IncNav |
 |---|---|---|---|
@@ -149,16 +265,15 @@ H1 was formulated after we had looked at the data, so it is a post-hoc test. Its
 | M3 | KMeans, Ward, PCA, bootstrap stability on 31 countries | Romania is unusual but not unique | Benchmarking reporting behaviour across countries |
 | M4 | PELT on applications | 4 regimes: ≈910, 201, 85 and 440 a month | Context; each break merits a release note |
 
-## 8. Text mining
+### 9.3 Text mining
 
-- **Corpus:** 116 documents, 3,654 pages, 1.3 million words (83 in English, 33 in Romanian).
-- **Claim audit:** rule-based extraction, a scope classifier, year attribution and footnote filtering. The first unfiltered run flagged dozens of false “incoherences”. Checked by hand, they were subgroups, other countries or footnote numbers. The classifier we built in response is part of the method.
-- **Citation footprint:** data.gov.ro is cited 0 times. Eurostat appears in 11 of 116 documents and never in IGI's. INS appears in 8, mostly education and labour reports.
-- **Topics:** NMF topic modelling on TF-IDF, 8 topics computed per language (one Romanian topic is withheld because it consists of personal names, so 7 are reported; stability across random seeds 0.91–0.97, exploratory). Policy documents focus on funding and action plans, not statistical indicators.
+The corpus has 116 documents, 3,654 pages and 1.3 million words (83 documents in English, 33 in Romanian). For the claim audit we used rule-based extraction, a scope classifier, year attribution and footnote filtering. The first run, without filters, flagged dozens of false “incoherences”. When we checked them by hand, they turned out to be subgroups, other countries or footnote numbers, and the classifier we built in response is now part of the method.
 
-## 9. Validity: do the indicators measure what they claim?
+The citation footprint is small. data.gov.ro is cited 0 times. Eurostat appears in 11 of the 116 documents and never in IGI's, and INS appears in 8, mostly education and labour reports. We also ran NMF topic modelling on TF-IDF, with 8 topics per language; one Romanian topic is withheld because it consists of personal names, so 7 are reported (stability across random seeds 0.91–0.97, exploratory). The policy documents focus on funding and action plans, not on statistical indicators.
 
-We ran an exploratory convergent and discriminant validity check across 30 countries (`analysis/validitate.py`). We correlated our automated country score (mean of the portal-based D1, D2, D3 and D5 components) with the World Bank Statistical Performance Indicators for 2024.
+### 9.4 Do the indicators measure what they claim?
+
+We ran an exploratory check of convergent and discriminant validity across 30 countries (`analysis/validitate.py`). We correlated our automated country score, the mean of the portal-based D1, D2, D3 and D5, with the World Bank Statistical Performance Indicators (SPI) for 2024.
 
 | SPI pillar | Spearman ρ with IncNav score | 95% bootstrap CI |
 |---|---|---|
@@ -167,14 +282,13 @@ We ran an exploratory convergent and discriminant validity check across 30 count
 | Pillar 3, data products | 0.23 | −0.14 to 0.57 |
 | Pillar 4, data sources (expected discriminant) | 0.15 | −0.22 to 0.46 |
 
-**Interpretation.**
-- SPI scores vary little across these 30 European countries (overall SPI SD = 3.1), while our score ranges from 0 to 82 (SD 27.7). We found no clear association between overall statistical capacity and our score. With a restricted range and n = 30, the test cannot tell whether capacity predicts how statistics on displaced and stateless people are disseminated.
-- **Discriminant validity is not demonstrated either.** The expected-discriminant pillar (data sources, ρ = 0.15) is not clearly weaker than the expected-convergent one (ρ = −0.07); all intervals include zero and overlap.
-- **Convergent validity is not demonstrated.** Part of the reason is the restricted range. Part is that the cross-country score is a portal-based screen: Finland, Portugal, Slovenia and Norway score low because nothing is harvested into data.europa.eu, though they may publish on their own websites. We treat the automated cross-country score as **screening**, and keep manual coding (as in the Romania pilot) for the actual assessment.
+The result is inconclusive, and we report it as such. SPI scores vary little across these 30 European countries (overall SPI SD = 3.1), while our score ranges from 0 to 82 (SD 27.7). We found no clear association between overall statistical capacity and our score; with such a restricted range and n = 30, the test cannot tell whether capacity predicts how statistics on displaced and stateless people are disseminated.
 
-## 10. Recommendations for Romania, ranked by contribution to the score
+Neither kind of validity is demonstrated. The pillar we expected to be unrelated (data sources, ρ = 0.15) is not clearly weaker than the one we expected to be related (ρ = −0.07); all intervals include zero and overlap. Part of the reason is the restricted range. Another part is that the cross-country score only screens portals: Finland, Portugal, Slovenia and Norway score low because nothing is harvested into data.europa.eu, although they may publish on their own websites. We therefore use the automated cross-country score for **screening** only, and keep manual coding, as in the Romania pilot, for the actual assessment.
 
-Each proposal is applied to Romania's real codes and re-scored with the scoring engine. The table gives the exact Shapley value of each proposal on the score (`analysis/incnav_x/results/twin.json`): its average contribution over all orders in which the proposals could be adopted. The values add up to 57.5 = 100 − 42.5. They are simulations on the coding model, not causal effects. The cumulative path in the order of the policy page is 42.5 → 87.0 (first 12) → 93.4 (14) → 100 (18).
+## 10. What Romania could do
+
+A score is useful only if it points to concrete action. We applied each proposal to Romania's real codes and scored the result again with the same engine. The table gives the exact Shapley value of each proposal (`analysis/incnav_x/results/twin.json`), that is, its average contribution over all the orders in which the proposals could be adopted. The values add up to 57.5 = 100 − 42.5. They are simulations on the coding model, not causal effects. Taken in the order of the policy page, the score goes from 42.5 to 87.0 after the first 12 proposals, 93.4 after 14 and 100 after 18.
 
 | # | Who | Proposal | Type | Shapley (points) |
 |---|---|---|---|---|
@@ -199,9 +313,11 @@ Each proposal is applied to Romania's real codes and re-scored with the scoring 
 | ! | IGI | Small-cell protection (rounding to 5, secondary suppression) | publish | 0 (removes the flag) |
 | – | IGI, INS | Summaries and metadata in Ukrainian and English | publish | 0 (diagnostic C5) |
 
-Only one proposal needs new data collection (disability). Three are new tabulations of data already held. The rest publish, document or link data the institutions already have, most of which already go to Eurostat. Breakdowns by county, disability, sex and age raise the modelled disclosure risk, so the small-cell protection should come first.
+Most proposals need no new data. Only one proposal needs new data collection, the disability breakdown. Three are new tabulations of data the institutions already hold. All the others publish, document or link data that already exist, and most of these data already go to Eurostat. Breakdowns by county, disability, sex and age raise the modelled disclosure risk, so the small-cell protection should come first.
 
 ## 11. What the pilot changed in the method
+
+The pilot was not only a test: several things we found in Romania changed the method itself. The table lists each piece of evidence and the change it led to.
 
 | Evidence from the pilot | How the method answers it |
 |---|---|
@@ -209,8 +325,8 @@ Only one proposal needs new data collection (disability). Three are new tabulati
 | The same figure has two definitions (H2, E10) | D5 concept = partial; the D6 slot scores 0 as "not comparable", not as an error |
 | Small cells published unprotected (H5) | Do-no-harm flag beside D4, outside the score; justified suppression never penalised |
 | Disability named in the Task Outline | D4 has 5 breakdowns |
-| The Census publishes stateless persons | INS Census counted as a national channel for S6 |
-| S3 reaches Eurostat but is not published nationally | D1 counts them as dissemination gaps; the diagnostic separates "produced but not published" |
+| INS publishes stateless persons (TEMPO POP105B; the 2021 Census by county) | INS counted as a national channel for S6 |
+| S3 reaches Eurostat but is not published nationally | D1 counts it as a dissemination gap; the diagnostic separates "produced but not published" |
 | Annual statistics judged by a monthly threshold | D3 thresholds by legal periodicity (30/45/90 days) |
 | IGI site reachable only on retry | D7 stable site = partial, not 0 |
 | Search vocabulary mismatch (MRR 0.38) | Kept as a diagnostic, not scored: search results are not reproducible |
@@ -218,29 +334,25 @@ Only one proposal needs new data collection (disability). Three are new tabulati
 | Volume ≠ coverage (31 countries) | Coverage is counted on the core statistics, never on dataset counts |
 | Tables do not add up (E9) | Reported as a finding; not scored, because rounding is a protection measure |
 
-## 12. Claims we withdrew after testing
+Some of our first claims did not survive testing, and withdrawing them is part of the method. We first said that **the temporary-protection series is cumulative**; the joint test rejects a purely cumulative series (p = 1.7·10⁻⁸), and the data show net outflows after revisions, not exits as such (H2). We said that **publication became faster after 2024**; the difference is not significant (H3a). We said that **INS publishes nothing** on these populations, which was wrong: INS publishes stateless persons, once a year in TEMPO (POP105B) and in the 2021 Census. We expected **national PDFs to be less accessible**, but they are as good or better on tagging and language (Mann–Whitney p = 0.98).
 
-These withdrawals are part of the method:
-- **“The temporary-protection series is cumulative.”** Rejected as a pure cumulative series (joint test p = 1.7·10⁻⁸). The data show net outflows after revisions, not exits as such (H2).
-- **“Publication became faster after 2024.”** Not significant (H3a).
-- **“INS publishes nothing.”** Wrong: the Census publishes stateless persons.
-- **“National PDFs are less accessible.”** Wrong: they are as good or better on tagging and language (Mann–Whitney p = 0.98).
-- **“Recognition rose within citizenships.”** An artefact of a top-10 cut and an over-dispersed binomial model; with all 19 citizenships and a quasi-binomial model there is no within-citizenship trend (OR 1.00, p = 0.89).
-- **“Source attribution fell between the two national strategies” (56% → 8%).** The rule counted “Responsabil: MAI prin IGI” as a source (κ = 0 on second coding) (H6).
+We also claimed that **recognition rose within citizenships**. That was an artefact of keeping only the top 10 citizenships and of an over-dispersed binomial model; with all 19 citizenships and a quasi-binomial model there is no trend within citizenships (OR 1.00, p = 0.89). Finally, we claimed that **source attribution fell between the two national strategies**, from 56% to 8%. The rule had counted “Responsabil: MAI prin IGI” as a source, as the second coding showed (κ = 0), so the claim was withdrawn (H6).
 
-## 13. Limitations
+## 12. Limitations and remaining work
 
-- **Small samples:** 22 months for H1, 27 monthly files, 4 years for H4. We therefore used exact and non-parametric tests.
-- **Revisions:** Eurostat values are rounded and may be revised after the access date.
-- **Coding judgement:** partial codes are varied in the Monte Carlo (0.25–0.75). A second, AI-assisted coding pass on the NLP sample (not a second human) gives Cohen's κ = 1.0 on the year, 0.66 on the audit decision and 0.25 on “value correct”, a criterion the two coders read differently. On H6 the second coding invalidated the attribution rule (finding 11). A human coder on fresh samples remains the recommended check.
-- **Portal coverage:** cross-country measures depend on what each country harvests into data.europa.eu, and 8 countries have no matching dataset there.
-- **Census concept:** the Census measures statelessness by self-declaration, which differs from the IROSS concept.
-- **No large language models in the NLP extraction:** the extraction rules are public and reproducible offline. Separately, the per-statistic codes and the second coding pass were AI-assisted, which is stated everywhere.
-- **No status proxies:** Ukrainian citizenship is never used as a proxy for protection status.
+**Coding.** The per-statistic codes were extracted with AI assistance and have not yet been checked by two independent people (lab task V). Until that check is done, the exact value of the score should be read with caution, even though the category is robust. Some codes need judgement: partial codes are varied in the Monte Carlo between 0.25 and 0.75, and a second coding pass on the NLP sample, AI-assisted rather than done by a second person, gives Cohen's κ = 1.0 on the year, 0.66 on the audit decision and 0.25 on “value correct”, a criterion the two coders read differently. On H6, the second coding invalidated the attribution rule (finding 11). A human coder working on fresh samples remains the check we recommend.
 
-## 14. Reproducing this analysis
+**Normative choices.** The delay thresholds are conventions set from the legal periodicities. The indicator weights are a normative choice and drive most of the uncertainty (Sobol total effect 0.66–0.87 across the three countries). The selection of 6 statistics is also ours, and it is the second largest source of uncertainty; an EGRISS or UNHCR statistician should review it.
 
-The raw data are not in git; `data/team4/DATE_BRUTE.md` explains where they are and how to get them. Fixed random seed: 2026.
+**Data.** The samples are small: 22 months for H1, 27 monthly files and 4 years for H4, which is why we used exact and non-parametric tests. Eurostat values are rounded and may be revised after the access date, so the results hold at the extraction date. The cross-country measures depend on what each country harvests into data.europa.eu, and 8 countries have no matching dataset there. The Census measures statelessness by self-declaration, which differs from the IROSS concept.
+
+**Questions for the institutions.** Some findings need an answer that only the producers can give. IGI could explain why the open asylum sheet covers Ukrainian citizens only and why July–August 2026 follow the total, whether “cumulative” (201,890) is meant as a stock, and the 2024 gap with Eurostat. INS could confirm the release date and the reuse licence of TEMPO matrix POP105B, which would remove the two unknown codes.
+
+**Transparency.** The NLP extraction uses no large language models: its rules are public and run offline. Separately, the per-statistic codes and the second coding pass were AI-assisted, and we say so wherever they are used. Ukrainian citizenship is never used as a proxy for protection status.
+
+## 13. Reproducing this analysis
+
+The raw data are not in git; `data/team4/DATE_BRUTE.md` explains where they are and how to get them. The random seed is fixed at 2026, and two consecutive full runs give identical values.
 
 | What | Command (from the repository root) | Expected |
 |---|---|---|
@@ -248,7 +360,7 @@ The raw data are not in git; `data/team4/DATE_BRUTE.md` explains where they are 
 | Tests, EDA, ML, NLP, 31 countries, validity, accessibility | `bash data/team4/run_all.sh` | outputs in `data/team4/analysis/*/` |
 | The app | `python -m http.server 8765 --bind 127.0.0.1`, then open http://127.0.0.1:8765/ | the Analysis page (`analiza.html`) shows the analysis with all charts |
 
-Tested with Python 3.12.10 on Windows 11 (Python ≥ 3.9 required; packages pinned in `data/team4/analysis/requirements.txt`). The figure files in `analysis/*/` carry Romanian labels; Romanian versions of this report are in `ro/`.
+We tested this with Python 3.12.10 on Windows 11; Python ≥ 3.9 is required, and the packages are pinned in `data/team4/analysis/requirements.txt`. The figure files in `analysis/*/` carry Romanian labels, and the Romanian versions of this report are in `ro/`. The full step-by-step guide, including how to apply the method to another country, is the replication documentation (`4_REPLICATION.md`).
 
 | Part | Script | Outputs |
 |---|---|---|
@@ -262,4 +374,56 @@ Tested with Python 3.12.10 on Windows 11 (Python ≥ 3.9 required; packages pinn
 | PDF accessibility and portal findability | `analysis/accesibilitate.py` | `analysis/accesibilitate/` |
 | Proposal simulations (Shapley) | `analysis/incnav_x/integrate.py` | `analysis/incnav_x/results/twin.json` |
 
----
+## 14. Glossary
+
+**Codes used in this report**
+
+| Code | Meaning |
+|---|---|
+| S1–S6 (S7) | The core statistics: S1 asylum applications, S2 first-instance decisions, S3 pending asylum cases, S4 international protection stock, S5 temporary protection, S6 stateless persons; S7 internally displaced persons, only where a country has them |
+| D1–D7 | The components: D1 availability, D2 format and licence, D3 timeliness, D4 disaggregation, D5 metadata, D6 coherence, D7 findability |
+| I1–I3 | The indicators: I1 availability and findability (D1, D7), I2 open and documented format (D2, D5, D6), I3 timeliness and detail (D3, D4) |
+| C1–C5 | The diagnostic outside the score: C1–C4 compare the national and the international channel, C5 the languages |
+| H1–H7 | The hypotheses we tested (§8) |
+| E1–E8, M1–M4, N1–N6 | Exploratory analyses, machine-learning analyses and text-mining analyses |
+| Lab tasks P, V, E | Checks to be done by two people in our Human Validation Lab: P the Bulgaria and Poland codes, V Romania's codes, E the D1–D7 coding |
+
+**Institutions, sources and standards**
+
+| Term | Meaning |
+|---|---|
+| IGI | General Inspectorate for Immigration (Inspectoratul General pentru Imigrări), Romania's immigration and asylum authority |
+| INS, TEMPO, POP105B | National Institute of Statistics; TEMPO is its online database; POP105B is one of its tables (population by citizenship) |
+| data.gov.ro, CKAN | Romania's national open-data portal; CKAN is the software it runs on |
+| Eurostat, UNHCR | The statistical office of the European Union; the UN Refugee Agency |
+| EGRISS | Expert Group on Refugee, IDP and Statelessness Statistics, which wrote the international recommendations IRRS (refugees), IROSS (stateless persons) and IRIS (internally displaced persons) |
+| ODIN | Open Data Inventory, a rating of how open national statistics are |
+| SPI | The World Bank's Statistical Performance Indicators |
+| Reg. 862/2007 | The EU regulation on statistics on migration and international protection, which sets how often the figures must be produced |
+| Temporary protection | The EU status given to people fleeing the war in Ukraine |
+| Stock, flow, cumulative | A stock counts people on a given date; a flow counts events in a period (such as applications); a cumulative count adds up all events since a start date |
+| Do-no-harm flag | A warning, outside the score, that published tables contain cells of 1–4 persons who could be identified |
+| SDMX, MQA, SHA-256 | A standard format for exchanging statistics; the metadata quality rating of data.europa.eu; a digital fingerprint that shows a file has not changed |
+
+**Statistical terms**
+
+| Term | Meaning |
+|---|---|
+| Monte Carlo simulation | Repeating a calculation many times with randomly varied inputs, to see how much the result moves |
+| 90% interval | The range in which the result falls in 90% of the simulated runs |
+| Sobol index | The share of the variation of the score that comes from one source, such as the weights; 0.87 means 87% |
+| Shapley value | The average gain a proposal brings over all the orders in which the proposals could be adopted |
+| p-value, Holm correction, post-hoc | The probability of a result at least this strong by chance; an adjustment that makes each test stricter when several are run; a hypothesis formed after seeing the data |
+| CI (confidence interval) | The range of values compatible with the data, here at 95% |
+| McNemar, Wilcoxon, Mann–Whitney, Fisher, Kruskal–Wallis, Cochran–Armitage | Standard tests that compare paired or independent groups without assuming a normal distribution |
+| CCC, MAE | Lin's concordance coefficient, the agreement between two series (1 = identical); mean absolute error, the average gap between them |
+| Cohen's κ, PABAK, balanced accuracy | Measures of agreement between two coders beyond chance (1 = perfect, 0 = chance), with corrections for unbalanced classes |
+| OLS, HAC | Ordinary least-squares regression; standard errors that remain valid when monthly errors are correlated |
+| Binomial, beta-binomial | Models for counts of events; the beta-binomial allows countries to differ |
+| Cliff's δ, Hodges–Lehmann | The size of a difference between two groups; an estimate of the typical difference |
+| χ², Cramér's V, HHI | A test of association; its strength from 0 to 1; a concentration index from 0 (spread out) to 1 (one group only) |
+| GLM, OR, Kitagawa decomposition | A regression model for rates; the odds ratio (1.00 = no change); a method that splits a change into an effect of composition and an effect of rates |
+| Kendall τ, STL | A measure of trend; a method that separates the seasonal pattern of a series |
+| PELT, Isolation Forest, KMeans, Ward, PCA, silhouette | Algorithms that find change points, unusual months and groups of similar countries; silhouette measures how well the groups are separated |
+| MRR | Mean reciprocal rank: the average of 1 divided by the position of the first useful search result |
+| NLP, TF-IDF, NMF | Automatic processing of text; a way to weight words; a method that finds topics in documents |
