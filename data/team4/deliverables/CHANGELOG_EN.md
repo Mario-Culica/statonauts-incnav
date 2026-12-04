@@ -2,6 +2,10 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 42.5, after the source check of 3 December 2026.*
 
+## 2026-12-04 · Project check: user-test key U02 and the project book
+- User-test key, task U02 (international protection stock at the end of 2025): the answer “not available” stands, but its evidence still said S4 is not published nationally. It now says that the source check of 03.12.2026 found no national figure for the end of 2025 and that the only national figure in the window is the IGI press release of 17.07.2026 (4,634 at 7 July 2026). Changed in `incnav_x/retrieval.py`, `results/retrieval.json`, lab item Q-U02, `incnavx.html` and `incnavx_offline.html`. No answers had been recorded for Q.
+- `Statonauts_IncNav_Data_Dissemination_complete_project_EN.pdf` was built before the source check and still gives Romania 35.5 and S4 as not published. It now opens with an “out of date” page that gives the current figures and points to the four deliverables; the other pages are unchanged.
+
 ## 2026-12-04 · Data Use on new documents (task U, prepared, not coded)
 - The Data Use rule was tuned on the national strategies and the AMIF documents. For an out-of-sample test, 6 new public documents were archived (government explanatory notes on the plan for people displaced from Ukraine and reports of the Ombudsman; `data/team4/_evidenta/data_use_nou/`, SHA-256 in `manifest.csv`; DU03 left out as another version of DU02). `analysis/validare/pregateste_data_use_nou.py` takes every sentence with a target-population term and a digit (84, all coded) and hides the rule's decision until the task is locked (`validare/date/cadru_esantionare_U.json` freezes the set). In the lab: task U; `calculeaza_validare.py` reports coder agreement and the rule's precision and recall. The rule flags 7 sentences as statistical and 0 as attributed; no result is reported until people have coded them.
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-04 · Verificarea proiectului: cheia U02 și cartea proiectului
+- Cheia testului cu utilizatori, sarcina U02 (stocul de protecție internațională la sfârșitul lui 2025): răspunsul „informația nu este disponibilă” rămâne, dar dovada spunea încă că S4 nu e publicat național. Acum spune că verificarea surselor din 03.12.2026 n-a găsit nicio cifră națională pentru sfârșitul lui 2025 și că singura cifră națională din fereastră e comunicatul IGI din 17.07.2026 (4.634 la 7 iulie 2026). Modificat în `incnav_x/retrieval.py`, `results/retrieval.json`, itemul Q-U02 din laborator, `incnavx.html` și `incnavx_offline.html`. Pentru Q nu existau răspunsuri.
+- `Statonauts_IncNav_Data_Dissemination_complete_project_EN.pdf` a fost construit înainte de verificarea surselor și dă încă România 35,5 și S4 nepublicat. Acum începe cu o pagină „depășit” cu cifrele actuale și trimiterea la cele patru livrabile; restul paginilor e neschimbat.
+
 ## 2026-12-04 · Data Use pe documente noi (sarcina U, pregătită, necodată)
 - Regula Data Use a fost reglată pe strategiile naționale și documentele AMIF. Pentru un test în afara eșantionului am arhivat 6 documente publice noi (note de fundamentare pentru planul privind persoanele strămutate din Ucraina și rapoarte ale Avocatului Poporului; `data/team4/_evidenta/data_use_nou/`, cu SHA-256 în `manifest.csv`; DU03 exclus ca altă versiune a DU02). `analysis/validare/pregateste_data_use_nou.py` extrage toate frazele cu un termen de populație-țintă și o cifră (84, toate se codează) și ascunde decizia regulii până la blocarea sarcinii (`validare/date/cadru_esantionare_U.json` îngheață setul). În laborator: sarcina U; `calculeaza_validare.py` raportează acordul între codori și precizia/recall-ul regulii. Regula marchează 7 fraze ca statistice, 0 atribuite; până la codarea umană nu se raportează niciun rezultat.
 
