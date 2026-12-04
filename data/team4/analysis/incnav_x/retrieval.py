@@ -22,7 +22,7 @@ TASKS = [
     {"id": "U01", "q": "Câte cereri de azil s-au depus în România în 2025?", "tip": "număr", "raspuns": 1200, "toleranta": 0.02,
      "dovada": "IGI, comunicat 20.01.2026 (1.200); Eurostat migr_asyappctzm: 1.185", "accept": [1200, 1185], "nevoie": "total", "stat": "S1"},
     {"id": "U02", "q": "Câți beneficiari de protecție internațională (refugiați și protecție subsidiară) erau în România la sfârșitul lui 2025, după o sursă națională?",
-     "tip": "categorie", "raspuns": "informația nu este disponibilă", "dovada": "S4 nu e publicat național (produs: Eurostat migr_resvalid)", "nevoie": "total", "stat": "S4"},
+     "tip": "categorie", "raspuns": "informația nu este disponibilă", "dovada": "La verificarea surselor din 03.12.2026 nu s-a găsit nicio cifră națională pentru sfârșitul lui 2025; singura cifră națională din fereastră e în comunicatul IGI din 17.07.2026 (4.634 de beneficiari la 7 iulie 2026, 4.722 la 26 aprilie 2026)", "nevoie": "total", "stat": "S4"},
     {"id": "U03", "q": "Câți apatrizi sunt în România, după cea mai recentă sursă națională?", "tip": "număr", "raspuns": 61, "toleranta": 0,
      "dovada": "INS, recensământul 2021, tabelul 1.18 (61); de reținut: INS→Eurostat 297 la 1.1.2022, concept diferit", "accept": [61], "nevoie": "total", "stat": "S6"},
     {"id": "U04", "q": "La ce perioadă se referă cel mai recent fișier lunar IGI de pe data.gov.ro?", "tip": "text", "raspuns": "octombrie 2026", "accept_re": r"oct", "dovada": "catalogul CKAN IGI", "nevoie": "total", "stat": "S1"},

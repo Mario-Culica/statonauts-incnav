@@ -18,3 +18,6 @@ recodare/fisa_recodare_2026-12-03_v2.csv
 # adnotările din laborator rămân locale până termină ambii adnotatori (altfel testul nu mai e orb)
 validare/adnotari/*.json
 validare/adnotari/istoric/*.json
+
+# fișiere de sistem macOS
+.DS_Store
