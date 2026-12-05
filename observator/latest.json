@@ -8,15 +8,8 @@
     "S1",
     "S5"
    ],
-   "http": 200,
-   "datasets": 144,
-   "licences": [
-    "CC-BY-4.0",
-    "uk-ogl"
-   ],
-   "last_modified": "2026-11-13T07:54:47.780258",
-   "titles_hash": "26e359a8eb7b472d",
-   "changed": "2026-12-04T05:58:24+00:00"
+   "http": 0,
+   "changed": "2026-12-05T14:22:11+00:00"
   },
   "eurostat-asy-RO": {
    "id": "eurostat-asy-RO",
@@ -134,6 +127,19 @@
     "S1",
     "S5"
    ],
+   "checked": "2026-12-05T14:22:11+00:00",
+   "changes": [
+    "HTTP status 200 → 0"
+   ]
+  },
+  {
+   "id": "ckan-igi",
+   "what": "IGI datasets on data.gov.ro (catalogue)",
+   "url": "https://data.gov.ro/api/3/action/package_search?fq=organization:inspectoratul-general-pentru-imigrari&rows=200&sort=metadata_modified%20desc",
+   "statistics": [
+    "S1",
+    "S5"
+   ],
    "checked": "2026-12-04T05:58:24+00:00",
    "changes": [
     "HTTP status 0 → 200",
@@ -230,5 +236,5 @@
    ]
   }
  ],
- "last_change": "2026-12-04T05:58:24+00:00"
+ "last_change": "2026-12-05T14:22:11+00:00"
 }
