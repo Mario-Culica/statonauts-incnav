@@ -441,6 +441,17 @@ html,body{margin:0;height:100%;background:radial-gradient(120% 90% at 70% 10%,#0
 .s-app .bento .shot.focus{border-color:var(--cool);transform:translateY(-6px);box-shadow:0 0 0 2px var(--cool),0 30px 70px rgba(0,0,0,.55)}
 @media (prefers-reduced-motion: reduce){.s-app .bento .shot{transition:none!important}}
 
+/* plain-language deck: cards with more text */
+.s-ask2[data-anim] .ak p{font-size:18px;line-height:1.45}
+section[data-anim="derive"] h2{font-size:42px;line-height:1.18}
+section[data-anim="derive"] .ru .n{font-size:24px;opacity:.8}
+section[data-anim="derive"] .ru-grid{gap:22px 30px;margin-top:26px}
+section[data-anim="derive"] .ru b{padding-right:90px}
+section[data-anim="derive"] .note,section[data-anim="dimension"] .note,section[data-anim="pipeline"] .note{font-size:18px;line-height:1.45}
+
+.ind .comp{grid-template-columns:150px 1fr 52px}
+.ind .comp span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
 /* how we chose the indicators */
 .s-derive h2{font-size:50px;max-width:none}
 .dv-def{font-size:22px;line-height:1.45;color:#c9dbd8;margin:18px 0 26px!important;max-width:none}
@@ -464,3 +475,9 @@ html,body{margin:0;height:100%;background:radial-gradient(120% 90% at 70% 10%,#0
 .dv-foot{margin-top:22px!important;border-top:1px solid var(--line);padding-top:16px;display:grid;grid-template-columns:1fr 1.4fr;gap:40px}
 .dv-foot p{font-size:17px;line-height:1.45;color:var(--muted)}
 .dv-foot b{color:var(--text)}
+
+/* score anatomy: room for column titles and legend */
+.s-anat h2{font-size:50px;max-width:none}
+.s-anat .an-chart{margin-top:44px}
+.s-anat .an-chart svg{overflow:visible}
+.s-anat .an-legend{margin-top:64px!important;flex-wrap:nowrap;gap:26px;font-size:16px}

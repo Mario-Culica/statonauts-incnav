@@ -41,7 +41,7 @@
   })();
 
   // ---------- 3 · channels ----------
-  var CH = [['C1 Availability', 62, 69], ['C2 Format and metadata', 50, 100], ['C3 Timeliness', 54, 69], ['C4 Disaggregation', 32, 58]];
+  var CH = [['Published at all', 62, 69], ['Reusable and described', 50, 100], ['On time', 54, 69], ['Broken down (age, sex, county…)', 32, 58]];
   function svgEl(tag, attrs, parent) { var e = document.createElementNS(NS, tag); for (var k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
   (function () {
     var w = 1500, rowH = 108, h = CH.length * rowH, L = 380, R = 110, bw = w - L - R;
@@ -62,12 +62,12 @@
   (function () {
     var C = W.components, I = W.indicators;
     var spec = [['I1', 'Availability and findability', [['D1', 'Availability'], ['D7', 'Findability']]],
-      ['I2', 'Open, documented format', [['D2', 'Format and licence'], ['D5', 'Metadata'], ['D6', 'Coherence']]],
+      ['I2', 'Open, documented format', [['D2', 'Open format'], ['D5', 'Metadata'], ['D6', 'Coherence']]],
       ['I3', 'Timeliness and detail', [['D3', 'Timeliness'], ['D4', 'Disaggregation']]]];
     if (!$('#indGrid')) return;
     $('#indGrid').innerHTML = spec.map(function (s) {
-      return '<div class="ind' + (I[s[0]] < 25 ? ' low' : '') + '"><div class="code">' + s[0] + '</div><h3>' + s[1] + '</h3><div class="num count" data-to="' + I[s[0]] + '" data-dec="1">' + f1(I[s[0]]) + '</div><div class="comps">' +
-        s[2].map(function (d) { return '<div class="comp" title="' + d[1] + '"><span>' + d[0] + '</span><i style="--w:' + C[d[0]] + '%"></i><b>' + f1(C[d[0]]) + '</b></div>'; }).join('') + '</div></div>';
+      return '<div class="ind' + (I[s[0]] < 25 ? ' low' : '') + '"><div class="code">Indicator ' + s[0].slice(1) + '</div><h3>' + s[1] + '</h3><div class="num count" data-to="' + I[s[0]] + '" data-dec="1">' + f1(I[s[0]]) + '</div><div class="comps">' +
+        s[2].map(function (d) { return '<div class="comp" title="' + d[1] + '"><span>' + d[1] + '</span><i style="--w:' + C[d[0]] + '%"></i><b>' + f1(C[d[0]]) + '</b></div>'; }).join('') + '</div></div>';
     }).join('');
     var ms = $('#mSum');
     if (ms) ms.innerHTML = '<span class="mp">(</span>' + spec.map(function (s, i) { return (i ? '<span class="mp">+</span>' : '') + '<b class="mt">' + f1(I[s[0]]) + '</b>'; }).join('') +
@@ -76,7 +76,7 @@
 
   // ---------- 5 · levels ----------
   (function () {
-    var names = ['Produced (sent to Eurostat)', 'Published nationally', 'Findable', 'Machine-readable and reusable'];
+    var names = ['Produced (sent to Eurostat)', 'Published nationally', 'Findable', 'Readable by software and reusable'];
     var w = 1500, rowH = 96, h = W.levels.length * rowH, L = 470, R = 260, bw = w - L - R, H0 = W.levels[0].bits;
     var s = svgEl('svg', { viewBox: '0 0 ' + w + ' ' + h, role: 'img', 'aria-label': W.levels.map(function (l, i) { return names[i] + ' ' + l.bits + ' bits'; }).join('; ') });
     W.levels.forEach(function (l, i) {
@@ -86,7 +86,7 @@
       svgEl('rect', { x: L, y: y + 10, width: Math.max(10, bw * pct / 100), height: 40, rx: 10, class: 'bar-' + cls + ' grow' }, s);
       var t = svgEl('text', { x: L + Math.max(10, bw * pct / 100) + 18, y: y + 42, class: 'val ' + cls }, s);
       t.textContent = f1(pct) + '%';
-      var b = svgEl('text', { x: w, y: y + 42, class: 'ax', 'text-anchor': 'end' }, s); b.textContent = l.bits.toFixed(2) + ' bits';
+      var b = svgEl('text', { x: w, y: y + 42, class: 'ax', 'text-anchor': 'end' }, s); b.textContent = '';
     });
     if ($('#lvChart')) $('#lvChart').appendChild(s);
   })();
@@ -127,7 +127,7 @@
     });
     if ($('#roMap')) { $('#roMap').appendChild(s); var sc = document.createElement('i'); sc.className = 'scan'; $('#roMap').appendChild(sc); }
     var top = keys.sort(function (a, b) { return vals[b] - vals[a]; }).slice(0, 2).map(function (k) { var c = W.counties.filter(function (x) { return x.key === k; })[0]; return (c ? c.name : k) + ' ' + fmt(vals[k]); });
-    $('#mapN').textContent = keys.length + ' of 42'; $('#mapTop').textContent = top.join(', ');
+    if ($('#mapN')) { $('#mapN').textContent = keys.length + ' of 42'; $('#mapTop').textContent = top.join(', '); }
   })();
 
   // ---------- 9 · frontier ----------
@@ -141,8 +141,8 @@
       svgEl('text', { x: L - 14, y: Y(u) + 6, class: 'ax', 'text-anchor': 'end' }, s).textContent = Math.round(100 * u) + '%';
       svgEl('text', { x: X(pv), y: h - B + 34, class: 'ax', 'text-anchor': 'middle' }, s).textContent = Math.round(100 * pv) + '%';
     }
-    svgEl('text', { x: w - R, y: h - 2, class: 'ax', 'text-anchor': 'end' }, s).textContent = 'Protection: people not in a small published cell →';
-    svgEl('text', { x: L, y: 8, class: 'ax' }, s).textContent = '↑ Information kept';
+    svgEl('text', { x: w - R, y: h - 2, class: 'ax', 'text-anchor': 'end' }, s).textContent = 'People protected (not shown in a group under 5) →';
+    svgEl('text', { x: L, y: 8, class: 'ax' }, s).textContent = '↑ Useful detail kept';
     var fr = F.pareto.slice().sort(function (a, b) { return a.p - b.p; });
     svgEl('path', { d: fr.map(function (p, i) { return (i ? 'L' : 'M') + X(p.p) + ',' + Y(p.u); }).join(''), class: 'fr draw' }, s);
     F.policies.forEach(function (p) {
@@ -153,7 +153,7 @@
     Object.keys(F.refs).forEach(function (k) {
       var p = F.refs[k], right = p.p > 0.9, warm = /^Eurostat/.test(k);
       var t = svgEl('text', { x: X(p.p) + (right ? -24 : 24), y: Y(p.u) + (p.u > 0.95 ? -22 : 8), 'text-anchor': right ? 'end' : 'start', class: 'ref' + (warm ? ' warm' : '') }, s);
-      t.textContent = (warm ? 'Eurostat practice: round to 5 · ' : /^full/.test(k) ? 'Full detail, cells of 1–4 published · ' : 'Suppress cells under 5 · ') + Math.round(100 * p.u) + '%';
+      t.textContent = (warm ? 'Eurostat practice: round to 5 · ' : /^full/.test(k) ? 'Everything published, small groups too · ' : 'Hide only groups under 5 · ') + Math.round(100 * p.u) + '%';
     });
     if ($('#frChart')) $('#frChart').appendChild(s);
   })();
@@ -234,14 +234,14 @@
         return '<div class="bk ' + s.cls + '"><div class="bk-h"><span class="code">' + s.k + '</span><span class="chip">' + s.st + '</span></div><b>' + s.n + '</b><small>' + s.t + '</small><p>' + s.d + '</p>' +
           '<div class="bk-p"><b class="count" data-to="' + pts[i].toFixed(2) + '" data-dec="1">0</b><span>of the 42.5 points</span></div></div>';
       }).join('');
-      $('#bkFoot').innerHTML = 'The release as a whole earns the rest: metadata (D5) and findability (D7), <b>' + f1(rel) + '</b> points. Total: ' + pts.map(function (p) { return f1(p); }).join(' + ') + ' + ' + f1(rel) + ' = <b>' + f1(W.score) + '</b>.';
+      $('#bkFoot').innerHTML = 'The rest comes from the release as a whole, a correct description and being easy to find: <b>' + f1(rel) + '</b> points. Total: ' + pts.map(function (p) { return f1(p); }).join(' + ') + ' + ' + f1(rel) + ' = <b>' + f1(W.score) + '</b>.';
     }
     // sankey
     var box = $('#anChart'); if (!box) return;
     var Wd = 1520, Hd = 560, k = 12.2, NW = 16;
-    var srcs = ST.map(function (s, i) { return { id: s.k, label: s.k + ' ' + (s.short || s.n), v: pts[i] }; }).concat([{ id: 'R', label: 'The release: metadata, findability', v: rel }]);
+    var srcs = ST.map(function (s, i) { return { id: s.k, label: (s.short || s.n), v: pts[i] }; }).concat([{ id: 'R', label: 'The release: description, easy to find', v: rel }]);
     var comps = ['D1', 'D7', 'D2', 'D5', 'D6', 'D3', 'D4'];
-    var CN = { D1: 'Published', D7: 'Findable', D2: 'Open format', D5: 'Metadata', D6: 'Coherent', D3: 'Timely', D4: 'Breakdowns' };
+    var CN = { D1: 'Published', D7: 'Easy to find', D2: 'Open format', D5: 'Correct description', D6: 'Agrees with Eurostat', D3: 'On time', D4: 'Breakdowns' };
     var links = [];
     ST.forEach(function (s, i) { ['D1', 'D2', 'D6', 'D3', 'D4'].forEach(function (d) { var v = CR[d][i] / 6 * 100 * WT[d]; if (v > 0.001) links.push({ s: s.k, t: d, v: v }); }); });
     links.push({ s: 'R', t: 'D7', v: C.D7 * WT.D7 }, { s: 'R', t: 'D5', v: C.D5 * WT.D5 });
@@ -249,8 +249,8 @@
     ['I1', 'I2', 'I3'].forEach(function (i) { links.push({ s: i, t: 'S', v: W.indicators[i] / 3 }); });
     var cols = [
       { x: 330, gap: 22, nodes: srcs },
-      { x: 760, gap: 16, nodes: comps.map(function (d) { return { id: d, label: d + ' ' + CN[d], v: C[d] * WT[d] }; }) },
-      { x: 1110, gap: 46, nodes: ['I1', 'I2', 'I3'].map(function (i) { return { id: i, label: i, v: W.indicators[i] / 3 }; }) },
+      { x: 760, gap: 16, nodes: comps.map(function (d) { return { id: d, label: CN[d], v: C[d] * WT[d] }; }) },
+      { x: 1110, gap: 46, nodes: ['I1', 'I2', 'I3'].map(function (i) { return { id: i, label: 'Indicator ' + i.slice(1), v: W.indicators[i] / 3 }; }) },
       { x: 1400, gap: 0, nodes: [{ id: 'S', label: '', v: W.score }] }
     ];
     var N = {};
@@ -290,8 +290,8 @@
         var vv = svgEl('tspan', { class: 'an-v' }, lab); vv.textContent = zero ? '0 · not published' : f1(n.v);
       });
     });
-    var hd = [['Statistic', 270], ['Component', 760], ['Indicator', 1110], ['Score', 1400]];
-    hd.forEach(function (x) { var t = svgEl('text', { x: x[1], y: 14, class: 'an-hd', 'text-anchor': x[0] === 'Statistic' ? 'end' : 'start' }, sv); t.textContent = x[0].toUpperCase(); });
+    var hd = [['Statistic', 270], ['What we check', 778], ['Indicator', 1128], ['Score', 1400]];
+    hd.forEach(function (x) { var t = svgEl('text', { x: x[1], y: -14, class: 'an-hd', 'text-anchor': x[0] === 'Statistic' ? 'end' : 'start' }, sv); t.textContent = x[0].toUpperCase(); });
     var dg = svgEl('g', { class: 'an-dots' }, sv), DOTS = [];
     links.forEach(function (l) {
       var a = N[l.s], b2 = N[l.t], h = l.v * k, x0 = a.x + NW, x1 = b2.x, xm = (x0 + x1) / 2, ya = l.y0 + h / 2, yb = l.y1 + h / 2;
@@ -323,7 +323,7 @@
     var a = svgEl('text', { x: x(29.2), y: 72, 'text-anchor': 'middle', class: 'su-t' }, sv); a.textContent = '29.2';
     var b = svgEl('text', { x: x(58.6), y: 72, 'text-anchor': 'middle', class: 'su-t' }, sv); b.textContent = '58.6';
     svgEl('line', { x1: x(50), x2: x(50), y1: 4, y2: 150, class: 'su-50' }, sv);
-    var c50 = svgEl('text', { x: x(50) + 10, y: 18, class: 'ax' }, sv); c50.textContent = 'P(≥ 50) = 0.21';
+    var c50 = svgEl('text', { x: x(50) + 10, y: 18, class: 'ax' }, sv); c50.textContent = 'chance of 50 or more: 0.21';
     var dot = svgEl('circle', { cx: x(W.score), cy: 93, r: 13, class: 'su-dot' }, sv);
     var draw = svgEl('text', { x: L, y: 240, class: 'su-draw' }, sv); draw.textContent = '';
     sv.mcRun = function (p) {
@@ -333,7 +333,7 @@
     };
     var s = svgEl('text', { x: x(W.score), y: 32, 'text-anchor': 'middle', class: 'su-big' }, sv); s.textContent = f1(W.score);
     box.appendChild(sv);
-    var F = [['Weights of the 3 indicators', 0.9], ['Which statistics are in the basket', 0.068], ['Which Eurostat checks count', 0.009], ['Partial code = 0.5', 0.007], ['Unknown codes', 0.001], ['Delay thresholds ± 5 days', 0], ['Coherence tolerance 2% / 5%', 0]];
+    var F = [['How much each question counts', 0.9], ['Which statistics we check', 0.068], ['Which Eurostat comparisons count', 0.009], ['Half credit = 0.5', 0.007], ['Things we could not check', 0.001], ['Deadlines ± 5 days', 0], ['Tolerance for differences 2% / 5%', 0]];
     var b2 = $('#suSobol'), Wb = 700, rh = 46, sv2 = svgEl('svg', { viewBox: '0 0 ' + Wb + ' ' + (F.length * rh + 6), width: '100%' }), LL = 330;
     F.forEach(function (f, i) {
       var y = i * rh + 6, t = svgEl('text', { x: LL - 14, y: y + 24, 'text-anchor': 'end', class: 'su-f' }, sv2); t.textContent = f[0];
@@ -394,7 +394,6 @@
         .fromTo($$('.an-score', el), { scaleY: 0, transformOrigin: '50% 50%', transformBox: 'fill-box' }, { scaleY: 1, duration: 0.8, ease: 'back.out(1.6)' }, 3.2);
       counts(tl, el, 3.1);
     },
-    derive: function (tl, el) { tl.fromTo($$('.dv-ar', el), { scaleX: 0 }, { scaleX: 1, duration: 0.5, stagger: 0.25, ease: 'power2.out' }, 0.9); tl.fromTo($$('.dv-i b', el), { scale: 0 }, { scale: 1, duration: 0.45, stagger: 0.25, ease: 'back.out(2.4)' }, 1.2); },
     rules: function (tl, el) { tl.fromTo($$('.ru .n', el), { scale: 0 }, { scale: 1, duration: 0.5, stagger: 0.12, ease: 'back.out(2.4)' }, 0.6); },
     sure: function (tl, el) {
       grow(tl, el, 0.6, 0.12);
@@ -466,6 +465,9 @@
     ai: function (tl, el) { tl.fromTo('.s-ai .chat .aa', { opacity: 0 }, { opacity: 1, duration: 1 }, 1.8); },
     proof: function (tl, el) { counts(tl, el, 0.6); tl.fromTo($$('.methods i', el), { opacity: 0, y: 10 }, { opacity: 1, y: 0, stagger: 0.07, duration: 0.4 }, 1.2); },
     bonus: function (tl, el) { ANIM.proof(tl, el); },
+    dimension: function (tl, el) { ANIM.ask2(tl, el); },
+    pipeline: function (tl, el) { ANIM.ask2(tl, el); },
+    derive: function (tl, el) { tl.fromTo($$('.dv-ar', el), { scaleX: 0 }, { scaleX: 1, duration: 0.5, stagger: 0.25, ease: 'power2.out' }, 0.9); tl.fromTo($$('.dv-i b', el), { scale: 0 }, { scale: 1, duration: 0.45, stagger: 0.25, ease: 'back.out(2.4)' }, 1.2); },
     hook: function (tl, el) {
       var go = el.querySelector('.guess-go');
       if (go && !go.classList.contains('visible')) { guessState(el, true); return; }
@@ -550,8 +552,8 @@
     $$('.draw', el).forEach(function (p) { var L = p.getTotalLength ? p.getTotalLength() || 2000 : 2000; tl.fromTo(p, { strokeDasharray: L, strokeDashoffset: L }, { strokeDashoffset: 0, duration: dur || 1.4, ease: 'power2.inOut', onComplete: function () { p.style.strokeDasharray = ''; } }, at); });
   }
 
-  var CHAP = { derive: 1, hook: 0, journey: 0, people: 0, method: 1, basket: 1, anatomy: 1, rules: 1, sure: 1, limits: 1, channels: 2, levels: 2, detective: 2, map: 2, lang: 2, frontier: 2, ai: 3, app: 3, proof: 3, scale: 3, feasible: 3, bonus: 3, path: 4, ask2: 4, monday: 4, close: 4 };
-  var CHN = ['The gap', 'How we measure', 'What we found', 'What we built', 'What changes'];
+  var CHAP = { hook: 0, journey: 0, people: 0, derive: 1, method: 1, basket: 1, anatomy: 1, rules: 1, sure: 1, limits: 1, channels: 2, levels: 2, detective: 2, map: 2, lang: 2, frontier: 2, ai: 3, app: 3, proof: 3, scale: 3, feasible: 3, bonus: 3, path: 4, ask2: 4, monday: 4, close: 4 };
+  var CHN = ['One number', 'How we measure', 'Where it goes', 'What we built', 'The way home'];
   function chapter(name) {
     var c = CHAP[name], box = $('#chapter'); if (!box) return;
     if (c == null) { box.classList.remove('on'); return; }
@@ -637,21 +639,21 @@
       gsap.fromTo($$('.guess .gq', el), { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.9, ease: 'power3.out', delay: 0.3 });
       gsap.fromTo('#hookNum', { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.8, ease: 'back.out(2)' }); }
   }
-  // decision 2 on the map: counties fill from Cluj outwards (no values: none are published)
+  // decision 2 on the map: counties fill from Timișoara outwards (no values: none are published)
   (function () {
     var box = $('#monMap'); if (!box) return;
     var xs = [], ys = [];
     var cs = W.counties.map(function (c) { var n = c.d.match(/-?\d+(\.\d+)?/g).map(Number), sx = 0, sy = 0, m = 0; for (var i = 0; i + 1 < n.length; i += 2) { sx += n[i]; sy += n[i + 1]; m++; xs.push(n[i]); ys.push(n[i + 1]); } return { c: c, x: sx / m, y: sy / m }; });
     var x0 = Math.min.apply(null, xs), x1 = Math.max.apply(null, xs), y0 = Math.min.apply(null, ys), y1 = Math.max.apply(null, ys), pad = 8;
-    var s = svgEl('svg', { viewBox: (x0 - pad) + ' ' + (y0 - pad) + ' ' + (x1 - x0 + 2 * pad) + ' ' + (y1 - y0 + 2 * pad), role: 'img', 'aria-label': 'Map of Romania filling county by county from Cluj' });
+    var s = svgEl('svg', { viewBox: (x0 - pad) + ' ' + (y0 - pad) + ' ' + (x1 - x0 + 2 * pad) + ' ' + (y1 - y0 + 2 * pad), role: 'img', 'aria-label': 'Map of Romania filling county by county from Timișoara' });
     var defs = svgEl('defs', {}, s), pt = svgEl('pattern', { id: 'hatch2', width: 7, height: 7, patternUnits: 'userSpaceOnUse', patternTransform: 'rotate(45)' }, defs);
     svgEl('rect', { width: 7, height: 7, fill: '#0f2b2e' }, pt); svgEl('line', { x1: 0, y1: 0, x2: 0, y2: 7, stroke: '#2a5256', 'stroke-width': 2.4 }, pt);
-    var cl = cs.filter(function (q) { return q.c.key === 'cluj'; })[0] || cs[0];
+    var cl = cs.filter(function (q) { return q.c.key === 'timis'; })[0] || cs[0];
     cs.sort(function (a, b) { return Math.hypot(a.x - cl.x, a.y - cl.y) - Math.hypot(b.x - cl.x, b.y - cl.y); });
     cs.forEach(function (q) { svgEl('path', { d: q.c.d, class: 'mon-c', fill: 'url(#hatch2)' }, s); });
     var pin = svgEl('g', { class: 'mon-pin', transform: 'translate(' + cl.x + ',' + cl.y + ')' }, s);
     svgEl('circle', { r: 9, class: 'mon-dot' }, pin); svgEl('circle', { r: 9, class: 'mon-ring' }, pin);
-    var tx = svgEl('text', { x: 0, y: -18, 'text-anchor': 'middle', class: 'mon-t' }, pin); tx.textContent = 'Cluj';
+    var tx = svgEl('text', { x: 0, y: -18, 'text-anchor': 'middle', class: 'mon-t' }, pin); tx.textContent = 'Timișoara';
     box.appendChild(s);
   })();
 
