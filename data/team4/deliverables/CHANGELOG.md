@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-05 · Pagina Methodology: cum am ales indicatorii
+- Secțiune nouă pe `metodologie.html` („How we chose the indicators”): definiția diseminării din Background paper, cuvânt cu cuvânt, legată de componente și de cei trei indicatori; de ce există D5 și D6; de unde vin cele șase statistici (EGRISS IRRS, IROSS); ce aduce fiecare cadru; cele cinci alternative respinse, cu motivul fiecăreia. Fiecare afirmație vine din `2_METHODOLOGICAL_RATIONALE.md`. Ghidul aplicației din carte o menționează.
+
 ## 2026-12-04 · Tasta / deschide doar asistentul
 - Pe paginile cu asistent, / deschidea și asistentul, și căutarea rapidă. Acum / deschide acolo asistentul, iar căutarea doar pe paginile fără asistent; Ctrl K (⌘K) deschide căutarea peste tot (`palette.js`). Lista de scurtături (`product.js`, EN/RO/UA) și ghidul aplicației din carte spun asta.
 

@@ -252,7 +252,7 @@ The form for a second, independent coder: the six core statistics × the nationa
 
 <img src="app_guide/metodologie.jpg" alt="Methodology page">
 
-The definitions behind the score: one dimension score from three indicators with seven components (D1–D7), and a diagnostic in two parts, channel (C1–C4) and language (C5), that explains where the gaps come from. The page covers what counts and only once, how each source describes the population, what remains to be checked, and how to apply the method to another country.
+The definitions behind the score: one dimension score from three indicators with seven components (D1–D7), and a diagnostic in two parts, channel (C1–C4) and language (C5), that explains where the gaps come from. The page also shows how the indicators were chosen: one component for each word of the official definition of dissemination, grouped into three indicators, with the alternatives we rejected and why. It covers what counts and only once, how each source describes the population, what remains to be checked, and how to apply the method to another country.
 
 </section>
 

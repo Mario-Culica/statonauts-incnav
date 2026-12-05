@@ -2,6 +2,9 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 42.5, after the source check of 3 December 2026.*
 
+## 2026-12-05 · Methodology page: how we chose the indicators
+- New section on `metodologie.html` (“How we chose the indicators”): the Background paper's definition of dissemination, word by word, mapped to the components and the three indicators; why D5 and D6 exist; where the six statistics come from (EGRISS IRRS, IROSS); what each framework contributes; and the five rejected alternatives with the reason for each. Every statement comes from `2_METHODOLOGICAL_RATIONALE.md`. The app guide in the book mentions it.
+
 ## 2026-12-04 · The / key opens only the assistant
 - On pages with the assistant, / opened both the assistant and the quick search. Now / opens the assistant there, and the quick search only on pages without it; Ctrl K (⌘K) still opens the search everywhere (`palette.js`). The shortcut list (`product.js`, EN/RO/UA) and the app guide in the book say so.
 
