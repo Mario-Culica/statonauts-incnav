@@ -1,0 +1,18 @@
+{
+ "note": "Progress only: counts and dates, no answers. Answers stay in validare/adnotari/ (not in git) until every annotator has locked the task.",
+ "annotators": {
+  "A": {
+   "workload": "recomandat",
+   "last_saved": "2026-12-06",
+   "tasks": {
+    "E": {
+     "locked": 42,
+     "skipped": 0,
+     "of": 42,
+     "status": "done",
+     "name": "D1–D7 coding"
+    }
+   }
+  }
+ }
+}

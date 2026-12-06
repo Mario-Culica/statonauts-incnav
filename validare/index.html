@@ -24,7 +24,30 @@
     <h2>Workload</h2>
     <div class="row" id="workloads"></div>
     <p class="note">Start with <b>“essential”</b>: D1–D7 coding (E), checking the pilot (P) and NLP validation (A) are the three critical validations. <b>“Recommended”</b> adds the others and can be done over several sessions; everything is saved after each item.</p>
+    <h2>Team progress</h2>
+    <p class="note">Counts and dates only: nobody's answers are shown here. Updated with <code>python validare/progres.py</code> and shared through GitHub.</p>
+    <div id="progTable"><p class="note">Loading…</p></div>
+    <p class="note"><b>Plan for three people:</b> A and B each code <b>E → V → P → A</b> (two independent coders, so their agreement can be measured); C codes R, Q, K, U and B, then adjudicates the A–B disagreements once both have locked a task. Do not open other annotators' files or the changelog before locking your answers.</p>
   </section>
+  <script>
+  fetch('rezultate/progres.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(p => {
+    const el = document.getElementById('progTable');
+    const ann = (p && p.annotators) || {};
+    const plan = { A: ['E', 'V', 'P', 'A'], B: ['E', 'V', 'P', 'A'], C: ['R', 'Q', 'K', 'U', 'B'] };
+    const rows = Object.keys(Object.assign({}, plan, ann)).sort().map(who => {
+      const a = ann[who], tasks = a ? a.tasks : {};
+      const ids = Array.from(new Set([...(plan[who] || []), ...Object.keys(tasks)]));
+      const cells = ids.map(t => {
+        const x = tasks[t];
+        if (!x) return `<span title="not started" style="opacity:.55">${t} ·</span>`;
+        const n = x.locked + x.skipped;
+        return x.status === 'done' ? `<b title="${x.name}">${t} ✓ ${n}/${x.of}</b>` : `<span title="${x.name}">${t} ${n}/${x.of || '?'}</span>`;
+      }).join(' &nbsp; ');
+      return `<tr><th>Annotator ${who}</th><td>${cells}</td><td>${a ? 'last saved ' + a.last_saved : 'not started'}</td></tr>`;
+    }).join('');
+    el.innerHTML = `<table class="cmp"><tr><th>who</th><th>tasks (✓ = all answers locked; · = not started)</th><th></th></tr>${rows}</table>`;
+  }).catch(() => { document.getElementById('progTable').innerHTML = '<p class="note">No progress file yet.</p>'; });
+  </script>
 
   <section id="tasks" class="panel" hidden>
     <h1>Tasks</h1>
