@@ -28,7 +28,7 @@ jobs:
         run: pip install numpy==2.0.2
       - name: Every Python file compiles
         run: git ls-files '*.py' | grep -v '^_legacy/' | xargs python -m py_compile
-      - name: v2.2 scores are reproduced exactly (Romania 42.5, Bulgaria 43.0, Poland 68.3)
+      - name: v2.2 scores are reproduced exactly (Romania 45.8, Bulgaria 43.0, Poland 68.3)
         run: |
           cd data/team4 && python analysis/v2/metodologie_v2.py > /dev/null
           cd ../.. && git diff --exit-code -- data/team4/analysis/v2/rezultate_v2.json data/team4/analysis/v2/coduri_v2.json

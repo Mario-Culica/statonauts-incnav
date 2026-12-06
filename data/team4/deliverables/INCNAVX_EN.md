@@ -5,7 +5,7 @@
 *English translation of `INCNAVX.md`.*
 
 **What stays unchanged:**
-- The dimension's headline score stays the published one: **Romania 42.5**, Bulgaria 43.0, Poland 68.3.
+- The dimension's headline score stays the published one: **Romania 45.8**, Bulgaria 43.0, Poland 68.3.
 - IncNav-X does not replace it. It adds what a static score cannot see.
 
 **Where to find everything:**

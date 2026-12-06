@@ -104,7 +104,7 @@
     </div>
   </div>
   <span class="fragment guess-go" aria-hidden="true"></span>
-  <aside class="notes">2:45–3:10. First ask the room to guess, and wait for two or three numbers. Then click: the ring fills to 42.5. One number: 42.5 out of 100, “low”. And one explanation, with the official evidence: the National Statistical Programme says the work exists to transmit data to Eurostat. The band on the ring is the 90% interval, 29.2 to 58.6: we say openly that it is wide.</aside>
+  <aside class="notes">2:45–3:10. First ask the room to guess, and wait for two or three numbers. Then click: the ring fills to 45.8. One number: 45.8 out of 100, “low”. And one explanation, with the official evidence: the National Statistical Programme says the work exists to transmit data to Eurostat. The band on the ring is the 90% interval, 29.8 to 66.3: we say openly that it is wide.</aside>
 </section>
 
 <!-- One real question -->
@@ -134,7 +134,7 @@
 
 <!-- Method -->
 <section data-anim="method" class="s-method">
-  <p class="kicker a-up">How we got 42.5</p>
+  <p class="kicker a-up">How we got 45.8</p>
   <h2 class="a-up">Three questions, each scored from 0 to 100. <em>The score is their average.</em></h2>
   <div class="ind-grid" id="indGrid"></div>
   <p class="m-sum" id="mSum"></p>
@@ -151,7 +151,7 @@
   <div class="bk-grid" id="bkGrid"></div>
   <p class="bk-foot a-up" id="bkFoot"></p>
   <p class="bk-scope a-up"><b>Dissemination only.</b> Every statistic here is already produced; whether people are counted at all is Data Production, whether the number is used is Data Use.</p>
-  <aside class="notes">4:25–4:50. This is what the score is made of. Six statistics from the EGRISS recommendations, the same list for every country, so no one is scored only on what they chose to publish. Read the warm card: pending applications are produced and sent to Eurostat, never published at home. The protection stock reaches the public only as one figure in a press release. The number on each card is how many of the 42.5 points that statistic earns. Last line, for the boundary: we only score what is already produced; counting people is Data Production, using the number is Data Use.</aside>
+  <aside class="notes">4:25–4:50. This is what the score is made of. Six statistics from the EGRISS recommendations, the same list for every country, so no one is scored only on what they chose to publish. Read the warm card: pending applications are produced and sent to Eurostat, never published at home. The protection stock reaches the public only as one figure in a press release. The number on each card is how many of the 45.8 points that statistic earns. Last line, for the boundary: we only score what is already produced; counting people is Data Production, using the number is Data Use.</aside>
 </section>
 
 <!-- Rules -->
@@ -160,10 +160,10 @@
   <h2 class="a-up">Six rules that make the score <em>hard to cheat.</em></h2>
   <div class="ru-grid">
     <div class="ru a-up"><span class="n">1</span><b>Each problem costs points once</b><p>A missing licence costs points in one place only. No problem is counted twice.</p></div>
-    <div class="ru a-up"><span class="n">2</span><b>Publishing more never lowers the score</b><p>A statistic that is not published gets 0 on everything, as in the Open Data Inventory (ODIN). Tested: adding even a bare PDF lifts Romania from <strong>42.5 to 45.2</strong>.</p></div>
+    <div class="ru a-up"><span class="n">2</span><b>Publishing more never lowers the score</b><p>A statistic that is not published gets 0 on everything, as in the Open Data Inventory (ODIN). Tested: adding even a bare PDF lifts Romania from <strong>45.8 to 45.2</strong>.</p></div>
     <div class="ru a-up"><span class="n">3</span><b>Points only for the people covered</b><p>A file about part of the people earns only part of the points. The open asylum table covers 38.5% of applicants, so it earns 38.5% of the credit.</p></div>
     <div class="ru a-up"><span class="n">4</span><b>Always the same checklist</b><p>Always the same 6 statistics and the same 6 comparisons with Eurostat. Publishing or checking less never looks better.</p></div>
-    <div class="ru a-up"><span class="n">5</span><b>Unknown is not zero</b><p>When we cannot tell, we count it as half and show the best and worst case. Romania’s two unknowns, the licence and release lag of the INS stateless series, move the score only between <strong>40.6 and 44.3</strong>.</p></div>
+    <div class="ru a-up"><span class="n">5</span><b>Unknown is not zero</b><p>When we cannot tell, we count it as half and show the best and worst case. Romania’s two unknowns, the licence and release lag of the INS stateless series, move the score only between <strong>44.0 and 47.7</strong>.</p></div>
     <div class="ru a-up"><span class="n">6</span><b>Deadlines follow the calendar</b><p>Monthly data are on time within 30 days, quarterly within 45, yearly within 90; up to three times late still earns part of the points. Regularity is checked over 24 months.</p></div>
   </div>
   <p class="formula a-up"><span>score = average of the three questions</span><span>under 25 very low · 25–50 low · 50–75 high · 75 and over very high</span><span>two separate programs give the same result</span></p>
@@ -176,7 +176,7 @@
   <h2 class="a-up">We weighted the three questions 20,000 different ways: <em>below 50 in 79% of them.</em></h2>
   <div class="su-wrap">
     <div class="su-l"><div id="suScale" class="chart"></div>
-      <p class="su-cap a-up">With the weights picked at random, the score lands between <b>29.2 and 58.6</b> nine times out of ten, and reaches “high” about one time in five (<b>0.21</b>). The two things we could not check move it only between <b>40.6 and 44.3</b>.</p></div>
+      <p class="su-cap a-up">With the weights picked at random, the score lands between <b>29.8 and 66.3</b> nine times out of ten, and reaches “high” about one time in five (<b>0.21</b>). The two things we could not check move it only between <b>44.0 and 47.7</b>.</p></div>
     <div class="su-r"><h3 class="a-up">Which of our choices moves the score, and how much?</h3><div id="suSobol" class="chart"></div>
       <p class="su-cap a-up">Almost only the weights. Our deadlines and our tolerance for small differences with Eurostat (2% and 5%) explain <b>0%</b>: the verdict does not depend on where we drew those lines. Each of our 10 choices is listed and explained in the codebook.</p></div>
   </div>
@@ -190,7 +190,7 @@
   <div class="lim-bar" role="img" aria-label="20,000 random weightings: 79% below 50, 21% at 50 or above"><i class="lo"><span>79% below 50 · “low”</span></i><i class="hi"><span>21% at 50 or above</span></i></div>
   <div class="tiles">
     <div class="tl a-up"><b>AI</b><span>The codes per statistic were extracted with AI help and are not yet checked by two independent people.</span></div>
-    <div class="tl a-up"><b>66–87%</b><span>of the doubt about the score comes from the weights, in the three countries. How much each question should count is a value judgement.</span></div>
+    <div class="tl a-up"><b>66–90%</b><span>of the doubt about the score comes from the weights, in the three countries. How much each question should count is a value judgement.</span></div>
     <div class="tl a-up"><b>6</b><span>statistics, chosen by us: the second largest source of uncertainty. An EGRISS or UNHCR statistician should review the list.</span></div>
     <div class="tl a-up"><b>BG · PL</b><span>Bulgaria and Poland are preliminary, AI-assisted codes, still to be checked by a person.</span></div>
   </div>
@@ -274,7 +274,7 @@
   <h2 class="a-up">From one question to <em>one printable page</em>, in five clicks.</h2>
   <div class="bento">
     <figure class="shot big"><div class="bar"><i></i><i></i><i></i><span>harta3d</span></div><div class="pic"><img src="img/ai-timis.jpg" alt="The assistant answers what data exist for Timiș, with sources" loading="eager"></div><figcaption><b>1 · Ask the assistant</b>“What data exist for Timiș?” Every figure with its source; “not published” where nothing exists. It flies the 3D map to the county.</figcaption></figure>
-    <figure class="shot "><div class="bar"><i></i><i></i><i></i><span>laborator</span></div><div class="pic"><img style="--o:0 0;--z:1" src="img/tour-laborator-1.jpg" alt="The Lab: dimension score and components" loading="eager"></div><figcaption><b>2 · Open the Lab</b>42.5 down to each statistic, component and source; move the weights</figcaption></figure>
+    <figure class="shot "><div class="bar"><i></i><i></i><i></i><span>laborator</span></div><div class="pic"><img style="--o:0 0;--z:1" src="img/tour-laborator-1.jpg" alt="The Lab: dimension score and components" loading="eager"></div><figcaption><b>2 · Open the Lab</b>45.8 down to each statistic, component and source; move the weights</figcaption></figure>
     <figure class="shot "><div class="bar"><i></i><i></i><i></i><span>explorer</span></div><div class="pic"><img style="--o:0 0;--z:1" src="img/tour-explorer-2.jpg" alt="Explorer: map of Romania by county" loading="eager"></div><figcaption><b>3 · Explore the county</b>map layers, 31 countries, national against international, CSV</figcaption></figure>
     <figure class="shot "><div class="bar"><i></i><i></i><i></i><span>evaluare</span></div><div class="pic"><img style="--o:0 0;--z:1" src="img/tour-evaluare-1.jpg" alt="Scoring form with live result" loading="eager"></div><figcaption><b>4 · Score another country</b>fill the six-statistic sheet, the score computes live</figcaption></figure>
     <figure class="shot "><div class="bar"><i></i><i></i><i></i><span>raport</span></div><div class="pic"><img style="--o:0 0;--z:1" src="img/tour-raport-1.jpg" alt="Report builder with preview" loading="eager"></div><figcaption><b>5 · Print the mayor’s page</b>choose reader and county; every figure sourced; RO, EN, UA</figcaption></figure>
@@ -340,10 +340,10 @@
 <!-- Path -->
 <section data-anim="path" class="s-path">
   <p class="kicker a-up">With data the state already holds</p>
-  <h2 class="a-up">From <em class="warm">42.5</em> to <em>87.0</em>: 12 proposals, 11 of them with data already collected.</h2>
+  <h2 class="a-up">From <em class="warm">45.8</em> to <em>87.0</em>: 12 proposals, 11 of them with data already collected.</h2>
   <div id="paChart" class="chart"></div>
   <p class="foot a-up">First step: one line in the National Statistical Programme for a monthly table with a release date (IGI, INS). All 18 proposals reach 100; only one needs new data: disability. A scenario, not a forecast.</p>
-  <aside class="notes">11:40–12:15. Eighteen ordered proposals, each naming who acts. The first twelve take Romania from 42.5 to 87.0. Fourteen reach 93.4, all eighteen reach 100, mostly with breakdowns already sent to Eurostat. Only one needs new collection: disability. A scenario, not a forecast.</aside>
+  <aside class="notes">11:40–12:15. Eighteen ordered proposals, each naming who acts. The first twelve take Romania from 45.8 to 87.0. Fourteen reach 93.4, all eighteen reach 100, mostly with breakdowns already sent to Eurostat. Only one needs new collection: disability. A scenario, not a forecast.</aside>
 </section>
 
 <!-- The ask -->

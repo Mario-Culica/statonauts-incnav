@@ -88,9 +88,9 @@ Outside the EU, the periodicity comes from the national statistical programme or
 
 | | Score | Category |
 |---|---|---|
-| **I1 Availability and findability** | **66.7** | **High** |
+| **I1 Availability and findability** | **76.7** | **High** |
 | D1 | 83.3 | High |
-| D7 | 50.0 | High |
+| D7 | 70.0 | High |
 | **I2 Open, documented format** | **36.8** | **Low** |
 | D2 | 18.9 | Very low |
 | D5 | 58.3 | High |
@@ -98,14 +98,14 @@ Outside the EU, the periodicity comes from the national statistical programme or
 | **I3 Timeliness and detail** | **23.9** | **Very low** |
 | D3 | 33.3 | Very low |
 | D4 | 14.4 | Very low (+ small-cell risk flag, outside the score) |
-| **Dimension** | **42.5** | **Low** |
+| **Dimension** | **45.8** | **Low** |
 
-- **Uncertainty:** 90% interval 29.2–58.6. The score reaches 50 or more in 21% of the draws (P(≥50) = 0.21).
-- **Bounds for unknown values:** 40.6–44.3. Two codes are unknown, both for S6 in INS TEMPO: the licence and the release lag.
-- **What drives the uncertainty:** the indicator weights (Sobol total effect 0.87), then the selection of statistics (0.09). Lag thresholds explain none of it (0.00).
-- **Aggregation check:** geometric mean 38.9, Mazziotta–Pareto 34.9, minimum indicator 23.9. The arithmetic mean is the most favourable rule for Romania, because its profile is uneven (I1 66.7 against I3 23.9).
+- **Uncertainty:** 90% interval 29.8–66.3. The score reaches 50 or more in 34% of the draws (P(≥50) = 0.34).
+- **Bounds for unknown values:** 44.0–47.7. Two codes are unknown, both for S6 in INS TEMPO: the licence and the release lag.
+- **What drives the uncertainty:** the indicator weights (Sobol total effect 0.90), then the selection of statistics (0.06). Lag thresholds explain none of it (0.00).
+- **Aggregation check:** geometric mean 40.7, Mazziotta–Pareto 34.8, minimum indicator 23.9. The arithmetic mean is the most favourable rule for Romania, because its profile is uneven (I1 76.7 against I3 23.9).
 - **Conditional variant** (denominator = published statistics only): 38.5. It is reported, not used, because it is not monotone.
-- **Confidence:** medium. The per-statistic codes are AI-assisted extractions from archived files. Two-person human checking is prepared (lab task V), not done.
+- **Confidence:** medium. The per-statistic codes are AI-assisted extractions from archived files. Two-person human checking of these is prepared (lab task V), not done. The 42 D1–D7 codes were re-coded blind by one person on 6 Dec 2026: 71% agreement, κ 0.63; after adjudication the AI-assisted codes were right on 39 of 42 (93%) and one error was corrected (42.5 → 45.8).
 
 **What pulls the score down:**
 - The structured asylum sheet (CA) covers 1,122 of 2,915 applications (38.5%). The full population appears only in a press release.
@@ -114,7 +114,7 @@ Outside the EU, the periodicity comes from the national statistical programme or
 - Stateless persons appear once a year in INS TEMPO (matrix POP105B), with no confirmed release date or licence.
 - S3 (pending cases) is produced and sent to Eurostat, but not published nationally. S4 (protection stock) appears only as one figure in an IGI press release (17.07.2026), with no table and no breakdowns.
 
-**Transferability test (preliminary, AI-assisted codes):** Bulgaria 43.0, Poland 68.3. On 20,000 common scenarios, Poland is above both other countries in every scenario. Romania − Bulgaria = −0.5 (90% interval −11.1 to 11.0), so the two are not ranked.
+**Transferability test (preliminary, AI-assisted codes):** Bulgaria 43.0, Poland 68.3. On 20,000 common scenarios, Poland is above both other countries in every scenario. Romania − Bulgaria = +2.8 (90% interval −10.3 to 18.6), so the two are not ranked.
 
 ## Key findings (all tested)
 
@@ -128,7 +128,7 @@ Outside the EU, the periodicity comes from the national statistical programme or
 
 ## Top fixes for Romania
 
-The 18 proposals, applied in order to Romania's codes, give the path **42.5 → 87.0 (first 12) → 93.4 (14) → 100 (18)** (`rezultate_v2.json → interventii_RO_v2`). This is a counterfactual under the scoring rules, not a forecast.
+The 18 proposals, applied in order to Romania's codes, give the path **45.8 → 87.0 (first 12) → 93.4 (14) → 100 (18)** (`rezultate_v2.json → interventii_RO_v2`). This is a counterfactual under the scoring rules, not a forecast.
 
 The largest exact Shapley values on the score (`incnav_x/results/twin.json`; status: simulated on Romania's real codes, not a demonstrated causal effect):
 - publish the temporary-protection stock as open data, labelled as a stock (+10.19);

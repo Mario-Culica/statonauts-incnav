@@ -14,7 +14,7 @@ Le răspundem cu 3 indicatori, fiecare construit din componente măsurabile:
 - **I2 Format deschis și documentat** (D2, D5, D6): al doilea indicator ilustrativ și întrebarea 1 (într-un format deschis);
 - **I3 Actualitate și detaliu** (D3, D4): întrebările 2 și 3.
 
-Scorul e media celor 3 indicatori: România I1 66,7, I2 36,8, I3 23,9, scor **42,5** („scăzut”). Cele 7 componente rămân vizibile dedesubt, ca utilizatorul să vadă ce proprietate e slabă.
+Scorul e media celor 3 indicatori: România I1 76,7, I2 36,8, I3 23,9, scor **45,8** („scăzut”). Cele 7 componente rămân vizibile dedesubt, ca utilizatorul să vadă ce proprietate e slabă.
 
 Pilotul României a arătat că disponibilitatea și formatul nu sunt suficiente. Statisticile pot fi găsite, deschise și la zi și totuși să-l ducă pe utilizator la o cifră greșită. Fișierul național de date deschise despre cererile de azil e exemplul. E structurat, publicat lunar, sub licență deschisă și listat pe portalul național. Totuși, acoperă fără să o spună doar cetățenii ucraineni: 20 din 22 de luni se potrivesc cu această subpopulație (McNemar exact p_Holm = 0,0003), iar citit ca total subestimează anul 2025 cu 97%.
 
@@ -32,7 +32,7 @@ De aceea, diseminarea pentru populațiile strămutate înseamnă și dacă cifra
 
 **S7 (IDP).** S7 intră doar unde țara are persoane strămutate intern (UNHCR sau IDMC). Numitorul devine 7, iar scorul pe nucleul comun de 6 se raportează pentru comparabilitate. Nu se aplică României, Bulgariei sau Poloniei.
 
-**Necunoscut ≠ 0.** Un element pe care nu l-am putut măsura ia 0,5, cu limitele 0 și 1 raportate. În v2, o necunoscută lua media elementelor măsurate; asta strica monotonia, deci v2.1 a înlocuit-o cu mijlocul intervalului. România are două necunoscute (licența și întârzierea S6 în INS TEMPO); limitele lor sunt 40,6–44,3.
+**Necunoscut ≠ 0.** Un element pe care nu l-am putut măsura ia 0,5, cu limitele 0 și 1 raportate. În v2, o necunoscută lua media elementelor măsurate; asta strica monotonia, deci v2.1 a înlocuit-o cu mijlocul intervalului. România are două necunoscute (licența și întârzierea S6 în INS TEMPO); limitele lor sunt 44,0–47,7.
 
 ## Cum se sprijină setul pe cadrele existente
 
@@ -60,7 +60,7 @@ Cursul din cadrul datathonului (S. Fierăscu, *From Counting People to Making Pe
 |---|---|---|
 | T | formatul și licența sunt o componentă slabă (D2 = 18,9): 3 din 6 statistici au un fișier structurat, dar fișierul de azil acoperă 38,5% din solicitanți, iar cel de protecție temporară 0% din stoc; deciziile sunt doar în PDF; erori 502 intermitente pe site-ul IGI | frânează |
 | S | foaia deschisă de azil acoperă doar ucrainenii, fără să o spună (20 din 22 de luni); aceeași cifră a protecției temporare e „cumulat” la IGI și „stoc” la Eurostat; apatrizi 61 vs 297 | **cel mai puternic** |
-| O | Programul statistic național 2025 fixează ca obiectiv IGI „transmiterea către Eurostat”, cu doar un comunicat pentru public; niciun link de pe pagina IGI către propriile seturi; niciun calendar | **puternic** |
+| O | Programul statistic național 2025 fixează ca obiectiv IGI „transmiterea către Eurostat”, cu doar un comunicat pentru public; niciun calendar | **puternic** |
 | L | licență deschisă pe data.gov.ro, dar site-ul IGI declară doar „Copyright”; celule mici publicate neprotejate; 0 din 8 statistici naționale în ucraineană sau engleză | parțial |
 
 Din 16 fluxuri de date documentate, 3 structurate merg de la IGI și INS la Eurostat și UNHCR, 6 ajung la public în România (3 dintre ele incomplete sau nedocumentate) și unul rămâne intern. Harta interactivă e în `metodologie.html#fluxuri`; aliații posibili pentru fiecare propunere (Grupul național de lucru pentru date, o taxonomie comună de tip CIVITAS, un Living Lab cu organizații conduse de refugiați) sunt în `politici.html#propuneri`.
@@ -77,7 +77,7 @@ Din 16 fluxuri de date documentate, 3 structurate merg de la IGI și INS la Euro
 
 1. **Un numitor condiționat** (doar statisticile publicate). Respins, pentru că nu e monoton: publicarea încă unei statistici slabe poate scădea scorul (Bulgaria 53,7 → 51,2). E raportat ca variantă (România 38,5).
 2. **Necunoscut = media elementelor măsurate** (v2). Respins în v2.1, pentru că un element nou și slab scade valoarea imputată a celorlalte, ceea ce strică monotonia. L-a înlocuit mijlocul intervalului, 0,5, cu limite.
-3. **Creditarea unui fișier cu acoperire parțială ca publicare completă** (v2.1). Respinsă în v2.2, după testul adversarial de acoperire. A mutat România de la 43,7 la 35,5 (42,5 după verificarea surselor din 3 decembrie); Bulgaria și Polonia nu s-au schimbat, pentru că publicările lor structurate acoperă toată populația.
+3. **Creditarea unui fișier cu acoperire parțială ca publicare completă** (v2.1). Respinsă în v2.2, după testul adversarial de acoperire. A mutat România de la 43,7 la 35,5 (42,5 după verificarea surselor din 3 decembrie, 45,8 după verificarea umană din 6 decembrie); Bulgaria și Polonia nu s-au schimbat, pentru că publicările lor structurate acoperă toată populația.
 4. **Numărul de seturi de pe portal.** Respins, pentru că volumul nu e acoperire. România are al doilea cel mai mare număr de seturi despre strămutare din 31 de țări europene (424 pe data.europa.eu), dar 38% sunt operaționale (centre de tranzit, plăți), institutul de statistică nu publică niciunul și doar 12% ating nivelul „bun” de calitate a metadatelor. Între țări, volumul și acoperirea sunt corelate (Spearman ρ = 0,83), dar volumul singur ascunde aceste lipsuri.
 5. **Metodele de estimare a populației** (captură–recaptură, estimare pe arii mici). Cer microdate sau registre care se suprapun. Țin de Data Production și nu se pot face doar cu dovezi publice.
 6. **Cetățenia ucraineană ca aproximare a statutului de protecție.** Respins, pentru că contrazice conceptele EGRISS. Rezultatul H1 arată prejudiciul pe care îl produce această aproximare când nu e documentată.
@@ -86,16 +86,16 @@ Din 16 fluxuri de date documentate, 3 structurate merg de la IGI și INS la Euro
 
 ## Alegerile de scorare
 
-- **Agregarea.** Fiecare indicator e media componentelor lui; scorul e media celor 3 indicatori, deci ponderile nu depind de câte componente are un indicator. Regulile alternative păstrează ordinea Polonia > Bulgaria > România: pentru România, media geometrică e 38,9, Mazziotta–Pareto 34,9, iar indicatorul minim 23,9. Media aritmetică e regula cea mai favorabilă pentru România și rămâne cifra principală, pentru transparență.
+- **Agregarea.** Fiecare indicator e media componentelor lui; scorul e media celor 3 indicatori, deci ponderile nu depind de câte componente are un indicator. Cu regulile alternative, Polonia rămâne prima la orice regulă; România și Bulgaria își schimbă locul (România peste la media aritmetică, sub la celelalte trei), ceea ce confirmă că nu se pot ordona. Pentru România, media geometrică e 40,7, Mazziotta–Pareto 34,8, iar indicatorul minim 23,9. Media aritmetică e regula cea mai favorabilă pentru România și rămâne cifra principală, pentru transparență.
 - **Scala și categoriile.** Fiecare componentă e o proporție pe 0–100, ca în ODIN. Cele patru categorii IncNav folosesc praguri fixe, egal distanțate, la 25, 50 și 75 (nu quartile ale vreunei distribuții observate). Sunt convenții, de aceea raportăm direct P(scor ≥ 50): 0,21 pentru România.
-- **Incertitudinea.** O simulare Monte Carlo cu 20.000 de extrageri variază ponderile (Dirichlet(1)), pragurile de întârziere (±5 zile), toleranța D6, fiecare cod parțial (0,25–0,75) și fiecare necunoscută (0–1). România: interval 90% 29,2–58,6. Indicii Sobol de efect total arată că ponderile conduc cea mai mare parte a varianței (0,87 pentru România), apoi selecția statisticilor (0,09); pragurile de întârziere nu explică nimic (0,00).
+- **Incertitudinea.** O simulare Monte Carlo cu 20.000 de extrageri variază ponderile (Dirichlet(1)), pragurile de întârziere (±5 zile), toleranța D6, fiecare cod parțial (0,25–0,75) și fiecare necunoscută (0–1). România: interval 90% 29,8–66,3. Indicii Sobol de efect total arată că ponderile conduc cea mai mare parte a varianței (0,90 pentru România), apoi selecția statisticilor (0,06); pragurile de întârziere nu explică nimic (0,00).
 - **Creditul parțial.** Un cod parțial (0,5) se folosește doar unde dovezile arată că condiția e îndeplinită pentru o parte din populație sau cu o clasificare nestandard, niciodată ca valoare implicită.
 - **Toleranța și locurile D6.** 2% pentru coerent și 5% pentru o diferență minoră, pe 6 locuri fixe (S1, S2 și S5 × 2024 și 2025). Un loc a cărui cifră națională nu e publicată, sau e publicată cu alt concept, ia 0. România: 5 din 6 locuri publicate, 4 comparabile, coerență numerică 50% pe cele 4 verificate, D6 = 33,3. Auditul v1 cu 13 verificări rămâne un audit extins, fără scor.
 - **Starea codării.** Codurile v2.2 pe statistică sunt asistate de AI și așteaptă verificarea de către doi oameni (sarcinile V și P din laborator).
 
 ## Istoricul versiunilor
 
-Fiecare versiune e păstrată. **v1** (24 nov. 2026) dădea României 49,8: media cu ponderi egale a 7 componente, cu D3 plafonat la D1 (regula ODIN), ceea ce mutase scorul de la 54,6 la 49,8. **v2** (30 nov.) dădea 45,7: un defect, o componentă; licența mutată din D5 în D2; D3 și D4 pe statistică; D7 neutru instituțional; scorul = media celor 3 indicatori. **v2.1** (1 dec.) dădea 43,7: D6 pe 6 locuri fixe și necunoscut = 0,5. **v2.2** (1 dec.) dă 42,5: ponderarea cu acoperirea, pragurile pe periodicitate și regula S7. Fiecare schimbare a pornit de la un test scris sau un scenariu adversarial (`AUDIT_METODOLOGIC_V2.md`, `CHANGELOG.md`).
+Fiecare versiune e păstrată. **v1** (24 nov. 2026) dădea României 49,8: media cu ponderi egale a 7 componente, cu D3 plafonat la D1 (regula ODIN), ceea ce mutase scorul de la 54,6 la 49,8. **v2** (30 nov.) dădea 45,7: un defect, o componentă; licența mutată din D5 în D2; D3 și D4 pe statistică; D7 neutru instituțional; scorul = media celor 3 indicatori. **v2.1** (1 dec.) dădea 43,7: D6 pe 6 locuri fixe și necunoscut = 0,5. **v2.2** (1 dec.) dă 45,8: ponderarea cu acoperirea, pragurile pe periodicitate și regula S7. Fiecare schimbare a pornit de la un test scris sau un scenariu adversarial (`AUDIT_METODOLOGIC_V2.md`, `CHANGELOG.md`).
 
 ## Ce nu afirmăm
 

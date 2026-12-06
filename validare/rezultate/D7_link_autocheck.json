@@ -1,0 +1,116 @@
+{
+ "run": "2026-12-06T18:32",
+ "rule": "link = yes if the producer's statistics page (after its scripts have run) has at least one link to the national open-data portal, to a data file or to a statistical document; a 'no' is only proposed after rendering",
+ "note": "The checker proposes; a disagreement with the coding sheet goes to a person and is never applied automatically.",
+ "results": {
+  "RO": {
+   "links_on_page": 86,
+   "portal_links": [
+    {
+     "href": "https://data.gov.ro/dataset?_organization_limit=0&organization=inspectoratul-general-pentru-imigrari",
+     "text": "Date deschise"
+    }
+   ],
+   "data_file_links": 0,
+   "data_file_examples": [],
+   "document_links": 4,
+   "document_examples": [
+    {
+     "href": "https://igi.mai.gov.ro/wp-content/uploads/2022/04/organigrama-2022-actualizata.pdf",
+     "text": "Organigramă"
+    },
+    {
+     "href": "https://igi.mai.gov.ro/wp-content/uploads/2021/07/analiza-statistica-sem-I.pdf",
+     "text": "Buletin statistic in domeniul migrației și azilului – semestrul I 2012"
+    },
+    {
+     "href": "https://igi.mai.gov.ro/wp-content/uploads/2021/07/Informare-statistica-referitoare-la-numarul-autorizatiilor-de-munca-01.01.2011-30.04.2011.pdf",
+     "text": "Informare statistică privind eliberarea autorizațiilor de muncă în perioada 01.01-30.04.2011"
+    },
+    {
+     "href": "https://igi.mai.gov.ro/wp-content/uploads/2021/07/Analiza-cu-privire-la-strainii-returnati-sub-escorta-in-anul-2010.pdf",
+     "text": "Analiza cu privire la străinii returnați sub escorta în anul – 2010"
+    }
+   ],
+   "proposed": "yes",
+   "source": "https://igi.mai.gov.ro/informatii-publice/statistici/",
+   "http": 200,
+   "attempts": 1,
+   "rendered": false,
+   "sheet_code": "yes",
+   "agrees": true
+  },
+  "BG": {
+   "links_on_page": 96,
+   "portal_links": [],
+   "data_file_links": 17,
+   "data_file_examples": [
+    {
+     "href": "https://aref.government.bg/sites/default/files/uploads/docs/2022-02/C-Yearly-Children%202021_12.xlsx",
+     "text": "Статистически данни за непридружените непълнолетни лица, потърсили закрила през 2021 г."
+    },
+    {
+     "href": "https://aref.government.bg/sites/default/files/uploads/docs/2022-02/C-Yearly-Applications-2021_12.xlsx",
+     "text": "Статистически данни за лицата, потърсили международна закрила през 2021 г."
+    },
+    {
+     "href": "https://aref.government.bg/sites/default/files/uploads/docs/2022-02/C-Yearly-Decisions-2021_12.xlsx",
+     "text": "Статистически данни за решенията по молби за международна закрила през 2021 г."
+    },
+    {
+     "href": "https://aref.government.bg/sites/default/files/uploads/docs/2022-02/Applications-Decisions%202021_12.xlsx",
+     "text": "Брой лица, потърсили закрила и взети решения, разпределени по месеци за 2021 г."
+    },
+    {
+     "href": "https://aref.government.bg/sites/default/files/uploads/docs/2022-02/Applications-Decisions-1993-2021%20-%20bulg_12.xlsx",
+     "text": "Информация за броя лица, подали молба за международна закрила и броя на взетите решения в периода 1993 – 2021 г."
+    }
+   ],
+   "document_links": 7,
+   "document_examples": [
+    {
+     "href": "https://aref.government.bg/sites/default/files/uploads/docs/2022-02/Top%205-bulg_12.pdf",
+     "text": "Топ 5 страни на произход по брой подадени молби - 2021 г."
+    },
+    {
+     "href": "https://aref.government.bg/sites/default/files/uploads/docs/2022-02/Charts-website-bg_12.pdf",
+     "text": "Графики за периода от 01.01.1993 г. – 31.01.2021 г."
+    },
+    {
+     "href": "https://aref.government.bg/sites/default/files/uploads/docs/2023-01/Top%205-bulg_12.pdf",
+     "text": "Топ 5 страни на произход по брой подадени молби за 2022 г."
+    },
+    {
+     "href": "https://aref.government.bg/sites/default/files/2026-11/Top%205-bulg_10.pdf",
+     "text": "Тoп 5 страни на произход по брой подадени молби в периода 01.01.1993 г. – 31.10.2026 г."
+    },
+    {
+     "href": "https://aref.government.bg/sites/default/files/2026-11/TPD_BG_0.pdf",
+     "text": "Регистрирани лица с временна закрила в Република България към края на м. Октомври 2026 г."
+    }
+   ],
+   "proposed": "yes",
+   "source": "https://aref.government.bg/актуална-информация/актуална-информация",
+   "http": 200,
+   "attempts": 1,
+   "rendered": false,
+   "sheet_code": "yes",
+   "agrees": true
+  },
+  "PL": {
+   "links_on_page": 106,
+   "portal_links": [],
+   "data_file_links": 0,
+   "data_file_examples": [],
+   "document_links": 0,
+   "document_examples": [],
+   "proposed": "no",
+   "source": "https://www.gov.pl/web/udsc/statystyki-migracyjne",
+   "http": 200,
+   "attempts": 1,
+   "rendered": true,
+   "sheet_code": "yes",
+   "agrees": false
+  }
+ }
+}

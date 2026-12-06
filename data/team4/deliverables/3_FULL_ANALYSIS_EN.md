@@ -1,7 +1,7 @@
 # Romania pilot: testing the Data Dissemination indicators on public evidence
 **UNHCR Datathon 2026 · Statonauts (Team 4) · IncNav – Data Dissemination**
 
-**Summary.** We applied our Data Dissemination indicators to Romania, using only evidence that any member of the public can reach. The question was simple: can someone in Romania find, from official national sources, how many refugees, asylum-seekers and stateless people live in the country, and what is known about them? Romania scores **42.5 out of 100**, in the “low” band (90% interval 29.2–58.6). Most of the core statistics exist and five of six are published nationally in some form, but they reach users late, in formats that are hard to reuse, with few breakdowns and with descriptions that are sometimes wrong. The open asylum file, for example, counts Ukrainian applicants only and does not say so. The method could be applied with public evidence alone, in a few hours per country, and the same coding sheet also separated Poland (68.3) from Romania and Bulgaria (43.0). This is an exploratory test of the method, not an official IncNav assessment of Romania.
+**Summary.** We applied our Data Dissemination indicators to Romania, using only evidence that any member of the public can reach. The question was simple: can someone in Romania find, from official national sources, how many refugees, asylum-seekers and stateless people live in the country, and what is known about them? Romania scores **45.8 out of 100**, in the “low” band (90% interval 29.8–66.3). Most of the core statistics exist and five of six are published nationally in some form, but they reach users late, in formats that are hard to reuse, with few breakdowns and with descriptions that are sometimes wrong. The open asylum file, for example, counts Ukrainian applicants only and does not say so. The method could be applied with public evidence alone, in a few hours per country, and the same coding sheet also separated Poland (68.3) from Romania and Bulgaria (43.0). This is an exploratory test of the method, not an official IncNav assessment of Romania.
 
 ## 1. Introduction
 
@@ -50,7 +50,10 @@ For each statistic we looked where a user would look: the “statistics” and �
 
 The coding is recorded in one table, the coding sheet. Each statistic gets one row with its status (published, produced but not published, not produced), the share of its population that the release covers, its format and licence, its delay and regularity, and its breakdowns. Six further rows record the metadata elements, five the findability elements and six the coherence checks against Eurostat. Every code is accompanied by the file it comes from and a one-line reason.
 
-The per-statistic codes for Romania were extracted from the archived files with AI assistance. They have not yet been checked by two independent people; that check is prepared in our Human Validation Lab (task V) and is the most important piece of remaining work. Where a code could not be established from the evidence, it is recorded as **unknown** and counted as 0.5, halfway between absent and present, and we report how far the score would move if it were 0 or 1. For Romania two codes are unknown, both for S6: the licence and the release date of the INS TEMPO series.
+The per-statistic codes for Romania were extracted from the archived files with AI assistance. They have not yet been checked by two independent people; that check is prepared in our Human Validation Lab (task V) and is the most important piece of remaining work.
+
+**Human check (6 December 2026).** One team member re-coded blind the 42 D1–D7 codes for Romania (lab task E), without seeing the AI-assisted codes until all answers were locked: 71% agreement, Cohen's κ 0.63 (95% CI 0.46–0.79). The 12 disagreements were checked at source: the AI-assisted code was right 9 times, the person once (the IGI page does link to its open data, “Date deschise”, which raised Romania from 42.5 to 45.8), neither once and one case is borderline. Against the adjudicated codes the AI-assisted coding was right on 39 of 42 (93%, 95% CI 81–97%) and the single person on 31 of 42 (74%). An automatic link check (`validare/verificare_automata_D7.py`) now covers the one consequential error. The per-statistic codes (task V) and the Bulgaria–Poland codes (task P) have not yet been checked by a person.
+ Where a code could not be established from the evidence, it is recorded as **unknown** and counted as 0.5, halfway between absent and present, and we report how far the score would move if it were 0 or 1. For Romania two codes are unknown, both for S6: the licence and the release date of the INS TEMPO series.
 
 ### 3.4 How the score is computed
 
@@ -102,7 +105,7 @@ For **metadata (D5)**, an element counts only if it is present and correct. The 
 
 For **coherence (D6)**, six fixed comparisons are made with Eurostat: asylum applications, decisions and temporary protection, each for 2024 and 2025. Applications differ by +2.8% in 2024 and +1.3% in 2025. Decisions differ by −2.8% in 2024 and were not published for 2025. Temporary protection differs by −9.8% in 2024, and in 2025 a cumulative count would have to be compared with a stock, which is not comparable.
 
-For **findability (D7)**, the IGI statistics page does not link to its datasets, but the datasets are listed on the national portal. There is no release calendar. The IGI site is only partly stable, with intermittent 502 errors, while the portal is stable.
+For **findability (D7)**, the IGI statistics page links to its datasets on the national portal (first link, “Date deschise”), and the datasets are listed there. This link was first coded as missing; the human check of 6 December 2026 corrected it. There is no release calendar. The IGI site is only partly stable, with intermittent 502 errors, while the portal is stable.
 
 ## 5. Results
 
@@ -118,11 +121,11 @@ The table shows Romania's components, indicators and score. To see whether the m
 | D4 Disaggregation, weighted by coverage | 14.4 | 20.0 | 41.7 |
 | D5 Metadata, present and correct | 58.3 | 50.0 | 83.3 |
 | D6 Coherence, 6 fixed slots | 33.3 | 91.7 | 91.7 |
-| D7 Findability | 50.0 | 50.0 | 80.0 |
-| I1 · I2 · I3 | 66.7 · 36.8 · 23.9 | 50.0 · 52.8 · 26.3 | 81.7 · 79.2 · 44.1 |
-| **Score (mean of the 3 indicators)** | **42.5, low** | **43.0, low** | **68.3, high** |
-| 90% interval · P(score ≥ 50) | 29.2–58.6 · 0.21 | 32.1–51.3 · 0.11 | 52.0–80.4 · 0.97 |
-| Bounds for unknown values | 40.6–44.3 | 42.1–44.0 | 64.2–72.5 |
+| D7 Findability | 70.0 | 50.0 | 80.0 |
+| I1 · I2 · I3 | 76.7 · 36.8 · 23.9 | 50.0 · 52.8 · 26.3 | 81.7 · 79.2 · 44.1 |
+| **Score (mean of the 3 indicators)** | **45.8, low** | **43.0, low** | **68.3, high** |
+| 90% interval · P(score ≥ 50) | 29.8–66.3 · 0.34 | 32.1–51.3 · 0.11 | 52.0–80.4 · 0.97 |
+| Bounds for unknown values | 44.0–47.7 | 42.1–44.0 | 64.2–72.5 |
 
 \* Preliminary, AI-assisted codes, to be checked by two people (lab tasks P and V).
 
@@ -138,9 +141,9 @@ Every value in the table can be recomputed by hand from the codes in §4. The cr
 | D4 | share of applicable breakdowns: S1 0.3 × 0.385 = 0.116 · S2 0 · S3 0 · S4 0 · S5 0 (the file covers 0% of the stock) · S6 0.75 (sex, age, county; no disability) → 0.866 / 6 | 14.4 |
 | D5 | population 0 · concept 0.5 · period 1 · producer 1 · date 1 · method 0 → 3.5 / 6 | 58.3 |
 | D6 | S1 2024 +2.8% → 0.5 · S1 2025 +1.3% → 1 · S2 2024 −2.8% → 0.5 · S2 2025 not published → 0 · S5 2024 −9.8% → 0 · S5 2025 not comparable → 0 → 2 / 6 | 33.3 |
-| D7 | links 0 · portal 1 · calendar 0 · stable site 0.5 · stable portal 1 → 2.5 / 5 | 50.0 |
+| D7 | links 1 · portal 1 · calendar 0 · stable site 0.5 · stable portal 1 → 3.5 / 5 | 70.0 |
 
-The indicators follow: I1 = (83.3 + 50.0) / 2 = 66.7, I2 = (18.9 + 58.3 + 33.3) / 3 = 36.8 and I3 = (33.3 + 14.4) / 2 = 23.9, so the score is (66.7 + 36.8 + 23.9) / 3 = 42.5. Computed from unrounded components, I2 would be 36.9; the score is 42.5 either way.
+The indicators follow: I1 = (83.3 + 70.0) / 2 = 76.7, I2 = (18.9 + 58.3 + 33.3) / 3 = 36.8 and I3 = (33.3 + 14.4) / 2 = 23.9, so the score is (76.7 + 36.8 + 23.9) / 3 = 45.8. Computed from unrounded components, I2 would be 36.9; the score is 45.8 either way.
 
 ### 5.3 Why Romania scores low
 
@@ -148,11 +151,11 @@ The profile tells the story better than the score. Availability is good: five of
 
 ### 5.4 How certain the result is
 
-About 87% of the variance of Romania's score comes from how the three indicators are weighted (Sobol total index 0.87). The choice of statistics explains another 9%, and the delay thresholds explain nothing. In other words, the uncertainty comes from a normative choice, the weights, and hardly at all from the evidence. The category is robust: Romania stays below 50 in 79% of the runs (P(score ≥ 50) = 0.21), and the two less forgiving averages keep it “low” as well, with 38.9 for the geometric mean and 34.9 for the Mazziotta–Pareto index. The two unknown codes move the score only between 40.6 and 44.3. We are therefore confident about the category, and less confident about the exact value until the human check is done.
+About 90% of the variance of Romania's score comes from how the three indicators are weighted (Sobol total index 0.90). The choice of statistics explains another 6%, and the delay thresholds explain nothing. In other words, the uncertainty comes from a normative choice, the weights, and hardly at all from the evidence. The category is robust: Romania stays below 50 in 79% of the runs (P(score ≥ 50) = 0.34), and the two less forgiving averages keep it “low” as well, with 40.7 for the geometric mean and 34.8 for the Mazziotta–Pareto index. The two unknown codes move the score only between 44.0 and 47.7. We are therefore confident about the category, and less confident about the exact value until the human check is done.
 
 ### 5.5 Comparison with Bulgaria and Poland
 
-The comparison uses the same 20,000 simulated scenarios for all three countries. Poland is above Romania by 25.9 points (90% interval 17.0 to 36.9), while Romania and Bulgaria differ by only −0.5 (−11.1 to 11.0). Poland is therefore clearly above both, but Romania and Bulgaria cannot be told apart. The order Poland, Bulgaria, Romania stays the same under every way of averaging we tried. This is a test of the method's ability to discriminate, not a ranking of countries.
+The comparison uses the same 20,000 simulated scenarios for all three countries. Poland is above Romania by 22.6 points (90% interval 10.2 to 35.9), while Romania and Bulgaria differ by only +2.8 (−10.3 to 18.6). Poland is therefore clearly above both, but Romania and Bulgaria cannot be told apart. The order Poland, Bulgaria, Romania stays the same under every way of averaging we tried. This is a test of the method's ability to discriminate, not a ranking of countries.
 
 ### 5.6 Beside the score: diagnostic and protection
 
@@ -235,7 +238,7 @@ The tests form one family of eight, adjusted together with the Holm correction. 
 | H4 | IGI ≠ Eurostat beyond rounding (2024) | deterministic rounding bound (z-test historical) | +67 > ±24 bound | – (arithmetic) | Supported |
 | H5 | Small cells unprotected | Wilson; Fisher CA vs PT | 81% of non-zero asylum cells | binomial vs 0 not meaningful | Supported descriptively (screening flag) |
 | H6 | Source attribution fell (Data Use) | Fisher; Newcombe CI | initial rule invalid (κ = 0); corrected rule: 0/1 → 3/15 | 1.0 | **Withdrawn** |
-| H7 | What drives the score | Monte Carlo (20,000 draws); Sobol indices | weights total effect 0.87, choice of statistics 0.09, lag thresholds 0.00; P(score ≥ 50) = 0.21 | – | Descriptive |
+| H7 | What drives the score | Monte Carlo (20,000 draws); Sobol indices | weights total effect 0.90, choice of statistics 0.06, lag thresholds 0.00; P(score ≥ 50) = 0.34 | – | Descriptive |
 
 ## 9. Supporting analyses
 
@@ -288,7 +291,7 @@ Neither kind of validity is demonstrated. The pillar we expected to be unrelated
 
 ## 10. What Romania could do
 
-A score is useful only if it points to concrete action. We applied each proposal to Romania's real codes and scored the result again with the same engine. The table gives the exact Shapley value of each proposal (`analysis/incnav_x/results/twin.json`), that is, its average contribution over all the orders in which the proposals could be adopted. The values add up to 57.5 = 100 − 42.5. They are simulations on the coding model, not causal effects. Taken in the order of the policy page, the score goes from 42.5 to 87.0 after the first 12 proposals, 93.4 after 14 and 100 after 18.
+A score is useful only if it points to concrete action. We applied each proposal to Romania's real codes and scored the result again with the same engine. The table gives the exact Shapley value of each proposal (`analysis/incnav_x/results/twin.json`), that is, its average contribution over all the orders in which the proposals could be adopted. The values add up to 57.5 = 100 − 45.8. They are simulations on the coding model, not causal effects. Taken in the order of the policy page, the score goes from 45.8 to 87.0 after the first 12 proposals, 93.4 after 14 and 100 after 18.
 
 | # | Who | Proposal | Type | Shapley (points) |
 |---|---|---|---|---|
@@ -297,7 +300,7 @@ A score is useful only if it points to concrete action. We applied each proposal
 | 3 | IGI | Pending asylum cases | publish | +8.79 |
 | 4 | IGI | Quarterly, structured first-instance decisions by citizenship | publish | +5.94 |
 | 5 | IGI | Asylum applications for all citizenships, with age | publish | +4.16 |
-| 6 | IGI | Direct links from the statistics page to the files | publish | +3.33 |
+| 6 | IGI | Direct links from the statistics page to the files | already in place | 0 |
 | 7 | IGI | Release calendar | publish | +3.33 |
 | 8 | INS | Stateless persons: open licence and an up-to-date annual release | publish | +3.24 |
 | 9 | IGI | Population and definitions stated correctly in every file | publish | +2.78 |
@@ -356,7 +359,7 @@ The raw data are not in git; `data/team4/DATE_BRUTE.md` explains where they are 
 
 | What | Command (from the repository root) | Expected |
 |---|---|---|
-| Scores | `cd data/team4 && python analysis/v2/metodologie_v2.py` | Romania 42.5, Bulgaria 43.0, Poland 68.3 in `analysis/v2/rezultate_v2.json` |
+| Scores | `cd data/team4 && python analysis/v2/metodologie_v2.py` | Romania 45.8, Bulgaria 43.0, Poland 68.3 in `analysis/v2/rezultate_v2.json` |
 | Tests, EDA, ML, NLP, 31 countries, validity, accessibility | `bash data/team4/run_all.sh` | outputs in `data/team4/analysis/*/` |
 | The app | `python -m http.server 8765 --bind 127.0.0.1`, then open http://127.0.0.1:8765/ | the Analysis page (`analiza.html`) shows the analysis with all charts |
 
@@ -386,7 +389,7 @@ We tested this with Python 3.12.10 on Windows 11; Python ≥ 3.9 is required, an
 | C1–C5 | The diagnostic outside the score: C1–C4 compare the national and the international channel, C5 the languages |
 | H1–H7 | The hypotheses we tested (§8) |
 | E1–E8, M1–M4, N1–N6 | Exploratory analyses, machine-learning analyses and text-mining analyses |
-| Lab tasks P, V, E | Checks to be done by two people in our Human Validation Lab: P the Bulgaria and Poland codes, V Romania's codes, E the D1–D7 coding |
+| Lab tasks P, V | Checks still to be done by people in our Human Validation Lab: P the Bulgaria and Poland codes, V Romania's per-statistic codes. Task E (the D1–D7 coding) was done by one person on 6 Dec 2026 |
 
 **Institutions, sources and standards**
 
@@ -411,7 +414,7 @@ We tested this with Python 3.12.10 on Windows 11; Python ≥ 3.9 is required, an
 |---|---|
 | Monte Carlo simulation | Repeating a calculation many times with randomly varied inputs, to see how much the result moves |
 | 90% interval | The range in which the result falls in 90% of the simulated runs |
-| Sobol index | The share of the variation of the score that comes from one source, such as the weights; 0.87 means 87% |
+| Sobol index | The share of the variation of the score that comes from one source, such as the weights; 0.90 means 90% |
 | Shapley value | The average gain a proposal brings over all the orders in which the proposals could be adopted |
 | p-value, Holm correction, post-hoc | The probability of a result at least this strong by chance; an adjustment that makes each test stricter when several are run; a hypothesis formed after seeing the data |
 | CI (confidence interval) | The range of values compatible with the data, here at 95% |

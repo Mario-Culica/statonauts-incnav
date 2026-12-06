@@ -1,0 +1,68 @@
+{
+ "tip": "adjudecare",
+ "sarcina": "E",
+ "creat": "2026-12-06",
+ "adjudecat_de": "annotator A (team member), each disagreement checked again at source with the team's evidence files",
+ "decizii": {
+  "E-D7-link": {
+   "cod_final": "da (1)",
+   "corect": "annotator",
+   "motiv": "Verified 06.12.2026: the IGI 'Statistici' page (post 463, last modified 2022-02-01) has 'Date deschise' as its first content link, to the IGI organisation on data.gov.ro; our own archived copy of 24.11.2026 contains it too. The team code 'nu' was a reading error."
+  },
+  "E-S4-IGI_web": {
+   "cod_final": "1",
+   "corect": "neither",
+   "motiv": "IGI press release of 17.07.2026 (4,634 beneficiaries, text only), found in the source check of 03.12.2026; v2.2 already uses it. The task reference (28.11) was out of date."
+  },
+  "E-D4-age": {
+   "cod_final": "parțial (0,5)",
+   "corect": "model",
+   "motiv": "Monthly XLSX groups 0-14/15-17/18-35/36-55/>=56, not the Eurostat classes."
+  },
+  "E-D4-cit": {
+   "cod_final": "nu (0)",
+   "corect": "model",
+   "motiv": "No citizenship column in the 28 monthly files of the window; Ukrainian-only files are from 2022."
+  },
+  "E-D4-loc": {
+   "cod_final": "nu (0)",
+   "corect": "model",
+   "motiv": "No county or locality column."
+  },
+  "E-D7-nso": {
+   "cod_final": "parțial (0,5)",
+   "corect": "model",
+   "motiv": "INS publishes only the stateless count (TEMPO POP105B), none of S1-S5."
+  },
+  "E-D7-stable_site": {
+   "cod_final": "parțial (0,5)",
+   "corect": "model",
+   "motiv": "502 errors logged on 23.11.2026 (SURSE.md); two later successful loads do not cancel them."
+  },
+  "E-S3-IGI_opendata": {
+   "cod_final": "0",
+   "corect": "model",
+   "motiv": "The XLSX files hold new applications (CA sheet), not pending applications."
+  },
+  "E-S3-IGI_web": {
+   "cod_final": "0",
+   "corect": "model",
+   "motiv": "No pending-applications figure on the IGI site."
+  },
+  "E-S4-IGI_opendata": {
+   "cod_final": "0",
+   "corect": "model",
+   "motiv": "The semester files with protection data stop in July 2022, outside Nov 2024-Oct 2026."
+  },
+  "E-S5-IGI_opendata": {
+   "cod_final": "2",
+   "corect": "model (borderline)",
+   "motiv": "PT sheet = permits issued monthly, not the stock. Genuine borderline case; no effect on the v2.2 score, which already gives this sheet 0 coverage of the stock."
+  },
+  "E-S6-INS_census": {
+   "cod_final": "2",
+   "corect": "model",
+   "motiv": "Census 2021 table 1.18 (XLS): structured but decennial and a different concept (self-declared citizenship)."
+  }
+ }
+}

@@ -2,7 +2,7 @@
 
 > **Structura indicatorilor.** Scorul vine din 3 indicatori: I1 Disponibilitate și găsire (D1, D7), I2 Format deschis și documentat (D2, D5, D6), I3 Actualitate și detaliu (D3, D4). Testele de mai jos lucrează pe cele 7 componente D1–D7.
 
-> **Notă de metodologie.** Testele H1–H6 verifică fapte despre datele publicate, deci nu depind de metoda de scor. Doar H7 (sensibilitatea scorului) și observația despre D3 de la H3 depind de ea; ele folosesc metoda publicată: România 42,5, interval 90% 29,2–58,6, P(≥ 50) = 0,21; ponderile dintre cei trei indicatori explică aproximativ 87% din varianță, alegerea statisticilor 9%, pragurile de întârziere nimic (`analysis/v2/rezultate_v2.json`).
+> **Notă de metodologie.** Testele H1–H6 verifică fapte despre datele publicate, deci nu depind de metoda de scor. Doar H7 (sensibilitatea scorului) și observația despre D3 de la H3 depind de ea; ele folosesc metoda publicată: România 45,8, interval 90% 29,8–66,3, P(≥ 50) = 0,34; ponderile dintre cei trei indicatori explică aproximativ 90% din varianță, alegerea statisticilor 6%, pragurile de întârziere nimic (`analysis/v2/rezultate_v2.json`).
 
 Date accesate pe 24.11.2026. Codul este în `analysis/statistica.py`, iar rezultatele complete (CSV, PNG, JSON) în `analysis/statistica/`.
 Pentru reproducere:
@@ -26,7 +26,7 @@ Rulează în mediul virtual al proiectului, cu numpy 2.0, scipy 1.13, statsmodel
 | H4 | Totalurile anuale IGI diferă de Eurostat peste eroarea de rotunjire | limită deterministă de rotunjire | 2023 (+57) și 2024 (+67) depășesc limita maximă posibilă (±24 pe valori întregi) | **Confirmată** pentru 2023–2024 (argument determinist) |
 | H5 | Fișierele IGI publică celule mici (1–4 persoane) neprotejate | Wilson; Fisher | 81% dintre celulele nenule din foaia CA | **Confirmată descriptiv** (semnal de triere, nu risc demonstrat) |
 | H6 | (Data Use) Atribuirea surselor a scăzut de la SNI 2021–2024 la SNI 2026–2030 | Fisher exact; IC Newcombe | regula inițială invalidată la dubla codare (κ = 0); regula corectată: 0/1 → 3/15 | **Retrasă** |
-| H7 | Ce determină scorul dimensiunii | indici Sobol (4.096 de extrageri pe matrice) | efectul total al ponderilor 0,87, alegerea statisticilor 0,09, pragurile de întârziere 0,00; P(scor ≥ 50) = 0,21 | Categoria „scăzut” e robustă; raportăm profilul lângă scor |
+| H7 | Ce determină scorul dimensiunii | indici Sobol (4.096 de extrageri pe matrice) | efectul total al ponderilor 0,90, alegerea statisticilor 0,06, pragurile de întârziere 0,00; P(scor ≥ 50) = 0,34 | Categoria „scăzut” e robustă; raportăm profilul lângă scor |
 
 > **Actualizat la auditul din 28.11.2026.** Toate cifrele de mai jos au fost reproduse cu Python 3.12 pe instantaneul din 24.11.2026 (`analysis/audit/reproducere_comparatie.json`). Corecturile față de versiunea anterioară sunt în `deliverables/AUDIT_REPORT.md`; versiunea anterioară e păstrată în `_legacy/2026-11-27_inainte_de_audit/deliverables/`. Testele H1–H6 au fost formulate după o primă inspecție a datelor, deci sunt **post-hoc**; corecția Holm nu elimină acest bias.
 
@@ -236,12 +236,12 @@ Pentru protecția temporară:
 **Metodă:** analiză globală de sensibilitate Sobol (Saltelli 2010 pentru indicii de ordinul întâi, Jansen 1999 pentru indicii totali), 4.096 de extrageri pe matrice, seed 2026. Șapte factori: ponderile celor trei indicatori (un grup Dirichlet(1)), pragurile de întârziere, toleranța D6, codurile parțiale, codurile necunoscute, alegerea statisticilor și alegerea verificărilor D6 (`analysis/v2/metodologie_v2.py`, `analysis/v2/rezultate_v2.json`).
 
 **Rezultate (România):**
-- Scor 42,5; interval 90% 29,2–58,6; P(scor ≥ 50, adică „ridicat”) = 0,21.
-- Ponderile celor trei indicatori explică aproximativ 87% din varianță (indice total 0,87); alegerea statisticilor, aproximativ 9%; pragurile de întârziere și toleranța D6, aproape nimic.
-- Codurile necunoscute mută scorul doar între 40,6 și 44,3.
+- Scor 45,8; interval 90% 29,8–66,3; P(scor ≥ 50, adică „ridicat”) = 0,34.
+- Ponderile celor trei indicatori explică aproximativ 90% din varianță (indice total 0,90); alegerea statisticilor, aproximativ 6%; pragurile de întârziere și toleranța D6, aproape nimic.
+- Codurile necunoscute mută scorul doar între 44,0 și 47,7.
 
 **Interpretare:**
-- Categoria e robustă: România rămâne „scăzut” în 79% din extrageri, iar alte agregări (media geometrică 38,9, Mazziotta–Pareto 34,9) o țin tot „scăzut”.
+- Categoria e robustă: România rămâne „scăzut” în 66% din extrageri, iar alte agregări (media geometrică 40,7, Mazziotta–Pareto 34,8) o țin tot „scăzut”.
 - Pentru că ponderile domină, raportăm **profilul** (3 indicatori, 7 componente) lângă scor. Intervalul e de incertitudine metodologică, nu un interval de încredere statistic.
 
 ---

@@ -39,7 +39,7 @@ The first run of `run_all.sh` creates `analysis/.venv` with the pinned packages 
 
 ### A.2 What you should get
 
-In `analysis/v2/rezultate_v2.json` you should find Romania **42.5** (90% interval 29.2–58.6, P(≥ 50) = 0.21; unknowns bounded 40.6–44.3), Bulgaria 43.0 and Poland 68.3. The policy path reaches 87.0 after 12 proposals, 93.4 after 14 and 100 after 18.
+In `analysis/v2/rezultate_v2.json` you should find Romania **45.8** (90% interval 29.8–66.3, P(≥ 50) = 0.34; unknowns bounded 44.0–47.7), Bulgaria 43.0 and Poland 68.3. The policy path reaches 87.0 after 12 proposals, 93.4 after 14 and 100 after 18.
 
 The scripts run in this order, and each writes its results to its own folder:
 
@@ -154,7 +154,7 @@ The **do-no-harm flag** stays outside the score: raise it if any published non-z
 
 Fill six `metadata` rows: population covered, concept (flow or stock), reference period, producer, release date and method. Each is `yes` only if it is present **and correct**, `partial`, or `no` if it is missing or wrong. Checking correctness needs a reference: Romania's population element is "no" because the open file silently covers Ukrainians only, and its concept is "partial" because a cumulative count is presented as the number of beneficiaries. **D5** = 100 × mean of the 6 codes. Romania: 58.3.
 
-Then fill five `findability` rows: the producer's statistics page links to the datasets; the datasets are listed on the national portal; a release calendar is announced; the producer's site is reachable on repeated checks; and the portal is reachable on repeated checks. Log the HTTP status and a timestamp for every failed access. **D7** = 100 × mean of the 5 codes. Romania: 50.0, because the IGI page does not link to its files, there is no calendar and the IGI site answered only on retry.
+Then fill five `findability` rows: the producer's statistics page links to the datasets; the datasets are listed on the national portal; a release calendar is announced; the producer's site is reachable on repeated checks; and the portal is reachable on repeated checks. Log the HTTP status and a timestamp for every failed access. **D7** = 100 × mean of the 5 codes. Romania: 70.0, because the IGI page links to its datasets and they are listed on the portal, but there is no calendar and the IGI site answered only on retry.
 
 Steps 7 and 8 together take about 20 minutes.
 
@@ -170,7 +170,7 @@ A difference of at most 2% earns 1 point, at most 5% earns 0.5, and anything lar
 python analysis/v2/score_coding_sheet_v2.py <your_sheet>.csv
 ```
 
-The script prints D1–D7, I1–I3, the score, the category, and the bounds you get by setting every unknown to 0 or to 1. It also writes `<your_sheet>_scores.json`. The categories are the IncNav bands, used as conventions: very high ≥ 75, high 50–74.9, low 25–49.9, very low < 25. Components are rounded to one decimal (half up) before the indicators are computed. From unrounded components Romania's I2 would be 36.9 (I1 and I3 stay 66.7 and 23.9), and the score is 42.5 either way.
+The script prints D1–D7, I1–I3, the score, the category, and the bounds you get by setting every unknown to 0 or to 1. It also writes `<your_sheet>_scores.json`. The categories are the IncNav bands, used as conventions: very high ≥ 75, high 50–74.9, low 25–49.9, very low < 25. Components are rounded to one decimal (half up) before the indicators are computed. From unrounded components Romania's I2 would be 36.9 (I1 and I3 stay 76.7 and 23.9), and the score is 45.8 either way.
 
 **The coding sheet is the authority for the codes.** `metodologie_v2.py` reads `coding_sheet_v2_RO_BG_PL_ai_assisted.csv`, and where a code there differs from the value embedded in the script (for example after the human check), it uses the sheet and prints the change. To correct a code, edit the sheet and run the script again. To show the country in `pilot.html`, add its block to `analysis/pilot/pilot_tari.json` and to the page's list.
 
@@ -178,7 +178,7 @@ The script prints D1–D7, I1–I3, the score, the category, and the bounds you 
 
 A single score hides how much it depends on our choices. For the uncertainty analysis, add the country's block to `analysis/v2/metodologie_v2.py` (`TARI`) and its rows to the sheet, then run it. It draws 20,000 Monte Carlo scenarios (Dirichlet weights, lag thresholds, D6 tolerance, partial codes 0.25–0.75, unknowns 0–1) and computes Sobol indices, which say which choice drives the uncertainty. Whenever P(score ≥ 50) is between 0.2 and 0.8, report it instead of a single category, because the category is then not settled.
 
-Before the result is reported, a second person should code the same cells blind (`recodare/`, Human Validation Lab task E), and you should report Cohen's κ, the agreement between the two coders beyond chance. Codes where the two disagree are discussed and the decision is noted.
+Before the result is reported, a second person should code the same cells blind (`recodare/`, Human Validation Lab task E), and you should report Cohen's κ, the agreement between the two coders beyond chance. Codes where the two disagree are discussed and the decision is noted. For Romania this was done for the D1–D7 codes on 6 Dec 2026 with one person against the AI-assisted codes: 42 items, 71% agreement, κ 0.63, 12 disagreements adjudicated at source (`validare/rezultate/E_A_vs_model.json`). Also run `python validare/verificare_automata_D7.py`: it reads the producer's statistics page (rendered, if it builds its lists with scripts) and proposes the D7 link code; any disagreement with the sheet goes to a person.
 
 ### The diagnostic (outside the score)
 

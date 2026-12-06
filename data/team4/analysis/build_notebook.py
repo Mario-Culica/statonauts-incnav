@@ -41,7 +41,7 @@ md(r"""
 | **VIII · Closing** | 36 Withdrawn claims, limitations, replication |
 """)
 md(r"""
-> **Current result: methodology v2.2 (primary, 1 Dec 2026).** Romania **42.5** out of 100, “low” (90% interval 29.2–58.6; I1 Availability and findability 66.7, I2 Open, documented format 36.8, I3 Timeliness and detail 23.9). Bulgaria 43.0, Poland 68.3. Earlier versions, kept for comparison: v1 49.8, v2 45.7, v2.1 43.7.
+> **Current result: methodology v2.2 (primary, 1 Dec 2026).** Romania **45.8** out of 100, “low” (90% interval 29.8–66.3; I1 Availability and findability 76.7, I2 Open, documented format 36.8, I3 Timeliness and detail 23.9). Bulgaria 43.0, Poland 68.3. Earlier versions, kept for comparison: v1 49.8, v2 45.7, v2.1 43.7.
 >
 > **This notebook runs the v1 engine** (seven indicators D1–D7, dimension = equal-weight mean, D3 capped at D1). Every dimension score computed below, including 49.8, is the **v1 baseline**, not the v2.2 result. The v2.2 results are in `analysis/v2/rezultate_v2.json` (produced by `analysis/v2/metodologie_v2.py`) and are read in §6.
 """)

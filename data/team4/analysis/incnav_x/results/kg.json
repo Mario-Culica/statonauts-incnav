@@ -23720,8 +23720,8 @@
    "evidence": "definiție"
   },
   {
-   "from": "tp_permits_month",
-   "to": "tp_stock",
+   "from": "stateless_admin",
+   "to": "stateless_census",
    "type": "incompatibleWith",
    "weight": 1.0,
    "rule": "SKOS",
@@ -23738,8 +23738,8 @@
    "evidence": "definiție"
   },
   {
-   "from": "stateless_admin",
-   "to": "stateless_census",
+   "from": "tp_permits_month",
+   "to": "tp_stock",
    "type": "incompatibleWith",
    "weight": 1.0,
    "rule": "SKOS",

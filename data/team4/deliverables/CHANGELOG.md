@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-06 · Verificarea umană a codurilor D1–D7 (sarcina E): România 42,5 → 45,8
+- Un membru al echipei a recodat orb cei 42 de itemi D1–D7 pentru România în laboratorul de validare umană; codurile asistate de AI au rămas ascunse până la blocarea tuturor răspunsurilor. Acord 30/42 = 71,4%, κ Cohen 0,633 (IÎ 95% 0,46–0,79).
+- Cele 12 diferențe au fost verificate la sursă: codul asistat de AI corect 9, omul 1, niciunul 1, la limită 1. Acuratețe față de codurile adjudecate: AI 39/42 (92,9%), omul 31/42 (73,8%).
+- **Corectură:** pagina IGI „Statistici” trimite la seturile sale („Date deschise” → data.gov.ro). D7 50 → 70, I1 66,7 → 76,7, **România 42,5 → 45,8** (tot „scăzut”). Intervenția 6 (linkuri directe) există deja și aduce 0.
+- **Verificare automată nouă a legăturilor** (`validare/verificare_automata_D7.py`): România și Bulgaria confirmă fișa; Polonia: niciun link direct, doar submeniuri — semnalat pentru o decizie umană, neaplicat.
+- Scorul v1 (49,8) rămâne înghețat ca metodă istorică.
+
 ## 2026-12-05 · Pagina Methodology: cum am ales indicatorii
 - Secțiune nouă pe `metodologie.html` („How we chose the indicators”): definiția diseminării din Background paper, cuvânt cu cuvânt, legată de componente și de cei trei indicatori; de ce există D5 și D6; de unde vin cele șase statistici (EGRISS IRRS, IROSS); ce aduce fiecare cadru; cele cinci alternative respinse, cu motivul fiecăreia. Fiecare afirmație vine din `2_METHODOLOGICAL_RATIONALE.md`. Ghidul aplicației din carte o menționează.
 

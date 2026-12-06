@@ -1,6 +1,14 @@
 # Changelog
 
-*English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 42.5, after the source check of 3 December 2026.*
+*English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 45.8, after the source check of 3 December and the human check of 6 December 2026.*
+
+## 2026-12-06 · Human check of the D1–D7 codes (task E): Romania 42.5 → 45.8
+- One team member re-coded blind the 42 D1–D7 items for Romania in the Human Validation Lab; the AI-assisted codes stayed hidden until all answers were locked (`validare/adnotari/A.json`). Agreement 30/42 = 71.4%, Cohen's κ 0.633 (bootstrap 95% CI 0.46–0.79); by part: cells 18/24, D4 2/5, D5 7/7, D7 3/6.
+- The 12 disagreements were checked at source (`validare/adnotari/adjudecare_E.json`): AI-assisted code right 9, the person right 1, neither 1, borderline 1. Accuracy against the adjudicated codes: AI-assisted 39/42 (92.9%, Wilson 95% CI 81.0–97.5%), the person 31/42 (73.8%, 58.9–84.7%); both assume the 30 agreed codes are correct (`validare/rezultate/E_A_vs_model.json`).
+- **Correction:** the IGI “Statistici” page does link to its datasets: its first content link, “Date deschise”, goes to IGI on data.gov.ro, and it is in our archived copy of 24.11.2026. D7 link no → yes: D7 50 → 70, I1 66.7 → 76.7, **Romania 42.5 → 45.8** (still “low”). 90% interval 29.8–66.3; P(≥ 50) 0.34; bounds for unknowns 44.0–47.7; Sobol share of weights 0.90. Intervention 6 (direct links) is already in place and adds 0; the path is now 48.6, 52.5, 55.0, 62.4, 71.7, …, 87.0 after 12. Romania − Bulgaria +2.8 [−10.3, 18.6] (not distinguishable; the two swap places across aggregation rules); Poland − Romania 22.6 [10.2, 35.9]. IncNav-X rerun.
+- **New automatic link check** (`validare/verificare_automata_D7.py`): reads each producer's statistics page (rendered in headless Edge when a plain read finds nothing) and proposes the D7 link code. Romania yes and Bulgaria yes agree with the sheet; Poland: no direct link (only sub-menus), against the sheet's yes. Flagged for a person in `OUTSTANDING_VALIDATION.md`, not applied.
+- The v1 score (49.8) is kept frozen as the historical method; it carried the same wrong link code (about 52.6 if corrected).
+- Not yet checked by a person: the per-statistic codes (task V), the Bulgaria–Poland codes (task P), the extraction tasks.
 
 ## 2026-12-05 · Methodology page: how we chose the indicators
 - New section on `metodologie.html` (“How we chose the indicators”): the Background paper's definition of dissemination, word by word, mapped to the components and the three indicators; why D5 and D6 exist; where the six statistics come from (EGRISS IRRS, IROSS); what each framework contributes; and the five rejected alternatives with the reason for each. Every statement comes from `2_METHODOLOGICAL_RATIONALE.md`. The app guide in the book mentions it.

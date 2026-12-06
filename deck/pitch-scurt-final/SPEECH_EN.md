@@ -17,7 +17,7 @@ So where does the number go? To Bucharest, and then to Luxembourg, to Eurostat. 
 ## 5 · How we chose the indicators
 How do you measure whether a number comes home? We did not invent a ruler. We took IncNav's own definition of dissemination: a release that is timely, accessible, documented, disaggregated and that protects confidentiality, and we turned each word into a check. Can you find it, at home? That is indicator one. Can you open it, see who it counts, and does it agree with Eurostat? Indicator two. Does it arrive on time, with the detail a mayor needs? Indicator three. Protecting people never costs points: very small numbers get a flag beside the score. We considered other rulers, counting datasets on portals or treating Ukrainian citizenship as protection status, and dropped them.
 
-## 6 · How 42.5 is computed
+## 6 · How 45.8 is computed
 For Romania, finding the numbers scores sixty-seven. Opening and understanding them, thirty-seven. Getting them on time and in detail, twenty-four: decisions arrive once a year in a PDF, with nothing by county and nothing by disability. The average is forty-two and a half. Each problem costs points only once, and a file earns credit only for the people it actually covers.
 
 ## 7 · The six statistics

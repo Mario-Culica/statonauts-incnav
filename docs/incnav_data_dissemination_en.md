@@ -1,6 +1,6 @@
 # Statonauts – IncNav Data Dissemination
 
-> **Historical record (earlier full document, written for methodology v1, 24–28 Nov 2026).** Its figures (49.8 and its components) are the v1 baseline. The current headline is methodology v2.2: Romania 42.5 (90% interval 29.2–58.6), Bulgaria 43.0, Poland 68.3; see `METHODOLOGY_AUDIT_V2.md`. The current documents are in `data/team4/deliverables/`.
+> **Historical record (earlier full document, written for methodology v1, 24–28 Nov 2026).** Its figures (49.8 and its components) are the v1 baseline. The current headline is methodology v2.2: Romania 45.8 (90% interval 29.8–66.3), Bulgaria 43.0, Poland 68.3; see `METHODOLOGY_AUDIT_V2.md`. The current documents are in `data/team4/deliverables/`.
 
 Nov 24, 2026 · Team Statonauts
 

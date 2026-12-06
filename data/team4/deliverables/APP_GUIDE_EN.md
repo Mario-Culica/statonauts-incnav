@@ -38,7 +38,7 @@ The round button at the bottom right of most pages opens the assistant. It answe
 
 <img src="app_guide/index.jpg" alt="Home page">
 
-The home page asks the project's question, "The data exist. But can they be seen?", and gives the answer in two numbers: the dimension score for Romania (42.5 out of 100) and the gap between what national channels publish and what Eurostat and UNHCR publish on the same statistics (49 against 66). The county map answers the pointer, and three paths lead on: explore the data, see the analysis, or go to the page for the jury.
+The home page asks the project's question, "The data exist. But can they be seen?", and gives the answer in two numbers: the dimension score for Romania (45.8 out of 100) and the gap between what national channels publish and what Eurostat and UNHCR publish on the same statistics (49 against 66). The county map answers the pointer, and three paths lead on: explore the data, see the analysis, or go to the page for the jury.
 
 </section>
 
@@ -88,7 +88,7 @@ A one-page sheet per country (Romania, Bulgaria, Poland): the score, the three i
 
 <img src="app_guide/politici.jpg" alt="Policy proposals">
 
-Concrete proposals for publishing the data the Romanian state already holds. Each says who acts, through which instrument, what decision becomes possible and who gains. The page shows how far the score would move, from 42.5 towards 100, without counting anyone again.
+Concrete proposals for publishing the data the Romanian state already holds. Each says who acts, through which instrument, what decision becomes possible and who gains. The page shows how far the score would move, from 45.8 towards 100, without counting anyone again.
 
 </section>
 

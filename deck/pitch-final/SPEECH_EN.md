@@ -26,7 +26,7 @@ Picture a mayor in Cluj who needs one number: how many children under temporary 
 ## 8 · The people
 *Pause while the number counts.* Two hundred and twenty-six thousand people under temporary protection. Published by county, where schools and doctors are planned: zero.
 
-## 9 · How we got 42.5
+## 9 · How we got 45.8
 Three indicators, each from zero to a hundred. Availability, sixty-seven. Open format, thirty-seven. Timeliness and detail, twenty-four, the weakest. The score is their average: forty-two and a half.
 
 ## 10 · The six statistics

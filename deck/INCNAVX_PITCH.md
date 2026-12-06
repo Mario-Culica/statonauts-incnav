@@ -2,7 +2,7 @@
 
 **Ideea centrală:** *publicat nu înseamnă inclus* (Published statistics do not necessarily imply effective statistical inclusion).
 
-**Pitch-ul principal** rămâne cel de 15 minute (deck-ul RO/EN, 17 slide-uri, scorul v2.2 de 42,5). IncNav-X apare doar în slide-ul de anexă 18 și aici. Detaliile matematice sunt în `data/team4/deliverables/INCNAVX.md`.
+**Pitch-ul principal** rămâne cel de 15 minute (deck-ul RO/EN, 17 slide-uri, scorul v2.2 de 45,8). IncNav-X apare doar în slide-ul de anexă 18 și aici. Detaliile matematice sunt în `data/team4/deliverables/INCNAVX.md`.
 
 ## 1. Versiunea scurtă (3 minute, la cerere)
 

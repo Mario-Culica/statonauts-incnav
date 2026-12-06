@@ -39,7 +39,7 @@ Prima rulare a lui `run_all.sh` creează `analysis/.venv` cu pachetele fixate î
 
 ### A.2 Ce ar trebui să obțineți
 
-În `analysis/v2/rezultate_v2.json` ar trebui să găsiți România **42,5** (interval 90% 29,2–58,6, P(≥ 50) = 0,21; necunoscutele limitate la 40,6–44,3), Bulgaria 43,0 și Polonia 68,3. Calea de politici ajunge la 87,0 după 12 propuneri, la 93,4 după 14 și la 100 după 18.
+În `analysis/v2/rezultate_v2.json` ar trebui să găsiți România **45,8** (interval 90% 29,8–66,3, P(≥ 50) = 0,34; necunoscutele limitate la 44,0–47,7), Bulgaria 43,0 și Polonia 68,3. Calea de politici ajunge la 87,0 după 12 propuneri, la 93,4 după 14 și la 100 după 18.
 
 Scripturile rulează în ordinea de mai jos, iar fiecare își scrie rezultatele în propriul dosar:
 
@@ -154,7 +154,7 @@ Pentru fiecare statistică publicată, codați cele cinci dezagregări: `yes` sa
 
 Completați șase rânduri `metadata`: populația acoperită, conceptul (flux sau stoc), perioada de referință, producătorul, data publicării și metoda. Fiecare e `yes` doar dacă e prezent **și corect**, `partial`, sau `no` dacă lipsește sau e greșit. Verificarea corectitudinii cere o referință: elementul despre populație e „no” în România pentru că fișierul deschis acoperă tăcut doar ucrainenii, iar conceptul e „partial” pentru că o numărătoare cumulativă e prezentată ca număr de beneficiari. **D5** = 100 × media celor 6 coduri. România: 58,3.
 
-Apoi completați cinci rânduri `findability`: pagina de statistici a producătorului trimite la seturile de date; seturile sunt listate pe portalul național; e anunțat un calendar de publicare; site-ul producătorului răspunde la verificări repetate; portalul răspunde la verificări repetate. Notați starea HTTP și ora exactă pentru fiecare acces eșuat. **D7** = 100 × media celor 5 coduri. România: 50,0, pentru că pagina IGI nu trimite la fișierele sale, nu există calendar, iar site-ul IGI a răspuns doar la reîncercare.
+Apoi completați cinci rânduri `findability`: pagina de statistici a producătorului trimite la seturile de date; seturile sunt listate pe portalul național; e anunțat un calendar de publicare; site-ul producătorului răspunde la verificări repetate; portalul răspunde la verificări repetate. Notați starea HTTP și ora exactă pentru fiecare acces eșuat. **D7** = 100 × media celor 5 coduri. România: 70,0, pentru că pagina IGI trimite la seturile sale și acestea sunt listate pe portal, dar nu există calendar, iar site-ul IGI a răspuns doar la reîncercare.
 
 Pașii 7 și 8 durează împreună circa 20 de minute.
 
@@ -170,7 +170,7 @@ O diferență de cel mult 2% aduce 1 punct, de cel mult 5% aduce 0,5, iar una ma
 python analysis/v2/score_coding_sheet_v2.py <your_sheet>.csv
 ```
 
-Scriptul afișează D1–D7, I1–I3, scorul, categoria și limitele obținute punând toate necunoscutele pe 0 sau pe 1. Scrie și `<your_sheet>_scores.json`. Categoriile sunt cele IncNav, folosite ca convenții: foarte ridicat ≥ 75, ridicat 50–74,9, scăzut 25–49,9, foarte scăzut < 25. Componentele sunt rotunjite la o zecimală (jumătatea în sus) înainte de calculul indicatorilor. Din componentele nerotunjite, I2 al României ar fi 36,9 (I1 și I3 rămân 66,7 și 23,9), iar scorul e 42,5 în ambele cazuri.
+Scriptul afișează D1–D7, I1–I3, scorul, categoria și limitele obținute punând toate necunoscutele pe 0 sau pe 1. Scrie și `<your_sheet>_scores.json`. Categoriile sunt cele IncNav, folosite ca convenții: foarte ridicat ≥ 75, ridicat 50–74,9, scăzut 25–49,9, foarte scăzut < 25. Componentele sunt rotunjite la o zecimală (jumătatea în sus) înainte de calculul indicatorilor. Din componentele nerotunjite, I2 al României ar fi 36,9 (I1 și I3 rămân 76,7 și 23,9), iar scorul e 45,8 în ambele cazuri.
 
 **Fișa de codare e autoritatea pentru coduri.** `metodologie_v2.py` citește `coding_sheet_v2_RO_BG_PL_ai_assisted.csv`, iar unde un cod de acolo diferă de valoarea din script (de exemplu după verificarea umană), folosește fișa și afișează schimbarea. Ca să corectați un cod, modificați fișa și rulați din nou scriptul. Ca să afișați țara în `pilot.html`, adăugați blocul ei în `analysis/pilot/pilot_tari.json` și în lista paginii.
 
@@ -178,7 +178,7 @@ Scriptul afișează D1–D7, I1–I3, scorul, categoria și limitele obținute p
 
 Un singur scor ascunde cât depinde de alegerile noastre. Pentru analiza incertitudinii, adăugați blocul țării în `analysis/v2/metodologie_v2.py` (`TARI`) și rândurile ei în fișă, apoi rulați scriptul. El generează 20.000 de scenarii Monte Carlo (ponderi Dirichlet, praguri de întârziere, toleranța D6, coduri parțiale 0,25–0,75, necunoscute 0–1) și calculează indicii Sobol, care spun ce alegere determină incertitudinea. Ori de câte ori P(scor ≥ 50) e între 0,2 și 0,8, raportați-l în locul unei singure categorii, pentru că atunci categoria nu e sigură.
 
-Înainte ca rezultatul să fie raportat, o a doua persoană ar trebui să codeze aceleași celule fără să vadă codurile primei (`recodare/`, sarcina E din laboratorul de validare umană), iar voi ar trebui să raportați Cohen's κ, acordul dintre cei doi codori peste întâmplare. Codurile la care cei doi diferă sunt discutate, iar decizia e notată.
+Înainte ca rezultatul să fie raportat, o a doua persoană ar trebui să codeze aceleași celule fără să vadă codurile primei (`recodare/`, sarcina E din laboratorul de validare umană), iar voi ar trebui să raportați Cohen's κ, acordul dintre cei doi codori peste întâmplare. Codurile la care cei doi diferă sunt discutate, iar decizia e notată. Pentru România s-a făcut pe 6 decembrie 2026 pentru codurile D1–D7, cu un om față de codurile asistate de AI: 42 de itemi, acord 71%, κ 0,63, 12 diferențe adjudecate la sursă (`validare/rezultate/E_A_vs_model.json`). Rulați și `python validare/verificare_automata_D7.py`: citește pagina de statistici a producătorului și propune codul D7 pentru legătură; orice dezacord cu fișa merge la un om.
 
 ### Diagnosticul (în afara scorului)
 

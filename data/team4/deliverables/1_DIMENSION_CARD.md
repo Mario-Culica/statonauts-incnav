@@ -14,9 +14,9 @@
 
 | Indicator · component | Numerator / denominator | Romania |
 |---|---|---|
-| **I1 Availability and findability** | mean of D1, D7 | **66.7** |
+| **I1 Availability and findability** | mean of D1, D7 | **76.7** |
 | D1 Availability | statistics with any national public release / 6 | 83.3 |
-| D7 Findability | 5 elements: links, portal, calendar, stable site, stable portal | 50.0 |
+| D7 Findability | 5 elements: links, portal, calendar, stable site, stable portal | 70.0 |
 | **I2 Open, documented format** | mean of D2, D5, D6 | **36.8** |
 | D2 Format and licence | Σ coverage × (structured + open licence) / 2 / 6 | 18.9 |
 | D5 Metadata | 6 elements present *and* correct (population, concept, period, producer, date, method) | 58.3 |
@@ -27,11 +27,11 @@
 
 **Metadata:** one sheet per indicator (definition, population, unit, method, source, validation, period, frequency, disaggregations, uses, comparability, limitations) and a check against the seven selection criteria of UNHCR's *Building indicators* session: `INDICATOR_METADATA.md`.
 
-**Computation:** score = mean of I1–I3. Uncertainty: the score is recomputed 20,000 times with varied weights, thresholds, partial codes and unknowns (Monte Carlo), and Sobol indices split that uncertainty by source. **Limitations:** codes extracted with AI assistance; the two-coder human check is prepared, not done. About 87% of the score's uncertainty comes from how the three indicators are weighted (Sobol total index 0.87), not from the evidence. The two unknown codes (licence and release lag of S6 in INS TEMPO) move the score only within 40.6–44.3. Valid 24 Nov–3 Dec 2026.
+**Computation:** score = mean of I1–I3. Uncertainty: the score is recomputed 20,000 times with varied weights, thresholds, partial codes and unknowns (Monte Carlo), and Sobol indices split that uncertainty by source. **Limitations:** codes extracted with AI assistance; one person re-coded blind the 42 D1–D7 codes on 6 Dec 2026 (κ 0.63; AI-assisted codes right on 39 of 42; one error corrected, 42.5 → 45.8); per-statistic codes not yet human-checked. About 90% of the score's uncertainty comes from how the three indicators are weighted (Sobol total index 0.90), not from the evidence. The two unknown codes (licence and release lag of S6 in INS TEMPO) move the score only within 44.0–47.7. Valid 24 Nov–3 Dec 2026.
 
-**Romania result** (an exploratory test of the method, not an official IncNav assessment): **42.5 out of 100, "low"**; 90% interval 29.2–58.6; 79% of simulations fall below 50. **Confidence:** high for the category, low for the exact value until the human check is done.
+**Romania result** (an exploratory test of the method, not an official IncNav assessment): **45.8 out of 100, "low"**; 90% interval 29.8–66.3; 66% of simulations fall below 50. **Confidence:** high for the category, low for the exact value until the per-statistic codes are human-checked.
 - **What pulls it down:** decisions published once in 8 expected quarters (PDF, ~105 days late); stateless persons once a year in INS TEMPO (POP105B), with no confirmed release date or licence; the open asylum file covers 38.5% of applicants (Ukrainians only, unstated); the temporary-protection file counts permits, not the stock.
 - **Protection (do no harm):** 34 of the 42 non-zero cells in the IGI asylum sheet (81%, 95% CI 67–90%) are 1–4 persons, unrounded; a flag, not in the score.
 - **Diagnostic:** national sources 49 vs Eurostat and UNHCR 66 (gap 17 points, 15–41 in sensitivity); none of the 8 nationally published statistics is available in Ukrainian or English.
-- **Other countries (same codebook, preliminary AI-assisted codes):** Bulgaria 43.0, Poland 68.3; Poland − Romania +25.9 (90%: 17.0–36.9); Romania − Bulgaria −0.5 (90%: −11.1 to 11.0), not distinguishable.
-- **Policy path:** 18 proposals naming who acts, simulated on the real codes: 42.5 → 87.0 (12) → 100 (18).
+- **Other countries (same codebook, preliminary AI-assisted codes):** Bulgaria 43.0, Poland 68.3; Poland − Romania +22.6 (90%: 10.2–35.9); Romania − Bulgaria +2.8 (90%: −10.3 to 18.6), not distinguishable.
+- **Policy path:** 18 proposals naming who acts, simulated on the real codes: 45.8 → 87.0 (12) → 100 (18).

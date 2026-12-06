@@ -24,9 +24,9 @@ Componentele din I1 și I2 trec de minimul cerut, pentru că pilotul României a
 4. **Evaluarea portalurilor de către experți:** înlocuită de o codare pe reguli, cu dovadă pentru fiecare cod.
 5. **Metricile de căutare (MRR, Recall@k) în scor:** dependente de portal și de judecata relevanței; le-am măsurat cu un protocol reproductibil, dar le păstrăm ca diagnostic.
 
-**Alegerile de scorare.** Scorul e media celor 3 indicatori (I1 66,7, I2 36,8, I3 23,9), deci ponderile nu depind de câte componente are un indicator. Numitorul rămâne 6, nu „statisticile publicate”: varianta aceea lasă o publicare nouă, minimală, să *scadă* scorul (testat pe date reale: Bulgaria 53,7 → 51,2).
+**Alegerile de scorare.** Scorul e media celor 3 indicatori (I1 76,7, I2 36,8, I3 23,9), deci ponderile nu depind de câte componente are un indicator. Numitorul rămâne 6, nu „statisticile publicate”: varianta aceea lasă o publicare nouă, minimală, să *scadă* scorul (testat pe date reale: Bulgaria 53,7 → 51,2).
 - **Categorii:** praguri fixe (25/50/75), testate cu ponderi Dirichlet, praguri ±5 și coduri parțiale 0,25–0,75 (20.000 de extrageri).
-- **Rezultat:** România 42,5, „scăzut” (interval 90%: 29,2–58,6; metodologia v2.2, v1 49,8 păstrat); necunoscutele = 0,5, limite 40,6–44,3. D6 folosește 6 locuri fixe, cu același concept; auditul cu 13 verificări rămâne diagnostic.
+- **Rezultat:** România 45,8, „scăzut” (interval 90%: 29,8–66,3; metodologia v2.2, v1 49,8 păstrat); necunoscutele = 0,5, limite 44,0–47,7. D6 folosește 6 locuri fixe, cu același concept; auditul cu 13 verificări rămâne diagnostic.
 
 **Transferabilitate.** Aceleași reguli dau Bulgaria 43,0 și Polonia 68,3 (preliminar, asistat de AI): un test al metodei, nu un clasament.
 

@@ -9,7 +9,7 @@ Version history (all versions are kept; none was deleted):
 | v1 | 24 Nov | 49.8 | mean of 7 components, D3 capped by D1 | `team4-engine.js`, every v1 report |
 | v2 | 30 Nov | 45.7 | one defect = one component, 3 indicators | CHANGELOG |
 | v2.1 | 1 Dec | 43.7 | D6 on 6 fixed slots; unknown = 0.5 | `METHODOLOGY_AUDIT_V2_1_arhiva.md` |
-| **v2.2** | 1 Dec | **42.5** | releases weighted by population coverage; lag thresholds by periodicity; S7 rule for IDPs | this document |
+| **v2.2** | 1 Dec | **45.8** | releases weighted by population coverage; lag thresholds by periodicity; S7 rule for IDPs | this document |
 
 **Code and tests.**
 - Scripts: `analysis/v2/metodologie_v2.py` (Python) and `team4-engine-v2.js` (browser). Both read `analysis/v2/coduri_v2.json`, and `reproducere.html` checks they give identical results.
@@ -215,15 +215,15 @@ Test countries are constructed and labelled; they are not data.
 |---|---|---|---|
 | D1 · D2 · D3 · D4 | 83.3 · 18.9 · 33.3 · 14.4 | 50.0 · 16.7 · 32.6 · 20.0 | 83.3 · 62.5 · 46.5 · 41.7 |
 | D5 · D6 · D7 | 58.3 · 33.3 · 50.0 | 50.0 · 91.7 · 50.0 | 83.3 · 91.7 · 80.0 |
-| I1 · I2 · I3 | 66.7 · 36.8 · 23.9 | 50.0 · 52.8 · 26.3 | 81.7 · 79.2 · 44.1 |
-| **Score v2.2** | **42.5** | **43.0** | **68.3** |
-| 90% interval (20,000 draws) · P(≥ 50) | 29.2–58.6 · 0.21 | 32.1–51.3 · 0.11 | 52.0–80.4 · 0.97 |
-| bounds for unknowns | 40.6–44.3 | 42.1–44.0 | 64.2–72.5 |
+| I1 · I2 · I3 | 76.7 · 36.8 · 23.9 | 50.0 · 52.8 · 26.3 | 81.7 · 79.2 · 44.1 |
+| **Score v2.2** | **45.8** | **43.0** | **68.3** |
+| 90% interval (20,000 draws) · P(≥ 50) | 29.8–66.3 · 0.34 | 32.1–51.3 · 0.11 | 52.0–80.4 · 0.97 |
+| bounds for unknowns | 44.0–47.7 | 42.1–44.0 | 64.2–72.5 |
 | v2.1 · v1 | 43.7 · 49.8 | 43.0 · 53.4 | 68.3 · 76.5 |
 
 \* Preliminary, AI-assisted codes. Romania's per-statistic codes are also AI-assisted extractions from archived files. **None has yet been checked by two people.**
 
-**Why Romania fell from 43.7 to 35.5** (before the source check of 3 December 2026, which raised it to 42.5)**.**
+**Why Romania fell from 43.7 to 35.5** (before the source check of 3 December 2026, which raised it to 42.5, then to 45.8 after the human check of 6 December)**.**
 - v2.1 credited the CA and PT sheets as if they covered all of S1 and S5. They do not: 38.5% and 0% respectively (§2).
 - Bulgaria's and Poland's structured releases cover their full populations, so their scores do not change.
 - This is a correction of a validity error, made after an adversarial scenario exposed it ("perfect files for 2% of the population" scored high in v2.1). It is not tuning.
@@ -232,15 +232,15 @@ Test countries are constructed and labelled; they are not data.
 
 | | Mean | 90% interval | P(difference > 0) |
 |---|---|---|---|
-| Romania − Bulgaria | −0.5 | −11.1 to 11.0 | 0.45 |
-| Poland − Romania | 25.9 | 17.0 to 36.9 | 1.00 |
-| Poland − Bulgaria | 25.3 | 19.3 to 30.2 | 1.00 |
+| Romania − Bulgaria | +2.8 | −10.3 to 18.6 | 0.58 |
+| Poland − Romania | 22.6 | 10.2 to 35.9 | 1.00 |
+| Poland − Bulgaria | 25.3 | 19.3 to 30.0 | 1.00 |
 
 - Poland is clearly above both other countries.
-- Romania and Bulgaria are practically level (Romania is below in 55% of scenarios); the interval includes 0, so **we do not rank them**.
+- Romania and Bulgaria are practically level (Romania is below in 42% of scenarios); the interval includes 0, so **we do not rank them**.
 - Coding uncertainty is not included: Bulgaria and Poland are preliminary.
 
-**Policy path (Romania, 18 proposals):** 12 proposals → 87.0; 14 → 93.4; all 18 → 100. Full path: 45.3, 49.1, 51.7, 59.1, 68.4, 71.7, 75.1, 76.9, 79.9, 81.7, 83.4, 87.0, 92.5, 93.4, 97.0, 98.1, 98.1, 100.0.
+**Policy path (Romania, 18 proposals):** 12 proposals → 87.0; 14 → 93.4; all 18 → 100. Full path: 48.6, 52.5, 55.0, 62.4, 71.7, 71.7, 75.1, 76.9, 79.9, 81.7, 83.4, 87.0, 92.5, 93.4, 97.0, 98.1, 98.1, 100.0.
 - Proposal 2 (publish applications for all citizenships) and proposal 5 (publish the temporary-protection stock, labelled as a stock) raise coverage to 1.
 - Eurostat already receives decisions, pending cases and temporary protection by citizenship, sex and age. The protection stock (`migr_resvalid`) has citizenship only, so sex and age there would be new tabulations. The age of stateless persons was not verified.
 
@@ -255,12 +255,12 @@ Test countries are constructed and labelled; they are not data.
 
 | | Mean of 3 (headline) | Geometric | Mazziotta–Pareto | Minimum |
 |---|---|---|---|---|
-| Romania | 42.5 | 38.9 | 34.9 | 23.9 |
+| Romania | 45.8 | 40.7 | 34.8 | 23.9 |
 | Bulgaria | 43.0 | 41.1 | 39.7 | 26.3 |
 | Poland | 68.3 | 65.8 | 64.0 | 44.1 |
 
-- **Same order under every rule:** Poland > Bulgaria > Romania.
-- **Romania's uneven profile:** I1 66.7 against I3 23.9. Rules that limit compensation therefore lower Romania most (Mazziotta–Pareto −10.4, against −3.3 for Bulgaria). The arithmetic mean stays the headline for transparency, and it is the *most favourable* rule for Romania.
+- **Order:** Poland stays first under every rule; Romania and Bulgaria swap places (Romania above under the arithmetic mean, below under the other three), consistent with their difference not being distinguishable.
+- **Romania's uneven profile:** I1 76.7 against I3 23.9. Rules that limit compensation therefore lower Romania most (Mazziotta–Pareto −10.4, against −3.3 for Bulgaria). The arithmetic mean stays the headline for transparency, and it is the *most favourable* rule for Romania.
 
 **Sobol total-effect indices** (N = 4,096 per matrix):
 
@@ -372,7 +372,7 @@ The results are reported as supporting evidence for D7's "portal" element.
 | AI-assisted extraction of codes | "AI did the coding" | stated everywhere; task V | team |
 | Bulgaria and Poland preliminary | transferability | task P | team |
 | Benchmarks built by us | "self-fulfilling" | independent test set, frozen rules, limits stated | — |
-| Weights drive 66–87% of the variance | arbitrariness | the order is the same under 4 aggregation rules | — |
+| Weights drive 66–90% of the variance | arbitrariness | Poland is first under 4 aggregation rules | — |
 
 ## 11. Final adversarial evaluation per official sub-criterion (point 14)
 

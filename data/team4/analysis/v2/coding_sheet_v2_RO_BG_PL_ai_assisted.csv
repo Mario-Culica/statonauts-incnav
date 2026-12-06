@@ -13,7 +13,7 @@ metadata,RO,period,,,,,,,,,,,,,,,yes,,,,
 metadata,RO,producer,,,,,,,,,,,,,,,yes,,,,
 metadata,RO,date,,,,,,,,,,,,,,,yes,,,,
 metadata,RO,method,,,,,,,,,,,,,,,no,,,,
-findability,RO,link,,,,,,,,,,,,,,,no,,,,
+findability,RO,link,,checked,,,,,,,,,,,,,yes,,,https://igi.mai.gov.ro/informatii-publice/statistici/,"Human check 06.12.2026 (task E): first content link of the IGI Statistici page is Date deschise -> IGI on data.gov.ro; present in our archived copy of 24.11.2026; page last modified 2022-02-01. Was coded no in error."
 findability,RO,portal,,,,,,,,,,,,,,,yes,,,,
 findability,RO,calendar,,,,,,,,,,,,,,,no,,,,
 findability,RO,stable_site,,,,,,,,,,,,,,,partial,,,,

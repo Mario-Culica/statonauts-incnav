@@ -232,7 +232,7 @@
     if (g) {
       g.innerHTML = ST.map(function (s, i) {
         return '<div class="bk ' + s.cls + '"><div class="bk-h"><span class="code">' + s.k + '</span><span class="chip">' + s.st + '</span></div><b>' + s.n + '</b><small>' + s.t + '</small><p>' + s.d + '</p>' +
-          '<div class="bk-p"><b class="count" data-to="' + pts[i].toFixed(2) + '" data-dec="1">0</b><span>of the 42.5 points</span></div></div>';
+          '<div class="bk-p"><b class="count" data-to="' + pts[i].toFixed(2) + '" data-dec="1">0</b><span>of the 45.8 points</span></div></div>';
       }).join('');
       $('#bkFoot').innerHTML = 'The rest comes from the release as a whole, a correct description and being easy to find: <b>' + f1(rel) + '</b> points. Total: ' + pts.map(function (p) { return f1(p); }).join(' + ') + ' + ' + f1(rel) + ' = <b>' + f1(W.score) + '</b>.';
     }

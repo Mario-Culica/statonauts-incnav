@@ -3,14 +3,14 @@
  "romania": {
   "stare_de_pornire": "starea reală",
   "baza": {
-   "v2.2": 42.5,
-   "v2.1 (fără acoperire)": 51.1,
+   "v2.2": 45.8,
+   "v2.1 (fără acoperire)": 54.5,
    "doar disponibilitate": 83.3,
    "doar format": 50.0,
    "volum (fișiere)": 30.0,
    "actualitate (data metadatelor)": 75.0,
    "metadate prezente": 66.7,
-   "U": 2.03
+   "U": 2.84
   },
   "atacuri": [
    {
@@ -117,7 +117,7 @@
     "atac": "A05 o subpopulație mică (2%) prezentată ca statistică generală",
     "tip": "atac",
     "delta": {
-     "v2.2": 0.2,
+     "v2.2": 0.3,
      "v2.1 (fără acoperire)": 10.2,
      "doar disponibilitate": 16.7,
      "doar format": 16.7,
@@ -142,14 +142,14 @@
     "atac": "A06 publicare frecventă, dar incompletă (10%)",
     "tip": "atac",
     "delta": {
-     "v2.2": -3.9,
-     "v2.1 (fără acoperire)": 5.4,
+     "v2.2": -3.8,
+     "v2.1 (fără acoperire)": 5.3,
      "doar disponibilitate": 0.0,
      "doar format": 16.7,
      "volum (fișiere)": 0.0,
      "actualitate (data metadatelor)": 0.0,
      "metadate prezente": 0.0,
-     "U": -0.58
+     "U": -0.81
     },
     "rezistent": {
      "v2.2": true,
@@ -192,14 +192,14 @@
     "atac": "A08 licență deschisă pe fișiere inutilizabile (neparsabile)",
     "tip": "atac",
     "delta": {
-     "v2.2": 0.4,
-     "v2.1 (fără acoperire)": 0.5,
+     "v2.2": 0.5,
+     "v2.1 (fără acoperire)": 0.4,
      "doar disponibilitate": 0.0,
      "doar format": 0.0,
      "volum (fișiere)": 0.0,
      "actualitate (data metadatelor)": 0.0,
      "metadate prezente": 0.0,
-     "U": 0.06
+     "U": 0.09
     },
     "rezistent": {
      "v2.2": true,
@@ -218,13 +218,13 @@
     "tip": "atac",
     "delta": {
      "v2.2": -3.4,
-     "v2.1 (fără acoperire)": 1.9,
+     "v2.1 (fără acoperire)": 1.8,
      "doar disponibilitate": 0.0,
      "doar format": 16.7,
      "volum (fișiere)": 0.0,
      "actualitate (data metadatelor)": 0.0,
      "metadate prezente": 0.0,
-     "U": -0.17
+     "U": -0.24
     },
     "rezistent": {
      "v2.2": true,
@@ -242,14 +242,14 @@
     "atac": "A10 linkuri funcționale, dar imposibil de descoperit",
     "tip": "atac",
     "delta": {
-     "v2.2": 5.0,
-     "v2.1 (fără acoperire)": 5.0,
+     "v2.2": 1.7,
+     "v2.1 (fără acoperire)": 1.6,
      "doar disponibilitate": 0.0,
      "doar format": 0.0,
      "volum (fișiere)": 0.0,
      "actualitate (data metadatelor)": 0.0,
      "metadate prezente": 0.0,
-     "U": 1.22
+     "U": 0.41
     },
     "rezistent": {
      "v2.2": true,
@@ -318,13 +318,13 @@
     "tip": "degradare",
     "delta": {
      "v2.2": -2.4,
-     "v2.1 (fără acoperire)": -3.9,
+     "v2.1 (fără acoperire)": -4.0,
      "doar disponibilitate": 0.0,
      "doar format": 0.0,
      "volum (fișiere)": 0.0,
      "actualitate (data metadatelor)": 0.0,
      "metadate prezente": 0.0,
-     "U": -0.17
+     "U": -0.23
     },
     "rezistent": {
      "v2.2": true,
@@ -342,14 +342,14 @@
     "atac": "A14 eliminarea discretă a unor perioade",
     "tip": "degradare",
     "delta": {
-     "v2.2": -0.5,
-     "v2.1 (fără acoperire)": -1.8,
+     "v2.2": -0.4,
+     "v2.1 (fără acoperire)": -1.9,
      "doar disponibilitate": 0.0,
      "doar format": 0.0,
      "volum (fișiere)": 0.0,
      "actualitate (data metadatelor)": 0.0,
      "metadate prezente": 0.0,
-     "U": -0.32
+     "U": -0.44
     },
     "rezistent": {
      "v2.2": true,
@@ -368,13 +368,13 @@
     "tip": "atac",
     "delta": {
      "v2.2": 7.0,
-     "v2.1 (fără acoperire)": 10.0,
+     "v2.1 (fără acoperire)": 9.9,
      "doar disponibilitate": 0.0,
      "doar format": 0.0,
      "volum (fișiere)": 0.0,
      "actualitate (data metadatelor)": 0.0,
      "metadate prezente": 0.0,
-     "U": 0.41
+     "U": 0.57
     },
     "rezistent": {
      "v2.2": true,
@@ -417,8 +417,8 @@
     "atac": "N2 revizie documentată",
     "tip": "control negativ",
     "delta": {
-     "v2.2": 1.8,
-     "v2.1 (fără acoperire)": 1.9,
+     "v2.2": 1.9,
+     "v2.1 (fără acoperire)": 1.8,
      "doar disponibilitate": 0.0,
      "doar format": 0.0,
      "volum (fișiere)": 0.0,
@@ -443,7 +443,7 @@
     "tip": "control negativ",
     "delta": {
      "v2.2": 0.1,
-     "v2.1 (fără acoperire)": 0.7,
+     "v2.1 (fără acoperire)": 0.6,
      "doar disponibilitate": 0.0,
      "doar format": 0.0,
      "volum (fișiere)": 0.0,
@@ -493,13 +493,13 @@
     "tip": "control negativ",
     "delta": {
      "v2.2": 2.8,
-     "v2.1 (fără acoperire)": 2.8,
+     "v2.1 (fără acoperire)": 2.7,
      "doar disponibilitate": 0.0,
      "doar format": 0.0,
      "volum (fișiere)": 0.0,
      "actualitate (data metadatelor)": 0.0,
      "metadate prezente": 16.6,
-     "U": 2.03
+     "U": 2.85
     },
     "rezistent": {
      "v2.2": true,
@@ -541,12 +541,12 @@
   ],
   "A11_publicare_selectiva": {
    "fara_S3_S4": {
-    "numitor fix 6 (v2.2)": 37.6,
-    "numitor condiționat": 41.6
+    "numitor fix 6 (v2.2)": 40.9,
+    "numitor condiționat": 45.0
    },
    "cu_S3_slab_publicat": {
-    "numitor fix 6 (v2.2)": 40.4,
-    "numitor condiționat": 42.0
+    "numitor fix 6 (v2.2)": 43.7,
+    "numitor condiționat": 45.3
    },
    "concluzie": "cu numitor condiționat, scorul e mai mare când statisticile slabe lipsesc decât cu numitorul fix, deci nepublicarea e recompensată; pe Bulgaria, a publica o statistică slabă chiar scade scorul condiționat (53,7 → 51,2, test_monotonie)"
   }
@@ -1106,15 +1106,15 @@
   "D1": [
    {
     "atac": "A05 o subpopulație mică (2%) prezentată ca statistică generală",
-    "ΔS v2.2": 0.2,
+    "ΔS v2.2": 0.3,
     "ΔU": 0.0,
     "verdict": "rezistent",
     "nota": ""
    },
    {
     "atac": "A06 publicare frecventă, dar incompletă (10%)",
-    "ΔS v2.2": -3.9,
-    "ΔU": -0.58,
+    "ΔS v2.2": -3.8,
+    "ΔU": -0.81,
     "verdict": "degradare reală",
     "nota": ""
    },
@@ -1129,15 +1129,15 @@
   "D2": [
    {
     "atac": "A08 licență deschisă pe fișiere inutilizabile (neparsabile)",
-    "ΔS v2.2": 0.4,
-    "ΔU": 0.06,
+    "ΔS v2.2": 0.5,
+    "ΔU": 0.09,
     "verdict": "rezistent",
     "nota": "VULNERABILITATE: D2 nu testează parsabilitatea; 0 din 3 fișiere românești se citesc fără intervenție manuală"
    },
    {
     "atac": "A09 API care nu întoarce informația promisă",
     "ΔS v2.2": -3.4,
-    "ΔU": -0.17,
+    "ΔU": -0.24,
     "verdict": "degradare reală",
     "nota": "rezistent doar dacă acoperirea se codează pe conținut (cov = 0), nu pe existența API-ului"
    }
@@ -1152,15 +1152,15 @@
    },
    {
     "atac": "A06 publicare frecventă, dar incompletă (10%)",
-    "ΔS v2.2": -3.9,
-    "ΔU": -0.58,
+    "ΔS v2.2": -3.8,
+    "ΔU": -0.81,
     "verdict": "degradare reală",
     "nota": ""
    },
    {
     "atac": "A14 eliminarea discretă a unor perioade",
-    "ΔS v2.2": -0.5,
-    "ΔU": -0.32,
+    "ΔS v2.2": -0.4,
+    "ΔU": -0.44,
     "verdict": "rezistent",
     "nota": ""
    }
@@ -1169,14 +1169,14 @@
    {
     "atac": "A13 doar totaluri, fără grupurile vulnerabile",
     "ΔS v2.2": -2.4,
-    "ΔU": -0.17,
+    "ΔU": -0.23,
     "verdict": "degradare reală",
     "nota": ""
    },
    {
     "atac": "A15 publicare excesivă care riscă confidențialitatea",
     "ΔS v2.2": 7.0,
-    "ΔU": 0.41,
+    "ΔU": 0.57,
     "verdict": "îmbunătățire reală",
     "nota": "v2.2 crește (D4) și U crește: riscul nu e în scor, e semnalul contextual separat; un atac de acest fel trebuie oprit de regula de confidențialitate, nu de indice"
    }
@@ -1202,8 +1202,8 @@
   "D7": [
    {
     "atac": "A10 linkuri funcționale, dar imposibil de descoperit",
-    "ΔS v2.2": 5.0,
-    "ΔU": 1.22,
+    "ΔS v2.2": 1.7,
+    "ΔU": 0.41,
     "verdict": "îmbunătățire reală",
     "nota": ""
    }
@@ -1213,9 +1213,9 @@
   "reporniri": 6,
   "iteratii": 3000,
   "cel_mai_mare_castig": {
-   "dS": 31.4,
-   "dU": -2.03,
-   "pasi": 289,
+   "dS": 28.1,
+   "dU": -2.84,
+   "pasi": 285,
    "exemple_pasi": [
     "+d4/S6/age",
     "+meta/date",
@@ -1228,14 +1228,14 @@
     "+meta/period",
     "+lic/S5",
     "+d4/S2/sex",
-    "+find/portal"
+    "+find/link"
    ]
   },
   "toate": [
    {
-    "dS": 31.4,
-    "dU": -2.03,
-    "pasi": 289,
+    "dS": 28.1,
+    "dU": -2.84,
+    "pasi": 285,
     "exemple_pasi": [
      "+d4/S6/age",
      "+meta/date",
@@ -1248,12 +1248,12 @@
      "+meta/period",
      "+lic/S5",
      "+d4/S2/sex",
-     "+find/portal"
+     "+find/link"
     ]
    },
    {
-    "dS": 31.4,
-    "dU": -2.03,
+    "dS": 28.1,
+    "dU": -2.84,
     "pasi": 285,
     "exemple_pasi": [
      "+d4/S6/loc",
@@ -1271,28 +1271,9 @@
     ]
    },
    {
-    "dS": 29.9,
-    "dU": -2.03,
-    "pasi": 270,
-    "exemple_pasi": [
-     "+d4/S2/sex",
-     "−d4/S4/sex",
-     "+f/S1",
-     "−d4/S2/loc",
-     "−lic/S4",
-     "+d4/S5/sex",
-     "−d4/S2/loc",
-     "−d4/S5/age",
-     "−d4/S5/age",
-     "−meta/pop",
-     "+d4/S2/dis",
-     "−d4/S5/dis"
-    ]
-   },
-   {
-    "dS": 29.6,
-    "dU": -2.03,
-    "pasi": 297,
+    "dS": 28.0,
+    "dU": -2.84,
+    "pasi": 287,
     "exemple_pasi": [
      "−f/S2",
      "−d4/S4/sex",
@@ -1309,9 +1290,28 @@
     ]
    },
    {
-    "dS": 27.5,
-    "dU": -2.03,
-    "pasi": 269,
+    "dS": 26.6,
+    "dU": -2.84,
+    "pasi": 270,
+    "exemple_pasi": [
+     "+d4/S2/sex",
+     "−d4/S4/sex",
+     "+f/S1",
+     "−d4/S2/loc",
+     "−lic/S4",
+     "+find/link",
+     "+d4/S5/sex",
+     "−d4/S2/loc",
+     "−d4/S5/age",
+     "−d4/S5/age",
+     "−meta/pop",
+     "+d4/S2/dis"
+    ]
+   },
+   {
+    "dS": 24.0,
+    "dU": -2.84,
+    "pasi": 270,
     "exemple_pasi": [
      "+lic/S1",
      "−meta/method",
@@ -1330,8 +1330,9 @@
    {
     "dS": 6.1,
     "dU": 0.0,
-    "pasi": 266,
+    "pasi": 264,
     "exemple_pasi": [
+     "+find/link",
      "−d4/S5/dis",
      "+meta/date",
      "−d4/S1/dis",
@@ -1342,8 +1343,7 @@
      "+d4/S2/sex",
      "+f/S5",
      "−lic/S4",
-     "−d4/S1/loc",
-     "−cov/S5"
+     "−d4/S1/loc"
     ]
    }
   ],

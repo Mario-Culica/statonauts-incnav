@@ -171,7 +171,7 @@ add(dimension="DISSEMINATION", source_org="IGI", product_title="Pagina „Statis
     conversion_method="Chrome headless din HTML descărcat cu curl (scripturi eliminate; fără CSS)",
     http_status="200 (curl); 502 (browser automat)", access_error_timestamp=IGI_502_TS,
     machine_readable_data="NO", statistical_content_relevant="NO (doar 3 documente 2010–2011)",
-    evidence_status="VERIFIED_FILE", notes="Nu trimite către seturile IGI de pe data.gov.ro.")
+    evidence_status="VERIFIED_FILE", notes="Pagina IGI trimite la aceste seturi (link „Date deschise”); corectat la verificarea umană din 06.12.2026.")
 for f in sorted(glob.glob("IGI/4_Statistici_arhiva/*.pdf")):
     if "pagina_" in f:
         continue

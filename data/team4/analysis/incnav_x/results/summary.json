@@ -1,5 +1,5 @@
 {
- "versiune": "IncNav-X prototip · 01.12.2026 · scorul principal rămâne v2.2 (România 42,5)",
+ "versiune": "IncNav-X prototip · 01.12.2026 · scorul principal rămâne v2.2 (România 45,8)",
  "statusuri": {
   "empirical": "calculat din dovezi reale arhivate",
   "ai_assisted": "codat sau etichetat cu asistență AI; neverificat de oameni",
@@ -14,8 +14,8 @@
  "teza": "Statisticile publicate nu înseamnă, automat, incluziune statistică efectivă.",
  "tari": {
   "RO": {
-   "S_v2.2": 42.5,
-   "U_model": 2.0,
+   "S_v2.2": 45.8,
+   "U_model": 2.8,
    "SII": 62.0,
    "SII_limite": [
     62.0,
@@ -24,13 +24,13 @@
    "gap": {
     "disponibilitate_nominala": 83.3,
     "acoperire_ajustata": 83.3,
-    "acces_efectiv_model (până la reutilizare)": 20.7,
-    "interpretat_corect_model": 2.0,
-    "decalaj_total": 81.3,
+    "acces_efectiv_model (până la reutilizare)": 29.0,
+    "interpretat_corect_model": 2.8,
+    "decalaj_total": 80.5,
     "P_conditionat": {
      "A disponibil": 0.83,
      "Cov acoperă populația": 0.7322,
-     "F găsibil": 0.5,
+     "F găsibil": 0.7,
      "Acc accesibil": 0.8222,
      "R reutilizabil": 0.8282,
      "T la zi": 0.3927,
@@ -276,8 +276,8 @@
       5,
       13
      ],
-     "S": 68.5,
-     "U": 7.0,
+     "S": 71.9,
+     "U": 9.8,
      "risc": 31.8,
      "cost": 4.0
     },
@@ -286,10 +286,10 @@
       1,
       4,
       5,
-      6
+      7
      ],
-     "S": 65.3,
-     "U": 26.3,
+     "S": 68.6,
+     "U": 33.8,
      "risc": 9.1,
      "cost": 4.0
     }
@@ -299,15 +299,15 @@
      "plan": [
       1,
       2,
+      3,
       4,
       5,
-      6,
       7,
       13,
       15
      ],
-     "S": 81.7,
-     "U": 55.3,
+     "S": 84.2,
+     "U": 61.2,
      "risc": 45.5,
      "cost": 8.0
     },
@@ -317,13 +317,13 @@
       2,
       4,
       5,
-      6,
       7,
       10,
+      11,
       13
      ],
-     "S": 79.8,
-     "U": 56.9,
+     "S": 81.5,
+     "U": 63.2,
      "risc": 31.8,
      "cost": 8.0
     }
@@ -336,19 +336,18 @@
       3,
       4,
       5,
-      6,
       7,
       8,
       9,
       10,
       11,
       13,
-      14,
       15,
+      16,
       18
      ],
-     "S": 95.3,
-     "U": 80.0,
+     "S": 95.5,
+     "U": 82.0,
      "risc": 72.7,
      "cost": 16.0
     },
@@ -359,7 +358,6 @@
       3,
       4,
       5,
-      6,
       7,
       9,
       10,
@@ -372,7 +370,7 @@
      "S": 91.8,
      "U": 88.0,
      "risc": 72.7,
-     "cost": 16.0
+     "cost": 15.0
     }
    }
   },
@@ -382,16 +380,16 @@
     "nume": "Definiții și populație declarate corect (IGI)",
     "tip": "diseminare",
     "Shapley_S": 2.78,
-    "Shapley_U": 30.22,
+    "Shapley_U": 33.05,
     "Shapley_risc": 0.0,
     "cost_ipotetic": 1.0
    },
    {
-    "interventie": 6,
-    "nume": "Linkuri directe către fișiere (IGI)",
+    "interventie": 4,
+    "nume": "Publicarea cererilor în curs (IGI)",
     "tip": "diseminare",
-    "Shapley_S": 3.33,
-    "Shapley_U": 7.11,
+    "Shapley_S": 8.79,
+    "Shapley_U": 7.22,
     "Shapley_risc": 0.0,
     "cost_ipotetic": 1.0
    },
@@ -405,21 +403,21 @@
     "cost_ipotetic": 1.0
    },
    {
-    "interventie": 4,
-    "nume": "Publicarea cererilor în curs (IGI)",
-    "tip": "diseminare",
-    "Shapley_S": 8.79,
-    "Shapley_U": 6.61,
-    "Shapley_risc": 0.0,
-    "cost_ipotetic": 1.0
-   },
-   {
     "interventie": 5,
     "nume": "Stocul de protecție temporară ca date deschise, declarat stoc (IGI)",
     "tip": "diseminare",
     "Shapley_S": 10.19,
-    "Shapley_U": 6.46,
+    "Shapley_U": 7.07,
     "Shapley_risc": 0.0,
+    "cost_ipotetic": 1.0
+   },
+   {
+    "interventie": 13,
+    "nume": "Deciziile trimestriale, structurate, pe cetățenie (IGI)",
+    "tip": "diseminare",
+    "Shapley_S": 5.94,
+    "Shapley_U": 6.34,
+    "Shapley_risc": 5.45,
     "cost_ipotetic": 1.0
    }
   ]
@@ -599,11 +597,13 @@
  "timpi_s": {
   "observatory": 0.0,
   "knowledge_graph": 0.0,
-  "invisibility": 30.8,
+  "invisibility": 32.0,
   "retrieval": 0.0,
-  "adversarial": 4.3,
-  "benchmarks": 2.1,
-  "observatory_ext": 1.9,
+  "adversarial": 5.0,
+  "digital_twin": 128.5,
+  "twin_ext": 227.7,
+  "benchmarks": 2.3,
+  "observatory_ext": 7.1,
   "validation_items": 0.0,
   "validation_items_ext": 0.0
  },
@@ -751,13 +751,13 @@
      2,
      4,
      5,
-     6,
      7,
      10,
+     11,
      13
     ],
-    "S": 79.8,
-    "U": 56.9,
+    "S": 81.5,
+    "U": 63.2,
     "risc": 31.8,
     "cost": 8.0
    },
@@ -767,14 +767,14 @@
      2,
      4,
      5,
-     6,
      7,
      10,
+     11,
      13
     ],
-    "U": 56.9,
+    "U": 63.2,
     "cost": 8.0,
-    "S": 79.8
+    "S": 81.5
    },
    "diferenta_U": 0.0
   },
@@ -786,9 +786,9 @@
      5,
      7
     ],
-    "U": 26.3,
+    "U": 33.8,
     "cost": 4.0,
-    "S": 65.3
+    "S": 68.6
    },
    "mediu": {
     "plan": [
@@ -796,14 +796,14 @@
      2,
      4,
      5,
-     6,
      7,
      10,
+     11,
      13
     ],
-    "U": 56.9,
+    "U": 63.2,
     "cost": 8.0,
-    "S": 79.8
+    "S": 81.5
    },
    "ridicat": {
     "plan": [
@@ -812,19 +812,19 @@
      3,
      4,
      5,
-     6,
      7,
      9,
      10,
      11,
      13,
      15,
+     16,
      19,
      26
     ],
-    "U": 98.0,
-    "cost": 14.5,
-    "S": 90.7
+    "U": 100.0,
+    "cost": 15.5,
+    "S": 91.8
    }
   },
   "constrangeri": {
@@ -836,9 +836,9 @@
      7,
      10
     ],
-    "U": 31.2,
+    "U": 40.1,
     "cost": 5.0,
-    "S": 67.2
+    "S": 70.5
    },
    "timp: ≤ 12 luni de lucru pe instituție": {
     "plan": [
@@ -848,9 +848,9 @@
      7,
      10
     ],
-    "U": 31.2,
+    "U": 40.1,
     "cost": 5.0,
-    "S": 67.2
+    "S": 70.5
    },
    "ambele": {
     "plan": [
@@ -860,58 +860,58 @@
      7,
      10
     ],
-    "U": 31.2,
+    "U": 40.1,
     "cost": 5.0,
-    "S": 67.2
+    "S": 70.5
    }
   },
   "cost_de_oportunitate": {
    "planul_optim_dupa_scor": {
-    "U": 55.3,
-    "U_pierdut_fata_de_optimul_dupa_acces": 1.6,
+    "U": 61.2,
+    "U_pierdut_fata_de_optimul_dupa_acces": 2.0,
     "la_acelasi_buget": 8.0
    },
    "pe_interventie (U pierdut dacă bugetul ei mergea la cea mai bună alternativă)": {
     "1": 0.0,
-    "2": 26.92,
-    "3": 28.92,
-    "4": 25.34,
-    "5": 25.4,
-    "6": 25.02,
-    "7": 24.47,
-    "8": 32.4,
-    "9": 61.65,
-    "10": 28.35,
-    "11": 28.71,
-    "12": 129.6,
-    "13": 25.97,
-    "14": 32.4,
-    "15": 29.69,
-    "16": 64.16,
-    "17": 64.8,
-    "18": 32.4,
-    "19": 29.97,
-    "20": 48.6,
-    "21": 48.6,
-    "22": 16.2,
-    "23": 32.15,
-    "24": 48.46,
-    "25": 64.8,
-    "26": 12.43
+    "2": 29.21,
+    "3": 31.39,
+    "4": 27.47,
+    "5": 27.56,
+    "6": 35.17,
+    "7": 27.24,
+    "8": 35.17,
+    "9": 67.0,
+    "10": 30.74,
+    "11": 31.48,
+    "12": 140.68,
+    "13": 28.19,
+    "14": 35.17,
+    "15": 32.28,
+    "16": 69.66,
+    "17": 70.34,
+    "18": 35.17,
+    "19": 32.57,
+    "20": 52.76,
+    "21": 52.76,
+    "22": 17.59,
+    "23": 34.89,
+    "24": 52.61,
+    "25": 70.34,
+    "26": 13.62
    }
   },
   "scenarii_suplimentare": {
    "fără șoc": {
-    "S": 79.8,
-    "U": 56.9
+    "S": 81.5,
+    "U": 63.2
    },
    "creștere bruscă a cererilor (+30 de zile întârziere, ipotetic)": {
-    "S": 78.9,
-    "U": 54.1
+    "S": 80.6,
+    "U": 60.2
    },
    "modificare legislativă: o statistică nouă obligatorie": {
-    "S": 73.1,
-    "U": 48.7
+    "S": 74.8,
+    "U": 54.1
    }
   },
   "planul_optim_U_e_mai_bun_in": 1.0
@@ -920,14 +920,14 @@
   "verificari_eurostat": {
    "eurostat-asy-RO": {
     "ultima_perioada": "2026-10",
-    "asteptata_cel_putin": "2026-09",
+    "asteptata_cel_putin": "2026-10",
     "perioada_lipsa": false,
     "observatii": 2,
     "continut_schimbat_intre_observatii": false
    },
    "eurostat-tp-RO": {
     "ultima_perioada": "2026-10",
-    "asteptata_cel_putin": "2026-09",
+    "asteptata_cel_putin": "2026-10",
     "perioada_lipsa": false,
     "observatii": 2,
     "continut_schimbat_intre_observatii": false
@@ -959,11 +959,11 @@
    "concluzie": "detectorii generici se compară cu regula de apartenență (observatory.json); îi păstrăm doar dacă aduc un câștig demonstrat"
   },
   "reproducere_istorica": {
-   "data": "2026-11-30",
-   "instantaneu": "2026-11-30",
+   "data": "2026-12-06",
+   "instantaneu": "2026-12-06",
    "hash_uri_intacte": true,
    "scoruri": {
-    "RO": 35.5,
+    "RO": 45.8,
     "BG": 43.0,
     "PL": 68.3
    },

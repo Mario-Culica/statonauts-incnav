@@ -71,7 +71,7 @@ Pentru fiecare slide: **când** (cronometru, ritm de ~130 de cuvinte pe minut, c
 
 ### 6 · The score · 2:57–3:33 · vorbitorul 2
 
-**Apeși:** → o dată: apare întrebarea. După ce răspunde sala, încă un click: inelul se umple la 42.5.
+**Apeși:** → o dată: apare întrebarea. După ce răspunde sala, încă un click: inelul se umple la 45.8.
 
 **Spui:**
 
@@ -99,15 +99,15 @@ Pentru fiecare slide: **când** (cronometru, ritm de ~130 de cuvinte pe minut, c
 
 **Cum:** NU vorbi cât crește cifra (2–3 secunde). Apoi spune cifra. Pauză. „Published by county… zero.” Lasă punctele să se stingă înainte de click.
 
-### 9 · How we got 42.5 · 4:19–4:38 · vorbitorul 2
+### 9 · How we got 45.8 · 4:19–4:38 · vorbitorul 2
 
-**Apeși:** → o dată; cele trei cifre cad și se adună în 42.5.
+**Apeși:** → o dată; cele trei cifre cad și se adună în 45.8.
 
 **Spui:**
 
 > Three indicators, each from zero to a hundred. Availability, sixty-seven. Open format, thirty-seven. Timeliness and detail, twenty-four, the weakest. The score is their average: forty-two and a half.
 
-**Cum:** Spune fiecare cifră când apare pe ecran. „The score is their average” când apare 42.5.
+**Cum:** Spune fiecare cifră când apare pe ecran. „The score is their average” când apare 45.8.
 
 ### 10 · The six statistics · 4:38–5:20 · vorbitorul 2
 
@@ -240,7 +240,7 @@ Pentru fiecare slide: **când** (cronometru, ritm de ~130 de cuvinte pe minut, c
 
 > Same Eurostat data, three countries: Romania forty-two and a half, Bulgaria forty-three, Poland sixty-eight. The difference is what they publish at home.
 
-**Cum:** Cele trei cifre (42,5 · 43 · 68) spune-le pe rând, arătând barele. „The difference is what they publish at home” e mesajul.
+**Cum:** Cele trei cifre (45,8 · 43 · 68) spune-le pe rând, arătând barele. „The difference is what they publish at home” e mesajul.
 
 ### 23 · Feasible · 11:33–11:57 · vorbitorul 3
 
@@ -267,7 +267,7 @@ Pentru fiecare slide: **când** (cronometru, ritm de ~130 de cuvinte pe minut, c
 
 ### 25 · The path · 12:19–12:45 · vorbitorul 3
 
-**Apeși:** → o dată; punctul aleargă pe drum de la 42,5 la 100.
+**Apeși:** → o dată; punctul aleargă pe drum de la 45,8 la 100.
 
 **Spui:**
 
@@ -339,4 +339,4 @@ Pentru fiecare slide: **când** (cronometru, ritm de ~130 de cuvinte pe minut, c
 
 1. O dată cu acest text în mână, ca să prindeți ritmul.
 2. De două ori fără text, doar cu notele (S) și cronometrul. Ținta: 13–14 minute.
-3. O dată în fața cuiva care nu știe proiectul. Întrebați-l la final ce a reținut. Dacă spune „42.5, the mayor in Cluj, the data go to Luxembourg”, pitch-ul funcționează.
+3. O dată în fața cuiva care nu știe proiectul. Întrebați-l la final ce a reținut. Dacă spune „45.8, the mayor in Cluj, the data go to Luxembourg”, pitch-ul funcționează.

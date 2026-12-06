@@ -6,7 +6,7 @@ Pitch: `deck/pitch-scurt-final/index.html` · 25 de slide-uri · țintă 12–13
 
 Tot pitch-ul urmărește **un singur număr**: câți copii cu protecție temporară trăiesc în județul Timiș. Numărul se naște la Timișoara, în biroul care eliberează permisele. Pleacă la București, apoi la Luxemburg, la Eurostat. Acasă nu se mai întoarce. Fiecare capitol e o etapă a drumului lui:
 
-1. **Un singur număr** (1–4): primarul din Timișoara îl caută și nu-l găsește; cât de mult din ce știe statul ajunge înapoi acasă: 42,5 din 100.
+1. **Un singur număr** (1–4): primarul din Timișoara îl caută și nu-l găsește; cât de mult din ce știe statul ajunge înapoi acasă: 45,8 din 100.
 2. **Cum măsurăm** (5–10): cum am transformat definiția oficială în trei indicatori, cum calculăm, de ce nu se poate trișa, cât de siguri suntem, ce nu putem afirma.
 3. **Unde se duce numărul** (11–15): pleacă din țară (49 acasă, 66 la Luxemburg), se pierde pe drum (2%), uneori se întoarce greșit, în limba greșită, și nu din cauza protecției datelor.
 4. **Ce am construit** (16–21): cum îl urmărim cu AI și un om care decide, demo-ul cu întrebarea primarului, dovezile, alte țări, cât costă, celelalte dimensiuni.
@@ -59,7 +59,7 @@ Pentru fiecare slide: **când** (cronometru, ritm de ~130 de cuvinte pe minut, c
 
 ### 4 · Where the number goes · 1:29–2:05 · vorbitorul 1
 
-**Apeși:** → o dată: apare întrebarea. Încă un click: inelul se umple la 42.5.
+**Apeși:** → o dată: apare întrebarea. Încă un click: inelul se umple la 45.8.
 
 **Spui:**
 
@@ -80,15 +80,15 @@ Pentru fiecare slide: **când** (cronometru, ritm de ~130 de cuvinte pe minut, c
 
 **Cum:** „We did not invent a ruler” apăsat: e fraza care arată că indicatorii vin din definiția oficială. Apoi mergi rând cu rând pe diagramă, cu mâna, de la cuvânt la indicator. Cele trei întrebări le spui ca întrebări, cu intonație. Variantele respinse, mai repede.
 
-### 6 · How 42.5 is computed · 2:59–3:29 · vorbitorul 1
+### 6 · How 45.8 is computed · 2:59–3:29 · vorbitorul 1
 
-**Apeși:** → o dată; cele trei cifre cad și se adună în 42.5.
+**Apeși:** → o dată; cele trei cifre cad și se adună în 45.8.
 
 **Spui:**
 
 > For Romania, finding the numbers scores sixty-seven. Opening and understanding them, thirty-seven. Getting them on time and in detail, twenty-four: decisions arrive once a year in a PDF, with nothing by county and nothing by disability. The average is forty-two and a half. Each problem costs points only once, and a file earns credit only for the people it actually covers.
 
-**Cum:** Spune fiecare cifră când apare pe ecran. Pe „twenty-four” încetinește: acolo e problema. „The average is forty-two and a half” când apare 42.5.
+**Cum:** Spune fiecare cifră când apare pe ecran. Pe „twenty-four” încetinește: acolo e problema. „The average is forty-two and a half” când apare 45.8.
 
 ### 7 · The six statistics · 3:29–4:04 · vorbitorul 1
 
@@ -251,7 +251,7 @@ Pentru fiecare slide: **când** (cronometru, ritm de ~130 de cuvinte pe minut, c
 
 ### 22 · The path · 11:17–11:43 · vorbitorul 3
 
-**Apeși:** → o dată; punctul aleargă pe drum de la 42,5 la 87.
+**Apeși:** → o dată; punctul aleargă pe drum de la 45,8 la 87.
 
 **Spui:**
 

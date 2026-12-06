@@ -236,7 +236,14 @@ def evaluate_at(date):
             "observatii_disponibile_la_data": len(seen)}
 
 
-CHECKS = {3: lambda b, a: not b["statistici"]["S4"].get("p") and a["statistici"]["S4"].get("p"), 4: lambda b, a: not b["statistici"]["S3"].get("p") and a["statistici"]["S3"].get("p"),
+def _open(T, s):
+    """Published as structured open data (published, structured format, open licence)."""
+    x = T["statistici"][s]
+    return bool(x.get("p") and x.get("f") and x.get("lic"))
+
+
+# 3 and 4 publish S4 and S3 as structured open data: a text-only release before (S4 since the source check of 03.12.2026) does not count as done
+CHECKS = {3: lambda b, a: not _open(b, "S4") and _open(a, "S4"), 4: lambda b, a: not _open(b, "S3") and _open(a, "S3"),
           5: lambda b, a: b["statistici"]["S5"].get("cov", 1) < 1 and a["statistici"]["S5"].get("cov", 1) == 1, 2: lambda b, a: b["statistici"]["S1"].get("cov", 1) < 1 and a["statistici"]["S1"].get("cov", 1) == 1,
           7: lambda b, a: b["find"]["calendar"] != "yes" and a["find"]["calendar"] == "yes", 1: lambda b, a: b["meta"]["pop"] != "yes" and a["meta"]["pop"] == "yes"}
 

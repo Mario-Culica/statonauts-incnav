@@ -1,6 +1,6 @@
 # Raportul de audit intern · IncNav Data Dissemination · Statonauts (Team 4)
 
-> **Rezultat istoric (metodologia v1, 49,8).** Acest audit (27–28 nov. 2026) a verificat versiunea de atunci a proiectului. Corecturile lui sunt incluse în toate versiunile ulterioare. Metodologia curentă e v2.2, cu România la 42,5 (după verificarea surselor din 3 decembrie 2026) (`AUDIT_METODOLOGIC_V2.md`).
+> **Rezultat istoric (metodologia v1, 49,8).** Acest audit (27–28 nov. 2026) a verificat versiunea de atunci a proiectului. Corecturile lui sunt incluse în toate versiunile ulterioare. Metodologia curentă e v2.2, cu România la 45,8 (după verificarea surselor din 3 decembrie și verificarea umană din 6 decembrie 2026) (`AUDIT_METODOLOGIC_V2.md`).
 
 **Data auditului:** 27–28 noiembrie 2026.
 

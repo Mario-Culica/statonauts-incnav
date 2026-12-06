@@ -5,10 +5,10 @@
 State at 28.11.2026, with the figures updated to methodology v2.2 (1.12.2026).
 
 **Current results (v2.2, primary):**
-- Romania: **42.5** (90% interval 29.2–58.6; P(≥ 50) = 0.21).
-- The 3 indicators: I1 66.7 · I2 36.8 · I3 23.9.
+- Romania: **45.8** (90% interval 29.8–66.3; P(≥ 50) = 0.34).
+- The 3 indicators: I1 76.7 · I2 36.8 · I3 23.9.
 - Bulgaria 43.0, Poland 68.3 (preliminary, AI-assisted coding).
-- The intervention path: 42.5 → 87.0 (12) → 93.4 (14) → 100 (18).
+- The intervention path: 45.8 → 87.0 (12) → 93.4 (14) → 100 (18).
 - Source: `data/team4/analysis/v2/rezultate_v2.json`.
 
 **History:**
@@ -73,7 +73,7 @@ python analysis/v2/metodologie_v2.py    # methodology v2.2 (primary) → analysi
 
 **What to expect:**
 - `run_all.sh` takes about 6 minutes. It rebuilds the original pipeline, whose Romania result is the v1 baseline 49.8.
-- `metodologie_v2.py` gives the primary v2.2 result: Romania 42.5, Bulgaria 43.0, Poland 68.3.
+- `metodologie_v2.py` gives the primary v2.2 result: Romania 45.8, Bulgaria 43.0, Poland 68.3.
 - `run_all.sh` was tested on 28.11.2026 exactly as above (fresh clone plus the Release archive): exit 0, results identical to those in the repository.
 - The only difference is the NLP corpus: 113 documents instead of 116 if you do not download the 3 public UNHCR documents (see above).
 
@@ -120,7 +120,7 @@ The app is in English. The nav shows English page names, but the file names are 
 
 1. **Human recoding** (the most important): fill in the form in `recodare.html` without looking at the team's coding, then run `node recodare/kappa_recodare.js`.
 2. **The new NLP annotation**, following the protocol in `OUTSTANDING_VALIDATION.md` (two people, not AI).
-3. Rehearse the pitch with the v2.2 figures: 42.5 → 87.0 (12) → 93.4 (14) → 100 (18). (The historical v1 path was 49.8 → 88.8 → 97.1 → 100.)
+3. Rehearse the pitch with the v2.2 figures: 45.8 → 87.0 (12) → 93.4 (14) → 100 (18). (The historical v1 path was 49.8 → 88.8 → 97.1 → 100.)
 
 **Rules kept throughout the project:**
 - Only real data, checked at source.

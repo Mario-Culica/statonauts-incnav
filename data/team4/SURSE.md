@@ -65,7 +65,7 @@ The issue year is the one printed on the cover:
 
 **`5_data_gov_ro_XLSX/` — important correction: IGI does publish structured data, but on data.gov.ro, not on its own site**
 - There are 144 datasets, all XLSX. Among them is a monthly series, “LUNA … – PROTECȚIE TEMPORARĂ ȘI SOLICITĂRI AZIL” (month … – temporary protection and asylum applications), which runs to October 2026.
-- The IGI “Statistici” page does not link to these datasets.
+- The IGI “Statistici” page links to these datasets: its first content link, “Date deschise”, points to IGI on data.gov.ro (present in our archived copy of 24.11.2026). We first recorded it as missing; the human check of 6.12.2026 corrected this.
 - The December 2025 dataset has an empty resource, with no URL, next to the valid file. This is a minor catalogue defect: the data exist.
 - The download log, with HTTP status and timestamp, is `_jurnal_descarcare.csv`.
 

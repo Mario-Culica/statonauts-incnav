@@ -10,19 +10,19 @@
     "D4": 14.4,
     "D5": 58.3,
     "D6": 33.3,
-    "D7": 50.0
+    "D7": 70.0
    },
    "indicatori": {
-    "I1": 66.7,
+    "I1": 76.7,
     "I2": 36.8,
     "I3": 23.9
    },
-   "scor": 42.5,
+   "scor": 45.8,
    "limite_necunoscute": {
-    "necunoscut = 0": 40.6,
-    "necunoscut = 1": 44.3
+    "necunoscut = 0": 44.0,
+    "necunoscut = 1": 47.7
    },
-   "varianta_conditionata_pe_publicate": 44.5,
+   "varianta_conditionata_pe_publicate": 47.8,
    "baseline_v1": 49.8,
    "necunoscute": [
     "S6 lic",
@@ -74,12 +74,12 @@
     "S5 2025: cumulat vs stoc, concept diferit (C10; 0 în D6)",
     "S6: recensământ vs UNHCR și vs INS→Eurostat, concepte diferite (C12, C13)"
    ],
-   "status_coduri": "coduri v2 pe statistică extrase cu asistență AI din fișierele arhivate; de verificat de doi oameni (sarcina E)",
+   "status_coduri": "coduri v2 pe statistică extrase cu asistență AI din fișierele arhivate; codurile D1–D7 pe canale verificate orb de un membru al echipei (sarcina E, 06.12.2026: acord 71%, κ 0,63; o eroare corectată: legătura „Date deschise”); codurile pe statistică (sarcina V) încă neverificate",
    "monte_carlo_90": [
-    29.2,
-    58.6
+    29.8,
+    66.3
    ],
-   "P_peste_50": 0.21
+   "P_peste_50": 0.34
   },
   "BG": {
    "componente": {
@@ -260,12 +260,12 @@
    "RO": {
     "statistica_adaugata_minim": "S3",
     "v2_numitor_6": [
-     42.5,
-     45.2
+     45.8,
+     48.6
     ],
     "conditionat": [
-     44.5,
-     45.2
+     47.8,
+     48.6
     ]
    },
    "BG": {
@@ -294,11 +294,11 @@
  },
  "interventii_RO_v2": {
   "scor_dupa_fiecare_cumulat": [
-   45.3,
-   49.1,
-   51.7,
-   59.1,
-   68.4,
+   48.6,
+   52.5,
+   55.0,
+   62.4,
+   71.7,
    71.7,
    75.1,
    76.9,
@@ -383,26 +383,26 @@
   "tari": {
    "RO": {
     "N": 4096,
-    "varianta": 91.74,
+    "varianta": 137.27,
     "S1_prim_ordin": {
-     "ponderi": 0.975,
+     "ponderi": 1.005,
      "prag_intarziere": 0.0,
      "toleranta_D6": 0.0,
-     "cod_partial": 0.022,
-     "necunoscute": 0.017,
-     "selectia_statisticilor": 0.095,
-     "selectia_verificarilor_D6": 0.006
+     "cod_partial": 0.016,
+     "necunoscute": 0.012,
+     "selectia_statisticilor": 0.066,
+     "selectia_verificarilor_D6": 0.004
     },
     "ST_total": {
-     "ponderi": 0.868,
+     "ponderi": 0.902,
      "prag_intarziere": 0.0,
      "toleranta_D6": 0.0,
-     "cod_partial": 0.007,
-     "necunoscute": 0.018,
-     "selectia_statisticilor": 0.089,
-     "selectia_verificarilor_D6": 0.01
+     "cod_partial": 0.005,
+     "necunoscute": 0.012,
+     "selectia_statisticilor": 0.059,
+     "selectia_verificarilor_D6": 0.007
     },
-    "interactiuni": -0.115
+    "interactiuni": -0.103
    },
    "BG": {
     "N": 4096,
@@ -453,12 +453,12 @@
   },
   "agregari_cu_compensare_limitata": {
    "RO": {
-    "medie_3 (principal)": 42.5,
-    "geometrica_3": 38.9,
-    "Mazziotta_Pareto": 34.9,
+    "medie_3 (principal)": 45.8,
+    "geometrica_3": 40.7,
+    "Mazziotta_Pareto": 34.8,
     "minimul": 23.9,
     "profil": {
-     "I1": 66.7,
+     "I1": 76.7,
      "I2": 36.8,
      "I3": 23.9
     }
@@ -489,8 +489,8 @@
   "ordinea": {
    "medie_3 (principal)": [
     "PL",
-    "BG",
-    "RO"
+    "RO",
+    "BG"
    ],
    "geometrica_3": [
     "PL",
@@ -546,18 +546,18 @@
   "metoda": "20.000 de scenarii metodologice comune (ponderi Dirichlet, praguri, cod parțial), aplicate simultan tuturor țărilor; necunoscutele sunt trase separat pe țară",
   "tari": {
    "RO−BG": {
-    "medie": -0.5,
+    "medie": 2.8,
     "interval_90": [
-     -11.1,
-     11.0
+     -10.3,
+     18.6
     ],
-    "P_diferenta_pozitiva": 0.446
+    "P_diferenta_pozitiva": 0.575
    },
    "PL−RO": {
-    "medie": 25.9,
+    "medie": 22.6,
     "interval_90": [
-     17.0,
-     36.9
+     10.2,
+     35.9
     ],
     "P_diferenta_pozitiva": 1.0
    },

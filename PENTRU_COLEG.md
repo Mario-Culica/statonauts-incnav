@@ -1,6 +1,6 @@
 # Pentru coleg: cum preiei și continui proiectul
 
-Stare la 28.11.2026, cu cifrele actualizate la metodologia v2.2 (01.12.2026). Scorul României (v2.2, principal): **42,5** (interval 90%: 29,2–58,6; P(≥ 50) = 0,21; 3 indicatori: I1 66,7 · I2 36,8 · I3 23,9). Bulgaria 43,0, Polonia 68,3 (preliminar, asistat de AI). Calea intervențiilor v2.2: 42,5 → 87,0 (12) → 93,4 (14) → 100 (18); sursa: `data/team4/analysis/v2/rezultate_v2.json`. Istoric: v1 49,8 (I1 58,4 · I2 45,2 · I3 48,4; interval 39,7–58,8; cu toate cele 14 intervenții v1, simulatorul ajunge la 100), v2 45,7, v2.1 43,7. v1 rămâne baseline-ul pipeline-ului original. Auditul complet e în `data/team4/deliverables/AUDIT_REPORT.md`.
+Stare la 28.11.2026, cu cifrele actualizate la metodologia v2.2 (01.12.2026). Scorul României (v2.2, principal): **45,8** (interval 90%: 29,8–66,3; P(≥ 50) = 0,34; 3 indicatori: I1 76,7 · I2 36,8 · I3 23,9). Bulgaria 43,0, Polonia 68,3 (preliminar, asistat de AI). Calea intervențiilor v2.2: 45,8 → 87,0 (12) → 93,4 (14) → 100 (18); sursa: `data/team4/analysis/v2/rezultate_v2.json`. Istoric: v1 49,8 (I1 58,4 · I2 45,2 · I3 48,4; interval 39,7–58,8; cu toate cele 14 intervenții v1, simulatorul ajunge la 100), v2 45,7, v2.1 43,7. v1 rămâne baseline-ul pipeline-ului original. Auditul complet e în `data/team4/deliverables/AUDIT_REPORT.md`.
 
 ## 1. Codul
 
@@ -42,7 +42,7 @@ bash run_all.sh
 python analysis/v2/metodologie_v2.py    # metodologia v2.2 (principală) → analysis/v2/rezultate_v2.json
 ```
 
-`run_all.sh` reface pipeline-ul original (baseline v1, România 49,8); `metodologie_v2.py` dă rezultatul principal v2.2 (România 42,5, Bulgaria 43,0, Polonia 68,3).
+`run_all.sh` reface pipeline-ul original (baseline v1, România 49,8); `metodologie_v2.py` dă rezultatul principal v2.2 (România 45,8, Bulgaria 43,0, Polonia 68,3).
 
 Durează ~6 minute. Testat pe 28.11.2026 exact așa (clonă nouă + arhiva din Release): exit 0, rezultate identice cu cele din repo; singura diferență e corpusul NLP (113 documente în loc de 116) dacă nu descarci cele 3 documente UNHCR publice (vezi mai sus). `run_all.sh` setează singur UTF-8 și folosește `python -m nbconvert`. Pe Windows, dacă apare o eroare de cale prea lungă (limita de 260 de caractere), copiază `data/team4` într-un dosar scurt (de exemplu `C:\st`) și rulează de acolo. Versiunile exacte: `analysis/requirements-lock-py312-windows.txt`.
 
@@ -76,6 +76,6 @@ Verificări rapide: `reproducere.html` (11 verificări) și `audit.html` (15 tes
 
 1. **Recodarea umană** (cea mai importantă): completează formularul din `recodare.html`, fără să te uiți la codarea echipei, apoi `node recodare/kappa_recodare.js`.
 2. **Adnotarea NLP nouă**, după protocolul din `OUTSTANDING_VALIDATION.md` (doi oameni, nu AI).
-3. Repetiția pitch-ului cu cifrele v2.2: 42,5 → 87,0 (12) → 93,4 (14) → 100 (18). (Calea v1, istorică: 49,8 → 88,8 → 97,1 → 100.)
+3. Repetiția pitch-ului cu cifrele v2.2: 45,8 → 87,0 (12) → 93,4 (14) → 100 (18). (Calea v1, istorică: 49,8 → 88,8 → 97,1 → 100.)
 
 Reguli păstrate în tot proiectul: doar date reale, verificate la sursă; „nepublicat” nu înseamnă 0; fără nume de persoane (topicul NMF cu nume se redactează automat, imaginea `N5_topicuri_ro.png` nu se urcă).

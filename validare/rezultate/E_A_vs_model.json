@@ -1,0 +1,92 @@
+{
+ "task": "E · D1-D7 coding, Romania",
+ "date": "2026-12-06",
+ "annotator": "A (one team member), blind: the model codes were hidden until all 42 answers were locked",
+ "items": 42,
+ "agreement": {
+  "exact": 30,
+  "percent": 71.4,
+  "cohen_kappa": 0.633,
+  "kappa_ci95_bootstrap": [
+   0.46,
+   0.79
+  ]
+ },
+ "by_part": {
+  "statistic x channel cells": [
+   18,
+   24
+  ],
+  "D4 breakdowns": [
+   2,
+   5
+  ],
+  "D5 metadata": [
+   7,
+   7
+  ],
+  "D7 findability": [
+   3,
+   6
+  ]
+ },
+ "numeric_cells": {
+  "n": 22,
+  "exact": 18,
+  "within_one_level": 19
+ },
+ "disagreements": 12,
+ "adjudication": {
+  "model_correct": 9,
+  "annotator_correct": 1,
+  "both_wrong": 1,
+  "borderline": 1
+ },
+ "effect_on_score": "D7 link no -> yes: D7 50 -> 70, I1 66.7 -> 76.7, Romania 42.5 -> 45.8 (v2.2)",
+ "limits": "One annotator, not two independent people; the per-statistic codes (task V), the Bulgaria-Poland pilot (task P) and the extraction tasks are not yet checked by a person.",
+ "accuracy_vs_adjudicated": {
+  "assumption": "The 30 codes on which the annotator and the model agreed are taken as correct; the 12 disagreements use the adjudicated code (adjudecare_E.json). Agreed codes were not re-checked, so both figures are upper bounds.",
+  "model": {
+   "correct": 39,
+   "n": 42,
+   "percent": 92.9,
+   "wilson95": [
+    81.0,
+    97.5
+   ],
+   "errors": {
+    "E-D7-link": "missed evidence: a menu-like link ('Date deschise') on the IGI page was overlooked",
+    "E-S4-IGI_web": "stale reference: the task reference (28.11) predates the source check of 03.12, which already corrected this cell in v2.2",
+    "E-S5-IGI_opendata": "borderline: counted as an error here, although the adjudicated code equals the model's in substance"
+   }
+  },
+  "model_if_stale_reference_not_counted": {
+   "correct": 40,
+   "n": 42,
+   "percent": 95.2,
+   "wilson95": [
+    84.2,
+    98.7
+   ]
+  },
+  "annotator": {
+   "correct": 31,
+   "n": 42,
+   "percent": 73.8,
+   "wilson95": [
+    58.9,
+    84.7
+   ]
+  },
+  "reading": "With 42 items the intervals overlap only slightly; the evidence says the AI-assisted coding is at least as reliable as a single unaided coder on this task, not that it is error-free. Its one consequential error was a missed link, which an automatic check now covers (verificare_automata_D7.py)."
+ },
+ "automatic_link_check": {
+  "script": "validare/verificare_automata_D7.py",
+  "run": "2026-12-06",
+  "result": {
+   "RO": "yes (agrees with the corrected code; 'Date deschise' -> data.gov.ro)",
+   "BG": "yes (agrees; 17 XLSX links on the page)",
+   "PL": "no direct link (disagrees with the sheet's yes): the UdSC 'Statystyki migracyjne' page links only to sub-menus (Raporty okresowe -> Raporty miesięczne -> year); flagged for a person, not applied"
+  }
+ }
+}

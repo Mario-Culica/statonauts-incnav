@@ -115,8 +115,8 @@ RO = {
     "d6_lipsa": [("S2", 2025, "nepublicat"), ("S5", 2025, "necomparabil")],
     "d6_exclus": ["S2 2025: nepublicat național (0 în D6, ca la celelalte componente)", "S5 2025: cumulat vs stoc, concept diferit (C10; 0 în D6)",
                   "S6: recensământ vs UNHCR și vs INS→Eurostat, concepte diferite (C12, C13)"],
-    "find": {"link": "no", "portal": "yes", "calendar": "no", "stable_site": "partial", "stable_portal": "yes"},
-    "status": "coduri v2 pe statistică extrase cu asistență AI din fișierele arhivate; de verificat de doi oameni (sarcina E)",
+    "find": {"link": "yes", "portal": "yes", "calendar": "no", "stable_site": "partial", "stable_portal": "yes"},
+    "status": "coduri v2 pe statistică extrase cu asistență AI din fișierele arhivate; codurile D1–D7 pe canale verificate orb de un membru al echipei (sarcina E, 06.12.2026: acord 71%, κ 0,63; o eroare corectată: legătura „Date deschise”); codurile pe statistică (sarcina V) încă neverificate",
 }
 BG = {
     "statistici": {
