@@ -8,7 +8,7 @@
 |---|---|---|
 | 1 | De ce a scăzut și apoi a crescut scorul României? | Am înăsprit metoda (acoperirea populației, pragurile pe periodicitate), deci 35,5. Apoi am verificat fiecare cod pe sursa oficială și am găsit două publicări ratate: apatrizii în INS TEMPO și stocul de protecție într-un comunicat IGI, deci 42,5. Verificarea umană din 6 decembrie a găsit și link-ul „Date deschise” de pe pagina IGI: 45,8. Toate versiunile sunt în CHANGELOG. |
 | 2 | Ponderile egale nu sunt arbitrare? | Nu avem dovezi pentru altele; ODIN și SPI folosesc tot medii neponderate. Am testat: ponderile explică cam 90% din incertitudine, dar România rămâne „scăzut” la orice regulă de agregare, iar Polonia rămâne prima; România și Bulgaria își schimbă locul după regulă, deci nu le ordonăm. |
-| 3 | De ce pragurile 25/50/75? | Sunt convenții IncNav, declarate ca atare, necalibrate. De aceea raportăm direct probabilitatea de a trece de 50: 0,21 pentru România. |
+| 3 | De ce pragurile 25/50/75? | Sunt convenții IncNav, declarate ca atare, necalibrate. De aceea raportăm direct probabilitatea de a trece de 50: 0,34 pentru România. |
 | 4 | Cât de sigur e scorul? | Intervalul 90% e 29,8–66,3; singura valoare necunoscută mișcă scorul doar între 44,0 și 47,7. Încrederea e mare pentru categorie, mai mică pentru valoarea exactă. |
 | 5 | Cine a verificat codarea? | Un singur codor uman, plus un audit al surselor asistat de AI, declarat. Recodarea umană oarbă e planificată și formularul e gata în aplicație. *(Dacă e făcută până atunci: spuneți kappa.)* |
 | 6 | Cu ce diferă de Data Production? | Production întreabă dacă statistica există; noi întrebăm dacă una existentă e publicată utilizabil. Exemplu: cererile în curs ajung la Eurostat, dar nu sunt publicate în România. |

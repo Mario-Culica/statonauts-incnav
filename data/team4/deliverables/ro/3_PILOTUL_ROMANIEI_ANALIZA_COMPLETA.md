@@ -150,7 +150,7 @@ Profilul spune povestea mai bine decât scorul. Disponibilitatea e bună: cinci 
 
 ### 5.4 Cât de sigur e rezultatul
 
-Circa 90% din varianța scorului României vine din felul în care sunt ponderați cei trei indicatori (indicele Sobol total 0,90). Alegerea statisticilor explică încă 6%, iar pragurile de întârziere nu explică nimic. Cu alte cuvinte, incertitudinea vine dintr-o alegere normativă, ponderile, și aproape deloc din dovezi. Categoria e robustă: România rămâne sub 50 în 79% dintre rulări (P(scor ≥ 50) = 0,34), iar cele două medii mai puțin îngăduitoare o țin și ele la „scăzut”, cu 40,7 pentru media geometrică și 34,8 pentru indicele Mazziotta–Pareto. Cele două coduri necunoscute mută scorul doar între 44,0 și 47,7. Suntem deci siguri de categorie și mai puțin siguri de valoarea exactă, până la verificarea umană.
+Circa 90% din varianța scorului României vine din felul în care sunt ponderați cei trei indicatori (indicele Sobol total 0,90). Alegerea statisticilor explică încă 6%, iar pragurile de întârziere nu explică nimic. Cu alte cuvinte, incertitudinea vine dintr-o alegere normativă, ponderile, și aproape deloc din dovezi. Categoria e destul de stabilă: România rămâne sub 50 în două rulări din trei (66%; P(scor ≥ 50) = 0,34), iar cele două medii mai puțin îngăduitoare o țin și ele la „scăzut”, cu 40,7 pentru media geometrică și 34,8 pentru indicele Mazziotta–Pareto. Cele două coduri necunoscute mută scorul doar între 44,0 și 47,7. Categoria e deci probabilă, dar nu sigură, iar valoarea exactă e mai incertă până la verificarea umană a codurilor pe statistică.
 
 ### 5.5 Comparația cu Bulgaria și Polonia
 

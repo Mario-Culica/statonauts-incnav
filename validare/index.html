@@ -27,13 +27,13 @@
     <h2>Team progress</h2>
     <p class="note">Counts and dates only: nobody's answers are shown here. Updated with <code>python validare/progres.py</code> and shared through GitHub.</p>
     <div id="progTable"><p class="note">Loading…</p></div>
-    <p class="note"><b>Plan for three people:</b> A and B each code <b>E → V → P → A</b> (two independent coders, so their agreement can be measured); C codes R, Q, K, U and B, then adjudicates the A–B disagreements once both have locked a task. Do not open other annotators' files or the changelog before locking your answers.</p>
+    <p class="note"><b>Plan for three people:</b> A and B each code <b>E → V → P</b> (two independent coders, so their agreement can be measured); C codes <b>A</b> (statistical claims, single coder), then R, Q, K, U and B, and adjudicates the A–B disagreements once both have locked a task. Do not open other annotators' files or the changelog before locking your answers.</p>
   </section>
   <script>
   fetch('rezultate/progres.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(p => {
     const el = document.getElementById('progTable');
     const ann = (p && p.annotators) || {};
-    const plan = { A: ['E', 'V', 'P', 'A'], B: ['E', 'V', 'P', 'A'], C: ['R', 'Q', 'K', 'U', 'B'] };
+    const plan = { A: ['E', 'V', 'P'], B: ['E', 'V', 'P'], C: ['A', 'R', 'Q', 'K', 'U', 'B'] };
     const rows = Object.keys(Object.assign({}, plan, ann)).sort().map(who => {
       const a = ann[who], tasks = a ? a.tasks : {};
       const ids = Array.from(new Set([...(plan[who] || []), ...Object.keys(tasks)]));

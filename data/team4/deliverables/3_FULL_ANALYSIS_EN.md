@@ -151,7 +151,7 @@ The profile tells the story better than the score. Availability is good: five of
 
 ### 5.4 How certain the result is
 
-About 90% of the variance of Romania's score comes from how the three indicators are weighted (Sobol total index 0.90). The choice of statistics explains another 6%, and the delay thresholds explain nothing. In other words, the uncertainty comes from a normative choice, the weights, and hardly at all from the evidence. The category is robust: Romania stays below 50 in 79% of the runs (P(score ≥ 50) = 0.34), and the two less forgiving averages keep it “low” as well, with 40.7 for the geometric mean and 34.8 for the Mazziotta–Pareto index. The two unknown codes move the score only between 44.0 and 47.7. We are therefore confident about the category, and less confident about the exact value until the human check is done.
+About 90% of the variance of Romania's score comes from how the three indicators are weighted (Sobol total index 0.90). The choice of statistics explains another 6%, and the delay thresholds explain nothing. In other words, the uncertainty comes from a normative choice, the weights, and hardly at all from the evidence. The category is fairly stable: Romania stays below 50 in two runs out of three (66%; P(score ≥ 50) = 0.34), and the two less forgiving averages keep it “low” as well, with 40.7 for the geometric mean and 34.8 for the Mazziotta–Pareto index. The two unknown codes move the score only between 44.0 and 47.7. The category is therefore likely but not certain, and the exact value is less certain until the per-statistic codes are human-checked.
 
 ### 5.5 Comparison with Bulgaria and Poland
 

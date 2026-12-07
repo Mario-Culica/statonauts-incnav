@@ -122,7 +122,7 @@ Pentru fiecare slide: **când** (cronometru, ritm de ~130 de cuvinte pe minut, c
 
 ### 10 · Limitations · 5:06–5:30 · vorbitorul 1
 
-**Apeși:** → o dată; bara 79/21 se umple, apoi apar limitările.
+**Apeși:** → o dată; bara 66/34 se umple, apoi apar limitările.
 
 **Spui:**
 
@@ -315,7 +315,7 @@ Pentru fiecare slide: **când** (cronometru, ritm de ~130 de cuvinte pe minut, c
 |---|---|
 | Where do the component scores come from? | From a coding sheet: for each of the six statistics, is it published, in what format, how late, with which breakdowns, each code with a link to the evidence. Fixed rules turn the codes into 0–100; for example, 5 of 6 statistics are published, so availability is 83.3. |
 | Who checked the codes? | AI proposed them with a link to the evidence; one of us checked them. A second independent coder is the next step, and the form is ready in the app. |
-| Why these weights and bands? | Equal weights, because weights are a value judgement; we tested 20,000 others and Romania stays below fifty in 79%. The four bands are IncNav's: very low under 25, low 25 to 50, high 50 to 75, very high 75 and over. |
+| Why these weights and bands? | Equal weights, because weights are a value judgement; we tested 20,000 others and Romania stays below fifty in 66%. The four bands are IncNav's: very low under 25, low 25 to 50, high 50 to 75, very high 75 and over. |
 | Why these six statistics? | They come from the EGRISS recommendations, IRRS and IROSS. Which ones are in the list is our choice, so we report it as a limitation. |
 | Isn't this Data Production? | No. We only score statistics that are already produced. Whether people are counted is Production. |
 | Does it work outside Romania? | Yes. Bulgaria and Poland, and 31 countries automatically. One person needs 2.5–4 hours per country. |

@@ -1,0 +1,249 @@
+# Statonauts · IncNav Data Dissemination · A guide to the application for the jury
+
+<style>h2,h3,h4{break-after:avoid;page-break-after:avoid}table{break-inside:avoid}</style>
+
+*UNHCR Datathon 2026 · Team 4 (Statonauts) · Romania, with Bulgaria and Poland as a test of transferability · figures as of 6 December 2026*
+
+This handout goes with our live presentation. It tells the story behind the project, explains how we built the indicators, and walks through the application page by page: what each page shows, what to look at, and what it is useful for. Every figure in it comes from the project's published result files, which the application also reads.
+
+## 1. The story in one page
+
+**The question.** UNHCR's Statistical Inclusion Navigator (IncNav) asks how well a country's statistical system includes forcibly displaced and stateless persons. We were given one dimension, **Data Dissemination**: once statistics about these people exist, are they released in a way that people can find, open, understand and trust?
+
+**What we found in Romania.** The data exist. Romanian institutions produce them and send them to Eurostat every month. But much of what reaches Brussels does not reach the Romanian public.
+
+- **A national score of 45.8 out of 100, in the IncNav band "low"** (90% interval 29.8–66.3).
+- **National channels score 49, while Eurostat and UNHCR score 66 on the same statistics.** The gap is in dissemination, not in production.
+- **Pending asylum cases are sent to Eurostat by the immigration authority (IGI) but not published nationally.** The open asylum file is structured and monthly, but in 20 of 22 months it silently covers Ukrainian citizens only. Nothing in its title or metadata says so.
+- **34 of the 42 non-zero cells of that file are groups of 1–4 people, unrounded.** More data is not always better: we flag this as a protection risk, and it never adds to the score.
+
+**Our one-sentence answer:** *the data exist, but they cannot be seen*. Hence the project's tagline, "Data that make people visible".
+
+**What we propose.** Eighteen concrete publication steps, each naming who acts and through which instrument. Most only publish what the state already sends to Eurostat. The first twelve take Romania from 45.8 to 87.0, and all eighteen to 100, without collecting anything new and without counting anyone twice.
+
+## 2. How we designed the indicators
+
+**We started from the official definition.** The IncNav Background paper defines Data Dissemination as the "timely, accessible, documented, appropriately disaggregated and confidentiality-protected release" of statistics. We built one component for each word:
+
+| Word in the definition | Our component | Romania |
+|---|---|---|
+| accessible: is it published at all? | D1 Availability | 83.3 |
+| accessible: can it be reused? | D2 Format and licence | 18.9 |
+| accessible: can people find it? | D7 Findability | 70.0 |
+| documented | D5 Metadata: present **and correct** | 58.3 |
+| (our addition) | D6 Coherence with Eurostat | 33.3 |
+| timely | D3 Timeliness | 33.3 |
+| appropriately disaggregated | D4 Disaggregation | 14.4 |
+| confidentiality-protected | a do-no-harm flag, outside the score | flag |
+
+**Three indicators answer the organisers' three questions.**
+- **I1 Availability and findability** (D1, D7) = **76.7**. Can people find the statistics?
+- **I2 Open, documented format** (D2, D5, D6) = **36.8**. Are they in an accessible, open format?
+- **I3 Timeliness and detail** (D3, D4) = **23.9**. How often are they updated, and how detailed are they?
+
+The score is the mean of the three: (76.7 + 36.8 + 23.9) / 3 = **45.8**.
+
+**What we measure.** Six core statistics taken from the UN recommendations EGRISS published for refugee statistics (IRRS) and for statelessness statistics (IROSS):
+- S1 asylum applications;
+- S2 first-instance decisions;
+- S3 pending asylum cases;
+- S4 international protection stock;
+- S5 temporary protection;
+- S6 stateless persons.
+
+S7, internally displaced persons, counts only where a country has them.
+
+**Four rules keep the score honest.**
+1. **One defect counts in one component only.** A wrong label lowers D5, not D2, D5 and D6 at once.
+2. **The denominator is always 6.** An unpublished statistic scores 0, as in ODIN (the Open Data Inventory). Publishing more can never lower the score.
+3. **A release is credited by the share of the population it covers.** A file covering 38.5% of applicants counts as 38.5% of a release.
+4. **Timeliness depends on periodicity.** The lag limits are 30, 45 and 90 days for monthly, quarterly and annual statistics, following EU Regulation 862/2007.
+
+**What we built on, and what we rejected.**
+- **Built on:** ODIN (openness, the 0–100 scale), the World Bank's SPI pillar 2, the dissemination phase of GSBPM (the statistical production model), and EGRISS for the populations and breakdowns.
+- **Rejected, each with a stated reason:** counting portal datasets, estimating hidden populations, using Ukrainian citizenship as a proxy for protection status, expert ratings, and search-rank metrics.
+
+**How sure we are.**
+- **What drives the uncertainty.** We recomputed the score 20,000 times with different weights, thresholds and partial codes. About 90% of the uncertainty comes from how the three indicators are weighted, which is a value choice, not the evidence.
+- **The category.** Romania stays below 50 in two runs out of three (P(score ≥ 50) = 0.34). Less forgiving averages also keep it "low": 40.7 with the geometric mean, 34.8 with the Mazziotta–Pareto index.
+- **The two unknown codes** move the score only between 44.0 and 47.7.
+
+**Who checked the codes.**
+- **A person checked the D1–D7 coding.** On 6 December 2026 a team member re-coded the 42 D1–D7 codes for Romania without seeing ours. Agreement was 71% (Cohen's κ 0.63).
+- **The disagreements were settled at the source.** Of the 12, our AI-assisted code was right 9 times, and the person found the one error that mattered: the IGI statistics page does link to its open data. Correcting it raised Romania from 42.5 to 45.8.
+- **What is not yet checked by a person:** the per-statistic codes and the Bulgaria and Poland codes.
+
+## 3. What the application is, and who it helps
+
+The application is a set of web pages that opens in any browser. It needs no account and no installation, and runs from a copy of the repository with one command. Every page reads the same published result files, so a figure on screen is the figure in the documents.
+
+| Who | What they get |
+|---|---|
+| **The producers** (IGI, the National Institute of Statistics, ministries) | exactly which statistic is missing, late, mislabelled or unfindable, and the concrete step that fixes it, with its effect on the score |
+| **Policy makers and UNHCR** | a reproducible score, a diagnosis of where the gap sits, and a costed path of proposals |
+| **NGOs, journalists, local authorities** | the key figures with their source and their warning, a county map, and a one-page brief on demand |
+| **Refugees and stateless people** | a summary in Ukrainian and English: what is published about them, what is not, and where to find help |
+| **Other countries and analysts** | the same rules applied in the browser to any country, and every result recomputable from the files |
+
+**On every page:**
+- **Languages:** English, Romanian and Ukrainian.
+- **Quick search:** Ctrl K.
+- **The Statonaut AI Assistant:** the round button at the bottom right. It answers only from the project's verified data, gives the source of every figure, and says so when nothing is published. It is rule-based: no API key, and questions are sent nowhere.
+
+## 4. Page by page: what to show and why it matters
+
+The menu groups the pages under **Results**, **Tools**, **Evidence** and **Method**. In the live demo we follow the route marked ★. The other pages are there for questions.
+
+### ★ Home (`index.html`)
+- **What it shows:** the project's question, "The data exist. But can they be seen?", answered with two numbers: Romania's score (45.8) and the channel gap (national 49 against international 66).
+- **What to look at:** the two numbers, then the three paths: explore the data, see the analysis, or go to the page for the jury.
+- **Why it matters:** the whole finding fits on one screen.
+
+### Results
+
+#### Key figures (`cifre.html`)
+- **What it shows:** the figures people ask for most, one card each, with the source, the definition and a warning about how the figure can be misread.
+- **What to look at:** any card's warning, the ready citation, and the message that can be sent to the producer when something is missing.
+- **Why it matters:** it turns statistics into something a journalist or an NGO can quote correctly. Cards can be embedded in other websites.
+
+#### ★ Statonauts Lab (`laborator.html`)
+- **What it shows:** the score, the three indicators and the seven components, the score statistic by statistic, the findings, and a simulator.
+- **What to look at:**
+  - **The weights slider:** move the indicator weights and watch the category change.
+  - **The simulator:** tick a few proposals and watch the score rise.
+  - **The live Eurostat check:** ask Eurostat whether newer data exist than in our snapshot.
+- **Why it matters:** the score is not a black box. Every number can be taken apart and moved.
+
+#### Country sheet (`fisa.html`)
+- **What it shows:** one printable A4 page per country (Romania, Bulgaria, Poland): the score, the indicators, how each statistic was coded, and what would raise the score most.
+- **Why it matters:** it is what a statistical office would put on a desk.
+
+#### ★ Proposals (`politici.html`)
+- **What it shows:** 18 publication steps, each with who acts, the instrument, the decision it enables and who gains. The path runs from 45.8 to 87.0 after 12 steps and 100 after 18.
+- **What to look at:** each proposal's contribution (its Shapley value: its average effect over every possible order of applying the proposals), and the fact that direct links from the IGI page are already in place, so that proposal adds 0.
+- **Why it matters:** the project ends in actions with an owner, not in a ranking.
+
+### Tools
+
+#### Romania in 3D (`harta3d.html`)
+- **What it shows:** each county rises with the official figure of the chosen layer. Counties with no published figure stay flat and grey.
+- **Why it matters:** missing data become visible as holes in the map.
+
+#### Scenario studio (`scenarii.html`)
+- **What it shows:** each proposal placed in the year it could happen, from 2027 to 2030, with the score recomputed at once.
+- **Why it matters:** the plan is saved in the link and can be sent to a ministry. It is a scenario, not a forecast.
+
+#### Compare (`compara.html`)
+- **What it shows:** two or three profiles side by side (a country, Romania after some proposals, or a scenario), all scored with the same rules.
+
+#### Report builder (`raport.html`)
+- **What it shows:** a one-page brief for a mayor, an NGO, a journalist or a ministry. You choose the reader, the county and the blocks; every figure keeps its source and warning.
+- **Why it matters:** the evidence reaches people who will never open a dashboard.
+
+#### ★ Score a country (`evaluare.html`)
+- **What it shows:** fill in or load the coding sheet, and the score is computed as you type, with the range when the unknowns are set to 0 or 1.
+- **Why it matters:** this is how the method scales. Any country can be scored in the browser, and nothing leaves it.
+
+#### Explorer (`explorator.html`)
+- **What it shows:**
+  - what national institutions publish against international sources, for 31 countries;
+  - the channel diagnostic: availability, format and metadata, timeliness, disaggregation (C1–C4);
+  - the do-no-harm flag;
+  - a county map.
+- **Why it matters:** it shows where the gap sits, in national channels rather than in production.
+
+#### Daily observatory (`observator.html`)
+- **What it shows:** every morning a scheduled job asks the public sources whether anything changed: a new month at Eurostat, a new IGI dataset, a changed licence, a site that stopped answering.
+- **Why it matters:** the assessment stays current after the datathon, and can be followed by RSS.
+
+#### IncNav-X (`incnavx.html`)
+- **What it shows:** our research extension. It follows the whole path from production to correct interpretation, with six modules:
+  - a knowledge graph;
+  - an invisibility index;
+  - an adversarial audit;
+  - user-centric retrieval;
+  - an intervention simulator;
+  - a continuous observatory.
+- **Why it matters:** a statistic can be published and still be useless if nobody can find or read it correctly. The results are models, labelled as such.
+
+### Evidence
+
+#### Analysis (`analiza.html`)
+- **What it shows:** the whole analysis on one page: methods, hypothesis tests with the Holm correction, exploratory analysis, machine learning, text analysis and limits.
+- **Why it matters:** every chart links to its exported values and its code.
+
+#### ★ Sources (`surse.html`)
+- **What it shows:** the evidence library, 333 records searchable by institution and status, with format and collection status.
+- **Why it matters:** every code in the score points to a piece of evidence.
+
+#### ★ Reproduction (`reproducere.html`)
+- **What it shows:** "Don't take our word for it." The page recomputes the scores of Romania, Bulgaria and Poland in the browser and checks the SHA-256 fingerprint of every file.
+- **Why it matters:** the jury can verify the results in seconds, without trusting us.
+
+#### Audit (`audit.html`)
+- **What it shows:** the checks of our internal audit, recomputed live from the files, with a fixed random seed. Simulations are labelled as simulations.
+
+#### Open data downloads (`downloads.html`)
+- **What it shows:** every file behind the scores, in CSV and JSON, with its fingerprint.
+
+#### Human Validation Lab (`validare/`, `recodare.html`)
+- **What it shows:** independent coders work in separate profiles and cannot see the other coder's answers, the AI's codes or the score until they lock their own.
+- **What to look at:** the team-progress table. Task E is done; the other tasks are listed with what remains.
+- **Why it matters:** it turns "trust our AI-assisted coding" into a measured agreement.
+
+### Method
+
+#### ★ Methodology (`metodologie.html`)
+- **What it shows:** the definitions, how the indicators were chosen word by word, the rejected alternatives, what counts and only once, what remains to be checked, and how to apply the method elsewhere.
+- **Why it matters:** this is where conceptual validity is argued.
+
+#### Information loss and privacy (`informatie.html`)
+- **What it shows:** how much of the information produced about asylum applicants reaches the public, measured in bits, and the frontier between useful data and protected people.
+- **Why it matters:** protecting people behind small numbers counts as protection, never as a gap.
+
+#### International pilot (`pilot.html`)
+- **What it shows:** the same rules applied to Bulgaria (43.0) and Poland (68.3). Poland is above both; Romania and Bulgaria cannot be ranked against each other.
+- **What to keep in mind:** these codes are preliminary and AI-assisted.
+
+#### For the jury (`juriu.html`)
+- **What it shows:** every question of the official scoring sheet, in its order, with our answer and a link to where it can be checked.
+
+#### For refugees · UA (`ua.html`)
+- **What it shows:** a summary in Ukrainian and English for the people the statistics describe.
+- **Why it matters:** the results go back to the people they are about.
+
+## 5. A suggested 10-minute demo route
+
+| Minutes | Page | The point to make |
+|---|---|---|
+| 0–1 | Home | The data exist but cannot be seen: 45.8 and the 49 vs 66 gap |
+| 1–3 | Methodology | One component per word of the official definition; three indicators; four rules |
+| 3–5 | Statonauts Lab | Take the score apart; move the weights; the category is likely "low", not certain |
+| 5–6 | Sources → Reproduction | Every code has evidence, and the jury can recompute everything |
+| 6–8 | Proposals | 18 steps with owners; 45.8 → 87.0 after 12, mostly by publishing what Eurostat already receives |
+| 8–9 | Score a country | The method scales: any country in the browser |
+| 9–10 | AI Assistant, Human Validation Lab | How AI was used, and how a person checked it |
+
+## 6. What we do not claim
+
+- **This is not an official IncNav assessment.** It is an exploratory test of a method.
+- **We do not say Romania's figures are wrong.** We say they are hard to find, partly unusable, or labelled in ways that mislead. In one case two official definitions of the same series contradict each other.
+- **The 25/50/75 bands are IncNav conventions, not calibrated thresholds.** That is why we report the probability of crossing 50.
+- **Not every code has been checked by a person.** The D1–D7 coding was checked blind by one person. The per-statistic codes and the Bulgaria–Poland pilot have not been checked by a person yet, and we say so wherever they are used.
+- **Some results are models, not observations.** IncNav-X results and the policy path are labelled as models or scenarios.
+
+## 7. Key figures at a glance
+
+| Figure | Value |
+|---|---|
+| Romania, dimension score | **45.8 / 100, "low"** (90% interval 29.8–66.3; P(≥ 50) = 0.34) |
+| Indicators | I1 76.7 · I2 36.8 · I3 23.9 |
+| Channel diagnostic | national 49 vs international 66 |
+| Other countries (preliminary) | Bulgaria 43.0 · Poland 68.3 |
+| Policy path | 87.0 after 12 proposals · 93.4 after 14 · 100 after 18 |
+| Evidence | 333 records, each with URL, access date and status |
+| Human check of the D1–D7 coding | 42 items, 71% agreement, κ 0.63; one error corrected (42.5 → 45.8) |
+| Small cells | 34 of 42 non-zero cells in the open asylum file are 1–4 people (protection flag) |
+| Uncertainty | about 90% from the indicator weights; the unknown codes move the score only between 44.0 and 47.7 |
+
+*Statonauts (Team 4) · UNHCR Datathon 2026 · Repository: github.com/Mario-Culica/statonauts-incnav (access on request)*

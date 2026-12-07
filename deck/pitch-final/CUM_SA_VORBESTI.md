@@ -141,7 +141,7 @@ Pentru fiecare slide: **când** (cronometru, ritm de ~130 de cuvinte pe minut, c
 
 ### 13 · Limitations · 6:24–6:49 · vorbitorul 2
 
-**Apeși:** → o dată; bara 79/21 se umple, apoi apar limitările.
+**Apeși:** → o dată; bara 66/34 se umple, apoi apar limitările.
 
 **Spui:**
 
@@ -329,7 +329,7 @@ Pentru fiecare slide: **când** (cronometru, ritm de ~130 de cuvinte pe minut, c
 | Întrebare | Răspuns |
 |---|---|
 | Who checked the codes? | AI proposed them with a link to the evidence; one of us checked them. A second independent coder is the next step, and the form is ready in the app. |
-| Why these weights? | Equal weights, because weights are a value judgement. We tested 20,000 others: Romania stays low in 79%. |
+| Why these weights? | Equal weights, because weights are a value judgement. We tested 20,000 others: Romania stays low in 66%. |
 | Why these six statistics? | They come from the EGRISS recommendations, IRRS and IROSS. Which ones are in the list is our choice, so we report it as a limitation. |
 | Isn't this Data Production? | No. We only score statistics that are already produced. Whether people are counted is Production. |
 | Does it work outside Romania? | Yes. Bulgaria and Poland, and 31 countries automatically. One person needs 2.5–4 hours per country. |

@@ -323,7 +323,7 @@
     var a = svgEl('text', { x: x(29.2), y: 72, 'text-anchor': 'middle', class: 'su-t' }, sv); a.textContent = '29.2';
     var b = svgEl('text', { x: x(58.6), y: 72, 'text-anchor': 'middle', class: 'su-t' }, sv); b.textContent = '58.6';
     svgEl('line', { x1: x(50), x2: x(50), y1: 4, y2: 150, class: 'su-50' }, sv);
-    var c50 = svgEl('text', { x: x(50) + 10, y: 18, class: 'ax' }, sv); c50.textContent = 'chance of 50 or more: 0.21';
+    var c50 = svgEl('text', { x: x(50) + 10, y: 18, class: 'ax' }, sv); c50.textContent = 'chance of 50 or more: 0.34';
     var dot = svgEl('circle', { cx: x(W.score), cy: 93, r: 13, class: 'su-dot' }, sv);
     var draw = svgEl('text', { x: L, y: 240, class: 'su-draw' }, sv); draw.textContent = '';
     sv.mcRun = function (p) {
