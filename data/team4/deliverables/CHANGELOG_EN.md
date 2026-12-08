@@ -2,6 +2,12 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 45.8, after the source check of 3 December and the human check of 6 December 2026.*
 
+## 2026-12-07 · Task V and P locked by Annotator A; figure fixes
+- Human Validation Lab: Annotator A has locked tasks V (108 per-statistic codes for Romania) and P (50 Bulgaria–Poland codes), after task E. Only counts are shared (`validare/rezultate/progres.json`); the answers stay out of git until Annotator B locks the same tasks. Team split: A and B code E, V, P; C codes A, then R, Q, K, U, B, and adjudicates.
+- The chance that Romania reaches 50 is 0.34 (66% of Monte Carlo runs below 50) after the 6 Dec correction; decks, rehearsal notes and analysis updated.
+- Proposals page: intervention #11 shows +1.67 (as in `twin.json`; it showed +1.66), and the Shapley values add up to 54.2 = 100 − 45.8 (the text still said 57.5, the total for the old score 42.5). Same fix in `3_FULL_ANALYSIS_EN.md`.
+- No score changed.
+
 ## 2026-12-06 · Human check of the D1–D7 codes (task E): Romania 42.5 → 45.8
 - One team member re-coded blind the 42 D1–D7 items for Romania in the Human Validation Lab; the AI-assisted codes stayed hidden until all answers were locked (`validare/adnotari/A.json`). Agreement 30/42 = 71.4%, Cohen's κ 0.633 (bootstrap 95% CI 0.46–0.79); by part: cells 18/24, D4 2/5, D5 7/7, D7 3/6.
 - The 12 disagreements were checked at source (`validare/adnotari/adjudecare_E.json`): AI-assisted code right 9, the person right 1, neither 1, borderline 1. Accuracy against the adjudicated codes: AI-assisted 39/42 (92.9%, Wilson 95% CI 81.0–97.5%), the person 31/42 (73.8%, 58.9–84.7%); both assume the 30 agreed codes are correct (`validare/rezultate/E_A_vs_model.json`).

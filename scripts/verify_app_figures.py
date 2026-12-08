@@ -46,7 +46,8 @@ REQUIRE = {
     "juriu.html": [("RO score", f1(ro["scor"])), ("RO interval", EXPECT["RO interval"]), ("P(>=50)", f"{ro['P_peste_50']:.2f}")],
 }
 LABEL = re.compile(r"v1|v2\b|v2\.1|baseline|source check|verificarea surselor|histor|earlier|previous|before|old|was |withdrawn|archiv|record", re.I)
-STALE = [r"49[.,]8", r"45[.,]7", r"43[.,]7", r"88[.,]8", r"97[.,]1", r"39[.,]7\s*[–-]\s*58[.,][89]",
+# (?<![\d.,]) and (?!\d): skip digits inside a longer number, e.g. table cells 2.44|9.85 read as "2.449.85"
+STALE = [r"(?<![\d.,])49[.,]8(?!\d)", r"(?<![\d.,])45[.,]7(?!\d)", r"(?<![\d.,])43[.,]7(?!\d)", r"(?<![\d.,])88[.,]8(?!\d)", r"(?<![\d.,])97[.,]1(?!\d)", r"39[.,]7\s*[–-]\s*58[.,][89]",
          r"(?<![\d.,])35[.,]5(?![\d%])", r"19[.,]2\s*[–-]\s*51[.,]4",  # v2.2 before the source check of 03.12.2026
          r"\bD2\D{0,8}25\b", r"\bD3\D{0,8}66[.,]7", r"\bD4\D{0,8}30\b", r"\bD5\D{0,8}64[.,]3", r"\bD6\D{0,8}46[.,]2"]
 RO_WORD = re.compile(r"\b[\wăâîșțĂÂÎȘȚ]*[ăâîșțĂÂÎȘȚ][\wăâîșțĂÂÎȘȚ]*\b|\b(și|pentru|este|sunt|care|nu este|din|privind)\b")

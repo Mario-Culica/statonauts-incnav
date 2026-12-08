@@ -291,7 +291,7 @@ Neither kind of validity is demonstrated. The pillar we expected to be unrelated
 
 ## 10. What Romania could do
 
-A score is useful only if it points to concrete action. We applied each proposal to Romania's real codes and scored the result again with the same engine. The table gives the exact Shapley value of each proposal (`analysis/incnav_x/results/twin.json`), that is, its average contribution over all the orders in which the proposals could be adopted. The values add up to 57.5 = 100 − 45.8. They are simulations on the coding model, not causal effects. Taken in the order of the policy page, the score goes from 45.8 to 87.0 after the first 12 proposals, 93.4 after 14 and 100 after 18.
+A score is useful only if it points to concrete action. We applied each proposal to Romania's real codes and scored the result again with the same engine. The table gives the exact Shapley value of each proposal (`analysis/incnav_x/results/twin.json`), that is, its average contribution over all the orders in which the proposals could be adopted. The values add up to 54.2 = 100 − 45.8. They are simulations on the coding model, not causal effects. Taken in the order of the policy page, the score goes from 45.8 to 87.0 after the first 12 proposals, 93.4 after 14 and 100 after 18.
 
 | # | Who | Proposal | Type | Shapley (points) |
 |---|---|---|---|---|
