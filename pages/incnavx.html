@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>IncNav-X · Statonauts</title>
 <meta name="description" content="IncNav-X: from published statistics to effective statistical inclusion. Knowledge Graph, invisibility, adversarial audit, user-centric retrieval, intervention simulator and continuous observatory, on Romania's real data.">
-<meta name="theme-color" content="#103c3b"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/css/public.css"><link rel="stylesheet" href="assets/css/modern.css"><link rel="stylesheet" href="assets/css/theme.css"><link rel="stylesheet" href="assets/css/assistant.css">
+<meta name="theme-color" content="#103c3b"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="../assets/css/public.css"><link rel="stylesheet" href="../assets/css/modern.css"><link rel="stylesheet" href="../assets/css/theme.css"><link rel="stylesheet" href="../assets/css/assistant.css">
 <style>
 .ix-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px;padding:8px 0}
 .ix-tabs button{font:600 14px 'Public Sans',sans-serif;padding:7px 12px;border-radius:999px;border:1px solid var(--line,#cfdcdd);background:#fff;cursor:pointer;color:#163f3e}
@@ -54,14 +54,14 @@ select.ix-sel{padding:7px;border-radius:8px;border:1px solid #b9c6c9;font:inheri
 <div class="ix-p" id="p-evid"></div>
 <div class="ix-p" id="p-more"></div>
 </section></main>
-<footer class="site-footer"><div><a class="wordmark" href="index.html">statonauts</a><p>Data that make people visible.</p></div><div><span>UNHCR Datathon 2026 · Romania</span><p>Independent exploratory analysis.</p><a href="data/team4/deliverables/INCNAVX.md">IncNav-X documentation</a> · <a href="juriu.html" lang="en">For the jury</a> · <a href="reproducere.html">Reproduction</a> · <a href="validare/">Human validation</a></div></footer>
-<script src="assets/js/lang.js" defer></script><script src="assets/js/palette.js" defer></script><script src="assets/js/product.js" defer></script><script src="assets/js/glossary.js" defer></script><script src="assets/js/team4-engine-v2.js"></script>
+<footer class="site-footer"><div><a class="wordmark" href="index.html">statonauts</a><p>Data that make people visible.</p></div><div><span>UNHCR Datathon 2026 · Romania</span><p>Independent exploratory analysis.</p><a href="../data/team4/deliverables/INCNAVX.md">IncNav-X documentation</a> · <a href="juriu.html" lang="en">For the jury</a> · <a href="reproducere.html">Reproduction</a> · <a href="../validare/">Human validation</a></div></footer>
+<script src="../assets/js/lang.js" defer></script><script src="../assets/js/palette.js" defer></script><script src="../assets/js/product.js" defer></script><script src="../assets/js/glossary.js" defer></script><script src="../assets/js/team4-engine-v2.js"></script>
 <script>
 (function () {
   'use strict';
   const $ = s => document.querySelector(s), esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const nf = (x, d) => x == null ? '–' : Number(x).toLocaleString('en-GB', { minimumFractionDigits: d == null ? 1 : d, maximumFractionDigits: d == null ? 1 : d });
-  const R = 'data/team4/analysis/incnav_x/results/';
+  const R = '../data/team4/analysis/incnav_x/results/';
   /* Display-only translation of the labels stored in results/*.json (the JSON files, keys and values stay unchanged).
      Exact matches first, then patterns for strings that embed figures; anything unknown is shown as stored. */
   const TR = {
@@ -340,7 +340,7 @@ select.ix-sel{padding:7px;border-radius:8px;border:1px solid #b9c6c9;font:inheri
     const CS = RET.cautare_automata;
     $('#p-ret').innerHTML = `<p class="ix-q">Can a person find, understand and reuse the figure they need?</p>
       <div class="ix-grid">${Object.entries(CS.tari).map(([c, x]) => `<div class="ix-card"><h3>${c} · national portal <span class="tag t-emp">archived search</span><span class="tag t-ai">rule-based relevance</span></h3><p>MRR ${nf(x.MRR, 3)} · nDCG@10 ${nf(x['nDCG@10_mediu'], 3)} · success@10 ${nf(x['succes@10 (foarte relevant)'], 2)}</p><p class="ix-small">${Object.entries(x.pe_statistica).map(([s, y]) => s + ': ' + (y.rang_primul_foarte_relevant ? 'rank ' + y.rang_primul_foarte_relevant : 'not found')).join(' · ')}</p></div>`).join('')}
-      <div class="ix-card"><h3>Real users</h3><p>${et(RET.utilizatori.status)}</p><p class="ix-small">The test is ready: ${RET.sarcini.length} tasks with a verifiable answer, including “the information is not available”. <a href="validare/utilizatori.html">Open the User Testing Lab</a></p></div></div>
+      <div class="ix-card"><h3>Real users</h3><p>${et(RET.utilizatori.status)}</p><p class="ix-small">The test is ready: ${RET.sarcini.length} tasks with a verifiable answer, including “the information is not available”. <a href="../validare/utilizatori.html">Open the User Testing Lab</a></p></div></div>
       <div class="ix-card ix-wrap"><h3>The tasks <span class="tag t-ai">answer key to be checked (task Q)</span></h3><table class="ix"><thead><tr><th>Id</th><th>Task</th><th>Answer from the evidence</th><th>Evidence</th></tr></thead><tbody>${RET.sarcini.map(t => `<tr><td>${t.id}</td><td>${et(t.q)}</td><td>${typeof t.raspuns === 'number' ? nf(t.raspuns, 0) : et(t.raspuns)}</td><td class="ix-small">${et(t.dovada)}</td></tr>`).join('')}</tbody></table></div>`;
     /* ---------- twin ---------- */
     const dec = s => { const b = atob(s), a = new Uint16Array(b.length / 2); for (let i = 0; i < a.length; i++) a[i] = b.charCodeAt(2 * i) | (b.charCodeAt(2 * i + 1) << 8); return a; };
@@ -403,7 +403,7 @@ select.ix-sel{padding:7px;border-radius:8px;border:1px solid #b9c6c9;font:inheri
       <p class="ix-small">${et(O.nota_adevar)}. ${et(O.PELT_retrospectiv.nota)}. ${et(O.comparatie_cu_evaluarea_statica)}.</p></div>
       <div class="ix-card ix-wrap"><h3>Alerts <span class="tag t-pend">no alert is confirmed until a person checks it (task O)</span></h3><table class="ix"><thead><tr><th>Id</th><th>Type</th><th>Severity</th><th>Explanation</th><th>Alternatives</th><th>Recommendation</th><th>State</th></tr></thead><tbody>${O.alerte.map(a => `<tr><td>${esc(a.id)}</td><td>${et(a.tip)}</td><td>${et(a.severitate)}</td><td>${et(a.explicatie)}</td><td class="ix-small">${esc(a.explicatii_alternative.map(tr).join('; '))}</td><td class="ix-small">${et(a.recomandare)}</td><td>${esc(a.stare)}</td></tr>`).join('')}</tbody></table></div>`;
     /* ---------- human validation ---------- */
-    $('#p-val').innerHTML = `<p class="ix-q">What do people need to check, and why?</p><div class="ix-card"><p>All IncNav-X results are computed automatically or with AI assistance. Independent human validation is prepared in the <a href="validare/">Human Validation Lab</a>, with the new tasks <b>K</b> (graph relations), <b>I</b> (invisibility), <b>O</b> (observatory alerts) and <b>Q</b> (the user-test answer key), next to the existing tasks E, V, P, A, R, B, C, D, G, F. No human-validation or user-test results exist yet. The test with real users: <a href="validare/utilizatori.html">User Testing Lab</a>. The exact steps: <a href="docs/echipa/START_HERE_HUMAN_VALIDATION.md">START_HERE_HUMAN_VALIDATION.md</a>.</p></div>`;
+    $('#p-val').innerHTML = `<p class="ix-q">What do people need to check, and why?</p><div class="ix-card"><p>All IncNav-X results are computed automatically or with AI assistance. Independent human validation is prepared in the <a href="../validare/">Human Validation Lab</a>, with the new tasks <b>K</b> (graph relations), <b>I</b> (invisibility), <b>O</b> (observatory alerts) and <b>Q</b> (the user-test answer key), next to the existing tasks E, V, P, A, R, B, C, D, G, F. No human-validation or user-test results exist yet. The test with real users: <a href="../validare/utilizatori.html">User Testing Lab</a>. The exact steps: <a href="../docs/echipa/START_HERE_HUMAN_VALIDATION.md">START_HERE_HUMAN_VALIDATION.md</a>.</p></div>`;
     /* ---------- more ---------- */
     /* ---------- D1–D7 indicator lab ---------- */
     if (V2 && V2.tari) {
@@ -450,8 +450,8 @@ select.ix-sel{padding:7px;border-radius:8px;border:1px solid #b9c6c9;font:inheri
       draw();
     }
     $('#p-more').innerHTML = `<div class="ix-grid">
-      <div class="ix-card"><h3>Methodology and proofs</h3><p class="ix-small"><a href="data/team4/deliverables/INCNAVX.md">INCNAVX.md</a>: the theory of effective inclusion, the formulas, the properties, the contracts between modules, the ablations, the limits.</p></div>
-      <div class="ix-card"><h3>Research and originality</h3><p class="ix-small"><a href="data/team4/deliverables/INCNAVX_RESEARCH.md">INCNAVX_RESEARCH.md</a>: the literature, the originality matrix, the hypotheses, the paper outline.</p></div>
+      <div class="ix-card"><h3>Methodology and proofs</h3><p class="ix-small"><a href="../data/team4/deliverables/INCNAVX.md">INCNAVX.md</a>: the theory of effective inclusion, the formulas, the properties, the contracts between modules, the ablations, the limits.</p></div>
+      <div class="ix-card"><h3>Research and originality</h3><p class="ix-small"><a href="../data/team4/deliverables/INCNAVX_RESEARCH.md">INCNAVX_RESEARCH.md</a>: the literature, the originality matrix, the hypotheses, the paper outline.</p></div>
       <div class="ix-card"><h3>The other sections of the app</h3><p class="ix-small"><a href="laborator.html">The D1–D7 lab and the simulator</a> · <a href="explorator.html">Evidence explorer</a> · <a href="pilot.html">International comparison</a> · <a href="metodologie.html">Methodology</a> · <a href="reproducere.html">Reproduction</a> · <a href="juriu.html" lang="en">Jury guide</a></p></div>
       <div class="ix-card"><h3>Reproduction</h3><p class="ix-small"><code>python data/team4/analysis/incnav_x/integrate.py</code> rebuilds all the results (several minutes); <code>python tests/test_incnavx.py</code> runs the tests.</p></div></div>`;
     /* ---------- country assessment ---------- */

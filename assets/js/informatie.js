@@ -5,7 +5,7 @@
   var $ = function (s) { return document.querySelector(s); };
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var R;
-  try { R = await (await fetch('data/team4/analysis/informatie/rezultate_informatie.json')).json(); }
+  try { R = await (await fetch('../data/team4/analysis/informatie/rezultate_informatie.json')).json(); }
   catch (e) { $('#ifStatus').textContent = 'The results could not be loaded (open the site through the local server).'; return; }
   $('#ifStatus').hidden = true;
   var A = R.A_levels, B = R.B_information_loss, C = R.C_privacy_utility;
@@ -70,5 +70,5 @@
   $('#ifBest').innerHTML = '<thead><tr><th>Protection at least</th><th>Best policy</th><th>Utility</th><th>Protection</th></tr></thead><tbody>' + C.best_at_protection.map(function (b) { return '<tr><td>' + Math.round(100 * b.protection_at_least) + '%</td><td>' + esc((b.suppress_below ? 'suppress cells below ' + b.suppress_below : 'no suppression') + ', ' + (b.rounding > 1 ? 'round to ' + b.rounding : 'no rounding') + ', ' + b.citizenships + ' citizenships, ' + b.structure + ' table') + '</td><td>' + f1(100 * b.utility) + '%</td><td>' + f1(100 * b.protection) + '%</td></tr>'; }).join('') + '</tbody>';
   $('#ifRefs').innerHTML = Object.keys(refs).map(function (k) { var p = refs[k]; return '<li><b>' + esc(k) + '</b>: utility ' + f1(100 * p.utility) + '%, protection ' + f1(100 * p.protection) + '%</li>'; }).join('');
   $('#ifLimits').textContent = C.limits;
-  $('#ifSrc').innerHTML = 'Eurostat migr_asyappctzm, first-time applicants, Romania, ' + esc(R.source.months[0]) + ' to ' + esc(R.source.months[1]) + ' (Eurostat update ' + esc(String(R.source.eurostat_updated).slice(0, 10)) + '); reference year ' + esc(R.source.reference_year) + ': ' + R.source.published_total + ' applicants, of whom the published cross table shows ' + R.source.published_cross_table_sum + '. ' + B.plausible_tables.draws + ' plausible unrounded tables (simulated). <a href="data/team4/analysis/informatie/rezultate_informatie.json" download>Results (JSON)</a> · <a href="data/team4/analysis/informatie/informatie.py" download>Script</a>';
+  $('#ifSrc').innerHTML = 'Eurostat migr_asyappctzm, first-time applicants, Romania, ' + esc(R.source.months[0]) + ' to ' + esc(R.source.months[1]) + ' (Eurostat update ' + esc(String(R.source.eurostat_updated).slice(0, 10)) + '); reference year ' + esc(R.source.reference_year) + ': ' + R.source.published_total + ' applicants, of whom the published cross table shows ' + R.source.published_cross_table_sum + '. ' + B.plausible_tables.draws + ' plausible unrounded tables (simulated). <a href="../data/team4/analysis/informatie/rezultate_informatie.json" download>Results (JSON)</a> · <a href="../data/team4/analysis/informatie/informatie.py" download>Script</a>';
 })();

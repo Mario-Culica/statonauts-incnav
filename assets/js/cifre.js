@@ -19,7 +19,7 @@
   var toast = function (m) { var el = $('#kfToast'); el.textContent = m; el.classList.add('on'); setTimeout(function () { el.classList.remove('on'); }, 1800); };
   var copy = function (txt, msg) { (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(function () { toast(msg); }, function () { window.prompt('Copy:', txt); }); };
   var D;
-  try { D = await (await fetch('data/cifre.json')).json(); } catch (e) { $('#kfList').textContent = 'The figures could not be loaded (open the site through the local server).'; return; }
+  try { D = await (await fetch('../data/cifre.json')).json(); } catch (e) { $('#kfList').textContent = 'The figures could not be loaded (open the site through the local server).'; return; }
   var here = location.href.split('#')[0].split('?')[0];
   var site = here.replace(/cifre\.html$/, '');
   var cite = function (f) { return 'Statonauts (Team 4) (2026). ' + f.title + ': ' + Number(f.value).toLocaleString('en-GB') + ' ' + f.unit + ', ' + f.period + '. Source: ' + f.source.name + ' (' + f.source.url + '). Accessed ' + D.accessed + '. ' + here + '#' + f.id; };

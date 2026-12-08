@@ -361,7 +361,7 @@ The raw data are not in git; `data/team4/DATE_BRUTE.md` explains where they are 
 |---|---|---|
 | Scores | `cd data/team4 && python analysis/v2/metodologie_v2.py` | Romania 45.8, Bulgaria 43.0, Poland 68.3 in `analysis/v2/rezultate_v2.json` |
 | Tests, EDA, ML, NLP, 31 countries, validity, accessibility | `bash data/team4/run_all.sh` | outputs in `data/team4/analysis/*/` |
-| The app | `python -m http.server 8765 --bind 127.0.0.1`, then open http://127.0.0.1:8765/ | the Analysis page (`analiza.html`) shows the analysis with all charts |
+| The app | `python -m http.server 8765 --bind 127.0.0.1`, then open http://127.0.0.1:8765/ | the Analysis page (`pages/analiza.html`) shows the analysis with all charts |
 
 We tested this with Python 3.12.10 on Windows 11; Python ≥ 3.9 is required, and the packages are pinned in `data/team4/analysis/requirements.txt`. The figure files in `analysis/*/` carry Romanian labels, and the Romanian versions of this report are in `ro/`. The full step-by-step guide, including how to apply the method to another country, is the replication documentation (`4_REPLICATION.md`).
 

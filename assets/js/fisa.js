@@ -16,8 +16,8 @@
   var bar = function (label, v, cls) { return '<div class="b ' + (cls || '') + '"><span>' + label + '</span><i><s style="width:' + v + '%"></s></i><em>' + f1(v) + '</em></div>'; };
   try {
     if (!NAMES[c]) throw new Error('Country sheets exist for RO, BG and PL; score other countries on evaluare.html.');
-    var R = await (await fetch('data/team4/analysis/v2/rezultate_v2.json')).json();
-    var K = await (await fetch('data/team4/analysis/v2/coduri_v2.json')).json();
+    var R = await (await fetch('../data/team4/analysis/v2/rezultate_v2.json')).json();
+    var K = await (await fetch('../data/team4/analysis/v2/coduri_v2.json')).json();
     var r = R.tari[c], k = K.tari[c];
     var h = '<header><div><h1>' + NAMES[c] + ' · IncNav Data Dissemination</h1><small>Statonauts (Team 4) · evidence of 24 Nov–1 Dec 2026 · an exploratory test, not an official assessment</small></div><small>' + (c === 'RO' ? 'codes AI-assisted, human check pending' : 'preliminary, AI-assisted codes') + '</small></header>';
     h += '<div class="top"><div class="score"><b>' + f1(r.scor) + '</b><span>' + cat(r.scor) + '</span><p>90% interval ' + f1(r.monte_carlo_90[0]) + '–' + f1(r.monte_carlo_90[1]) + '<br>P(score ≥ 50) = ' + Number(r.P_peste_50).toFixed(2) + '<br>unknowns 0 → 1: ' + f1(r.limite_necunoscute['necunoscut = 0']) + '–' + f1(r.limite_necunoscute['necunoscut = 1']) + '</p></div><div class="bars">' +
@@ -36,9 +36,9 @@
       '<li><b>D7 findability</b>: ' + Object.keys(F).map(function (x) { return F[x] + ' ' + k.find[x]; }).join(' · ') + '</li>' +
       '<li><b>D6 coherence</b> with Eurostat: ' + r.d6_nucleu.map(function (x) { return x.statistica + ' ' + x.an + ' ' + pct(x.national, x.eurostat) + ' (' + x.puncte + ')'; }).join(' · ') + (k.d6_lipsa && k.d6_lipsa.length ? ' · ' + k.d6_lipsa.map(function (x) { return x[0] + ' ' + x[1] + ' ' + ({ nepublicat: 'not published (0)', necomparabil: 'not comparable (0)', neverificat: 'not checked (0.5)' }[x[2]] || x[2]); }).join(' · ') : '') + '</li></ul>';
     if (c === 'RO') {
-      var T = await (await fetch('data/team4/analysis/incnav_x/results/twin.json')).json();
+      var T = await (await fetch('../data/team4/analysis/incnav_x/results/twin.json')).json();
       var top = T.shapley.filter(function (x) { return x.Shapley_S > 0 && PROP[x.interventie]; }).sort(function (a, b) { return b.Shapley_S - a.Shapley_S; }).slice(0, 8);
-      var CH = await (await fetch('data/team4/analysis/v2/diagnostic_channel_RO.json')).json();
+      var CH = await (await fetch('../data/team4/analysis/v2/diagnostic_channel_RO.json')).json();
       h += '<h2>What would raise the score most (Shapley value)</h2><table><thead><tr><th>Who</th><th>Proposal</th><th>Points</th></tr></thead><tbody>' + top.map(function (x) { return '<tr><td>' + (WHO[x.interventie] || 'IGI') + '</td><td>' + PROP[x.interventie] + '</td><td>+' + x.Shapley_S.toFixed(1) + '</td></tr>'; }).join('') + '</tbody></table>';
       h += '<h2>Context</h2><ul><li>Channel diagnostic (outside the score): national ' + CH.national.index + ' vs international ' + CH.international.index + ', a gap of ' + CH.gap_points + ' points (' + CH.gap_sensitivity_range[0] + '–' + CH.gap_sensitivity_range[1] + ').</li><li>Simulated path with all proposals: 45.8 → 87.0 (12) → 100 (18); simulations on the real codes, not forecasts.</li><li>Do no harm: small cells (1–4 persons) are published unprotected in the asylum sheet; protect them before adding breakdowns.</li></ul>';
     }

@@ -9,7 +9,7 @@ Unde un evaluator exigent ar putea încă să scadă puncte, ce am făcut și ce
 | # | Criteriu | Risc | Atenuare deja făcută | Ce rămâne deschis | Responsabil |
 |---|---|---|---|---|---|
 | R1 | Robustețe (35) | o singură codare umană; a doua trecere asistată de AI; audit al surselor asistat de AI (nu e orb), 3 dec. 2026; recodarea umană e planificată | declarat peste tot; Validation Lab pregătit (sarcina E, doi codori orbi, adjudecare, κ/α/AC1) | **două codări umane** | echipa (A + B) 👤 |
-| R2 | Scalabilitate (20) | țările pilot codate doar cu asistență AI | Bulgaria și Polonia codate cu codebook-ul neschimbat (`PILOT_INTERNATIONAL.md`, `pilot.html`); șablonul pentru o țară nouă | verificarea umană a celulelor pilot | echipa 👤 |
+| R2 | Scalabilitate (20) | țările pilot codate doar cu asistență AI | Bulgaria și Polonia codate cu codebook-ul neschimbat (`PILOT_INTERNATIONAL.md`, `pages/pilot.html`); șablonul pentru o țară nouă | verificarea umană a celulelor pilot | echipa 👤 |
 | R3 | Robustețe (35) | extragerea NLP nevalidată de oameni (0 din 113 propoziții eșantionate extrase) | raportat ca rezultat, nu ascuns; sarcinile A–D pregătite | sarcinile A–D | echipa 👤 |
 | R4 | Robustețe (35) | pragurile 25/50/75 sunt convenții | clasificate în `CODEBOOK.md` §3; metoda curentă raportează direct P(≥ 50) (România 0,34, „scăzut”); în metoda anterioară stătea pe un prag, spus deschis | — | — |
 | R5 | Conceptual (25) | D1 se suprapune cu Production | arbore de decizie și regulă în `CODEBOOK.md` §5; pentru România S3 e produsă (trimisă la Eurostat), dar nepublicată | făcut: spus pe slide-ul „ce se notează” | — |

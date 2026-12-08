@@ -63,7 +63,7 @@ Cursul din cadrul datathonului (S. Fierăscu, *From Counting People to Making Pe
 | O | Programul statistic național 2025 fixează ca obiectiv IGI „transmiterea către Eurostat”, cu doar un comunicat pentru public; niciun calendar | **puternic** |
 | L | licență deschisă pe data.gov.ro, dar site-ul IGI declară doar „Copyright”; celule mici publicate neprotejate; 0 din 8 statistici naționale în ucraineană sau engleză | parțial |
 
-Din 16 fluxuri de date documentate, 3 structurate merg de la IGI și INS la Eurostat și UNHCR, 6 ajung la public în România (3 dintre ele incomplete sau nedocumentate) și unul rămâne intern. Harta interactivă e în `metodologie.html#fluxuri`; aliații posibili pentru fiecare propunere (Grupul național de lucru pentru date, o taxonomie comună de tip CIVITAS, un Living Lab cu organizații conduse de refugiați) sunt în `politici.html#propuneri`.
+Din 16 fluxuri de date documentate, 3 structurate merg de la IGI și INS la Eurostat și UNHCR, 6 ajung la public în România (3 dintre ele incomplete sau nedocumentate) și unul rămâne intern. Harta interactivă e în `pages/metodologie.html#fluxuri`; aliații posibili pentru fiecare propunere (Grupul național de lucru pentru date, o taxonomie comună de tip CIVITAS, un Living Lab cu organizații conduse de refugiați) sunt în `pages/politici.html#propuneri`.
 
 ## Dovezi de validitate
 

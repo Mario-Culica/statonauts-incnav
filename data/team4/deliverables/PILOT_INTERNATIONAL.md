@@ -1,6 +1,6 @@
 # International pilot: Bulgaria and Poland
 
-**Status: preliminary.** The Bulgaria and Poland codings were made **with AI assistance** (Claude), from official files downloaded and read on 28.11.2026. They are **not human codings**. A person must check them (Human Validation Lab, task P, or the cell table in `pilot.html`) before they are reported as results. Romania's country-level coding is human; its per-statistic codes were extracted with AI assistance from those files and are also awaiting a two-person check (task V).
+**Status: preliminary.** The Bulgaria and Poland codings were made **with AI assistance** (Claude), from official files downloaded and read on 28.11.2026. They are **not human codings**. A person must check them (Human Validation Lab, task P, or the cell table in `pages/pilot.html`) before they are reported as results. Romania's country-level coding is human; its per-statistic codes were extracted with AI assistance from those files and are also awaiting a two-person check (task V).
 
 **Result:** Bulgaria **43.0**, Poland **68.3**, Romania **45.8** (§3).
 
@@ -19,7 +19,7 @@ Both are EU members, so Eurostat gives a common reference for D6.
 2. Downloaded each file that holds one of the 6 core statistics. There are 57 files in total, listed with SHA-256 hashes in `analysis/pilot/manifest_dovezi.csv`.
 3. Coded every statistic × channel cell (0–3) and every D4, D5 and D7 element with the codebook rules (`CODEBOOK.md` §2). Each code has a written reason.
 4. Built coherence checks (D6) only between national figures and Eurostat or UNHCR figures with the same concept. The rules follow Romania: concept conflicts score 0, and an undocumented definition scores 0.25.
-5. Computed the scores with the unchanged engine (`assets/js/team4-engine.js`) in `pilot.html`.
+5. Computed the scores with the unchanged engine (`assets/js/team4-engine.js`) in `pages/pilot.html`.
 
 No rule, threshold or weight was changed for the pilot.
 
@@ -84,5 +84,5 @@ Roughly 2–3 hours for both countries (not timed precisely), including finding 
 - `analysis/pilot/input/`: Eurostat and UNHCR API responses (open licence).
 - `analysis/pilot/descarca_eurostat.py`: downloads the Eurostat references again.
 - `analysis/pilot/manifest_dovezi.csv`: SHA-256 and source URL of every downloaded file. The files themselves are in the private release asset `statonauts_pilot_BG_PL_dovezi_2026-11-28.zip` (release `date-2026-11-24`), not in the repository.
-- `pilot.html`: scores recomputed in the browser, with the full coding table.
+- `pages/pilot.html`: scores recomputed in the browser, with the full coding table.
 - `ONBOARDING_NEW_COUNTRY.md`: the step-by-step template used here.

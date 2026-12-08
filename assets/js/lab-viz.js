@@ -3,7 +3,7 @@
 (async function () {
   'use strict';
   var R;
-  try { R = await (await fetch('data/team4/analysis/v2/rezultate_v2.json')).json(); } catch (e) { return; }
+  try { R = await (await fetch('../data/team4/analysis/v2/rezultate_v2.json')).json(); } catch (e) { return; }
   var ro = R.tari.RO, f1 = function (x) { return Number(x).toFixed(1); };
   var NAMES = { I1: 'Availability and findability', I2: 'Open, documented format', I3: 'Timeliness and detail' };
   // 1. rings

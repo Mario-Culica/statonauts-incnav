@@ -54,7 +54,7 @@ The figures people ask for most, each on its own card with its source, its defin
 
 <img src="app_guide/embed.jpg" alt="A key figure as an embeddable card" style="width:45%">
 
-*Any key figure can also be embedded in another website as a small card (`cifra-embed.html?id=…`), with its source and warning.*
+*Any key figure can also be embedded in another website as a small card (`pages/cifra-embed.html?id=…`), with its source and warning.*
 
 </section>
 

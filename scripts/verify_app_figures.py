@@ -64,7 +64,8 @@ with sync_playwright() as p:
     pg.on("pageerror", lambda e: errs.append(str(e)))
     for page in PAGES:
         errs.clear()
-        pg.goto(BASE + page, timeout=120000, wait_until="load")
+        # the site pages live in pages/; entries with a folder (validare/, deck/, data/) are given in full
+        pg.goto(BASE + ("" if "/" in page.split("?")[0] else "pages/") + page, timeout=120000, wait_until="load")
         pg.wait_for_timeout(2500)
         txt = pg.evaluate("""() => { const c = document.body.cloneNode(true);
             c.querySelectorAll('script,style,noscript,details.data-details,details.metric-details,[lang=ro],[lang=uk],blockquote,q,.src-excerpt').forEach(e => e.remove());

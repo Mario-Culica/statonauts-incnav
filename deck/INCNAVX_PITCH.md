@@ -9,7 +9,7 @@
 | Timp | Ce spui | Ce arăți |
 |---|---|---|
 | 0:00–0:30 | „Scorul ne spune dacă cifrele există. Am vrut să vedem dacă oamenii le pot și folosi.” | slide-ul 18 |
-| 0:30–1:00 | „Observatorul a văzut în iulie 2026, în luna publicării, că foaia «solicitări de azil» nu mai numără ucrainenii, ci pe toți. În septembrie a revenit. Nicio notă în fișier.” | `incnavx.html#jury`, pasul 2 |
+| 0:30–1:00 | „Observatorul a văzut în iulie 2026, în luna publicării, că foaia «solicitări de azil» nu mai numără ucrainenii, ci pe toți. În septembrie a revenit. Nicio notă în fișier.” | `pages/incnavx.html#jury`, pasul 2 |
 | 1:00–1:30 | „Graful explică: eticheta spune «toate cetățeniile», dar cifra e a ucrainenilor. Tipul problemei e identificat corect în 24 din 24 de cazuri; o comparație numerică simplă, în 1 din 24.” | pasul 3 |
 | 1:30–2:00 | „Rezultatul: 61,5% din cererile de azil și tot stocul de protecție temporară lipsesc din datele deschise.” | pasul 4 |
 | 2:00–2:30 | „Un indice fără acoperire ar fi dat +10 puncte unui fișier perfect pentru 2% din oameni. v2.2 dă +0,2.” | pasul 5 |
@@ -17,7 +17,7 @@
 
 ## 2. Demonstrația live
 
-1. Pornești serverul cu `python validare/server.py` și deschizi `http://localhost:8770/incnavx.html`.
+1. Pornești serverul cu `python validare/server.py` și deschizi `http://localhost:8770/pages/incnavx.html`.
 2. **Tablou de bord:** cele trei țări, scorul v2.2 față de SII.
 3. **Knowledge Graph:** alegi `CA-2026-08` și arăți vecinii și relațiile.
 4. **Simulator:** apeși „Găsește planul optim”, apoi schimbi prioritatea pe scor și compari scenariile A și B.
@@ -25,7 +25,7 @@
 
 ## 3. Demonstrația offline de rezervă
 
-Deschizi `incnavx_offline.html` cu dublu-clic. Merge fără server și fără internet (testat cu rețeaua blocată). Toate secțiunile funcționează, inclusiv optimizarea din simulator.
+Deschizi `pages/incnavx_offline.html` cu dublu-clic. Merge fără server și fără internet (testat cu rețeaua blocată). Toate secțiunile funcționează, inclusiv optimizarea din simulator.
 
 ## 4. Întrebări dificile și răspunsuri bazate pe dovezi
 

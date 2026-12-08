@@ -50,7 +50,7 @@
       var k = e.key;
       if (k === 'Escape') { closeK(); return; }
       if (k === '?') { dlg.hidden = !dlg.hidden; e.preventDefault(); return; }
-      if (go === 'g') { go = null; clearTimeout(goT); var dest = { h: 'index.html', f: 'cifre.html', l: 'laborator.html' }[k.toLowerCase()]; if (dest) { location.href = base + dest; e.preventDefault(); } return; }
+      if (go === 'g') { go = null; clearTimeout(goT); var dest = { h: 'index.html', f: 'cifre.html', l: 'laborator.html' }[k.toLowerCase()]; if (dest) { location.href = base + 'pages/' + dest; e.preventDefault(); } return; }
       if (k === 'g' || k === 'G') { go = 'g'; goT = setTimeout(function () { go = null; }, 1200); return; }
       if (k === 't' || k === 'T') { var tb = document.querySelector('.sta-theme'); if (tb) { tb.click(); e.preventDefault(); } return; }
       if ((k === 'j' || k === 'k') && secs.length) {
@@ -70,7 +70,7 @@
       if (!seen) return;
       var ev = (D.events || []).filter(function (e) { return e.checked > seen; }); if (!ev.length) return;
       var bar = document.createElement('div'); bar.className = 'sta-new'; bar.setAttribute('role', 'status');
-      bar.innerHTML = '<i aria-hidden="true"></i><span></span><a href="' + base + 'observator.html">' + U.see + '</a><button type="button" aria-label="' + U.close + '">×</button>';
+      bar.innerHTML = '<i aria-hidden="true"></i><span></span><a href="' + base + 'pages/observator.html">' + U.see + '</a><button type="button" aria-label="' + U.close + '">×</button>';
       bar.querySelector('span').textContent = U.news(ev.length, ev[0].what);
       bar.querySelector('button').addEventListener('click', function () { bar.classList.remove('on'); setTimeout(function () { bar.remove(); }, 300); });
       document.body.appendChild(bar); requestAnimationFrame(function () { bar.classList.add('on'); });
@@ -98,7 +98,7 @@
       var msg = hits.map(function (h) { return h.f.title + ': ' + h.e.changes.map(human).join(', '); }).join(' · ');
       if (window.Notification && Notification.permission === 'granted') { try { new Notification('Statonauts · a figure you follow', { body: msg.slice(0, 220), tag: 'sta-follow' }); } catch (e) { /* some browsers need a service worker */ } }
       var bar = document.createElement('div'); bar.className = 'sta-new'; bar.setAttribute('role', 'status');
-      bar.innerHTML = '<i aria-hidden="true"></i><span></span><a href="' + base + 'cifre.html#' + hits[0].f.id + '">Open</a><button type="button" aria-label="Close">×</button>';
+      bar.innerHTML = '<i aria-hidden="true"></i><span></span><a href="' + base + 'pages/cifre.html#' + hits[0].f.id + '">Open</a><button type="button" aria-label="Close">×</button>';
       bar.querySelector('span').textContent = '🔔 ' + msg.slice(0, 180);
       bar.querySelector('button').addEventListener('click', function () { bar.remove(); });
       document.body.appendChild(bar); requestAnimationFrame(function () { bar.classList.add('on'); }); setTimeout(function () { bar.classList.remove('on'); }, 14000);

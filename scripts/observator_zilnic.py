@@ -32,7 +32,7 @@ EXTRA = [
 ]
 WHAT_EN = {"ckan-igi": "IGI datasets on data.gov.ro (catalogue)", "eurostat-asy-RO": "asylum applications, Romania, total and Ukrainian citizens (monthly)",
            "eurostat-tp-RO": "temporary protection stock, Romania (monthly)", "unhcr-RO": "UNHCR Refugee Data Finder (Romania extracted)"}
-SITE = "https://github.com/razvanalecse/statonauts-incnav/blob/main/observator.html"
+SITE = "https://github.com/razvanalecse/statonauts-incnav/blob/main/pages/observator.html"
 
 
 def summarise(src, r):

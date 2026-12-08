@@ -1,6 +1,6 @@
 # Pilotul internațional: Bulgaria și Polonia
 
-**Stare: preliminar.** Codările pentru Bulgaria și Polonia au fost făcute **cu asistență AI** (Claude), pe fișiere oficiale descărcate și citite pe 28.11.2026. **Nu sunt codări umane.** O persoană trebuie să le verifice (Human Validation Lab, sarcina E, sau tabelul de celule din `pilot.html`) înainte să fie raportate ca rezultate. Codarea v1 a României e umană; codurile ei v2.2 pe statistică au fost extrase cu asistență AI din acele fișiere și așteaptă și ele verificarea de către doi oameni (sarcina V).
+**Stare: preliminar.** Codările pentru Bulgaria și Polonia au fost făcute **cu asistență AI** (Claude), pe fișiere oficiale descărcate și citite pe 28.11.2026. **Nu sunt codări umane.** O persoană trebuie să le verifice (Human Validation Lab, sarcina E, sau tabelul de celule din `pages/pilot.html`) înainte să fie raportate ca rezultate. Codarea v1 a României e umană; codurile ei v2.2 pe statistică au fost extrase cu asistență AI din acele fișiere și așteaptă și ele verificarea de către doi oameni (sarcina V).
 
 **Metodologia v2.2 (principală din 1 dec. 2026):** Bulgaria **43,0**, Polonia **68,3**, România **45,8** (§3b; `AUDIT_METODOLOGIC_V2.md` §4). Tabelul din §3 a fost calculat cu v1 (Bulgaria 53,4, Polonia 76,5, România 49,8) și e păstrat ca baseline.
 
@@ -19,7 +19,7 @@ Ambele sunt membre UE, deci Eurostat dă o referință comună pentru D6.
 2. Descărcarea fiecărui fișier care conține una dintre cele 6 statistici de bază. Sunt 57 de fișiere, listate cu SHA-256 în `analysis/pilot/manifest_dovezi.csv`.
 3. Codarea fiecărei celule statistică × canal (0–3) și a fiecărui element D4, D5 și D7 cu regulile codebook-ului (`CODEBOOK.md` §2). Fiecare cod are un motiv scris.
 4. Verificările de coerență (D6) construite doar între cifre naționale și cifre Eurostat sau UNHCR cu același concept. Regulile sunt ca la România: conflictele de concept iau 0, iar o definiție nedocumentată ia 0,25.
-5. Scorurile calculate cu motorul neschimbat (`assets/js/team4-engine.js`) în `pilot.html`.
+5. Scorurile calculate cu motorul neschimbat (`assets/js/team4-engine.js`) în `pages/pilot.html`.
 
 Nicio regulă, niciun prag și nicio pondere nu au fost schimbate pentru pilot.
 
@@ -101,5 +101,5 @@ Circa 2–3 ore pentru ambele țări (necronometrat precis), inclusiv găsirea s
 - `analysis/pilot/input/`: răspunsurile API Eurostat și UNHCR (licență deschisă).
 - `analysis/pilot/descarca_eurostat.py`: descarcă din nou referințele Eurostat.
 - `analysis/pilot/manifest_dovezi.csv`: SHA-256 și URL-ul sursă al fiecărui fișier descărcat. Fișierele sunt în atașamentul privat de release `statonauts_pilot_BG_PL_dovezi_2026-11-28.zip` (release `date-2026-11-24`), nu în repository.
-- `pilot.html`: scorurile recalculate în browser, cu tabelul complet de codare.
+- `pages/pilot.html`: scorurile recalculate în browser, cu tabelul complet de codare.
 - `GHID_TARA_NOUA.md`: șablonul pas cu pas folosit aici.

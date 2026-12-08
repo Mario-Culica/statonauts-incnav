@@ -11,8 +11,8 @@
 **Where to find everything:**
 - The code: `data/team4/analysis/incnav_x/`, documented in `API.md`, with the dependencies in `requirements.txt`.
 - The results: `results/`.
-- The app: `incnavx.html`, with 15 sections (the 15 the brief asks for, including the D1–D7 indicator lab and the evidence explorer).
-- The offline demo: `incnavx_offline.html`.
+- The app: `pages/incnavx.html`, with 15 sections (the 15 the brief asks for, including the D1–D7 indicator lab and the evidence explorer).
+- The offline demo: `pages/incnavx_offline.html`.
 - The tests: `tests/test_incnavx.py` (35 of 35 pass), plus the end-to-end test on a clean copy (`results/e2e.json`).
 - Full reproduction: `python data/team4/analysis/incnav_x/integrate.py`. With `--colectare`, it also queries the live sources.
 
@@ -401,7 +401,7 @@ Each has a type (dissemination, new tabulation, new collection), an institution,
 
 **The alerts** have all the required fields and states (new, under review, confirmed, legitimate revision, false positive, resolved, insufficient evidence). They are checked in task O.
 
-**Scheduled monitoring (since 1 Dec 2026):** `scripts/observator_zilnic.py` reuses these connectors and is scheduled on GitHub by `.github/workflows/observatory.yml` every day at 05:15 UTC; it commits `observator/` (latest.json, registry.jsonl, an RSS feed) only when a source changes, and the app shows it on `observator.html`. **State on 3 Dec 2026:** a first run by hand on 1 Dec 2026 at 17:40 UTC, then the first scheduled runs on 3 Dec 2026 at 05:00 UTC, completed successfully (the scheduled run of 2 Dec did not start). data.gov.ro still does not answer GitHub's servers, so the IGI catalogue is watched only from local runs; Eurostat and UNHCR answer. The local commands below remain available.
+**Scheduled monitoring (since 1 Dec 2026):** `scripts/observator_zilnic.py` reuses these connectors and is scheduled on GitHub by `.github/workflows/observatory.yml` every day at 05:15 UTC; it commits `observator/` (latest.json, registry.jsonl, an RSS feed) only when a source changes, and the app shows it on `pages/observator.html`. **State on 3 Dec 2026:** a first run by hand on 1 Dec 2026 at 17:40 UTC, then the first scheduled runs on 3 Dec 2026 at 05:00 UTC, completed successfully (the scheduled run of 2 Dec did not start). data.gov.ro still does not answer GitHub's servers, so the IGI catalogue is watched only from local runs; Eurostat and UNHCR answer. The local commands below remain available.
 
 **How to schedule it** (run from the repository root; the frequencies per source are in `observatory_config.json`, so a daily run only queries the sources that are due):
 - **Collect and version the evidence:** `python data/team4/analysis/incnav_x/observatory.py collect`, then `python data/team4/analysis/incnav_x/observatory_ext.py --colectare` (the extended connectors, Eurostat checks, snapshot and historical reproduction). Add `--force` to query every source regardless of its frequency.
@@ -502,7 +502,7 @@ The exact steps are in `docs/echipa/START_HERE_HUMAN_VALIDATION.md` (English: `d
 | 5 twin | `digital_twin.py`, `twin_ext.py` | efficient Shapley; the approximation checked on the exact case | met |
 | 6 integration | `integrate.py` | automatic ablations | met |
 | 7 validation | items K, I, O, Q, X, Z, M; AC2 | items with separate exercises; tested analysis | prepared; human codes: 0 |
-| 8 app, documents, presentation | `incnavx.html` (15 sections), the offline demo, the annex slide, `deck/INCNAVX_PITCH_EN.md` | no JS errors; no network for the offline version | met |
+| 8 app, documents, presentation | `pages/incnavx.html` (15 sections), the offline demo, the annex slide, `deck/INCNAVX_PITCH_EN.md` | no JS errors; no network for the offline version | met |
 | 9 final audit | §15–16 | each sub-criterion has a reason, evidence and a remedy | met |
 
 ## 15. Alignment with the UNHCR grid, by sub-criterion

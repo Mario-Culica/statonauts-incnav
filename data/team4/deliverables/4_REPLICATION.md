@@ -55,7 +55,7 @@ The scripts run in this order, and each writes its results to its own folder:
 
 ### A.3 Check that the reproduction worked
 
-Two checks tell you whether you have the same results as we do. From the repository root, `python tests/test_score_coding_sheet_v2.py` confirms that the coding-sheet scorer reproduces Romania, Bulgaria and Poland exactly, and gives 100 to a perfect country and 0 to an empty one. In the browser, `reproducere.html` recomputes the scores from `analysis/v2/coduri_v2.json` and compares them with the Python output.
+Two checks tell you whether you have the same results as we do. From the repository root, `python tests/test_score_coding_sheet_v2.py` confirms that the coding-sheet scorer reproduces Romania, Bulgaria and Poland exactly, and gives 100 to a perfect country and 0 to an empty one. In the browser, `pages/reproducere.html` recomputes the scores from `analysis/v2/coduri_v2.json` and compares them with the Python output.
 
 ### A.4 Where the inputs come from
 
@@ -174,7 +174,7 @@ python analysis/v2/score_coding_sheet_v2.py <your_sheet>.csv
 
 The script prints D1–D7, I1–I3, the score, the category, and the bounds you get by setting every unknown to 0 or to 1. It also writes `<your_sheet>_scores.json`. The categories are the IncNav bands, used as conventions: very high ≥ 75, high 50–74.9, low 25–49.9, very low < 25. Components are rounded to one decimal (half up) before the indicators are computed. From unrounded components Romania's I2 would be 36.9 (I1 and I3 stay 76.7 and 23.9), and the score is 45.8 either way.
 
-**The coding sheet is the authority for the codes.** `metodologie_v2.py` reads `coding_sheet_v2_RO_BG_PL_ai_assisted.csv`, and where a code there differs from the value embedded in the script (for example after the human check), it uses the sheet and prints the change. To correct a code, edit the sheet and run the script again. To show the country in `pilot.html`, add its block to `analysis/pilot/pilot_tari.json` and to the page's list.
+**The coding sheet is the authority for the codes.** `metodologie_v2.py` reads `coding_sheet_v2_RO_BG_PL_ai_assisted.csv`, and where a code there differs from the value embedded in the script (for example after the human check), it uses the sheet and prints the change. To correct a code, edit the sheet and run the script again. To show the country in `pages/pilot.html`, add its block to `analysis/pilot/pilot_tari.json` and to the page's list.
 
 ### Step 11: uncertainty and the second coder
 
@@ -184,7 +184,7 @@ Before the result is reported, a second person should code the same cells blind 
 
 ### The diagnostic (outside the score)
 
-The diagnostic has two parts. The **channel** part (C1–C4) asks the same questions about 13 statistics twice, once for the national channel and once for the international one, to show whether a user learns more from national or from international sources; it is computed in `explorator.html` (Romania: 49 against 66; `analysis/v2/diagnostic_channel_RO.json`). Also note whether survey microdata on the country sit only with an international body (for Romania: 16 datasets in the UNHCR Microdata Library, none from a Romanian public body). The **language** part (C5) counts how many nationally published statistics are available in the languages of the main displaced groups (Romania: 0 of 8 in Ukrainian or English).
+The diagnostic has two parts. The **channel** part (C1–C4) asks the same questions about 13 statistics twice, once for the national channel and once for the international one, to show whether a user learns more from national or from international sources; it is computed in `pages/explorator.html` (Romania: 49 against 66; `analysis/v2/diagnostic_channel_RO.json`). Also note whether survey microdata on the country sit only with an international body (for Romania: 16 datasets in the UNHCR Microdata Library, none from a Romanian public body). The **language** part (C5) counts how many nationally published statistics are available in the languages of the main displaced groups (Romania: 0 of 8 in Ukrainian or English).
 
 ## C. Refreshing the data for a later edition
 

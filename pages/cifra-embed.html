@@ -18,7 +18,7 @@ a{color:#0c6a66}
   var loc = { en: 'en-GB', ro: 'ro-RO', uk: 'uk-UA' }[lg] || 'en-GB';
   var L = { en: ['Source', 'More context'], ro: ['Sursa', 'Mai mult context'], uk: ['Джерело', 'Більше контексту'] }[lg] || ['Source', 'More context'];
   try {
-    var D = await (await fetch('data/cifre.json')).json(), f = D.figures.filter(function (x) { return x.id === id; })[0];
+    var D = await (await fetch('../data/cifre.json')).json(), f = D.figures.filter(function (x) { return x.id === id; })[0];
     if (!f) throw new Error('unknown figure');
     var t = function (k) { return (f.i18n && f.i18n[lg] && f.i18n[lg][k]) || f[k]; };
     document.documentElement.lang = lg;

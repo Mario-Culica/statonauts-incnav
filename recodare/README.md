@@ -4,7 +4,7 @@ Scop: să arătăm că notele canalului național nu depind de o singură persoa
 
 **Stadiu:** recodarea umană e planificată. Auditul asistat de AI din `audit_AI_Codex_2026-12-03/` nu se deschide înainte de a termina.
 
-**Cel mai simplu:** deschide aplicația și intră în `recodare.html`. Completezi cele 24 de rânduri, apeși „Calculează acordul” abia la final și descarci fișa CSV. Trimite echipei CSV-ul și cele trei cifre: acordul exact, kappa Cohen și kappa ponderat. Pașii de mai jos sunt varianta fără aplicație.
+**Cel mai simplu:** deschide aplicația și intră în `pages/recodare.html`. Completezi cele 24 de rânduri, apeși „Calculează acordul” abia la final și descarci fișa CSV. Trimite echipei CSV-ul și cele trei cifre: acordul exact, kappa Cohen și kappa ponderat. Pașii de mai jos sunt varianta fără aplicație.
 
 **După recodare** (o face echipa): trece rezultatul în `data/team4/deliverables/1_DIMENSION_CARD.md` (rândul „Limitations”), în `data/team4/deliverables/ro/1_FISA_DIMENSIUNII.md`, în `data/team4/deliverables/OUTSTANDING_VALIDATION.md` și în slide-ul `robust` din pitch. Dezacordurile discutate se notează cu decizia luată.
 
@@ -19,7 +19,7 @@ Scop: să arătăm că notele canalului național nu depind de o singură persoa
      - 2 = tabel structurat, dar parțial (o subpopulație, o perioadă, alt concept);
      - 3 = tabel structurat și complet.
      Presa nu contează.
-   - **identification**: direct / condiționat / indirect / lipsă documente / necunoscut (regula R3 din `metodologie.html`);
+   - **identification**: direct / condiționat / indirect / lipsă documente / necunoscut (regula R3 din `pages/metodologie.html`);
    - **evidence_link**: linkul exact unde ai găsit (sau „negăsit”);
    - **note**: orice dubiu.
 4. Rulează:

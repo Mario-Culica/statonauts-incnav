@@ -10,8 +10,8 @@ Tot ce e mai jos a fost executat, nu doar planificat. Jurnalul pas cu pas al rul
 | determinism | două rulări complete consecutive | valori identice |
 | rezultatele arhivate | `analysis/audit/reproducere_comparatie.json`, toleranță relativă 1e-6 | toate diferențele explicate (D3 plafonat, AUD-01; zgomot NMF la a 4-a zecimală) |
 | **clonă nouă** | `git clone` al repository-ului privat + fișierul de release `statonauts_instantaneu_complet_2026-11-24.zip` (SHA-256 `106516f1…d723464`, verificat după descărcare) + `run_all.sh` | exit 0, rezultate identice. Corpusul NLP are 113 documente în loc de 116 când nu sunt descărcate cele 3 documente UNHCR. Acestea sunt publice pe data.unhcr.org (SHA-256 identic, verificat pe 29.11.2026), iar `analysis/input/descarca_documente_unhcr.py` le descarcă. |
-| teste în browser | `scripts/run_audit.sh` (Edge headless) → `audit.html` | 25/25 trec, inclusiv 6 scenarii de sistem ipotetic, 2 verificări pe pilotul Bulgaria–Polonia și 2 pe limitele L1 și L2 |
-| pagina de reproducere | `reproducere.html` | 13/13 verificări trec (inclusiv metodologia v2.2 și monotonia ei) |
+| teste în browser | `scripts/run_audit.sh` (Edge headless) → `pages/audit.html` | 25/25 trec, inclusiv 6 scenarii de sistem ipotetic, 2 verificări pe pilotul Bulgaria–Polonia și 2 pe limitele L1 și L2 |
+| pagina de reproducere | `pages/reproducere.html` | 13/13 verificări trec (inclusiv metodologia v2.2 și monotonia ei) |
 | metricile de validare | `analysis/validare/calculeaza_validare.py` pe un fișier de test temporar | κ Cohen 0,7528 și κ ponderat 0,7343, identice cu scikit-learn; fișierul de test șters |
 | **IncNav-X, copie curată** (1 dec. 2026) | `~/stw/e2e.py`: copie într-o cale scurtă, fără rezultatele IncNav-X, apoi `integrate.py` complet și testele | exit 0, rezultate identice pe RO, BG, PL, integrarea identică, 35/35 teste, 451 s (`incnav_x/results/e2e.json`) |
 

@@ -10,7 +10,7 @@
   var NEW = { 11: 1 }; // the only step that needs new collection (disability)
   var YEARS = [2027, 2028, 2029, 2030];
   var C, E, base;
-  try { C = await (await fetch('data/team4/analysis/v2/coduri_v2.json')).json(); E = createTeam4EngineV2(); base = E.score(C.tari.RO); }
+  try { C = await (await fetch('../data/team4/analysis/v2/coduri_v2.json')).json(); E = createTeam4EngineV2(); base = E.score(C.tari.RO); }
   catch (e) { $('#scStatus').textContent = 'The engine could not be loaded (open the site through the local server).'; return; }
   var plan = {}; // intervention index -> year
   var fromUrl = new URLSearchParams(location.search).get('plan');

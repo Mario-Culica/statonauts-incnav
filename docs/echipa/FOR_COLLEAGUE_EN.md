@@ -58,7 +58,7 @@ gh release download date-2026-11-24 -R Mario-Culica/statonauts-incnav -p "staton
 # unzip anywhere; open the file named in the reason of each cell in pilot.html (the paths are those in the manifest)
 ```
 
-Use them when you check the pilot coding. The Bulgarian agency overwrites its files every month, so the site no longer shows exactly what we coded. You do not need them for the scores (`pilot.html`): `data/team4/analysis/pilot/pilot_tari.json` is enough there.
+Use them when you check the pilot coding. The Bulgarian agency overwrites its files every month, so the site no longer shows exactly what we coded. You do not need them for the scores (`pages/pilot.html`): `data/team4/analysis/pilot/pilot_tari.json` is enough there.
 
 ## 3. Running the analyses
 
@@ -91,10 +91,10 @@ python -m http.server 8769
 # then http://localhost:8769/index.html
 ```
 
-The app is in English. The nav shows English page names, but the file names are unchanged (for example, “Explorer” is `explorator.html`). A Romanian backup of the app is in `_legacy/app_ro_2026-12-01/`.
+The app is in English. The nav shows English page names, but the file names are unchanged (for example, “Explorer” is `pages/explorator.html`). A Romanian backup of the app is in `_legacy/app_ro_2026-12-01/`.
 
 **Quick checks:**
-- `reproducere.html` and `audit.html`, in the browser.
+- `pages/reproducere.html` and `pages/audit.html`, in the browser.
 - `python scripts/verify_app_figures.py` checks the figures shown in every page against the result files (it needs the server on port 8770).
 
 **Rebuilding:**
@@ -118,7 +118,7 @@ The app is in English. The nav shows English page names, but the file names are 
 
 ## 6. What to do next
 
-1. **Human recoding** (the most important): fill in the form in `recodare.html` without looking at the team's coding, then run `node recodare/kappa_recodare.js`.
+1. **Human recoding** (the most important): fill in the form in `pages/recodare.html` without looking at the team's coding, then run `node recodare/kappa_recodare.js`.
 2. **The new NLP annotation**, following the protocol in `OUTSTANDING_VALIDATION.md` (two people, not AI).
 3. Rehearse the pitch with the v2.2 figures: 45.8 → 87.0 (12) → 93.4 (14) → 100 (18). (The historical v1 path was 49.8 → 88.8 → 97.1 → 100.)
 

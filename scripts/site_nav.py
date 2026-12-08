@@ -1,6 +1,6 @@
 """The site's main menu, in one place: Home · Results · Tools · Evidence · Method · For refugees (UA).
 Groups are <details> menus, so they work without JavaScript; palette.js closes them on an outside click or Escape.
-Run from the repository root to rewrite the menu of every page:  python scripts/site_nav.py
+Run from the repository root to rewrite the menu of every page in pages/:  python scripts/site_nav.py
 scripts/build_analysis.py imports nav_html() for analiza.html."""
 import glob
 import os
@@ -35,7 +35,7 @@ NAV_RE = re.compile(r'<nav(?: class="main-nav")? aria-label="Main navigation"(?:
 
 def main():
     changed = []
-    for p in sorted(glob.glob(os.path.join(ROOT, "*.html"))):
+    for p in sorted(glob.glob(os.path.join(ROOT, "pages", "*.html"))):
         name = os.path.basename(p)
         s = open(p, encoding="utf-8").read()
         if not NAV_RE.search(s):

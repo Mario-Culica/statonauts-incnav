@@ -157,4 +157,4 @@ Most proposals publish or document data the institutions already hold. Eurostat 
 ```bash
 bash run_all.sh
 ```
-The run rebuilds every number, figure and table. `analysis/v2/metodologie_v2.py` and `assets/js/team4-engine-v2.js` read the same codes (`analysis/v2/coduri_v2.json`), and `reproducere.html` checks that they give identical results. A blank coding template (`analysis/v2/coding_sheet_v2_blank.csv`), the codebook and a self-assessment tool (in the app) let the method be applied to any country.
+The run rebuilds every number, figure and table. `analysis/v2/metodologie_v2.py` and `assets/js/team4-engine-v2.js` read the same codes (`analysis/v2/coduri_v2.json`), and `pages/reproducere.html` checks that they give identical results. A blank coding template (`analysis/v2/coding_sheet_v2_blank.csv`), the codebook and a self-assessment tool (in the app) let the method be applied to any country.

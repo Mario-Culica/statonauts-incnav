@@ -7,7 +7,7 @@
   var f1 = function (x) { return Number(x).toFixed(1); }, n0 = function (x) { return Number(x).toLocaleString('en-GB'); };
   var R, K, CH, M, CO, E;
   try {
-    var res = await Promise.all(['data/team4/analysis/v2/rezultate_v2.json', 'data/cifre.json', 'data/team4/analysis/v2/diagnostic_channel_RO.json', 'data/harta3d.json', 'data/team4/analysis/v2/coduri_v2.json'].map(function (u) { return fetch(u).then(function (r) { return r.json(); }); }));
+    var res = await Promise.all(['../data/team4/analysis/v2/rezultate_v2.json', '../data/cifre.json', '../data/team4/analysis/v2/diagnostic_channel_RO.json', '../data/harta3d.json', '../data/team4/analysis/v2/coduri_v2.json'].map(function (u) { return fetch(u).then(function (r) { return r.json(); }); }));
     R = res[0]; K = res[1]; CH = res[2]; M = res[3]; CO = res[4]; E = window.createTeam4EngineV2 ? createTeam4EngineV2() : null;
   } catch (e) { $('#rbStatus').textContent = 'The data could not be loaded (open the site through the local server).'; return; }
   var ro = R.tari.RO, pathS = R.interventii_RO_v2.scor_dupa_fiecare_cumulat;

@@ -572,7 +572,7 @@
     }, 45);
   }
   // live app inside the pitch: press D, or click a screen on the app slide
-  var LIVE = { harta3d: '../../harta3d.html', explorer: '../../explorator.html', scenarii: '../../scenarii.html', informatie: '../../informatie.html', observator: '../../observator.html', laborator: '../../laborator.html', evaluare: '../../evaluare.html', raport: '../../raport.html' };
+  var LIVE = { harta3d: '../../pages/harta3d.html', explorer: '../../pages/explorator.html', scenarii: '../../pages/scenarii.html', informatie: '../../pages/informatie.html', observator: '../../pages/observator.html', laborator: '../../pages/laborator.html', evaluare: '../../pages/evaluare.html', raport: '../../pages/raport.html' };
   var live = document.createElement('div'); live.id = 'live'; live.hidden = true;
   live.innerHTML = '<div class="live-bar"><span class="dot"></span><b>Live app</b><span id="liveUrl"></span><button type="button" id="liveClose">Close · Esc</button></div><iframe id="liveFrame" title="Live app"></iframe>';
   document.body.appendChild(live);

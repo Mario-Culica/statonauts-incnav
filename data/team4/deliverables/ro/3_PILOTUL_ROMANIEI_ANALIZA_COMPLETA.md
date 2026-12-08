@@ -360,7 +360,7 @@ Datele brute nu sunt în git; `data/team4/DATE_BRUTE.md` explică unde sunt și 
 |---|---|---|
 | Scorurile | `cd data/team4 && python analysis/v2/metodologie_v2.py` | România 45,8, Bulgaria 43,0, Polonia 68,3 în `analysis/v2/rezultate_v2.json` |
 | Teste, EDA, ML, NLP, 31 de țări, validitate, accesibilitate | `bash data/team4/run_all.sh` | rezultatele în `data/team4/analysis/*/` |
-| Aplicația | `python -m http.server 8765 --bind 127.0.0.1`, apoi deschideți http://127.0.0.1:8765/ | pagina Analiză (`analiza.html`) arată analiza cu toate graficele |
+| Aplicația | `python -m http.server 8765 --bind 127.0.0.1`, apoi deschideți http://127.0.0.1:8765/ | pagina Analiză (`pages/analiza.html`) arată analiza cu toate graficele |
 
 Am testat cu Python 3.12.10 pe Windows 11; e nevoie de Python ≥ 3.9, iar pachetele sunt fixate în `data/team4/analysis/requirements.txt`. Fișierele cu grafice din `analysis/*/` au etichete în română, iar versiunea în engleză a raportului e `3_FULL_ANALYSIS_EN.md`. Ghidul complet pas cu pas, inclusiv aplicarea metodei pe altă țară, e documentația de replicare (`4_GHID_REPLICARE.md`).
 

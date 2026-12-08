@@ -78,7 +78,7 @@ The datathon course (S. Fierăscu, *From Counting People to Making People Count*
 | O | the National Statistical Programme 2025 sets the IGI goal as “transmission to Eurostat”, with only a press release for the public; no release calendar | **strong** |
 | L | open licence on data.gov.ro, but the IGI site states only “Copyright”; small cells published unprotected; 0 of 8 national statistics in Ukrainian or English | partial |
 
-Of 16 documented data flows, 3 structured ones go from IGI and INS to Eurostat and UNHCR, 6 reach the public in Romania (3 of them incomplete or undocumented) and 1 stays internal. The interactive map is in `metodologie.html#fluxuri`; the possible allies per proposal (National Working Group on Data, a CIVITAS-type shared taxonomy, a Living Lab with refugee-led organisations) are in `politici.html#propuneri`.
+Of 16 documented data flows, 3 structured ones go from IGI and INS to Eurostat and UNHCR, 6 reach the public in Romania (3 of them incomplete or undocumented) and 1 stays internal. The interactive map is in `pages/metodologie.html#fluxuri`; the possible allies per proposal (National Working Group on Data, a CIVITAS-type shared taxonomy, a Living Lab with refugee-led organisations) are in `pages/politici.html#propuneri`.
 
 ## Evidence of validity
 

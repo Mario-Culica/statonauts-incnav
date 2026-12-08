@@ -1,6 +1,6 @@
 # Indicator codebook · IncNav Data Dissemination · Statonauts
 
-Version 28.11.2026. Written so that two analysts can code a country independently. The blank coding sheet is `recodare/fisa_recodare_D1-D7.csv`; the blind coding interface is `validare/` (Human Validation Lab, task E). Romania values come from `data/team4/analysis/out/results.json` and `assets/js/team4-engine.js` (identical, checked by `audit.html`).
+Version 28.11.2026. Written so that two analysts can code a country independently. The blank coding sheet is `recodare/fisa_recodare_D1-D7.csv`; the blind coding interface is `validare/` (Human Validation Lab, task E). Romania values come from `data/team4/analysis/out/results.json` and `assets/js/team4-engine.js` (identical, checked by `pages/audit.html`).
 
 ## 0. Scoring rules
 
@@ -132,6 +132,6 @@ Is there evidence that the statistic is collected or compiled?
 ## 6. Limitations of the codebook
 
 - **L1 Missing evidence:** “unknown” and “temporarily inaccessible” are recorded and scored after retries. Unknowns take 0.5, with the bounds 0 and 1 reported: Romania 44.0–47.7.
-- **L2 Justified suppression:** a separate code **“protected”** now exists (`assets/js/team4-engine.js`): a breakdown published with cells suppressed under a documented rule counts as “yes”, so protection is never penalised. In the Romania coding no breakdown is partial because of suppression (age is partial because the classes are not standard), so the score does not change; a test in `audit.html` checks the rule.
+- **L2 Justified suppression:** a separate code **“protected”** now exists (`assets/js/team4-engine.js`): a breakdown published with cells suppressed under a documented rule counts as “yes”, so protection is never penalised. In the Romania coding no breakdown is partial because of suppression (age is partial because the classes are not standard), so the score does not change; a test in `pages/audit.html` checks the rule.
 - **L3 Judgement:** partial codes and D6 tolerances involve judgement; inter-rater reliability for D1–D7 (task E, 6 Dec 2026, one person vs the AI-assisted codes): 71% agreement, κ 0.63; between two blind human coders: task E 71.4% (κ 0.65), task V 55.6% (κ 0.50), task P 56.0% (κ 0.49); disagreements under adjudication.
 - **L4 One country:** the codebook has been applied fully to Romania only; the 31-country analysis is an automated portal screening.

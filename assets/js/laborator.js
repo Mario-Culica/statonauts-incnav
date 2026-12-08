@@ -3,9 +3,9 @@
 const $=s=>document.querySelector(s),escape=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const number=n=>Number(n).toLocaleString('en-GB',{maximumFractionDigits:1,minimumFractionDigits:1});
 try{
- const response=await fetch('data/team4/analysis/out/results.json');if(!response.ok)throw new Error('The results could not be loaded.');const D=await response.json();
+ const response=await fetch('../data/team4/analysis/out/results.json');if(!response.ok)throw new Error('The results could not be loaded.');const D=await response.json();
  const engine=createTeam4Engine(D);
- const r2=await fetch('data/team4/analysis/v2/coduri_v2.json');if(!r2.ok)throw new Error('The codes could not be loaded.');const C2=await r2.json();
+ const r2=await fetch('../data/team4/analysis/v2/coduri_v2.json');if(!r2.ok)throw new Error('The codes could not be loaded.');const C2=await r2.json();
  const E2=createTeam4EngineV2(),base=C2.tari.RO;
  // the v2.2 score in the same shape as v1 (dim, ind, groups), so the rest of the page stays the same
  const sc=T=>{const x=E2.score(T);return {dim:x.score,ind:x.ind,groups:x.groups}},baseline=sc(base),baselineV1=engine.score(engine.romania()).dim;

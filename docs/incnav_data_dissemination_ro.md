@@ -255,14 +255,14 @@ IncNav cere „formate accesibile (de exemplu limba...)”. Limba e a doua parte
 Meaningful Participation e o dimensiune IncNav separată, așa că nu o notăm. EGRISS întreabă însă și dacă rezultatele sunt „împărtășite înapoi” cu populația, iar asta ține de diseminare. Facem trei lucruri:
 
 1. măsurăm C5;
-2. publicăm concluziile într-o pagină în ucraineană și engleză (`ua.html`);
+2. publicăm concluziile într-o pagină în ucraineană și engleză (`pages/ua.html`);
 3. propunem validarea interpretării cu o organizație condusă de refugiați și cu una care lucrează cu ei (de exemplu CNRR), pornind de la o întrebare: „Ce statistică v-ar ajuta și nu o găsiți?”. Parteneri posibili: cele 10 organizații conduse de refugiați sau comunitare cu care lucrează UNHCR în 2026, în 9 județe (de exemplu EDNAE în Suceava, Help Ukraine în Galați, Phoneo în Cluj și Sibiu, Solidaritatea ROUA în Tulcea; UNHCR, factsheet noiembrie 2026).
 
 Pasul 3 nu e făcut încă, iar rezultatele lui nu sunt raportate.
 
 ### Recodarea umană
 
-Formularul `recodare.html` permite celui de-al doilea codor uman să noteze cele 24 de perechi. Codarea echipei se încarcă doar la calcul, iar aplicația dă acordul exact, kappa Cohen și kappa ponderat. Al doilea codor din validarea extracției NLP (N6) a fost asistat de AI, nu un om, și declarăm asta.
+Formularul `pages/recodare.html` permite celui de-al doilea codor uman să noteze cele 24 de perechi. Codarea echipei se încarcă doar la calcul, iar aplicația dă acordul exact, kappa Cohen și kappa ponderat. Al doilea codor din validarea extracției NLP (N6) a fost asistat de AI, nu un om, și declarăm asta.
 
 ### Surse alternative, evaluate critic
 

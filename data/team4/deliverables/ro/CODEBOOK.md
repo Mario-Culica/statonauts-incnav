@@ -3,7 +3,7 @@
 Versiunea din 28.11.2026, actualizată pe 1.12.2026. E scris astfel încât doi analiști să poată coda o țară independent.
 - **Fișa de codare goală:** `recodare/fisa_recodare_D1-D7.csv` (v1) și `analysis/v2/coding_sheet_v2_blank.csv` (v2.2).
 - **Interfața de codare oarbă:** `validare/` (Human Validation Lab, sarcinile E și V).
-- **Valorile României** vin din `data/team4/analysis/out/results.json` și `assets/js/team4-engine.js` (v1), respectiv din `analysis/v2/coduri_v2.json` (v2.2). Sunt identice, verificat de `audit.html` și `reproducere.html`.
+- **Valorile României** vin din `data/team4/analysis/out/results.json` și `assets/js/team4-engine.js` (v1), respectiv din `analysis/v2/coduri_v2.json` (v2.2). Sunt identice, verificat de `pages/audit.html` și `pages/reproducere.html`.
 
 ## 0. Metodologia v2.2 (principală din 1 dec. 2026; v2 din 30 nov. și v2.1 păstrate în changelog)
 
@@ -188,12 +188,12 @@ Există dovezi că statistica e colectată sau compilată?
 
 - **L1 Dovezi lipsă:**
   - în v1, „necunoscut” și „temporar inaccesibil” se înregistrau și se notau după reîncercări;
-  - **limitele sunt acum calculate** (`audit.html`, blocul `Limite_L1`): fiecare element codat parțial doar pentru că accesul a eșuat ia „nu” (limita de jos) și „da” (limita de sus);
+  - **limitele sunt acum calculate** (`pages/audit.html`, blocul `Limite_L1`): fiecare element codat parțial doar pentru că accesul a eșuat ia „nu” (limita de jos) și „da” (limita de sus);
   - limitele v1: România (site-ul IGI, erori 502 intermitente) **48,7 – 49,8 – 51,0**; pilotul Bulgariei (portal 403) 52,2 – 53,4 – 54,6;
   - în v2.2, necunoscutele iau 0,5, cu limitele 0 și 1: România 44,0–47,7.
 - **L2 Suprimarea justificată:**
   - există acum un cod separat, **„protected”**: o defalcare publicată cu celule suprimate după o regulă documentată se numără „da”, deci protecția nu e penalizată niciodată;
   - în codarea României, nicio defalcare nu e parțială din cauza suprimării (vârsta e parțială pentru că clasele nu sunt standard), deci scorul nu se schimbă;
-  - un test din `audit.html` și unul din `tests/test_v2_proprietati.py` verifică regula.
+  - un test din `pages/audit.html` și unul din `tests/test_v2_proprietati.py` verifică regula.
 - **L3 Judecata:** codurile parțiale și toleranțele D6 implică judecată; fiabilitatea între doi codori umani orbi: sarcina E 71,4% (κ 0,65), sarcina V 55,6% (κ 0,50), sarcina P 56,0% (κ 0,49); dezacordurile sunt în adjudecare.
 - **L4 O singură țară:** codebook-ul a fost aplicat complet doar României; analiza pe 31 de țări e o triere automată pe portal, iar Bulgaria și Polonia sunt piloți preliminari.

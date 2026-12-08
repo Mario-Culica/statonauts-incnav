@@ -17,7 +17,7 @@ Apoi deschizi:
 - testul cu utilizatori: http://localhost:8770/validare/utilizatori.html
 - sarcina U (Data Use pe documente noi, 84 de fraze, ≈ 42 min de codor) este în laborator, în pachetele „recomandat” și „extins”
 - chestionarul de ponderi (5–10 minute, 5–10 persoane din afara echipei): http://localhost:8770/validare/ponderi.html; apoi `python data/team4/analysis/v2/ponderi_elicitate.py`
-- aplicația IncNav-X, ca să vezi contextul: http://localhost:8770/incnavx.html
+- aplicația IncNav-X, ca să vezi contextul: http://localhost:8770/pages/incnavx.html
 
 ## 2. Ordinea sarcinilor (după impactul asupra validității)
 

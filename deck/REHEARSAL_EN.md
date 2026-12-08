@@ -25,8 +25,8 @@ Open `deck/en/index.html` and press “Speaker notes”. Time every rehearsal. T
 
 ## Before the presentation
 
-- **Demo:** open the app locally (`python validare/server.py`, then `http://localhost:8770/explorator.html`). Clear the assistant history (the restart button) and try the question “What data does Timiș have?” once.
-- **Backup:** if it fails, go straight to slide 17. For IncNav-X, `incnavx_offline.html` works without a server or internet.
+- **Demo:** open the app locally (`python validare/server.py`, then `http://localhost:8770/pages/explorator.html`). Clear the assistant history (the restart button) and try the question “What data does Timiș have?” once.
+- **Backup:** if it fails, go straight to slide 17. For IncNav-X, `pages/incnavx_offline.html` works without a server or internet.
 - **Internet:** the assistant needs no internet for its answers, only for the fonts.
 
 ## Likely jury questions
@@ -51,9 +51,9 @@ Open `deck/en/index.html` and press “Speaker notes”. Time every rehearsal. T
 
 **“Why is confidentiality not in the score? It is in the Background paper's definition.”** (the prepared answer) Protection is deliberately kept out of the score. Otherwise the index would trade protection against data: a country could raise its score by suppressing useful data, or by publishing small cells. The protection flag is shown beside every score; in Romania, 34 of the 42 non-zero cells in the IGI asylum sheet hold 1–4 persons. Our adversarial test shows exactly this case (publishing more small cells adds up to +5 to the score), and we report it.
 
-**“How can we check the figures ourselves?”** Open `reproducere.html`: with no installation, the page recomputes in the browser the scores and bounds for Romania, Bulgaria and Poland from the published files, checks that publishing more never lowers the score, recomputes the same result from the coding sheet alone, and checks the SHA-256 fingerprints of the project files. All 4 checks pass. For the whole pipeline: `bash data/team4/run_all.sh` and `python data/team4/analysis/v2/metodologie_v2.py`; the same checks run on GitHub at every push.
+**“How can we check the figures ourselves?”** Open `pages/reproducere.html`: with no installation, the page recomputes in the browser the scores and bounds for Romania, Bulgaria and Poland from the published files, checks that publishing more never lowers the score, recomputes the same result from the coding sheet alone, and checks the SHA-256 fingerprints of the project files. All 4 checks pass. For the whole pipeline: `bash data/team4/run_all.sh` and `python data/team4/analysis/v2/metodologie_v2.py`; the same checks run on GitHub at every push.
 
-**“Where do we find each criterion of the grid?”** In `juriu.html`: every question of the official grid, with the answer and the link to the evidence.
+**“Where do we find each criterion of the grid?”** In `pages/juriu.html`: every question of the official grid, with the answer and the link to the evidence.
 
 **“What is IncNav-X?” (annex, only if asked)** The score measures whether the figures exist. IncNav-X measures whether people can find, reuse and read them correctly. Example: the “asylum applications” sheet actually counts Ukrainians, except in July–August 2026; the observatory saw the change in the month of release. The access figures come from a model, not from tests with users; the test is ready, without participants. The headline score stays 45.8.
 

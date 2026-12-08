@@ -9,7 +9,7 @@
 | Time | What you say | What you show |
 |---|---|---|
 | 0:00–0:30 | “The score tells us whether the figures exist. We wanted to see whether people can also use them.” | slide 18 |
-| 0:30–1:00 | “In July 2026, in the month of release, the observatory saw that the ‘asylum applications’ sheet no longer counts Ukrainians only, but everyone. In September it went back. There is no note in the file.” | `incnavx.html#jury`, step 2 |
+| 0:30–1:00 | “In July 2026, in the month of release, the observatory saw that the ‘asylum applications’ sheet no longer counts Ukrainians only, but everyone. In September it went back. There is no note in the file.” | `pages/incnavx.html#jury`, step 2 |
 | 1:00–1:30 | “The graph explains it: the label says ‘all citizenships’, but the figure is the Ukrainians’. The type of problem is identified correctly in 24 of 24 cases; a simple numeric comparison gets 1 of 24.” | step 3 |
 | 1:30–2:00 | “The result: 61.5% of asylum applications and the whole temporary-protection stock are missing from the open data.” | step 4 |
 | 2:00–2:30 | “An index without coverage would give +10.2 points to a perfect file covering 2% of the people. v2.2 gives +0.2.” | step 5 |
@@ -17,7 +17,7 @@
 
 ## 2. Live demonstration
 
-1. Start the server with `python validare/server.py` and open `http://localhost:8770/incnavx.html`.
+1. Start the server with `python validare/server.py` and open `http://localhost:8770/pages/incnavx.html`.
 2. **Dashboard:** the three countries, the v2.2 score against SII.
 3. **Knowledge Graph:** pick `CA-2026-08` and show its neighbours and relations.
 4. **Intervention simulator:** press “Find the optimal plan”, then switch the priority to the score and compare scenarios A and B.
@@ -25,7 +25,7 @@
 
 ## 3. Offline backup demonstration
 
-Double-click `incnavx_offline.html`. It works without a server and without internet (tested with the network blocked). Every section works, including the optimisation in the simulator.
+Double-click `pages/incnavx_offline.html`. It works without a server and without internet (tested with the network blocked). Every section works, including the optimisation in the simulator.
 
 ## 4. Hard questions and evidence-based answers
 

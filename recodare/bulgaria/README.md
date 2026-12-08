@@ -2,7 +2,7 @@
 
 **Scop:** a doua țară evaluată complet de un om, cu aceeași fișă ca România. Durează 2–3 ore.
 
-**Regula de aur:** nu te uita la codarea echipei pentru Bulgaria până nu termini: nici rândurile BG din `data/team4/analysis/v2/coding_sheet_v2_RO_BG_PL_ai_assisted.csv`, nici pagina `fisa.html?tara=BG`.
+**Regula de aur:** nu te uita la codarea echipei pentru Bulgaria până nu termini: nici rândurile BG din `data/team4/analysis/v2/coding_sheet_v2_RO_BG_PL_ai_assisted.csv`, nici pagina `pages/fisa.html?tara=BG`.
 
 ## Ce completezi
 

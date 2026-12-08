@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>International pilot · Statonauts</title><meta name="description" content="The same IncNav Data Dissemination method applied to Bulgaria and Poland, calculated in the browser with the engine used for Romania."><meta name="theme-color" content="#103c3b"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/css/public.css"><link rel="stylesheet" href="assets/css/modern.css"><link rel="stylesheet" href="assets/css/theme.css"><link rel="stylesheet" href="assets/css/assistant.css">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>International pilot · Statonauts</title><meta name="description" content="The same IncNav Data Dissemination method applied to Bulgaria and Poland, calculated in the browser with the engine used for Romania."><meta name="theme-color" content="#103c3b"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="../assets/css/public.css"><link rel="stylesheet" href="../assets/css/modern.css"><link rel="stylesheet" href="../assets/css/theme.css"><link rel="stylesheet" href="../assets/css/assistant.css">
 <style>
 .pl-warn{background:#fff6e5;border:1px solid #e7c98a;border-radius:14px;padding:14px 16px;margin:0 0 20px;line-height:1.5}
 .pl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
@@ -34,12 +34,12 @@ details.pl-det summary{cursor:pointer;font-weight:700}
 </ul>
 <h2>The coding sheet, cell by cell</h2>
 <div id="plDet"></div>
-<p class="footnote">What runs: <code>assets/js/team4-engine-v2.js</code> on <code>data/team4/analysis/v2/coduri_v2.json</code> ; the statistics × channels detail is read from <code>data/team4/analysis/pilot/pilot_tari.json</code>. The Eurostat and UNHCR references are in <code>data/team4/analysis/pilot/input/</code>, and the downloaded national files are listed with SHA-256 in <code>manifest_dovezi.csv</code>. The report: <a href="data/team4/deliverables/PILOT_INTERNATIONAL.md">PILOT_INTERNATIONAL.md</a>.</p>
+<p class="footnote">What runs: <code>assets/js/team4-engine-v2.js</code> on <code>data/team4/analysis/v2/coduri_v2.json</code> ; the statistics × channels detail is read from <code>data/team4/analysis/pilot/pilot_tari.json</code>. The Eurostat and UNHCR references are in <code>data/team4/analysis/pilot/input/</code>, and the downloaded national files are listed with SHA-256 in <code>manifest_dovezi.csv</code>. The report: <a href="../data/team4/deliverables/PILOT_INTERNATIONAL.md">PILOT_INTERNATIONAL.md</a>.</p>
 </section>
-</main><footer class="site-footer"><div><a class="wordmark" href="index.html">statonauts</a><p>Data that make people visible.</p></div><div><span>UNHCR Datathon 2026 · Romania</span><p>Independent exploratory analysis.</p><a href="data/provenance.json">File provenance</a><br><a href="juriu.html" lang="en">For the jury</a> · <a href="reproducere.html">Reproduction</a> · <a href="audit.html">Audit</a> · <a href="pilot.html">International pilot</a> · <a href="validare/">Human validation</a></div></footer>
-<script src="assets/js/lang.js" defer></script><script src="assets/js/palette.js" defer></script><script src="assets/js/product.js" defer></script><script src="assets/js/glossary.js" defer></script><script src="assets/js/team4-engine.js"></script>
-<script src="assets/js/team4-engine-v2.js"></script>
-<script src="assets/js/i18n.js"></script>
+</main><footer class="site-footer"><div><a class="wordmark" href="index.html">statonauts</a><p>Data that make people visible.</p></div><div><span>UNHCR Datathon 2026 · Romania</span><p>Independent exploratory analysis.</p><a href="../data/provenance.json">File provenance</a><br><a href="juriu.html" lang="en">For the jury</a> · <a href="reproducere.html">Reproduction</a> · <a href="audit.html">Audit</a> · <a href="pilot.html">International pilot</a> · <a href="../validare/">Human validation</a></div></footer>
+<script src="../assets/js/lang.js" defer></script><script src="../assets/js/palette.js" defer></script><script src="../assets/js/product.js" defer></script><script src="../assets/js/glossary.js" defer></script><script src="../assets/js/team4-engine.js"></script>
+<script src="../assets/js/team4-engine-v2.js"></script>
+<script src="../assets/js/i18n.js"></script>
 <script>
 (function () {
   'use strict';
@@ -49,8 +49,8 @@ details.pl-det summary{cursor:pointer;font-weight:700}
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function tr(s) { return esc(window.trData(s)); } /* data strings stay Romanian in the file; shown in English */
   Promise.all([
-    fetch('data/team4/analysis/out/results.json', { cache: 'no-store' }).then(function (r) { return r.json(); }),
-    fetch('data/team4/analysis/pilot/pilot_tari.json', { cache: 'no-store' }).then(function (r) { return r.json(); }),
+    fetch('../data/team4/analysis/out/results.json', { cache: 'no-store' }).then(function (r) { return r.json(); }),
+    fetch('../data/team4/analysis/pilot/pilot_tari.json', { cache: 'no-store' }).then(function (r) { return r.json(); }),
     window.trDataReady
   ]).then(function (res) {
     var E = createTeam4Engine(res[0]), P = res[1];
@@ -62,7 +62,7 @@ details.pl-det summary{cursor:pointer;font-weight:700}
       ['I3 · Timeliness and detail', 'groups', 'I3', 1], ['D3 Timeliness (capped at D1)', 'ind', 'D3'], ['D4 Disaggregation', 'ind', 'D4']];
     var tb = document.querySelector('#plTab tbody'), h = '';
     tb.innerHTML = '';
-    fetch('data/team4/analysis/v2/coduri_v2.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (C) {
+    fetch('../data/team4/analysis/v2/coduri_v2.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (C) {
       var E2 = createTeam4EngineV2(), v = {}; ['RO', 'BG', 'PL'].forEach(function (k) { v[k] = E2.score(C.tari[k]); });
       var hh = '<tr class="pl-score"><td><b>Score (mean of the 3 indicators)</b></td>' + ['RO', 'BG', 'PL'].map(function (k) { return '<td><b>' + fmt(v[k].score) + '</b></td>'; }).join('') + '</tr>';
       [['I1', 'groups'], ['I2', 'groups'], ['I3', 'groups'], ['D1', 'ind'], ['D2', 'ind'], ['D3', 'ind'], ['D4', 'ind'], ['D5', 'ind'], ['D6', 'ind'], ['D7', 'ind']].forEach(function (r) {

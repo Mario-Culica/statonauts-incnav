@@ -15,7 +15,7 @@
   }[LG];
   var lx = function (l, i, en) { return LT && LT.L[l.id] ? LT.L[l.id][i] : en; };
   var D;
-  try { D = await (await fetch('data/harta3d.json')).json(); } catch (e) { $('#h3Status').textContent = 'The map data could not be loaded (open the site through the local server).'; return; }
+  try { D = await (await fetch('../data/harta3d.json')).json(); } catch (e) { $('#h3Status').textContent = 'The map data could not be loaded (open the site through the local server).'; return; }
   var cv = $('#h3Canvas'), ctx = cv.getContext('2d');
   // ---------- geometry ----------
   var C = D.counties.map(function (c) {

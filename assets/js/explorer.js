@@ -158,7 +158,7 @@ const dots=(n,cls)=>`<span class="dots ${cls||""}" aria-label="${n} of 3">${[0,1
 const r0=v=>v==null?"–":Math.round(v);
 /* the published IncNav score (v2.2), read from the same file as the country sheet */
 let V22=null;
-fetch("data/team4/analysis/v2/rezultate_v2.json").then(r=>r.json()).then(j=>{V22=j;renderHead();}).catch(()=>{});
+fetch("../data/team4/analysis/v2/rezultate_v2.json").then(r=>r.json()).then(j=>{V22=j;renderHead();}).catch(()=>{});
 const f1=v=>v==null?"–":(Math.round(v*10)/10).toFixed(1);
 function renderHead(){
  const el=$("#headScore");if(!el)return;

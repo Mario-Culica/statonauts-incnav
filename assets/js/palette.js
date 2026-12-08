@@ -39,7 +39,7 @@
     ['validare/', 'Human Validation Lab', 'Laboratorul de validare umană', 'Лабораторія перевірки людьми', 'annotation kappa coder']
   ];
   var idx = { en: 1, ro: 2, uk: 3 }[LG] || 1;
-  var items = PAGES.map(function (p) { return { href: base + p[0], label: p[idx], kind: p[0].indexOf('#') > 0 || /fisa|evaluare/.test(p[0]) ? U.tool : U.page, text: (p[1] + ' ' + p[2] + ' ' + p[3] + ' ' + p[4]).toLowerCase() }; });
+  var items = PAGES.map(function (p) { return { href: base + (p[0].indexOf('validare/') === 0 ? '' : 'pages/') + p[0], label: p[idx], kind: p[0].indexOf('#') > 0 || /fisa|evaluare/.test(p[0]) ? U.tool : U.page, text: (p[1] + ' ' + p[2] + ' ' + p[3] + ' ' + p[4]).toLowerCase() }; });
   var C = { en: { cmd: 'Command', th: 'Switch light / dark theme', ln: 'Change language: ', cp: 'Copy the link to this page', pr: 'Print or save this page as PDF', ks: 'Show keyboard shortcuts', copied: 'Link copied' },
     ro: { cmd: 'Comandă', th: 'Schimbă tema luminoasă / întunecată', ln: 'Schimbă limba: ', cp: 'Copiază linkul acestei pagini', pr: 'Printează sau salvează pagina ca PDF', ks: 'Arată scurtăturile de tastatură', copied: 'Link copiat' },
     uk: { cmd: 'Команда', th: 'Світла / темна тема', ln: 'Змінити мову: ', cp: 'Копіювати посилання на сторінку', pr: 'Друкувати або зберегти як PDF', ks: 'Показати клавіатурні скорочення', copied: 'Посилання скопійовано' } }[LG] || {};
@@ -52,10 +52,10 @@
   // counties: open the 3D map at the county, with its temporary protection permits
   fetch(base + 'data/harta3d.json').then(function (r) { return r.json(); }).then(function (M) {
     var L = M.layers[0], lbl = { en: 'County', ro: 'Județ', uk: 'Повіт' }[LG] || 'County';
-    M.counties.forEach(function (c) { var v = L.values[c.key]; items.push({ href: base + 'harta3d.html?county=' + encodeURIComponent(c.key), label: c.name + (v != null ? ' · ' + Number(v).toLocaleString('en-GB') + ' TP permits' : ''), kind: lbl, text: (c.name + ' ' + c.key + ' judet county').toLowerCase() }); });
+    M.counties.forEach(function (c) { var v = L.values[c.key]; items.push({ href: base + 'pages/harta3d.html?county=' + encodeURIComponent(c.key), label: c.name + (v != null ? ' · ' + Number(v).toLocaleString('en-GB') + ' TP permits' : ''), kind: lbl, text: (c.name + ' ' + c.key + ' judet county').toLowerCase() }); });
   }).catch(function () {});
   fetch(base + 'data/cifre.json').then(function (r) { return r.json(); }).then(function (D) {
-    D.figures.forEach(function (f) { var tt = (f.i18n && f.i18n[LG] && f.i18n[LG].title) || f.title; items.push({ href: base + 'cifre.html#' + f.id, label: tt + ' · ' + Number(f.value).toLocaleString(), kind: U.fig, text: (tt + ' ' + f.title + ' ' + f.question).toLowerCase() }); });
+    D.figures.forEach(function (f) { var tt = (f.i18n && f.i18n[LG] && f.i18n[LG].title) || f.title; items.push({ href: base + 'pages/cifre.html#' + f.id, label: tt + ' · ' + Number(f.value).toLocaleString(), kind: U.fig, text: (tt + ' ' + f.title + ' ' + f.question).toLowerCase() }); });
   }).catch(function () {});
   var norm = function (s) { return String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); };
   var box, input, list, sel = 0, shown = [];

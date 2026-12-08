@@ -183,14 +183,14 @@ IncNav asks for “accessible formats (e.g. language...)”. Language is the sec
 Meaningful Participation is a separate IncNav dimension, so we do not score it. But EGRISS also asks whether results are “shared back” with the population, which is part of dissemination. We do three things:
 
 1. we measure C5;
-2. we publish our findings on a page in Ukrainian and English (`ua.html`);
+2. we publish our findings on a page in Ukrainian and English (`pages/ua.html`);
 3. we propose validating the interpretation with a refugee-led organisation and one that works with refugees (for example CNRR), starting from one question: “Which statistic would help you that you cannot find?”. Possible partners: the 10 refugee-led and community-based organisations UNHCR works with in 2026, in 9 counties (for example EDNAE in Suceava, Help Ukraine in Galați, Phoneo in Cluj and Sibiu, Solidaritatea ROUA in Tulcea; UNHCR factsheet, November 2026).
 
 Step 3 is not done yet, and no results from it are reported.
 
 ### Human recoding
 
-The `recodare.html` form lets a second human coder score the 24 pairs. The team coding is loaded only at calculation time, and the app returns exact agreement, Cohen’s kappa and weighted kappa. The second coder in the NLP extraction validation (N6) was AI-assisted, not a person, and we say so.
+The `pages/recodare.html` form lets a second human coder score the 24 pairs. The team coding is loaded only at calculation time, and the app returns exact agreement, Cohen’s kappa and weighted kappa. The second coder in the NLP extraction validation (N6) was AI-assisted, not a person, and we say so.
 
 ### Alternative sources, critically assessed
 

@@ -24,7 +24,7 @@ Deschide `deck/ro/index.html` și apasă „Note vorbitor”. Cronometrează fie
 
 ## Înainte de prezentare
 
-- **Demo:** deschide aplicația local, cu `explorator.html` încărcat. Golește istoricul asistentului (butonul de reîncepere) și testează o dată întrebarea „Ce date are Timiș?”.
+- **Demo:** deschide aplicația local, cu `pages/explorator.html` încărcat. Golește istoricul asistentului (butonul de reîncepere) și testează o dată întrebarea „Ce date are Timiș?”.
 - **Rezervă:** dacă nu merge, treci direct la slide-ul 17.
 - **Internet:** asistentul nu are nevoie de internet pentru răspunsuri, doar pentru fonturi.
 
@@ -62,10 +62,10 @@ E o dimensiune separată. Noi am măsurat dacă pot citi datele (0 din 8 în ucr
 Semnalul de protecție de la D4: celulele sub 5 persoane trebuie rotunjite sau suprimate înainte de orice dezagregare nouă. Eurostat rotunjește la multiplu de 5, IGI nu.
 
 **„Cum putem verifica noi cifrele?”**
-Deschideți `reproducere.html`: pagina refă în browser scorul v2.2 (45,8, plus Bulgaria și Polonia), baseline-ul v1 49,8, simularea Monte Carlo (39,7–58,8), cele 14 intervenții și amprentele celor 93 de fișiere, fără instalare. Toate cele 10 verificări trec. Pentru tot pipeline-ul: `bash data/team4/run_all.sh`.
+Deschideți `pages/reproducere.html`: pagina refă în browser scorul v2.2 (45,8, plus Bulgaria și Polonia), baseline-ul v1 49,8, simularea Monte Carlo (39,7–58,8), cele 14 intervenții și amprentele celor 93 de fișiere, fără instalare. Toate cele 10 verificări trec. Pentru tot pipeline-ul: `bash data/team4/run_all.sh`.
 
 **„Unde găsim fiecare criteriu din grilă?”**
-În `juriu.html`: fiecare întrebare din grila oficială, cu răspunsul și linkul spre dovadă.
+În `pages/juriu.html`: fiecare întrebare din grila oficială, cu răspunsul și linkul spre dovadă.
 
 **„Ce e IncNav-X?” (anexă, doar dacă se întreabă)** Scorul măsoară dacă cifrele există. IncNav-X măsoară dacă oamenii le pot găsi, reutiliza și citi corect. Exemplu: foaia „solicitări de azil” numără de fapt ucrainenii, în afară de iulie–august 2026; observatorul a văzut schimbarea în luna publicării. Cifrele de acces vin dintr-un model, nu din teste cu utilizatori; testul e gata, fără participanți. Scorul principal rămâne 45,8.
 

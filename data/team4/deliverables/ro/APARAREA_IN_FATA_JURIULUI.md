@@ -16,7 +16,7 @@ Metoda curentă: **v2.2** (România 45,8; valorile din `analysis/v2/rezultate_v2
 | 6 | Și de Data Use? | Use întreabă dacă cifrele publicate informează deciziile; pilotăm asta separat, în bonus. | indicator la nivel de document; 3 din 4 documente de politici conțin afirmații statistice despre FDP | `5_EXTENSIE_BONUS.md` §1 | că folosirea a fost validată de oameni |
 | 7 | Urmează definiția din Background paper? | Da: timely, accessible, documented, disaggregated, confidentiality-protected, fiecare legată de componente. | Background paper, p. 2 | `CODEBOOK.md` §4 | — |
 | 8 | De ce România? | Țara pilot stabilită de sarcină; o gazdă importantă pentru persoanele cu protecție temporară din Ucraina. | seriile portalului UNHCR | `registru_surse.md` | — |
-| 9 | Cât ar lua un sistem perfect? | 100; testat cu un sistem ipotetic. | 6 teste de scenariu, inclusiv „nimic național”, „doar PDF”, „definiție greșită” | `audit.html` | — |
+| 9 | Cât ar lua un sistem perfect? | 100; testat cu un sistem ipotetic. | 6 teste de scenariu, inclusiv „nimic național”, „doar PDF”, „definiție greșită” | `pages/audit.html` | — |
 | 10 | E un scor mic rău pentru refugiați? | Nu direct; înseamnă că decidenții și publicul văd mai puțin. | — | justificarea | afirmații cauzale despre rezultate |
 
 ## B. Metoda și scorarea
@@ -29,7 +29,7 @@ Metoda curentă: **v2.2** (România 45,8; valorile din `analysis/v2/rezultate_v2
 | 14 | De ce era D3 plafonat la D1? | În v1 era (regula ODIN: deschiderea nu poate depăși acoperirea). Din v2 plafonul a dispărut: D3 se măsoară pe statistică, cu numitor fix, deci o statistică nepublicată dă deja 0, iar D3 nu poate depăși D1. | v2.2 D3 = 33,3, cu praguri de întârziere pe periodicitate (30 / 45 / 90 de zile); v1: D3 brut 100 → 66,7 | `CODEBOOK.md` §2b | — |
 | 15 | Cât de incert e scorul? | v2.2: Monte Carlo 29,8–66,3, P(≥ 50) = 0,34; limitele pentru cele două necunoscute (licența și întârzierea S6 în INS TEMPO) 44,0–47,7. Baseline v1: 39,7–58,8. | Python și motorul din browser coincid | `AUDIT_METODOLOGIC_V2.md` | o poziție precisă |
 | 16 | Ce înseamnă „nepublicat” față de 0? | Nepublicat e un rezultat și ia 0. Ce nu am putut măsura e necunoscut: ia 0,5, cu limite. România are două necunoscute (licența și întârzierea S6 în INS TEMPO): 44,0–47,7. | limitele v1 pentru eșecurile de acces erau 48,7–51,0 | `CODEBOOK.md` L1, `rezultate_v2.json` | că necunoscut = 0 e ideal |
-| 17 | Care e rezultatul principal? | Domeniul foii lunare IGI e nedocumentat; s-a despărțit de Eurostat în iul.–aug. 2026. | H1: 20 din 22 de luni consecvente; McNemar p_Holm 3,0e-4 | `3_PILOTUL_ROMANIEI_ANALIZA_COMPLETA.md`, `audit.html` | că IGI greșește sau că s-a schimbat definitiv |
+| 17 | Care e rezultatul principal? | Domeniul foii lunare IGI e nedocumentat; s-a despărțit de Eurostat în iul.–aug. 2026. | H1: 20 din 22 de luni consecvente; McNemar p_Holm 3,0e-4 | `3_PILOTUL_ROMANIEI_ANALIZA_COMPLETA.md`, `pages/audit.html` | că IGI greșește sau că s-a schimbat definitiv |
 | 18 | E H2 semnificativ? | Da, în ansamblu (F 25,8, p 1,7e-8); verificarea beta-binomială e mai slabă (P 0,13). | ambele raportate | `RAPORT_AUDIT_INTERN.md` | formularea „ieșiri” (retrasă) |
 | 19 | Și H3b? | Nesemnificativ după Holm (p 0,077). | — | `RAPORT_AUDIT_INTERN.md` | că e confirmat |
 | 20 | Cât din diferențe ține de compoziție? | Circa 78% (descompunerea Kitagawa). | — | `audit_v2.py`, secțiunea A | — |
@@ -44,7 +44,7 @@ Metoda curentă: **v2.2** (România 45,8; valorile din `analysis/v2/rezultate_v2
 | # | Întrebare | Răspuns scurt | Detaliu tehnic | Dovezi | Nu afirmăm |
 |---|---|---|---|---|---|
 | 26 | Sunt date sintetice? | Doar materiale de benchmark sau test, etichetate (experimentul de confidențialitate, tabelele sarcinii G, scenariile IncNav-X); niciun rezultat nu folosește date sintetice. | — | `RAPORT_AUDIT_INTERN.md` AUD-09 | — |
-| 27 | Ce surse alternative? | Dashboard-ul UNHCR TPD, SEIS 2025, serii de portal pentru 6 țări, DGASPC, raportul Guvernului, ANOFM, MEC. | — | `metodologie.html` | — |
+| 27 | Ce surse alternative? | Dashboard-ul UNHCR TPD, SEIS 2025, serii de portal pentru 6 țări, DGASPC, raportul Guvernului, ANOFM, MEC. | — | `pages/metodologie.html` | — |
 | 28 | Ce aduce NLP? | Verifică coerența cifrelor în 116 documente (113 fără cele 3 documente ale echipei UNHCR). | numele redactate automat | `nlp.py` | extragere validată |
 | 29 | Cât de bună e extragerea NLP? | Nevalidată încă; 0 din 113 propoziții eșantionate au fost extrase, ceea ce raportăm ca rezultat. | sarcinile A–D | `validare/` | cifre de acuratețe |
 | 30 | E instantaneul reproductibil? | Da, 450 de fișiere cu SHA-256; privat din cauza PDF-urilor unor terți. | atașament de release | `RAPORT_REPRODUCTIBILITATE.md` | disponibilitate publică |
@@ -69,8 +69,8 @@ Metoda curentă: **v2.2** (România 45,8; valorile din `analysis/v2/rezultate_v2
 | # | Întrebare | Răspuns scurt | Detaliu tehnic | Dovezi | Nu afirmăm |
 |---|---|---|---|---|---|
 | 41 | Pot să-l rulez din nou? | Clonă, instantaneul adăugat, un script: exit 0 în circa 6 minute. | testat dintr-o clonă nouă | `RAPORT_REPRODUCTIBILITATE.md` | Linux testat |
-| 42 | Teste? | 25/25 teste în browser; 13/13 verificări pe pagina de reproducere; 35/35 teste IncNav-X. | — | `audit.html`, `reproducere.html` | — |
-| 43 | Altă țară? | Da: aceleași reguli dau Bulgariei 43,0 și Poloniei 68,3 în v2.2; România are 45,8 (baseline v1: 53,4, 76,5 și 49,8). | aceleași 6 statistici, 3 canale naționale, aceleași reguli; motoarele Python și din browser citesc aceleași coduri | `PILOT_INTERNATIONAL.md`, `pilot.html` | că codările pilot sunt umane sau un clasament |
+| 42 | Teste? | 25/25 teste în browser; 13/13 verificări pe pagina de reproducere; 35/35 teste IncNav-X. | — | `pages/audit.html`, `pages/reproducere.html` | — |
+| 43 | Altă țară? | Da: aceleași reguli dau Bulgariei 43,0 și Poloniei 68,3 în v2.2; România are 45,8 (baseline v1: 53,4, 76,5 și 49,8). | aceleași 6 statistici, 3 canale naționale, aceleași reguli; motoarele Python și din browser citesc aceleași coduri | `PILOT_INTERNATIONAL.md`, `pages/pilot.html` | că codările pilot sunt umane sau un clasament |
 | 44 | De ce are nevoie o țară nouă? | Lista ei de surse, șablonul în 7 pași și doi codori; circa 2,5–4 ore pe țară pentru un codor. | șablonul | `GHID_TARA_NOUA.md` | un cost măsurat pentru un codor fără AI |
 | 45 | Fiabilitatea între codori? | Doi membri ai echipei au codat orb. D1–D7: 71,4%, κ 0,65 (IÎ 95% 0,49–0,80); verificările pe statistică: 55,6%, κ 0,50; codurile Bulgariei și Poloniei: 56,0%, κ 0,49. Cele 82 de dezacorduri merg la adjudecare. | κ, κ ponderat, α, AC1, AC2, bootstrap pe document | `validare/rezultate/RAPORT_VALIDARE.md`, `calculeaza_validare.py` | că adjudecarea e terminată |
 | 46 | E eșantionul blocat? | Da: seed 20261128, împărțiri pe document, amprente. | `cadru_esantionare.json` | `validare/date/` | — |
@@ -83,7 +83,7 @@ Metoda curentă: **v2.2** (România 45,8; valorile din `analysis/v2/rezultate_v2
 | 48 | Care e primul pas? | Documentarea domeniului foii IGI și publicarea ei ca date deschise. | — | planul de acțiune | — |
 | 49 | De ce ar adopta UNHCR asta? | E scurt, reproductibil și separă diseminarea de producție și de folosire. | — | fișa | că e adoptat |
 | 50 | Care e cea mai mare slăbiciune? | Un singur codor uman până acum; am construit instrumentul care rezolvă asta. | R1 | `REGISTRU_RISCURI_PUNCTAJ.md` | — |
-| 51 | Ce ar schimba cel mai mult scorul? | În v2.2, publicarea stocului de protecție temporară, declarat stoc (valoarea Shapley exactă +10,19), apoi stocul de protecție și cererile în curs (+8,79 fiecare) și deciziile trimestriale structurate (+5,94). | simulat pe codurile reale ale României, nu un efect cauzal | `incnav_x/results/twin.json`, `incnavx.html` | efecte cauzale; costuri reale |
+| 51 | Ce ar schimba cel mai mult scorul? | În v2.2, publicarea stocului de protecție temporară, declarat stoc (valoarea Shapley exactă +10,19), apoi stocul de protecție și cererile în curs (+8,79 fiecare) și deciziile trimestriale structurate (+5,94). | simulat pe codurile reale ale României, nu un efect cauzal | `incnav_x/results/twin.json`, `pages/incnavx.html` | efecte cauzale; costuri reale |
 | 52 | Cum se compară România? | În v2.2, Polonia (68,3) e peste România (45,8) și Bulgaria (43,0) în fiecare scenariu comun. România și Bulgaria nu se ordonează: România − Bulgaria = +2,8, interval 90% −10,3 până la 18,6. Față de Bulgaria, România e mai jos la coerență (D6 33,3 vs 91,7) și dezagregare (D4 14,4 vs 20,0), la egalitate la actualitate (D3 33,3 vs 32,6) și mai sus la disponibilitate (D1 83,3 vs 50,0); față de Polonia, la fiecare componentă. | codările pilot preliminare, asistate de AI | `rezultate_v2.json → diferente_intre_tari`, `PILOT_INTERNATIONAL.md` §3b | un clasament; că două țări sunt un eșantion |
 
 ## G. Întrebări din recenzia din 29.11.2026

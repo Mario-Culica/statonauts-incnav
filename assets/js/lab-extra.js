@@ -9,7 +9,7 @@
 
   /* ---------- 1. indicator weights ---------- */
   try {
-    var R = await (await fetch('data/team4/analysis/v2/rezultate_v2.json')).json();
+    var R = await (await fetch('../data/team4/analysis/v2/rezultate_v2.json')).json();
     var C = ['RO', 'BG', 'PL'], W = { I1: 1, I2: 1, I3: 1 };
     var draw = function () {
       var sw = W.I1 + W.I2 + W.I3 || 1;
@@ -31,7 +31,7 @@
     ['asteptare', 'Pending applications (S3)', 'migr_asypenctzm', 'citizen=TOTAL&sex=T&age=TOTAL&unit=PER'],
     ['pt_stoc', 'Temporary protection stock (S5)', 'migr_asytpsm', 'citizen=TOTAL&sex=T&age=TOTAL&unit=PER']];
   var SNAP = null;
-  try { SNAP = await (await fetch('cod/strat_international.json')).json(); } catch (e) { /* shown below */ }
+  try { SNAP = await (await fetch('../cod/strat_international.json')).json(); } catch (e) { /* shown below */ }
   var selC = $('#lxCountry');
   Object.keys(NAMES).sort(function (a, b) { return NAMES[a].localeCompare(NAMES[b]); }).forEach(function (c) { var o = document.createElement('option'); o.value = c; o.textContent = NAMES[c]; if (c === 'RO') o.selected = true; selC.appendChild(o); });
   async function latest(code, filters, geo) {

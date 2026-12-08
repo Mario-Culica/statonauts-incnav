@@ -62,7 +62,7 @@
     return best < 0 ? null : { period: inv[best], value: js.value[best], updated: js.updated };
   }
   var OBS = null;
-  function observatory() { return OBS || (OBS = timed('observator/latest.json', 8000).catch(function () { return null; })); }
+  function observatory() { return OBS || (OBS = timed('../observator/latest.json', 8000).catch(function () { return null; })); }
 
   function skeleton() {
     box.innerHTML = ROWS.map(function (r) {

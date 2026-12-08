@@ -27,7 +27,7 @@ The source of truth for every v2.2 figure is `data/team4/analysis/v2/rezultate_v
 - Taking over the project: read [`docs/echipa/FOR_COLLEAGUE_EN.md`](docs/echipa/FOR_COLLEAGUE_EN.md) (Romanian: [`docs/echipa/PENTRU_COLEG.md`](docs/echipa/PENTRU_COLEG.md)).
 - Human validation: [`docs/echipa/HUMAN_TASKS_START_HERE_EN.md`](docs/echipa/HUMAN_TASKS_START_HERE_EN.md) and [`docs/echipa/START_HERE_HUMAN_VALIDATION_EN.md`](docs/echipa/START_HERE_HUMAN_VALIDATION_EN.md). The annotation lab starts with `bash run_annotation.sh`.
 - For the jury: [`CODEBOOK.md`](data/team4/deliverables/CODEBOOK.md), [`FINAL_SCORING_MATRIX.md`](data/team4/deliverables/FINAL_SCORING_MATRIX.md), [`JURY_DEFENCE.md`](data/team4/deliverables/JURY_DEFENCE.md), [`POINT_LOSS_REGISTER.md`](data/team4/deliverables/POINT_LOSS_REGISTER.md), [`REPRODUCIBILITY_REPORT.md`](data/team4/deliverables/REPRODUCIBILITY_REPORT.md).
-- International pilot (Bulgaria, Poland): [`pilot.html`](pilot.html) and [`PILOT_INTERNATIONAL.md`](data/team4/deliverables/PILOT_INTERNATIONAL.md).
+- International pilot (Bulgaria, Poland): [`pages/pilot.html`](pages/pilot.html) and [`PILOT_INTERNATIONAL.md`](data/team4/deliverables/PILOT_INTERNATIONAL.md).
 
 ## Running the app
 
@@ -39,32 +39,32 @@ python -m http.server 8765 --bind 127.0.0.1
 
 Then open http://127.0.0.1:8765/. No other dependencies are needed. Fonts load from Google Fonts, so the full look needs an internet connection.
 
-The app is in English. The navigation shows English page names, but the file names are unchanged (for example, “Explorer” is `explorator.html`):
+The app is in English. The navigation shows English page names, but the file names are unchanged (for example, “Explorer” is `pages/explorator.html`):
 
 | Name in the nav | File | What it shows |
 |---|---|---|
-| Home | `index.html` | the project and quick access to the analyses |
-| Explorer | `explorator.html` | the channel diagnostic C1–C4, maps, the 31-country comparison, filters, CSV export |
+| Home | `pages/index.html` | the project and quick access to the analyses |
+| Explorer | `pages/explorator.html` | the channel diagnostic C1–C4, maps, the 31-country comparison, filters, CSV export |
 | (all pages) | `assets/js/lang.js`, `assets/js/palette.js` | EN / RO / UA switch in the header (full translation of Home, Key figures, Score a country, Observatory) and a quick search (Ctrl+K or "/") |
-| Key figures | `cifre.html` | the figures people ask for most, each with its source, definition, a reading warning, a permanent link, a ready citation and a draft message to the producer (IGI or INS) |
-| Daily observatory | `observator.html` | a GitHub job (`.github/workflows/observatory.yml`, daily) asks IGI's catalogue, Eurostat and UNHCR whether anything changed and publishes the changes, with an RSS feed (`observator/feed.xml`) |
-| Score a country | `evaluare.html` | the coding sheet as a form: fill it in or load a CSV, and D1–D7, I1–I3, the category and the bounds are computed as you type; download the sheet or the result |
-| Country sheet | `fisa.html?tara=RO` (BG, PL) | a one-page printable sheet per country, read from the result files |
-| Statonauts Lab | `laborator.html` | the dimension score, the 3 indicators and their components, monthly series, the intervention simulator |
-| Analysis | `analiza.html` | the full analysis: coding sheet, sensitivity, coherence checks, tests with Holm correction, recommendations, withdrawn conclusions, limits, the embedded notebook |
-| Information loss and privacy | `informatie.html` | how much of what is produced about asylum applicants reaches people, in bits (Shannon entropy); what each form of publication loses (rounding, grouping, delay); the privacy-utility frontier over 72 publishing policies |
-| Sources | `surse.html` | search and filters over the 333 records of the evidence inventory |
-| Methodology | `metodologie.html` | the indicators, formulas, the diagnostic (channel C1–C4, language C5) and the limits |
-| Proposals | `politici.html` | the policy proposals and who acts on each |
-| IncNav-X | `incnavx.html` | the research prototype (see below); offline demo: `incnavx_offline.html` |
-| International pilot | `pilot.html` | Bulgaria and Poland, coded with the same codebook |
-| Reproduction | `reproducere.html` | recomputes the scores in the browser and checks them against the Python outputs and SHA-256 fingerprints |
-| For the jury | `juriu.html` | each question of the official scoring sheet, with the answer and a link to the evidence |
-| UA · EN | `ua.html` | the findings in Ukrainian and English, shared back with the people concerned, as EGRISS recommends |
+| Key figures | `pages/cifre.html` | the figures people ask for most, each with its source, definition, a reading warning, a permanent link, a ready citation and a draft message to the producer (IGI or INS) |
+| Daily observatory | `pages/observator.html` | a GitHub job (`.github/workflows/observatory.yml`, daily) asks IGI's catalogue, Eurostat and UNHCR whether anything changed and publishes the changes, with an RSS feed (`observator/feed.xml`) |
+| Score a country | `pages/evaluare.html` | the coding sheet as a form: fill it in or load a CSV, and D1–D7, I1–I3, the category and the bounds are computed as you type; download the sheet or the result |
+| Country sheet | `pages/fisa.html?tara=RO` (BG, PL) | a one-page printable sheet per country, read from the result files |
+| Statonauts Lab | `pages/laborator.html` | the dimension score, the 3 indicators and their components, monthly series, the intervention simulator |
+| Analysis | `pages/analiza.html` | the full analysis: coding sheet, sensitivity, coherence checks, tests with Holm correction, recommendations, withdrawn conclusions, limits, the embedded notebook |
+| Information loss and privacy | `pages/informatie.html` | how much of what is produced about asylum applicants reaches people, in bits (Shannon entropy); what each form of publication loses (rounding, grouping, delay); the privacy-utility frontier over 72 publishing policies |
+| Sources | `pages/surse.html` | search and filters over the 333 records of the evidence inventory |
+| Methodology | `pages/metodologie.html` | the indicators, formulas, the diagnostic (channel C1–C4, language C5) and the limits |
+| Proposals | `pages/politici.html` | the policy proposals and who acts on each |
+| IncNav-X | `pages/incnavx.html` | the research prototype (see below); offline demo: `pages/incnavx_offline.html` |
+| International pilot | `pages/pilot.html` | Bulgaria and Poland, coded with the same codebook |
+| Reproduction | `pages/reproducere.html` | recomputes the scores in the browser and checks them against the Python outputs and SHA-256 fingerprints |
+| For the jury | `pages/juriu.html` | each question of the official scoring sheet, with the answer and a link to the evidence |
+| UA · EN | `pages/ua.html` | the findings in Ukrainian and English, shared back with the people concerned, as EGRISS recommends |
 
 Other pages:
-- `audit.html`: the scientific audit, run in the browser.
-- `recodare.html`: the form for the second human coder, with Cohen's kappa computed in the page.
+- `pages/audit.html`: the scientific audit, run in the browser.
+- `pages/recodare.html`: the form for the second human coder, with Cohen's kappa computed in the page.
 - `validare/`: the Human Validation Lab.
 - `deck/pitch-scurt-final/index.html`: the final pitch (15 minutes), with speaker notes; `deck/pitch-10min/index.html`: the 10-minute version. Earlier decks: `deck/en/`, `deck/ro/`, `deck/wow/`.
 
@@ -82,13 +82,14 @@ The raw data are not in git. [`data/team4/DATE_BRUTE.md`](data/team4/DATE_BRUTE.
    - `python tests/test_score_coding_sheet_v2.py`: the coding-sheet scorer reproduces Romania, Bulgaria and Poland exactly.
    - The coding sheet `data/team4/analysis/v2/coding_sheet_v2_RO_BG_PL_ai_assisted.csv` is the authority for the v2.2 codes: `metodologie_v2.py` applies any code edited there and prints the change.
 5. **Continuous integration:** `.github/workflows/checks.yml` runs all of the above that needs no raw data on every push and pull request (Linux, Python 3.9 and 3.12, Node, Chromium).
-6. **Rebuilding the pages:** `python scripts/build_analysis.py` rebuilds `analiza.html`. `bash scripts/build_deck.sh` rebuilds the pitch after any change in `deck/*/project/slides/`.
+6. **Rebuilding the pages:** `python scripts/build_analysis.py` rebuilds `pages/analiza.html`. `bash scripts/build_deck.sh` rebuilds the pitch after any change in `deck/*/project/slides/`.
 
 ## Structure
 
 | Path | Contents |
 |---|---|
-| `*.html` (root) | the pages of the web app (`index.html` is the home page) |
+| `index.html` | opens the app (redirects to `pages/index.html`, so the GitHub Pages address stays the same) |
+| `pages/` | the pages of the web app (`pages/index.html` is the home page) |
 | `assets/js/` | the app's scripts, including the scoring engines `team4-engine.js` (v1 baseline) and `team4-engine-v2.js` (v2.2) |
 | `assets/css/` | the app's stylesheets |
 | `assets/img/` | images used by the pages |
@@ -134,12 +135,12 @@ The raw data are not in git. [`data/team4/DATE_BRUTE.md`](data/team4/DATE_BRUTE.
 - **The diagnostic** (outside the score): channel C1–C4 (national vs international, on 13 statistics) and language C5. It explains the gaps and is not added to the score.
 - **Do no harm:** small cells are a separate flag, not part of the score.
 
-Full definitions: `metodologie.html`, `CODEBOOK.md` and `METHODOLOGY_AUDIT_V2.md`.
+Full definitions: `pages/metodologie.html`, `CODEBOOK.md` and `METHODOLOGY_AUDIT_V2.md`.
 
 ## IncNav-X (research prototype, 1 December 2026)
 
 IncNav-X extends the Data Dissemination dimension with six modules: Knowledge Graph, Invisibility Index, Adversarial Audit, User-Centric Retrieval, Digital Twin and Continuous Observatory. It runs on Romania's real data.
-- The app: `incnavx.html`.
+- The app: `pages/incnavx.html`.
 - The code: `data/team4/analysis/incnav_x/`.
 - The documentation: `data/team4/deliverables/INCNAVX_EN.md`.
 - The headline score stays the published one (Romania 45.8). IncNav-X does not replace it.

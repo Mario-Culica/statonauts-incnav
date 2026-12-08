@@ -55,7 +55,7 @@ Scripturile rulează în ordinea de mai jos, iar fiecare își scrie rezultatele
 
 ### A.3 Verificarea reproducerii
 
-Două verificări vă spun dacă aveți aceleași rezultate ca noi. Din rădăcina depozitului, `python tests/test_score_coding_sheet_v2.py` confirmă că scriptul care notează fișa de codare reproduce exact România, Bulgaria și Polonia și dă 100 unei țări perfecte și 0 uneia goale. În browser, `reproducere.html` recalculează scorurile din `analysis/v2/coduri_v2.json` și le compară cu rezultatul Python.
+Două verificări vă spun dacă aveți aceleași rezultate ca noi. Din rădăcina depozitului, `python tests/test_score_coding_sheet_v2.py` confirmă că scriptul care notează fișa de codare reproduce exact România, Bulgaria și Polonia și dă 100 unei țări perfecte și 0 uneia goale. În browser, `pages/reproducere.html` recalculează scorurile din `analysis/v2/coduri_v2.json` și le compară cu rezultatul Python.
 
 ### A.4 De unde vin datele
 
@@ -174,7 +174,7 @@ python analysis/v2/score_coding_sheet_v2.py <your_sheet>.csv
 
 Scriptul afișează D1–D7, I1–I3, scorul, categoria și limitele obținute punând toate necunoscutele pe 0 sau pe 1. Scrie și `<your_sheet>_scores.json`. Categoriile sunt cele IncNav, folosite ca convenții: foarte ridicat ≥ 75, ridicat 50–74,9, scăzut 25–49,9, foarte scăzut < 25. Componentele sunt rotunjite la o zecimală (jumătatea în sus) înainte de calculul indicatorilor. Din componentele nerotunjite, I2 al României ar fi 36,9 (I1 și I3 rămân 76,7 și 23,9), iar scorul e 45,8 în ambele cazuri.
 
-**Fișa de codare e autoritatea pentru coduri.** `metodologie_v2.py` citește `coding_sheet_v2_RO_BG_PL_ai_assisted.csv`, iar unde un cod de acolo diferă de valoarea din script (de exemplu după verificarea umană), folosește fișa și afișează schimbarea. Ca să corectați un cod, modificați fișa și rulați din nou scriptul. Ca să afișați țara în `pilot.html`, adăugați blocul ei în `analysis/pilot/pilot_tari.json` și în lista paginii.
+**Fișa de codare e autoritatea pentru coduri.** `metodologie_v2.py` citește `coding_sheet_v2_RO_BG_PL_ai_assisted.csv`, iar unde un cod de acolo diferă de valoarea din script (de exemplu după verificarea umană), folosește fișa și afișează schimbarea. Ca să corectați un cod, modificați fișa și rulați din nou scriptul. Ca să afișați țara în `pages/pilot.html`, adăugați blocul ei în `analysis/pilot/pilot_tari.json` și în lista paginii.
 
 ### Pasul 11: incertitudinea și al doilea codor
 
@@ -184,7 +184,7 @@ Un singur scor ascunde cât depinde de alegerile noastre. Pentru analiza incerti
 
 ### Diagnosticul (în afara scorului)
 
-Diagnosticul are două părți. Partea de **canal** (C1–C4) pune aceleași întrebări despre 13 statistici de două ori, o dată pentru canalul național și o dată pentru cel internațional, ca să arate dacă un utilizator află mai mult din surse naționale sau internaționale; se calculează în `explorator.html` (România: 49 față de 66; `analysis/v2/diagnostic_channel_RO.json`). Notați și dacă microdatele de anchetă despre țară stau doar la o organizație internațională (pentru România: 16 seturi în UNHCR Microdata Library, niciunul de la o instituție publică română). Partea de **limbă** (C5) numără câte statistici publicate național sunt disponibile în limbile principalelor grupuri strămutate (România: 0 din 8 în ucraineană sau engleză).
+Diagnosticul are două părți. Partea de **canal** (C1–C4) pune aceleași întrebări despre 13 statistici de două ori, o dată pentru canalul național și o dată pentru cel internațional, ca să arate dacă un utilizator află mai mult din surse naționale sau internaționale; se calculează în `pages/explorator.html` (România: 49 față de 66; `analysis/v2/diagnostic_channel_RO.json`). Notați și dacă microdatele de anchetă despre țară stau doar la o organizație internațională (pentru România: 16 seturi în UNHCR Microdata Library, niciunul de la o instituție publică română). Partea de **limbă** (C5) numără câte statistici publicate național sunt disponibile în limbile principalelor grupuri strămutate (România: 0 din 8 în ucraineană sau engleză).
 
 ## C. Actualizarea datelor pentru o ediție ulterioară
 

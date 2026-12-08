@@ -101,12 +101,12 @@ The menu groups the pages under **Results**, **Tools**, **Evidence** and **Metho
 
 ### Results
 
-#### Key figures (`cifre.html`)
+#### Key figures (`pages/cifre.html`)
 - **What it shows:** the figures people ask for most, one card each, with the source, the definition and a warning about how the figure can be misread.
 - **What to look at:** any card's warning, the ready citation, and the message that can be sent to the producer when something is missing.
 - **Why it matters:** it turns statistics into something a journalist or an NGO can quote correctly. Cards can be embedded in other websites.
 
-#### ★ Statonauts Lab (`laborator.html`)
+#### ★ Statonauts Lab (`pages/laborator.html`)
 - **What it shows:** the score, the three indicators and the seven components, the score statistic by statistic, the findings, and a simulator.
 - **What to look at:**
   - **The weights slider:** move the indicator weights and watch the category change.
@@ -114,37 +114,37 @@ The menu groups the pages under **Results**, **Tools**, **Evidence** and **Metho
   - **The live Eurostat check:** ask Eurostat whether newer data exist than in our snapshot.
 - **Why it matters:** the score is not a black box. Every number can be taken apart and moved.
 
-#### Country sheet (`fisa.html`)
+#### Country sheet (`pages/fisa.html`)
 - **What it shows:** one printable A4 page per country (Romania, Bulgaria, Poland): the score, the indicators, how each statistic was coded, and what would raise the score most.
 - **Why it matters:** it is what a statistical office would put on a desk.
 
-#### ★ Proposals (`politici.html`)
+#### ★ Proposals (`pages/politici.html`)
 - **What it shows:** 18 publication steps, each with who acts, the instrument, the decision it enables and who gains. The path runs from 45.8 to 87.0 after 12 steps and 100 after 18.
 - **What to look at:** each proposal's contribution (its Shapley value: its average effect over every possible order of applying the proposals), and the fact that direct links from the IGI page are already in place, so that proposal adds 0.
 - **Why it matters:** the project ends in actions with an owner, not in a ranking.
 
 ### Tools
 
-#### Romania in 3D (`harta3d.html`)
+#### Romania in 3D (`pages/harta3d.html`)
 - **What it shows:** each county rises with the official figure of the chosen layer. Counties with no published figure stay flat and grey.
 - **Why it matters:** missing data become visible as holes in the map.
 
-#### Scenario studio (`scenarii.html`)
+#### Scenario studio (`pages/scenarii.html`)
 - **What it shows:** each proposal placed in the year it could happen, from 2027 to 2030, with the score recomputed at once.
 - **Why it matters:** the plan is saved in the link and can be sent to a ministry. It is a scenario, not a forecast.
 
-#### Compare (`compara.html`)
+#### Compare (`pages/compara.html`)
 - **What it shows:** two or three profiles side by side (a country, Romania after some proposals, or a scenario), all scored with the same rules.
 
-#### Report builder (`raport.html`)
+#### Report builder (`pages/raport.html`)
 - **What it shows:** a one-page brief for a mayor, an NGO, a journalist or a ministry. You choose the reader, the county and the blocks; every figure keeps its source and warning.
 - **Why it matters:** the evidence reaches people who will never open a dashboard.
 
-#### ★ Score a country (`evaluare.html`)
+#### ★ Score a country (`pages/evaluare.html`)
 - **What it shows:** fill in or load the coding sheet, and the score is computed as you type, with the range when the unknowns are set to 0 or 1.
 - **Why it matters:** this is how the method scales. Any country can be scored in the browser, and nothing leaves it.
 
-#### Explorer (`explorator.html`)
+#### Explorer (`pages/explorator.html`)
 - **What it shows:**
   - what national institutions publish against international sources, for 31 countries;
   - the channel diagnostic: availability, format and metadata, timeliness, disaggregation (C1–C4);
@@ -152,11 +152,11 @@ The menu groups the pages under **Results**, **Tools**, **Evidence** and **Metho
   - a county map.
 - **Why it matters:** it shows where the gap sits, in national channels rather than in production.
 
-#### Daily observatory (`observator.html`)
+#### Daily observatory (`pages/observator.html`)
 - **What it shows:** every morning a scheduled job asks the public sources whether anything changed: a new month at Eurostat, a new IGI dataset, a changed licence, a site that stopped answering.
 - **Why it matters:** the assessment stays current after the datathon, and can be followed by RSS.
 
-#### IncNav-X (`incnavx.html`)
+#### IncNav-X (`pages/incnavx.html`)
 - **What it shows:** our research extension. It follows the whole path from production to correct interpretation, with six modules:
   - a knowledge graph;
   - an invisibility index;
@@ -168,47 +168,47 @@ The menu groups the pages under **Results**, **Tools**, **Evidence** and **Metho
 
 ### Evidence
 
-#### Analysis (`analiza.html`)
+#### Analysis (`pages/analiza.html`)
 - **What it shows:** the whole analysis on one page: methods, hypothesis tests with the Holm correction, exploratory analysis, machine learning, text analysis and limits.
 - **Why it matters:** every chart links to its exported values and its code.
 
-#### ★ Sources (`surse.html`)
+#### ★ Sources (`pages/surse.html`)
 - **What it shows:** the evidence library, 333 records searchable by institution and status, with format and collection status.
 - **Why it matters:** every code in the score points to a piece of evidence.
 
-#### ★ Reproduction (`reproducere.html`)
+#### ★ Reproduction (`pages/reproducere.html`)
 - **What it shows:** "Don't take our word for it." The page recomputes the scores of Romania, Bulgaria and Poland in the browser and checks the SHA-256 fingerprint of every file.
 - **Why it matters:** the jury can verify the results in seconds, without trusting us.
 
-#### Audit (`audit.html`)
+#### Audit (`pages/audit.html`)
 - **What it shows:** the checks of our internal audit, recomputed live from the files, with a fixed random seed. Simulations are labelled as simulations.
 
-#### Open data downloads (`downloads.html`)
+#### Open data downloads (`pages/downloads.html`)
 - **What it shows:** every file behind the scores, in CSV and JSON, with its fingerprint.
 
-#### Human Validation Lab (`validare/`, `recodare.html`)
+#### Human Validation Lab (`validare/`, `pages/recodare.html`)
 - **What it shows:** independent coders work in separate profiles and cannot see the other coder's answers, the AI's codes or the score until they lock their own.
 - **What to look at:** the team-progress table. Task E is done; the other tasks are listed with what remains.
 - **Why it matters:** it turns "trust our AI-assisted coding" into a measured agreement.
 
 ### Method
 
-#### ★ Methodology (`metodologie.html`)
+#### ★ Methodology (`pages/metodologie.html`)
 - **What it shows:** the definitions, how the indicators were chosen word by word, the rejected alternatives, what counts and only once, what remains to be checked, and how to apply the method elsewhere.
 - **Why it matters:** this is where conceptual validity is argued.
 
-#### Information loss and privacy (`informatie.html`)
+#### Information loss and privacy (`pages/informatie.html`)
 - **What it shows:** how much of the information produced about asylum applicants reaches the public, measured in bits, and the frontier between useful data and protected people.
 - **Why it matters:** protecting people behind small numbers counts as protection, never as a gap.
 
-#### International pilot (`pilot.html`)
+#### International pilot (`pages/pilot.html`)
 - **What it shows:** the same rules applied to Bulgaria (43.0) and Poland (68.3). Poland is above both; Romania and Bulgaria cannot be ranked against each other.
 - **What to keep in mind:** these codes are preliminary and AI-assisted.
 
-#### For the jury (`juriu.html`)
+#### For the jury (`pages/juriu.html`)
 - **What it shows:** every question of the official scoring sheet, in its order, with our answer and a link to where it can be checked.
 
-#### For refugees · UA (`ua.html`)
+#### For refugees · UA (`pages/ua.html`)
 - **What it shows:** a summary in Ukrainian and English for the people the statistics describe.
 - **Why it matters:** the results go back to the people they are about.
 

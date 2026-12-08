@@ -29,7 +29,7 @@ gh release download date-2026-11-24 -R Mario-Culica/statonauts-incnav -p "staton
 # dezarhivează oriunde; deschizi fișierul din motivul fiecărei celule din pilot.html (căile sunt cele din manifest)
 ```
 
-Folosește-le când verifici codarea pilotului: agenția bulgară își suprascrie fișierele lunar, deci pe site nu mai găsești exact ce am codat noi. Pentru scoruri (`pilot.html`) nu îți trebuie: acolo e destul `data/team4/analysis/pilot/pilot_tari.json`.
+Folosește-le când verifici codarea pilotului: agenția bulgară își suprascrie fișierele lunar, deci pe site nu mai găsești exact ce am codat noi. Pentru scoruri (`pages/pilot.html`) nu îți trebuie: acolo e destul `data/team4/analysis/pilot/pilot_tari.json`.
 
 ## 3. Rularea analizelor
 
@@ -55,7 +55,7 @@ python -m http.server 8769
 # apoi http://localhost:8769/index.html
 ```
 
-Verificări rapide: `reproducere.html` (11 verificări) și `audit.html` (15 teste). Prezentarea se reconstruiește cu `bash scripts/build_deck.sh`, pagina „Analiza completă” cu `python scripts/build_analysis.py`.
+Verificări rapide: `pages/reproducere.html` (11 verificări) și `pages/audit.html` (15 teste). Prezentarea se reconstruiește cu `bash scripts/build_deck.sh`, pagina „Analiza completă” cu `python scripts/build_analysis.py`.
 
 ## 5. Unde e ce
 
@@ -74,7 +74,7 @@ Verificări rapide: `reproducere.html` (11 verificări) și `audit.html` (15 tes
 
 ## 6. Ce ar fi de făcut în continuare
 
-1. **Recodarea umană** (cea mai importantă): completează formularul din `recodare.html`, fără să te uiți la codarea echipei, apoi `node recodare/kappa_recodare.js`.
+1. **Recodarea umană** (cea mai importantă): completează formularul din `pages/recodare.html`, fără să te uiți la codarea echipei, apoi `node recodare/kappa_recodare.js`.
 2. **Adnotarea NLP nouă**, după protocolul din `OUTSTANDING_VALIDATION.md` (doi oameni, nu AI).
 3. Repetiția pitch-ului cu cifrele v2.2: 45,8 → 87,0 (12) → 93,4 (14) → 100 (18). (Calea v1, istorică: 49,8 → 88,8 → 97,1 → 100.)
 

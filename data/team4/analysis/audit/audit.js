@@ -7,7 +7,8 @@
    Changes no input. Fixed-seed random generator, so the results repeat exactly. */
 (function () {
   'use strict';
-  const BASE = (window.AUDIT_BASE || '');
+  // site root, taken from this script's own address, so the page can live in any folder
+  const BASE = window.AUDIT_BASE || (document.currentScript && document.currentScript.src ? document.currentScript.src.replace(/data\/team4\/analysis\/audit\/audit\.js.*$/, '') : '');
 
   /* ---------- utilities ---------- */
   function rng(seed) { let s = seed >>> 0; return () => { s = (s + 0x6D2B79F5) >>> 0; let t = s; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }

@@ -20,7 +20,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from scenariu import SCENE  # noqa: E402
 
-BASE = os.environ.get("APP_URL", "http://localhost:8770/")
+BASE = os.environ.get("APP_URL", "http://localhost:8770/pages/")
 WORK = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.expanduser("~"), "stw", "video")
 OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.join(HERE, "..", "..", "media", "video", "Statonauts_tur_aplicatie.mp4")
 W, H = 1280, 720

@@ -9,8 +9,8 @@
 **Unde găsești totul:**
 - Codul: `data/team4/analysis/incnav_x/`, documentat în `API.md`, cu dependențele în `requirements.txt`.
 - Rezultatele: `results/`.
-- Aplicația: `incnavx.html`, cu 13 secțiuni.
-- Demonstrația offline: `incnavx_offline.html`.
+- Aplicația: `pages/incnavx.html`, cu 13 secțiuni.
+- Demonstrația offline: `pages/incnavx_offline.html`.
 - Testele: `tests/test_incnavx.py` (35 din 35 trec), plus testul end-to-end pe o copie curată (`results/e2e.json`).
 - Reproducerea completă: `python data/team4/analysis/incnav_x/integrate.py`. Cu `--colectare`, interoghează și sursele live.
 
@@ -490,7 +490,7 @@ Pașii exacți sunt în `docs/echipa/START_HERE_HUMAN_VALIDATION.md`.
 | 5 twin | `digital_twin.py`, `twin_ext.py` | Shapley eficient; aproximarea verificată pe cazul exact | îndeplinit |
 | 6 integrare | `integrate.py` | ablațiile automate | îndeplinit |
 | 7 validare | itemii K, I, O, Q, X, Z, M; AC2 | itemi cu exerciții separate; analiză testată | pregătit; coduri umane: 0 |
-| 8 aplicație, documente, prezentare | `incnavx.html` (13 secțiuni), demonstrația offline, slide-ul de anexă, `INCNAVX_PITCH.md` | fără erori JS; fără rețea pentru varianta offline | îndeplinit |
+| 8 aplicație, documente, prezentare | `pages/incnavx.html` (13 secțiuni), demonstrația offline, slide-ul de anexă, `INCNAVX_PITCH.md` | fără erori JS; fără rețea pentru varianta offline | îndeplinit |
 | 9 audit final | §15–16 | fiecare subcriteriu are un motiv, o dovadă și un remediu | îndeplinit |
 
 ## 15. Alinierea la grila UNHCR, pe subcriterii

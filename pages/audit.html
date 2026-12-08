@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Audit · Statonauts</title><meta name="theme-color" content="#103c3b"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/css/public.css"><link rel="stylesheet" href="assets/css/modern.css"><link rel="stylesheet" href="assets/css/theme.css">
+<title>Audit · Statonauts</title><meta name="theme-color" content="#103c3b"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="../assets/css/public.css"><link rel="stylesheet" href="../assets/css/modern.css"><link rel="stylesheet" href="../assets/css/theme.css">
 <style>
 body{font:15px/1.5 system-ui,sans-serif;margin:0;background:#f7f9fa;color:#193738}
 main{max-width:960px;margin:0 auto;padding:24px 16px}
@@ -21,10 +21,10 @@ html[data-theme="dark"] table{background:var(--sf,#13262a)}html[data-theme="dark
 <div id="par" hidden></div>
 <h2>Benchmark with injected errors (SYNTHETIC VALIDATION)</h2><p class="note">Generated data; the results show how the rules behave, not their performance on real errors.</p><div id="bench"></div>
 <pre id="json" hidden></pre>
-<p><a href="data/team4/analysis/audit/audit_results.json">The saved file audit_results.json</a> · <a href="data/team4/deliverables/AUDIT_REPORT.md">AUDIT_REPORT.md</a></p>
+<p><a href="../data/team4/analysis/audit/audit_results.json">The saved file audit_results.json</a> · <a href="../data/team4/deliverables/AUDIT_REPORT.md">AUDIT_REPORT.md</a></p>
 </main>
-<script src="assets/js/lang.js" defer></script><script src="assets/js/palette.js" defer></script><script src="assets/js/product.js" defer></script><script src="assets/js/glossary.js" defer></script><script src="assets/js/team4-engine.js"></script>
-<script src="data/team4/analysis/audit/audit.js"></script>
+<script src="../assets/js/lang.js" defer></script><script src="../assets/js/palette.js" defer></script><script src="../assets/js/product.js" defer></script><script src="../assets/js/glossary.js" defer></script><script src="../assets/js/team4-engine.js"></script>
+<script src="../data/team4/analysis/audit/audit.js"></script>
 <script>
 runAudit().then(function(o){
   var keep=function(t){return !/v1|baseline|49[.,]8|ODIN|Dirichlet|Shapley|Monotonicity|Indicators = mean|Invariance|Scenario|Pilot|^L1|^L2/i.test(t.test)};var L=o.teste.lista.filter(keep);document.getElementById('st').textContent='Done: '+L.filter(function(t){return t.trecut}).length+' of '+L.length+' data checks pass.';

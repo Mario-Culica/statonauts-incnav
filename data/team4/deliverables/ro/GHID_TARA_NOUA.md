@@ -52,7 +52,7 @@ Se scrie motivul pentru fiecare celulă. Dacă un stoc nu e publicat, dar un flu
 
 ## Pasul 7 · Scorare și verificare (10 min)
 
-- Se deschide `pilot.html`. Țara nouă apare după ce blocul ei e în `pilot_tari.json` (se adaugă în lista paginii).
+- Se deschide `pages/pilot.html`. Țara nouă apare după ce blocul ei e în `pilot_tari.json` (se adaugă în lista paginii).
 - O a doua persoană codează orb aceleași celule (Human Validation Lab, sarcina E) înainte ca rezultatul să fie raportat.
 - Pentru metodologia v2.2 se completează și `analysis/v2/coding_sheet_v2_blank.csv` (acoperirea `cov`, publicarea completă `full`, periodicitatea); scorul îl calculează `metodologie_v2.py`, iar IncNav-X îl preia automat.
 

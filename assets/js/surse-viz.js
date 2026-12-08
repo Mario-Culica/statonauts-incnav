@@ -1,7 +1,7 @@
 /* Sources · composition of the evidence register beside the title. A click on a status filters the list below. */
 (async function () {
   'use strict';
-  var E; try { E = await (await fetch('data/team4/analysis/app/evidence.json')).json(); } catch (e) { return; }
+  var E; try { E = await (await fetch('../data/team4/analysis/app/evidence.json')).json(); } catch (e) { return; }
   var intro = document.querySelector('.page-intro'); if (!intro) return;
   var NAMES = { VERIFIED_FILE: 'Verified file', METADATA_ONLY: 'Metadata only', PAGE_ONLY: 'Page only', RECEIVED_FROM_TEAM: 'Received from the team', NOT_OBTAINED: 'Not obtained' };
   var COL = { VERIFIED_FILE: '#0b6f60', RECEIVED_FROM_TEAM: '#3fa58c', METADATA_ONLY: '#9cc9b8', PAGE_ONLY: '#c27c1a', NOT_OBTAINED: '#b4361b' };

@@ -30,7 +30,8 @@ with sync_playwright() as p:
         pg.on("console", lambda m: cons.append(m.text[:200]) if m.type == "error" else None)
         pg.on("response", lambda r: fails.append(f"{r.status} {r.url}") if r.status >= 400 and not r.url.endswith(IGNORE) else None)
         pg.on("requestfailed", lambda r: fails.append(f"failed {r.url}") if not r.url.endswith(IGNORE) else None)
-        pg.goto(BASE + page, timeout=120000, wait_until="load")
+        # the site pages live in pages/; entries with a folder (validare/, deck/, data/) are given in full
+        pg.goto(BASE + ("" if "/" in page.split("?")[0] else "pages/") + page, timeout=120000, wait_until="load")
         pg.wait_for_timeout(3000)
         extra = ""
         if page == "explorator.html":

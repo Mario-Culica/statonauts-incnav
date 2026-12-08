@@ -51,6 +51,6 @@ python analysis/v2/score_coding_sheet_v2.py <your_sheet>.csv
 
 - The script prints D1–D7, I1–I3, the score, the category and the bounds for unknown values.
 - A second person codes the same cells blind (Human Validation Lab, task E) before the result is reported; report Cohen's κ.
-- To show the country in `pilot.html`, add its block to `analysis/pilot/pilot_tari.json` and to the page's list.
+- To show the country in `pages/pilot.html`, add its block to `analysis/pilot/pilot_tari.json` and to the page's list.
 
 **Total:** about 2.5–4 hours per country for one coder. Add more time for a language you do not read.

@@ -1,0 +1,663 @@
+{
+ "tip": "propuneri_AI",
+ "creat": "2026-12-08",
+ "nota": "Proposals written by an AI assistant (Claude) for the 82 A-B disagreements. They are not decisions: each one counts only after a person accepts or changes it in adjudecare.html. 'verificat_in_arhiva' names the archived file the assistant opened; empty means the proposal rests on the annotators' reasons and the codebook.",
+ "propuneri": {
+  "E-D4-age": {
+   "propunere": "parțial (0,5)",
+   "urmeaza": "B",
+   "incredere": "high",
+   "motiv": "The monthly XLSX uses 0-14, 15-17, 18-35, 36-55, 56+, not the Eurostat classes; same finding as the 6 Dec check.",
+   "verificat_in_arhiva": "earlier human check (adjudecare_E.json)",
+   "de_verificat": ""
+  },
+  "E-D4-cit": {
+   "propunere": "nu (0)",
+   "urmeaza": "neither",
+   "incredere": "medium",
+   "motiv": "No citizenship column in the monthly files of the Nov 2024-Oct 2026 window. B's file is the 2021 semester file and A's Ukrainian-only files are from 2022, both outside the window.",
+   "verificat_in_arhiva": "earlier human check (adjudecare_E.json)",
+   "de_verificat": ""
+  },
+  "E-D4-loc": {
+   "propunere": "nu (0)",
+   "urmeaza": "neither",
+   "incredere": "medium",
+   "motiv": "The files in the window have no county or locality column; B's regional centres are in older files, outside the window.",
+   "verificat_in_arhiva": "earlier human check (adjudecare_E.json)",
+   "de_verificat": ""
+  },
+  "E-D5-method": {
+   "propunere": "nu (0)",
+   "urmeaza": "A",
+   "incredere": "medium",
+   "motiv": "No methodology or explanatory notes, and the only contact is the portal administrator, not an IGI statistics contact. B's own reason describes the same absence.",
+   "verificat_in_arhiva": "",
+   "de_verificat": ""
+  },
+  "E-D5-pop": {
+   "propunere": "nu (0)",
+   "urmeaza": "A",
+   "incredere": "medium",
+   "motiv": "The descriptions name the topic but never define who is counted; the CA sheet holds only Ukrainian applicants and does not say so (codebook D5, H1).",
+   "verificat_in_arhiva": "",
+   "de_verificat": ""
+  },
+  "E-S2-IGI_opendata": {
+   "propunere": "0 nepublicat",
+   "urmeaza": "A",
+   "incredere": "high",
+   "motiv": "A searched the channel and found no first-instance decisions; B could not open the files, which is not evidence that the statistic exists.",
+   "verificat_in_arhiva": "",
+   "de_verificat": ""
+  },
+  "E-S3-IGI_opendata": {
+   "propunere": "0 nepublicat",
+   "urmeaza": "neither",
+   "incredere": "high",
+   "motiv": "The XLSX files hold new applications (CA sheet) and permits (PT sheet), not applications pending at a reference date. A coded the channel, not the statistic.",
+   "verificat_in_arhiva": "earlier human check (adjudecare_E.json)",
+   "de_verificat": ""
+  },
+  "E-S3-IGI_web": {
+   "propunere": "0 nepublicat",
+   "urmeaza": "B",
+   "incredere": "high",
+   "motiv": "B read the 2025 analysis (p. 9): applications and deadline extensions, no pending stock. A could not open the PDF.",
+   "verificat_in_arhiva": "",
+   "de_verificat": ""
+  },
+  "E-S4-IGI_web": {
+   "propunere": "1 doar PDF sau pagină web",
+   "urmeaza": "B",
+   "incredere": "high",
+   "motiv": "IGI press release with 4,634 beneficiaries, text only; the score already uses it.",
+   "verificat_in_arhiva": "earlier human check (adjudecare_E.json)",
+   "de_verificat": ""
+  },
+  "E-S5-IGI_opendata": {
+   "propunere": "2 structurat, dar parțial",
+   "urmeaza": "neither",
+   "incredere": "low",
+   "motiv": "The PT sheet is structured but counts permits issued in the month (a flow), not the stock: a genuine borderline case. The score already gives this sheet 0 coverage of the stock, so the code does not move it.",
+   "verificat_in_arhiva": "earlier human check (adjudecare_E.json)",
+   "de_verificat": ""
+  },
+  "E-S5-IGI_web": {
+   "propunere": "1 doar PDF sau pagină web",
+   "urmeaza": "A",
+   "incredere": "medium",
+   "motiv": "Web text with 223,808 registrations since the start of the conflict (cumulative). B's XLSX is a 2016 integration-programme file, outside the window and a different statistic.",
+   "verificat_in_arhiva": "",
+   "de_verificat": ""
+  },
+  "E-S6-INS_TEMPO": {
+   "propunere": "3 structurat și complet",
+   "urmeaza": "B",
+   "incredere": "medium",
+   "motiv": "TEMPO matrix POP105B has an explicit 'Apatrid' category, annual 2014-2025, by sex and age; the score already uses it. The old reference (0) came from a search of table names that missed it.",
+   "verificat_in_arhiva": "",
+   "de_verificat": "licence and release lag stay unknown, as in the score"
+  },
+  "V-BG-S1-cit": {
+   "propunere": "da (1)",
+   "urmeaza": "neither",
+   "incredere": "high",
+   "motiv": "Every monthly sheet lists all countries one by one, including 'БЕЗ ГРАЖДАНСТВО'; the top-five list A saw is a separate PDF.",
+   "verificat_in_arhiva": "archived SAR workbooks (pilot/BG/sar, 2026_10), C-Monthly-Applications",
+   "de_verificat": ""
+  },
+  "V-BG-S1-cov": {
+   "propunere": "toată populația statisticii",
+   "urmeaza": "A",
+   "incredere": "high",
+   "motiv": "The file counts all persons seeking protection in the month, with a national total.",
+   "verificat_in_arhiva": "archived SAR workbooks (pilot/BG/sar, 2026_10), C-Monthly-Applications",
+   "de_verificat": ""
+  },
+  "V-BG-S1-reg": {
+   "propunere": "cel puțin trei sferturi",
+   "urmeaza": "B",
+   "incredere": "high",
+   "motiv": "B verified 22 of 24 months (all of 2025 and Jan-Oct 2026); A counted only the 2026 file.",
+   "verificat_in_arhiva": "",
+   "de_verificat": ""
+  },
+  "V-BG-S2-age": {
+   "propunere": "da (1)",
+   "urmeaza": "neither",
+   "incredere": "medium",
+   "motiv": "Classes 0-13, 14-17, 18-34, 35-64, 'над 65' are the Eurostat asylum classes; 'над 65' is the label used for 65+.",
+   "verificat_in_arhiva": "archived SAR workbooks (pilot/BG/sar, 2026_10), C-Yearly-Decisions",
+   "de_verificat": ""
+  },
+  "V-BG-S2-cit": {
+   "propunere": "da (1)",
+   "urmeaza": "B",
+   "incredere": "high",
+   "motiv": "The decision tables list each country, including stateless persons.",
+   "verificat_in_arhiva": "archived SAR workbooks (pilot/BG/sar, 2026_10), C-Monthly-Decisions",
+   "de_verificat": ""
+  },
+  "V-BG-S2-cov": {
+   "propunere": "toată populația statisticii",
+   "urmeaza": "A",
+   "incredere": "high",
+   "motiv": "The workbook covers all decision types nationally: refugee status, humanitarian status, refusals, accelerated-procedure refusals, terminations.",
+   "verificat_in_arhiva": "archived SAR workbooks (pilot/BG/sar, 2026_10), C-Monthly-Decisions",
+   "de_verificat": ""
+  },
+  "V-BG-S2-lag": {
+   "propunere": "≤ 45 de zile",
+   "urmeaza": "B",
+   "incredere": "medium",
+   "motiv": "File dated 12.11.2026 on the server, 43 days after the end of Q3; no explicit release date, so the server date is the best available evidence.",
+   "verificat_in_arhiva": "",
+   "de_verificat": ""
+  },
+  "V-BG-S2-reg": {
+   "propunere": "toate perioadele",
+   "urmeaza": "B",
+   "incredere": "high",
+   "motiv": "The monthly and cumulative decision workbooks cover every quarter from Q4 2024 to Q3 2026; A looked for quarterly files, which the agency does not need to publish separately.",
+   "verificat_in_arhiva": "",
+   "de_verificat": ""
+  },
+  "V-BG-S2-sex": {
+   "propunere": "da (1)",
+   "urmeaza": "B",
+   "incredere": "high",
+   "motiv": "Separate male and female columns in every table.",
+   "verificat_in_arhiva": "archived SAR workbooks (pilot/BG/sar, 2026_10), C-Monthly-Decisions",
+   "de_verificat": ""
+  },
+  "V-BG-S6-age": {
+   "propunere": "nu (0)",
+   "urmeaza": "neither",
+   "incredere": "low",
+   "motiv": "On this channel (the census handbook) the 539 stateless persons appear only as a number in the text (p. 34); the tables give all foreigners together.",
+   "verificat_in_arhiva": "archived StatBook_Census2021.pdf, pp. 33-35",
+   "de_verificat": "A cites an NSI table by citizenship, age and sex that lists 'Stateless'. If that table is published on this channel, the code becomes 'parțial (0,5)' (decade age groups)."
+  },
+  "V-BG-S6-cov": {
+   "propunere": "toată populația statisticii",
+   "urmeaza": "A",
+   "incredere": "medium",
+   "motiv": "The census counts all usual residents, so the stateless figure covers the whole population of the statistic.",
+   "verificat_in_arhiva": "",
+   "de_verificat": ""
+  },
+  "V-BG-S6-dis": {
+   "propunere": "nu (0)",
+   "urmeaza": "A",
+   "incredere": "medium",
+   "motiv": "No disability breakdown for stateless persons; B could not open the PDF.",
+   "verificat_in_arhiva": "archived StatBook_Census2021.pdf",
+   "de_verificat": ""
+  },
+  "V-BG-S6-lag": {
+   "propunere": "nicio publicare în fereastră",
+   "urmeaza": "neither",
+   "incredere": "medium",
+   "motiv": "The handbook came out on 15.11.2023, before the window (Nov 2024-Oct 2026), so there is no release in the window to measure a lag on.",
+   "verificat_in_arhiva": "",
+   "de_verificat": ""
+  },
+  "V-BG-S6-loc": {
+   "propunere": "nu (0)",
+   "urmeaza": "A",
+   "incredere": "medium",
+   "motiv": "Table 6 gives foreigners by region and sex, but not stateless persons separately.",
+   "verificat_in_arhiva": "archived StatBook_Census2021.pdf, p. 35",
+   "de_verificat": ""
+  },
+  "V-BG-S6-reg": {
+   "propunere": "niciuna",
+   "urmeaza": "A",
+   "incredere": "medium",
+   "motiv": "No release of the stateless count between Nov 2024 and Oct 2026.",
+   "verificat_in_arhiva": "",
+   "de_verificat": ""
+  },
+  "V-BG-S6-sex": {
+   "propunere": "nu (0)",
+   "urmeaza": "neither",
+   "incredere": "low",
+   "motiv": "Same as the age item: on this channel the stateless count is text only.",
+   "verificat_in_arhiva": "archived StatBook_Census2021.pdf, pp. 33-35",
+   "de_verificat": "Check A's NSI table by citizenship, age and sex; if it is on this channel, the code becomes 'da (1)'."
+  },
+  "V-PL-S1-cit": {
+   "propunere": "da (1)",
+   "urmeaza": "B",
+   "incredere": "high",
+   "motiv": "Table 1 lists every citizenship (89 countries, total 13,232).",
+   "verificat_in_arhiva": "archived UdSC annual workbook Zestawienie_roczne_2025.xlsx, sheet WNIOSKI_OCHRONA",
+   "de_verificat": ""
+  },
+  "V-PL-S1-cov": {
+   "propunere": "toată populația statisticii",
+   "urmeaza": "B",
+   "incredere": "high",
+   "motiv": "National total of all persons applying for international protection in 2025.",
+   "verificat_in_arhiva": "archived UdSC annual workbook Zestawienie_roczne_2025.xlsx, sheet WNIOSKI_OCHRONA",
+   "de_verificat": ""
+  },
+  "V-PL-S1-loc": {
+   "propunere": "nu (0)",
+   "urmeaza": "A",
+   "incredere": "high",
+   "motiv": "No territorial breakdown; one sentence about the Warsaw border post is not a breakdown.",
+   "verificat_in_arhiva": "archived UdSC annual workbook Zestawienie_roczne_2025.xlsx",
+   "de_verificat": ""
+  },
+  "V-PL-S1-sex": {
+   "propunere": "da (1)",
+   "urmeaza": "B",
+   "incredere": "high",
+   "motiv": "Columns K and M (women, men) for every citizenship.",
+   "verificat_in_arhiva": "archived UdSC annual workbook Zestawienie_roczne_2025.xlsx, sheet WNIOSKI_OCHRONA",
+   "de_verificat": ""
+  },
+  "V-PL-S2-cit": {
+   "propunere": "da (1)",
+   "urmeaza": "B",
+   "incredere": "high",
+   "motiv": "Table 2 gives decisions by type for every citizenship.",
+   "verificat_in_arhiva": "archived UdSC annual workbook Zestawienie_roczne_2025.xlsx, sheet DECYZJE-OCHR",
+   "de_verificat": ""
+  },
+  "V-PL-S2-reg": {
+   "propunere": "cel puțin trei sferturi",
+   "urmeaza": "B",
+   "incredere": "medium",
+   "motiv": "B confirmed 6 of 8 quarters and the reference finds 7 of 8; both fall in 'at least three quarters'.",
+   "verificat_in_arhiva": "",
+   "de_verificat": "if Q4 2024 and Q4 2025 are also found, 'toate perioadele'"
+  },
+  "V-PL-S4-age": {
+   "propunere": "nu (0)",
+   "urmeaza": "A",
+   "incredere": "high",
+   "motiv": "Table 29 (stock at 01.01.2026) is by citizenship only, with no age.",
+   "verificat_in_arhiva": "archived UdSC annual workbook Zestawienie_roczne_2025.xlsx, sheet KARTY POBYTU",
+   "de_verificat": ""
+  },
+  "V-PL-S4-cit": {
+   "propunere": "da (1)",
+   "urmeaza": "neither",
+   "incredere": "high",
+   "motiv": "Table 29 gives the stock of refugee-status and subsidiary-protection holders for every citizenship.",
+   "verificat_in_arhiva": "archived UdSC annual workbook Zestawienie_roczne_2025.xlsx, sheet KARTY POBYTU",
+   "de_verificat": ""
+  },
+  "V-PL-S4-cov": {
+   "propunere": "toată populația statisticii",
+   "urmeaza": "neither",
+   "incredere": "high",
+   "motiv": "Table 29 is a stock at a reference date (01.01.2026), not a flow; B looked at the decisions table instead.",
+   "verificat_in_arhiva": "archived UdSC annual workbook Zestawienie_roczne_2025.xlsx, sheet KARTY POBYTU",
+   "de_verificat": ""
+  },
+  "V-PL-S4-dis": {
+   "propunere": "nu (0)",
+   "urmeaza": "A",
+   "incredere": "high",
+   "motiv": "No disability breakdown.",
+   "verificat_in_arhiva": "archived UdSC annual workbook Zestawienie_roczne_2025.xlsx",
+   "de_verificat": ""
+  },
+  "V-PL-S4-loc": {
+   "propunere": "nu (0)",
+   "urmeaza": "neither",
+   "incredere": "high",
+   "motiv": "Table 29 has no regional breakdown.",
+   "verificat_in_arhiva": "archived UdSC annual workbook Zestawienie_roczne_2025.xlsx, sheet KARTY POBYTU",
+   "de_verificat": ""
+  },
+  "V-PL-S4-reg": {
+   "propunere": "toate perioadele",
+   "urmeaza": "A",
+   "incredere": "high",
+   "motiv": "The stock table appears in both annual workbooks: 2024 (stock at 31.12.2024) and 2025 (stock at 01.01.2026).",
+   "verificat_in_arhiva": "archived 2024_Roczny.xlsx and Zestawienie_roczne_2025.xlsx, Table 29",
+   "de_verificat": ""
+  },
+  "V-PL-S4-sex": {
+   "propunere": "nu (0)",
+   "urmeaza": "A",
+   "incredere": "high",
+   "motiv": "Table 29 has no sex breakdown.",
+   "verificat_in_arhiva": "archived UdSC annual workbook Zestawienie_roczne_2025.xlsx, sheet KARTY POBYTU",
+   "de_verificat": ""
+  },
+  "V-PL-S5-cit": {
+   "propunere": "da (1)",
+   "urmeaza": "neither",
+   "incredere": "medium",
+   "motiv": "Temporary protection in Poland also covers non-Ukrainians, so citizenship applies; Table 29 gives the stock (969,248) by citizenship.",
+   "verificat_in_arhiva": "archived UdSC annual workbook Zestawienie_roczne_2025.xlsx, sheet KARTY POBYTU",
+   "de_verificat": ""
+  },
+  "V-PL-S5-cov": {
+   "propunere": "toată populația statisticii",
+   "urmeaza": "A",
+   "incredere": "medium",
+   "motiv": "The report gives the total stock of temporary-protection holders, Ukrainians and others.",
+   "verificat_in_arhiva": "",
+   "de_verificat": ""
+  },
+  "V-PL-S5-lag": {
+   "propunere": "≤ 30 de zile",
+   "urmeaza": "B",
+   "incredere": "medium",
+   "motiv": "Report as of 1 November 2026, file dated 17 November on the server: about 16 days.",
+   "verificat_in_arhiva": "",
+   "de_verificat": ""
+  },
+  "V-PL-S5-loc": {
+   "propunere": "parțial (0,5)",
+   "urmeaza": "A",
+   "incredere": "low",
+   "motiv": "The powiat breakdown (dane.gov.pl) covers holders of the UKR status only, not all temporary-protection holders.",
+   "verificat_in_arhiva": "archived STATYSTYKI_POWIAT_UKR_20261116.xlsx",
+   "de_verificat": "decide whether a breakdown for a subpopulation counts as 'partial' or 'yes'"
+  },
+  "V-PL-S5-reg": {
+   "propunere": "cel puțin trei sferturi",
+   "urmeaza": "A",
+   "incredere": "medium",
+   "motiv": "A counted 19 of 24 months across the 2024, 2025 and 2026 archives; B saw only the 2026 page.",
+   "verificat_in_arhiva": "",
+   "de_verificat": "confirm the 2025 archive"
+  },
+  "V-PL-S6-age": {
+   "propunere": "parțial (0,5)",
+   "urmeaza": "A",
+   "incredere": "high",
+   "motiv": "Table 12 has a 'Stateless' column with ten-year age groups, not the Eurostat classes.",
+   "verificat_in_arhiva": "archived GUS census annex nsp2021_aneks.xlsx, Tabl.12",
+   "de_verificat": ""
+  },
+  "V-PL-S6-dis": {
+   "propunere": "nu (0)",
+   "urmeaza": "A",
+   "incredere": "medium",
+   "motiv": "No disability breakdown for stateless persons in the annex.",
+   "verificat_in_arhiva": "archived GUS census annex nsp2021_aneks.xlsx",
+   "de_verificat": ""
+  },
+  "V-PL-S6-loc": {
+   "propunere": "da (1)",
+   "urmeaza": "neither",
+   "incredere": "high",
+   "motiv": "Table 13 gives the 66 stateless persons by voivodship.",
+   "verificat_in_arhiva": "archived GUS census annex nsp2021_aneks.xlsx, Tabl. 13",
+   "de_verificat": ""
+  },
+  "V-PL-S6-sex": {
+   "propunere": "da (1)",
+   "urmeaza": "A",
+   "incredere": "high",
+   "motiv": "Table 12 gives stateless persons by sex (males, females).",
+   "verificat_in_arhiva": "archived GUS census annex nsp2021_aneks.xlsx, Tabl.12",
+   "de_verificat": ""
+  },
+  "V-RO-S1-age": {
+   "propunere": "parțial (0,5)",
+   "urmeaza": "B",
+   "incredere": "high",
+   "motiv": "Classes 0-14, 15-17, 18-35, 36-55, 56+, not the Eurostat classes.",
+   "verificat_in_arhiva": "earlier human check (adjudecare_E.json)",
+   "de_verificat": ""
+  },
+  "V-RO-S1-cov": {
+   "propunere": "o parte din populație (de ex. doar o cetățenie)",
+   "urmeaza": "neither",
+   "incredere": "high",
+   "motiv": "The CA sheet holds only Ukrainian applicants: 38.5% of all applications in the window (codebook, H1). Neither annotator could see this from the page alone.",
+   "verificat_in_arhiva": "",
+   "de_verificat": ""
+  },
+  "V-RO-S1-lic": {
+   "propunere": "da, licență deschisă declarată",
+   "urmeaza": "B",
+   "incredere": "high",
+   "motiv": "The CKAN catalogue declares CC-BY-4.0 for the dataset.",
+   "verificat_in_arhiva": "",
+   "de_verificat": ""
+  },
+  "V-RO-S1-reg": {
+   "propunere": "toate perioadele",
+   "urmeaza": "B",
+   "incredere": "high",
+   "motiv": "24 of 24 monthly releases; A's own reason says 'every period'.",
+   "verificat_in_arhiva": "",
+   "de_verificat": ""
+  },
+  "V-RO-S2-cov": {
+   "propunere": "toată populația statisticii",
+   "urmeaza": "neither",
+   "incredere": "medium",
+   "motiv": "The 2024 evaluation reports all 1,932 resolved applications; A's own reason says nothing restricts it to a subset.",
+   "verificat_in_arhiva": "",
+   "de_verificat": ""
+  },
+  "V-RO-S2-lag": {
+   "propunere": "91–135 de zile",
+   "urmeaza": "A",
+   "incredere": "high",
+   "motiv": "The PDF was created on 15.04.2025, about 105 days after the reference year.",
+   "verificat_in_arhiva": "",
+   "de_verificat": ""
+  },
+  "V-RO-S5-age": {
+   "propunere": "parțial (0,5)",
+   "urmeaza": "B",
+   "incredere": "high",
+   "motiv": "The PT sheet uses the same non-standard classes as the CA sheet.",
+   "verificat_in_arhiva": "",
+   "de_verificat": ""
+  },
+  "V-RO-S5-cit": {
+   "propunere": "nu se aplică",
+   "urmeaza": "A",
+   "incredere": "medium",
+   "motiv": "Codebook: citizenship is 'not applicable' for Ukraine-only temporary protection.",
+   "verificat_in_arhiva": "",
+   "de_verificat": ""
+  },
+  "V-RO-S6-cov": {
+   "propunere": "toată populația statisticii",
+   "urmeaza": "B",
+   "incredere": "high",
+   "motiv": "The 'Apatrid' column of census table 1.18 covers all stateless usual residents; A's own reason describes full coverage.",
+   "verificat_in_arhiva": "",
+   "de_verificat": ""
+  },
+  "V-RO-S6-dis": {
+   "propunere": "nu (0)",
+   "urmeaza": "B",
+   "incredere": "high",
+   "motiv": "Disability applies to stateless persons; it is simply not published. 'Not applicable' is reserved for citizenship.",
+   "verificat_in_arhiva": "",
+   "de_verificat": ""
+  },
+  "P-BG-D4-cit": {
+   "propunere": "da (1)",
+   "urmeaza": "B",
+   "incredere": "high",
+   "motiv": "The XLSX tables list every country; the top-five list A saw is the separate PDF.",
+   "verificat_in_arhiva": "archived SAR workbooks (pilot/BG/sar, 2026_10)",
+   "de_verificat": ""
+  },
+  "P-BG-D4-sex": {
+   "propunere": "da (1)",
+   "urmeaza": "B",
+   "incredere": "high",
+   "motiv": "Male and female columns in every application and decision table; A described this and still coded partial.",
+   "verificat_in_arhiva": "archived SAR workbooks (pilot/BG/sar, 2026_10)",
+   "de_verificat": ""
+  },
+  "P-BG-D7-portal": {
+   "propunere": "nu (0)",
+   "urmeaza": "neither",
+   "incredere": "low",
+   "motiv": "Both annotators found the portal inaccessible on 7 Dec; the earlier search through data.europa.eu shows only 2017-2020 sets from the agency, none in the window.",
+   "verificat_in_arhiva": "archived dataeuropa_search.json",
+   "de_verificat": "if the team prefers to record only what was seen on 7 Dec, use 'temporar inaccesibil'"
+  },
+  "P-BG-S2-b": {
+   "propunere": "3 structurat și complet",
+   "urmeaza": "B",
+   "incredere": "high",
+   "motiv": "The monthly workbook covers all decision types (refugee, humanitarian, refusal, accelerated refusal, termination), not only refugee status as A read.",
+   "verificat_in_arhiva": "archived SAR workbooks (pilot/BG/sar, 2026_10), C-Monthly-Decisions",
+   "de_verificat": ""
+  },
+  "P-BG-S3-a": {
+   "propunere": "0 nepublicat",
+   "urmeaza": "A",
+   "incredere": "high",
+   "motiv": "No pending-applications figure on the census channel.",
+   "verificat_in_arhiva": "",
+   "de_verificat": ""
+  },
+  "P-BG-S3-b": {
+   "propunere": "1 doar PDF sau pagină web",
+   "urmeaza": "B",
+   "incredere": "medium",
+   "motiv": "B cites the agency's 2024 annual PDF report, p. 6: 6,051 persons with pending procedures at 31.12.2024. That is a published stock, text only.",
+   "verificat_in_arhiva": "",
+   "de_verificat": "open p. 6 of the 2024 annual report (not in our archive); this changes the Bulgaria pilot score"
+  },
+  "P-BG-S3-c": {
+   "propunere": "0 nepublicat",
+   "urmeaza": "neither",
+   "incredere": "low",
+   "motiv": "Both annotators found the portal inaccessible; the earlier data.europa.eu search shows no pending-applications set from Bulgaria.",
+   "verificat_in_arhiva": "archived dataeuropa_search.json",
+   "de_verificat": "if the team prefers to record only what was seen on 7 Dec, use 'temporar inaccesibil'"
+  },
+  "P-BG-S4-a": {
+   "propunere": "0 nepublicat",
+   "urmeaza": "A",
+   "incredere": "high",
+   "motiv": "No stock of protection beneficiaries on the census channel; B's own reason says no figure was found.",
+   "verificat_in_arhiva": "",
+   "de_verificat": ""
+  },
+  "P-BG-S6-a": {
+   "propunere": "1 doar PDF sau pagină web",
+   "urmeaza": "A",
+   "incredere": "high",
+   "motiv": "Handbook p. 34: 'Лицата без гражданство са 539', text only, no table.",
+   "verificat_in_arhiva": "archived StatBook_Census2021.pdf, p. 34",
+   "de_verificat": ""
+  },
+  "P-PL-D4-sex": {
+   "propunere": "da (1)",
+   "urmeaza": "A",
+   "incredere": "low",
+   "motiv": "Sex is in the applications and the decisions tables (columns K and M) and in the census; it is missing only in the stock table 29.",
+   "verificat_in_arhiva": "archived UdSC annual workbook Zestawienie_roczne_2025.xlsx",
+   "de_verificat": "decide whether one statistic without sex (S4 stock) makes it 'partial'"
+  },
+  "P-PL-D5-date": {
+   "propunere": "da (1)",
+   "urmeaza": "A",
+   "incredere": "medium",
+   "motiv": "The UdSC pages show the first publication date and a dated change history.",
+   "verificat_in_arhiva": "",
+   "de_verificat": ""
+  },
+  "P-PL-S1-b": {
+   "propunere": "3 structurat și complet",
+   "urmeaza": "A",
+   "incredere": "high",
+   "motiv": "Annual XLSX with all citizenships and sex (13,232 persons), plus monthly XLSX; B's own reason describes a complete national table.",
+   "verificat_in_arhiva": "archived UdSC annual workbook Zestawienie_roczne_2025.xlsx, sheet WNIOSKI_OCHRONA",
+   "de_verificat": ""
+  },
+  "P-PL-S1-c": {
+   "propunere": "2 structurat, dar parțial",
+   "urmeaza": "B",
+   "incredere": "high",
+   "motiv": "Dataset 372 has CSV/XLSX of applications received by the Border Guard only, quarterly: a subpopulation.",
+   "verificat_in_arhiva": "archived ds372.json",
+   "de_verificat": ""
+  },
+  "P-PL-S2-c": {
+   "propunere": "0 nepublicat",
+   "urmeaza": "A",
+   "incredere": "medium",
+   "motiv": "No decisions dataset on dane.gov.pl; B found none either.",
+   "verificat_in_arhiva": "archived dane_search.json",
+   "de_verificat": ""
+  },
+  "P-PL-S3-b": {
+   "propunere": "0 nepublicat",
+   "urmeaza": "B",
+   "incredere": "medium",
+   "motiv": "No pending-applications stock in the UdSC files; A did not say which figure was partial.",
+   "verificat_in_arhiva": "archived UdSC annual workbook Zestawienie_roczne_2025.xlsx",
+   "de_verificat": ""
+  },
+  "P-PL-S3-c": {
+   "propunere": "0 nepublicat",
+   "urmeaza": "B",
+   "incredere": "high",
+   "motiv": "No pending stock in the portal searches.",
+   "verificat_in_arhiva": "archived dane_search.json",
+   "de_verificat": ""
+  },
+  "P-PL-S4-b": {
+   "propunere": "3 structurat și complet",
+   "urmeaza": "B",
+   "incredere": "high",
+   "motiv": "Table 29: national stock at 01.01.2026 with separate columns for refugee status and subsidiary protection, every citizenship.",
+   "verificat_in_arhiva": "archived UdSC annual workbook Zestawienie_roczne_2025.xlsx, sheet KARTY POBYTU",
+   "de_verificat": ""
+  },
+  "P-PL-S4-c": {
+   "propunere": "1 doar PDF sau pagină web",
+   "urmeaza": "A",
+   "incredere": "low",
+   "motiv": "Dataset 948 on the portal links to migracje.gov.pl as an HTML resource, not a downloadable table.",
+   "verificat_in_arhiva": "",
+   "de_verificat": "open dataset 948; this changes the Poland pilot score"
+  },
+  "P-PL-S5-b": {
+   "propunere": "3 structurat și complet",
+   "urmeaza": "B",
+   "incredere": "high",
+   "motiv": "Table 29: temporary-protection stock (969,248) for every citizenship.",
+   "verificat_in_arhiva": "archived UdSC annual workbook Zestawienie_roczne_2025.xlsx, sheet KARTY POBYTU",
+   "de_verificat": ""
+  },
+  "P-PL-S6-a": {
+   "propunere": "2 structurat, dar parțial",
+   "urmeaza": "A",
+   "incredere": "medium",
+   "motiv": "Structured census XLSX with 66 stateless persons by sex, age and voivodship, but decennial: coded 2, like the Romanian census table.",
+   "verificat_in_arhiva": "archived GUS census annex nsp2021_aneks.xlsx",
+   "de_verificat": ""
+  },
+  "P-PL-S6-b": {
+   "propunere": "2 structurat, dar parțial",
+   "urmeaza": "B",
+   "incredere": "medium",
+   "motiv": "Table 29 lists 331 stateless holders of residence documents: structured, but only document holders.",
+   "verificat_in_arhiva": "archived UdSC annual workbook Zestawienie_roczne_2025.xlsx, sheet KARTY POBYTU",
+   "de_verificat": "this changes the Poland pilot score"
+  },
+  "P-PL-S6-c": {
+   "propunere": "1 doar PDF sau pagină web",
+   "urmeaza": "A",
+   "incredere": "low",
+   "motiv": "A found a demographic yearbook PDF on the portal with residence permits by citizenship, including 'Stateless'.",
+   "verificat_in_arhiva": "",
+   "de_verificat": "find the PDF A cites on dane.gov.pl; this changes the Poland pilot score"
+  }
+ }
+}

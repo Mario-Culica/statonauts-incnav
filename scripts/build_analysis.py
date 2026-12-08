@@ -242,7 +242,7 @@ FOOTER=('<footer class="site-footer"><div><a class="wordmark" href="index.html">
  '<a href="data/provenance.json">File provenance</a><br><a href="juriu.html">For the jury</a> · <a href="reproducere.html">Reproduction</a> · <a href="observator.html">Daily observatory</a> · '
  '<a href="pilot.html">International pilot</a> · <a href="validare/">Human validation</a></div></footer>')
 SCRIPTS='<script src="assets/js/lang.js" defer></script><script src="assets/js/palette.js" defer></script><script src="assets/js/product.js" defer></script><script src="assets/js/glossary.js" defer></script><script src="assets/js/analiza.js?v=2026-11-30-en" defer></script><script src="assets/js/analiza-charts.js" defer></script><script src="assets/js/reveal.js" defer></script><script src="data/asistent/judete.js" defer></script><script src="assets/js/assistant.js" defer></script>'
-shell=(ROOT/'laborator.html').read_text(encoding='utf-8')
+shell=(ROOT/'pages'/'laborator.html').read_text(encoding='utf-8')
 head=shell[:shell.index('<main id="content">')]
 def sub1(pattern,repl,text):
  out,n=re.subn(pattern,lambda m:repl,text,count=1,flags=re.S)
@@ -253,7 +253,10 @@ head=sub1(r'<title>.*?</title>','<title>Full analysis · Statonauts</title>',hea
 head=sub1(r'<meta name="description" content="[^"]*">','<meta name="description" content="Open data on refugees and stateless persons in Romania: the full Statonauts analysis, with methods, tests, charts, results and limits.">',head)
 head=sub1(r'<a class="skip" href="#content">[^<]*</a>','<a class="skip" href="#content">Skip to content</a>',head)
 head=sub1(r'<nav(?: class="main-nav")? aria-label="[^"]*">.*?</nav>',NAV,head)
-if 'analiza.css' not in head:head=sub1(r'<link rel="stylesheet" href="assets/css/public.css">','<link rel="stylesheet" href="assets/css/public.css"><link rel="stylesheet" href="assets/css/analiza.css">',head)
-shell=head+'<main id="content">'+body+'</main>'+FOOTER+SCRIPTS+'</body></html>'
-(ROOT/'analiza.html').write_text(shell,encoding='utf-8')
+if 'analiza.css' not in head:head=sub1(r'<link rel="stylesheet" href="\.\./assets/css/public.css">','<link rel="stylesheet" href="../assets/css/public.css"><link rel="stylesheet" href="../assets/css/analiza.css">',head)
+tail='<main id="content">'+body+'</main>'+FOOTER+SCRIPTS+'</body></html>'
+# the page lives in pages/: links to the data, scripts and the lab go one level up
+tail=re.sub(r'((?:href|src)=")((?:data|assets|validare|deck|docs|observator|recodare|cod|media)/)',r'\1../\2',tail)
+shell=head+tail
+(ROOT/'pages'/'analiza.html').write_text(shell,encoding='utf-8')
 print(f'Built {len(entries)} modules, {sum(bool(x["chart"]) for x in entries)} charts, {len(H["holm"])} tests, {len(shell):,} HTML characters')

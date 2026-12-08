@@ -5,7 +5,7 @@
   var $ = function (s) { return document.querySelector(s); };
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var C, E;
-  try { C = await (await fetch('data/team4/analysis/v2/coduri_v2.json')).json(); E = createTeam4EngineV2(); }
+  try { C = await (await fetch('../data/team4/analysis/v2/coduri_v2.json')).json(); E = createTeam4EngineV2(); }
   catch (e) { $('#cmStatus').textContent = 'The engine could not be loaded (open the site through the local server).'; return; }
   var LG = window.STA_LANG || 'en';
   var CL = { ro: { r12: 'România + primele 12 propuneri', r18: 'România + toate cele 18 propuneri', plan: function (n) { return 'România + planul tău (' + n + ' intervenții)'; }, copied: 'Link copiat' }, uk: { r12: 'Румунія + перші 12 пропозицій', r18: 'Румунія + усі 18 пропозицій', plan: function (n) { return 'Румунія + ваш план (' + n + ' заходів)'; }, copied: 'Посилання скопійовано' } }[LG] || { r12: 'Romania + first 12 proposals', r18: 'Romania + all 18 proposals', plan: function (n) { return 'Romania + your plan (' + n + ' interventions)'; }, copied: 'Link copied' };
