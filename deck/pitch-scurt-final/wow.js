@@ -688,6 +688,11 @@
     sec.dataset.step = shown || '';
     $$('.bento .shot', sec).forEach(function (f, i) { f.classList.toggle('focus', i === shown - 1); });
   }
+  // recorded demo: the next → plays it over the slide; ← or leaving the slide stops it
+  function demoVideo(on, frag) { var v = frag && frag.querySelector('video'); if (!v) return; if (on) { try { v.currentTime = 0; } catch (x) {} var p = v.play(); if (p && p.catch) p.catch(function () {}); } else { v.pause(); } }
+  Reveal.on('fragmentshown', function (e) { if (e.fragment.classList.contains('demo-video')) demoVideo(true, e.fragment); });
+  Reveal.on('fragmenthidden', function (e) { if (e.fragment.classList.contains('demo-video')) demoVideo(false, e.fragment); });
+  Reveal.on('slidechanged', function (e) { if (e.previousSlide) $$('.demo-video video', e.previousSlide).forEach(function (v) { v.pause(); }); });
   Reveal.on('fragmentshown', function (e) { if (e.fragment.classList.contains('demo-step')) demoStep(e.fragment.closest('section')); });
   Reveal.on('fragmenthidden', function (e) { if (e.fragment.classList.contains('demo-step')) demoStep(e.fragment.closest('section')); });
   Reveal.on('fragmentshown', function (e) {

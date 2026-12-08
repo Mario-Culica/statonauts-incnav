@@ -20,7 +20,7 @@ Pentru fiecare slide: **când** (cronometru, ritm de ~130 de cuvinte pe minut, c
 
 **Vorbitori:** 1 = slide-urile 1–10 (povestea și cum măsurăm) · 2 = 11–16 (unde se duce numărul, AI) · 3 = 17–25 (demo, orice țară, drumul spre casă). Dacă sunteți doi, 2 ia și slide-urile 17–25.
 
-**Înainte să intrați:** serverul pornit, pitch-ul deschis la slide 1, tasta **S** pentru notele de prezentator pe laptop (notele conțin exact textul de mai jos), aplicația testată o dată (demo-ul deschide paginile live).
+**Înainte să intrați:** serverul pornit, pitch-ul deschis la slide 1, tasta **S** pentru notele de prezentator pe laptop (notele conțin exact textul de mai jos), aplicația testată o dată, iar videoul demo pornit o dată cu sunet (slide 17).
 
 **Taste:** → slide/pas următor · ← înapoi · **S** note · **D** aplicația live · **Esc** înapoi la slide.
 
@@ -196,15 +196,17 @@ Pentru fiecare slide: **când** (cronometru, ritm de ~130 de cuvinte pe minut, c
 
 **Cum:** Patru roluri, ca o echipă: agent, scanner, asistent, om. „A person always has the last word” rar. Ultima frază face trecerea la demo: vorbitorul 3 preia.
 
-### 17 · Live demo · 8:17–9:48 · vorbitorul 3
+### 17 · Demo · 8:17–10:00 · vorbitorul 3
 
-**Apeși:** → de 5 ori, câte unul pentru fiecare ecran (se evidențiază 1, 2, 3, 4, 5). Click pe ecranul evidențiat îl deschide live; Esc revine.
+**Apeși:** → o dată: pornește demo-ul înregistrat (1:38, tur rapid prin aplicație, subtitrări în engleză și muzică în surdină, fără voce), peste slide. Când se termină, → încă o dată îl închide și treci mai departe.
 
 **Spui:**
 
-> One: I ask the assistant the mayor's question: what data exist for Timiș? Every figure comes with its source, and where nothing exists, it says: not published. Two: the Lab, where forty-five point eight opens down to every statistic. Three: the county, on the map. Four: another country, scored live. Five: the mayor's page, ready to print.
+> Here is the mayor's question, answered in the app.
 
-**Cum:** Ai ~90 s. O propoziție pe ecran, ca și cum ai răspunde primarului. Dacă deschizi live: maximum 15 s pe pagină, apoi Esc. Dacă ceva se încarcă greu, NU aștepta: rămâi pe slide și povestește ecranul. Dacă la final ceasul arată peste 10:30, sări slide-urile 18–19.
+Apoi lași videoul să ruleze: subtitrările spun tot. Poți adăuga un cuvânt-două peste el, dar nu e nevoie.
+
+**Cum:** Videoul vine din `media/video/Statonauts_demo_EN.mp4`; deschideți pitch-ul de pe server (http://127.0.0.1:8770/deck/pitch-scurt-final/), ca să găsească fișierul. Muzica e încet; dacă sala are boxe, lăsați volumul mic. Dacă videoul nu pornește: Esc, rămâi pe slide și spune textul de rezervă: „One: I ask the assistant the mayor's question… Five: the mayor's page, ready to print.” Click pe un ecran sau tasta D deschide în continuare aplicația live.
 
 ### 18 · The proof · 9:48–10:16 · vorbitorul 3
 
@@ -290,7 +292,7 @@ Pentru fiecare slide: **când** (cronometru, ritm de ~130 de cuvinte pe minut, c
 **Cum:** Spune titlul rar, cu pauză între cele două propoziții. „Thank you.” Apoi nu mai adăuga nimic. Lasă slide-ul pe ecran la întrebări.
 
 
-**Total estimat: 12:34.** Dacă la repetiție treceți de 13:30, scurtați slide-ul 5 (variantele respinse); dacă la 10:30 abia ați terminat demo-ul, săriți slide-urile 18–19.
+**Total estimat: 12:34** (cu videoul demo, care ține ~1:43 cu fraza de intrare, ~12:46; orele de la slide-urile 18–25 sunt cele de dinainte de video, deci adăugați ~12 s). Dacă la repetiție treceți de 13:30, scurtați slide-ul 5 (variantele respinse); dacă la 10:30 abia ați terminat demo-ul, săriți slide-urile 18–19.
 
 
 ## Frazele de ținut minte
