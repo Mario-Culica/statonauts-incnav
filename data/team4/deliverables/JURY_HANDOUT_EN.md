@@ -247,4 +247,4 @@ The menu groups the pages under **Results**, **Tools**, **Evidence** and **Metho
 | Small cells | 34 of 42 non-zero cells in the open asylum file are 1–4 people (protection flag) |
 | Uncertainty | about 90% from the indicator weights; the unknown codes move the score only between 44.0 and 47.7 |
 
-*Statonauts (Team 4) · UNHCR Datathon 2026 · Repository: github.com/Mario-Culica/statonauts-incnav (access on request)*
+*Statonauts (Team 4) · UNHCR Datathon 2026 · Repository: github.com/razvanalecse/statonauts-incnav (public)*

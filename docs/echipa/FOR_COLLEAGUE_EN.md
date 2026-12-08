@@ -22,7 +22,7 @@ The full audit is in `data/team4/deliverables/AUDIT_REPORT.md`.
 
 ```bash
 git config --global core.longpaths true      # on Windows, before cloning
-git clone https://github.com/<owner>/statonauts-incnav.git
+git clone https://github.com/razvanalecse/statonauts-incnav.git
 cd statonauts-incnav
 ```
 
@@ -30,13 +30,13 @@ Replace `<owner>` with the account that hosts the repository.
 
 ## 2. The raw data (not in git)
 
-The full snapshot of 24.11.2026 is attached to the private Release **`date-2026-11-24`** of the repository:
+The full snapshot of 24.11.2026 is attached to the private Release **`date-2026-11-24`** of the team's working repository (`Mario-Culica/statonauts-incnav`, access on request; the public repository does not hold the raw data):
 - the file `statonauts_instantaneu_complet_2026-11-24.zip` (≈ 614 MB; 1 GB unzipped; 450 files);
 - the fingerprints are in `MANIFEST_instantaneu.csv`;
 - the SHA-256 of the archive: `106516f15dba53811a4173792d8de0c28e378ce14f688292ee6f8bf56d723464`.
 
 ```bash
-gh release download date-2026-11-24 -R <owner>/statonauts-incnav
+gh release download date-2026-11-24 -R Mario-Culica/statonauts-incnav
 # unzip the contents into data/team4/ (next to run_all.sh), so that data/team4/eurostat_RO/, data/team4/IGI/ … exist
 ```
 
@@ -54,7 +54,7 @@ The archive is private because it contains documents of other institutions, whic
 - the SHA-256 of the archive: `7f7f2bff8bf15bcdd6139d578f31780015dcda5e487a09db25b1f97639f8baad`.
 
 ```bash
-gh release download date-2026-11-24 -R <owner>/statonauts-incnav -p "statonauts_pilot_BG_PL*"
+gh release download date-2026-11-24 -R Mario-Culica/statonauts-incnav -p "statonauts_pilot_BG_PL*"
 # unzip anywhere; open the file named in the reason of each cell in pilot.html (the paths are those in the manifest)
 ```
 

@@ -6,13 +6,13 @@ Stare la 28.11.2026, cu cifrele actualizate la metodologia v2.2 (01.12.2026). Sc
 
 ```bash
 git config --global core.longpaths true      # pe Windows, înainte de clonare
-git clone https://github.com/Mario-Culica/statonauts-incnav.git
+git clone https://github.com/razvanalecse/statonauts-incnav.git
 cd statonauts-incnav
 ```
 
 ## 2. Datele brute (nu sunt în git)
 
-Instantaneul complet din 24.11.2026 e atașat la Release-ul privat **`date-2026-11-24`** al repository-ului:
+Instantaneul complet din 24.11.2026 e atașat la Release-ul privat **`date-2026-11-24`** din repository-ul de lucru al echipei (`Mario-Culica/statonauts-incnav`, acces la cerere; repository-ul public nu are datele brute):
 `statonauts_instantaneu_complet_2026-11-24.zip` (≈ 614 MB; 1 GB dezarhivat; 450 de fișiere, amprentele în `MANIFEST_instantaneu.csv`). SHA-256 al arhivei: `106516f15dba53811a4173792d8de0c28e378ce14f688292ee6f8bf56d723464`.
 
 ```bash
