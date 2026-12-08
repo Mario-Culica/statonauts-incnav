@@ -1,0 +1,3116 @@
+{
+ "adnotator": "A",
+ "volum": "recomandat",
+ "versiune": "v1-2026-11-28",
+ "ghid": "ghid-v1",
+ "creat": "2026-11-29T08:38:50.531Z",
+ "raspunsuri": {
+  "E-S4-IGI_web": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "necunoscut",
+    "motiv": "The official IGI statistics page was accessible, but it does not explicitly publish S4 (Beneficiaries of international protection – stock).",
+    "link_verificat": "https://igi.mai.gov.ro/informatii-publice/statistici/"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T14:20:52.508Z",
+   "secunde_pe_item": 141,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-S3-IGI_opendata": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "3 structurat și complet",
+    "motiv": "The IGI channel publishes monthly XLSX datasets for temporary protection and asylum applications.",
+    "link_verificat": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T14:32:36.256Z",
+   "secunde_pe_item": 59,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-D5-licence": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "da (1)",
+    "motiv": "The October 2026 IGI dataset’s resource page explicitly lists the license as Creative Commons Attribution 4.0",
+    "link_verificat": "IGI channel"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T14:35:17.741Z",
+   "secunde_pe_item": 62,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-S2-IGI_opendata": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "0 nepublicat",
+    "motiv": "I searched the IGI data.gov.ro channel for “decizii azil” and “decizii în prima instanță.” The results did not identify first-instance asylum decisions; the semestral XLSX datasets describe asylum applications and return decisions. I could not find the S2 statistic on this channel.",
+    "link_verificat": "Semestral 2021 dataset"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T14:37:35.245Z",
+   "secunde_pe_item": 138,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-D5-pop": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "nu (0)",
+    "motiv": "The IGI organization page says no description is specified. Dataset listings mention asylum applications and temporary protection permits, but I found no definition of the population covered",
+    "link_verificat": "October 2026 dataset."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T14:38:24.698Z",
+   "secunde_pe_item": 49,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-D7-portal": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "da (1)",
+    "motiv": "The IGI statistics page has a “Date deschise” link that leads to the Inspectoratul General pentru Imigrări datasets on data.gov.ro.",
+    "link_verificat": "IGI statistics page"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T14:38:56.135Z",
+   "secunde_pe_item": 31,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-S2-IGI_web": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "1 doar PDF sau pagină web",
+    "motiv": "The IGI statistics page links to a PDF statistical bulletin on migration and asylum. I found no structured data for first-instance decisions on this page.",
+    "link_verificat": "linked statistical bulletin (PDF)"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T14:41:10.653Z",
+   "secunde_pe_item": 135,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-D5-method": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "nu (0)",
+    "motiv": "The IGI profile says no description is specified. The dataset listing and resource provide no methodology, notes, or contact details",
+    "link_verificat": "October 2026 dataset- IGI channel"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T14:42:03.820Z",
+   "secunde_pe_item": 53,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-D5-concept": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "parțial (0,5)",
+    "motiv": "The dataset titles identify asylum applications and temporary protection permits and specify a month, which gives some indication of the measure and period. The channel does not explicitly define whether the figures represent a flow or stock, or state the unit.",
+    "link_verificat": "IGI channel - October 2026 dataset"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T14:43:09.016Z",
+   "secunde_pe_item": 65,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-S5-IGI_opendata": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "0 nepublicat",
+    "motiv": "The channel lists monthly XLSX datasets for temporary protection permits and asylum applications. I found no figure identified as the stock of temporary protection beneficiaries",
+    "link_verificat": "IGI channel - October 2026 dataset"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T14:44:47.371Z",
+   "secunde_pe_item": 98,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-S3-IGI_web": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "necunoscut",
+    "motiv": "The IGI statistics page opens, but it does not list the 2025 analysis. The archived PDF displayed blank, so I couldn’t verify whether it reports the stock of asylum applications pending resolution",
+    "link_verificat": "http://localhost:8770/data/team4/IGI/2_Analize_anuale/ANALIZA-IGI-PENTRU-ANUL-2025-SITE.pdf"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T14:46:14.024Z",
+   "secunde_pe_item": 87,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-D4-dis": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "nu (0)",
+    "motiv": "I checked the October 2026 XLSX. It breaks the figures down by sex and age, but has no disability breakdown.",
+    "link_verificat": ": IGI channel - October 2026 dataset"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T14:47:29.696Z",
+   "secunde_pe_item": 76,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-S6-INS_census": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "3 structurat și complet",
+    "motiv": "The census results include an Excel table on population by citizenship. It covers the 2021 census population, so it provides a structured figure for the census reference date",
+    "link_verificat": "INS census channel - Table 1.18, population by citizenship"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T14:49:22.954Z",
+   "secunde_pe_item": 113,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-S1-INS_TEMPO": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "0 nepublicat",
+    "motiv": "I searched the TEMPO catalogue for asylum and related terms, but found no table for asylum applications. The immigration tables listed are about other measures",
+    "link_verificat": "INS TEMPO channel - TEMPO table catalogue"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T14:50:51.076Z",
+   "secunde_pe_item": 88,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-S3-INS_census": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "0 nepublicat",
+    "motiv": "The RPL 2021 page lists census results on resident population characteristics, households and housing. I found no statistic on asylum applications pending resolution",
+    "link_verificat": "INS census channel -  archived evidence folder"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T14:51:57.898Z",
+   "secunde_pe_item": 67,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-S6-IGI_opendata": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "0 nepublicat",
+    "motiv": "I searched the IGI channel for “apatrizi” and “fără cetățenie.” Neither search found a dataset reporting the stock of stateless people.",
+    "link_verificat": "IGI channel -  IGI channel — “apatrizi” search - IGI channel — “fără cetățenie” search"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T14:54:12.166Z",
+   "secunde_pe_item": 134,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-D7-stable_site": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "da (1)",
+    "motiv": "The IGI statistics page loaded successfully on two checks, including after a reload.",
+    "link_verificat": "IGI channel — Statistics page"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T14:54:55.220Z",
+   "secunde_pe_item": 43,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-D4-cit": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "parțial (0,5)",
+    "motiv": "The portal has XLSX datasets specifically about Ukrainian citizens, but the general monthly dataset does not show a citizenship or country-of-origin breakdown.",
+    "link_verificat": "IGI channel - Ukrainian citizens dataset"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T14:56:12.102Z",
+   "secunde_pe_item": 77,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-S3-INS_TEMPO": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "0 nepublicat",
+    "motiv": "I checked the TEMPO Online table list and its archived full table list. I found no table for the stock of asylum applications pending resolution.",
+    "link_verificat": "INS_TEMPO channel · archived table list"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T14:57:19.822Z",
+   "secunde_pe_item": 68,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-D4-sex": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "da (1)",
+    "motiv": "The October 2026 XLSX includes a breakdown by sex.",
+    "link_verificat": "IGI channel -October 2026 dataset"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T14:58:07.218Z",
+   "secunde_pe_item": 47,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-S1-INS_census": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "0 nepublicat",
+    "motiv": "The 2021 census results page lists census results, but I found no statistic on asylum applications submitted (flow).",
+    "link_verificat": "INS census channel - archived citizenship table"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T14:58:50.866Z",
+   "secunde_pe_item": 44,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-D4-age": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "necunoscut",
+    "motiv": "The channel links to an XLSX file, but the page does not show its age-class labels, so I can’t verify whether they match the standard classes.",
+    "link_verificat": "IGI channel -October 2026 dataset"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T15:00:06.967Z",
+   "secunde_pe_item": 76,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-D5-period": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "da (1)",
+    "motiv": "The dataset titles identify the reference month and year, for example October 2026.",
+    "link_verificat": "IGI channel · October 2026 dataset"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T15:01:42.718Z",
+   "secunde_pe_item": 96,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-D7-nso": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "nu (0)",
+    "motiv": "The IGI statistics page links to IGI’s open-data datasets and older IGI PDF bulletins. I found no indication there that the National Institute of Statistics publishes these statistics.",
+    "link_verificat": "IGI channel- IGI open-data link"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T15:02:36.044Z",
+   "secunde_pe_item": 53,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-S4-INS_census": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "0 nepublicat",
+    "motiv": "he 2021 census page lists census results, but I found no statistic on beneficiaries of international protection.",
+    "link_verificat": "INS census channel"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T15:03:10.580Z",
+   "secunde_pe_item": 35,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-S6-INS_TEMPO": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "0 nepublicat",
+    "motiv": "I found no table for stateless people in the TEMPO catalog. The resident-population tables mention a citizenship-country development index, but no count of stateless people.",
+    "link_verificat": "INS_TEMPO channel - archived table list"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T15:04:22.032Z",
+   "secunde_pe_item": 71,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-S5-INS_census": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "0 nepublicat",
+    "motiv": "The channel lists 2021 census results, but I found no statistic on temporary protection beneficiaries.",
+    "link_verificat": "INS census channel"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T15:05:22.922Z",
+   "secunde_pe_item": 61,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-D7-stable_portal": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "da (1)",
+    "motiv": "The IGI “Date deschise” link opened the organization’s data.gov.ro page, which displayed its datasets and API. The portal also opened successfully in earlier checks.",
+    "link_verificat": "IGI channel · IGI data.gov.ro page"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T15:06:12.560Z",
+   "secunde_pe_item": 50,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-S2-INS_TEMPO": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "0 nepublicat",
+    "motiv": "I found no table for first-instance asylum decisions; the related entry I found covers reception-centre capacity, not decisions.",
+    "link_verificat": "INS_TEMPO channel"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T15:10:30.274Z",
+   "secunde_pe_item": 258,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-S6-IGI_web": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "0 nepublicat",
+    "motiv": "The IGI statistics page links to older reports, but I couldn’t read the PDF contents, so I can’t confirm whether they report the stock of stateless persons.",
+    "link_verificat": "IGI statistics page · archived evidence directory"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T15:12:00.870Z",
+   "secunde_pe_item": 91,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-D4-loc": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "motiv": "The IGI page lists monthly XLSX datasets, but the page and resource description don’t show whether they include subnational locations.",
+    "link_verificat": "IGI data.gov.ro page  - October 2026 dataset"
+   },
+   "nesigur": true,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T15:13:50.315Z",
+   "secunde_pe_item": 109,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-S4-INS_TEMPO": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "0 nepublicat",
+    "motiv": "The TEMPO table list has no table for international protection beneficiaries or refugees. The protection-related entries I found concern child protection and reception-centre capacity.",
+    "link_verificat": "INS_TEMPO channel  -Archived TEMPO table list"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T15:14:41.680Z",
+   "secunde_pe_item": 51,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-S2-INS_census": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "0 nepublicat",
+    "motiv": "The results page lists census topics, but no first-instance asylum decision statistic.",
+    "link_verificat": "INS census results page - Archived evidence directory"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T15:15:37.379Z",
+   "secunde_pe_item": 56,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-D5-date": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "da (1)",
+    "motiv": "The October 2026 dataset page shows both a creation date and a last updated date: 13 November 2026.",
+    "link_verificat": "IGI data.gov.ro page  October 2026 dataset"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T15:16:23.298Z",
+   "secunde_pe_item": 46,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-S5-INS_TEMPO": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "0 nepublicat",
+    "motiv": "The TEMPO catalog has no table for temporary-protection beneficiaries. Similar entries concern temporary immigrants or reception-centre capacity.",
+    "link_verificat": "INS_TEMPO channel  Archived TEMPO table list"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T15:17:32.829Z",
+   "secunde_pe_item": 70,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-S4-IGI_opendata": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "2 structurat, dar parțial",
+    "motiv": "IGI publishes XLSX files on international protection, but the matching datasets cover specific semesters and years, so the period coverage is partial.",
+    "link_verificat": "IGI data.gov.ro page  International protection dataset  IGI semestral datasets"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T15:21:01.845Z",
+   "secunde_pe_item": 209,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-S5-IGI_web": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "1 doar PDF sau pagină web",
+    "motiv": "The article reports 223,808 temporary-protection beneficiaries as of 31 August 2026. The figure appears as webpage text, with no downloadable data table in the checked source.",
+    "link_verificat": "IGI statistics page  Archived IGI article"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T15:27:54.951Z",
+   "secunde_pe_item": 413,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-D7-calendar": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "nu (0)",
+    "motiv": "The IGI statistics page lists datasets and older reports, but no announced publication calendar.",
+    "link_verificat": "IGI statistics page"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T15:29:32.889Z",
+   "secunde_pe_item": 98,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-D5-producer": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "da (1)",
+    "motiv": "The page identifies Inspectoratul General pentru Imigrări as the organization and lists its datasets under that name.",
+    "link_verificat": "IGI data.gov.ro page"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T15:38:31.617Z",
+   "secunde_pe_item": 499,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-S1-IGI_web": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "1 doar PDF sau pagină web",
+    "motiv": "The article reports 1,200 asylum applications in 2025 as webpage text, with no downloadable data file.",
+    "link_verificat": "IGI statistics page  Archived 2025 asylum article"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T15:49:45.807Z",
+   "secunde_pe_item": 604,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-D7-link": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "da (1)",
+    "motiv": "The IGI statistics page has a “Date deschise” link that leads to the institution’s datasets on data.gov.ro.",
+    "link_verificat": "IGI statistics page  IGI datasets on data.gov.ro"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T15:50:54.937Z",
+   "secunde_pe_item": 69,
+   "versiune_ghid": "ghid-v1"
+  },
+  "E-S1-IGI_opendata": {
+   "sarcina": "E",
+   "set": "final",
+   "v": {
+    "cod": "2 structurat, dar parțial",
+    "motiv": "IGI publishes XLSX files for individual months or weeks, and some cover only Ukrainian citizens. The data therefore cover only parts of the period or population.",
+    "link_verificat": "IGI data.gov.ro page  October 2026 dataset"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T15:52:22.139Z",
+   "secunde_pe_item": 87,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-EX-loc": {
+   "sarcina": "V",
+   "set": "antrenament",
+   "v": {
+    "cod": "da (1)",
+    "motiv": "The linked Eurostat dataset is for asylum applicants by NUTS 2 region of registration, so it includes subnational location.",
+    "link_verificat": "https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctzm/default/table"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:12:50.076Z",
+   "secunde_pe_item": 153,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-EX-age": {
+   "sarcina": "V",
+   "set": "antrenament",
+   "v": {
+    "cod": "da (1)",
+    "motiv": "The dataset has an “Age class” dimension with Eurostat groups, including “Less than 14 years,” “From 14 to 17 years,” and “From 18 to 34 years.”",
+    "link_verificat": "https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctzm/default/table"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:14:19.252Z",
+   "secunde_pe_item": 45,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-EX-cit": {
+   "sarcina": "V",
+   "set": "antrenament",
+   "v": {
+    "cod": "da (1)",
+    "motiv": "The dataset title includes citizenship, and the table shows a “Country of citizenship”"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:15:14.242Z",
+   "secunde_pe_item": 50,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S1-cov": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "toată populația statisticii",
+    "motiv": "The dataset page describes asylum applications, and the workbook note identifies a “CA” sheet with sex and age columns. No citizenship or county column is listed, but that alone does not show the file covers only part of the applicants.",
+    "link_verificat": "archived September workbook"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:19:42.188Z",
+   "secunde_pe_item": 263,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S1-lic": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu, nicio licență deschisă",
+    "motiv": "The dataset page lists an XLSX resource and an openness score, but does not name a reuse licence such as CC BY, CC0, or OGL.",
+    "link_verificat": "https://data.gov.ro/dataset/luna-octombrie-2026-protectie-temporara-si-solicitari-azil"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:20:37.270Z",
+   "secunde_pe_item": 55,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S1-sex": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "da (1)",
+    "motiv": "The workbook note identifies a “Sex” column on the “CA” sheet, so the statistic is broken down by sex",
+    "link_verificat": "archived September workbook"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:21:03.180Z",
+   "secunde_pe_item": 26,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S1-age": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "necunoscut",
+    "motiv": "The file description confirms an “Interval varsta” column, but does not show the age groups, so I can’t tell whether they match Eurostat’s standard groups.",
+    "link_verificat": "archived September workbook"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:22:22.259Z",
+   "secunde_pe_item": 79,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S1-cit": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu (0)",
+    "motiv": "The workbook description lists “Sex” and “Interval varsta” on the “CA” sheet, but no citizenship or country-of-origin field. Link checked:",
+    "link_verificat": "archived September workbook"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:24:03.596Z",
+   "secunde_pe_item": 101,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S1-loc": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu (0)",
+    "motiv": "The workbook description lists “Sex” and “Interval varsta” on the “CA” sheet, but no county or other subnational location field",
+    "link_verificat": "archived September workbook"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:25:22.784Z",
+   "secunde_pe_item": 79,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S1-dis": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu (0)",
+    "motiv": "The workbook description lists sex and age breakdowns for the “CA” sheet, but no disability breakdown.",
+    "link_verificat": "archived September workbook"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:27:27.204Z",
+   "secunde_pe_item": 24,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S1-lag": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "≤ 30 de zile",
+    "motiv": "The dataset page lists an October 2026 release, last updated 13 November 2026. From the period end (31 October) to release is 13 days.",
+    "link_verificat": "https://data.gov.ro/dataset/luna-octombrie-2026-protectie-temporara-si-solicitari-azil"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:30:02.272Z",
+   "secunde_pe_item": 155,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S1-reg": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "cel puțin trei sferturi",
+    "motiv": "The IGI listing shows a monthly asylum dataset for every period from November 2024 through October 2026",
+    "link_verificat": "https://data.gov.ro/organization/inspectoratul-general-pentru-imigrari"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:34:18.492Z",
+   "secunde_pe_item": 256,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S2-cov": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "o parte din populație (de ex. doar o cetățenie)",
+    "motiv": "Page 9 reports 1,932 asylum applications resolved and breaks out the 724 positive decisions by protection type. It does not indicate that these decisions cover only a subset of applicants.",
+    "link_verificat": "http://localhost:8770/data/team4/IGI/2_Analize_anuale/Evaluare.pdf#page=9"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:37:18.761Z",
+   "secunde_pe_item": 180,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S2-lic": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu, nicio licență deschisă",
+    "motiv": "The report footer says “Copyright © DGCTI” and does not declare an open reuse licence.",
+    "link_verificat": "http://localhost:8770/data/team4/IGI/2_Analize_anuale/Evaluare.pdf#page=9 https://igi.mai.gov.ro/wp-content/uploads/2025/04/Evaluare.pdf"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:37:40.700Z",
+   "secunde_pe_item": 22,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S2-sex": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu (0)",
+    "motiv": "Page 9 reports aggregate decisions and outcomes by protection type, with no breakdown by sex.",
+    "link_verificat": "http://localhost:8770/data/team4/IGI/2_Analize_anuale/Evaluare.pdf#page=9 https://igi.mai.gov.ro/wp-content/uploads/2025/04/Evaluare.pdf"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:38:14.977Z",
+   "secunde_pe_item": 34,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S2-age": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu (0)",
+    "motiv": "Page 9 reports total decisions and outcomes by protection type, but no age breakdown.",
+    "link_verificat": "http://localhost:8770/data/team4/IGI/2_Analize_anuale/Evaluare.pdf#page=9 https://igi.mai.gov.ro/wp-content/uploads/2025/04/Evaluare.pdf"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:38:32.198Z",
+   "secunde_pe_item": 17,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S2-cit": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu (0)",
+    "motiv": "Page 9 reports decisions by outcome and protection type, but no citizenship or country-of-origin breakdown.",
+    "link_verificat": "http://localhost:8770/data/team4/IGI/2_Analize_anuale/Evaluare.pdf#page=9    https://igi.mai.gov.ro/wp-content/uploads/2025/04/Evaluare.pdf"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:38:59.280Z",
+   "secunde_pe_item": 27,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S2-loc": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu (0)",
+    "motiv": "Page 9 reports national totals and outcomes by protection type, with no subnational location breakdown.",
+    "link_verificat": "http://localhost:8770/data/team4/IGI/2_Analize_anuale/Evaluare.pdf#page=9 https://igi.mai.gov.ro/wp-content/uploads/2025/04/Evaluare.pdf"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:39:15.704Z",
+   "secunde_pe_item": 16,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S2-dis": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu (0)",
+    "motiv": "Page 9 reports total decisions and outcomes by protection type, but no disability breakdown.",
+    "link_verificat": "http://localhost:8770/data/team4/IGI/2_Analize_anuale/Evaluare.pdf#page=9 https://igi.mai.gov.ro/wp-content/uploads/2025/04/Evaluare.pdf"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:39:33.545Z",
+   "secunde_pe_item": 18,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S2-lag": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "91–135 de zile",
+    "motiv": "The report covers 2024 and is hosted under an April 2025 URL. From 31 December 2024 to April 2025 is approximately 91–120 days."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:40:56.746Z",
+   "secunde_pe_item": 83,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S2-reg": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "necunoscut",
+    "motiv": ": The linked IGI report presents asylum decisions as a 2024 annual summary; it does not show quarterly releases for the eight periods in the assessment window."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:41:40.642Z",
+   "secunde_pe_item": 44,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S5-cov": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "alt concept (de ex. flux în loc de stoc)",
+    "motiv": "The dataset page describes the publication as “temporary protection permits,” which indicates permits issued"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:42:54.659Z",
+   "secunde_pe_item": 74,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S5-lic": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "da, licență deschisă declarată",
+    "motiv": "The September workbook’s resource page declares “Creative Commons Attribution 4.0” (CC BY 4.0).  Links checked:"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:43:18.796Z",
+   "secunde_pe_item": 24,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S5-sex": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "da (1)",
+    "motiv": "The workbook’s “PT” sheet includes a “Sex” column, so the statistic is broken down by sex.",
+    "link_verificat": "https://data.gov.ro/dataset/luna-octombrie-2026-protectie-temporara-si-solicitari-azil"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:43:38.400Z",
+   "secunde_pe_item": 20,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S5-age": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "necunoscut",
+    "motiv": "The source confirms an “Interval varsta” column, but does not show the age groups, so I can’t determine whether they match Eurostats standard groups."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:44:02.367Z",
+   "secunde_pe_item": 24,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S5-cit": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu se aplică",
+    "motiv": "The workbook description lists only “Sex” and “Interval varsta” for the “PT” sheet; it shows no citizenship or country-of-origin breakdown.",
+    "link_verificat": "https://data.gov.ro/dataset/luna-octombrie-2026-protectie-temporara-si-solicitari-azil"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:44:33.733Z",
+   "secunde_pe_item": 31,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S5-loc": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu (0)",
+    "motiv": ": The workbook description lists “Sex” and “Interval varsta” for the “PT” sheet, but no county or other subnational location field.",
+    "link_verificat": "http://localhost:8770/data/team4/IGI/5_data_gov_ro_XLSX/2026-11-13_luna-septembrie-2026-protectie-temporara-si-solicitari-azil__luna_septembrie-2026.xlsx"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:44:57.162Z",
+   "secunde_pe_item": 23,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S5-dis": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu (0)",
+    "motiv": "The workbook description lists only “Sex” and “Interval varsta” for the “PT” sheet; it does not show a disability breakdown."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:45:55.248Z",
+   "secunde_pe_item": 58,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S5-lag": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "≤ 30 de zile",
+    "link_verificat": "https://data.gov.ro/dataset/luna-octombrie-2026-protectie-temporara-si-solicitari-azil"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:46:43.733Z",
+   "secunde_pe_item": 48,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S5-reg": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "toate perioadele",
+    "motiv": ": The IGI listing shows a monthly “Temporary Protection and Asylum Requests” dataset for every period from November 2024 through October 2026."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:47:01.232Z",
+   "secunde_pe_item": 17,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S6-cov": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "o parte din populație (de ex. doar o cetățenie)",
+    "motiv": "Table 1.18 includes a distinct “Apatrid” column and reports totals by sex and across the full territorial breakdown, including counties."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:47:40.545Z",
+   "secunde_pe_item": 39,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S6-lic": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu, nicio licență deschisă"
+   },
+   "nesigur": true,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:48:56.344Z",
+   "secunde_pe_item": 76,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S6-sex": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "da (1)",
+    "motiv": "Table 1.18 reports the “Apatrid” population in separate total, male, and female blocks, so a sex breakdown exists."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:49:30.668Z",
+   "secunde_pe_item": 20,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S6-age": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu (0)",
+    "motiv": "Table 1.18 breaks out the “Apatrid” population by sex and location, but has no age breakdown."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:51:00.048Z",
+   "secunde_pe_item": 89,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S6-cit": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu se aplică",
+    "motiv": "This statistic is specifically for stateless persons (“Apatrid”), so a citizenship breakdown does not apply"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:51:43.530Z",
+   "secunde_pe_item": 43,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S6-loc": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "da (1)",
+    "motiv": "Table 1.18 reports the “Apatrid” population by macroregion, region, and county"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:52:00.408Z",
+   "secunde_pe_item": 17,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S6-dis": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu se aplică",
+    "motiv": "Table 1.18 reports the “Apatrid” population by sex and location, but no disability breakdown."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:53:09.798Z",
+   "secunde_pe_item": 69,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S6-lag": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "peste 270 de zile",
+    "motiv": "Table 1.18 reports 2021 census data and is hosted in a May 2023 directory, placing the release more than 270 days after the reference year ended."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:53:29.359Z",
+   "secunde_pe_item": 20,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-RO-S6-reg": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "niciuna",
+    "motiv": "The linked table is from the 2021 census; it shows no annual release during November 2024–October 2026"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:53:49.524Z",
+   "secunde_pe_item": 20,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-BG-S1-cov": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "toată populația statisticii",
+    "motiv": "The agency page links a monthly file titled “Number of persons seeking protection, distributed by months for 2026,” matching the asylum applicant flow statistic. The page indicates no restriction to a subset of applicants."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:54:27.490Z",
+   "secunde_pe_item": 38,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-BG-S1-lic": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu, nicio licență deschisă",
+    "motiv": "The AREF page lists downloadable statistics files but does not name an open reuse licence."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:54:46.467Z",
+   "secunde_pe_item": 19,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-BG-S1-sex": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "necunoscut",
+    "motiv": "The AREF page links a monthly applications workbook, but the page does not show whether the file contains a sex breakdown. I can’t determine this from the listing alone."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:56:58.128Z",
+   "secunde_pe_item": 132,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-BG-S1-age": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "necunoscut",
+    "motiv": "The AREF page links a monthly applications workbook and a separate file for unaccompanied minors, but it does not show the age groups used for the overall asylum applicant statistic"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:58:49.747Z",
+   "secunde_pe_item": 112,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-BG-S1-cit": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "parțial (0,5)",
+    "motiv": "The agency publishes the top five countries of origin for applications, including a monthly breakdown, but the file does not show all countries of origin."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:59:17.361Z",
+   "secunde_pe_item": 28,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-BG-S1-loc": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu (0)",
+    "motiv": "The AREF page lists national asylum statistics and top countries of origin, but no subnational location breakdown."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T17:59:46.996Z",
+   "secunde_pe_item": 30,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-BG-S1-dis": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu (0)",
+    "motiv": "The AREF page lists asylum application, decision, origin-country, and unaccompanied-minor statistics, but no disability breakdown."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:00:05.919Z",
+   "secunde_pe_item": 19,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-BG-S1-lag": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "≤ 30 de zile",
+    "motiv": "The latest linked monthly applications file covers data through 31 October 2026 and is in the November 2026 directory"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:01:06.066Z",
+   "secunde_pe_item": 60,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-BG-S1-reg": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "între un sfert și trei sferturi",
+    "motiv": "he AREF page links a monthly applications file for January–October 2026 (10 of 24 months)."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:02:07.328Z",
+   "secunde_pe_item": 61,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-BG-S2-cov": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "toată populația statisticii",
+    "motiv": "The AREF page lists statistics on decisions for international protection applications and a 2026 monthly decisions file, with no population restriction stated."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:04:35.528Z",
+   "secunde_pe_item": 148,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-BG-S2-lic": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu, nicio licență deschisă",
+    "motiv": "The AREF page does not name a CC BY, CC0, or OGL licence; its footer identifies the Bulgarian agency with © 2026."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:05:33.022Z",
+   "secunde_pe_item": 57,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-BG-S2-sex": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "necunoscut",
+    "motiv": "The AREF page links a monthly decisions workbook but does not show whether it includes a sex breakdown"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:06:33.882Z",
+   "secunde_pe_item": 61,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-BG-S2-age": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "necunoscut",
+    "motiv": "The AREF page links a monthly decisions workbook but does not show its age categories, so I can’t verify whether they match Eurostat’s standard groups."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:06:55.712Z",
+   "secunde_pe_item": 22,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-BG-S2-cit": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "parțial (0,5)",
+    "motiv": "The AREF page shows countries of origin for asylum applications, but it doesn’t show whether first-instance decisions are broken down by citizenship too. I can’t confirm that from the page."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:07:50.034Z",
+   "secunde_pe_item": 54,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-BG-S2-loc": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu (0)",
+    "motiv": "The AREF page lists national asylum decision statistics, but it shows no breakdown by region or other subnational location."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:08:08.872Z",
+   "secunde_pe_item": 19,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-BG-S2-dis": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu (0)",
+    "motiv": "I don’t see a disability breakdown among the asylum decision statistics listed on the AREF page"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:08:35.871Z",
+   "secunde_pe_item": 27,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-BG-S2-lag": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "necunoscut",
+    "motiv": "The AREF page lists decisions data through 31 October 2026, in files under a November 2026 directory, but gives no exact release date. For a quarterly period, that isn’t enough to determine whether the lag was within 45 days."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:09:37.754Z",
+   "secunde_pe_item": 62,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-BG-S2-reg": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "niciuna",
+    "motiv": "The AREF page lists annual decision reports and monthly decision files, but no quarterly releases for the eight periods in the assessment window."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:10:00.861Z",
+   "secunde_pe_item": 23,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-BG-S6-cov": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "toată populația statisticii",
+    "motiv": "The page describes Bulgaria’s 2021 census results and reports the population for the whole country as of 7 September 2021. It does not indicate that the census covered only a subset of stateless residents."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:10:32.604Z",
+   "secunde_pe_item": 32,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-BG-S6-lic": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu, nicio licență deschisă",
+    "motiv": "The publications page does not name an open reuse licence; its footer states “© 2026 National Statistical Institute.”"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:11:01.261Z",
+   "secunde_pe_item": 29,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-BG-S6-sex": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "da (1)",
+    "motiv": "The NSI table “Population by Citizenship, Age and Sex” includes both “Male” and “Female” and lists “Stateless” as a citizenship category."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:12:17.848Z",
+   "secunde_pe_item": 77,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-BG-S6-age": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "parțial (0,5)",
+    "motiv": "The NSI table includes the stateless population by age, but uses decade groups (0–9, 10–19, and so on) rather than Eurostat’s standard groups."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:12:54.903Z",
+   "secunde_pe_item": 37,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-BG-S6-cit": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu se aplică",
+    "motiv": "This statistic is specifically about stateless persons, so a citizenship breakdown does not apply."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:13:08.772Z",
+   "secunde_pe_item": 14,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-BG-S6-loc": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu (0)",
+    "motiv": "The NSI lists a census table by citizenship and separate tables by region, district, and municipality"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:13:58.419Z",
+   "secunde_pe_item": 50,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-BG-S6-dis": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu (0)",
+    "motiv": "The NSI lists census disability tables by age, sex, and location, but no disability breakdown for the stateless population."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:14:32.427Z",
+   "secunde_pe_item": 34,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-BG-S6-lag": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "peste 270 de zile",
+    "motiv": "The census population is dated 7 September 2021, and the NSI statistical handbook was published on 15 November 2023—799 days later."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:17:08.985Z",
+   "secunde_pe_item": 157,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-BG-S6-reg": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "niciuna",
+    "motiv": "it shows no annual release during November 2024–October 2026."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:18:04.914Z",
+   "secunde_pe_item": 56,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S1-cov": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "necunoscut",
+    "motiv": "its listing doesn’t say whether the asylum figures cover all applicants or a subset."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:19:32.629Z",
+   "secunde_pe_item": 88,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S1-lic": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "da, licență deschisă declarată",
+    "motiv": "he gov.pl footer states that published text content is licensed under Creative Commons CC BY-SA 4.0."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:19:59.910Z",
+   "secunde_pe_item": 27,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S1-sex": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "necunoscut",
+    "motiv": "The UDSC page lists a monthly Excel report, but doesn’t show its fields"
+   },
+   "nesigur": true,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:24:00.834Z",
+   "secunde_pe_item": 241,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S1-age": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "necunoscut",
+    "motiv": "The UDSC page links monthly Excel reports but doesn’t show the age groups used. I can’t verify whether they match Eurostat’s standard groups."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:25:30.364Z",
+   "secunde_pe_item": 90,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S1-cit": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "parțial (0,5)",
+    "motiv": "The report gives asylum application figures for selected countries of origin, but not a breakdown for all 89 countries mentioned."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:26:54.994Z",
+   "secunde_pe_item": 85,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S1-loc": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu (0)",
+    "motiv": "The UDSC page lists asylum applicants by nationality, but gives no breakdown by subnational location."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:27:13.708Z",
+   "secunde_pe_item": 19,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S1-dis": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu (0)",
+    "motiv": "The UDSC page lists asylum applicants by nationality, but gives no breakdown by subnational location."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:27:26.672Z",
+   "secunde_pe_item": 13,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S1-lag": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "31–60 de zile",
+    "motiv": "he latest listed monthly report is for October 2026. The page’s update history shows 1 December 2026, 31 days after the reference period ended on 31 October"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:27:55.384Z",
+   "secunde_pe_item": 29,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S1-reg": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "cel puțin trei sferturi",
+    "motiv": "The monthly archive lists at least 19"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:30:04.100Z",
+   "secunde_pe_item": 129,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S2-cov": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "toată populația statisticii",
+    "motiv": "It does not indicate that these totals cover only a selected group of applicants."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:30:54.620Z",
+   "secunde_pe_item": 51,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S2-lic": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "da, licență deschisă declarată",
+    "motiv": "The UDSC channel page states that its text content is available under a Creative Commons Attribution-ShareAlike 4.0 licence"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:31:20.540Z",
+   "secunde_pe_item": 26,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S2-sex": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu (0)",
+    "motiv": "The UDSC statistics I found report first-instance decisions by outcome and country of origin, but do not show a breakdown by sex"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:31:46.446Z",
+   "secunde_pe_item": 26,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S2-age": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu (0)",
+    "motiv": "The UDSC statistics I found show first-instance decisions by outcome and country of origin, but do not publish an age breakdown"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:32:13.550Z",
+   "secunde_pe_item": 27,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S2-cit": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "parțial (0,5)",
+    "motiv": "The report gives first-instance decision figures for selected nationalities, but does not show a complete breakdown covering every citizenship."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:33:14.994Z",
+   "secunde_pe_item": 61,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S2-loc": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu (0)",
+    "motiv": "The published first-instance decision data are presented by year, month and decision outcome, with some figures by country of origin."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:36:21.699Z",
+   "secunde_pe_item": 187,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S2-dis": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu (0)",
+    "motiv": "The UDSC statistics I found report decision totals and outcomes, but do not include a disability breakdown"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:36:39.874Z",
+   "secunde_pe_item": 18,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S2-lag": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "≤ 45 de zile",
+    "motiv": "The latest listed report is “International protection — as at 1 November 2026.”"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:37:12.010Z",
+   "secunde_pe_item": 32,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S2-reg": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "toate perioadele",
+    "motiv": "The UDSC archive lists releases in every quarter from Q4 2024 through Q3 2026."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:38:05.320Z",
+   "secunde_pe_item": 53,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S4-cov": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "necunoscut",
+    "motiv": "The statistics channel lists reports, but the page does not show whether a data file covers all people with international protection status or only a subset"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:41:19.438Z",
+   "secunde_pe_item": 126,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S4-lic": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "da, licență deschisă declarată",
+    "motiv": "its text content is available under a Creative Commons Attribution-ShareAlike 4.0 licence (CC BY-SA 4.0)."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:41:45.910Z",
+   "secunde_pe_item": 26,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S4-sex": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu (0)",
+    "motiv": "The UDSC international-protection reports I found do not show beneficiary counts broken down by sex"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:42:07.202Z",
+   "secunde_pe_item": 21,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S4-age": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu (0)",
+    "motiv": "The published breakdowns I found do not include age. The 2026 public statistics programme lists citizenship and sex for people granted international protection, but not age."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:42:41.000Z",
+   "secunde_pe_item": 34,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S4-cit": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "parțial (0,5)",
+    "motiv": "UDSC publishes stock figures for selected nationalities, such as Ukrainian and Belarusian citizens, but I did not find a complete citizenship breakdown for all beneficiaries."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:43:15.724Z",
+   "secunde_pe_item": 35,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S4-loc": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "parțial (0,5)",
+    "motiv": "subnational breakdown for a subset of beneficiaries, not the full population"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-06T18:43:54.595Z",
+   "secunde_pe_item": 39,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S4-dis": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu (0)",
+    "motiv": "The UDSC reports I found show protection decisions and counts by nationality, but do not publish a disability breakdown for beneficiaries."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:09:17.838Z",
+   "secunde_pe_item": 122,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S4-lag": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "necunoscut",
+    "motiv": "he UDSC page lists a 2025 annual report, but doesn’t show its publication date. I can’t calculate the lag from the reference period’s end."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:11:36.849Z",
+   "secunde_pe_item": 139,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S4-reg": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "toate perioadele",
+    "motiv": "The UDSC published a report covering 2024 on 15 January 2025 and lists an annual report for 2025. Both annual periods fall within the assessment window."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:12:00.367Z",
+   "secunde_pe_item": 24,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S5-cov": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "toată populația statisticii",
+    "motiv": "The report gives a total of 991,634 temporary-protection beneficiaries as of 31 December 2024. It also distinguishes Ukrainian citizens from other nationals covered by temporary protection, so the total is not limited to Ukrainians."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:12:28.607Z",
+   "secunde_pe_item": 28,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S5-lic": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "da, licență deschisă declarată",
+    "motiv": "The UDSC channel page states that its text content is available under a Creative Commons Attribution-ShareAlike 4.0 licence (CC BY-SA 4.0). Link checked:"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:12:41.341Z",
+   "secunde_pe_item": 13,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S5-sex": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "da (1)",
+    "motiv": "he report gives temporary-protection beneficiary totals by sex: 604,000 women and 388,000 men."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:12:59.063Z",
+   "secunde_pe_item": 18,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S5-age": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "parțial (0,5)",
+    "motiv": "The report includes age groups, including “young adults aged 18–34,” but these do not match the standard Eurostat age groups."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:13:18.975Z",
+   "secunde_pe_item": 20,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S5-cit": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "parțial (0,5)",
+    "motiv": "The reports break out Ukrainian citizens and mention selected other nationalities, but I didn’t find a complete breakdown covering all citizenships."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:13:37.037Z",
+   "secunde_pe_item": 18,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S5-loc": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "parțial (0,5)",
+    "motiv": "Statistics Poland publishes regional figures for Ukrainian residents under temporary protection, but those figures cover only Ukrainian citizens, not all temporary-protection beneficiaries."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:13:59.607Z",
+   "secunde_pe_item": 23,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S5-dis": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu (0)",
+    "motiv": "The temporary-protection reports I found break counts down by sex, age and nationality, but do not show a disability breakdown."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:14:34.120Z",
+   "secunde_pe_item": 35,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S5-lag": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "necunoscut",
+    "motiv": "The latest listed report is “as of 1 November 2026,” but the page doesn’t show when it was released."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:16:04.203Z",
+   "secunde_pe_item": 90,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S5-reg": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "cel puțin trei sferturi",
+    "motiv": "The monthly archive lists releases for 8 months in 2025, 9 months from January to October 2026, and November and December 2024."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:16:43.750Z",
+   "secunde_pe_item": 40,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S6-cov": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "toată populația statisticii",
+    "motiv": "The census table covers Poland’s population and notes that its non-Polish citizenship total includes stateless persons; it reports 66 stateless persons in 2021."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:17:47.330Z",
+   "secunde_pe_item": 64,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S6-lic": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu, nicio licență deschisă",
+    "motiv": "The GUS page links to a copyright notice, and I found no CC-BY, CC0 or OGL licence declared for this census publication."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:18:21.375Z",
+   "secunde_pe_item": 34,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S6-sex": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "da (1)",
+    "motiv": "The census tables report population by citizenship, including stateless persons within the non-Polish category, and include sex as a breakdown"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:18:43.002Z",
+   "secunde_pe_item": 22,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S6-age": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "parțial (0,5)",
+    "motiv": "The census table includes stateless persons within the non-Polish citizenship category and provides age groups, but they are reported in census age bands"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:19:26.699Z",
+   "secunde_pe_item": 44,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S6-cit": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu se aplică",
+    "motiv": "The statistic covers stateless persons, so a citizenship breakdown does not apply."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:19:42.884Z",
+   "secunde_pe_item": 16,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S6-loc": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu (0)",
+    "motiv": "Tabelul publică date pe voievodate pentru categoria agregată „cetățenie nepoloneză”; nota precizează că aceasta include persoanele apatride, dar nu le arată separat pe regiuni."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:20:59.261Z",
+   "secunde_pe_item": 76,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S6-dis": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "nu (0)",
+    "motiv": "I found no evidence that it cross-tabulates them by disability"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:21:45.794Z",
+   "secunde_pe_item": 47,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S6-lag": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "peste 270 de zile",
+    "motiv": "Statistics Poland’s latest relevant census publication I found is dated 27 November 2023, so the release lag is over 270 days."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:23:14.623Z",
+   "secunde_pe_item": 89,
+   "versiune_ghid": "ghid-v1"
+  },
+  "V-PL-S6-reg": {
+   "sarcina": "V",
+   "set": "final",
+   "v": {
+    "cod": "niciuna",
+    "motiv": "I found no national release for this statistic during either annual period in Nov 2024–Oct 2026."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:23:35.217Z",
+   "secunde_pe_item": 21,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-BG-S1-a": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "0 nepublicat",
+    "motiv": "I found no asylum-flow statistic or structured data for asylum applications on this channel."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:25:16.281Z",
+   "secunde_pe_item": 43,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-BG-S1-b": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "3 structurat și complet",
+    "motiv": "The file provides a structured table for the statistic and reference period."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:29:12.461Z",
+   "secunde_pe_item": 236,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-BG-S1-c": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "temporar inaccesibil",
+    "motiv": "not working"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:30:33.503Z",
+   "secunde_pe_item": 81,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-BG-S2-a": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "0 nepublicat",
+    "motiv": "I found no asylum decision statistic on this channel."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:30:58.244Z",
+   "secunde_pe_item": 25,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-BG-S2-b": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "2 structurat, dar parțial",
+    "motiv": "The October worksheet is a structured table, but it reports only people granted refugee status during the month."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:35:20.772Z",
+   "secunde_pe_item": 263,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-BG-S2-c": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "temporar inaccesibil",
+    "motiv": "not working"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:37:02.651Z",
+   "secunde_pe_item": 102,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-BG-S3-a": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "0 nepublicat",
+    "motiv": "I found no statistic on asylum applications pending on this channel."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:37:20.047Z",
+   "secunde_pe_item": 17,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-BG-S3-b": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "0 nepublicat",
+    "motiv": "That pending-case stock is not published on this channel"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:41:19.409Z",
+   "secunde_pe_item": 239,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-BG-S3-c": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "temporar inaccesibil",
+    "motiv": "noot working"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:41:54.407Z",
+   "secunde_pe_item": 35,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-BG-S4-a": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "0 nepublicat",
+    "motiv": "The channel is for the 2021 census and links to a census statistical handbook."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:42:11.410Z",
+   "secunde_pe_item": 17,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-BG-S4-b": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "0 nepublicat",
+    "motiv": "I found no figure for the stock of people currently holding international protection."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:43:35.124Z",
+   "secunde_pe_item": 84,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-BG-S4-c": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "temporar inaccesibil",
+    "motiv": "no permission"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:44:08.016Z",
+   "secunde_pe_item": 33,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-BG-S5-a": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "0 nepublicat",
+    "motiv": ". I found no statistic on people registered under temporary protection on this channel."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:44:20.365Z",
+   "secunde_pe_item": 12,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-BG-S5-b": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "1 doar PDF sau pagină web",
+    "motiv": "I found the data in the PDF, not in a structured data file."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:47:36.704Z",
+   "secunde_pe_item": 196,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-BG-S5-c": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "temporar inaccesibil",
+    "motiv": "no permission"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T15:48:04.405Z",
+   "secunde_pe_item": 28,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-BG-S6-a": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "1 doar PDF sau pagină web",
+    "motiv": "Page 34 reports 539 people “without citizenship” in the 2021 census"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T16:06:04.213Z",
+   "secunde_pe_item": 981,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-BG-S6-b": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "0 nepublicat",
+    "motiv": "The page lists statistics on asylum applications, decisions and temporary protection."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T16:06:24.746Z",
+   "secunde_pe_item": 21,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-BG-S6-c": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "temporar inaccesibil",
+    "motiv": "forbidden"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T16:07:42.278Z",
+   "secunde_pe_item": 78,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-BG-D4-sex": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "parțial (0,5)",
+    "motiv": "The asylum-applications spreadsheet includes male and female columns."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T16:08:45.523Z",
+   "secunde_pe_item": 63,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-BG-D7-portal": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "temporar inaccesibil",
+    "motiv": "I checked the Bulgarian open-data portal on 7 December 2026 at 18:09 (Romania time)."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T16:09:35.464Z",
+   "secunde_pe_item": 50,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-BG-D5-date": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "nu (0)",
+    "motiv": "I don’t see a publication date for the releases."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T16:16:00.998Z",
+   "secunde_pe_item": 386,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-BG-D4-cit": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "parțial (0,5)",
+    "motiv": "only for the top five countries."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T16:16:26.668Z",
+   "secunde_pe_item": 26,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-BG-D7-stable_site": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "da (1)",
+    "motiv": "The agency page loaded during repeated checks and displayed its statistics and downloadable files."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T16:16:46.714Z",
+   "secunde_pe_item": 20,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-BG-D7-stable_portal": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "temporar inaccesibil",
+    "motiv": "forbidden"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T16:17:22.732Z",
+   "secunde_pe_item": 36,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-BG-D5-concept": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "da (1)",
+    "motiv": "The listed releases distinguish flows from stocks and titles"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T16:17:59.824Z",
+   "secunde_pe_item": 37,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-PL-S1-a": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "0 nepublicat",
+    "motiv": "I found no asylum applications statistic there."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T16:18:25.914Z",
+   "secunde_pe_item": 26,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-PL-S1-b": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "3 structurat și complet",
+    "motiv": "has all"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T16:21:14.628Z",
+   "secunde_pe_item": 169,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-PL-S1-c": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "temporar inaccesibil",
+    "motiv": "error"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T16:23:08.087Z",
+   "secunde_pe_item": 18,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-PL-S2-a": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "0 nepublicat",
+    "motiv": "not published"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T16:24:53.347Z",
+   "secunde_pe_item": 105,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-PL-S2-b": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "3 structurat și complet",
+    "motiv": "The 2025 workbook includes an asylum-decisions table by citizenship and outcome, with a total row"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T16:26:04.983Z",
+   "secunde_pe_item": 72,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-PL-S2-c": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "0 nepublicat",
+    "motiv": "I found no asylum-decisions statistic."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T16:28:51.818Z",
+   "secunde_pe_item": 93,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-PL-S3-a": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "0 nepublicat",
+    "motiv": "I found no statistic on asylum applications pending."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T16:29:19.287Z",
+   "secunde_pe_item": 27,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-PL-S3-b": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "2 structurat, dar parțial",
+    "motiv": "It does not show a total for all pending asylum applications, so it covers only part of the statistic’s population."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T16:31:59.946Z",
+   "secunde_pe_item": 161,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-PL-S3-c": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "necunoscut",
+    "motiv": "couldn t verify"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T16:34:30.309Z",
+   "secunde_pe_item": 150,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-PL-S4-a": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "0 nepublicat",
+    "motiv": "I checked the GUS final 2021 census results listing. It does not show a statistic on the stock of beneficiaries of international protection."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T16:35:30.169Z",
+   "secunde_pe_item": 60,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-PL-S4-b": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "2 structurat, dar parțial",
+    "motiv": "Table 29 in the workbook gives a count as of 1 January 2026"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T16:37:16.720Z",
+   "secunde_pe_item": 107,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-PL-S4-c": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "1 doar PDF sau pagină web",
+    "motiv": "I found this as a PDF, not a structured data file."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T16:38:47.786Z",
+   "secunde_pe_item": 80,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-PL-S5-a": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "0 nepublicat",
+    "motiv": "I checked the GUS final 2021 census results channel. It lists census outputs, but no statistic on the stock of people under temporary protection."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T16:39:21.577Z",
+   "secunde_pe_item": 34,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-PL-S5-b": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "2 structurat, dar parțial",
+    "motiv": "Table 29 in the workbook reports people holding valid residence documents as of 1 January 2026, with a separate “temporary protection” column and a citizenship breakdown"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T16:39:56.556Z",
+   "secunde_pe_item": 35,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-PL-S5-c": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "2 structurat, dar parțial",
+    "motiv": "The workbook has a structured table by county, sex, and year of birth, but it is limited to the “UKR” group."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T16:42:13.381Z",
+   "secunde_pe_item": 137,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-PL-S6-a": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "2 structurat, dar parțial",
+    "motiv": "Table 12 reports 66 stateless people in the 2021 census, with counts by sex and age."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T16:44:14.174Z",
+   "secunde_pe_item": 121,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-PL-S6-b": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "1 doar PDF sau pagină web",
+    "motiv": "That is structured data for a narrower group, not the full stock of stateless people."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T16:46:30.636Z",
+   "secunde_pe_item": 136,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-PL-S6-c": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "1 doar PDF sau pagină web",
+    "motiv": "I found a demographic yearbook PDF on the portal with a table of valid residence permits by citizenship and permit type, including a “Stateless” category."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T16:47:30.860Z",
+   "secunde_pe_item": 60,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-PL-D5-date": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "da (1)",
+    "motiv": "The 2026 monthly reports page lists the files and shows publication dates in its version history, including the first publication date."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T16:48:49.674Z",
+   "secunde_pe_item": 79,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-PL-D5-pop": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "da (1)",
+    "motiv": "The reports identify who is counted—for example, people applying for international protection, people receiving decisions, and holders of valid residence documents—and give reference dates for stock counts."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T16:50:53.183Z",
+   "secunde_pe_item": 124,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-PL-D5-concept": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "da (1)",
+    "motiv": "The reports distinguish flows—applications submitted and decisions issued during a period—from stocks, such as people holding valid documents on a stated date."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T16:53:23.212Z",
+   "secunde_pe_item": 150,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-PL-D5-licence": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "da (1)",
+    "motiv": "The UdSC channel states that text published on gov.pl, except audiovisual content, is licensed under CC BY-SA 4.0."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T16:54:14.520Z",
+   "secunde_pe_item": 51,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-PL-D4-sex": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "da (1)",
+    "motiv": "The UdSC statistics include a sex breakdown: the official site says migration data can be filtered by applicants’ sex."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T16:56:32.120Z",
+   "secunde_pe_item": 138,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-PL-D4-age": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "parțial (0,5)",
+    "motiv": "UdSC publishes age breakdowns, but the report groups I found include ages 40–59, which does not establish a complete set of standard Eurostat age groups."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T16:57:22.998Z",
+   "secunde_pe_item": 51,
+   "versiune_ghid": "ghid-v1"
+  },
+  "P-PL-D5-period": {
+   "sarcina": "P",
+   "set": "final",
+   "v": {
+    "cod": "da (1)",
+    "motiv": "UdSC reports specify the period covered, with monthly reports and annual summaries; stock figures are also labelled with an “as of” date."
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T16:59:57.793Z",
+   "secunde_pe_item": 155,
+   "versiune_ghid": "ghid-v1"
+  }
+ },
+ "modificat": "2026-12-07T16:59:57.793Z"
+}
