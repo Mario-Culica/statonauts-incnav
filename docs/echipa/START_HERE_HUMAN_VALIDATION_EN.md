@@ -1,8 +1,8 @@
 # Human validation: start here
 
-*English translation of `START_HERE_HUMAN_VALIDATION.md`. The annotation app's labels are in Romanian; the Romanian label is given in brackets where you need to click it.*
+*English translation of `docs/echipa/START_HERE_HUMAN_VALIDATION.md`. The annotation app's labels are in Romanian; the Romanian label is given in brackets where you need to click it.*
 
-This file is for you and for the colleague who will annotate. The detailed guide to tasks E, V, P, A, R, B, C, D, G and F stays in `HUMAN_TASKS_START_HERE.md` (English: `HUMAN_TASKS_START_HERE_EN.md`). This file gives the exact steps, including the new IncNav-X tasks (K, I, O, Q) and the user test.
+This file is for you and for the colleague who will annotate. The detailed guide to tasks E, V, P, A, R, B, C, D, G and F stays in `docs/echipa/HUMAN_TASKS_START_HERE.md` (English: `docs/echipa/HUMAN_TASKS_START_HERE_EN.md`). This file gives the exact steps, including the new IncNav-X tasks (K, I, O, Q) and the user test.
 
 ## 1. Start the app
 
@@ -52,7 +52,7 @@ Then open:
 
 ## 4. What the colleague does, independently
 
-- They receive the repository. For tasks E and P they also receive the data archives (see `HUMAN_TASKS_START_HERE_EN.md`).
+- They receive the repository. For tasks E and P they also receive the data archives (see `docs/echipa/HUMAN_TASKS_START_HERE_EN.md`).
 - They choose **Annotator B** and do the same tasks on their own computer.
 - They export the file with the “Export the annotations (JSON)” button and put it in `validare/adnotari/B.json`.
 

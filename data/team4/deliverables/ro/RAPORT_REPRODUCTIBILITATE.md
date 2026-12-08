@@ -24,7 +24,7 @@ Tot ce e mai jos a fost executat, nu doar planificat. Jurnalul pas cu pas al rul
 ## 3. Netestat (declarat, nu ascuns)
 
 - Linux / macOS și alte versiuni de Python decât 3.12.
-- Reproducerea de către o persoană din afara echipei (predarea către coleg din `PENTRU_COLEG.md` e primul astfel de test).
+- Reproducerea de către o persoană din afara echipei (predarea către coleg din `docs/echipa/PENTRU_COLEG.md` e primul astfel de test).
 - Cele 3 documente UNHCR din corpusul NLP au fost primite inițial de la echipa UNHCR. Toate trei sunt publice și pe data.unhcr.org (documentele 99537, 119560, 124993; SHA-256 identic, verificat pe 29.11.2026), deci oricine poate reproduce corpusul complet de 116 documente.
 
 ## 4. Fluxul de actualizare a datelor (pentru o ediție ulterioară sau altă țară)

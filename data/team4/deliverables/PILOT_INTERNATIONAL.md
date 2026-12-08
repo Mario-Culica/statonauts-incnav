@@ -19,7 +19,7 @@ Both are EU members, so Eurostat gives a common reference for D6.
 2. Downloaded each file that holds one of the 6 core statistics. There are 57 files in total, listed with SHA-256 hashes in `analysis/pilot/manifest_dovezi.csv`.
 3. Coded every statistic × channel cell (0–3) and every D4, D5 and D7 element with the codebook rules (`CODEBOOK.md` §2). Each code has a written reason.
 4. Built coherence checks (D6) only between national figures and Eurostat or UNHCR figures with the same concept. The rules follow Romania: concept conflicts score 0, and an undocumented definition scores 0.25.
-5. Computed the scores with the unchanged engine (`team4-engine.js`) in `pilot.html`.
+5. Computed the scores with the unchanged engine (`assets/js/team4-engine.js`) in `pilot.html`.
 
 No rule, threshold or weight was changed for the pilot.
 

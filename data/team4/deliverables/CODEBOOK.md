@@ -1,6 +1,6 @@
 # Indicator codebook · IncNav Data Dissemination · Statonauts
 
-Version 28.11.2026. Written so that two analysts can code a country independently. The blank coding sheet is `recodare/fisa_recodare_D1-D7.csv`; the blind coding interface is `validare/` (Human Validation Lab, task E). Romania values come from `data/team4/analysis/out/results.json` and `team4-engine.js` (identical, checked by `audit.html`).
+Version 28.11.2026. Written so that two analysts can code a country independently. The blank coding sheet is `recodare/fisa_recodare_D1-D7.csv`; the blind coding interface is `validare/` (Human Validation Lab, task E). Romania values come from `data/team4/analysis/out/results.json` and `assets/js/team4-engine.js` (identical, checked by `audit.html`).
 
 ## 0. Scoring rules
 
@@ -23,7 +23,7 @@ Rule: **one defect, one component.** Denominator for D1–D4: the 6 applicable s
 | D7 | 5 elements / 5 | yes 1, partial 0.5, no 0 |
 | Score | mean of I1 (D1, D7), I2 (D2, D5, D6), I3 (D3, D4) | — |
 
-Codes: `analysis/v2/coduri_v2.json`. Scripts: `analysis/v2/metodologie_v2.py` and `team4-engine-v2.js`, with identical results. Human verification: lab task V (96 items).
+Codes: `analysis/v2/coduri_v2.json`. Scripts: `analysis/v2/metodologie_v2.py` and `assets/js/team4-engine-v2.js`, with identical results. Human verification: lab task V (96 items).
 
 ## 1. Unit, population and scope
 
@@ -71,7 +71,7 @@ Codes from `analysis/v2/coduri_v2.json`; results from `analysis/v2/rezultate_v2.
 | **D7** | link 1 (“Date deschise”, corrected after the human check of 6 Dec 2026) · portal 1 · calendar 0 · stable site 0.5 · stable portal 1 → 3.5 / 5 | **70.0** |
 
 **Indicators:** I1 = (83.3 + 70.0) / 2 = **76.7** · I2 = (18.9 + 58.3 + 33.3) / 3 = **36.8** · I3 = (33.3 + 14.4) / 2 = **23.9**.
-**Score v2.2:** (76.7 + 36.8 + 23.9) / 3 = **45.8**, “low”. Rounding is half up to one decimal, as in `team4-engine-v2.js`. Each component is rounded first and the indicators are computed from the rounded components, so every table can be recomputed by hand from the values shown. Computed from unrounded components, I2 would be 36.9 (I1 and I3 stay 76.7 and 23.9); the score is 45.8 either way.
+**Score v2.2:** (76.7 + 36.8 + 23.9) / 3 = **45.8**, “low”. Rounding is half up to one decimal, as in `assets/js/team4-engine-v2.js`. Each component is rounded first and the indicators are computed from the rounded components, so every table can be recomputed by hand from the values shown. Computed from unrounded components, I2 would be 36.9 (I1 and I3 stay 76.7 and 23.9); the score is 45.8 either way.
 **Uncertainty:** Monte Carlo 90% interval 29.8–66.3; P(≥ 50) = 0.34. Bounds for the two unknowns (licence and release lag of S6 in INS TEMPO): 44.0 (unknown = 0) to 47.7 (unknown = 1).
 
 ## 3. Why each choice was made
@@ -132,6 +132,6 @@ Is there evidence that the statistic is collected or compiled?
 ## 6. Limitations of the codebook
 
 - **L1 Missing evidence:** “unknown” and “temporarily inaccessible” are recorded and scored after retries. Unknowns take 0.5, with the bounds 0 and 1 reported: Romania 44.0–47.7.
-- **L2 Justified suppression:** a separate code **“protected”** now exists (`team4-engine.js`): a breakdown published with cells suppressed under a documented rule counts as “yes”, so protection is never penalised. In the Romania coding no breakdown is partial because of suppression (age is partial because the classes are not standard), so the score does not change; a test in `audit.html` checks the rule.
+- **L2 Justified suppression:** a separate code **“protected”** now exists (`assets/js/team4-engine.js`): a breakdown published with cells suppressed under a documented rule counts as “yes”, so protection is never penalised. In the Romania coding no breakdown is partial because of suppression (age is partial because the classes are not standard), so the score does not change; a test in `audit.html` checks the rule.
 - **L3 Judgement:** partial codes and D6 tolerances involve judgement; inter-rater reliability for D1–D7 (task E, 6 Dec 2026, one person vs the AI-assisted codes): 71% agreement, κ 0.63; between two blind human coders: task E 71.4% (κ 0.65), task V 55.6% (κ 0.50), task P 56.0% (κ 0.49); disagreements under adjudication.
 - **L4 One country:** the codebook has been applied fully to Romania only; the 31-country analysis is an automated portal screening.

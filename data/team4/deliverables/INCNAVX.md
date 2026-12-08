@@ -470,7 +470,7 @@ Patru niveluri, separate:
 
 **Analiza** calculează: acordul brut, κ Cohen, κ ponderat, α Krippendorff, Gwet AC1 și **AC2** (pătratic, pentru codurile ordinale), intervale bootstrap și acordul om–sistem.
 
-Pașii exacți sunt în `START_HERE_HUMAN_VALIDATION.md`.
+Pașii exacți sunt în `docs/echipa/START_HERE_HUMAN_VALIDATION.md`.
 
 ## 13. Analize de sensibilitate (modulele noi)
 

@@ -55,7 +55,7 @@ Stare: ✅ îndeplinit, cu dovadă directă · ◐ îndeplinit, cu limite declar
 
 | Elementul recenziei | Ce s-a făcut | Unde | Stare |
 |---|---|---|---|
-| 1–3 eșantioane noi, validarea codării D1–D7, verificarea BG/PL | laboratorul: sarcina E acoperă toate cele 42 de coduri D1–D7; sarcina nouă P (50 de itemi, BG și PL, dovezi arhivate); A nu se mai suprapune cu verificarea NLP anterioară; setul „esențial” ca implicit | `validare/`, `HUMAN_TASKS_START_HERE.md` | 👤 codare în așteptare |
+| 1–3 eșantioane noi, validarea codării D1–D7, verificarea BG/PL | laboratorul: sarcina E acoperă toate cele 42 de coduri D1–D7; sarcina nouă P (50 de itemi, BG și PL, dovezi arhivate); A nu se mai suprapune cu verificarea NLP anterioară; setul „esențial” ca implicit | `validare/`, `docs/echipa/HUMAN_TASKS_START_HERE.md` | 👤 codare în așteptare |
 | 4 D3* pe statistică | calculat, raportat ca robustețe | `analysis/robustete/` | ✅ |
 | 5 D4 statistică × defalcare | matricea României din fișierele arhivate; o discrepanță (defalcarea pe județe pentru apatrizi) trimisă la verificare umană | idem | ◐ |
 | 6 împărțirea D2 | citibil de mașină vs complet | idem | ✅ |

@@ -9,7 +9,7 @@
     uk: { toc: 'На цій сторінці', top: 'Нагору', news: function (n, w) { return 'Від вашого останнього візиту щоденна обсерваторія зафіксувала змін у джерелах: ' + n + ' (остання: ' + w + ').'; }, see: 'Що змінилося', keys: 'Клавіатурні скорочення', close: 'Закрити', k: [['Ctrl K', 'Пошук сторінок, цифр та інструментів'], ['/', 'Відкрити асистента (пошук на сторінках без нього)'], ['T', 'Світла / темна тема'], ['G потім H', 'На головну'], ['G потім F', 'До ключових цифр'], ['G потім L', 'До лабораторії'], ['J / K', 'Наступний / попередній розділ'], ['?', 'Показати цей список'], ['Esc', 'Закрити']] }
   }[LG] || null;
   var U = T;
-  var base = (document.currentScript && document.currentScript.src) ? document.currentScript.src.replace(/product\.js.*$/, '') : '';
+  var base = (document.currentScript && document.currentScript.src) ? document.currentScript.src.replace(/assets\/js\/product\.js.*$/, '') : '';
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var slug = function (s) { return String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 48) || 'section'; };
   function start() {

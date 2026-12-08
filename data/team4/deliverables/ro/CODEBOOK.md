@@ -3,7 +3,7 @@
 Versiunea din 28.11.2026, actualizată pe 1.12.2026. E scris astfel încât doi analiști să poată coda o țară independent.
 - **Fișa de codare goală:** `recodare/fisa_recodare_D1-D7.csv` (v1) și `analysis/v2/coding_sheet_v2_blank.csv` (v2.2).
 - **Interfața de codare oarbă:** `validare/` (Human Validation Lab, sarcinile E și V).
-- **Valorile României** vin din `data/team4/analysis/out/results.json` și `team4-engine.js` (v1), respectiv din `analysis/v2/coduri_v2.json` (v2.2). Sunt identice, verificat de `audit.html` și `reproducere.html`.
+- **Valorile României** vin din `data/team4/analysis/out/results.json` și `assets/js/team4-engine.js` (v1), respectiv din `analysis/v2/coduri_v2.json` (v2.2). Sunt identice, verificat de `audit.html` și `reproducere.html`.
 
 ## 0. Metodologia v2.2 (principală din 1 dec. 2026; v2 din 30 nov. și v2.1 păstrate în changelog)
 
@@ -36,7 +36,7 @@ Secțiunile 1–6 specifică v1, baseline-ul. v2 schimbă doar ce auditul final 
 | D7 | 5 elemente / 5 | da 1, parțial 0,5, nu 0 | „publică institutul de statistică” eliminat (neutru instituțional) |
 | Scor | media lui I1 (D1, D7), I2 (D2, D5, D6), I3 (D3, D4) | — | era media celor 7 componente |
 
-Coduri: `analysis/v2/coduri_v2.json`. Scripturi: `analysis/v2/metodologie_v2.py` și `team4-engine-v2.js`, cu rezultate identice. Verificarea umană: sarcina V din laborator (108 itemi, inclusiv acoperirea).
+Coduri: `analysis/v2/coduri_v2.json`. Scripturi: `analysis/v2/metodologie_v2.py` și `assets/js/team4-engine-v2.js`, cu rezultate identice. Verificarea umană: sarcina V din laborator (108 itemi, inclusiv acoperirea).
 
 ## 1. Unitatea, populația și domeniul (v1, valabil și în v2.2)
 
@@ -110,7 +110,7 @@ Codurile vin din `analysis/v2/coduri_v2.json`, rezultatele din `analysis/v2/rezu
 | **D7** | link 1 („Date deschise”, corectat după verificarea umană din 6 dec. 2026) · portal 1 · calendar 0 · site stabil 0,5 · portal stabil 1 → 3,5 / 5 | **70,0** |
 
 **Indicatorii:** I1 = (83,3 + 70,0) / 2 = **76,7** · I2 = (18,9 + 58,3 + 33,3) / 3 = **36,8** · I3 = (33,3 + 14,4) / 2 = **23,9**.
-**Scorul v2.2:** (76,7 + 36,8 + 23,9) / 3 = **45,8**, „scăzut”. Rotunjirea e la o zecimală, jumătatea în sus, ca în `team4-engine-v2.js`.
+**Scorul v2.2:** (76,7 + 36,8 + 23,9) / 3 = **45,8**, „scăzut”. Rotunjirea e la o zecimală, jumătatea în sus, ca în `assets/js/team4-engine-v2.js`.
 **Incertitudinea:** interval Monte Carlo 90% 29,8–66,3; P(≥ 50) = 0,34. Limitele pentru cele două necunoscute (licența și întârzierea S6 în INS TEMPO): 44,0 (necunoscut = 0) până la 47,7 (necunoscut = 1).
 
 ## 3. De ce a fost făcută fiecare alegere

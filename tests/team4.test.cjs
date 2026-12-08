@@ -2,7 +2,7 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const crypto = require('node:crypto');
-const { createTeam4Engine } = require('../team4-engine.js');
+const { createTeam4Engine } = require('../assets/js/team4-engine.js');
 const data = require('../data/team4/analysis/out/results.json');
 const engine = createTeam4Engine(data);
 test('The baseline score reproduces the supplied results, with D3 capped at D1 (ODIN)', () => {
@@ -51,7 +51,7 @@ test('Imported files match the SHA-256 register', () => {
 });
 
 test('The coding sheet alone gives the published v2.2 scores (team4-sheet-scorer.js)', () => {
- require('../team4-sheet-scorer.js');
+ require('../assets/js/team4-sheet-scorer.js');
  const S = globalThis.Team4Sheet;
  const rows = S.parseCsv(fs.readFileSync(require('node:path').join(__dirname,'..','data/team4/analysis/v2/coding_sheet_v2_RO_BG_PL_ai_assisted.csv'),'utf8'));
  const R = require('../data/team4/analysis/v2/rezultate_v2.json');

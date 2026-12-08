@@ -55,7 +55,7 @@ Status: ✅ met with direct evidence · ◐ met with stated limitations · ☐ o
 
 | Review item | What was done | Where | Status |
 |---|---|---|---|
-| 1–3 fresh samples, D1–D7 coding validation, BG/PL verification | Lab: task E covers all 42 D1–D7 codes; new task P (50 items, BG and PL, archived evidence); A no longer overlaps the earlier NLP check; “essential” workload set as default | `validare/`, `HUMAN_TASKS_START_HERE.md` | 👤 coding pending |
+| 1–3 fresh samples, D1–D7 coding validation, BG/PL verification | Lab: task E covers all 42 D1–D7 codes; new task P (50 items, BG and PL, archived evidence); A no longer overlaps the earlier NLP check; “essential” workload set as default | `validare/`, `docs/echipa/HUMAN_TASKS_START_HERE.md` | 👤 coding pending |
 | 4 D3* per statistic | computed, reported as robustness | `analysis/robustete/` | ✅ |
 | 5 D4 statistic × breakdown | Romania matrix from archived files; one discrepancy (county breakdown for stateless persons) sent to human check | same | ◐ |
 | 6 D2 split | machine-readable vs complete | same | ✅ |

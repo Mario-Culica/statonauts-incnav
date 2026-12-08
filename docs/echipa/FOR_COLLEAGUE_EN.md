@@ -1,6 +1,6 @@
 # For a colleague: how to take over and continue the project
 
-*English translation of `PENTRU_COLEG.md`.*
+*English translation of `docs/echipa/PENTRU_COLEG.md`.*
 
 State at 28.11.2026, with the figures updated to methodology v2.2 (1.12.2026).
 
@@ -105,7 +105,7 @@ The app is in English. The nav shows English page names, but the file names are 
 
 | What | Where |
 |---|---|
-| The scoring engine (app) | `team4-engine-v2.js` (v2.2, primary, 18 interventions); `team4-engine.js` (v1 baseline, 3 indicators, 14 interventions) |
+| The scoring engine (app) | `assets/js/team4-engine-v2.js` (v2.2, primary, 18 interventions); `assets/js/team4-engine.js` (v1 baseline, 3 indicators, 14 interventions) |
 | Methodology v2.2 | `data/team4/analysis/v2/metodologie_v2.py` → `rezultate_v2.json` |
 | The Python analyses | `data/team4/analysis/*.py`; audit: `audit_v2.py` |
 | Results | `data/team4/analysis/out/`, `statistica/`, `audit/` … |

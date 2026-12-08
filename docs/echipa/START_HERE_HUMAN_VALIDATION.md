@@ -1,6 +1,6 @@
 # Validarea umană: începe de aici
 
-Acest fișier e pentru tine și pentru colegul care va adnota. Ghidul detaliat al sarcinilor E, V, P, A, R, B, C, D, G și F rămâne `HUMAN_TASKS_START_HERE.md`. Aici sunt pașii exacți, inclusiv sarcinile noi IncNav-X (K, I, O, Q) și testul cu utilizatori.
+Acest fișier e pentru tine și pentru colegul care va adnota. Ghidul detaliat al sarcinilor E, V, P, A, R, B, C, D, G și F rămâne `docs/echipa/HUMAN_TASKS_START_HERE.md`. Aici sunt pașii exacți, inclusiv sarcinile noi IncNav-X (K, I, O, Q) și testul cu utilizatori.
 
 ## 1. Pornești aplicația
 
@@ -51,7 +51,7 @@ Apoi deschizi:
 
 ## 4. Ce face colegul, independent
 
-- Primește repository-ul. Pentru sarcinile E și P primește și arhivele de date (vezi `HUMAN_TASKS_START_HERE.md`).
+- Primește repository-ul. Pentru sarcinile E și P primește și arhivele de date (vezi `docs/echipa/HUMAN_TASKS_START_HERE.md`).
 - Alege **Adnotatorul B** și face aceleași sarcini, pe calculatorul lui.
 - Exportă fișierul cu butonul „Exportă adnotările” și îl pune în `validare/adnotari/B.json`.
 

@@ -36,7 +36,7 @@ Deschizi `incnavx_offline.html` cu dublu-clic. Merge fără server și fără in
 | „Benchmarkul e autoconstruit.” | Da: seriile de referință sunt reale, cele naționale sunt sintetice. Avem trei seturi (RO, BG, PL), iar abaterea de procedură e declarată. | `benchmarks.json` |
 | „Merge în afara UE?” | Screening: Ucraina, cu 3,7 milioane de IDP, are statistica găsită pe portal; Serbia nu are rezultate; Moldova nu e măsurabilă. E un screening, nu un audit. | `international.json` |
 | „De ce nu schimbați scorul principal?” | IncNav-X e o extensie. Scorul v2.2 rămâne comparabil și reproductibil. | `METHODOLOGY_AUDIT_V2.md` |
-| „Cine a validat?” | Încă nimeni. Laboratorul are 12 sarcini pregătite, iar niciun rezultat nu e prezentat ca validat. | `START_HERE_HUMAN_VALIDATION.md` |
+| „Cine a validat?” | Încă nimeni. Laboratorul are 12 sarcini pregătite, iar niciun rezultat nu e prezentat ca validat. | `docs/echipa/START_HERE_HUMAN_VALIDATION.md` |
 
 ## 5. Versiunea academică extinsă
 

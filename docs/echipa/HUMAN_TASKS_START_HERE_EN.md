@@ -1,6 +1,6 @@
 # Human tasks: start here
 
-*English translation of `HUMAN_TASKS_START_HERE.md`. The annotation app's labels are in Romanian; the Romanian label is given in brackets where you need to click it.*
+*English translation of `docs/echipa/HUMAN_TASKS_START_HERE.md`. The annotation app's labels are in Romanian; the Romanian label is given in brackets where you need to click it.*
 
 This file is for you and for a colleague who will annotate. You do not need to know programming. Everything that can be automated is already prepared: the samples, passages, pages, links, order, saving and computing the results. You only make the decision.
 

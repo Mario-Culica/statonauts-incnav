@@ -61,7 +61,7 @@ Romania 45.8; values from `analysis/v2/rezultate_v2.json`.
 | 36 | Do you reward publishing small cells? | The score alone can: in the adversarial test, publishing more small cells adds up to +5 (through D4). That is why protection is a separate flag shown beside every score, and why justified suppression or rounding is never penalised. | 81% of non-zero cells in the IGI asylum sheet are 1–4 persons (Wilson CI 67–90%) | `3_FULL_ANALYSIS_EN.md` | demonstrated re-identification risk |
 | 37 | What is the privacy–utility experiment? | A synthetic test of suppression vs usefulness. | A4 | `AUDIT_REPORT.md` | real-data results |
 | 38 | Are personal names in outputs? | No; automatic redaction, one image withheld. | hashed term list | `analysis/input/redactare_termeni_sha256.txt` | — |
-| 39 | Is suppression penalised? | No: a “protected” code counts as full when suppression follows a documented rule. | L2 | `CODEBOOK.md` L2, `team4-engine.js` | that Romania suppresses (it does not) |
+| 39 | Is suppression penalised? | No: a “protected” code counts as full when suppression follows a documented rule. | L2 | `CODEBOOK.md` L2, `assets/js/team4-engine.js` | that Romania suppresses (it does not) |
 | 40 | Was AI used? | Yes for coding assistance and the second pass; disclosed. A person re-coded the 42 D1–D7 codes blind on 6 Dec: 71% agreement, κ 0.63; after checking every disagreement at source, the AI-assisted codes were right on 39 of 42 and the person found the one error that mattered (42.5 → 45.8). | — | `FINAL_REVIEW.md` | that the second pass was human |
 
 ## E. Reproducibility and scale

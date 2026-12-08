@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   var LG = window.STA_LANG || localStorage.getItem('sta-lang') || 'en';
-  var base = (document.currentScript && document.currentScript.src) ? document.currentScript.src.replace(/palette\.js.*$/, '') : '';
+  var base = (document.currentScript && document.currentScript.src) ? document.currentScript.src.replace(/assets\/js\/palette\.js.*$/, '') : '';
   var T = {
     en: { ph: 'Go to a page, a figure or a tool…', hint: 'Ctrl K', empty: 'Nothing found', page: 'Page', fig: 'Figure', tool: 'Tool' },
     ro: { ph: 'Mergi la o pagină, o cifră sau un instrument…', hint: 'Ctrl K', empty: 'Nimic găsit', page: 'Pagină', fig: 'Cifră', tool: 'Instrument' },

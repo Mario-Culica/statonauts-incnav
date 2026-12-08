@@ -482,7 +482,7 @@ Four levels, kept separate:
 
 **The analysis** computes: raw agreement, Cohen's κ, weighted κ, Krippendorff's α, Gwet's AC1 and **AC2** (quadratic, for ordinal codes), bootstrap intervals and human–system agreement.
 
-The exact steps are in `START_HERE_HUMAN_VALIDATION.md` (English: `START_HERE_HUMAN_VALIDATION_EN.md`).
+The exact steps are in `docs/echipa/START_HERE_HUMAN_VALIDATION.md` (English: `docs/echipa/START_HERE_HUMAN_VALIDATION_EN.md`).
 
 ## 13. Sensitivity analyses (the new modules)
 

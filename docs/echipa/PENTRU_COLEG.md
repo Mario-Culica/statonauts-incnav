@@ -61,7 +61,7 @@ Verificări rapide: `reproducere.html` (11 verificări) și `audit.html` (15 tes
 
 | Ce | Unde |
 |---|---|
-| Motorul de scor (aplicație) | `team4-engine-v2.js` (v2.2, principal, 18 intervenții); `team4-engine.js` (baseline v1, 3 indicatori, 14 intervenții) |
+| Motorul de scor (aplicație) | `assets/js/team4-engine-v2.js` (v2.2, principal, 18 intervenții); `assets/js/team4-engine.js` (baseline v1, 3 indicatori, 14 intervenții) |
 | Metodologia v2.2 | `data/team4/analysis/v2/metodologie_v2.py` → `rezultate_v2.json` |
 | Analizele Python | `data/team4/analysis/*.py`; audit: `audit_v2.py` |
 | Rezultate | `data/team4/analysis/out/`, `statistica/`, `audit/` … |

@@ -22,7 +22,7 @@ Toate datele au fost extrase pe 24 noiembrie 2026.
 3. INS Tempo, catalogul complet: `http://statistici.insse.ro:8077/tempo-ins/matrix/matrices?lang=ro`. Se filtrează numele matricelor după: cetățenie, străin, imigr, migr, azil, refugi, protecție, apatrid, ucrain.
 4. data.gov.ro: `https://data.gov.ro/api/3/action/package_search?q=azil&rows=50`. Fișierele lunare IGI sunt XLSX, cu foile `PT` (permise de protecție temporară) și `CA` (cereri de azil).
 5. Agentul: urmezi `agent_prompt.md`.
-6. Indicii de canal (diagnosticul C1–C4) se calculează cu formulele din pagină: ponderi egale, C2 și C3 plafonate la C1 (regula ODIN), poarta de protecție cu pragul 5 pentru celulele mici. Scorul dimensiunii (3 indicatori, 7 componente D1–D7) se calculează separat, în `team4-engine.js`.
+6. Indicii de canal (diagnosticul C1–C4) se calculează cu formulele din pagină: ponderi egale, C2 și C3 plafonate la C1 (regula ODIN), poarta de protecție cu pragul 5 pentru celulele mici. Scorul dimensiunii (3 indicatori, 7 componente D1–D7) se calculează separat, în `assets/js/team4-engine.js`.
 
 ## Limitări cunoscute
 

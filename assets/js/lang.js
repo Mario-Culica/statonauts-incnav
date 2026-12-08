@@ -15,7 +15,7 @@
   var cur = (q && /^(en|ro|uk)$/.test(q)) ? q : (localStorage.getItem('sta-lang') || 'en');
   if (q) localStorage.setItem('sta-lang', cur);
   window.STA_LANG = cur;
-  var base = (document.currentScript && document.currentScript.src) ? document.currentScript.src.replace(/lang\.js.*$/, '') : '';
+  var base = (document.currentScript && document.currentScript.src) ? document.currentScript.src.replace(/assets\/js\/lang\.js.*$/, '') : '';
   var NOTE = {
     ro: 'Această pagină e disponibilă doar în engleză. Sunt traduse meniul și paginile Acasă, Cifre-cheie, Evaluează o țară, Observatorul zilnic, România în 3D, Studioul de scenarii, Compară, Constructorul de raport și Descărcări.',
     uk: 'Ця сторінка доступна лише англійською. Перекладено меню та сторінки «Головна», «Ключові цифри», «Оцінити країну», «Щоденна обсерваторія», «Румунія в 3D», «Студія сценаріїв», «Порівняння», «Конструктор звіту» та «Завантаження».'
@@ -36,7 +36,7 @@
       tb.innerHTML = '<svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
       tb.addEventListener('click', function () { var root = document.documentElement, d = root.getAttribute('data-theme') !== 'dark'; root.classList.add('sta-theme-anim'); if (d) root.setAttribute('data-theme', 'dark'); else root.removeAttribute('data-theme'); localStorage.setItem('sta-theme', d ? 'dark' : 'light'); lab(); setTimeout(function () { root.classList.remove('sta-theme-anim'); }, 400); });
       lab(); tools.appendChild(tb);
-      if (!document.querySelector('link[href$="theme.css"]')) { var lk = document.createElement('link'); lk.rel = 'stylesheet'; lk.href = base + 'theme.css'; document.head.appendChild(lk); }
+      if (!document.querySelector('link[href$="theme.css"]')) { var lk = document.createElement('link'); lk.rel = 'stylesheet'; lk.href = base + 'assets/css/theme.css'; document.head.appendChild(lk); }
     }
     var st = document.createElement('style');
     st.textContent = '.sta-tools{display:inline-flex;gap:8px;align-items:center;margin-left:10px;flex-shrink:0}.sta-tools.floating{position:fixed;left:14px;bottom:14px;z-index:60}.lang-switch{display:inline-flex;gap:2px;padding:3px;border:1px solid var(--line,#d3dee1);border-radius:99px;background:#fff;flex-shrink:0}.lang-switch button{border:0;background:transparent;font:700 11.5px/1 inherit;letter-spacing:.5px;padding:6px 8px;border-radius:99px;cursor:pointer;color:#4f656c}.lang-switch button[aria-pressed="true"]{background:#103c3b;color:#fff}.lang-note{max-width:1230px;margin:14px auto 0;padding:10px 14px;border-radius:8px;background:#eef6f2;font-size:13.5px;color:#10242a;width:calc(100% - 12%)}';

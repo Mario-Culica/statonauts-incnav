@@ -36,7 +36,7 @@ Double-click `incnavx_offline.html`. It works without a server and without inter
 | “The benchmark is self-built.” | Yes: the reference series are real, the national ones are synthetic. There are three sets (RO, BG, PL), and the procedural deviation is declared. | `benchmarks.json` |
 | “Does it work outside the EU?” | Screening only: Ukraine, with 3.7 million IDPs, has the statistic findable on its portal; Serbia returns no results; Moldova cannot be measured. It is a screening, not an audit. | `international.json` |
 | “Why not change the headline score?” | IncNav-X is an extension. The v2.2 score stays comparable and reproducible. | `METHODOLOGY_AUDIT_V2.md` |
-| “Who validated it?” | Nobody yet. The lab has 12 tasks ready, and no result is presented as validated. | `START_HERE_HUMAN_VALIDATION_EN.md` |
+| “Who validated it?” | Nobody yet. The lab has 12 tasks ready, and no result is presented as validated. | `docs/echipa/START_HERE_HUMAN_VALIDATION_EN.md` |
 
 ## 5. Extended academic version
 

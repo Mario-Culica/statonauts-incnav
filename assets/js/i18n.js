@@ -6,7 +6,7 @@
   'use strict';
   var D = {};
   var base = (document.currentScript && document.currentScript.src) || location.href;
-  window.trDataReady = fetch(new URL('data/i18n_en.json', base).href)
+  window.trDataReady = fetch(new URL(document.currentScript ? '../../data/i18n_en.json' : 'data/i18n_en.json', base).href)
     .then(function (r) { return r.ok ? r.json() : {}; })
     .then(function (d) { D = d || {}; return D; })
     .catch(function () { return D; });

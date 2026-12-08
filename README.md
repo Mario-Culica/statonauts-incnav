@@ -24,8 +24,8 @@ The source of truth for every v2.2 figure is `data/team4/analysis/v2/rezultate_v
 - Some material is not empirical. It is labelled as such: AI-assisted codes, simulated interventions, synthetic test countries, hypothetical costs. See “Limits” below.
 
 **Where to start:**
-- Taking over the project: read [`FOR_COLLEAGUE_EN.md`](FOR_COLLEAGUE_EN.md) (Romanian: [`PENTRU_COLEG.md`](PENTRU_COLEG.md)).
-- Human validation: [`HUMAN_TASKS_START_HERE_EN.md`](HUMAN_TASKS_START_HERE_EN.md) and [`START_HERE_HUMAN_VALIDATION_EN.md`](START_HERE_HUMAN_VALIDATION_EN.md). The annotation lab starts with `bash run_annotation.sh`.
+- Taking over the project: read [`docs/echipa/FOR_COLLEAGUE_EN.md`](docs/echipa/FOR_COLLEAGUE_EN.md) (Romanian: [`docs/echipa/PENTRU_COLEG.md`](docs/echipa/PENTRU_COLEG.md)).
+- Human validation: [`docs/echipa/HUMAN_TASKS_START_HERE_EN.md`](docs/echipa/HUMAN_TASKS_START_HERE_EN.md) and [`docs/echipa/START_HERE_HUMAN_VALIDATION_EN.md`](docs/echipa/START_HERE_HUMAN_VALIDATION_EN.md). The annotation lab starts with `bash run_annotation.sh`.
 - For the jury: [`CODEBOOK.md`](data/team4/deliverables/CODEBOOK.md), [`FINAL_SCORING_MATRIX.md`](data/team4/deliverables/FINAL_SCORING_MATRIX.md), [`JURY_DEFENCE.md`](data/team4/deliverables/JURY_DEFENCE.md), [`POINT_LOSS_REGISTER.md`](data/team4/deliverables/POINT_LOSS_REGISTER.md), [`REPRODUCIBILITY_REPORT.md`](data/team4/deliverables/REPRODUCIBILITY_REPORT.md).
 - International pilot (Bulgaria, Poland): [`pilot.html`](pilot.html) and [`PILOT_INTERNATIONAL.md`](data/team4/deliverables/PILOT_INTERNATIONAL.md).
 
@@ -45,7 +45,7 @@ The app is in English. The navigation shows English page names, but the file nam
 |---|---|---|
 | Home | `index.html` | the project and quick access to the analyses |
 | Explorer | `explorator.html` | the channel diagnostic C1–C4, maps, the 31-country comparison, filters, CSV export |
-| (all pages) | `lang.js`, `palette.js` | EN / RO / UA switch in the header (full translation of Home, Key figures, Score a country, Observatory) and a quick search (Ctrl+K or "/") |
+| (all pages) | `assets/js/lang.js`, `assets/js/palette.js` | EN / RO / UA switch in the header (full translation of Home, Key figures, Score a country, Observatory) and a quick search (Ctrl+K or "/") |
 | Key figures | `cifre.html` | the figures people ask for most, each with its source, definition, a reading warning, a permanent link, a ready citation and a draft message to the producer (IGI or INS) |
 | Daily observatory | `observator.html` | a GitHub job (`.github/workflows/observatory.yml`, daily) asks IGI's catalogue, Eurostat and UNHCR whether anything changed and publishes the changes, with an RSS feed (`observator/feed.xml`) |
 | Score a country | `evaluare.html` | the coding sheet as a form: fill it in or load a CSV, and D1–D7, I1–I3, the category and the bounds are computed as you type; download the sheet or the result |
@@ -88,8 +88,10 @@ The raw data are not in git. [`data/team4/DATE_BRUTE.md`](data/team4/DATE_BRUTE.
 
 | Path | Contents |
 |---|---|
-| `*.html`, `*.js`, `*.css` (root) | the web app |
-| `team4-engine.js`, `team4-engine-v2.js` | the scoring engines: v1 baseline and v2.2 |
+| `*.html` (root) | the pages of the web app (`index.html` is the home page) |
+| `assets/js/` | the app's scripts, including the scoring engines `team4-engine.js` (v1 baseline) and `team4-engine-v2.js` (v2.2) |
+| `assets/css/` | the app's stylesheets |
+| `assets/img/` | images used by the pages |
 | `data/team4/` | data, analyses, results and deliverables |
 | `data/team4/analysis/` | the Python analyses; `v2/` holds the scoring method, `incnav_x/` the IncNav-X prototype |
 | `data/team4/deliverables/` | the deliverables in English (dimension card, rationale, analysis, replication, codebook, audit, jury material) |
@@ -98,8 +100,12 @@ The raw data are not in git. [`data/team4/DATE_BRUTE.md`](data/team4/DATE_BRUTE.
 | `cod/` | PowerShell scripts, the team coding, the recoding sheet, data snapshots, the source register (`registru_surse.md`) |
 | `recodare/` | the independent recoding sheet and `kappa_recodare.js` |
 | `validare/` | the Human Validation Lab (do not edit `validare/adnotari/` by hand) |
-| `deck/` | the pitch (EN and RO), slide sources and the rehearsal notes |
+| `deck/` | the pitches: `pitch-scurt-final/` (final, 15 minutes) and `pitch-10min/` (10 minutes), each with its speech and speaking guide; earlier decks in `en/`, `ro/` and `wow/`; rehearsal notes |
 | `docs/` | background documents (RO and EN) |
+| `docs/echipa/` | team guides: human tasks, the validation lab, the handover for a colleague (RO and EN) |
+| `media/` | the project video, the poster, the QR code, screenshots (`preview/`) and video subtitles (`video/`) |
+| `mentor/` | notes from the mentor meetings |
+| `observator/` | the daily observatory feed (written by the scheduled GitHub workflow) |
 | `scripts/` | build and check scripts, including `verify_app_figures.py` (figures shown against the results) and `check_pages_errors.py` (JavaScript errors, console errors and failed requests on every page) |
 | `tests/` | the automated tests and their result files |
 | `_legacy/app_ro_2026-12-01/` | a backup of the Romanian app, before the English translation |
@@ -107,7 +113,7 @@ The raw data are not in git. [`data/team4/DATE_BRUTE.md`](data/team4/DATE_BRUTE.
 ## Documents and languages
 
 - The deliverables and the hand-over notes are in English.
-- Files with the suffix `_EN.md` are English translations of a Romanian original with the same base name. Examples: `INCNAVX_EN.md`, `CHANGELOG_EN.md`, `HUMAN_TASKS_START_HERE_EN.md`, `START_HERE_HUMAN_VALIDATION_EN.md`, `FOR_COLLEAGUE_EN.md`. The IncNav-X API reference `data/team4/analysis/incnav_x/API.md` is generated in English directly from the docstrings.
+- Files with the suffix `_EN.md` are English translations of a Romanian original with the same base name. Examples: `INCNAVX_EN.md`, `CHANGELOG_EN.md`, `docs/echipa/HUMAN_TASKS_START_HERE_EN.md`, `docs/echipa/START_HERE_HUMAN_VALIDATION_EN.md`, `docs/echipa/FOR_COLLEAGUE_EN.md`. The IncNav-X API reference `data/team4/analysis/incnav_x/API.md` is generated in English directly from the docstrings.
 - The Romanian versions of the deliverables are in `data/team4/deliverables/ro/`.
 - A Romanian backup of the app is in `_legacy/app_ro_2026-12-01/`.
 - Changes are logged in `data/team4/deliverables/CHANGELOG_EN.md`. Scores in older entries are historical.

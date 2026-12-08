@@ -31,7 +31,7 @@ Everything below was executed, not planned. Step-by-step log of the full run: `a
 ## 3. Not tested (stated, not hidden)
 
 - The full pipeline with the raw data (`run_all.sh`) on Linux or macOS: CI runs everything that needs no raw data (scores, tests, every page), but the raw-data snapshot is not in the repository.
-- Reproduction by a person outside the team (the colleague handover in `FOR_COLLEAGUE_EN.md` is the first such test).
+- Reproduction by a person outside the team (the colleague handover in `docs/echipa/FOR_COLLEAGUE_EN.md` is the first such test).
 - The 3 UNHCR documents in the NLP corpus were first received from the UNHCR team; all three are also public on data.unhcr.org (documents 99537, 119560, 124993; identical SHA-256, checked 29.11.2026), so anyone can reproduce the full 116-document corpus.
 
 ## 4. Data refresh workflow (for a later edition or another country)

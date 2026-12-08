@@ -37,7 +37,7 @@ SCEN = {
     "justifiably protected (cells suppressed by rule)": tara(d4="protected"),
     "late and irregular": tara(t=0.0),
 }
-JS = open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "team4-engine-v2.js"), encoding="utf-8").read()
+JS = open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "js", "team4-engine-v2.js"), encoding="utf-8").read()
 res = {"nota": "Test countries, not real data.", "scenarii": {}, "teste": []}
 with sync_playwright() as p:
     ch = os.environ.get("VERIFY_BROWSER", "msedge")  # chrome or chromium on macOS / Linux

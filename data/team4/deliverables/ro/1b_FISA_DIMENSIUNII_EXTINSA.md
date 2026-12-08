@@ -161,4 +161,4 @@ Metoda s-a schimbat de patru ori; fiecare versiune e păstrată. **v1** (24 nov.
 ```bash
 bash run_all.sh
 ```
-Rularea reface fiecare cifră, figură și tabel. `analysis/v2/metodologie_v2.py` și `team4-engine-v2.js` citesc aceleași coduri (`analysis/v2/coduri_v2.json`), iar `reproducere.html` verifică dacă dau rezultate identice. Un șablon gol de codare (`analysis/v2/coding_sheet_v2_blank.csv`), codebook-ul și un instrument de autoevaluare (în aplicație) permit aplicarea metodei în orice țară.
+Rularea reface fiecare cifră, figură și tabel. `analysis/v2/metodologie_v2.py` și `assets/js/team4-engine-v2.js` citesc aceleași coduri (`analysis/v2/coduri_v2.json`), iar `reproducere.html` verifică dacă dau rezultate identice. Un șablon gol de codare (`analysis/v2/coding_sheet_v2_blank.csv`), codebook-ul și un instrument de autoevaluare (în aplicație) permit aplicarea metodei în orice țară.

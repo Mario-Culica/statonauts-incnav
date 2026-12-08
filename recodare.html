@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Independent recoding · Statonauts</title><meta name="description" content="Form for the second human coder: score the 24 statistic × national channel pairs and calculate Cohen's kappa against the team's coding."><meta name="theme-color" content="#103c3b"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="public.css"><link rel="stylesheet" href="modern.css"><link rel="stylesheet" href="theme.css"><link rel="stylesheet" href="assistant.css">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Independent recoding · Statonauts</title><meta name="description" content="Form for the second human coder: score the 24 statistic × national channel pairs and calculate Cohen's kappa against the team's coding."><meta name="theme-color" content="#103c3b"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/css/public.css"><link rel="stylesheet" href="assets/css/modern.css"><link rel="stylesheet" href="assets/css/theme.css"><link rel="stylesheet" href="assets/css/assistant.css">
 <style>
 .rc-table{width:100%;border-collapse:collapse;font-size:.95rem}
 .rc-table th,.rc-table td{padding:.55rem .5rem;border-bottom:1px solid var(--line,#dce5e6);vertical-align:top;text-align:left}
@@ -17,7 +17,7 @@
 <div id="out" class="rc-out" aria-live="polite"></div>
 <p class="footnote">The same calculation also runs from the command line: <code>node recodare/kappa_recodare.js fisa.csv</code>. The sheet is saved only in this browser, as a draft; send the downloaded CSV to the team. Reading: kappa above 0.8 = very good agreement; 0.6–0.8 = good; 0.4–0.6 = moderate.</p></section>
 </main><footer class="site-footer"><div><a class="wordmark" href="index.html">statonauts</a><p>Data that make people visible.</p></div><div><span>UNHCR Datathon 2026 · Romania</span><p>Independent exploratory analysis.</p><a href="recodare/README.md">Instructions for the coder</a><br><a href="juriu.html" lang="en">For the jury</a> · <a href="reproducere.html">Reproduction</a> · <a href="observator.html">Daily observatory</a> · <a href="pilot.html">International pilot</a> · <a href="validare/">Human validation</a></div></footer>
-<script src="lang.js" defer></script><script src="palette.js" defer></script><script src="product.js" defer></script><script src="glossary.js" defer></script><script src="i18n.js"></script>
+<script src="assets/js/lang.js" defer></script><script src="assets/js/palette.js" defer></script><script src="assets/js/product.js" defer></script><script src="assets/js/glossary.js" defer></script><script src="assets/js/i18n.js"></script>
 <script>
 (function(){
 'use strict';
@@ -74,4 +74,4 @@ document.getElementById('dl').addEventListener('click',function(){var h=['stat_i
 document.getElementById('reset').addEventListener('click',function(){if(!confirm(RO?'Ștergi toate notele din formular?':'Clear all scores in the form?'))return;try{localStorage.removeItem(KEY);}catch(e){}document.getElementById('out').innerHTML='';load();});
 load();
 })();
-</script><script src="reveal.js" defer></script><script src="data/asistent/judete.js" defer></script><script src="assistant.js" defer></script></body></html>
+</script><script src="assets/js/reveal.js" defer></script><script src="data/asistent/judete.js" defer></script><script src="assets/js/assistant.js" defer></script></body></html>

@@ -19,7 +19,7 @@ Ambele sunt membre UE, deci Eurostat dă o referință comună pentru D6.
 2. Descărcarea fiecărui fișier care conține una dintre cele 6 statistici de bază. Sunt 57 de fișiere, listate cu SHA-256 în `analysis/pilot/manifest_dovezi.csv`.
 3. Codarea fiecărei celule statistică × canal (0–3) și a fiecărui element D4, D5 și D7 cu regulile codebook-ului (`CODEBOOK.md` §2). Fiecare cod are un motiv scris.
 4. Verificările de coerență (D6) construite doar între cifre naționale și cifre Eurostat sau UNHCR cu același concept. Regulile sunt ca la România: conflictele de concept iau 0, iar o definiție nedocumentată ia 0,25.
-5. Scorurile calculate cu motorul neschimbat (`team4-engine.js`) în `pilot.html`.
+5. Scorurile calculate cu motorul neschimbat (`assets/js/team4-engine.js`) în `pilot.html`.
 
 Nicio regulă, niciun prag și nicio pondere nu au fost schimbate pentru pilot.
 

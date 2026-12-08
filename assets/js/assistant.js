@@ -12,7 +12,7 @@
   if (window.__staLoaded) return; window.__staLoaded = true;
 
   /* =============================================================== utilities */
-  var BASE = (function () { var s = document.currentScript && document.currentScript.src; return s ? s.replace(/assistant\.js.*$/, '') : ''; })();
+  var BASE = (function () { var s = document.currentScript && document.currentScript.src; return s ? s.replace(/assets\/js\/assistant\.js.*$/, '') : ''; })();
   var PAGE = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
   var norm = function (s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); };
   var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
@@ -117,7 +117,7 @@
     ENGINE = new Promise(function (res) {
       function go() { fetch(BASE + 'data/team4/analysis/out/results.json').then(function (r) { return r.json(); }).then(function (D) { res(window.createTeam4Engine(D)); }).catch(function () { res(null); }); }
       if (window.createTeam4Engine) return go();
-      var s = document.createElement('script'); s.src = BASE + 'team4-engine.js'; s.onload = go; s.onerror = function () { res(null); }; document.head.appendChild(s);
+      var s = document.createElement('script'); s.src = BASE + 'assets/js/team4-engine.js'; s.onload = go; s.onerror = function () { res(null); }; document.head.appendChild(s);
     });
     return ENGINE;
   }
@@ -147,7 +147,7 @@
     eng2P = new Promise(function (res) {
       function go() { fetch(BASE + 'data/team4/analysis/v2/coduri_v2.json').then(function (r) { return r.json(); }).then(function (C) { res({ E: window.createTeam4EngineV2(), C: C }); }).catch(function () { res(null); }); }
       if (window.createTeam4EngineV2) return go();
-      var s = document.createElement('script'); s.src = BASE + 'team4-engine-v2.js'; s.onload = go; s.onerror = function () { res(null); }; document.head.appendChild(s);
+      var s = document.createElement('script'); s.src = BASE + 'assets/js/team4-engine-v2.js'; s.onload = go; s.onerror = function () { res(null); }; document.head.appendChild(s);
     });
     return eng2P;
   }
