@@ -75,7 +75,7 @@ The marker **[TO BE COMPLETED]** shows sections that wait for human validation o
 9. **Experimental design:** development set vs test set; walk-forward; the user protocol; human validation (K, I, O, Q, V, E).
 10. **Romania case study:** the CA sheet; temporary protection; stateless persons.
 11. **International validation:** BG and PL (preliminary). [TO BE COMPLETED: a non-EU context]
-12. **Results:** [TO BE COMPLETED for empirical U and inter-coder agreement]
+12. **Results:** inter-coder agreement between two blind human coders: κ 0.65 (D1–D7), 0.50 (per-statistic checks), 0.49 (pilot codes); [TO BE COMPLETED for empirical U]
 13. **Ablation studies, Sensitivity analysis:** `INCNAVX_EN.md` §9; Sobol.
 14. **Ethical considerations:** do no harm; small cells; consent in the user test; no personal data.
 15. **Limitations:** `INCNAVX_EN.md` §12.

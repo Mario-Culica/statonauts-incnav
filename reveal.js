@@ -26,7 +26,7 @@
   var io = new IntersectionObserver(function (entries) {
     entries.forEach(function (e) { if (e.isIntersecting) { show(e.target); io.unobserve(e.target); } });
   }, { rootMargin: '0px 0px -8% 0px', threshold: 0.06 });
-  // no fade-in on scroll (taste-skill "Never", frontend-design, Impeccable): cards and sections are simply there
+  // no fade-in on scroll: cards and sections are simply there
   function watch(root) { return;
     var groups = new Map();
     (root.querySelectorAll ? root : document).querySelectorAll(SEL).forEach(function (el) {

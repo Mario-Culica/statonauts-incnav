@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Runs the audit in audit.html in a headless browser and saves the results.
-# Requirements: the local server running on port 8769 (for example `python -m http.server 8769` or the configuration in .claude/launch.json)
+# Requirements: the local server running on port 8769 (for example `python -m http.server 8769`)
 # and Microsoft Edge or Chrome. It needs neither Python nor Node.
 set -euo pipefail
 cd "$(dirname "$0")/.."

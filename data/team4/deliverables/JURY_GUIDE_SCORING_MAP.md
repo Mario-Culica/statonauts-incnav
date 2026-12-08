@@ -14,14 +14,14 @@ All results are an **exploratory test of the indicators and the method**. They a
 
 ## 1. What the Task Outline asks us to submit
 
-| Task Outline deliverable (section 3) | File in the package | Notes |
+| Task Outline deliverable (section 3) | File in the repository | Notes |
 |---|---|---|
-| 1. Dimension card: one page with indicators, what they measure, methodology, data sources, scoring approach, key limitations | `01_Dimension_card.pdf` | one page; all six fields |
-| 2. Methodological rationale (1 page): why appropriate, which frameworks and standards, which alternatives | `02_Methodological_rationale.pdf` | one page; ODIN, SPI, GSBPM, EGRISS, PARIS21; 5 alternatives rejected |
-| 3. Romania pilot: results, data availability, feasibility, limitations; tests the indicator and the method | `03_Romania_pilot/Romania_pilot_full_analysis.pdf` (§0 results, §0b availability, feasibility and limitations) and `Statistical_annex/` | full statistical annex: tests, audit, robustness |
-| 4. Replication documentation: sources, definitions, coding rules, steps, code or coding sheets | `04_Replication/` | guide, codebook, reproducibility report, coding sheets (blank and filled), methodology audit |
-| 5. Pitch: 15 minutes on indicators, method, pilot, findings, limitations, use elsewhere | `05_Pitch/` | 17 slides, English and Romanian, with speaker notes and timings |
-| Bonus (optional): extension to other dimensions | `06_Bonus/Bonus_extension.pdf` | Data Use piloted; 4 other dimensions read out; formulas for 3 Background-paper factors |
+| 1. Dimension card: one page with indicators, what they measure, methodology, data sources, scoring approach, key limitations | `data/team4/deliverables/1_DIMENSION_CARD.pdf` | one page; all six fields |
+| 2. Methodological rationale (1 page): why appropriate, which frameworks and standards, which alternatives | `data/team4/deliverables/2_METHODOLOGICAL_RATIONALE.pdf` | one page; ODIN, SPI, GSBPM, EGRISS, PARIS21; 5 alternatives rejected |
+| 3. Romania pilot: results, data availability, feasibility, limitations; tests the indicator and the method | `data/team4/deliverables/3_FULL_ANALYSIS_EN.pdf` (§0 results, §0b availability, feasibility and limitations) and `3b_STATISTICAL_ANALYSIS_EN.md` | full statistical annex: tests, audit, robustness |
+| 4. Replication documentation: sources, definitions, coding rules, steps, code or coding sheets | `data/team4/deliverables/4_REPLICATION.pdf` and `CODEBOOK.md` | guide, codebook, reproducibility report, coding sheets (blank and filled), methodology audit |
+| 5. Pitch: 15 minutes on indicators, method, pilot, findings, limitations, use elsewhere | `deck/pitch-scurt-final/` | 25 slides in English, timed to 12:34 of the 15 minutes, with speaker notes; Romanian speaking guide `CUM_SA_VORBESTI.md`; a 22-slide, 10-minute version in `deck/pitch-10min/` |
+| Bonus (optional): extension to other dimensions | `data/team4/deliverables/5_BONUS_EXTENSION.md` | Data Use piloted; 4 other dimensions read out; formulas for 3 Background-paper factors |
 
 **Ground rules (Task Outline, section 4).**
 
@@ -67,7 +67,7 @@ All results are an **exploratory test of the indicators and the method**. They a
 
 | Official question | Where it is answered | Evidence | Limitation we state |
 |---|---|---|---|
-| Is the work communicated clearly and convincingly within the time available? | `05_Pitch/` with speaker notes | 17 slides timed to 15:00: one number, one reason, three findings, method, validation, transfer, what institutions can do | no buffer in the timing; to be rehearsed |
+| Is the work communicated clearly and convincingly within the time available? | `deck/pitch-scurt-final/` with speaker notes | 25 slides timed to 12:34: one number, one reason, three findings, method, validation, transfer, what institutions can do | about 2.5 minutes of buffer; to be rehearsed with a timer |
 | Is the narrative of the presentation clear, and are the visuals effective? | slides; interactive application | one message per slide; the map, the 22-month IGI vs Eurostat chart, a simulator from 45.8 to 100 with 18 proposals, each naming who acts | — |
 
 ### Bonus (max +5): extension to additional dimensions

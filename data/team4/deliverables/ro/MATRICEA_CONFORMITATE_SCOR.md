@@ -39,7 +39,7 @@ Stare: ✅ îndeplinit, cu dovadă directă · ◐ îndeplinit, cu limite declar
 
 | # | Întrebarea oficială | Dovezi (verificate) | Slăbiciunea rămasă | Acțiune | Stare |
 |---|---|---|---|---|---|
-| 4.1 | E comunicată munca clar și convingător în timpul disponibil? | prezentare de 15 minute RO/EN (17 slide-uri cu timpi și note pentru vorbitor, `deck/REPETITIE.md`); 3 indicatori + 1 diagnostic; fișa pe o pagină (PDF, 1 pagină) | necronometrată la repetiție | repetiție | ☐ 👤 |
+| 4.1 | E comunicată munca clar și convingător în timpul disponibil? | prezentare de 15 minute în engleză (`deck/pitch-scurt-final/`, 25 de slide-uri cronometrate la 12:34, note pentru vorbitor și ghid de vorbire în română) și o variantă de 10 minute (`deck/pitch-10min/`, 22 de slide-uri); 3 indicatori + 1 diagnostic; fișa pe o pagină (PDF, 1 pagină) | necronometrată la repetiție | repetiție | ☐ 👤 |
 | 4.2 | E clară narațiunea prezentării, iar vizualizările sunt eficiente? | cazul central (domeniu nedocumentat, temporar iul.–aug. 2026); harta; barele pe canale; calea de politici v2.2 45,8 → 87,0 (12) → 93,4 (14) → 100 (18) | făcut: graficul IGI vs Eurostat pe 22 de luni pe slide-ul „încredere” (RO și EN), construit de `scripts/build_fig_h1.py` | — | ✅ |
 
 ## 5. Bonus (max. +5): extinderea metodologică la alte dimensiuni
