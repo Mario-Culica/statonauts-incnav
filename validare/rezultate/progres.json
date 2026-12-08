@@ -27,6 +27,40 @@
      "name": "Bulgaria–Poland pilot"
     }
    }
+  },
+  "B": {
+   "workload": "recomandat",
+   "last_saved": "2026-12-08",
+   "tasks": {
+    "E": {
+     "locked": 42,
+     "skipped": 0,
+     "of": 42,
+     "status": "done",
+     "name": "D1–D7 coding"
+    },
+    "M": {
+     "locked": 6,
+     "skipped": 0,
+     "of": 6,
+     "status": "done",
+     "name": "Meaningful Participation"
+    },
+    "V": {
+     "locked": 108,
+     "skipped": 0,
+     "of": 108,
+     "status": "done",
+     "name": "codes per statistic"
+    },
+    "P": {
+     "locked": 50,
+     "skipped": 0,
+     "of": 50,
+     "status": "done",
+     "name": "Bulgaria–Poland pilot"
+    }
+   }
   }
  }
 }
