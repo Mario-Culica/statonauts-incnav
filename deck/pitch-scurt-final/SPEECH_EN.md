@@ -51,7 +51,7 @@ There is a fair worry here: small numbers can point to real people. Almost forty
 To follow thousands of numbers, we had help. An AI agent searches the public sources and proposes every code, with a link to the evidence. A scanner recomputes thirty-one countries. An assistant answers questions, with the source of every figure. A person always has the last word. And it matters: coding blind, one of us agreed with the AI seven times in ten, and caught the one error that moved the score. Let me take the mayor's question back to the app.
 
 ## 17 · Demo
-Here is the mayor's question, answered in the app. *Press →: the recorded demo plays, 1:38, a fast tour of the app, with English subtitles and quiet music, no voice. Let it run (a word or two over it is fine); press → again when it ends.*
+Here is the mayor's question, answered in the app. *Press →: the recorded demo plays, 1:33, a fast tour of the app, with English subtitles and quiet music, no voice. Let it run (a word or two over it is fine); press → again when it ends.*
 
 *If the video does not play, say instead:* One: I ask the assistant the mayor's question: what data exist for Timiș? Every figure comes with its source, and where nothing exists, it says: not published. Two: the Lab, where forty-five point eight opens down to every statistic. Three: the county, on the map. Four: another country, scored live. Five: the mayor's page, ready to print.
 

@@ -15,7 +15,7 @@
     const h = document.createElement('div'); h.id = '__chap'; document.documentElement.appendChild(h);
   }
   window.__cap = (t, ch) => { mk(); document.getElementById('__cap').textContent = t || '';
-    const h = document.getElementById('__chap'); h.textContent = ch || ''; h.style.display = ch ? 'block' : 'none'; };
+    const h = document.getElementById('__chap'); h.textContent = ch || ''; h.style.display = ch ? 'block' : 'none'; document.getElementById('__cap').style.display = t ? '' : 'none'; };
   window.__ping = (el) => { if (!el) return; const r = el.getBoundingClientRect(); const d = document.createElement('div');
     d.className = '__ping'; d.style.left = (r.left + r.width / 2) + 'px'; d.style.top = (r.top + r.height / 2) + 'px';
     document.documentElement.appendChild(d); setTimeout(() => d.remove(), 1100); };

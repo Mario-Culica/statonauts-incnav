@@ -118,7 +118,7 @@ try:
         c.call("Page.startScreencast", format="jpeg", quality=88, maxWidth=W, maxHeight=H, everyNthFrame=1)
 
     def goto(page):
-        c.js("try{localStorage.setItem('sta-lang','en')}catch(e){}; 1")
+        c.js("try{localStorage.setItem('sta-lang','en'); localStorage.setItem('sta-theme','light')}catch(e){}; 1")
         while not c.events.empty(): c.events.get()
         c.call("Page.navigate", url=BASE + page)
         end = time.time() + 20
@@ -181,6 +181,16 @@ try:
             time.sleep(0.3); key_enter(); time.sleep(1.6)
             for _ in range(1):
                 c.js("(()=>{const L=document.querySelector('.sta-panel .sta-log'); const m=[...L.querySelectorAll('.sta-msg.bot')].pop(); if(m) L.scrollTo({top:m.offsetTop-L.offsetTop-8,behavior:'smooth'})})()"); time.sleep(1.4)
+        elif k == "pulse":
+            c.js("(()=>{const s=document.getElementById('acum'); scrollTo({top:s.getBoundingClientRect().top+scrollY-70,behavior:'smooth'})})()"); time.sleep(1.3)
+            c.js("(()=>{const b=document.getElementById('lpGo'); __ping(b); b.click()})()"); time.sleep(1.0)
+            c.js("(()=>{const r=[...document.querySelectorAll('#lpRows > *')]; const t=r[1]||r[0]; if(t) scrollTo({top:t.getBoundingClientRect().top+scrollY-96,behavior:'smooth'})})()")
+        elif k == "tour3d":
+            time.sleep(0.4)
+            c.js("(()=>{const b=[...document.querySelectorAll('button')].find(x=>/Dark theme/i.test((x.getAttribute('aria-label')||'')+(x.title||''))); if(b){__ping(b); b.click()}})()"); time.sleep(1.2)
+            c.js("(()=>{const b=document.getElementById('h3Tour'); __ping(b); b.click()})()")
+        elif k == "film":
+            c.js("(()=>{const v=document.getElementById('fvVideo'); v.scrollIntoView({block:'center'}); v.muted=true; try{v.currentTime=" + str(a[1]) + "}catch(e){}; v.play()})()")
         elif k == "map":
             time.sleep(0.5)
             c.js(f"(()=>{{const b=[...document.querySelectorAll('button')].find(x=>x.textContent.trim()==={json.dumps(a[1])}); __ping(b); b.click()}})()"); time.sleep(1.6)
@@ -274,7 +284,7 @@ try:
         ms = int(round(x * 1000)); return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"
     with open(os.path.join(OUT, "demo.srt"), "w", encoding="utf-8") as f:
         for i, cl in enumerate(clips):
-            end = clips[i + 1]["t"] - 0.05 if i + 1 < len(clips) else t_end - 1.0
+            end = clips[i + 1]["t"] - 0.05 if i + 1 < len(clips) else cl["t"] + cl["dur"]
             f.write(f"{i + 1}\n{ts(cl['t'])} --> {ts(end)}\n{cl['text']}\n\n")
     print("recorded", round(t_end, 1), "s,", len(frames), "frames")
 finally:

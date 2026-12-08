@@ -196,9 +196,9 @@ Pentru fiecare slide: **când** (cronometru, ritm de ~130 de cuvinte pe minut, c
 
 **Cum:** Patru roluri, ca o echipă: agent, scanner, asistent, om. „A person always has the last word” rar. Ultima frază face trecerea la demo: vorbitorul 3 preia.
 
-### 17 · Demo · 8:17–10:00 · vorbitorul 3
+### 17 · Demo · 8:17–9:55 · vorbitorul 3
 
-**Apeși:** → o dată: pornește demo-ul înregistrat (1:38, tur rapid prin aplicație, subtitrări în engleză și muzică în surdină, fără voce), peste slide. Când se termină, → încă o dată îl închide și treci mai departe.
+**Apeși:** → o dată: pornește demo-ul înregistrat (1:33, tur rapid prin aplicație, subtitrări în engleză și muzică în surdină, fără voce), peste slide. Când se termină, → încă o dată îl închide și treci mai departe.
 
 **Spui:**
 
@@ -292,7 +292,7 @@ Apoi lași videoul să ruleze: subtitrările spun tot. Poți adăuga un cuvânt-
 **Cum:** Spune titlul rar, cu pauză între cele două propoziții. „Thank you.” Apoi nu mai adăuga nimic. Lasă slide-ul pe ecran la întrebări.
 
 
-**Total estimat: 12:34** (cu videoul demo, care ține ~1:43 cu fraza de intrare, ~12:46; orele de la slide-urile 18–25 sunt cele de dinainte de video, deci adăugați ~12 s). Dacă la repetiție treceți de 13:30, scurtați slide-ul 5 (variantele respinse); dacă la 10:30 abia ați terminat demo-ul, săriți slide-urile 18–19.
+**Total estimat: 12:34** (cu videoul demo, care ține ~1:38 cu fraza de intrare, ~12:41; orele de la slide-urile 18–25 sunt cele de dinainte de video, deci adăugați ~7 s). Dacă la repetiție treceți de 13:30, scurtați slide-ul 5 (variantele respinse); dacă la 10:30 abia ați terminat demo-ul, săriți slide-urile 18–19.
 
 
 ## Frazele de ținut minte

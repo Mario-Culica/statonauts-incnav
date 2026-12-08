@@ -1,63 +1,55 @@
 1
-00:00:00,000 --> 00:00:06,996
-3D map: pick a layer, type a county, and the map flies there with the figure and its source.
+00:00:00,000 --> 00:00:08,505
+Live: one click asks Eurostat and data.gov.ro, straight from your browser, for the newest figures.
 
 2
-00:00:07,046 --> 00:00:11,500
-Key figures, each with its source and its small print. Search any of them.
+00:00:08,555 --> 00:00:17,538
+Romania in 3D, in dark mode: the guided tour flies from county to county.
 
 3
-00:00:11,550 --> 00:00:19,549
+00:00:17,588 --> 00:00:25,590
 Ask in plain words, by text or voice. Answers come only from checked data, with sources.
 
 4
-00:00:19,599 --> 00:00:25,584
+00:00:25,640 --> 00:00:31,615
 The Lab simulator: tick the proposals and watch the score move live.
 
 5
-00:00:25,634 --> 00:00:32,125
+00:00:31,665 --> 00:00:38,159
 Scenario studio: plan each proposal year by year to 2030, and share the plan as a link.
 
 6
-00:00:32,175 --> 00:00:37,708
+00:00:38,209 --> 00:00:43,743
 Compare countries and scenarios side by side, on the same rules.
 
 7
-00:00:37,758 --> 00:00:43,753
+00:00:43,793 --> 00:00:49,782
 Explorer: every county, every layer, national sources against international ones.
 
 8
-00:00:43,803 --> 00:00:49,336
+00:00:49,832 --> 00:00:55,356
 Daily observatory: every morning it checks the sources and logs what changed.
 
 9
-00:00:49,386 --> 00:00:54,995
+00:00:55,406 --> 00:01:00,897
 The full analysis: every chart and every statistical test, with its limits.
 
 10
-00:00:55,045 --> 00:01:00,525
-What is produced against what reaches people, and how to protect them without losing detail.
-
-11
-00:01:00,575 --> 00:01:06,027
+00:01:00,947 --> 00:01:06,400
 The mayor's page: pick the reader and the county, print it or save it as PDF.
 
-12
-00:01:06,077 --> 00:01:13,280
+11
+00:01:06,450 --> 00:01:13,652
 One click, and the same page is in Ukrainian.
 
-13
-00:01:13,330 --> 00:01:20,817
+12
+00:01:13,702 --> 00:01:21,198
 The coding sheet: change one answer and the score recomputes as you type.
 
-14
-00:01:20,867 --> 00:01:26,386
+13
+00:01:21,248 --> 00:01:26,769
 Every code links to its evidence. Search the library of sources.
 
-15
-00:01:26,436 --> 00:01:31,934
+14
+00:01:26,819 --> 00:01:31,319
 Reproduction: rerun every score in your own browser, nothing to install.
-
-16
-00:01:31,984 --> 00:01:36,603
-English, Romanian and Ukrainian. Light or dark. Works offline.

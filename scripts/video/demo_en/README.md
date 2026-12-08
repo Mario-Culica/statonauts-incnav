@@ -1,12 +1,13 @@
-# English demo video (pre-recorded, 1:38)
+# English demo video (pre-recorded, 1:33)
 
 `media/video/Statonauts_demo_EN.mp4` with burned-in English subtitles and barely audible background music (no voice),
 plus `media/video/Statonauts_demo_EN.srt`. It plays on slide 17 of `deck/pitch-scurt-final` (press →).
 
-A fast tour of what the app does, a few seconds per screen: the 3D map, key figures, the AI assistant comparing two
-counties, the Lab simulator, the scenario studio, the comparator, the Explorer, the daily observatory, the full analysis,
-information and privacy, the mayor's one-page brief in English and Ukrainian, the coding sheet, the evidence library,
-the in-browser reproduction, and the three languages with light and dark themes.
+A fast tour of what the app does, a few seconds per screen: the live check of Eurostat from the browser, the 3D map's
+guided tour in dark mode, the AI assistant comparing two counties, the Lab simulator, the scenario studio, the
+comparator, the Explorer, the daily observatory, the full analysis, the mayor's one-page brief in English and
+Ukrainian, the coding sheet, the evidence library and the in-browser reproduction. It ends on the reproduction
+result (all checks passed), which leads into slide 18.
 
 Music: composed algorithmically by `muzica_demo.py` (numpy only, no third-party material), mixed quietly (about -44 dBFS RMS). Every figure was read from the running app on 8 Dec 2026.
 
@@ -14,7 +15,7 @@ Rebuild on a Mac with Google Chrome, with the local server running on port 8770 
 
 ```
 python3 scripts/video/demo_en/rec.py /tmp/demo_out
-python3 scripts/video/demo_en/muzica_demo.py 98 /tmp/demo_out/music.wav
+python3 scripts/video/demo_en/muzica_demo.py 93 /tmp/demo_out/music.wav
 swift scripts/video/demo_en/enc.swift /tmp/demo_out media/video/Statonauts_demo_EN.mp4 /tmp/demo_out/music.wav
 ```
 

@@ -1,12 +1,12 @@
 # English demo of the Statonauts app for slide 17 of the pitch: a fast tour of what the app does.
 # No voice, short subtitles, very quiet music. Each step: (chapter label, page, subtitle, seconds on screen, action).
 SCENE = [
+    ("Live", "index.html",
+     "Live: one click asks Eurostat and data.gov.ro, straight from your browser, for the newest figures.",
+     7.5, ("pulse",)),
     ("Romania in 3D", "harta3d.html",
-     "3D map: pick a layer, type a county, and the map flies there with the figure and its source.",
-     6.0, ("map", "Employment contracts", "Timiş")),
-    ("Key figures", "cifre.html",
-     "Key figures, each with its source and its small print. Search any of them.",
-     4.5, ("search_id", "kfSearch", "Ukrain")),
+     "Romania in 3D, in dark mode: the guided tour flies from county to county.",
+     8.0, ("tour3d",)),
     ("AI assistant", "cifre.html",
      "Ask in plain words, by text or voice. Answers come only from checked data, with sources.",
      7.0, ("ask", "Compare Timiș with Iași")),
@@ -28,9 +28,6 @@ SCENE = [
     ("Full analysis", "analiza.html",
      "The full analysis: every chart and every statistical test, with its limits.",
      4.5, ("glide", 2600, 3800)),
-    ("Information and privacy", "informatie.html",
-     "What is produced against what reaches people, and how to protect them without losing detail.",
-     4.5, ("glide", 1500, 3600)),
     ("The mayor's page", "raport.html",
      "The mayor's page: pick the reader and the county, print it or save it as PDF.",
      5.5, ("brief", "mayor", "timis")),
@@ -46,7 +43,4 @@ SCENE = [
     ("Reproduction", "reproducere.html",
      "Reproduction: rerun every score in your own browser, nothing to install.",
      4.5, ("run", "rpRun")),
-    ("Statonauts", "index.html",
-     "English, Romanian and Ukrainian. Light or dark. Works offline.",
-     4.0, ("dark",)),
 ]
