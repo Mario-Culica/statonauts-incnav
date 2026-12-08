@@ -66,7 +66,7 @@ Other pages:
 - `audit.html`: the scientific audit, run in the browser.
 - `recodare.html`: the form for the second human coder, with Cohen's kappa computed in the page.
 - `validare/`: the Human Validation Lab.
-- `deck/en/index.html` and `deck/ro/index.html`: the pitch in English and Romanian, with speaker notes.
+- `deck/pitch-scurt-final/index.html`: the final pitch (15 minutes), with speaker notes; `deck/pitch-10min/index.html`: the 10-minute version. Earlier decks: `deck/en/`, `deck/ro/`, `deck/wow/`.
 
 ## Reproducing the results
 
