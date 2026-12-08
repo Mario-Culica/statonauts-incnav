@@ -101,6 +101,7 @@ Regula corectată (`analysis/data_use_rules.py`) se potrivește cu codarea manua
 P1 = 2 din 5 = 40%; P2 = 1 din 5 = 20%. Lista trebuie completată cu anchetele INS (forța de muncă, EU-SILC) după verificarea chestionarelor; nu am inclus ce nu am verificat.
 
 **Date colectate, dar nepublicate (dovezi pentru Production și Dissemination împreună):**
+- Date de anchetă despre refugiații din România se produc, dar de actori internaționali: UNHCR Microdata Library listează 16 anchete (2022–2024, acces licențiat), niciuna făcută de o instituție publică română. Indicatorul pe anchete numără doar anchetele naționale, deci acestea nu intră.
 - INS numără persoanele cu protecție temporară în populația rezidentă, dar nu publică câte sunt (nota metodologică, 1.01.2025).
 - DGASPC Sector 1 raportează lunar despre copiii refugiați din Ucraina aflați în protecție specială și despre ucrainenii cu certificat de handicap; la nivel național ambele rămân nepublicate (raportul de activitate 2025, p. 32–33).
 

@@ -2,6 +2,12 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 45.8, after the source check of 3 December and the human check of 6 December 2026.*
 
+## 2026-12-08 · UNHCR portal, SEIS dashboard and Microdata Library as context sources
+- Three UNHCR links shared by the organisers are now listed wherever sources are: the Operational Data Portal page for Romania, the SEIS 2025 dashboard and the UNHCR Microdata Library. The first two were already used; the Microdata Library is new.
+- The Microdata Library lists 16 survey datasets on refugees in Romania (5 Romania only, 11 regional; 2022–2024), all with licensed access, none from a Romanian public body (`cod/registru_surse.md`). One sentence added to the channel diagnostic: survey data on Romania also sit abroad.
+- Updated: dimension card (EN, RO), extended cards, full analysis (EN, RO), replication guides (EN, RO), jury defence (question 54; RO question 74), indicator metadata, scoring matrix (EN, RO), jury guide (EN, RO), bonus extension (Data Production; EN, RO), `docs/incnav_data_dissemination_*.md`, `SURSE.md`, `metodologie.html`, `explorator.html`, `juriu.html`, a new assistant answer on microdata (`assistant.js`), the pitch guides' likely questions, a 10-minute human check in `HUMAN_TASKS_START_HERE*.md`; the complete project book rebuilt; fingerprints updated in `data/provenance.json`.
+- No score changed: the score counts national releases only.
+
 ## 2026-12-07 · Task V and P locked by Annotator A; figure fixes
 - Human Validation Lab: Annotator A has locked tasks V (108 per-statistic codes for Romania) and P (50 Bulgaria–Poland codes), after task E. Only counts are shared (`validare/rezultate/progres.json`); the answers stay out of git until Annotator B locks the same tasks. Team split: A and B code E, V, P; C codes A, then R, Q, K, U, B, and adjudicates.
 - The chance that Romania reaches 50 is 0.34 (66% of Monte Carlo runs below 50) after the 6 Dec correction; decks, rehearsal notes and analysis updated.

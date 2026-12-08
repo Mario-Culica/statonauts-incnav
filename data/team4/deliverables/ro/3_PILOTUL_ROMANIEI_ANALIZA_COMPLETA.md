@@ -158,7 +158,7 @@ Comparația folosește aceleași 20.000 de scenarii simulate pentru toate trei �
 
 ### 5.6 Lângă scor: diagnosticul și protecția
 
-Diagnosticul explică unde sunt golurile. Când aceleași 13 statistici sunt judecate prin canalul național (site-urile și fișierele instituțiilor românești), obțin 49; prin canalul internațional (Eurostat, UNHCR) obțin 66. Diferența e de 17 puncte, și între 15 și 41 în rulările de sensibilitate (`analysis/v2/diagnostic_channel_RO.json`). Un utilizator află deci mai multe despre România de la Eurostat și UNHCR decât din surse românești. Niciuna dintre cele 8 statistici publicate național nu e disponibilă în ucraineană sau engleză (diagnosticul C5).
+Diagnosticul explică unde sunt golurile. Când aceleași 13 statistici sunt judecate prin canalul național (site-urile și fișierele instituțiilor românești), obțin 49; prin canalul internațional (Eurostat, UNHCR) obțin 66. Diferența e de 17 puncte, și între 15 și 41 în rulările de sensibilitate (`analysis/v2/diagnostic_channel_RO.json`). Un utilizator află deci mai multe despre România de la Eurostat și UNHCR decât din surse românești. La fel și cu microdatele de anchetă: UNHCR Microdata Library listează 16 seturi despre refugiații din România (2022–2024, toate cu acces licențiat), și niciunul nu vine de la o instituție publică română (`cod/registru_surse.md`, citit pe 8 decembrie 2026). Niciuna dintre cele 8 statistici publicate național nu e disponibilă în ucraineană sau engleză (diagnosticul C5).
 
 Semnalul „do no harm” e ridicat: 34 dintre cele 42 de celule nenule din foaia de azil IGI conțin 1–4 persoane (81%, IÎ 95% 67–90%), fără rotunjire sau suprimare.
 

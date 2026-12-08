@@ -8,7 +8,7 @@
 
 **Fundament și valoare adăugată:** ODIN (elementele de deschidere, scala 0–100, nepublicat = 0 peste tot), SPI pilonul 2, GSBPM faza 7, EGRISS IRRS/IROSS, periodicitățile cerute (Reg. 862/2007, 2020/851). Adaugă acoperirea pe grupurile EGRISS, verificarea că metadatele sunt *corecte*, nu doar prezente (D5), și un semnal de protecție pentru celulele mici. I1 și I2 urmează indicatorii ilustrativi din Background paper; I3 răspunde întrebărilor din Task Outline „cât de des” și „cât de detaliat”.
 
-**Surse de date:** INS Tempo, recensământul 2021, IGI și data.gov.ro, ANOFM, Ministerul Educației, Eurostat, API-ul UNHCR; numai surse publice, registru de dovezi cu 333 de înregistrări.
+**Surse de date:** INS Tempo, recensământul 2021, IGI și data.gov.ro, ANOFM, Ministerul Educației, Eurostat, API-ul UNHCR; ca context, portalul operațional UNHCR, tabloul SEIS și UNHCR Microdata Library; numai surse publice, registru de dovezi cu 333 de înregistrări.
 
 **Scorare (metodologia v2.2, 1 dec. 2026; păstrate: v1 49,8, v2 45,7, v2.1 43,7):** un defect se notează într-o singură componentă. Numitorul e de 6 statistici, deci a publica mai mult nu scade niciodată scorul. Fiecare publicare primește credit pentru partea din populație pe care o acoperă. Necunoscut ≠ 0: ia valoarea 0,5, cu limitele raportate. Scorul dimensiunii = media celor 3 indicatori. Categorii: foarte ridicat ≥ 75, ridicat 50–74,9, scăzut 25–49,9, foarte scăzut < 25.
 
@@ -31,6 +31,6 @@
 
 - **Ce îl trage în jos:** deciziile sunt publicate o dată în 8 trimestre cerute, ca PDF, la circa 105 zile după an. Apatrizii apar o dată pe an în INS TEMPO (POP105B), fără o dată de publicare sau o licență confirmate. Fișierul structurat de azil acoperă 38,5% din solicitanți; cel de protecție temporară numără permise, nu stocul.
 - **Dovezi-cheie:** fișierul deschis de azil acoperă doar ucrainenii, fără să o spună; protecția temporară e „cumulat” la IGI și „stoc” la Eurostat; apatrizi: 61 (recensământ) față de 297 (INS către Eurostat).
-- **Diagnostic:** canalul național 49, cel internațional 66; 0 din 8 statistici publicate național (din 13 în diagnostic) în ucraineană sau engleză.
+- **Diagnostic:** canalul național 49, cel internațional 66; UNHCR Microdata Library are 16 seturi de anchetă despre România (2022–2024, acces licențiat), niciunul de la o instituție publică română; 0 din 8 statistici publicate național (din 13 în diagnostic) în ucraineană sau engleză.
 - **Test de transferabilitate (preliminar, asistat de AI):** Bulgaria 43,0, Polonia 68,3; Polonia e peste ambele, România și Bulgaria nu se ordonează (diferența +2,8, interval 90%: −10,3 până la 18,6).
 - **Calea de politici:** 18 propuneri, fiecare cu cine acționează: 45,8 → 87,0 (12) → 93,4 (14) → 100 (18).

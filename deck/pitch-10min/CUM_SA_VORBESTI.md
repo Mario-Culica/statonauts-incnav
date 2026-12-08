@@ -1,0 +1,278 @@
+# Cum vorbiți pitch-ul de 10 minute · Statonauts · 22 slide-uri
+
+Pitch: `deck/pitch-10min/index.html` · 22 slide-uri · total estimat **8:10**, cu demo, din 10 minute.
+
+E aceeași poveste ca în varianta de 15 minute, strânsă: am scos slide-urile despre oameni (226.000), protecția datelor și dovezile sistemului, și am scurtat fiecare text. Dacă juriul întreabă de ele, sunt în răspunsurile de la final.
+
+## Firul poveștii
+
+Un singur număr: câți copii cu protecție temporară trăiesc în județul Timiș. Se naște la Timișoara, pleacă la București și la Eurostat, acasă nu se mai întoarce.
+
+1. **Un singur număr** (1–3) · 2. **Cum măsurăm** (4–9) · 3. **Unde se duce numărul** (10–13) · 4. **Ce am construit** (14–18) · 5. **Drumul spre casă** (19–22)
+
+**Vorbitori:** 1 = slide-urile 1–9 · 2 = 10–14 · 3 = 15–22. **Taste:** → următor · ← înapoi · **S** note · **Esc** înapoi la slide.
+
+
+## Capitolul 1 · Un singur număr
+
+### 1 · Cover · 0:00–0:21 · vorbitorul 1
+
+**Apeși:** Slide-ul e deja pe ecran când începeți.
+
+**Spui:**
+
+> This is the story of one number: about Romania, the people who fled to it, and the statistics that count them. We are the Statonauts, Team 4, and we worked on IncNav's Data Dissemination: not whether people are counted, but whether those numbers ever come home.
+
+**Cum:** Calm, ca pe o poveste. Pauză scurtă după „one number”.
+
+### 2 · One real question · 0:21–1:01 · vorbitorul 1
+
+**Apeși:** → o dată; cele cinci surse apar pe rând, ultima e „Not published”.
+
+**Spui:**
+
+> It starts in Timișoara. A school has to plan its places, and the mayor needs one number: how many children under temporary protection live in the county? The mayor asks the immigration authority, the open-data portal, the employment agency, Eurostat, UNHCR. Five doors, five near-misses. Yet every permit is issued in a county office, in Timișoara itself. The number is born a few streets away, and it never comes back.
+
+**Cum:** Povestește, nu enumera. Ultima frază pe ton mai jos, apoi o secundă de tăcere.
+
+### 3 · Where the number goes · 1:01–1:29 · vorbitorul 1
+
+**Apeși:** → o dată: apare întrebarea. Încă un click: inelul se umple la 45.8.
+
+**Spui:**
+
+> So where does it go? To Bucharest, then to Eurostat in Luxembourg. Romania's statistics programme says it plainly: these figures exist for transmission to Eurostat. We measured how much makes the trip back. Out of a hundred, Romania scores forty-five point eight. In IncNav's bands, that is low.
+
+**Cum:** Click pe „We measured how much makes the trip back”. Când inelul se umple: „Forty-five… point eight.” Pauză. „Low.”
+
+
+## Capitolul 2 · Cum măsurăm
+
+### 4 · How we chose the indicators · 1:29–2:04 · vorbitorul 1
+
+**Apeși:** → o dată; săgețile se desenează rând cu rând.
+
+**Spui:**
+
+> We did not invent a ruler. We took IncNav's own definition of dissemination, timely, accessible, documented, disaggregated and confidential, and turned each word into a check. Can you find it at home? Indicator one. Can you open it, see who it counts, and does it match Eurostat? Indicator two. Does it arrive on time, with the detail a mayor needs? Indicator three. Protecting people never costs points.
+
+**Cum:** „We did not invent a ruler” apăsat. Cele trei întrebări le spui ca întrebări, cu mâna pe diagramă.
+
+### 5 · How 45.8 is computed · 2:04–2:24 · vorbitorul 1
+
+**Apeși:** → o dată; cele trei cifre cad și se adună în 45.8.
+
+**Spui:**
+
+> For Romania: finding the numbers, seventy-seven. Opening and understanding them, thirty-seven. Getting them on time and in detail, twenty-four: decisions come once a year, in a PDF. The average is forty-five point eight.
+
+**Cum:** Fiecare cifră când apare. Pe „twenty-four” încetinește: acolo e problema.
+
+### 6 · The six statistics · 2:24–2:46 · vorbitorul 1
+
+**Apeși:** → o dată; cardul „Not published” tremură.
+
+**Spui:**
+
+> We check the same six statistics in every country, taken from the international recommendations, so no country is judged only on what it chooses to show. Pending asylum applications: produced every month, sent to Eurostat every month, never published in Romania.
+
+**Cum:** Arată cardul portocaliu. „Produced… sent… never published”, trei bătăi.
+
+### 7 · Six rules · 2:46–3:09 · vorbitorul 1
+
+**Apeși:** → o dată; numerele 1–6 apar pe rând.
+
+**Spui:**
+
+> Could a country game this? Six rules say no. Publishing more never lowers the score. A file about some of the people earns only part of the points: the open asylum file covers thirty-eight percent of applicants, so it earns thirty-eight percent. And what we do not know counts as half.
+
+**Cum:** Ritm alert. Accent pe „never lowers the score” și pe 38%.
+
+### 8 · Did our choices decide the result? · 3:09–3:27 · vorbitorul 1
+
+**Apeși:** → o dată; punctul aleargă pe scală.
+
+**Spui:**
+
+> Then we tried to prove ourselves wrong, with twenty thousand different weightings. Romania stays below fifty in sixty-six percent of them. Only the weights really move the score, and every choice is written down.
+
+**Cum:** „We tried to prove ourselves wrong” cu un mic zâmbet. Accent pe „sixty-six percent”.
+
+### 9 · Limitations · 3:27–3:50 · vorbitorul 1
+
+**Apeși:** → o dată; bara se umple, apoi apar limitările.
+
+**Spui:**
+
+> What we cannot claim yet: the exact decimal. The codes were gathered with AI help; one of us re-checked them blind, and a second check is being compared. The six statistics are our choice, Bulgaria and Poland are preliminary, and this is a test of the method, not a verdict on Romania.
+
+**Cum:** Fără ton de scuză. Ultima frază rar, apoi predai vorbitorului 2.
+
+
+## Capitolul 3 · Unde se duce numărul
+
+### 10 · Two doors · 3:50–4:11 · vorbitorul 2
+
+**Apeși:** → o dată; barele cresc.
+
+**Spui:**
+
+> Back to our number, and its two doors. The same thirteen statistics, scored twice: through the Romanian door, a mayor sees forty-nine; through Luxembourg, an analyst sees sixty-six. The data are not missing. They leave the country before they reach home.
+
+**Cum:** „Back to our number” ca pe o reîntoarcere. Arată bara portocalie pe 49, cea verde pe 66.
+
+### 11 · What survives the trip · 4:11–4:25 · vorbitorul 2
+
+**Apeși:** → o dată; punctele portocalii rămân aprinse.
+
+**Spui:**
+
+> Of the full asylum table Romania sends to Eurostat, two percent reaches the Romanian public, and one percent in a form you can find and reuse.
+
+**Cum:** Accent pe „two percent”. Arată punctele portocalii rămase aprinse.
+
+### 12 · The number that came home wrong · 4:25–4:49 · vorbitorul 2
+
+**Apeși:** → o dată; liniile se desenează, apare alarma roșie.
+
+**Spui:**
+
+> And what comes home can be wrong. The open file called asylum applications counted only Ukrainians: read as the total, it misses ninety-seven percent. In July 2026 it switched without warning, and our daily watch catches it in the same month.
+
+**Cum:** Așteaptă alarma, apoi „ninety-seven percent”, rar.
+
+### 13 · Home, in the wrong language · 4:49–5:05 · vorbitorul 2
+
+**Apeși:** → o dată; contorul scade la 0, apare telefonul.
+
+**Spui:**
+
+> It also comes home in Romanian only. Not one national statistic exists in Ukrainian or English. So we built the page ourselves, in Ukrainian, with the help lines.
+
+**Cum:** Ton cald. Arată telefonul pe „we built the page ourselves”.
+
+
+## Capitolul 4 · Ce am construit
+
+### 14 · AI, with a person deciding · 5:05–5:28 · vorbitorul 2
+
+**Apeși:** → o dată; cele patru roluri apar pe rând.
+
+**Spui:**
+
+> To follow thousands of numbers, an AI agent proposes every code with a link to the evidence, and a person has the last word. It matters: coding blind, one of us agreed with the AI seven times in ten, and caught the one error that moved the score. Let me take the mayor's question to the app.
+
+**Cum:** „A person has the last word” rar. Ultima frază face trecerea: vorbitorul 3 preia.
+
+### 15 · Live demo · 5:28–6:31 · vorbitorul 3
+
+**Apeși:** → pentru ecranele 1, 2 și 4 (asistentul, Lab-ul, altă țară). Click pe ecran îl deschide live; Esc revine. Maximum 15 s pe pagină.
+
+**Spui:**
+
+> One: the assistant answers the mayor: what data exist for Timiș? Every figure has its source; where nothing exists, it says not published. Two: the Lab, where forty-five point eight opens down to every statistic. Three: another country, scored live.
+
+**Cum:** Ai ~60 s, nu mai mult. Dacă o pagină se încarcă greu, nu aștepta: povestește ecranul și mergi mai departe.
+
+### 16 · Any country · 6:31–6:47 · vorbitorul 3
+
+**Apeși:** → o dată; barele cresc.
+
+**Spui:**
+
+> And it is not only Romanian. Same Eurostat data: Romania forty-five point eight, Bulgaria forty-three, Poland sixty-eight. The difference is what each one publishes at home.
+
+**Cum:** Cele trei cifre pe rând, arătând barele.
+
+### 17 · Feasible · 6:47–7:00 · vorbitorul 3
+
+**Apeși:** → o dată; cifrele cresc.
+
+**Spui:**
+
+> A new country takes one person two and a half to four hours, with public sources only, a form and a guide, and a second person to check.
+
+**Cum:** Scurt și sigur: „two and a half to four hours”.
+
+### 18 · Bonus · 7:00–7:14 · vorbitorul 3
+
+**Apeși:** → o dată; cifrele cresc.
+
+**Spui:**
+
+> The tools reach beyond dissemination. On Data Use in Romania, of twenty-four statistical statements in policy documents, only four name a public source.
+
+**Cum:** Spune că e un pas dincolo de dimensiunea noastră. „only four” e cifra.
+
+
+## Capitolul 5 · Drumul spre casă
+
+### 19 · The path · 7:14–7:29 · vorbitorul 3
+
+**Apeși:** → o dată; punctul aleargă pe drum de la 45,8 la 87.
+
+**Spui:**
+
+> What would bring the number home? Twelve of our eighteen proposals take Romania from forty-five point eight to eighty-seven, and eleven of them use data the state already holds.
+
+**Cum:** Încet. Urmărește drumul cu mâna. Accent pe „data the state already holds”.
+
+### 20 · What we ask · 7:29–7:46 · vorbitorul 3
+
+**Apeși:** → o dată; cele trei carduri se întorc pe rând.
+
+**Spui:**
+
+> It starts with three decisions. A monthly table with a release date. Temporary protection by county, rounded to five. And publish at home what already goes to Eurostat, with a summary in Ukrainian.
+
+**Cum:** ÎNCETINEȘTE. Numără pe degete, pauză după fiecare.
+
+### 21 · Monday · 7:46–8:03 · vorbitorul 3
+
+**Apeși:** → o dată; harta se umple de la Timișoara.
+
+**Spui:**
+
+> The day counties are published, this map goes from zero to forty-two. And in Timișoara, the mayor finally gets the number.
+
+**Cum:** Prima frază, apoi TACI cât se umple harta. Finalul rar.
+
+### 22 · Close · 8:03–8:10 · vorbitorul 3
+
+**Apeși:** → o dată.
+
+**Spui:**
+
+> The data exist. They just need to reach home. Thank you.
+
+**Cum:** Rar, cu pauză între propoziții. Nimic după „Thank you”.
+
+
+**Total estimat: 8:10.** Rezerva e mică: dacă la demo ceasul trece de 6:30, sari direct la slide-ul 16 (Any country).
+
+
+## Frazele de ținut minte
+
+- „This is the story of one number.”
+- „The number is born a few streets away, and it never comes back.”
+- „We did not invent a ruler.”
+- „Through the Romanian door, a mayor sees forty-nine. Through Luxembourg, sixty-six.”
+- „The data exist. They just need to reach home.”
+
+## Întrebările probabile (răspuns în două fraze)
+
+| Întrebare | Răspuns |
+|---|---|
+| Where do the component scores come from? | From a coding sheet: for each of the six statistics, is it published, in what format, how late, with which breakdowns, each code with a link to the evidence. Fixed rules turn the codes into 0–100; for example, 5 of 6 statistics are published, so availability is 83.3. |
+| Who checked the codes? | AI proposed them with a link to the evidence. One of us re-coded the 42 component codes blind: 71% agreement (κ 0.63), and the one error found raised Romania from 42.5 to 45.8. A second team member has coded the same items independently; the agreement between the two is being computed. |
+| Doesn't publishing more put people at risk? | Almost 44% of the 2025 applicants sit in groups of one to four. Hiding only the groups under five protects the same people and keeps 99% of the detail, so protection is not a reason to publish less. |
+| Why these weights and bands? | Equal weights, because weights are a value judgement; we tested 20,000 others and Romania stays below fifty in 66%. The bands are IncNav's: very low under 25, low 25 to 50, high 50 to 75, very high 75 and over. |
+| How do you know the system works? | On the cases we built it with, our checker named 24 of 24 real data problems; simply comparing numbers got one. It runs every day, and 31 countries are recomputed from Eurostat and UNHCR. |
+| Is this an official assessment? | No. It is a test of the method, as the brief asks. |
+| Did you use UNHCR's own data? | Yes, as context: the portal's dashboards and the SEIS survey. UNHCR's Microdata Library has 16 survey datasets on Romania, none from the Romanian state, so even the survey data live abroad. They do not change the score, which counts national releases only. |
+
+## Cum repetați
+
+1. O dată cu textul în mână.
+2. De două ori doar cu notele (S) și cronometrul. Ținta: sub 9:30, ca să rămână rezervă.
+3. Demo-ul separat, de trei ori, până intră sigur în 60 de secunde.

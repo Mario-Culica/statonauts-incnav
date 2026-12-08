@@ -101,6 +101,7 @@ The corrected rule (`analysis/data_use_rules.py`) matches the hand coding on tha
 P1 = 2 of 5 = 40%; P2 = 1 of 5 = 20% (superseded; see §6.2). The list must still be completed with INS surveys (labour force survey, EU-SILC) once their questionnaires are checked; we did not include what we did not verify.
 
 **Data collected but not released (evidence for Production and Dissemination together):**
+- Survey data on refugees in Romania are produced, but by international actors: the UNHCR Microdata Library lists 16 surveys (2022–2024, licensed access), none run by a Romanian public body. P-SURV counts national surveys only, so they do not enter it.
 - INS counts temporary protection holders in the resident population but does not publish how many (methodological note, 1.01.2025).
 - DGASPC Sector 1 reports monthly on refugee children from Ukraine in special protection and on Ukrainians with a disability certificate; nationally both remain unpublished (2025 activity report, p. 32–33).
 

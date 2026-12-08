@@ -68,6 +68,8 @@ Datele brute sunt extrageri SDMX-CSV de la Eurostat, PDF-uri și fișiere XLSX a
 | Demografia UNHCR | `https://api.unhcr.org/population/v1/demographics/?coa=ROM&yearFrom=2022&yearTo=2026` |
 | Eurostat, toate țările (H2) | `.../data/MIGR_ASYTPSM/M.PER.TOTAL.T.TOTAL.?format=SDMX-CSV&startPeriod=2022-03` și la fel pentru MIGR_ASYTPFM |
 | Portalul național de date deschise (CKAN) | `https://data.gov.ro/api/3/action/package_search?fq=organization:inspectoratul-general-pentru-imigrari&rows=200` |
+| Portalul operațional UNHCR (context) | `https://data.unhcr.org/en/situations/ukraine/location/10782` (pagina României; trimite la tabloul protecției temporare, cu permise pe județe, și la tabloul SEIS 2025). Nu se notează |
+| UNHCR Microdata Library (context) | `https://microdata.unhcr.org/index.php/catalog/EURO/?page=1&country%5B%5D=179&ps=15&repo=EURO` (filtrul de țară România: 16 seturi de anchetă, 2022–2024, acces licențiat; notați lista, tipul de acces și producătorul fiecăruia). Nu se notează; intră în diagnosticul pe canale |
 | UNHCR Refugee Data Finder | `https://api.unhcr.org/population/v1/population/?yearFrom=2016&yearTo=2026&coa=ROM` (codul UNHCR e **ROM**, nu codul ISO ROU); și `asylum-applications/`, `asylum-decisions/` cu `coo_all=true` |
 | Recensământul INS 2021 | `https://www.recensamantromania.ro/wp-content/uploads/2023/05/Tabel-1.18.xls` (populația rezidentă după cetățenie; coloana „Apatrid” = apatrizi) |
 | Portalul european de date (între țări) | `https://data.europa.eu/api/hub/search/search?q=asylum OR refugee OR refugees OR "temporary protection" OR stateless OR "international protection" OR "displaced"&filter=dataset&limit=100&page=N` (întoarce scorul MQA oficial pentru fiecare set de date) |
@@ -182,7 +184,7 @@ Un singur scor ascunde cât depinde de alegerile noastre. Pentru analiza incerti
 
 ### Diagnosticul (în afara scorului)
 
-Diagnosticul are două părți. Partea de **canal** (C1–C4) pune aceleași întrebări despre 13 statistici de două ori, o dată pentru canalul național și o dată pentru cel internațional, ca să arate dacă un utilizator află mai mult din surse naționale sau internaționale; se calculează în `explorator.html` (România: 49 față de 66; `analysis/v2/diagnostic_channel_RO.json`). Partea de **limbă** (C5) numără câte statistici publicate național sunt disponibile în limbile principalelor grupuri strămutate (România: 0 din 8 în ucraineană sau engleză).
+Diagnosticul are două părți. Partea de **canal** (C1–C4) pune aceleași întrebări despre 13 statistici de două ori, o dată pentru canalul național și o dată pentru cel internațional, ca să arate dacă un utilizator află mai mult din surse naționale sau internaționale; se calculează în `explorator.html` (România: 49 față de 66; `analysis/v2/diagnostic_channel_RO.json`). Notați și dacă microdatele de anchetă despre țară stau doar la o organizație internațională (pentru România: 16 seturi în UNHCR Microdata Library, niciunul de la o instituție publică română). Partea de **limbă** (C5) numără câte statistici publicate național sunt disponibile în limbile principalelor grupuri strămutate (România: 0 din 8 în ucraineană sau engleză).
 
 ## C. Actualizarea datelor pentru o ediție ulterioară
 

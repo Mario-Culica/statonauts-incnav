@@ -68,6 +68,8 @@ The raw inputs are Eurostat SDMX-CSV extracts, IGI PDFs and XLSX files, the data
 | UNHCR demographics | `https://api.unhcr.org/population/v1/demographics/?coa=ROM&yearFrom=2022&yearTo=2026` |
 | Eurostat, all countries (H2) | `.../data/MIGR_ASYTPSM/M.PER.TOTAL.T.TOTAL.?format=SDMX-CSV&startPeriod=2022-03` and the same for MIGR_ASYTPFM |
 | National open-data portal (CKAN) | `https://data.gov.ro/api/3/action/package_search?fq=organization:inspectoratul-general-pentru-imigrari&rows=200` |
+| UNHCR Operational Data Portal (context) | `https://data.unhcr.org/en/situations/ukraine/location/10782` (Romania page; links the temporary-protection dashboard, with permits by county, and the SEIS 2025 dashboard). Not scored |
+| UNHCR Microdata Library (context) | `https://microdata.unhcr.org/index.php/catalog/EURO/?page=1&country%5B%5D=179&ps=15&repo=EURO` (country filter Romania: 16 survey datasets, 2022–2024, licensed access; record the list, the access type and who produced each). Not scored; it feeds the channel diagnostic |
 | UNHCR Refugee Data Finder | `https://api.unhcr.org/population/v1/population/?yearFrom=2016&yearTo=2026&coa=ROM` (UNHCR code **ROM**, not the ISO code ROU); also `asylum-applications/`, `asylum-decisions/` with `coo_all=true` |
 | INS Census 2021 | `https://www.recensamantromania.ro/wp-content/uploads/2023/05/Tabel-1.18.xls` (resident population by citizenship; column “Apatrid” = stateless persons) |
 | European data portal (cross-country) | `https://data.europa.eu/api/hub/search/search?q=asylum OR refugee OR refugees OR "temporary protection" OR stateless OR "international protection" OR "displaced"&filter=dataset&limit=100&page=N` (returns the official MQA score per dataset) |
@@ -182,7 +184,7 @@ Before the result is reported, a second person should code the same cells blind 
 
 ### The diagnostic (outside the score)
 
-The diagnostic has two parts. The **channel** part (C1–C4) asks the same questions about 13 statistics twice, once for the national channel and once for the international one, to show whether a user learns more from national or from international sources; it is computed in `explorator.html` (Romania: 49 against 66; `analysis/v2/diagnostic_channel_RO.json`). The **language** part (C5) counts how many nationally published statistics are available in the languages of the main displaced groups (Romania: 0 of 8 in Ukrainian or English).
+The diagnostic has two parts. The **channel** part (C1–C4) asks the same questions about 13 statistics twice, once for the national channel and once for the international one, to show whether a user learns more from national or from international sources; it is computed in `explorator.html` (Romania: 49 against 66; `analysis/v2/diagnostic_channel_RO.json`). Also note whether survey microdata on the country sit only with an international body (for Romania: 16 datasets in the UNHCR Microdata Library, none from a Romanian public body). The **language** part (C5) counts how many nationally published statistics are available in the languages of the main displaced groups (Romania: 0 of 8 in Ukrainian or English).
 
 ## C. Refreshing the data for a later edition
 

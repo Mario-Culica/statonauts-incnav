@@ -109,6 +109,7 @@ The correct conclusion is an **observed** technical access problem, not a perman
 **`UNHCR/`**
 - RRP 2025–2026 Romania;
 - SEIS Romania 2024 and 2025, final reports.
+- Online only, not archived as files: the UNHCR Operational Data Portal page for Romania (https://data.unhcr.org/en/situations/ukraine/location/10782), the SEIS 2025 dashboard (Power BI) and the UNHCR Microdata Library list for Romania (https://microdata.unhcr.org/index.php/catalog/EURO/?page=1&country%5B%5D=179&ps=15&repo=EURO; 16 survey datasets, 2022–2024, all with licensed access, read on 8 December 2026). The microdata themselves were not requested.
 
 **`AIDA/`**: the country reports and the reports on temporary protection, for 2022, 2023, 2024 and 2025.
 

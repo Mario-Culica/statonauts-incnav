@@ -43,6 +43,7 @@ Canalele naționale sunt institutul de statistică (baza de date și recensămâ
 - INS TEMPO (1.939 de tabele) și recensământul 2021;
 - Eurostat SDMX (7 seturi, plus 31 de țări pentru comparație);
 - API-ul UNHCR Refugee Data Finder;
+- portalul operațional UNHCR (pagina României, tablourile despre protecția temporară și SEIS 2025) și UNHCR Microdata Library (16 seturi de anchetă despre România, 2022–2024, cu acces licențiat), ca context în afara scorului;
 - data.europa.eu (4.166 de înregistrări colectate, dintre care 1.278 de seturi relevante din 31 de țări);
 - un corpus de 116 documente (3.654 de pagini).
 

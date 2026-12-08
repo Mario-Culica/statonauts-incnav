@@ -159,7 +159,7 @@ The comparison uses the same 20,000 simulated scenarios for all three countries.
 
 ### 5.6 Beside the score: diagnostic and protection
 
-The diagnostic explains where the gaps are. When the same 13 statistics are judged through the national channel (the Romanian institutions' own websites and files), they score 49; through the international channel (Eurostat, UNHCR) they score 66. The gap is 17 points, and between 15 and 41 in the sensitivity runs (`analysis/v2/diagnostic_channel_RO.json`). A user therefore learns more about Romania from Eurostat and UNHCR than from Romanian sources. None of the 8 nationally published statistics is available in Ukrainian or English (diagnostic C5).
+The diagnostic explains where the gaps are. When the same 13 statistics are judged through the national channel (the Romanian institutions' own websites and files), they score 49; through the international channel (Eurostat, UNHCR) they score 66. The gap is 17 points, and between 15 and 41 in the sensitivity runs (`analysis/v2/diagnostic_channel_RO.json`). A user therefore learns more about Romania from Eurostat and UNHCR than from Romanian sources. The same holds for survey microdata: the UNHCR Microdata Library lists 16 datasets covering refugees in Romania (2022–2024, all under licensed access), and none of them comes from a Romanian public body (`cod/registru_surse.md`, read 8 December 2026). None of the 8 nationally published statistics is available in Ukrainian or English (diagnostic C5).
 
 The do-no-harm flag is raised: 34 of the 42 non-zero cells in the IGI asylum sheet hold 1–4 persons (81%, 95% CI 67–90%), without rounding or suppression.
 

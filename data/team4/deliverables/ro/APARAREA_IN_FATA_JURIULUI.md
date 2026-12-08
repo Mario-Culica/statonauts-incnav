@@ -1,4 +1,4 @@
-# Apărarea în fața juriului · 73 de întrebări
+# Apărarea în fața juriului · 74 de întrebări
 
 Fiecare răspuns dă replica scurtă (ce se spune), detaliul tehnic (dacă se insistă), fișierul cu dovezi și ce **nu** trebuie afirmat. Fișa rapidă e la final (o pagină).
 
@@ -116,6 +116,7 @@ Metoda curentă: **v2.2** (România 45,8; valorile din `analysis/v2/rezultate_v2
 | 71 | Benchmark-ul vostru detectează ce ați proiectat. | Parțial adevărat. Setul de test independent folosește alte țări, seed-uri, niveluri de zgomot și tipuri de scenarii, cu regulile înghețate: F1 0,98–0,99. Cele 27% alarme false din setul de dezvoltare veneau din testarea multiplă pe 58 de luni; regula lunară corectată a fost aleasă doar pe setul de dezvoltare. | `benchmark_independent.json` | idem, §6 | performanța pe defecte reale nevăzute |
 | 72 | E pragul 5 pentru celulele mici un standard? | Nu. E o convenție; agențiile folosesc 3, 5, 10, rotunjire sau zgomot. Semnalăm riscul contextual pe patru factori (celule mici, granularitate, combinații sensibile, diferențiere), în afara scorului. | H5 | idem, §2.5 | un prag universal |
 | 73 | Și persoanele strămutate intern? | S7 se adaugă unde există IDP (numitor 7), iar scorul pe nucleul de 6 se raportează pentru comparabilitate. Nu se aplică României, Bulgariei sau Poloniei. | test de proprietate | idem, §2.4 | — |
+| 74 | Ați folosit microdatele UNHCR, portalul operațional și tabloul SEIS? | Da, ca context, în afara scorului. Tabloul protecției temporare din portal dă permisele pe județe (date IGI), iar SEIS 2025 dă ocuparea, dizabilitatea și canalele de informare. Microdata Library listează 16 seturi de anchetă despre România (2022–2024), toate cu acces licențiat și niciunul de la o instituție publică română: și datele de anchetă stau în afara țării, ceea ce susține diagnosticul pe canale. | scorul numără doar publicările naționale, deci aceste surse nu îl pot crește sau scădea | `cod/registru_surse.md` (8 dec. 2026), `docs/incnav_data_dissemination_ro.md` | că am analizat microdatele: le-am listat, nu le-am cerut |
 
 ## Fișa rapidă (o pagină)
 

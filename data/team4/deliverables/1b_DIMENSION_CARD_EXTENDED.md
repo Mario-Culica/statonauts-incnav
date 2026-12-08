@@ -43,6 +43,7 @@ National channels are the statistics office (database and census), the producing
 - INS TEMPO (1,939 tables) and the 2021 Census;
 - Eurostat SDMX (7 datasets, plus 31 countries for comparison);
 - UNHCR Refugee Data Finder API;
+- UNHCR Operational Data Portal (Romania page and the temporary-protection and SEIS 2025 dashboards) and the UNHCR Microdata Library (16 licensed survey datasets on Romania, 2022–2024), as context outside the score;
 - data.europa.eu (4,166 harvested records, of which 1,278 are relevant datasets from 31 countries);
 - a corpus of 116 documents (3,654 pages).
 

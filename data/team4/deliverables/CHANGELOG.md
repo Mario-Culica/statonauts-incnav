@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-08 · Portalul UNHCR, tabloul SEIS și Microdata Library ca surse de context
+- Trei linkuri UNHCR trimise de organizatori apar acum oriunde sunt listate sursele: pagina României din portalul operațional, tabloul SEIS 2025 și UNHCR Microdata Library. Primele două erau deja folosite; Microdata Library e nou.
+- Microdata Library are 16 seturi de anchetă despre refugiații din România (5 doar pentru România, 11 regionale; 2022–2024), toate cu acces licențiat, niciunul de la o instituție publică română (`cod/registru_surse.md`). O frază nouă în diagnosticul pe canale: și datele de anchetă despre România stau în afara țării.
+- Actualizate: fișa dimensiunii (EN, RO), fișele extinse, analiza completă (EN, RO), ghidurile de replicare (EN, RO), apărarea în fața juriului (întrebarea 54; în RO 74), metadatele indicatorilor, matricea de conformitate (EN, RO), ghidul juriului (EN, RO), extensia bonus (Data Production; EN, RO), `docs/incnav_data_dissemination_*.md`, `SURSE.md`, `metodologie.html`, `explorator.html`, `juriu.html`, un răspuns nou al asistentului despre microdate (`assistant.js`), întrebările probabile din ghidurile pitch-ului, o verificare umană de 10 minute în `HUMAN_TASKS_START_HERE*.md`; cartea proiectului reconstruită; amprentele actualizate în `data/provenance.json`.
+- Niciun scor nu s-a schimbat: scorul numără doar publicările naționale.
+
 ## 2026-12-06 · Verificarea umană a codurilor D1–D7 (sarcina E): România 42,5 → 45,8
 - Un membru al echipei a recodat orb cei 42 de itemi D1–D7 pentru România în laboratorul de validare umană; codurile asistate de AI au rămas ascunse până la blocarea tuturor răspunsurilor. Acord 30/42 = 71,4%, κ Cohen 0,633 (IÎ 95% 0,46–0,79).
 - Cele 12 diferențe au fost verificate la sursă: codul asistat de AI corect 9, omul 1, niciunul 1, la limită 1. Acuratețe față de codurile adjudecate: AI 39/42 (92,9%), omul 31/42 (73,8%).
