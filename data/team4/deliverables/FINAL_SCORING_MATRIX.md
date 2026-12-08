@@ -73,4 +73,4 @@ Status: ✅ met with direct evidence · ◐ met with stated limitations · ☐ o
 
 ## Final grid check
 
-See `JURY_GUIDE_SCORING_MAP.md` §5 : each official sub-criterion with the concrete reason we could still lose points, the evidence and the remedy. Largest single risk: inter-coder reliability is not established. The per-statistic codes are AI-extracted and must be checked in lab task V.
+See `JURY_GUIDE_SCORING_MAP.md` §5 : each official sub-criterion with the concrete reason we could still lose points, the evidence and the remedy. Largest single risk: the 82 disagreements between the two blind human coders are not yet adjudicated. Agreement is measured: κ 0.65 on D1–D7, 0.50 on the per-statistic checks (task V), 0.49 on the pilot codes (task P).

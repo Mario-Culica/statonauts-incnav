@@ -71,7 +71,7 @@ Din 16 fluxuri de date documentate, 3 structurate merg de la IGI și INS la Euro
 - **Verificarea pe criteriu (România).** Indicatorii au semnalat probleme pe care le-am confirmat apoi independent: foaia doar cu ucraineni (H1, plus raportul IGI), lipsurile de coerență (H4) și calitatea slabă a metadatelor (confirmată de scorul oficial MQA).
 - **Proprietățile analitice.** v2.2 e mărginită, monotonă, invariantă la verificări duplicate și la împărțirea fișierelor, dă 0 unei țări goale și 100 uneia perfecte. Demonstrațiile și testele automate sunt în `AUDIT_METODOLOGIC_V2.md` §3.
 - **Comparația cu SPI (30 de țări).** Scorul nostru între țări nu arată o corelație clară cu niciun pilon SPI (servicii de date ρ = −0,07, IC −0,42 până la 0,32; surse de date ρ = 0,15, IC −0,22 până la 0,46). Toate intervalele includ zero și se suprapun, deci verificarea nu arată nici validitate convergentă, nici discriminantă. Scorurile SPI variază puțin între aceste 30 de țări, ceea ce limitează orice corelație.
-- **Ce nu e încă arătat.** Validitatea convergentă față de o măsură externă a diseminării pentru populațiile strămutate; nu există încă una. Fiabilitatea între codori: codurile v2.2 nu au fost încă verificate de doi oameni.
+- **Ce nu e încă arătat.** Validitatea convergentă față de o măsură externă a diseminării pentru populațiile strămutate; nu există încă una. Fiabilitatea între codori e măsurată, dar nu încheiată: doi oameni au codat orb (κ 0,65 la D1–D7, 0,50 la verificările pe statistică, 0,49 la codurile pilot), iar cele 82 de dezacorduri așteaptă adjudecarea.
 
 ## Alternative analizate și respinse
 

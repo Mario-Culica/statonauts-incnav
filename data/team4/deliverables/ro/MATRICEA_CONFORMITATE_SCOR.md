@@ -74,4 +74,4 @@ Stare: ✅ îndeplinit, cu dovadă directă · ◐ îndeplinit, cu limite declar
 
 ## Verificarea finală pe grilă după metodologia v2 (30 nov. 2026)
 
-Vezi `GHID_JURIU.md` §5 (actualizat pentru v2.2, 1 dec. 2026): fiecare subcriteriu oficial cu motivul concret pentru care am putea încă pierde puncte, dovezile și remediul. Cel mai mare risc: fiabilitatea între codori nu e stabilită. Codurile v2 pe statistică sunt extrase cu AI și trebuie verificate în sarcina V.
+Vezi `GHID_JURIU.md` §5 (actualizat pentru v2.2, 1 dec. 2026): fiecare subcriteriu oficial cu motivul concret pentru care am putea încă pierde puncte, dovezile și remediul. Cel mai mare risc: cele 82 de dezacorduri dintre cei doi codori umani orbi nu sunt încă adjudecate. Acordul e măsurat: κ 0,65 la D1–D7, 0,50 la verificările pe statistică (sarcina V), 0,49 la codurile pilot (sarcina P).

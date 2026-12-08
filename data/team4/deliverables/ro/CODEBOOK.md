@@ -195,5 +195,5 @@ Există dovezi că statistica e colectată sau compilată?
   - există acum un cod separat, **„protected”**: o defalcare publicată cu celule suprimate după o regulă documentată se numără „da”, deci protecția nu e penalizată niciodată;
   - în codarea României, nicio defalcare nu e parțială din cauza suprimării (vârsta e parțială pentru că clasele nu sunt standard), deci scorul nu se schimbă;
   - un test din `audit.html` și unul din `tests/test_v2_proprietati.py` verifică regula.
-- **L3 Judecata:** codurile parțiale și toleranțele D6 implică judecată; fiabilitatea între codori e în așteptare (Human Validation Lab, sarcinile E și V).
+- **L3 Judecata:** codurile parțiale și toleranțele D6 implică judecată; fiabilitatea între doi codori umani orbi: sarcina E 71,4% (κ 0,65), sarcina V 55,6% (κ 0,50), sarcina P 56,0% (κ 0,49); dezacordurile sunt în adjudecare.
 - **L4 O singură țară:** codebook-ul a fost aplicat complet doar României; analiza pe 31 de țări e o triere automată pe portal, iar Bulgaria și Polonia sunt piloți preliminari.

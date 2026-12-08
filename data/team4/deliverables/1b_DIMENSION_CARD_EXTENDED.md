@@ -106,7 +106,7 @@ Outside the EU, the periodicity comes from the national statistical programme or
 - **What drives the uncertainty:** the indicator weights (Sobol total effect 0.90), then the selection of statistics (0.06). Lag thresholds explain none of it (0.00).
 - **Aggregation check:** geometric mean 40.7, Mazziotta–Pareto 34.8, minimum indicator 23.9. The arithmetic mean is the most favourable rule for Romania, because its profile is uneven (I1 76.7 against I3 23.9).
 - **Conditional variant** (denominator = published statistics only): 38.5. It is reported, not used, because it is not monotone.
-- **Confidence:** medium. The per-statistic codes are AI-assisted extractions from archived files. Two-person human checking of these is prepared (lab task V), not done. The 42 D1–D7 codes were re-coded blind by one person on 6 Dec 2026: 71% agreement, κ 0.63; after adjudication the AI-assisted codes were right on 39 of 42 (93%) and one error was corrected (42.5 → 45.8).
+- **Confidence:** medium. The per-statistic codes are AI-assisted extractions from archived files. Two people coded these blind (lab task V): 55.6% agreement, κ 0.50; the 48 disagreements await adjudication. The 42 D1–D7 codes were re-coded blind by one person on 6 Dec 2026: 71% agreement, κ 0.63; after adjudication the AI-assisted codes were right on 39 of 42 (93%) and one error was corrected (42.5 → 45.8). A second team member then coded the same 42 codes blind: the two people agree on 71.4% (κ 0.65).
 
 **What pulls the score down:**
 - The structured asylum sheet (CA) covers 1,122 of 2,915 applications (38.5%). The full population appears only in a press release.

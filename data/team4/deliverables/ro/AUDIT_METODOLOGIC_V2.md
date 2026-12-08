@@ -359,7 +359,7 @@ Rezultatele sunt raportate ca dovadă de sprijin pentru elementul „portal” d
 - Adjudecarea (`adjudecare.html`) merge doar după ce ambii codori au blocat. Răspunsurile originale rămân neschimbate.
 - Scriptul de analiză `calculeaza_validare.py` calculează κ, α, AC1, matricile de confuzie și precizia Wilson și recalculează scorul pe fiecare codor.
 
-**Nefăcut:** nicio codare de doi oameni încă. Fiabilitatea între codori **nu e stabilită**.
+**Nefăcut:** nicio codare de doi oameni încă. Fiabilitatea între codori **nu e stabilită**. *Actualizare, 8 dec. 2026:* între timp, doi membri ai echipei au codat orb sarcinile E, V și P; acordul dintre ei e κ 0,65, 0,50 și 0,49, iar dezacordurile așteaptă adjudecarea (`VALIDARE_RAMASA.md`).
 
 ## 10. Riscuri reziduale
 

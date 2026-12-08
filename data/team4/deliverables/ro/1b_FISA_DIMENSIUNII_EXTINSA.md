@@ -106,7 +106,7 @@ Inventarul de dovezi are 333 de înregistrări, fiecare cu URL, data accesării 
 - **Ce conduce incertitudinea:** ponderile indicatorilor (efectul total Sobol 0,90), apoi selecția statisticilor (0,06). Pragurile de întârziere nu explică nimic (0,00).
 - **Verificarea agregării:** media geometrică 40,7, Mazziotta–Pareto 34,8, indicatorul minim 23,9. Media aritmetică e regula cea mai favorabilă pentru România, pentru că profilul ei e neuniform (I1 76,7 față de I3 23,9).
 - **Varianta condiționată** (numitorul = doar statisticile publicate): 47,8. E raportată, nu folosită, pentru că nu e monotonă.
-- **Încredere:** medie. Codurile v2.2 pe statistică sunt extrase cu asistență AI din fișierele arhivate. Verificarea de către doi oameni e pregătită (sarcina V din laborator), nu e făcută. Cele 42 de coduri D1–D7 au fost recodate orb de un om pe 6 decembrie 2026: acord 71%, κ 0,63; după adjudecare, codurile asistate de AI erau corecte la 39 din 42 (93%), iar o eroare a fost corectată (42,5 → 45,8).
+- **Încredere:** medie. Codurile v2.2 pe statistică sunt extrase cu asistență AI din fișierele arhivate. Doi oameni le-au codat orb (sarcina V din laborator): acord 55,6%, κ 0,50; cele 48 de dezacorduri așteaptă adjudecarea. Cele 42 de coduri D1–D7 au fost recodate orb de un om pe 6 decembrie 2026: acord 71%, κ 0,63; după adjudecare, codurile asistate de AI erau corecte la 39 din 42 (93%), iar o eroare a fost corectată (42,5 → 45,8). Apoi un al doilea membru al echipei a codat orb aceleași 42 de coduri: cei doi oameni sunt de acord la 71,4% (κ 0,65).
 
 **Ce trage scorul în jos:**
 - Foaia structurată de azil (CA) acoperă 1.122 din 2.915 cereri (38,5%). Toată populația apare doar într-un comunicat de presă.

@@ -338,7 +338,7 @@
 "neither: 1": "niciunul: 1",
 "borderline: 1": "la limită: 1",
 "The one the person got right mattered: the IGI statistics page does link to its open data. D7 went from 50 to 70, and Romania from 42.5 to 45.8.": "Cel în care omul a avut dreptate a contat: pagina de statistici IGI chiar trimite la datele ei deschise. D7 a urcat de la 50 la 70, iar România de la 42,5 la 45,8.",
-"Limits: the coder is a team member, not an outside expert, and the 30 codes on which both agreed were not re-checked. A second team member has since coded the same items independently; the agreement between the two people is computed next.": "Limite: codorul e membru al echipei, nu un expert din afară, iar cele 30 de coduri pe care au fost de acord nu au fost reverificate. Între timp, un al doilea membru al echipei a codat independent aceiași itemi; acordul dintre cei doi urmează să fie calculat.",
+"Limits: the coder is a team member, not an outside expert, and the 30 codes on which both agreed were not re-checked. A second team member has since coded the same 42 codes blind: the two people agree on 71.4% of them (κ 0.65), and their 12 disagreements go to adjudication.": "Limite: codorul e membru al echipei, nu un expert din afară, iar cele 30 de coduri pe care au fost de acord nu au fost reverificate. Între timp, un al doilea membru al echipei a codat orb aceleași 42 de coduri: cei doi oameni sunt de acord la 71,4% dintre ele (κ 0,65), iar cele 12 dezacorduri merg la adjudecare.",
 "Human validation lab": "Laboratorul de validare umană",
 "Of the 12 disagreements: AI-assisted code right in 9, the person right in 1, neither in 1, 1 borderline.": "Din cele 12 dezacorduri: codul asistat de AI corect în 9, omul în 1, niciunul în 1, 1 la limită.",
 "71.4%": "71,4%",

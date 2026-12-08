@@ -122,7 +122,7 @@ For each sub-criterion, the table gives:
 | 2c · justified scoring | "thresholds are arbitrary" | periodicity-specific thresholds; Sobol 0% for thresholds | — | conventions, stated |
 | 2c · justified scoring | "weights are arbitrary" | weights explain 66–90% of the variance; Poland first under 4 rules | — | stated |
 | 2d · EGRISS standards | "citizenship not applicable to temporary protection is a judgement" | stated as our judgement | expert review | open |
-| 2e · uncertainty | **"no inter-coder reliability"** | lab ready, analysis script tested | **lab tasks V and E by two people (about 1.5 hours each)** | **open: largest gap** |
+| 2e · uncertainty | **"no inter-coder reliability"** | two people coded tasks E, V and P blind: κ 0.65, 0.50 and 0.49 (`validare/rezultate/RAPORT_VALIDARE.md`) | **adjudication of the 82 disagreements** | **partly closed: agreement measured, adjudication open** |
 | 2f · confidentiality | "a threshold of 5 is not a standard" | contextual flag with 4 factors; justified suppression not penalised | — | answered |
 | 2g · claims vs evidence | "AI-assisted coding" | labelled everywhere; never shown as human | human tasks V, E, P | open |
 | 3a · evidence | "INS TEMPO (S6) licence and release date, GUS census licence unverified" | treated as unknown, with bounds | ask INS; check the GUS site (10 minutes) | open |

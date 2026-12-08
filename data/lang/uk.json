@@ -338,7 +338,7 @@
 "neither: 1": "ніхто: 1",
 "borderline: 1": "суперечливий випадок: 1",
 "The one the person got right mattered: the IGI statistics page does link to its open data. D7 went from 50 to 70, and Romania from 42.5 to 45.8.": "Випадок, де людина мала рацію, виявився важливим: сторінка статистики IGI таки містить посилання на свої відкриті дані. D7 зріс із 50 до 70, а Румунія — з 42,5 до 45,8.",
-"Limits: the coder is a team member, not an outside expert, and the 30 codes on which both agreed were not re-checked. A second team member has since coded the same items independently; the agreement between the two people is computed next.": "Обмеження: кодувальник — учасник команди, а не зовнішній експерт; 30 кодів, щодо яких була згода, повторно не перевірялися. Відтоді другий учасник команди незалежно закодував ті самі пункти; збіг між ними буде обчислено далі.",
+"Limits: the coder is a team member, not an outside expert, and the 30 codes on which both agreed were not re-checked. A second team member has since coded the same 42 codes blind: the two people agree on 71.4% of them (κ 0.65), and their 12 disagreements go to adjudication.": "Обмеження: кодувальник — учасник команди, а не зовнішній експерт; 30 кодів, щодо яких була згода, повторно не перевірялися. Відтоді другий учасник команди наосліп закодував ті самі 42 коди: двоє людей збігаються у 71,4% з них (κ 0,65), а 12 розбіжностей передано на вирішення.",
 "Human validation lab": "Лабораторія перевірки людьми",
 "Of the 12 disagreements: AI-assisted code right in 9, the person right in 1, neither in 1, 1 borderline.": "Із 12 розбіжностей: код за допомогою ШІ правильний у 9, людина — в 1, ніхто — в 1, 1 суперечливий.",
 "71.4%": "71,4%",

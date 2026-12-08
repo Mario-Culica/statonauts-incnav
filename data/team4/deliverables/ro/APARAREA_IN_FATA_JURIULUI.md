@@ -72,7 +72,7 @@ Metoda curentă: **v2.2** (România 45,8; valorile din `analysis/v2/rezultate_v2
 | 42 | Teste? | 25/25 teste în browser; 13/13 verificări pe pagina de reproducere; 35/35 teste IncNav-X. | — | `audit.html`, `reproducere.html` | — |
 | 43 | Altă țară? | Da: aceleași reguli dau Bulgariei 43,0 și Poloniei 68,3 în v2.2; România are 45,8 (baseline v1: 53,4, 76,5 și 49,8). | aceleași 6 statistici, 3 canale naționale, aceleași reguli; motoarele Python și din browser citesc aceleași coduri | `PILOT_INTERNATIONAL.md`, `pilot.html` | că codările pilot sunt umane sau un clasament |
 | 44 | De ce are nevoie o țară nouă? | Lista ei de surse, șablonul în 7 pași și doi codori; circa 2,5–4 ore pe țară pentru un codor. | șablonul | `GHID_TARA_NOUA.md` | un cost măsurat pentru un codor fără AI |
-| 45 | Fiabilitatea între codori? | Nestabilită încă; laboratorul e pregătit pentru doi codori orbi. | κ, κ ponderat, α, AC1, AC2, bootstrap pe document | `validare/`, `calculeaza_validare.py` | o valoare κ înainte să existe |
+| 45 | Fiabilitatea între codori? | Doi membri ai echipei au codat orb. D1–D7: 71,4%, κ 0,65 (IÎ 95% 0,49–0,80); verificările pe statistică: 55,6%, κ 0,50; codurile Bulgariei și Poloniei: 56,0%, κ 0,49. Cele 82 de dezacorduri merg la adjudecare. | κ, κ ponderat, α, AC1, AC2, bootstrap pe document | `validare/rezultate/RAPORT_VALIDARE.md`, `calculeaza_validare.py` | că adjudecarea e terminată |
 | 46 | E eșantionul blocat? | Da: seed 20261128, împărțiri pe document, amprente. | `cadru_esantionare.json` | `validare/date/` | — |
 
 ## F. Prezentare și impact
@@ -126,5 +126,5 @@ Metoda curentă: **v2.2** (România 45,8; valorile din `analysis/v2/rezultate_v2
 - **Diagnosticul:** canalele naționale 49 față de cele internaționale 66; limba 0 din 8.
 - **Standarde:** concepte IRRS/IROSS, IROSS §338–339, plafonul ODIN (ODD 17.18.1).
 - **Pilotul (v2.2):** Bulgaria 43,0, Polonia 68,3 (asistat de AI, de verificat). România și Bulgaria nu pot fi ordonate.
-- **Limite oneste:** un singur codor uman; NLP nevalidat; pragurile sunt convenții; codările pilot neverificate încă de oameni.
+- **Limite oneste:** doi codori umani orbi (κ 0,65 la D1–D7, 0,50 la verificările pe statistică, 0,49 la codurile pilot), cu 82 de dezacorduri încă de adjudecat; NLP nevalidat; pragurile sunt convenții.
 - **Nu afirmăm niciodată:** listă EGRISS oficială; NLP validat; valori κ; susținere instituțională; rezultate sintetice prezentate drept rezultate.

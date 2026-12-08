@@ -65,7 +65,7 @@ Source: `analysis/v2/rezultate_v2.json`, written by `analysis/v2/metodologie_v2.
 
 ## 5. Limitations (stated, not hidden)
 
-- **AI-assisted coding, one pass:** no human check yet and no inter-coder reliability.
+- **AI-assisted coding:** two team members then coded the 50 pilot items blind (task P): 56.0% agreement, κ 0.49 (Bulgaria 77.8%, Poland 53.8%); the 22 disagreements await adjudication, so the pilot scores stay preliminary.
 - **One extraction date** (28.11.2026). Bulgaria's portal returned HTTP 403 twice from our location and was coded “partial” (stable access), following the rule that a failed access is never coded 0 on its own.
 - **Timeliness evidence is thinner than for Romania:**
   - Bulgaria overwrites its files, so only one release lag (12 days) could be measured;

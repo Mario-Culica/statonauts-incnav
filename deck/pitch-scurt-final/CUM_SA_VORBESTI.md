@@ -314,7 +314,7 @@ Pentru fiecare slide: **când** (cronometru, ritm de ~130 de cuvinte pe minut, c
 | Întrebare | Răspuns |
 |---|---|
 | Where do the component scores come from? | From a coding sheet: for each of the six statistics, is it published, in what format, how late, with which breakdowns, each code with a link to the evidence. Fixed rules turn the codes into 0–100; for example, 5 of 6 statistics are published, so availability is 83.3. |
-| Who checked the codes? | AI proposed them with a link to the evidence. One of us re-coded the 42 component codes blind: 71% agreement (κ 0.63), and the one error found raised Romania from 42.5 to 45.8. A second team member has coded the same items independently; the agreement between the two is being computed. |
+| Who checked the codes? | AI proposed them with a link to the evidence. One of us re-coded the 42 component codes blind: 71% agreement (κ 0.63), and the one error found raised Romania from 42.5 to 45.8. A second team member then coded the same items blind: the two of us agree on 71% (κ 0.65), and the disagreements go to adjudication. |
 | Why these weights and bands? | Equal weights, because weights are a value judgement; we tested 20,000 others and Romania stays below fifty in 66%. The four bands are IncNav's: very low under 25, low 25 to 50, high 50 to 75, very high 75 and over. |
 | Why these six statistics? | They come from the EGRISS recommendations, IRRS and IROSS. Which ones are in the list is our choice, so we report it as a limitation. |
 | Isn't this Data Production? | No. We only score statistics that are already produced. Whether people are counted is Production. |

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-08 · Adnotatorul B a terminat; acordul dintre doi oameni e măsurat
+- Adnotatorul B a blocat sarcinile E (42), V (108), P (50) și M (6). Răspunsurile ambilor adnotatori sunt acum în git (`validare/adnotari/A.json`, `B.json`).
+- Acordul om–om (`validare/rezultate/RAPORT_VALIDARE.md`): E 71,4%, κ 0,647 (IÎ 95% 0,49–0,80, substanțial); V 55,6%, κ 0,495; P 56,0%, κ 0,487 (moderat). Dezacorduri: 12 (E), 48 (V), 22 (P), toate de adjudecat de al treilea membru. Sarcina M are un singur adnotator.
+- Actualizate textele care spuneau că acordul „urmează să fie calculat” sau că fiabilitatea între codori „nu e stabilită”: pagina principală, metodologia, evaluarea, ghidul juriului din aplicație, asistentul, README, fișele, analizele complete, apărarea în fața juriului, ghidul și matricea de scor, justificarea extinsă, pilotul internațional, codebook-ul, validarea rămasă și ghidurile de pitch.
+- Niciun scor nu s-a schimbat: scorurile se recalculează doar din codurile adjudecate. Scorurile din raportul automat de validare folosesc motorul vechi și nu se raportează.
+
 ## 2026-12-08 · Portalul UNHCR, tabloul SEIS și Microdata Library ca surse de context
 - Trei linkuri UNHCR trimise de organizatori apar acum oriunde sunt listate sursele: pagina României din portalul operațional, tabloul SEIS 2025 și UNHCR Microdata Library. Primele două erau deja folosite; Microdata Library e nou.
 - Microdata Library are 16 seturi de anchetă despre refugiații din România (5 doar pentru România, 11 regionale; 2022–2024), toate cu acces licențiat, niciunul de la o instituție publică română (`cod/registru_surse.md`). O frază nouă în diagnosticul pe canale: și datele de anchetă despre România stau în afara țării.

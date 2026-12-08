@@ -72,7 +72,7 @@ Romania 45.8; values from `analysis/v2/rezultate_v2.json`.
 | 42 | Tests? | In the browser: reproduction 4/4, audit 3/3 data checks. In Python: IncNav-X 35/35, properties 17/17, coding sheet 5/5; all of them, and the Node tests, run on GitHub at every push. | — | `reproducere.html`, `audit.html`, `.github/workflows/checks.yml` | that a human checked the codes |
 | 43 | Another country? | Yes: the same rules give Bulgaria 43.0 and Poland 68.3 ; Romania is 45.8. | same 6 statistics, 3 national channels, same rules; Python and browser engines read the same codes | `PILOT_INTERNATIONAL.md`, `pilot.html` | that the pilot codings are human or a ranking |
 | 44 | What does a new country need? | Its source list, the 7-step template and two coders; roughly 2.5–4 hours per country for one coder. | onboarding template | `ONBOARDING_NEW_COUNTRY.md` | a measured cost for a coder without AI |
-| 45 | Inter-coder reliability? | Not established yet; Lab ready for two blind coders. | κ, weighted κ, α, AC1, bootstrap by document | `validare/`, `calculeaza_validare.py` | a κ value before it exists |
+| 45 | Inter-coder reliability? | Two team members coded blind. D1–D7: 71.4%, κ 0.65 (95% CI 0.49–0.80); per-statistic checks: 55.6%, κ 0.50; Bulgaria–Poland codes: 56.0%, κ 0.49. The 82 disagreements go to adjudication. | κ, weighted κ, α, AC1, bootstrap by document | `validare/rezultate/RAPORT_VALIDARE.md`, `calculeaza_validare.py` | that adjudication is finished |
 | 46 | Is the sample locked? | Yes: seed 20261128, document-level splits, hashes. | `cadru_esantionare.json` | `validare/date/` | — |
 
 ## F. Presentation and impact
@@ -97,5 +97,5 @@ Romania 45.8; values from `analysis/v2/rezultate_v2.json`.
 - **Diagnostic:** national 49 vs international 66; language 0 of 8.
 - **Standards:** IRRS/ISRS concepts, IROSS §338–339, ODIN cap (SDG 17.18.1).
 - **Pilot:** Bulgaria 43.0, Poland 68.3 (AI-assisted, to be checked). Romania and Bulgaria cannot be ranked.
-- **Honest limits:** one human coder (D1–D7 checked blind on 6 Dec: κ 0.63); per-statistic codes not yet human-checked; NLP unvalidated; thresholds are conventions; pilot codings not yet human-checked.
+- **Honest limits:** two blind human coders (κ 0.65 on D1–D7, 0.50 on the per-statistic checks, 0.49 on the pilot codes), with 82 disagreements still to adjudicate; NLP unvalidated; thresholds are conventions.
 - **Never claim:** official EGRISS list; validated NLP; κ values; institutional endorsement; synthetic results as findings.

@@ -359,7 +359,7 @@ The results are reported as supporting evidence for D7's "portal" element.
 - Adjudication (`adjudecare.html`) works only after both coders lock. Original answers stay unchanged.
 - The analysis script `calculeaza_validare.py` computes κ, α, AC1, confusion matrices and Wilson precision, and recomputes the score per coder.
 
-**Not done:** no two-person coding yet. Inter-coder reliability is therefore **not established**.
+**Not done:** no two-person coding yet. Inter-coder reliability is therefore **not established**. *Update, 8 Dec 2026:* two team members have since coded tasks E, V and P blind; agreement between them is κ 0.65, 0.50 and 0.49, and the disagreements await adjudication (`OUTSTANDING_VALIDATION.md`).
 
 ## 10. Residual risks
 

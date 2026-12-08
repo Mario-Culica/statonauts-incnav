@@ -2,6 +2,12 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 45.8, after the source check of 3 December and the human check of 6 December 2026.*
 
+## 2026-12-08 · Annotator B done; agreement between two people measured
+- Annotator B locked tasks E (42), V (108), P (50) and M (6). Both annotators' answers are now in git (`validare/adnotari/A.json`, `B.json`).
+- Human–human agreement (`validare/rezultate/RAPORT_VALIDARE.md`): E 71.4%, κ 0.647 (95% CI 0.49–0.80, substantial); V 55.6%, κ 0.495; P 56.0%, κ 0.487 (moderate). Disagreements: 12 (E), 48 (V), 22 (P), all for adjudication by the third member. Task M has one annotator only.
+- Updated every text that said the agreement was "computed next" or that inter-coder reliability was "not established": home page, methodology, evaluation, the in-app jury guide, the assistant, README, the cards, the full analyses, the jury defence, the jury guide and scoring matrix, the extended rationale, the international pilot, the codebook, outstanding validation and the pitch guides.
+- No score changed: scores are recomputed only from adjudicated codes. The scores in the automatic validation report use the old engine and are not reported.
+
 ## 2026-12-08 · UNHCR portal, SEIS dashboard and Microdata Library as context sources
 - Three UNHCR links shared by the organisers are now listed wherever sources are: the Operational Data Portal page for Romania, the SEIS 2025 dashboard and the UNHCR Microdata Library. The first two were already used; the Microdata Library is new.
 - The Microdata Library lists 16 survey datasets on refugees in Romania (5 Romania only, 11 regional; 2022–2024), all with licensed access, none from a Romanian public body (`cod/registru_surse.md`). One sentence added to the channel diagnostic: survey data on Romania also sit abroad.

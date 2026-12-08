@@ -123,7 +123,7 @@ Pentru fiecare subcriteriu, tabelul dă:
 | 2c · scorare justificată | „pragurile sunt arbitrare” | praguri pe periodicitate; Sobol 0% pentru praguri | — | convenții, declarate |
 | 2c · scorare justificată | „ponderile sunt arbitrare” | ponderile explică 66–90% din varianță; Polonia prima sub 4 reguli | — | declarat |
 | 2d · standardele EGRISS | „cetățenia nu se aplică protecției temporare e o judecată” | declarat ca judecata noastră | revizuirea unui expert | deschis |
-| 2e · incertitudinea | **„nicio fiabilitate între codori”** | laboratorul pregătit, scriptul de analiză testat | **sarcinile V și E făcute de două persoane (circa 1,5 ore fiecare)** | **deschis: cea mai mare lipsă** |
+| 2e · incertitudinea | **„nicio fiabilitate între codori”** | două persoane au codat orb sarcinile E, V și P: κ 0,65, 0,50 și 0,49 (`validare/rezultate/RAPORT_VALIDARE.md`) | **adjudecarea celor 82 de dezacorduri** | **parțial închis: acordul e măsurat, adjudecarea e deschisă** |
 | 2f · confidențialitatea | „pragul 5 nu e un standard” | semnal contextual cu 4 factori; suprimarea justificată nu e penalizată | — | răspuns dat |
 | 2g · afirmații vs dovezi | „codare asistată de AI” | etichetată peste tot; niciodată prezentată ca umană | sarcinile umane V, E, P | deschis |
 | 3a · dovezi | „licențele de recensământ INS și GUS neverificate” | tratate ca necunoscute, cu limite | verificarea site-urilor INS și GUS (10 minute) | deschis |

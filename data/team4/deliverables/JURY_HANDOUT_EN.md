@@ -69,7 +69,7 @@ S7, internally displaced persons, counts only where a country has them.
 - **The two unknown codes** move the score only between 44.0 and 47.7.
 
 **Who checked the codes.**
-- **A person checked the D1–D7 coding.** On 6 December 2026 a team member re-coded the 42 D1–D7 codes for Romania without seeing ours. Agreement was 71% (Cohen's κ 0.63).
+- **A person checked the D1–D7 coding.** On 6 December 2026 a team member re-coded the 42 D1–D7 codes for Romania without seeing ours. Agreement was 71% (Cohen's κ 0.63). A second team member then coded the same codes blind: the two people agree on 71.4% (κ 0.65).
 - **The disagreements were settled at the source.** Of the 12, our AI-assisted code was right 9 times, and the person found the one error that mattered: the IGI statistics page does link to its open data. Correcting it raised Romania from 42.5 to 45.8.
 - **What is not yet checked by a person:** the per-statistic codes and the Bulgaria and Poland codes.
 
@@ -243,6 +243,7 @@ The menu groups the pages under **Results**, **Tools**, **Evidence** and **Metho
 | Policy path | 87.0 after 12 proposals · 93.4 after 14 · 100 after 18 |
 | Evidence | 333 records, each with URL, access date and status |
 | Human check of the D1–D7 coding | 42 items, 71% agreement, κ 0.63; one error corrected (42.5 → 45.8) |
+| Agreement between two blind human coders | D1–D7 71.4% (κ 0.65); per-statistic checks 55.6% (κ 0.50); pilot codes 56.0% (κ 0.49); 82 disagreements to adjudicate |
 | Small cells | 34 of 42 non-zero cells in the open asylum file are 1–4 people (protection flag) |
 | Uncertainty | about 90% from the indicator weights; the unknown codes move the score only between 44.0 and 47.7 |
 

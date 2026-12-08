@@ -82,7 +82,7 @@ Sursa: `analysis/v2/rezultate_v2.json`, scris de `analysis/v2/metodologie_v2.py`
 
 ## 5. Limite (declarate, nu ascunse)
 
-- **Codare asistată de AI, o singură trecere:** nicio verificare umană încă și nicio fiabilitate între codori.
+- **Codare asistată de AI:** apoi doi membri ai echipei au codat orb cei 50 de itemi pilot (sarcina P): acord 56,0%, κ 0,49 (Bulgaria 77,8%, Polonia 53,8%); cele 22 de dezacorduri așteaptă adjudecarea, deci scorurile pilot rămân preliminare.
 - **O singură dată de extragere** (28.11.2026). Portalul Bulgariei a răspuns de două ori cu HTTP 403 din locația noastră și a fost codat „parțial” (acces stabil), după regula că un acces eșuat nu e niciodată codat 0 de unul singur.
 - **Dovezile de actualitate sunt mai subțiri decât pentru România:**
   - Bulgaria își suprascrie fișierele, deci s-a putut măsura o singură întârziere (12 zile);
