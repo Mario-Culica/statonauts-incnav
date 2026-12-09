@@ -28,6 +28,7 @@ OLD = [
     (rf"19{D}2\s*[–-]\s*51{D}4", "interval 19.2–51.4 (old)"),
     (rf"44{D}0\s*[–-]\s*47{D}7|40{D}6\s*[–-]\s*44{D}3", "unknown bounds before the adjudication"),
     (r"(?<![\d.])0[.,]068\b|\b6[.,]8\s?%", "Sobol share 0.068 / 6.8% (30 Nov)"),
+    (r"(?i)(ridicat|high)[^\n]{0,40}(?<![\d.,])7\s?%|(?<![\d.,])7\s?%[^\n]{0,20}(din|of the) 20[.,]000", "P(score ≥ 50) = 0.07 (old; now 0.38)"),
 ]
 # a line that marks its figure as history
 HISTORY = re.compile(r"→|->|\bfrom\b[^\n]{0,30}\bto\b|\bde la\b[^\n]{0,30}\bla\b|\bраніше\b|\bз\s[\d,.]+\s+до\b|"
@@ -39,7 +40,7 @@ SKIP_PARTS = ("_legacy", "/legacy", "vendor/", "/cautare/", "snapshots/", "/inpu
 SKIP_NAMES = ("CHANGELOG", "_arhiva", "ARCHIVE", "FINAL_REVIEW", "METHODOLOGY_AUDIT_V2_1", "AUDIT_REPORT", "RAPORT_AUDIT_INTERN",
               "provenance.json", "E_A_vs_model.json", "scor_pe_codor.json", "raport_validare.json", "test_cifre_vechi.py",
               "test_score_coding_sheet_v2.py", "coding_sheet_v2_RO_BG_PL_ai_assisted_scores.json")
-FOLDERS = ("README.md", "pages/", "deck/pitch-10min/", "deck/wow/", "deck/en/", "deck/ro/", "assets/js/", "data/lang/",
+FOLDERS = ("README.md", "pages/", "deck/pitch-10min/", "assets/js/", "data/lang/",
            "data/cifre.json", "data/team4/deliverables/", "docs/", "mentor/", "data/team4/analysis/app/")
 
 

@@ -14,12 +14,12 @@
 
 **AI use:** an AI assistant proposed the first codes, each with its evidence. Two team members re-coded them blind in the Validation Lab (agreement κ 0.65 on D1–D7, 0.50 on the per-statistic codes, 0.49 on the Bulgaria–Poland codes), and every disagreement was settled at the source on 8 Dec 2026. The score uses only the adjudicated codes. Process chart: `4_REPLICATION`, Figure 1.
 
-**Scoring:** 0–100. Categories are the IncNav non-ranking bands, used as conventions, not calibrated thresholds: very high ≥ 75, high 50–74.9, low 25–49.9, very low < 25. One defect counts in one component only; the denominator is always 6, so publishing more never lowers the score; releases are credited by population coverage; unknown = 0.5, with bounds.
+**Scoring:** 0–100. Categories are the IncNav non-ranking bands, used as conventions, not calibrated thresholds: very high ≥ 75, high 50–74.9, low 25–49.9, very low < 25. One defect counts in one component only; the denominator is always 6, so publishing more never lowers the score; releases are credited by population coverage; unknown = 0.5, with bounds. What each band means, with anchor profiles: `METHODOLOGY_AUDIT_V2` §9.2.
 
 | Indicator · component | Numerator / denominator | Romania |
 |---|---|---|
 | **I1 Availability and findability** | mean of D1, D7 | **77.5** |
-| D1 Availability | statistics with any national public release / 6 | 75.0 |
+| D1 Availability | Σ coverage of the national release (a full-population release counts 1; unknown 0.5) / 6 | 75.0 |
 | D7 Findability | 5 elements: links, portal, calendar, stable site, stable portal | 80.0 |
 | **I2 Open, documented format** | mean of D2, D5, D6 | **39.6** |
 | D2 Format and licence | Σ coverage × (structured + open licence) / 2 / 6 | 18.8 |
@@ -31,11 +31,11 @@
 
 **Metadata:** one sheet per indicator (definition, population, unit, method, source, validation, period, frequency, disaggregations, uses, comparability, limitations) and a check against the seven selection criteria of UNHCR's *Building indicators* session: `INDICATOR_METADATA.md`.
 
-**Computation:** score = mean of I1–I3. Uncertainty: the score is recomputed 20,000 times with varied weights, thresholds, partial codes and unknowns (Monte Carlo), and Sobol indices split that uncertainty by source. **Limitations:** the two coders agree only moderately (κ 0.49–0.65). About 80% of the score's uncertainty comes from how the three indicators are weighted (Sobol total index 0.81), 12% from the six unknown codes. The six unknown codes (licence of S1 and S6, release lag of S2 and S6, coverage of S1 and S2) move the score within 42.1–55.4. Valid 24 Nov–3 Dec 2026.
+**Computation:** score = mean of I1–I3. Uncertainty: the score is recomputed 20,000 times with varied weights, thresholds, partial codes and unknowns (Monte Carlo), and Sobol indices split that uncertainty by source. **Limitations:** the two coders agree only moderately (κ 0.49–0.65). About 80% of the score's uncertainty comes from how the three indicators are weighted (Sobol total index 0.81), 12% from the six unknown codes. The six unknown codes (licence of S1 and S6, release lag of S2 and S6, coverage of S1 and S2) move the score within 42.1–55.4. Valid 24 Nov–9 Dec 2026.
 
-**Romania result** (an exploratory test of the method, not an official IncNav assessment): **47.2 out of 100, "low"**; 90% interval 31.3–67.6; 62% of simulations fall below 50. **Confidence:** moderate for the category (below 50 in two runs out of three), low for the exact value because six codes stay unknown and the two coders agree only moderately.
-- **What pulls it down:** decisions published once in 8 expected quarters (a PDF; its release delay is not stated); stateless persons once a year in INS TEMPO (POP105B), with no confirmed release date or licence; the open asylum file does not state whom it covers (in 2025 it held 37 of the 1,185 applications Eurostat counts, 3.1%, Ukrainians only; almost all from July 2026; coded unknown after adjudication); the temporary-protection file counts permits, not the stock.
-- **Protection (do no harm):** 34 of the 42 non-zero cells in the IGI asylum sheet (81%, 95% CI 67–90%) are 1–4 persons, unrounded; a flag, not in the score.
+**Romania result** (an exploratory test of the method, not an official IncNav assessment): **47.2 out of 100, "low"**; 90% interval 31.3–67.6; 62% of simulations fall below 50 (72%, interval 40.6–54.7, with the three questions weighted about equally). **Confidence:** moderate for the category (below 50 in about three runs out of five), low for the exact value because six codes stay unknown and the two coders agree only moderately.
+- **What pulls it down:** decisions only in an annual PDF (its release date and regularity are not confirmed, coded unknown); stateless persons once a year in INS TEMPO (POP105B), with no confirmed release date or licence; the open asylum file does not state whom it covers (in 2025 it held 37 of the 1,185 applications Eurostat counts, 3.1%, Ukrainians only; coded unknown, because the file does not state it); the temporary-protection file counts permits, not the stock.
+- **Protection (do no harm):** 34 of the 42 non-zero cells in the IGI asylum sheet (81%, 95% CI 67–90%) are 1–4 persons, unrounded; a flag, not in the score. Any suppression must also be secondary, so a hidden cell cannot be recomputed from the totals.
 - **Diagnostic:** national sources 49 vs Eurostat and UNHCR 66 (gap 17 points, 15–41 in sensitivity); UNHCR's Microdata Library holds 16 survey datasets on Romania (2022–2024, licensed access), none from a Romanian public body; none of the 8 nationally published statistics is available in Ukrainian or English.
 - **Other countries (same codebook, AI-assisted codes, checked blind by two people and adjudicated):** Bulgaria 55.0, Poland 74.1; Poland − Romania +26.5 (90%: 15.2–39.3); Romania − Bulgaria −7.5 (90%: −17.6 to 5.4): Bulgaria ahead, not firmly.
 - **Policy path:** 18 proposals naming who acts, simulated on the real codes: 47.2 → 84.6 (12) → 100 (18).

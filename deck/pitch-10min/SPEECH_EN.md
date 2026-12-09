@@ -30,7 +30,7 @@ Then we tried to prove ourselves wrong, with twenty thousand different weighting
 What we cannot claim: the exact decimal. The codes were gathered with AI help; two of us coded them again, blind, and settled every disagreement at the source. The six statistics are our choice, Bulgaria has many codes nobody could settle, and this is a test of the method, not a verdict on Romania.
 
 ## 10 · Two doors
-Back to our number, and its two doors. The same thirteen statistics, scored twice: through the Romanian door, a mayor sees forty-nine; through Luxembourg, an analyst sees sixty-six. The data are not missing. They leave the country before they reach home.
+Where do the numbers go? We took thirteen statistics and asked four questions twice: once at home, once at Eurostat in Luxembourg. Published at all? Reusable? On time? Broken down? On every question, Eurostat gets more of Romania's data than Romanians do. The data are not missing. They leave the country before they reach home.
 
 ## 11 · What survives the trip
 Of the full asylum table Romania sends to Eurostat, two percent reaches the Romanian public, and one percent in a form you can find and reuse.
@@ -44,17 +44,19 @@ It also comes home in Romanian only. Not one national statistic exists in Ukrain
 ## 14 · AI, with a person deciding
 To follow thousands of numbers, an AI agent proposes every code with a link to the evidence, and a person has the last word. It matters: two of us coded everything again, blind, and settled each disagreement at the source; that moved Romania from forty-five point eight to forty-seven point two. Let me take the mayor's question to the app.
 
-## 15 · Live demo
-One: the assistant answers the mayor: what data exist for Timiș? Every figure has its source; where nothing exists, it says not published. Two: the Lab, where forty-seven point two opens down to every statistic. Three: another country, scored live.
+## 15 · Demo
+Here is the mayor's question, answered in the app. *Press →: the recorded demo plays, 1:35, a fast tour of the app, with English subtitles and quiet music, no voice. Let it run (a word or two over it is fine); press → again when it ends.*
+
+*If the video does not play, say instead:* One: the assistant answers the mayor: what data exist for Timiș? Every figure has its source; where nothing exists, it says not published. Two: the Lab, where forty-seven point two opens down to every statistic. Three: another country, scored live.
 
 ## 16 · Any country
 And it is not only Romanian. Same Eurostat data: Romania forty-seven point two, Bulgaria fifty-five, Poland seventy-four. The difference is what each one publishes at home.
 
 ## 17 · Feasible
-A new country takes one person two and a half to four hours, with public sources only, a form and a guide, and a second person to check.
+A first coding of a new country takes one person two and a half to four hours, with public sources only, a form and a guide; a second person then codes it blind and the differences are settled at the source.
 
 ## 18 · Bonus
-The tools reach beyond dissemination. On Data Use in Romania, of twenty-four statistical statements in policy documents, only four name a public source.
+Beyond our dimension, we built one more card, Data Use, and tested it on Romania: in four policy documents, only four of twenty-four statistical statements say where the figure comes from. And we mapped the other four dimensions, with their evidence.
 
 ## 19 · The path
 What would bring the number home? Twelve of our eighteen proposals take Romania from forty-seven point two to eighty-four point six, and eleven of them use data the state already holds.

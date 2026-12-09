@@ -55,7 +55,7 @@ python -m http.server 8769
 # apoi http://localhost:8769/index.html
 ```
 
-Verificări rapide: `pages/reproducere.html` (11 verificări) și `pages/audit.html` (15 teste). Prezentarea se reconstruiește cu `bash scripts/build_deck.sh`, pagina „Analiza completă” cu `python scripts/build_analysis.py`.
+Verificări rapide: `pages/reproducere.html` (11 verificări) și `pages/audit.html` (15 teste). Datele prezentării se regenerează cu `python scripts/build_wow_data.py`, pagina „Analiza completă” cu `python scripts/build_analysis.py`.
 
 ## 5. Unde e ce
 
@@ -70,7 +70,7 @@ Verificări rapide: `pages/reproducere.html` (11 verificări) și `pages/audit.h
 | Ce a mai rămas | `data/team4/deliverables/AUDIT_TASKS.md`, `OUTSTANDING_VALIDATION.md` |
 | Sursele, cifră cu cifră | `cod/registru_surse.md` |
 | Versiunea de dinainte de audit | `data/team4/_legacy/2026-11-27_inainte_de_audit/` |
-| Prezentarea | `deck/ro/index.html`, `deck/en/index.html`; repetiția: `deck/REPETITIE.md` |
+| Prezentarea | `deck/pitch-10min/index.html` (10 minute); textul: `deck/pitch-10min/SPEECH_EN.md`; ghidul de vorbire: `deck/pitch-10min/CUM_SA_VORBESTI.md` |
 
 ## 6. Ce ar fi de făcut în continuare
 

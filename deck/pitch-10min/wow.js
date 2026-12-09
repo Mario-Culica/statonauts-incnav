@@ -41,10 +41,11 @@
   })();
 
   // ---------- 3 · channels ----------
-  var CH = [['Published at all', 62, 69], ['Reusable and described', 50, 100], ['On time', 54, 69], ['Broken down (age, sex, county…)', 32, 58]];
+  // channel diagnostic C1-C4 (data/team4/analysis/v2/diagnostic_channel_RO.json)
+  var CH = [['C1 · Published at all', 62, 69], ['C2 · Reusable and described', 50, 100], ['C3 · On time', 54, 69], ['C4 · Broken down (age, sex, county…)', 32, 58]];
   function svgEl(tag, attrs, parent) { var e = document.createElementNS(NS, tag); for (var k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
   (function () {
-    var w = 1500, rowH = 108, h = CH.length * rowH, L = 380, R = 110, bw = w - L - R;
+    var w = 1500, rowH = 108, h = CH.length * rowH, L = 400, R = 110, bw = w - L - R;
     var s = svgEl('svg', { viewBox: '0 0 ' + w + ' ' + h, role: 'img', 'aria-label': 'Channel diagnostic: ' + CH.map(function (c) { return c[0] + ' national ' + c[1] + ', international ' + c[2]; }).join('; ') });
     CH.forEach(function (c, i) {
       var y = i * rowH + 14;
@@ -352,11 +353,11 @@
         { c: 'D1', n: 'Published nationally', cells: S6, v: [1, 1, 0, 1, 1, 1], ev: '5 of 6 core statistics have a national release. <b>Pending cases are produced and sent to Eurostat, but never published at home</b>; the protection stock appears only as one figure in a press release.' },
         { c: 'D7', n: 'Findable', cells: ['Linked from the IGI page', 'On the national portal', 'Release calendar', 'Stable site address', 'Stable portal address'], v: [0, 1, 0, 0.5, 1], ev: 'The files sit on data.gov.ro at a stable address, <b>but the IGI statistics page does not point to them and there is no release calendar</b>: you have to know where to look.' }] },
       I2: { f: 'I2 = (D2 + D5 + D6) / 3', ask: 'Can software reuse it under an open licence, does it say exactly who it counts, and does it agree with what Eurostat publishes?', comps: [
-        { c: 'D2', n: 'Open format and licence', cells: S6, v: [0.385, 0, 0, 0, 0, 0.75], ev: 'Only the asylum sheet is an open XLSX under CC BY, and it covers 38.5% of applications. <b>Decisions exist only in a PDF marked “Copyright”.</b>' },
+        { c: 'D2', n: 'Open format and licence', cells: S6, v: [0.385, 0, 0, 0, 0, 0.75], ev: 'Only the asylum sheet is an open XLSX, and it holds Ukrainians only without saying so (coverage coded unknown). <b>Decisions exist only in a PDF marked “Copyright”.</b>' },
         { c: 'D5', n: 'Metadata', cells: ['Population covered', 'Concept', 'Reference period', 'Producer', 'Release date', 'Method note'], v: [0, 0.5, 1, 1, 1, 0], ev: 'Period, producer and date are there. <b>The file called “asylum applications” counts Ukrainian citizens only</b>, the concept is ambiguous, and there is no method note.' },
         { c: 'D6', n: 'Coherence with Eurostat', cells: ['S1 · 2024', 'S1 · 2025', 'S2 · 2024', 'S2 · 2025', 'S5 · 2024', 'S5 · 2025'], v: [0.5, 1, 0.5, 0, 0, 0], ev: 'Applications agree within 3%. <b>Temporary protection differs by 9.8% in 2024, and in 2025 it is a cumulative count of permits, not a stock.</b>' }] },
       I3: { f: 'I3 = (D3 + D4) / 2', ask: 'Does each release arrive within the period Eurostat expects, every period, with the breakdowns that local decisions need?', comps: [
-        { c: 'D3', n: 'Timely and regular', cells: S6, v: [0.5, 0.229, 0, 0.75, 0.021, 0.5], ev: 'Decisions appear once a year in a PDF, about 105 days late: <b>1 of 8 quarters</b>. The temporary-protection stock: <b>1 of 24 months</b>. Applications in full: a press-release total, no series.' },
+        { c: 'D3', n: 'Timely and regular', cells: S6, v: [0.5, 0.229, 0, 0.75, 0.021, 0.5], ev: 'Decisions appear only in an annual PDF, <b>with no confirmed release date</b>. The temporary-protection stock: <b>1 of 24 months</b>. Applications in full: a press-release total, no series.' },
         { c: 'D4', n: 'Breakdowns', cells: S6, v: [0.116, 0, 0, 0, 0, 0.75], ev: 'Sex, yes; age, in non-standard bands. <b>Citizenship, county and disability are missing</b>, except for stateless people (sex and age in INS TEMPO, county in the 2021 census).' }] }
     };
     var LOW = { I1: false, I2: true, I3: true };
@@ -688,6 +689,11 @@
     sec.dataset.step = shown || '';
     $$('.bento .shot', sec).forEach(function (f, i) { f.classList.toggle('focus', i === shown - 1); });
   }
+  // recorded demo: the next → plays it over the slide; ← or leaving the slide stops it
+  function demoVideo(on, frag) { var v = frag && frag.querySelector('video'); if (!v) return; if (on) { try { v.currentTime = 0; } catch (x) {} var p = v.play(); if (p && p.catch) p.catch(function () {}); } else { v.pause(); } }
+  Reveal.on('fragmentshown', function (e) { if (e.fragment.classList.contains('demo-video')) demoVideo(true, e.fragment); });
+  Reveal.on('fragmenthidden', function (e) { if (e.fragment.classList.contains('demo-video')) demoVideo(false, e.fragment); });
+  Reveal.on('slidechanged', function (e) { if (e.previousSlide) $$('.demo-video video', e.previousSlide).forEach(function (v) { v.pause(); }); });
   Reveal.on('fragmentshown', function (e) { if (e.fragment.classList.contains('demo-step')) demoStep(e.fragment.closest('section')); });
   Reveal.on('fragmenthidden', function (e) { if (e.fragment.classList.contains('demo-step')) demoStep(e.fragment.closest('section')); });
   Reveal.on('fragmentshown', function (e) {

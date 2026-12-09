@@ -6,7 +6,9 @@ Version 28.11.2026. Written so that two analysts can code a country independentl
 
 Rule: **one defect, one component.** Denominator for D1–D4: the 6 applicable statistics. An unpublished statistic is 0 on every property, as in ODIN; this keeps the score monotone. Unknown ≠ 0: it takes 0.5, the midpoint, with bounds (0 and 1) reported. The midpoint, not the mean of the measured elements, keeps the score monotone (property tests, `tests/test_v2_proprietati.py`).
 
-**Coverage rule.** Each statistic may carry `cov`, the share of its population that the structured release covers, and a separate full-population release `full` (for example a PDF press release). The credit on property k is max(cov × q_k(structured), q_k(full)). D1 = Σ max(cov, 1 if a full release exists) / 6. Romania: S1 cov = 0.385 (the CA sheet, 1,122 of 2,915 applications); S5 cov = 0 (the PT sheet counts permits, not the stock).
+**Coverage rule.** Each statistic may carry `cov`, the share of its population that the structured release covers, and a separate full-population release `full` (for example a PDF press release). The credit on property k is max(cov × q_k(structured), q_k(full)). D1 = Σ max(cov, 1 if a full release exists) / 6. Romania: S1 cov unknown (the CA sheet does not state whom it covers; we measured 1,122 of 2,915 applications, 38.5%); S5 cov = 0 (the PT sheet counts permits, not the stock).
+
+**Coding rule for coverage, licence and release date (adjudication of 8 Dec 2026).** A code records what the release itself, its metadata page or its catalogue entry establishes. A share we estimate ourselves, by comparing a file with Eurostat, is a finding, not a code: the Romanian asylum file holds 1,122 of 2,915 applications (38.5%, Nov 2024–Oct 2026; 37 of 1,185, 3.1%, in 2025), Ukrainians only, but it does not say whom it covers, so its coverage is coded unknown (0.5, bounds 0–1). The same holds for the S1 licence (the catalogue and the file page disagree) and for the S2 release date and regularity (the PDF's creation date is not a publication date). With our own estimates instead (S1 coverage 0.385 and an open licence; S2 full coverage, about 105 days, 1 of 8 quarters) Romania scores 48.4; each change alone gives 46.8–49.2. The category does not change.
 
 **Timeliness thresholds.** Lag thresholds are 1, 2 and 3 base delays D, where D = 30 days for monthly, 45 for quarterly and 90 for annual statistics. Outside the EU the required periodicity comes from the national statistical programme; if it sets none, it is annual.
 
@@ -14,7 +16,7 @@ Rule: **one defect, one component.** Denominator for D1–D4: the 6 applicable s
 
 | Component | Definition | Coding scale |
 |---|---|---|
-| D1 | statistics with any national public release / 6 | 1 / 0 per statistic |
+| D1 | Σ coverage of the national release (a full-population release counts 1; unknown 0.5) / 6 | coverage 0–1 per statistic |
 | D2 | Σ (format + licence) / 2 / 6 | format: 1 structured (CSV, XLSX, API), 0 PDF or web text; licence: 1 open licence declared, 0 none (“Copyright” = 0) |
 | D3 | Σ (0.5 × lag + 0.5 × regularity) / 6 | lag: ≤D days 1, ≤2D ⅔, ≤3D ⅓, else 0 (D = 30 monthly, 45 quarterly, 90 annual); regularity: share of required periods (Eurostat: S1, S3, S5 monthly; S2 quarterly; S4, S6 annual) with a national release, Nov 2024–Oct 2026; no release in the window = 0 |
 | D4 | Σ (applicable breakdowns published / applicable breakdowns) / 6 | yes 1, partial 0.5 (non-standard age classes), no 0, not applicable (citizenship for stateless persons and Ukraine-only temporary protection) |
@@ -51,8 +53,8 @@ Codes from `analysis/v2/coduri_v2.json`; results from `analysis/v2/rezultate_v2.
 
 | Statistic | Published | Structured release | Coverage (cov) | Full-population release |
 |---|---|---|---|---|
-| S1 applications | yes | CA sheet, data.gov.ro, XLSX, CC-BY-4.0; median lag 14 days; 24 of 24 months | 0.385 | IGI press release of 20.01.2026 (total only, no licence, lag 20 days, no series) |
-| S2 decisions | yes | none: IGI 2024 evaluation PDF only, ≈105 days after the year, 1 of 8 quarters, “Copyright” | 1 (PDF) | — |
+| S1 applications | yes | CA sheet, data.gov.ro, XLSX, CC-BY-4.0 in the catalogue (licence coded unknown); median lag 14 days; 24 of 24 months | unknown (measured 0.385) | IGI press release of 20.01.2026 (total only, no licence, lag 20 days, no series) |
+| S2 decisions | yes | none: IGI 2024 evaluation PDF only (created ≈105 days after the year; publication date and regularity not confirmed, coded unknown), “Copyright” | unknown | — |
 | S3 pending cases | no (produced, sent to Eurostat) | — | — | — |
 | S4 protection stock | yes | none: one figure (4,634 beneficiaries) in an IGI press release of 17.07.2026, lag 10 days, 1 of 2 years, no licence, no breakdowns | 1 (press release) | — |
 | S5 temporary protection | yes | PT sheet, XLSX, CC-BY-4.0, lag 14 days; counts permits issued (a flow), not the stock | 0 | stock only in the IGI 2024 evaluation PDF (lag ≈105 days, 1 of 24 months) |

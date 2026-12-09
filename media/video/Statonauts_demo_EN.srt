@@ -3,53 +3,53 @@
 Live: one click asks Eurostat and data.gov.ro, straight from your browser, for the newest figures.
 
 2
-00:00:08,555 --> 00:00:17,538
+00:00:08,617 --> 00:00:17,790
 Romania in 3D, in dark mode: the guided tour flies from county to county.
 
 3
-00:00:17,588 --> 00:00:25,590
+00:00:17,840 --> 00:00:26,036
 Ask in plain words, by text or voice. Answers come only from checked data, with sources.
 
 4
-00:00:25,640 --> 00:00:31,615
+00:00:26,086 --> 00:00:32,172
 The Lab simulator: tick the proposals and watch the score move live.
 
 5
-00:00:31,665 --> 00:00:38,159
+00:00:32,222 --> 00:00:38,788
 Scenario studio: plan each proposal year by year to 2030, and share the plan as a link.
 
 6
-00:00:38,209 --> 00:00:43,743
+00:00:38,838 --> 00:00:44,649
 Compare countries and scenarios side by side, on the same rules.
 
 7
-00:00:43,793 --> 00:00:49,782
+00:00:44,699 --> 00:00:50,786
 Explorer: every county, every layer, national sources against international ones.
 
 8
-00:00:49,832 --> 00:00:55,356
+00:00:50,836 --> 00:00:56,648
 Daily observatory: every morning it checks the sources and logs what changed.
 
 9
-00:00:55,406 --> 00:01:00,897
+00:00:56,698 --> 00:01:02,306
 The full analysis: every chart and every statistical test, with its limits.
 
 10
-00:01:00,947 --> 00:01:06,400
+00:01:02,356 --> 00:01:07,808
 The mayor's page: pick the reader and the county, print it or save it as PDF.
 
 11
-00:01:06,450 --> 00:01:13,652
+00:01:07,858 --> 00:01:15,224
 One click, and the same page is in Ukrainian.
 
 12
-00:01:13,702 --> 00:01:21,198
+00:01:15,274 --> 00:01:22,870
 The coding sheet: change one answer and the score recomputes as you type.
 
 13
-00:01:21,248 --> 00:01:26,769
+00:01:22,920 --> 00:01:28,667
 Every code links to its evidence. Search the library of sources.
 
 14
-00:01:26,819 --> 00:01:31,319
+00:01:28,717 --> 00:01:33,217
 Reproduction: rerun every score in your own browser, nothing to install.

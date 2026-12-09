@@ -491,7 +491,7 @@ Pașii exacți sunt în `docs/echipa/START_HERE_HUMAN_VALIDATION.md`.
 | 5 twin | `digital_twin.py`, `twin_ext.py` | Shapley eficient; aproximarea verificată pe cazul exact | îndeplinit |
 | 6 integrare | `integrate.py` | ablațiile automate | îndeplinit |
 | 7 validare | itemii K, I, O, Q, X, Z, M; AC2 | itemi cu exerciții separate; analiză testată | pregătit; coduri umane: 0 |
-| 8 aplicație, documente, prezentare | `pages/incnavx.html` (13 secțiuni), demonstrația offline, slide-ul de anexă, `INCNAVX_PITCH.md` | fără erori JS; fără rețea pentru varianta offline | îndeplinit |
+| 8 aplicație, documente, prezentare | `pages/incnavx.html` (13 secțiuni), demonstrația offline, pagina `pages/incnavx.html` | fără erori JS; fără rețea pentru varianta offline | îndeplinit |
 | 9 audit final | §15–16 | fiecare subcriteriu are un motiv, o dovadă și un remediu | îndeplinit |
 
 ## 15. Alinierea la grila UNHCR, pe subcriterii
@@ -510,7 +510,7 @@ Pașii exacți sunt în `docs/echipa/START_HERE_HUMAN_VALIDATION.md`.
 | 3a · dovezi | registrul temporal, hash-uri, instantanee | — | — |
 | 3b · alte țări | BG, PL, 3 țări non-UE | intervențiile aplicate mecanic | declarat |
 | 3c · reproductibil | `integrate.py`, testul end-to-end, dependențele fixate, offline | doar Windows testat | căi lungi tratate; curl |
-| 4a · clar în timpul disponibil | pitch-ul rămâne pe scor; IncNav-X e în anexă | supraîncărcare | versiunea scurtă (`INCNAVX_PITCH.md`) |
+| 4a · clar în timpul disponibil | pitch-ul rămâne pe scor; IncNav-X e în anexă | supraîncărcare | pagina `pages/incnavx.html`, la întrebarea juriului |
 | 4b · narațiune și vizualizări | cazul României în 6 pași; modul de prezentare | — | — |
 | Bonus | extensie metodologică; Z și M pregătite | suprapuneri | delimitare explicită |
 

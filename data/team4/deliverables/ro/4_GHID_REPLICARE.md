@@ -116,7 +116,7 @@ Salvați fiecare fișier care conține una dintre statistici și notați-i ampre
 
 Pentru fiecare statistică, completați `status` (published, produced_not_published, not_produced, …) și puneți `published` = 1 dacă există orice publicare publică națională în ultimele 24 de luni. O statistică trimisă la Eurostat, dar nepublicată național, e `produced_not_published`, cu `published` = 0; în România acesta e cazul S3.
 
-Apoi completați `coverage_share`, ponderea din populația statisticii pe care o acoperă publicarea structurată: 1 dacă acoperă pe toată lumea, 0,385 dacă fișierul acoperă o singură cetățenie (ca la S1 în România, unde fișierul deschis are 1.122 din 2.915 cereri) și 0 dacă numără alt concept (S5 în România numără permisele emise, nu stocul). Dacă o publicare separată acoperă întreaga populație, de exemplu un raport PDF sau un comunicat de presă, adăugați pentru ea un rând `full_release`; în România, totalul cererilor de azil apare într-un comunicat IGI. În `evidence` puneți fișierul și o justificare de un rând.
+Apoi completați `coverage_share`, ponderea din populația statisticii pe care o acoperă publicarea structurată: 1 dacă acoperă pe toată lumea, o pondere precum 0,4 dacă publicarea spune că acoperă doar o parte, `unknown` dacă nu spune pe cine acoperă (ca la S1 în România: codați ce stabilește publicarea, nu estimarea voastră; fișierul deschis are 1.122 din 2.915 cereri) și 0 dacă numără alt concept (S5 în România numără permisele emise, nu stocul). Dacă o publicare separată acoperă întreaga populație, de exemplu un raport PDF sau un comunicat de presă, adăugați pentru ea un rând `full_release`; în România, totalul cererilor de azil apare într-un comunicat IGI. În `evidence` puneți fișierul și o justificare de un rând.
 
 **D1** = 100 × Σ max(coverage_share, 1 dacă există o publicare completă) / 6. România: 5 din 6 statistici au o publicare, dar acoperirea S2 a rămas necunoscută (0,5), deci D1 = 4,5 / 6 = 75,0.
 
@@ -148,7 +148,7 @@ Pentru fiecare statistică publicată, codați cele cinci dezagregări: `yes` sa
 | Localizare subnațională | NUTS 2/3 sau echivalent | unele regiuni sau instituții | absentă |
 | Dizabilitate | setul scurt Washington Group sau echivalent | orice altă variabilă de dizabilitate | absentă |
 
-**D4** = 100 × Σ credit(media dezagregărilor aplicabile) / 6. Exemplul României: fișierul de azil are sexul (1), vârsta în clase nestandard (0,5) și nimic altceva, deci media e 0,3, iar pentru că acoperă 38,5% dintre solicitanți primește 0,3 × 0,385 = 0,116. D4 pentru România e 15,0.
+**D4** = 100 × Σ credit(media dezagregărilor aplicabile) / 6. Exemplul României: fișierul de azil are sexul (1), vârsta în clase nestandard (0,5) și nimic altceva, deci media e 0,3, iar pentru că acoperirea e codată necunoscută (0,5) primește 0,3 × 0,5 = 0,15. D4 pentru România e 15,0.
 
 **Semnalul „do no harm”** rămâne în afara scorului: ridicați-l dacă vreo celulă nenulă publicată are 1–4 persoane fără rotunjire, suprimare sau agregare și notați acest lucru. O dezagregare reținută din motive de confidențialitate e codată `protected` și nu e penalizată niciodată, ca nicio țară să nu fie împinsă să publice tabele riscante. În România 81% dintre celulele nenule din fișierul de azil au 1–4 persoane, deci semnalul e ridicat.
 

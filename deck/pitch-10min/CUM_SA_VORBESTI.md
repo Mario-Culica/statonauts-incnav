@@ -1,6 +1,6 @@
 # Cum vorbiți pitch-ul de 10 minute · Statonauts · 22 slide-uri
 
-Pitch: `deck/pitch-10min/index.html` · 22 slide-uri · total estimat **8:10**, cu demo, din 10 minute.
+Pitch: `deck/pitch-10min/index.html` · 22 slide-uri · total estimat **8:45**, cu videoul demo, din 10 minute.
 
 E aceeași poveste ca în varianta de 15 minute, strânsă: am scos slide-urile despre oameni (226.000), protecția datelor și dovezile sistemului, și am scurtat fiecare text. Dacă juriul întreabă de ele, sunt în răspunsurile de la final.
 
@@ -10,7 +10,7 @@ Un singur număr: câți copii cu protecție temporară trăiesc în județul Ti
 
 1. **Un singur număr** (1–3) · 2. **Cum măsurăm** (4–9) · 3. **Unde se duce numărul** (10–13) · 4. **Ce am construit** (14–18) · 5. **Drumul spre casă** (19–22)
 
-**Vorbitori:** 1 = slide-urile 1–9 · 2 = 10–14 · 3 = 15–22. **Taste:** → următor · ← înapoi · **S** note · **Esc** înapoi la slide.
+**Vorbitori:** 1 = slide-urile 1–9 · 2 = 10–14 · 3 = 15–22. **Taste:** → următor (pe slide-ul 15 pornește videoul) · ← înapoi · **S** note · **D** aplicația live · **Esc** înapoi la slide.
 
 
 ## Capitolul 1 · Un singur număr
@@ -117,9 +117,9 @@ Un singur număr: câți copii cu protecție temporară trăiesc în județul Ti
 
 **Spui:**
 
-> Back to our number, and its two doors. The same thirteen statistics, scored twice: through the Romanian door, a mayor sees forty-nine; through Luxembourg, an analyst sees sixty-six. The data are not missing. They leave the country before they reach home.
+> Where do the numbers go? We took thirteen statistics and asked four questions twice: once at home, once at Eurostat in Luxembourg. Published at all? Reusable? On time? Broken down? On every question, Eurostat gets more of Romania's data than Romanians do. The data are not missing. They leave the country before they reach home.
 
-**Cum:** „Back to our number” ca pe o reîntoarcere. Arată bara portocalie pe 49, cea verde pe 66.
+**Cum:** La „Published at all? Reusable? On time? Broken down?” arată pe rând cele patru perechi de bare: portocaliu acasă, verde la Eurostat. Verdele e mai lung peste tot. Dacă juriul întreabă: aplicația face și un indice din cele patru (49 acasă, 66 la Eurostat), dar e altă măsură decât scorul 47.2, pe 13 statistici, nu pe 6.
 
 ### 11 · What survives the trip · 4:11–4:25 · vorbitorul 2
 
@@ -164,17 +164,19 @@ Un singur număr: câți copii cu protecție temporară trăiesc în județul Ti
 
 **Cum:** „A person has the last word” rar. Ultima frază face trecerea: vorbitorul 3 preia.
 
-### 15 · Live demo · 5:28–6:31 · vorbitorul 3
+### 15 · Demo · 5:28–7:06 · vorbitorul 3
 
-**Apeși:** → pentru ecranele 1, 2 și 4 (asistentul, Lab-ul, altă țară). Click pe ecran îl deschide live; Esc revine. Maximum 15 s pe pagină.
+**Apeși:** → o dată: pornește demo-ul înregistrat (1:35, tur rapid prin aplicație, subtitrări în engleză și muzică în surdină, fără voce), peste slide. Când se termină, → încă o dată îl închide și treci mai departe.
 
 **Spui:**
 
-> One: the assistant answers the mayor: what data exist for Timiș? Every figure has its source; where nothing exists, it says not published. Two: the Lab, where forty-seven point two opens down to every statistic. Three: another country, scored live.
+> Here is the mayor's question, answered in the app.
 
-**Cum:** Ai ~60 s, nu mai mult. Dacă o pagină se încarcă greu, nu aștepta: povestește ecranul și mergi mai departe.
+Apoi lași videoul să ruleze: subtitrările spun tot. Poți adăuga un cuvânt-două peste el, dar nu e nevoie.
 
-### 16 · Any country · 6:31–6:47 · vorbitorul 3
+**Cum:** Videoul vine din `media/video/Statonauts_demo_EN.mp4`; pitch-ul trebuie deschis de pe site (https://razvanalecse.github.io/statonauts-incnav/deck/pitch-10min/) sau de pe server, ca să găsească fișierul. Muzica e încet; dacă sala are boxe, lăsați volumul mic. Dacă videoul nu pornește: Esc, rămâi pe slide și spune textul de rezervă: „One: the assistant answers the mayor: what data exist for Timiș? Every figure has its source; where nothing exists, it says not published. Two: the Lab, where forty-seven point two opens down to every statistic. Three: another country, scored live.” Click pe un ecran sau tasta D deschide aplicația live.
+
+### 16 · Any country · 7:06–7:22 · vorbitorul 3
 
 **Apeși:** → o dată; barele cresc.
 
@@ -184,30 +186,30 @@ Un singur număr: câți copii cu protecție temporară trăiesc în județul Ti
 
 **Cum:** Cele trei cifre pe rând, arătând barele.
 
-### 17 · Feasible · 6:47–7:00 · vorbitorul 3
+### 17 · Feasible · 7:22–7:35 · vorbitorul 3
 
 **Apeși:** → o dată; cifrele cresc.
 
 **Spui:**
 
-> A new country takes one person two and a half to four hours, with public sources only, a form and a guide, and a second person to check.
+> A first coding of a new country takes one person two and a half to four hours, with public sources only, a form and a guide; a second person then codes it blind and the differences are settled at the source.
 
 **Cum:** Scurt și sigur: „two and a half to four hours”.
 
-### 18 · Bonus · 7:00–7:14 · vorbitorul 3
+### 18 · Bonus · 7:35–7:49 · vorbitorul 3
 
 **Apeși:** → o dată; cifrele cresc.
 
 **Spui:**
 
-> The tools reach beyond dissemination. On Data Use in Romania, of twenty-four statistical statements in policy documents, only four name a public source.
+> Beyond our dimension, we built one more card, Data Use, and tested it on Romania: in four policy documents, only four of twenty-four statistical statements say where the figure comes from. And we mapped the other four dimensions, with their evidence.
 
-**Cum:** Spune că e un pas dincolo de dimensiunea noastră. „only four” e cifra.
+**Cum:** Slide-ul arată cele șase dimensiuni IncNav: portocaliu, a noastră (47.2); verde plin, Data Use (construită și testată); punctat, cele patru cartografiate, fiecare cu o dovadă. Arată cardul Data Use la „four of twenty-four” și rândul de jos la „mapped the other four”. Dacă juriul întreabă: sunt piloți. Codarea pentru Data Use a fost asistată de AI și încă trebuie verificată de un om; cifra TEMPO caută doar în numele tabelelor.
 
 
 ## Capitolul 5 · Drumul spre casă
 
-### 19 · The path · 7:14–7:29 · vorbitorul 3
+### 19 · The path · 7:49–8:04 · vorbitorul 3
 
 **Apeși:** → o dată; punctul aleargă pe drum de la 47,2 la 84,6.
 
@@ -217,7 +219,7 @@ Un singur număr: câți copii cu protecție temporară trăiesc în județul Ti
 
 **Cum:** Încet. Urmărește drumul cu mâna. Accent pe „data the state already holds”.
 
-### 20 · What we ask · 7:29–7:46 · vorbitorul 3
+### 20 · What we ask · 8:04–8:21 · vorbitorul 3
 
 **Apeși:** → o dată; cele trei carduri se întorc pe rând.
 
@@ -227,7 +229,7 @@ Un singur număr: câți copii cu protecție temporară trăiesc în județul Ti
 
 **Cum:** ÎNCETINEȘTE. Numără pe degete, pauză după fiecare.
 
-### 21 · Monday · 7:46–8:03 · vorbitorul 3
+### 21 · Monday · 8:21–8:38 · vorbitorul 3
 
 **Apeși:** → o dată; harta se umple de la Timișoara.
 
@@ -237,7 +239,7 @@ Un singur număr: câți copii cu protecție temporară trăiesc în județul Ti
 
 **Cum:** Prima frază, apoi TACI cât se umple harta. Finalul rar.
 
-### 22 · Close · 8:03–8:10 · vorbitorul 3
+### 22 · Close · 8:38–8:45 · vorbitorul 3
 
 **Apeși:** → o dată.
 
@@ -248,7 +250,7 @@ Un singur număr: câți copii cu protecție temporară trăiesc în județul Ti
 **Cum:** Rar, cu pauză între propoziții. Nimic după „Thank you”.
 
 
-**Total estimat: 8:10.** Rezerva e mică: dacă la demo ceasul trece de 6:30, sari direct la slide-ul 16 (Any country).
+**Total estimat: 8:45**, cu videoul demo (1:35). Dacă ceasul trece de 9:30 la repetiție, opriți videoul după scena cu pagina primarului (Esc) și treceți la slide-ul 16.
 
 
 ## Frazele de ținut minte
@@ -256,7 +258,7 @@ Un singur număr: câți copii cu protecție temporară trăiesc în județul Ti
 - „This is the story of one number.”
 - „The number is born a few streets away, and it never comes back.”
 - „We did not invent a ruler.”
-- „Through the Romanian door, a mayor sees forty-nine. Through Luxembourg, sixty-six.”
+- „Eurostat gets more of Romania's data than Romanians do.”
 - „The data exist. They just need to reach home.”
 
 ## Întrebările probabile (răspuns în două fraze)
@@ -265,7 +267,7 @@ Un singur număr: câți copii cu protecție temporară trăiesc în județul Ti
 |---|---|
 | Where do the component scores come from? | From a coding sheet: for each of the six statistics, is it published, in what format, how late, with which breakdowns, each code with a link to the evidence. Fixed rules turn the codes into 0–100; for example, 5 of 6 statistics are published, and one has unknown coverage, so availability is 75.0. |
 | Who checked the codes? | AI proposed them with a link to the evidence. Two of us then coded them all again, blind: the 42 component codes (71% agreement, κ 0.65), the 108 per-statistic codes of the three countries (56%, κ 0.50) and the 50 Bulgaria–Poland codes (56%, κ 0.49). Every disagreement was settled at the source on 8 December. That moved Romania from 45.8 to 47.2, Bulgaria from 43.0 to 55.0 and Poland from 68.3 to 74.1. |
-| Doesn't publishing more put people at risk? | Almost 44% of the 2025 applicants sit in groups of one to four. Hiding only the groups under five protects the same people and keeps 99% of the detail, so protection is not a reason to publish less. |
+| Doesn't publishing more put people at risk? | We estimate that about 44% of the 2025 applicants (90% interval 39–48%) sit in groups of one to four; it is an estimate, rebuilt from Eurostat tables rounded to 5. Hiding the groups under five keeps about 99% of the detail; that is primary suppression only, and a real release also needs secondary suppression so a hidden cell cannot be worked out from the totals. Protection is a reason to publish carefully, not to publish less. |
 | Why these weights and bands? | Equal weights, because weights are a value judgement; we tested 20,000 others and Romania stays below fifty in 62%. The bands are IncNav's: very low under 25, low 25 to 50, high 50 to 75, very high 75 and over. |
 | How do you know the system works? | On the cases we built it with, our checker named 24 of 24 real data problems; simply comparing numbers got one. It runs every day, and 31 countries are recomputed from Eurostat and UNHCR. |
 | Is this an official assessment? | No. It is a test of the method, as the brief asks. |
@@ -275,4 +277,4 @@ Un singur număr: câți copii cu protecție temporară trăiesc în județul Ti
 
 1. O dată cu textul în mână.
 2. De două ori doar cu notele (S) și cronometrul. Ținta: sub 9:30, ca să rămână rezervă.
-3. Demo-ul separat, de trei ori, până intră sigur în 60 de secunde.
+3. Porniți o dată videoul demo cu sunet, pe proiectorul sălii dacă se poate.

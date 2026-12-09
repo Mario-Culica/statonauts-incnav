@@ -43,7 +43,16 @@ jobs:
       - name: Pitch data generated from the result files (deck/*/data.js)
         run: |
           python scripts/build_wow_data.py
-          git diff --exit-code -- deck/wow/data.js deck/pitch-10min/data.js deck/pitch-scurt-final/data.js
+          git diff --exit-code -- deck/pitch-10min/data.js
+      - name: Adjudication reproduced (decisions -> final human codes -> human-adjudicated coding sheet)
+        run: |
+          python validare/aplica_adjudecare.py
+          python validare/fisa_din_coduri_umane.py
+          git diff --exit-code -- validare/rezultate/coduri_finale_umane.json validare/rezultate/adjudecare_rezultat.json data/team4/analysis/v2/coding_sheet_v2_RO_BG_PL_human_adjudicated.csv validare/rezultate/fisa_umana_schimbari.json
+      - name: Anchor profiles for the bands (rezultate_profiluri_ancora.json is reproduced)
+        run: |
+          python data/team4/analysis/v2/profiluri_ancora.py
+          git diff --exit-code -- data/team4/analysis/v2/rezultate_profiluri_ancora.json
       - name: Score with each coder's codes alone (validare/rezultate/scor_pe_codor.json is reproduced)
         run: |
           python validare/scor_pe_codor.py

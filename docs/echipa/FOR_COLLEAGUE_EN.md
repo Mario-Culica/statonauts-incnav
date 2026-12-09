@@ -98,7 +98,7 @@ The app is in English. The nav shows English page names, but the file names are 
 - `python scripts/verify_app_figures.py` checks the figures shown in every page against the result files (it needs the server on port 8770).
 
 **Rebuilding:**
-- the pitch: `bash scripts/build_deck.sh`;
+- the pitch data: `python scripts/build_wow_data.py`;
 - the “Analysis” page: `python scripts/build_analysis.py`.
 
 ## 5. Where things are
@@ -114,7 +114,7 @@ The app is in English. The nav shows English page names, but the file names are 
 | What is left | `data/team4/deliverables/AUDIT_TASKS.md`, `OUTSTANDING_VALIDATION.md` |
 | The sources, figure by figure | `cod/registru_surse.md` |
 | The version before the audit | `data/team4/_legacy/2026-11-27_inainte_de_audit/` |
-| The pitch | `deck/ro/index.html`, `deck/en/index.html`; the rehearsal: `deck/REPETITIE.md` |
+| The pitch | `deck/pitch-10min/index.html` (10 minutes); the script: `deck/pitch-10min/SPEECH_EN.md`; the Romanian speaking guide: `deck/pitch-10min/CUM_SA_VORBESTI.md` |
 
 ## 6. What to do next
 

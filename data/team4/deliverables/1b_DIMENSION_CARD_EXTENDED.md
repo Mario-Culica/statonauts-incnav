@@ -109,9 +109,9 @@ Outside the EU, the periodicity comes from the national statistical programme or
 - **Confidence:** medium. The per-statistic codes are AI-assisted extractions from archived files. Two people coded these blind (lab task V): 55.6% agreement, κ 0.50; the 48 disagreements were adjudicated at the source on 8 Dec 2026. The 42 D1–D7 codes were re-coded blind by one person on 6 Dec 2026: 71% agreement, κ 0.63; after adjudication the AI-assisted codes were right on 39 of 42 (93%) and one error was corrected (42.5 → 45.8). A second team member then coded the same 42 codes blind: the two people agree on 71.4% (κ 0.65).
 
 **What pulls the score down:**
-- The structured asylum sheet (CA) covers 1,122 of 2,915 applications (38.5%). The full population appears only in a press release.
+- The structured asylum sheet (CA) holds 1,122 of 2,915 applications (38.5%, Ukrainians only) but does not say so, so its coverage is coded unknown. The full population appears only in a press release.
 - The temporary-protection sheet (PT) counts permits issued per month, a flow. It covers 0% of the stock. The stock appears only in the IGI 2024 evaluation PDF.
-- First-instance decisions appear once in 8 required quarters, as a PDF about 105 days after the reference year.
+- First-instance decisions appear only in an annual PDF; its publication date and regularity are not confirmed (coded unknown).
 - Stateless persons appear once a year in INS TEMPO (matrix POP105B), with no confirmed release date or licence.
 - S3 (pending cases) is produced and sent to Eurostat, but not published nationally. S4 (protection stock) appears only as one figure in an IGI press release (17.07.2026), with no table and no breakdowns.
 

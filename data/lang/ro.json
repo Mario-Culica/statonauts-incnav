@@ -149,7 +149,7 @@
 "Published": "Publicat",
 ": any national public release in the last 24 months.": ": orice publicare națională în ultimele 24 de luni.",
 "Coverage": "Acoperire",
-": share of the statistic's population that the structured release covers (0.385 if it covers one citizenship only; 0 if it counts another concept).": ": ce parte din populația statisticii acoperă publicarea structurată (0,385 dacă acoperă o singură cetățenie; 0 dacă numără alt concept).",
+": share of the statistic's population that the structured release covers (a share below 1 if the release states that it covers part; unknown if it does not say; 0 if it counts another concept). Code what the release states, not your own estimate.": ": ce parte din populația statisticii acoperă publicarea structurată (o pondere sub 1 dacă publicarea spune că acoperă doar o parte; necunoscut dacă nu spune; 0 dacă numără alt concept). Codați ce spune publicarea, nu estimarea voastră.",
 "Lag": "Întârziere",
 ": days from the end of the period to the latest release.": ": zile de la sfârșitul perioadei până la ultima publicare.",
 "Regularity": "Regularitate",

@@ -1,0 +1,152 @@
+{
+ "metoda": "synthetic coding sheets scored with score_coding_sheet_v2.py; bands: very low < 25 ≤ low < 50 ≤ high < 75 ≤ very high",
+ "profiluri": [
+  {
+   "profil": "nothing published nationally (data sent to Eurostat only)",
+   "parametri": {
+    "published": 0,
+    "structured": false,
+    "licence": false,
+    "lag_periods": 4,
+    "regularity": 0,
+    "breakdown": "no",
+    "metadata": "no",
+    "findability": "no",
+    "coherent": 0
+   },
+   "scor": 0.0,
+   "categorie": "very low",
+   "indicatori": {
+    "I1": 0.0,
+    "I2": 0.0,
+    "I3": 0.0
+   }
+  },
+  {
+   "profil": "two of six statistics, in PDF reports, late and irregular, little metadata",
+   "parametri": {
+    "published": 2,
+    "structured": false,
+    "licence": false,
+    "lag_periods": 2.5,
+    "regularity": 0.25,
+    "breakdown": "no",
+    "metadata": "partial",
+    "findability": "partial",
+    "coherent": 0
+   },
+   "scor": 21.1,
+   "categorie": "very low",
+   "indicatori": {
+    "I1": 41.7,
+    "I2": 16.7,
+    "I3": 4.9
+   }
+  },
+  {
+   "profil": "all six statistics, but only as PDF reports, late and irregular, no breakdowns",
+   "parametri": {
+    "published": 6,
+    "structured": false,
+    "licence": false,
+    "lag_periods": 2.5,
+    "regularity": 0.5,
+    "breakdown": "no",
+    "metadata": "partial",
+    "findability": "partial",
+    "coherent": 0
+   },
+   "scor": 37.5,
+   "categorie": "low",
+   "indicatori": {
+    "I1": 75.0,
+    "I2": 16.7,
+    "I3": 20.9
+   }
+  },
+  {
+   "profil": "all six as PDF reports, on time and regular, totals only, documented",
+   "parametri": {
+    "published": 6,
+    "structured": false,
+    "licence": false,
+    "lag_periods": 1,
+    "regularity": 1,
+    "breakdown": "no",
+    "metadata": "yes",
+    "findability": "yes",
+    "coherent": 1
+   },
+   "scor": 72.2,
+   "categorie": "high",
+   "indicatori": {
+    "I1": 100.0,
+    "I2": 66.7,
+    "I3": 50.0
+   }
+  },
+  {
+   "profil": "all six as open structured files, late (within 2× the deadline), totals only",
+   "parametri": {
+    "published": 6,
+    "structured": true,
+    "licence": true,
+    "lag_periods": 2,
+    "regularity": 0.75,
+    "breakdown": "no",
+    "metadata": "partial",
+    "findability": "partial",
+    "coherent": 1
+   },
+   "scor": 64.6,
+   "categorie": "high",
+   "indicatori": {
+    "I1": 75.0,
+    "I2": 83.3,
+    "I3": 35.4
+   }
+  },
+  {
+   "profil": "all six as open structured files, on time, totals only, documented",
+   "parametri": {
+    "published": 6,
+    "structured": true,
+    "licence": true,
+    "lag_periods": 1,
+    "regularity": 1,
+    "breakdown": "no",
+    "metadata": "yes",
+    "findability": "yes",
+    "coherent": 1
+   },
+   "scor": 83.3,
+   "categorie": "very high",
+   "indicatori": {
+    "I1": 100.0,
+    "I2": 100.0,
+    "I3": 50.0
+   }
+  },
+  {
+   "profil": "all six as open structured files, on time, with every breakdown, documented",
+   "parametri": {
+    "published": 6,
+    "structured": true,
+    "licence": true,
+    "lag_periods": 1,
+    "regularity": 1,
+    "breakdown": "yes",
+    "metadata": "yes",
+    "findability": "yes",
+    "coherent": 1
+   },
+   "scor": 100.0,
+   "categorie": "very high",
+   "indicatori": {
+    "I1": 100.0,
+    "I2": 100.0,
+    "I3": 100.0
+   }
+  }
+ ]
+}

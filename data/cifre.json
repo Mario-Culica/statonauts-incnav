@@ -75,7 +75,7 @@
    "definition": "Monthly first and subsequent applications, all citizenships. The national monthly file is the only structured national source.",
    "warning": "The national file gives 201, which matches Ukrainian applicants (200), not the total (360). Read as a total, it undercounts by 44%. This happened in 20 of 22 months tested (McNemar p_Holm = 0.0003).",
    "level": "wrong-if-misread",
-   "component": "D5 (population stated wrongly), coverage 38.5% in D2–D4",
+   "component": "D5 (population stated wrongly); coverage coded unknown in D1–D4 because the file does not state it (38.5% by our comparison)",
    "producer": "IGI",
    "report": {
     "subject": "Foaia „CA” din fișierul lunar IGI: populația acoperită nu este declarată",
@@ -220,7 +220,7 @@
     }
    ],
    "definition": "Decisions granting refugee status or subsidiary protection at first instance.",
-   "warning": "Published nationally only once, as a PDF about 105 days after the year; the 2025 figures are not published in Romania. Eurostat has them quarterly (180 decisions in 2026-Q3). National and Eurostat 2024 figures differ by 2.8%.",
+   "warning": "Published nationally only in an annual PDF (created about 105 days after the year; publication date not confirmed); the 2025 figures are not published in Romania. Eurostat has them quarterly (180 decisions in 2026-Q3). National and Eurostat 2024 figures differ by 2.8%.",
    "level": "caution",
    "component": "D2, D3, D6",
    "producer": "IGI",
@@ -234,7 +234,7 @@
      "question": "Câți solicitanți de azil au primit protecție în România în 2024?",
      "unit": "decizii pozitive (242 statut de refugiat, 482 protecție subsidiară)",
      "definition": "Decizii de acordare a statutului de refugiat sau a protecției subsidiare, în primă instanță.",
-     "warning": "Publicate la nivel național o singură dată, ca PDF, la circa 105 zile după an; cifrele pentru 2025 nu sunt publicate în România. Eurostat le are trimestrial (180 de decizii în T3 2026). Cifrele naționale și Eurostat pentru 2024 diferă cu 2,8%."
+     "warning": "Publicate la nivel național doar într-un PDF anual (creat la circa 105 zile după an; data publicării neconfirmată); cifrele pentru 2025 nu sunt publicate în România. Eurostat le are trimestrial (180 de decizii în T3 2026). Cifrele naționale și Eurostat pentru 2024 diferă cu 2,8%."
     },
     "uk": {
      "title": "Позитивні рішення першої інстанції щодо притулку, 2024",

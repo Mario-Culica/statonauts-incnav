@@ -60,7 +60,7 @@ Patru reguli dau forma scorului.
 
 - **Un defect contează într-o singură componentă.** Formatul și licența se judecă în D2, întârzierea în D3, dezagregările lipsă în D4, o descriere greșită în D5, o cifră diferită în D6 și găsirea în D7. Astfel aceeași problemă nu e penalizată de două ori.
 - **Numitorul e mereu 6 statistici.** O statistică nepublicată primește 0 pe fiecare element, ca în ODIN, Open Data Inventory. Dacă s-ar număra doar statisticile publicate, încă o publicare slabă ar putea scădea scorul; cu numitor fix, a publica mai mult nu poate strica niciodată.
-- **O publicare primește credit pentru ponderea populației pe care o acoperă.** Un fișier care acoperă 38,5% dintre solicitanți contează ca 38,5% dintr-o publicare. Dacă o publicare separată acoperă pe toată lumea, de exemplu un raport PDF sau un comunicat de presă, statistica primește valoarea mai bună dintre cele două.
+- **O publicare primește credit pentru ponderea populației pe care o acoperă.** Un fișier care acoperă 40% dintre solicitanți contează ca 40% dintr-o publicare. Dacă o publicare separată acoperă pe toată lumea, de exemplu un raport PDF sau un comunicat de presă, statistica primește valoarea mai bună dintre cele două.
 - **Actualitatea depinde de cât de des ar trebui să apară o statistică.** Întârzierea e comparată cu o bază de 30 de zile pentru statisticile lunare, 45 pentru cele trimestriale și 90 pentru cele anuale. O publicare în limita unei baze primește 1, în limita a două ⅔, a trei ⅓, iar mai târziu 0. Actualitatea e jumătate acest scor de întârziere și jumătate regularitatea, adică ponderea publicărilor așteptate care au apărut efectiv în ultimele 24 de luni.
 
 Fiecare componentă primește un scor de la 0 la 100, rotunjit la o zecimală. Indicatorii sunt mediile componentelor lor (I1 din D1 și D7; I2 din D2, D5 și D6; I3 din D3 și D4), iar scorul e media celor trei indicatori, deci fiecare indicator are aceeași greutate indiferent câte componente are. Scorul se citește în cele patru categorii IncNav, care sunt convenții, nu praguri calibrate: foarte ridicat de la 75, ridicat de la 50, scăzut de la 25 și foarte scăzut sub 25.
@@ -91,8 +91,8 @@ Tabelul rezumă aceste coduri.
 
 | Statistica | Publicarea națională folosită | Structurat · licență deschisă | Populația acoperită | Întârziere · regularitate | Dezagregări publicate |
 |---|---|---|---|---|---|
-| S1 Cereri de azil | XLSX lunar IGI pe data.gov.ro (foaia CA); totalul anual într-un comunicat IGI | da · CC BY 4.0 (comunicatul: nu, „Copyright”) | 38,5% (doar cetățeni ucraineni, nespecificat) | 14 zile · 24 din 24 de luni | sex da; vârstă în clase nestandard; cetățenie, localizare, dizabilitate nu |
-| S2 Decizii în primă instanță | Evaluarea IGI 2024 (PDF) | nu · nu | completă, doar 2024 | circa 105 zile · 1 din 8 trimestre | niciuna (doar rezultatul) |
+| S1 Cereri de azil | XLSX lunar IGI pe data.gov.ro (foaia CA); totalul anual într-un comunicat IGI | CC BY 4.0 în catalog, neconfirmat pe pagina fișierului: codat necunoscut (comunicatul: nu, „Copyright”) | măsurat 38,5% (doar cetățeni ucraineni, nespecificat): codat necunoscut | 14 zile · 24 din 24 de luni | sex da; vârstă în clase nestandard; cetățenie, localizare, dizabilitate nu |
+| S2 Decizii în primă instanță | Evaluarea IGI 2024 (PDF) | nu · nu | nespecificată: codat necunoscut | PDF creat la circa 105 zile după an; data publicării și regularitatea neconfirmate: codate necunoscute | niciuna (doar rezultatul) |
 | S3 Cereri în curs | niciuna (produsă: IGI o trimite la Eurostat, `migr_asypenctzm`) | – | – | – | – |
 | S4 Stocul de protecție internațională | comunicatul IGI din 17.07.2026: 4.634 de beneficiari cu drept de ședere valabil la 7 iulie 2026, ca text | nu · nu | completă | 10 zile · 0,5 | niciuna |
 | S5 Protecție temporară | XLSX lunar IGI (foaia PT) numără permisele emise, nu stocul; stocul apare doar în Evaluarea IGI 2024 (PDF, 162.147) | fișierul da · CC BY 4.0 | 0% din stoc în fișier | fișierul 14 zile; stocul circa 105 zile · 1 din 24 de luni | sex da; vârstă nestandard (fișierul) |
@@ -146,7 +146,7 @@ Urmează indicatorii: I1 = (75,0 + 80,0) / 2 = 77,5, I2 = (18,8 + 66,7 + 33,3) /
 
 ### 5.3 De ce România are un scor scăzut
 
-Profilul spune povestea mai bine decât scorul. Disponibilitatea e bună: cinci din șase statistici au o publicare națională, iar acoperirea uneia (deciziile) a rămas necunoscută, deci D1 e 75,0. Aproape tot ce urmează e slab. Deciziile apar o dată în 8 trimestre așteptate, într-un PDF publicat la circa 105 zile după an. Apatrizii apar o dată pe an în INS TEMPO (POP105B), fără o dată de publicare confirmată. Puține statistici au dezagregări. Fișierul structurat de azil acoperă doar 38,5% dintre solicitanți, pentru că numără doar ucrainenii, iar fișierul de protecție temporară numără permisele emise, nu numărul persoanelor protejate acum. Pentru că metoda creditează o publicare doar cu ponderea populației pe care o acoperă efectiv, aceste două fișiere deschise, care arată bine pe hârtie, contează puțin. Actualitatea și detaliul (I3, 24,4) e indicatorul cel mai slab.
+Profilul spune povestea mai bine decât scorul. Disponibilitatea e bună: cinci din șase statistici au o publicare națională, iar acoperirea uneia (deciziile) a rămas necunoscută, deci D1 e 75,0. Aproape tot ce urmează e slab. Deciziile apar doar într-un PDF anual, fără dată de publicare sau regularitate confirmate. Apatrizii apar o dată pe an în INS TEMPO (POP105B), fără o dată de publicare confirmată. Puține statistici au dezagregări. Fișierul structurat de azil conține doar ucraineni (38,5% dintre solicitanți) fără să spună asta, deci acoperirea lui e codată necunoscută, iar fișierul de protecție temporară numără permisele emise, nu numărul persoanelor protejate acum. Pentru că metoda creditează o publicare doar cu ponderea populației pe care o acoperă efectiv, aceste două fișiere deschise, care arată bine pe hârtie, contează puțin. Actualitatea și detaliul (I3, 24,4) e indicatorul cel mai slab.
 
 ### 5.4 Cât de sigur e rezultatul
 
@@ -323,7 +323,7 @@ Pilotul nu a fost doar un test: mai multe lucruri găsite în România au schimb
 
 | Dovada din pilot | Cum răspunde metoda |
 |---|---|
-| Un fișier structurat acoperă tăcut o subpopulație (H1, M1) | D5 notează populația și conceptul ca *corecte*, nu doar prezente; fiecare publicare e creditată cu ponderea populației acoperite (aici 38,5%) |
+| Un fișier structurat acoperă tăcut o subpopulație (H1, M1) | D5 notează populația și conceptul ca *corecte*, nu doar prezente; fiecare publicare e creditată cu ponderea populației acoperite (aici fișierul nu o spune, deci acoperirea e codată necunoscută; `CODEBOOK.md` §0) |
 | Aceeași cifră are două definiții (H2, E10) | Conceptul în D5 = parțial; comparația D6 primește 0 ca „necomparabil”, nu ca eroare |
 | Celule mici publicate neprotejat (H5) | Semnalul „do no harm” lângă D4, în afara scorului; suprimarea justificată nu e penalizată niciodată |
 | Dizabilitatea e numită în Task Outline | D4 are 5 dezagregări |

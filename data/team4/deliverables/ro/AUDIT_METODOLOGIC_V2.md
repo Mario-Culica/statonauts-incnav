@@ -398,6 +398,22 @@ AC1 e doar puțin peste κ, deci acordul moderat nu e un efect al categoriilor d
 
 Pentru cine acceptă că cele trei întrebări contează cam la fel, România e „scăzut” în circa 7 scenarii din 10, nu în 6; intervalul trece totuși peste 50, pentru că rămân cele șase coduri necunoscute. Rezultatul principal rămâne α = 1.
 
+### 9.2 Ce înseamnă benzile: profiluri-ancoră (adăugat pe 9 dec. 2026)
+
+Benzile (foarte scăzut < 25 ≤ scăzut < 50 ≤ ridicat < 75 ≤ foarte ridicat) sunt convenții IncNav, nu praguri calibrate. Ca să arătăm ce separă, `analysis/v2/profiluri_ancora.py` scrie fișe de codare sintetice pentru practici tipice de publicare și le punctează cu scorer-ul publicat (rezultat în `rezultate_profiluri_ancora.json`). Profilurile vin doar din reguli, nu din România.
+
+| Profil (cele 6 statistici-nucleu) | Scor | Bandă |
+|---|---|---|
+| nimic publicat național (date trimise doar la Eurostat) | 0,0 | foarte scăzut |
+| două din șase statistici, în rapoarte PDF, târziu și neregulat, metadate puține | 21,1 | foarte scăzut |
+| toate șase, dar doar ca rapoarte PDF, târziu și neregulat, fără defalcări | 37,5 | scăzut |
+| toate șase ca fișiere deschise structurate, târziu (în 2× termenul), doar totaluri | 64,6 | ridicat |
+| toate șase ca rapoarte PDF, la timp și regulat, doar totaluri, documentate | 72,2 | ridicat |
+| toate șase ca fișiere deschise structurate, la timp, doar totaluri, documentate | 83,3 | foarte ridicat |
+| toate șase ca fișiere deschise structurate, la timp, cu toate defalcările, documentate | 100,0 | foarte ridicat |
+
+Citite așa: **foarte scăzut** înseamnă că aproape nimic nu ajunge la public acasă; **scăzut**, că statisticile există național, dar mai ales ca rapoarte târzii și neregulate; **ridicat**, că toate sunt publicate fie la timp, fie ca date deschise; **foarte ridicat**, deschise, structurate, la timp și documentate. România (47,2) stă între profilurile „rapoarte PDF târzii” și „rapoarte PDF la timp”, ceea ce se potrivește cu amestecul ei: un fișier deschis la timp, restul în rapoarte sau necunoscut. Profilurile arată și o limită spusă la §5: media aritmetică e compensatorie, deci o țară cu totaluri deschise la timp și fără nicio defalcare ajunge totuși „foarte ridicat” (83,3); de aceea măsura de utilizator U și componenta de defalcări D4 sunt raportate lângă scor.
+
 ## 10. Riscuri reziduale
 
 | Risc | Efect | Atenuare | Responsabil |

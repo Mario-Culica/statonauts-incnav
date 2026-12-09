@@ -482,5 +482,28 @@ section[data-anim="derive"] .note,section[data-anim="dimension"] .note,section[d
 .s-anat .an-chart svg{overflow:visible}
 .s-anat .an-legend{margin-top:64px!important;flex-wrap:nowrap;gap:26px;font-size:16px}
 
+/* recorded demo: plays over the slide on the next → */
+.s-app .demo-video{position:absolute;inset:24px 40px;z-index:30;display:flex;align-items:center;justify-content:center;background:rgba(6,20,22,.96);border-radius:18px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.s-app .demo-video video{width:100%;height:100%;object-fit:contain;border-radius:12px;background:#000}
+.s-app .demo-video:not(.visible){pointer-events:none}
+
+/* two doors: how 49 and 66 are built */
+.chart .capnote{font-size:18px;fill:#9fb9b5;font-style:italic}
+.chart .sep{stroke:rgba(255,255,255,.25);stroke-width:2;stroke-dasharray:6 6}
+.chart .lab-strong{fill:#fff;font-weight:800}
+.chart .val-strong{font-size:38px}
+
+/* bonus: the six IncNav dimensions, by how far we took each */
+.s-bonus .bk-grid{margin-top:30px}
+.s-bonus .bk.dx-ours{border:2px solid var(--warm)}
+.s-bonus .bk.dx-ours .chip{background:var(--warm);color:#2a0d02;border-color:var(--warm)}
+.s-bonus .bk.dx-ours .code,.s-bonus .bk.dx-ours .bk-p b{color:var(--warm)}
+.s-bonus .bk.dx-built{border:2px solid var(--cool)}
+.s-bonus .bk.dx-built .chip{background:var(--cool);color:#03211d;border-color:var(--cool)}
+.s-bonus .bk.dx-map{border-style:dashed}
+.s-bonus .bk.dx-map .chip{color:#9fb9b5;border-color:#3a5753}
+.s-bonus .bk-p b{font-size:30px}
+.s-bonus .bk-p b{white-space:nowrap}
+
 /* process chart on the "feasible" slide (scripts/build_process_diagram.py) */
 .flow{margin:14px 0 0}.flow img{display:block;width:100%;height:auto;height:auto}

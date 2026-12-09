@@ -61,7 +61,7 @@ Four rules shape the score.
 
 - **One defect counts in one component only.** Format and licence are judged in D2, lateness in D3, missing breakdowns in D4, a wrong description in D5, a differing figure in D6 and findability in D7. This avoids punishing the same problem twice.
 - **The denominator is always the 6 statistics.** An unpublished statistic scores 0 on every element, as in ODIN, the Open Data Inventory. If only published statistics were counted, publishing one more weak release could lower the score; with a fixed denominator, publishing more can never hurt.
-- **A release earns credit for the share of the population it covers.** A file that covers 38.5% of applicants counts as 38.5% of a release. If a separate release covers everyone, for example a PDF report or a press release, the statistic earns the better of the two.
+- **A release earns credit for the share of the population it covers.** A file that covers 40% of applicants counts as 40% of a release. If a separate release covers everyone, for example a PDF report or a press release, the statistic earns the better of the two.
 - **Timeliness depends on how often a statistic should appear.** The delay is compared with a base of 30 days for monthly statistics, 45 for quarterly and 90 for annual ones. A release within one base delay scores 1, within two ⅔, within three ⅓, and later 0. Timeliness is half this delay score and half regularity, the share of expected releases that actually appeared in the last 24 months.
 
 Each component is scored from 0 to 100 and rounded to one decimal. The indicators are the means of their components (I1 of D1 and D7; I2 of D2, D5 and D6; I3 of D3 and D4), and the score is the mean of the three indicators, so each indicator weighs the same regardless of how many components it has. The score is read in the four IncNav bands, which are conventions rather than calibrated thresholds: very high from 75, high from 50, low from 25 and very low below 25.
@@ -92,8 +92,8 @@ The table summarises these codes.
 
 | Statistic | National release used | Structured · open licence | Population covered | Lag · regularity | Breakdowns published |
 |---|---|---|---|---|---|
-| S1 Asylum applications | IGI monthly XLSX on data.gov.ro (sheet CA); annual total in an IGI press release | yes · CC BY 4.0 (the press release: no, "Copyright") | 38.5% (Ukrainian citizens only, not stated) | 14 days · 24 of 24 months | sex yes; age in non-standard classes; citizenship, location, disability no |
-| S2 First-instance decisions | IGI Evaluation 2024 (PDF) | no · no | full, 2024 only | about 105 days · 1 of 8 quarters | none (outcome only) |
+| S1 Asylum applications | IGI monthly XLSX on data.gov.ro (sheet CA); annual total in an IGI press release | CC BY 4.0 in the catalogue, not confirmed on the file page: coded unknown (the press release: no, "Copyright") | measured 38.5% (Ukrainian citizens only, not stated): coded unknown | 14 days · 24 of 24 months | sex yes; age in non-standard classes; citizenship, location, disability no |
+| S2 First-instance decisions | IGI Evaluation 2024 (PDF) | no · no | not stated: coded unknown | PDF created about 105 days after the year; publication date and regularity not confirmed: coded unknown | none (outcome only) |
 | S3 Pending cases | none (produced: IGI sends it to Eurostat, `migr_asypenctzm`) | – | – | – | – |
 | S4 International protection stock | IGI press release of 17.07.2026: 4,634 beneficiaries with a valid right of residence at 7 July 2026, as text | no · no | full | 10 days · 0.5 | none |
 | S5 Temporary protection | IGI monthly XLSX (sheet PT) counts permits issued, not the stock; the stock appears only in the IGI Evaluation 2024 (PDF, 162,147) | file yes · CC BY 4.0 | 0% of the stock in the file | file 14 days; stock about 105 days · 1 of 24 months | sex yes; age non-standard (file) |
@@ -147,7 +147,7 @@ The indicators follow: I1 = (75.0 + 80.0) / 2 = 77.5, I2 = (18.8 + 66.7 + 33.3) 
 
 ### 5.3 Why Romania scores low
 
-The profile tells the story better than the score. Availability is good: five of six statistics have some national release, and the coverage of one (decisions) stayed unknown, so D1 is 75.0. Almost everything after that is weak. Decisions appear once in 8 expected quarters, in a PDF published about 105 days after the year. Stateless persons appear once a year in INS TEMPO (POP105B), with no confirmed release date. Few statistics carry breakdowns. The structured asylum file covers only 38.5% of applicants, because it counts Ukrainians only, and the temporary-protection file counts permits issued rather than the number of people currently protected. Because the method credits a release only for the share of the population it actually covers, these two open files, which look good on paper, count for little. Timeliness and detail (I3, 24.4) is the weakest indicator.
+The profile tells the story better than the score. Availability is good: five of six statistics have some national release, and the coverage of one (decisions) stayed unknown, so D1 is 75.0. Almost everything after that is weak. Decisions appear only in an annual PDF, with no confirmed publication date or regularity. Stateless persons appear once a year in INS TEMPO (POP105B), with no confirmed release date. Few statistics carry breakdowns. The structured asylum file holds Ukrainians only (38.5% of applicants) without saying so, so its coverage is coded unknown, and the temporary-protection file counts permits issued rather than the number of people currently protected. Because the method credits a release only for the share of the population it actually covers, these two open files, which look good on paper, count for little. Timeliness and detail (I3, 24.4) is the weakest indicator.
 
 ### 5.4 How certain the result is
 
@@ -419,7 +419,7 @@ The pilot was not only a test: several things we found in Romania changed the me
 
 | Evidence from the pilot | How the method answers it |
 |---|---|
-| A structured file silently covers a subpopulation (H1, M1) | D5 scores population and concept as *correct*, not just present; each release is credited by the share of the population it covers (38.5% here) |
+| A structured file silently covers a subpopulation (H1, M1) | D5 scores population and concept as *correct*, not just present; each release is credited by the share of the population it covers (here the file does not state it, so its coverage is coded unknown; `CODEBOOK.md` §0) |
 | The same figure has two definitions (H2, E10) | D5 concept = partial; the D6 slot scores 0 as "not comparable", not as an error |
 | Small cells published unprotected (H5) | Do-no-harm flag beside D4, outside the score; justified suppression never penalised |
 | Disability named in the Task Outline | D4 has 5 breakdowns |
