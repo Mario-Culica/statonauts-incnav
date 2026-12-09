@@ -1,0 +1,26 @@
+record_type,country,item,label,status,published,coverage_share,structured,open_licence,periodicity,lag_days,regularity_share,sex,age,citizenship,location,disability,code,national_value,reference_value,evidence,notes
+statistic,RO,S1,Asylum applications (flow),published,1,unknown,1,,monthly,23.0,0.875,yes,partial,no,no,no,,,,"data.gov.ro, weekly PT/CA files (CC-BY-4.0): 21 of 24 months Nov 2022-Oct 2024 released by 24 Nov 2024 (Aug-Oct 2024 uploaded only in Jan 2025); median lag 23 days over Nov 2023-Oct 2024; same sheets and breakdowns as today",
+full_release,RO,S1,Asylum applications (flow) · separate full-population release,,1,1,0,0,monthly,19.5,0.0833,no,no,partial,no,no,,,,"IGI press releases: 2022 total 12,368 (17.01.2023), 2023 total 10,157 (26.01.2024), February 2024: 267 (13.03.2024), April 2024: 225 (13.05.2024), H1 2024: 1,312 (08.08.2024); quarterly cumulatives in 2023; top-5 citizenships given; monthly periods 2 of 24; median lag 19.5 days (26, 13, 13, 39) over Nov 2023-Oct 2024",
+statistic,RO,S2,First-instance decisions,published,1,unknown,0,0,quarterly,,,no,no,no,no,no,,,,"Analiza IGI 2023 (PDF posted 21.06.2024): 933 positive first-instance decisions (491 refugee, 442 subsidiary), by type only; 1 of 8 expected quarters; lag 173 days. The 2022 analysis (13.06.2023) gives no decisions",
+statistic,RO,S3,Pending applications (stock),produced_not_published,0,,,,monthly,,,,,,,,,,,,
+statistic,RO,S4,Refugees and international protection beneficiaries (stock),produced_not_published,0,,,,annual,,,,,,,,,,,no stock of international-protection beneficiaries found for Nov 2022-Oct 2024: IGI posts searched (4 queries) and both annual analyses,"Today's figure (4,634, press release 17.07.2026) is the first one found"
+statistic,RO,S5,Temporary protection,published,1,0.0,1,1,monthly,23.0,0.875,yes,partial,no,no,no,,,,"data.gov.ro, PT sheet of the weekly files: permits issued, not the stock (as today)",
+full_release,RO,S5,Temporary protection · separate full-population release,,1,1,0,0,monthly,173,0.0833,no,no,n/a,no,no,,,,"stock only in the IGI annual analyses: 101,077 (end 2022, posted 13.06.2023) and 146,020 (end 2023, posted 21.06.2024); 2 of 24 months; lag 173 days for the one in Nov 2023-Oct 2024",
+statistic,RO,S6,Stateless persons (stock),published,1,1,1,,annual,,0.5,yes,yes,n/a,yes,no,,,,http://statistici.insse.ro:8077/tempo-ins/matrix/POP105B,"Corectat 03.12.2026 după verificarea surselor: INS TEMPO, matricea POP105B (populația rezidentă la 1 ianuarie pe vârste, sexe și grupe de cetățenie), categoria „Apatrid”: 296 (2024), 293 (2025); serie anuală 2014–2025, ultima actualizare 19.10.2026, interogată prin API-ul TEMPO. Tabel structurat cu grupe de vârstă de 5 ani. Data primei publicări a fiecărei valori nu e confirmată: întârzierea rămâne necunoscută (cu limite), regularitatea 0,5 (o actualizare confirmată în fereastră). Licența: insse.ro declară reutilizarea „conform licenței pentru o guvernare deschisă”, dar pagina TEMPO nu o repetă; rămâne necunoscută. Defalcarea pe județe rămâne din recensământul 2021, tabelul 1.18."
+metadata,RO,pop,,,,,,,,,,,,,,,partial,,,,
+metadata,RO,concept,,,,,,,,,,,,,,,partial,,,,
+metadata,RO,period,,,,,,,,,,,,,,,yes,,,,
+metadata,RO,producer,,,,,,,,,,,,,,,yes,,,,
+metadata,RO,date,,,,,,,,,,,,,,,yes,,,,
+metadata,RO,method,,,,,,,,,,,,,,,no,,,,
+findability,RO,link,,checked,,,,,,,,,,,,,yes,,,https://igi.mai.gov.ro/informatii-publice/statistici/,Human check 06.12.2026 (task E): first content link of the IGI Statistici page is Date deschise -> IGI on data.gov.ro; present in our archived copy of 24.11.2026; page last modified 2022-02-01. Was coded no in error.
+findability,RO,portal,,,,,,,,,,,,,,,yes,,,,
+findability,RO,calendar,,,,,,,,,,,,,,,no,,,,
+findability,RO,stable_site,,,,,,,,,,,,,,,yes,,,,
+findability,RO,stable_portal,,,,,,,,,,,,,,,yes,,,,
+d6_slot,RO,S1 2022,Asylum applications (flow),checked,,,,,,,,,,,,,,12368,12355,,IGI 17.01.2023; Eurostat migr_asyappctza TOTAL applicants
+d6_slot,RO,S1 2023,Asylum applications (flow),checked,,,,,,,,,,,,,,10157,10095,,"IGI 26.01.2024 (10,102 in the release of 01.01.2024, also within 2%); Eurostat TOTAL"
+d6_slot,RO,S2 2022,First-instance decisions,checked,,,,,,,,,,,,,,1013,1025,,Analiza IGI 2023 table: 467 refugee + 546 subsidiary for 2022; Eurostat migr_asydcfsta POS
+d6_slot,RO,S2 2023,First-instance decisions,checked,,,,,,,,,,,,,,933,965,,Analiza IGI 2023: 933; Eurostat POS
+d6_slot,RO,S5 2022,Temporary protection,checked,,,,,,,,,,,,,,101077,100955,,"Analiza IGI 2022 (permits for 101,077 beneficiaries, Ukraine section); Eurostat migr_asytpsm Dec 2022"
+d6_slot,RO,S5 2023,Temporary protection,checked,,,,,,,,,,,,,,146020,145850,,"Analiza IGI 2023 (146,020 TP beneficiaries); Eurostat migr_asytpsm Dec 2023"

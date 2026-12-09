@@ -2,6 +2,12 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 47.2, after the source check of 3 December, the human check of 6 December and the full human adjudication of 8–9 December 2026.*
 
+## 2026-12-09 · Romania two years earlier: does the score detect change? (no current score changed)
+- New: `analysis/v2/trecut/build_past_sheet.py` builds Romania's coding sheet for 24 Nov 2024 (window Nov 2022–Oct 2024) from dated public sources (data.gov.ro upload dates, IGI website post and PDF dates, Eurostat), scores it with the unchanged scorer and writes `comparatie_2024_2026.json`. The timeliness rule reproduces today's codes exactly before it is applied to the past.
+- Result: 48.4 in Nov 2024 against 47.2 today (49.0 if the S2 lag stays unknown, as today). D1 +16.7 (S4 stock published from 2026), D3 +15.1 (monthly files on time), D6 −58.4 (decisions and the TP stock no longer published); D2, D4, D5, D7 unchanged.
+- Past codes are AI-assisted and not yet human-checked; undated items keep today's code. Third-party files (two IGI analyses, six press releases) are in the private snapshot; `trecut/SURSE_trecut.csv` lists URL, posting date and SHA-256.
+- Added to `3_FULL_ANALYSIS_EN.md` §9.6, the jury handout, `JURY_DEFENCE.md` question 56, `FINAL_SCORING_MATRIX.md` 1.1, `JURY_GUIDE_SCORING_MAP.md` and the Methodology page (`#schimbare`).
+
 ## 2026-12-09 · Agreement with general open-data indices (no score changed)
 - New check, `analysis/validitate_indici_generali.py`: the three hand-coded countries compared with ODIN (database of 9 Dec 2026), the EU's Open Data Maturity 2025 and World Bank SPI 2024 pillar 2. Values, sources and access dates in `analysis/validitate/V2_indici_generali_surse.csv`; result in `V2_indici_generali.json`.
 - Result: our I1 orders Poland > Romania > Bulgaria exactly as all four external measures (3 of 3 pairs); the overall score agrees on 2 of 3 pairs (Romania and Bulgaria swap, because of D6, D4 and D3, which general indices do not measure).

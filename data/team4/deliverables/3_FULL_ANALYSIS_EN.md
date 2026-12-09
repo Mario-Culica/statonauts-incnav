@@ -308,6 +308,26 @@ The 30-country check above uses the automated screening score. For the three cou
 
 **What it shows.** A country can be good at open data in general and still poor at publishing statistics on refugees and stateless people: Romania is 13th in the world in ODIN and in the "follower" group of Open Data Maturity, but scores 47.2 here. General indices cannot see this gap; this is what the dimension adds. The evidence is limited: three countries, and the external values are taken as published, without checking them.
 
+### 9.6 Does the score detect change? Romania two years earlier
+
+A monitoring indicator must move when dissemination changes, and only then. We scored Romania again for a reference date exactly two years earlier, **24 November 2024** (window November 2022 – October 2024), with the same codebook, the same scorer and the same conventions as today (`analysis/v2/trecut/build_past_sheet.py`; result in `comparatie_2024_2026.json`).
+
+**How the past was reconstructed.** Every change rests on a dated public source: the upload date of each IGI file on data.gov.ro (portal API), the posting date of each IGI press release and annual analysis (the IGI website's own API), and Eurostat's current values for 2022 and 2023. Applying the timeliness rule to today's window reproduces today's codes exactly (24 of 24 months, median lag 14 days), so the rule is applied as it was. Items we cannot date for the earlier window (metadata, findability, the INS table for stateless persons, licences and coverage) keep today's code.
+
+| | Nov 2024 | Nov 2026 | Change | What changed in the sources |
+|---|---|---|---|---|
+| **Score** | **48.4** | **47.2** | −1.2 | none in the category: "low" both times |
+| D1 Availability | 58.3 | 75.0 | +16.7 | the stock of international-protection beneficiaries (S4) is published for the first time (IGI press release, July 2026) |
+| D3 Timeliness | 18.6 | 33.7 | +15.1 | monthly files, every month on time; before, weekly files uploaded in batches, with August–October 2024 missing until January 2025 (21 of 24 months) |
+| D6 Coherence with Eurostat | 91.7 | 33.3 | −58.4 | before, IGI published decisions and the temporary-protection stock, and both matched Eurostat within 3.3%; for 2025 it publishes no decisions and only a cumulative count |
+| D2, D4, D5, D7 | same | same | 0 | same files, same sheets and breakdowns, same pages |
+
+With the S2 lag left unknown, as it is today, the past score is 49.0 instead of 48.4; nothing else changes.
+
+**What it shows.** The headline barely moved, but underneath it Romania gained availability and timeliness and lost coherence with Eurostat. Each move points to a dated change in what IGI published, and the components that did not change correspond to files and pages that did not change. A single overall index would have hidden this; the components show it.
+
+**Limits.** The past codes are AI-assisted from the dated sources and have not yet been checked by a person. Items without dated evidence are held at today's code, which can hide changes there. Eurostat values are those published today, after any revisions. Third-party files are kept in the private snapshot; `trecut/SURSE_trecut.csv` lists each with its URL, posting date and SHA-256 fingerprint.
+
 ## 10. What Romania could do
 
 A score is useful only if it points to concrete action. We applied each proposal to Romania's real codes and scored the result again with the same engine. The table gives the exact Shapley value of each proposal (`analysis/incnav_x/results/twin.json`), that is, its average contribution over all the orders in which the proposals could be adopted. The values add up to 52.8 = 100 − 47.2. They are simulations on the coding model, not causal effects. Taken in the order of the policy page, the score goes from 47.2 to 84.6 after the first 12 proposals, 92.9 after 14 and 100 after 18.
