@@ -19,7 +19,7 @@ Status: ✅ met with direct evidence · ◐ met with stated limitations · ☐ o
 
 | # | Official question | Evidence (verified) | Remaining weakness | Action | Status |
 |---|---|---|---|---|---|
-| 2.1 | Are definitions, numerator/denominator or coding rules explicit? | `CODEBOOK.md` §0 (rules) and §2 (worked Romania example, component by component); blank sheets `analysis/v2/coding_sheet_v2_blank.csv` and `recodare/` | two-coder test not done | Human Validation Lab, task E | ◐ 👤 |
+| 2.1 | Are definitions, numerator/denominator or coding rules explicit? | `CODEBOOK.md` §0 (rules) and §2 (worked Romania example, component by component); blank sheets `analysis/v2/coding_sheet_v2_blank.csv` and `recodare/` | two blind coders done and every disagreement adjudicated at source (8–9 Dec 2026); agreement only moderate (κ 0.65 D1–D7, 0.50 per statistic, 0.49 pilot) and the coders are team members | an outside coder | ◐ 👤 |
 | 2.2 | Are innovative data approaches and alternative open data sources explored and critically assessed? | `pages/metodologie.html#surse-alternative` (UNHCR TPD dashboard, SEIS 2025, UNHCR Microdata Library: 16 licensed survey datasets on Romania, none national, portal series for 6 countries, DGASPC, Government report, ANOFM, MEC); NLP coherence audit; scope detection; automated 31-country screening | NLP validation pending | Lab tasks A–D | ◐ 👤 |
 | 2.3 | Are classifications and scoring rules justified? | `CODEBOOK.md` §3: every threshold classified (standard / convention / operational / judgement), none presented as calibrated; consequences reported (A5, D3 variants, Dirichlet α) | categories 25/50/75 are conventions; Romania “low”, P(≥ 50) = 0.38 | say so (already in deck and card) | ✅ |
 | 2.4 | Are EGRISS recommendations (e.g. IRRS/ISRS) and other relevant statistical standards applied appropriately? | IRRS concepts for S1–S5; IROSS §338–339 (p. 108); “operational selection, not an official list”; ODIN hierarchical rule (unpublished = 0 on every property); required periodicities (Reg. 862/2007, 2020/851) for the lag thresholds | IRIS (IDPs): S7 rule, not applicable to Romania, Bulgaria or Poland | none | ✅ |
@@ -39,7 +39,7 @@ Status: ✅ met with direct evidence · ◐ met with stated limitations · ☐ o
 
 | # | Official question | Evidence (verified) | Remaining weakness | Action | Status |
 |---|---|---|---|---|---|
-| 4.1 | Is the work communicated clearly and convincingly within the time available? | 15-minute pitch in English (`deck/pitch-scurt-final/`, 25 slides timed to 12:34, speaker notes and a Romanian speaking guide) plus a 10-minute version (`deck/pitch-10min/`, 22 slides); 3 indicators + 1 diagnostic; one-page card (PDF, 1 page) | not rehearsed with a timer | rehearsal | ☐ 👤 |
+| 4.1 | Is the work communicated clearly and convincingly within the time available? | 10-minute pitch in English (`deck/pitch-10min/`, 22 slides timed to 8:10 with the live demo, speaker notes, English script `SPEECH_EN.md` and a Romanian speaking guide `CUM_SA_VORBESTI.md`); 3 indicators + 1 diagnostic; one-page card (PDF, 1 page) | not rehearsed with a timer | rehearsal | ☐ 👤 |
 | 4.2 | Is the narrative of the presentation clear, and are the visuals effective? | central case (undocumented scope, temporary Jul–Aug 2026); map; channel bars; policy path 47.2 → 84.6 (12) → 92.9 (14) → 100 (18) | done: 22-month IGI vs Eurostat chart on the “trust” slide (RO and EN), built by `scripts/build_fig_h1.py` | — | ✅ |
 
 ## 5. Bonus (max +5): methodological extension to additional dimensions
@@ -55,7 +55,7 @@ Status: ✅ met with direct evidence · ◐ met with stated limitations · ☐ o
 
 | Review item | What was done | Where | Status |
 |---|---|---|---|
-| 1–3 fresh samples, D1–D7 coding validation, BG/PL verification | Lab: task E covers all 42 D1–D7 codes; new task P (50 items, BG and PL, archived evidence); A no longer overlaps the earlier NLP check; “essential” workload set as default | `validare/`, `docs/echipa/HUMAN_TASKS_START_HERE.md` | 👤 coding pending |
+| 1–3 fresh samples, D1–D7 coding validation, BG/PL verification | Lab: task E covers all 42 D1–D7 codes; new task P (50 items, BG and PL, archived evidence); A no longer overlaps the earlier NLP check; “essential” workload set as default | `validare/`, `docs/echipa/HUMAN_TASKS_START_HERE.md` | ✅ tasks E, V, P coded blind by two people and adjudicated at source, 8–9 Dec 2026 |
 | 4 D3* per statistic | computed, reported as robustness | `analysis/robustete/` | ✅ |
 | 5 D4 statistic × breakdown | Romania matrix from archived files; one discrepancy (county breakdown for stateless persons) sent to human check | same | ◐ |
 | 6 D2 split | machine-readable vs complete | same | ✅ |

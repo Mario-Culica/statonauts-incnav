@@ -20,7 +20,7 @@ All results are an **exploratory test of the indicators and the method**. They a
 | 2. Methodological rationale (1 page): why appropriate, which frameworks and standards, which alternatives | `data/team4/deliverables/2_METHODOLOGICAL_RATIONALE.pdf` | one page; ODIN, SPI, GSBPM, EGRISS, PARIS21; 5 alternatives rejected |
 | 3. Romania pilot: results, data availability, feasibility, limitations; tests the indicator and the method | `data/team4/deliverables/3_FULL_ANALYSIS_EN.pdf` (§0 results, §0b availability, feasibility and limitations) and `3b_STATISTICAL_ANALYSIS_EN.md` | full statistical annex: tests, audit, robustness |
 | 4. Replication documentation: sources, definitions, coding rules, steps, code or coding sheets | `data/team4/deliverables/4_REPLICATION.pdf` and `CODEBOOK.md` | guide, codebook, reproducibility report, coding sheets (blank and filled), methodology audit |
-| 5. Pitch: 15 minutes on indicators, method, pilot, findings, limitations, use elsewhere | `deck/pitch-scurt-final/` | 25 slides in English, timed to 12:34 of the 15 minutes, with speaker notes; Romanian speaking guide `CUM_SA_VORBESTI.md`; a 22-slide, 10-minute version in `deck/pitch-10min/` |
+| 5. Pitch: 15 minutes on indicators, method, pilot, findings, limitations, use elsewhere | `deck/pitch-10min/` | 22 slides in English, timed to 8:10 with the live demo, with speaker notes; English script `SPEECH_EN.md`; Romanian speaking guide `CUM_SA_VORBESTI.md` |
 | Bonus (optional): extension to other dimensions | `data/team4/deliverables/5_BONUS_EXTENSION.md` | Data Use piloted; 4 other dimensions read out; formulas for 3 Background-paper factors |
 
 **Ground rules (Task Outline, section 4).**
@@ -67,7 +67,7 @@ All results are an **exploratory test of the indicators and the method**. They a
 
 | Official question | Where it is answered | Evidence | Limitation we state |
 |---|---|---|---|
-| Is the work communicated clearly and convincingly within the time available? | `deck/pitch-scurt-final/` with speaker notes | 25 slides timed to 12:34: one number, one reason, three findings, method, validation, transfer, what institutions can do | about 2.5 minutes of buffer; to be rehearsed with a timer |
+| Is the work communicated clearly and convincingly within the time available? | `deck/pitch-10min/` with speaker notes | 22 slides timed to 8:10: one number, how we measure, where it goes, what we built, the way home | room for questions; to be rehearsed with a timer |
 | Is the narrative of the presentation clear, and are the visuals effective? | slides; interactive application | one message per slide; the map, the 22-month IGI vs Eurostat chart, a simulator from 47.2 to 100 with 18 proposals, each naming who acts | — |
 
 ### Bonus (max +5): extension to additional dimensions
