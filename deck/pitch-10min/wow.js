@@ -323,7 +323,7 @@
     var a = svgEl('text', { x: x(31.3), y: 72, 'text-anchor': 'middle', class: 'su-t' }, sv); a.textContent = '31.3';
     var b = svgEl('text', { x: x(67.6), y: 72, 'text-anchor': 'middle', class: 'su-t' }, sv); b.textContent = '67.6';
     svgEl('line', { x1: x(50), x2: x(50), y1: 4, y2: 150, class: 'su-50' }, sv);
-    var c50 = svgEl('text', { x: x(50) + 10, y: 18, class: 'ax' }, sv); c50.textContent = 'chance of 50 or more: 0.38';
+    var c50 = svgEl('text', { x: x(50) + 44, y: 30, class: 'ax' }, sv); c50.textContent = 'chance of 50 or more: 0.38';
     var dot = svgEl('circle', { cx: x(W.score), cy: 93, r: 13, class: 'su-dot' }, sv);
     var draw = svgEl('text', { x: L, y: 240, class: 'su-draw' }, sv); draw.textContent = '';
     sv.mcRun = function (p) {
@@ -333,7 +333,7 @@
     };
     var s = svgEl('text', { x: x(W.score), y: 32, 'text-anchor': 'middle', class: 'su-big' }, sv); s.textContent = f1(W.score);
     box.appendChild(sv);
-    var F = [['How much each question counts', 0.809], ['Things we could not check', 0.12], ['Which statistics we check', 0.063], ['Which Eurostat comparisons count', 0.006], ['Half credit = 0.5', 0.003], ['Deadlines ± 5 days', 0], ['Tolerance for differences 2% / 5%', 0]];  // Sobol total effects for Romania, rezultate_v2.json → sensibilitate_globala.tari.RO.ST_total
+    var F = [['How much each question counts', 0.809], ['Codes nobody could settle', 0.12], ['Which six statistics we chose', 0.063], ['Our 4 technical rules', 0.009]];  // Sobol total effects for Romania, rezultate_v2.json → sensibilitate_globala.tari.RO.ST_total
     var b2 = $('#suSobol'), Wb = 700, rh = 46, sv2 = svgEl('svg', { viewBox: '0 0 ' + Wb + ' ' + (F.length * rh + 6), width: '100%' }), LL = 330;
     F.forEach(function (f, i) {
       var y = i * rh + 6, t = svgEl('text', { x: LL - 14, y: y + 24, 'text-anchor': 'end', class: 'su-f' }, sv2); t.textContent = f[0];

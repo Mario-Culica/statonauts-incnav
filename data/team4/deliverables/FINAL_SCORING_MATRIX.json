@@ -55,8 +55,8 @@
             "analysis/v2/coding_sheet_v2_blank.csv",
             "recodare/"
           ],
-          "weakness": "two-coder test not done",
-          "action": "Lab task E"
+          "weakness": "two blind coders done and every disagreement adjudicated at source (8–9 Dec 2026); agreement only moderate (κ 0.65 D1–D7, 0.50 per statistic, 0.49 pilot) and the coders are team members",
+          "action": "an outside coder"
         },
         {
           "id": "2.2",

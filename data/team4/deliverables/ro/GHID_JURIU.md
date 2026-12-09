@@ -20,7 +20,7 @@ Toate rezultatele sunt un **test exploratoriu al indicatorilor și al metodei**.
 | 2. Justificarea metodologică (1 pagină): de ce e potrivită, ce cadre și standarde, ce alternative | justificarea metodologică (1 pagină) | o pagină; ODIN, SPI, GSBPM, EGRISS, PARIS21; 5 alternative respinse |
 | 3. Pilotul României: rezultate, disponibilitatea datelor, fezabilitate, limite; testează indicatorul și metoda | analiza completă a pilotului (§0 rezultate, §0b disponibilitate, fezabilitate și limite) și anexa statistică | anexa statistică completă: teste, audit, robustețe |
 | 4. Documentația de replicare: surse, definiții, reguli de codare, pași, cod sau fișe de codare | partea 4 | ghidul, codebook-ul, raportul de reproductibilitate, fișele de codare v2.2 (goale și completate), auditul metodologic |
-| 5. Prezentarea: 15 minute despre indicatori, metodă, pilot, rezultate, limite, folosirea în altă parte | partea 5 (`deck/pitch-scurt-final/`) | 25 de slide-uri în engleză, cronometrate la 12:34 din cele 15 minute, cu note pentru vorbitor; ghidul de vorbire în română `CUM_SA_VORBESTI.md`; o variantă de 10 minute, cu 22 de slide-uri, în `deck/pitch-10min/` |
+| 5. Prezentarea: 15 minute despre indicatori, metodă, pilot, rezultate, limite, folosirea în altă parte | partea 5 (`deck/pitch-10min/`) | 22 de slide-uri în engleză, cronometrate la 8:10 cu demo live, cu note pentru vorbitor; textul în engleză `SPEECH_EN.md`; ghidul de vorbire în română `CUM_SA_VORBESTI.md` |
 | Bonus (opțional): extinderea la alte dimensiuni | partea 6 | Data Use pilotat; celelalte 4 dimensiuni citite; formule pentru 3 factori din Background paper |
 
 **Regulile de bază (Task Outline, secțiunea 4).**
@@ -67,7 +67,7 @@ Toate rezultatele sunt un **test exploratoriu al indicatorilor și al metodei**.
 
 | Întrebarea oficială | Unde e acoperită | Dovezi | Limita pe care o declarăm |
 |---|---|---|---|
-| E comunicată munca clar și convingător în timpul disponibil? | partea 5, cu note pentru vorbitor | 25 de slide-uri cronometrate la 12:34: un număr, un motiv, trei rezultate, metoda, validarea, transferul, ce pot face instituțiile | circa 2,5 minute de rezervă; de repetat cu cronometrul |
+| E comunicată munca clar și convingător în timpul disponibil? | partea 5, cu note pentru vorbitor | 22 de slide-uri cronometrate la 8:10: un număr, cum măsurăm, unde se duce numărul, ce am construit, drumul spre casă | timp pentru întrebări; de repetat cu cronometrul |
 | E clară narațiunea prezentării, iar vizualizările sunt eficiente? | slide-urile; aplicația interactivă | un mesaj pe slide; harta, graficul IGI vs Eurostat pe 22 de luni, un simulator de la 47,2 la 100 cu 18 propuneri, fiecare cu cine acționează | metoda s-a schimbat târziu (v2.2 pe 1 decembrie), iar un slide explică de ce |
 
 ### Bonus (max. +5): extinderea la alte dimensiuni

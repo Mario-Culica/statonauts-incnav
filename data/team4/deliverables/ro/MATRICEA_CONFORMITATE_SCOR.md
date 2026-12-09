@@ -19,7 +19,7 @@ Stare: ✅ îndeplinit, cu dovadă directă · ◐ îndeplinit, cu limite declar
 
 | # | Întrebarea oficială | Dovezi (verificate) | Slăbiciunea rămasă | Acțiune | Stare |
 |---|---|---|---|---|---|
-| 2.1 | Sunt explicite definițiile, numărătorul/numitorul sau regulile de codare? | `CODEBOOK.md` §0 (regulile v2.2) și §2b (exemplul lucrat v2.2 pe România, componentă cu componentă); §2 (specificația baseline v1); fișele goale `analysis/v2/coding_sheet_v2_blank.csv` și `recodare/` | testul cu doi codori nefăcut | Human Validation Lab, sarcina E | ◐ 👤 |
+| 2.1 | Sunt explicite definițiile, numărătorul/numitorul sau regulile de codare? | `CODEBOOK.md` §0 (regulile v2.2) și §2b (exemplul lucrat v2.2 pe România, componentă cu componentă); §2 (specificația baseline v1); fișele goale `analysis/v2/coding_sheet_v2_blank.csv` și `recodare/` | doi codori orbi, fiecare dezacord adjudecat la sursă (8–9 dec. 2026); acordul e doar moderat (κ 0,65 D1–D7, 0,50 pe statistică, 0,49 pilot), iar codorii sunt din echipă | un codor din afara echipei | ◐ 👤 |
 | 2.2 | Sunt explorate și evaluate critic abordări inovatoare și surse alternative de date deschise? | `pages/metodologie.html#surse-alternative` (dashboard-ul UNHCR TPD, SEIS 2025, UNHCR Microdata Library: 16 seturi de anchetă despre România cu acces licențiat, niciunul național, serii de portal pentru 6 țări, DGASPC, raportul Guvernului, ANOFM, MEC); auditul de coerență NLP; detectarea domeniului; trierea automată pe 31 de țări | validarea NLP în așteptare | sarcinile A–D din laborator | ◐ 👤 |
 | 2.3 | Sunt justificate clasificările și regulile de scorare? | `CODEBOOK.md` §3: fiecare prag clasificat (standard / convenție / operațional / judecată), niciunul prezentat drept calibrat; consecințele raportate (A5, variantele D3, Dirichlet α) | categoriile 25/50/75 sunt convenții; v2.2: România „scăzut”, P(≥ 50) = 0,38 (în v1 era pe prag) | spus deschis (în prezentare și în fișă) | ✅ |
 | 2.4 | Sunt aplicate corect recomandările EGRISS (de ex. IRRS/ISRS) și alte standarde statistice relevante? | concepte IRRS pentru S1–S5; IROSS §338–339 (p. 108); „selecție operațională, nu o listă oficială”; regula ierarhică ODIN (nepublicat = 0 pe fiecare proprietate); periodicitățile cerute (Reg. 862/2007, 2020/851) pentru pragurile de întârziere v2.2 | IRIS (IDP): regula S7 în v2.2, care nu se aplică României, Bulgariei sau Poloniei | niciuna | ✅ |
@@ -39,7 +39,7 @@ Stare: ✅ îndeplinit, cu dovadă directă · ◐ îndeplinit, cu limite declar
 
 | # | Întrebarea oficială | Dovezi (verificate) | Slăbiciunea rămasă | Acțiune | Stare |
 |---|---|---|---|---|---|
-| 4.1 | E comunicată munca clar și convingător în timpul disponibil? | prezentare de 15 minute în engleză (`deck/pitch-scurt-final/`, 25 de slide-uri cronometrate la 12:34, note pentru vorbitor și ghid de vorbire în română) și o variantă de 10 minute (`deck/pitch-10min/`, 22 de slide-uri); 3 indicatori + 1 diagnostic; fișa pe o pagină (PDF, 1 pagină) | necronometrată la repetiție | repetiție | ☐ 👤 |
+| 4.1 | E comunicată munca clar și convingător în timpul disponibil? | prezentare de 10 minute în engleză (`deck/pitch-10min/`, 22 de slide-uri cronometrate la 8:10 cu demo live, note pentru vorbitor, textul în engleză `SPEECH_EN.md` și ghidul de vorbire în română `CUM_SA_VORBESTI.md`); 3 indicatori + 1 diagnostic; fișa pe o pagină (PDF, 1 pagină) | necronometrată la repetiție | repetiție | ☐ 👤 |
 | 4.2 | E clară narațiunea prezentării, iar vizualizările sunt eficiente? | cazul central (domeniu nedocumentat, temporar iul.–aug. 2026); harta; barele pe canale; calea de politici v2.2 47,2 → 84,6 (12) → 92,9 (14) → 100 (18) | făcut: graficul IGI vs Eurostat pe 22 de luni pe slide-ul „încredere” (RO și EN), construit de `scripts/build_fig_h1.py` | — | ✅ |
 
 ## 5. Bonus (max. +5): extinderea metodologică la alte dimensiuni
@@ -55,7 +55,7 @@ Stare: ✅ îndeplinit, cu dovadă directă · ◐ îndeplinit, cu limite declar
 
 | Elementul recenziei | Ce s-a făcut | Unde | Stare |
 |---|---|---|---|
-| 1–3 eșantioane noi, validarea codării D1–D7, verificarea BG/PL | laboratorul: sarcina E acoperă toate cele 42 de coduri D1–D7; sarcina nouă P (50 de itemi, BG și PL, dovezi arhivate); A nu se mai suprapune cu verificarea NLP anterioară; setul „esențial” ca implicit | `validare/`, `docs/echipa/HUMAN_TASKS_START_HERE.md` | 👤 codare în așteptare |
+| 1–3 eșantioane noi, validarea codării D1–D7, verificarea BG/PL | laboratorul: sarcina E acoperă toate cele 42 de coduri D1–D7; sarcina nouă P (50 de itemi, BG și PL, dovezi arhivate); A nu se mai suprapune cu verificarea NLP anterioară; setul „esențial” ca implicit | `validare/`, `docs/echipa/HUMAN_TASKS_START_HERE.md` | ✅ sarcinile E, V, P codate orb de doi oameni și adjudecate la sursă, 8–9 dec. 2026 |
 | 4 D3* pe statistică | calculat, raportat ca robustețe | `analysis/robustete/` | ✅ |
 | 5 D4 statistică × defalcare | matricea României din fișierele arhivate; o discrepanță (defalcarea pe județe pentru apatrizi) trimisă la verificare umană | idem | ◐ |
 | 6 împărțirea D2 | citibil de mașină vs complet | idem | ✅ |
