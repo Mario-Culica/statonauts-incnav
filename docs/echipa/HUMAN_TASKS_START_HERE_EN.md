@@ -19,7 +19,7 @@ Do them in this order. The first two have the largest effect on the score (the �
 | 7 | **Licence of INS TEMPO (POP105B) and the GUS census tables** | anyone | 10 min | search the INS TEMPO pages and the GUS pages for a licence or “licencja” / “terms of use”; send me the link and the text. |
 | 8 | **Timeliness of S4 and S5 for Poland** | anyone | 15 min | on gov.pl/udsc and dane.gov.pl, note the date of the latest release of the stock of valid documents and of temporary protection. |
 | 9 | **UNHCR microdata list for Romania** (check, outside the score) | anyone | 10 min | open https://microdata.unhcr.org/index.php/catalog/EURO/?page=1&country%5B%5D=179&ps=15&repo=EURO (2 pages). Check that there are 16 datasets, all marked “Licensed data files”, none produced by a Romanian public body. Note any new or different dataset and send me the list. You do not need to request the microdata. |
-| 10 | **Pitch rehearsal** with the v2.2 figures (47.2 → 84.6 → 92.9 → 100) and one sentence on the coverage correction | the whole team | 1 hour | `deck/REPETITIE.md`; time it: the planned timing leaves no slack. |
+| 10 | **Pitch rehearsal** with the v2.2 figures (47.2 → 84.6 → 92.9 → 100) and one sentence on the coverage correction | the whole team | 1 hour | `deck/pitch-10min/CUM_SA_VORBESTI.md`; time it: the planned timing leaves no slack. |
 | 11 | Make the repository public, then put the link in the README | you | 5 min | at the end |
 | 12 | Final English translation of all deliverables | me, when you tell me | — | at the end |
 

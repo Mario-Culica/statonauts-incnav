@@ -40,7 +40,7 @@ SKIP_PARTS = ("_legacy", "/legacy", "vendor/", "/cautare/", "snapshots/", "/inpu
 SKIP_NAMES = ("CHANGELOG", "_arhiva", "ARCHIVE", "FINAL_REVIEW", "METHODOLOGY_AUDIT_V2_1", "AUDIT_REPORT", "RAPORT_AUDIT_INTERN",
               "provenance.json", "E_A_vs_model.json", "scor_pe_codor.json", "raport_validare.json", "test_cifre_vechi.py",
               "test_score_coding_sheet_v2.py", "coding_sheet_v2_RO_BG_PL_ai_assisted_scores.json")
-FOLDERS = ("README.md", "pages/", "deck/pitch-10min/", "deck/wow/", "deck/en/", "deck/ro/", "assets/js/", "data/lang/",
+FOLDERS = ("README.md", "pages/", "deck/pitch-10min/", "assets/js/", "data/lang/",
            "data/cifre.json", "data/team4/deliverables/", "docs/", "mentor/", "data/team4/analysis/app/")
 
 

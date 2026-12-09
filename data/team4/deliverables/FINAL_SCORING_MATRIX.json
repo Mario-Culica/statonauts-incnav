@@ -184,7 +184,7 @@
           "human": true,
           "evidence": [
             "deck/",
-            "deck/REHEARSAL_EN.md",
+            "deck/pitch-10min/SPEECH_EN.md",
             "1_DIMENSION_CARD.pdf"
           ],
           "weakness": "not rehearsed with timer",
@@ -195,8 +195,7 @@
           "status": "met",
           "human": false,
           "evidence": [
-            "deck/ro/project/slides/trust.html",
-            "scripts/build_fig_h1.py"
+            "deck/pitch-10min/index.html"
           ],
           "weakness": null,
           "action": null

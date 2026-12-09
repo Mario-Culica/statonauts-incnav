@@ -40,7 +40,7 @@ Status: ✅ met with direct evidence · ◐ met with stated limitations · ☐ o
 | # | Official question | Evidence (verified) | Remaining weakness | Action | Status |
 |---|---|---|---|---|---|
 | 4.1 | Is the work communicated clearly and convincingly within the time available? | 10-minute pitch in English (`deck/pitch-10min/`, 22 slides timed to 8:10 with the live demo, speaker notes, English script `SPEECH_EN.md` and a Romanian speaking guide `CUM_SA_VORBESTI.md`); 3 indicators + 1 diagnostic; one-page card (PDF, 1 page) | not rehearsed with a timer | rehearsal | ☐ 👤 |
-| 4.2 | Is the narrative of the presentation clear, and are the visuals effective? | central case (undocumented scope, temporary Jul–Aug 2026); map; channel bars; policy path 47.2 → 84.6 (12) → 92.9 (14) → 100 (18) | done: 22-month IGI vs Eurostat chart on the “trust” slide (RO and EN), built by `scripts/build_fig_h1.py` | — | ✅ |
+| 4.2 | Is the narrative of the presentation clear, and are the visuals effective? | central case (undocumented scope, temporary Jul–Aug 2026); map; channel bars; policy path 47.2 → 84.6 (12) → 92.9 (14) → 100 (18) | done: 22-month IGI vs Eurostat chart on slide 12 of the 10-minute pitch, drawn from `deck/pitch-10min/data.js` (generated from the result files) | — | ✅ |
 
 ## 5. Bonus (max +5): methodological extension to additional dimensions
 

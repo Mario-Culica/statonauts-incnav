@@ -1,7 +1,7 @@
 # English demo video (pre-recorded, 1:33)
 
 `media/video/Statonauts_demo_EN.mp4` with burned-in English subtitles and barely audible background music (no voice),
-plus `media/video/Statonauts_demo_EN.srt`. It plays on slide 17 of `deck/pitch-scurt-final` (press →).
+plus `media/video/Statonauts_demo_EN.srt`. It is a stand-alone backup for the live demo of the 10-minute pitch (`deck/pitch-10min`).
 
 A fast tour of what the app does, a few seconds per screen: the live check of Eurostat from the browser, the 3D map's
 guided tour in dark mode, the AI assistant comparing two counties, the Lab simulator, the scenario studio, the

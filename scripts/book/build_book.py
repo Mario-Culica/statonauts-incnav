@@ -160,12 +160,12 @@ def render_docs(p, sources):
 
 
 def export_pitch(p):
-    """Every slide of deck/wow, in its final state (reduced motion), as one PDF page."""
+    """Every slide of deck/pitch-10min, in its final state (reduced motion), as one PDF page."""
     out = os.path.join(BUILD, "Statonauts_pitch_EN.pdf")
     b = launch(p)
     ctx = b.new_context(viewport={"width": 1600, "height": 900}, device_scale_factor=1.25, reduced_motion="reduce")
     pg = ctx.new_page()
-    pg.goto(BASE + "deck/wow/index.html", wait_until="networkidle", timeout=120000)
+    pg.goto(BASE + "deck/pitch-10min/index.html", wait_until="networkidle", timeout=120000)
     pg.wait_for_function("window.Reveal && Reveal.isReady()", timeout=60000)
     pg.add_style_tag(content=".reveal .controls,.reveal .progress{display:none!important}")
     doc = fitz.open()

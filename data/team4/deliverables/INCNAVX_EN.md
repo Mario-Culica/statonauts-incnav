@@ -503,7 +503,7 @@ The exact steps are in `docs/echipa/START_HERE_HUMAN_VALIDATION.md` (English: `d
 | 5 twin | `digital_twin.py`, `twin_ext.py` | efficient Shapley; the approximation checked on the exact case | met |
 | 6 integration | `integrate.py` | automatic ablations | met |
 | 7 validation | items K, I, O, Q, X, Z, M; AC2 | items with separate exercises; tested analysis | prepared; human codes: 0 |
-| 8 app, documents, presentation | `pages/incnavx.html` (15 sections), the offline demo, the annex slide, `deck/INCNAVX_PITCH_EN.md` | no JS errors; no network for the offline version | met |
+| 8 app, documents, presentation | `pages/incnavx.html` (15 sections), the offline demo, the page `pages/incnavx.html` | no JS errors; no network for the offline version | met |
 | 9 final audit | §15–16 | each sub-criterion has a reason, evidence and a remedy | met |
 
 ## 15. Alignment with the UNHCR grid, by sub-criterion
@@ -522,7 +522,7 @@ The exact steps are in `docs/echipa/START_HERE_HUMAN_VALIDATION.md` (English: `d
 | 3a · evidence | the temporal register, hashes, snapshots | — | — |
 | 3b · other countries | BG, PL, 3 non-EU countries | interventions applied mechanically | declared |
 | 3c · reproducible | `integrate.py`, the end-to-end test, pinned dependencies, offline | only Windows tested | long paths handled; curl |
-| 4a · clear in the time available | the pitch stays on the score; IncNav-X is in the annex | overload | the short version (`deck/INCNAVX_PITCH_EN.md`) |
+| 4a · clear in the time available | the pitch stays on the score; IncNav-X is in the annex | overload | the page `pages/incnavx.html`, if the jury asks |
 | 4b · narrative and visuals | the Romania case in 6 steps; the presentation mode | — | — |
 | Bonus | methodological extension; Z and M prepared | overlaps | explicit boundaries |
 

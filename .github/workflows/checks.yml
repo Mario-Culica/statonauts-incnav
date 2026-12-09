@@ -43,7 +43,7 @@ jobs:
       - name: Pitch data generated from the result files (deck/*/data.js)
         run: |
           python scripts/build_wow_data.py
-          git diff --exit-code -- deck/wow/data.js deck/pitch-10min/data.js deck/pitch-scurt-final/data.js
+          git diff --exit-code -- deck/pitch-10min/data.js
       - name: Adjudication reproduced (decisions -> final human codes -> human-adjudicated coding sheet)
         run: |
           python validare/aplica_adjudecare.py

@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-09 · Pitch-ul de 10 minute e pitch-ul final
+- `deck/pitch-10min/` e singurul pitch. Eliminate: deck-ul de 15 minute (`deck/pitch-scurt-final/`), deck-urile anterioare (`deck/en/`, `deck/ro/`, `deck/wow/`), notele lor de repetiție și de anexă IncNav-X și scripturile care le construiau (`build_deck.sh`, `deck_pdf.py`, `build_fig_h1.py`). README, pagina pentru juriu, ghidurile echipei, matricea de conformitate, documentele IncNav-X, generatorul de date, verificarea paginilor și testele de pe GitHub trimit acum la pitch-ul de 10 minute. Rămân în istoricul git.
+
 ## 2026-12-09 · După o evaluare externă: regula de codare scrisă, afirmații strânse, pagină de intrare pentru juriu (niciun scor schimbat)
 - **Acoperirea, licența și data publicării** se codează din ce stabilește publicarea, pagina ei de metadate sau intrarea din catalog; estimarea noastră (fișierul de azil: 38,5% pe 22 de luni, 3,1% în 2025, doar ucraineni) e o constatare, nu un cod. Regula e scrisă acum în `CODEBOOK.md` §0, cu sensibilitatea ei: cu estimările noastre în loc, România are 48,4 (schimbări singure 46,8–49,2). Fișa, justificarea, pilotul, codebook-ul, ghidul de replicare, pagina laboratorului, asistentul și pagina de cifre aliniate la codurile adjudecate (acoperirea și licența S1, data publicării și regularitatea S2: necunoscute).
 - **Definiția D1** corectată unde scria „statistici cu o publicare națională / 6”: D1 adună acoperirea publicării naționale (o publicare pentru toată populația contează 1, necunoscut 0,5), ceea ce dă 75,0.

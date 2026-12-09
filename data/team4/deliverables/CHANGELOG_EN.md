@@ -2,6 +2,9 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 47.2, after the source check of 3 December, the human check of 6 December and the full human adjudication of 8–9 December 2026.*
 
+## 2026-12-09 · The 10-minute pitch is the final pitch
+- `deck/pitch-10min/` is the only pitch. Removed: the 15-minute deck (`deck/pitch-scurt-final/`), the earlier decks (`deck/en/`, `deck/ro/`, `deck/wow/`), their rehearsal and IncNav-X annex notes, and the scripts that built them (`build_deck.sh`, `deck_pdf.py`, `build_fig_h1.py`). README, jury page, team guides, compliance matrix, IncNav-X documents, data builder, page checks and CI now point to the 10-minute pitch. They remain in the git history.
+
 ## 2026-12-09 · After an outside review: coding rule stated, claims tightened, jury entry page (no score changed)
 - **Coverage, licence and release date** are coded from what the release, its metadata page or catalogue entry establishes; our own estimate (the asylum file: 38.5% over 22 months, 3.1% in 2025, Ukrainians only) is a finding, not a code. The rule is now written in `CODEBOOK.md` §0 with its sensitivity: with our estimates instead, Romania scores 48.4 (single changes 46.8–49.2). Card, rationale, pilot, codebook, replication guide, lab page, assistant and figures page aligned to the adjudicated codes (S1 coverage and licence, S2 release date and regularity: unknown).
 - **D1 definition** corrected wherever it read "statistics with any national public release / 6": D1 sums the coverage of the national release (a full-population release counts 1, unknown 0.5), which gives 75.0.
