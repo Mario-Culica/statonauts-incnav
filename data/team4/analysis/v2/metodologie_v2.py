@@ -606,6 +606,31 @@ out["diferente_intre_tari"] = {"metoda": "20.000 de scenarii metodologice comune
                                "nota": "Bulgaria și Polonia au coduri asistate de AI, verificate orb de doi oameni și adjudecate; diferențele nu includ incertitudinea de codare (validarea umană)."}
 print("diferențe:", out["diferente_intre_tari"]["tari"])
 
+# --- weights around equal (added 09.12.2026): the Monte Carlo above draws the three weights from Dirichlet(1), i.e. any
+#     split of the weights is as likely as equal thirds. Here the same scenarios (thresholds, partial code, unknowns) use
+#     Dirichlet(α, α, α): α = 1 repeats the main analysis; larger α keeps the weights closer to equal thirds
+#     (90% of the time a weight lies between 0.08 and 0.66 for α = 2, 0.15 and 0.54 for α = 5, 0.20 and 0.48 for α = 10).
+#     Reported next to the main result, not instead of it. Own seed, so nothing above changes.
+prc = random.Random(20261209)
+conc = {}
+for alpha in (1, 2, 5, 10):
+    conc[str(alpha)] = {}
+    for c, T in TARI.items():
+        xs = []
+        for _ in range(20000):
+            g = [prc.gammavariate(alpha, 1) for _ in range(3)]
+            xs.append(eval_params(T, (prc.uniform(-5, 5), prc.uniform(-1, 1), prc.uniform(.25, .75), [x / sum(g) for x in g]), prc))
+        xs.sort()
+        conc[str(alpha)][c] = {"interval_90": [round(xs[int(.05 * len(xs))], 1), round(xs[int(.95 * len(xs))], 1)],
+                               "P_sub_50": round(sum(x < 50 for x in xs) / len(xs), 2)}
+out["ponderi_in_jurul_egalitatii"] = {
+    "metoda": "aceleași scenarii ca Monte Carlo principal (praguri ±5, cod parțial 0,25–0,75, necunoscute 0–1), 20.000 pe țară, "
+              "ponderi Dirichlet(α, α, α); α = 1 e analiza principală, α mai mare ține ponderile mai aproape de treimi egale; sămânța 20261209",
+    "alfa": conc,
+    "citire": "Analiza principală rămâne α = 1 (orice împărțire a ponderilor e la fel de probabilă). Variantele cu α mai mare arată cât de "
+              "sigură e categoria pentru cine acceptă că cele trei întrebări contează cam la fel; sunt raportate alături, nu în loc."}
+print("ponderi în jurul egalității:", {a: {c: v["P_sub_50"] for c, v in r.items()} for a, r in conc.items()})
+
 dest = os.path.join(A, "v2")
 json.dump(out, open(os.path.join(dest, "rezultate_v2.json"), "w", encoding="utf-8", newline="\n"), ensure_ascii=False, indent=1)
 # the codes as used (sheet applied), read by team4-engine-v2.js (the app and the reproduction page)

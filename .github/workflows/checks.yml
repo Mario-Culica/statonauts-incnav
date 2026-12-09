@@ -38,6 +38,16 @@ jobs:
         run: python tests/test_incnavx.py
       - name: Information loss and privacy (results file and measures)
         run: python tests/test_informatie.py
+      - name: No superseded figure presented as current (documents, pitch, app)
+        run: python tests/test_cifre_vechi.py
+      - name: Pitch data generated from the result files (deck/*/data.js)
+        run: |
+          python scripts/build_wow_data.py
+          git diff --exit-code -- deck/wow/data.js deck/pitch-10min/data.js deck/pitch-scurt-final/data.js
+      - name: Score with each coder's codes alone (validare/rezultate/scor_pe_codor.json is reproduced)
+        run: |
+          python validare/scor_pe_codor.py
+          git diff --exit-code -- validare/rezultate/scor_pe_codor.json
 
   node:
     name: Node · v1 app engine and file fingerprints
