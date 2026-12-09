@@ -10,7 +10,7 @@ The pipeline (`run_all.sh`) reads raw data that do not fit in the repository: 54
 | Group | Contents | Where to get it |
 |---|---|---|
 | **1. In the repository** | the scripts, the coding inputs, the results, the deliverables, the notebook (93 files) | already here |
-| **2. The data package** | 207 open-data files: Eurostat SDMX extracts, the IGI files from data.gov.ro, the list of INS Tempo tables, the UNHCR and data.europa.eu extracts, the collection logs (63.7 MB compressed) | `statonauts_date_brute_2026-11-24.zip`, published separately (see below) |
+| **2. The data package** | 207 open-data files: Eurostat SDMX extracts, the IGI files from data.gov.ro, the list of INS Tempo tables, the UNHCR and data.europa.eu extracts, the collection logs (63.7 MB compressed) | `statonauts_date_brute_2026-11-24.zip`, a GitHub Release of the repository (see below) |
 | **3. Public documents** | PDFs and HTML pages of the institutions: IGI reports, press releases, AIDA, UNHCR reports, EGRISS recommendations, ODIN and SPI guides | download them from the source, with the URL in the manifest: `bash descarca_surse.sh` |
 
 The data package does not contain the PDFs of other institutions, because we have no right to redistribute them.
@@ -37,7 +37,7 @@ The data package does not contain the PDFs of other institutions, because we hav
 
 ## Where the data package is published
 
-**Not published yet.** The package is ready locally and waits for the team's decision: a GitHub Release of the repository or Zenodo (with a DOI). After publication, record the link and the fingerprint here:
+**Published on 10 Dec 2026** as a GitHub Release of the public repository: [date-brute-2026-11-24](https://github.com/Mario-Culica/statonauts-incnav/releases/tag/date-brute-2026-11-24).
 
-- Link: *(to fill in after publication)*
+- Link: https://github.com/Mario-Culica/statonauts-incnav/releases/download/date-brute-2026-11-24/statonauts_date_brute_2026-11-24.zip
 - SHA-256 of the archive: `fa7dd9d6f648a8610fcd0c8c9dc6c177887f0227aee7d0089dd1ad396799d377`

@@ -2,6 +2,9 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 47.2, after the source check of 3 December, the human check of 6 December and the full human adjudication of 8–9 December 2026.*
 
+## 2026-12-10 · Raw data package published
+- `statonauts_date_brute_2026-11-24.zip` (207 open-data files, 63.7 MB) is published as the GitHub Release `date-brute-2026-11-24` of the public repository Mario-Culica/statonauts-incnav. The downloaded file has the SHA-256 recorded in `DATE_BRUTE.md` (fa7dd9d6…d377). The PDFs of other institutions are still not redistributed.
+
 ## 2026-12-10 · Consistency check after the merge (no score changed)
 - `JURY_DEFENCE.md`: the title said 52 questions and `JURY_START.md` said 54; there are 57. Question 50 still said "one human coder so far"; it now names the real weakness (κ 0.50 between the two blind coders on the per-statistic checks; no second coder yet for the national-channel recoding).
 - `FINAL_SCORING_MATRIX.md`: the hard-questions row pointed to questions 53–64 in a §G that does not exist; it now lists questions 53–57 in §F.
