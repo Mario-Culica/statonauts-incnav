@@ -56,7 +56,7 @@ And it is not only Romanian. Same Eurostat data: Romania forty-seven point two, 
 A first coding of a new country takes one person two and a half to four hours, with public sources only, a form and a guide; a second person then codes it blind and the differences are settled at the source.
 
 ## 18 · Bonus
-The same tools reach beyond dissemination. In Romania's policy documents, only four of twenty-four statistical statements say where the figure comes from. And no table in the national statistics database even mentions refugees.
+Beyond our dimension, we built one more card, Data Use, and tested it on Romania: in four policy documents, only four of twenty-four statistical statements say where the figure comes from. And we mapped the other four dimensions, with their evidence.
 
 ## 19 · The path
 What would bring the number home? Twelve of our eighteen proposals take Romania from forty-seven point two to eighty-four point six, and eleven of them use data the state already holds.

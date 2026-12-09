@@ -494,5 +494,6 @@ section[data-anim="derive"] .note,section[data-anim="dimension"] .note,section[d
 .chart .val-strong{font-size:38px}
 
 /* bonus: three pilot results */
-.s-bonus .tiles{grid-template-columns:repeat(3,1fr)}
+.s-bonus .tiles{grid-template-columns:repeat(4,1fr)}
 .s-bonus .tl span strong{color:#fff}
+.s-bonus .tl b{font-size:68px;white-space:nowrap}
