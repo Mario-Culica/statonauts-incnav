@@ -2,6 +2,11 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 47.2, after the source check of 3 December, the human check of 6 December and the full human adjudication of 8–9 December 2026.*
 
+## 2026-12-09 · Process chart and AI-use statement (no score changed)
+- `4_REPLICATION.md`: new Figure 1, the process for one country in six phases (scope, collect, code, score, test, report), each step marked by who does it: a person, the AI assistant (checked by two people) or a script. Drawn by `scripts/build_process_diagram.py` into `img/process_flow.svg`.
+- `1_DIMENSION_CARD.md`: new fields "Collection method" and "AI use" (what the AI proposed, the blind re-coding by two people with κ 0.65 / 0.50 / 0.49, adjudication at source, the score uses only adjudicated codes). The AI part of "Limitations" moved there; the card stays on one page.
+- `1_DIMENSION_CARD.md`, checked against "Does the team avoid claims that exceed the evidence?": three statements now match the adjudicated unknown codes: the delay of the decisions PDF is not stated (it said ~105 days); the open asylum file does not state whom it covers (2025: 37 of 1,185 applications, 3.1%, as on pitch slide 12; coded unknown); the confidence line no longer says the per-statistic codes await a human check.
+
 ## 2026-12-09 · Consistency check after the adjudication (no score changed)
 - Pitch (10 min): the points per statistic on the basket slide now come from the adjudicated codes (S1 8.1, S2 3.0; they add up to 47.2, before they added up to 48.3); the Sobol chart uses the current total effects (weights 81%, unknown codes 12%, choice of statistics 6%, Eurostat comparisons 0.6%, half credit 0.3%; before: the values of 30 November); the S1 and S2 cards no longer state as facts the coverage, licence and lag that the adjudication left unknown; the three app screenshots (Lab, Score a country, Report) were taken again and show 47.2; the date line reads “checked at source 24 Nov–9 Dec 2026”; `CUM_SA_VORBESTI.pdf` re-rendered from its Markdown.
 - `Statonauts_IncNav_Data_Dissemination_complete_project_EN.pdf` rebuilt (it still had the AI-assisted 45.8, 43.0, 68.3); `JURY_HANDOUT_EN.pdf` and `3_FULL_ANALYSIS_EN.pdf` re-rendered.

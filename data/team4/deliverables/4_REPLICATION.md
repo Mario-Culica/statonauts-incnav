@@ -13,6 +13,14 @@ Next to the score we report a diagnostic (channel C1–C4, language C5), which e
 
 All the work for a country goes into one **coding sheet**, a CSV table with one row per thing to check and a column for the evidence behind each code; a script turns it into the score. Abbreviations, column names and statistical terms are explained in the glossary at the end (§F).
 
+### The process at a glance
+
+![How a country is scored, start to finish: six phases (scope, collect, code, score, test, report), each step marked by who does it](img/process_flow.svg)
+
+*Figure 1. The six phases for one country. Colours show who does each step: a person, the AI assistant (whose codes are always re-coded blind by two people and adjudicated at source), or a script. The dashed line is the refresh for a later edition. Drawn by `scripts/build_process_diagram.py`.*
+
+Phases 1–2 fix what is assessed and save the evidence; phase 3 turns the evidence into codes and checks them by people; phases 4–5 are computed by scripts from the adjudicated coding sheet; phase 6 reports the result with its uncertainty. Parts A and B below follow the same order.
+
 ## What you need
 
 - **The repository**, with the code, the outputs and the documents produced by the team.
