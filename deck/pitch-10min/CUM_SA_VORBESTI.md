@@ -202,9 +202,9 @@ Apoi lași videoul să ruleze: subtitrările spun tot. Poți adăuga un cuvânt-
 
 **Spui:**
 
-> The tools reach beyond dissemination. On Data Use in Romania, of twenty-four statistical statements in policy documents, only four name a public source.
+> The same tools reach beyond dissemination. In Romania's policy documents, only four of twenty-four statistical statements say where the figure comes from. And no table in the national statistics database even mentions refugees.
 
-**Cum:** Spune că e un pas dincolo de dimensiunea noastră. „only four” e cifra.
+**Cum:** Spune că e un pas dincolo de dimensiunea noastră. Arată prima carte la „four of twenty-four” și a treia la „no table”. Dacă juriul întreabă: sunt piloți. Codarea pentru Data Use a fost asistată de AI și încă trebuie verificată de un om; cifra TEMPO caută doar în numele tabelelor.
 
 
 ## Capitolul 5 · Drumul spre casă
