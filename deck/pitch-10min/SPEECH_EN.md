@@ -44,8 +44,10 @@ It also comes home in Romanian only. Not one national statistic exists in Ukrain
 ## 14 · AI, with a person deciding
 To follow thousands of numbers, an AI agent proposes every code with a link to the evidence, and a person has the last word. It matters: two of us coded everything again, blind, and settled each disagreement at the source; that moved Romania from forty-five point eight to forty-seven point two. Let me take the mayor's question to the app.
 
-## 15 · Live demo
-One: the assistant answers the mayor: what data exist for Timiș? Every figure has its source; where nothing exists, it says not published. Two: the Lab, where forty-seven point two opens down to every statistic. Three: another country, scored live.
+## 15 · Demo
+Here is the mayor's question, answered in the app. *Press →: the recorded demo plays, 1:35, a fast tour of the app, with English subtitles and quiet music, no voice. Let it run (a word or two over it is fine); press → again when it ends.*
+
+*If the video does not play, say instead:* One: the assistant answers the mayor: what data exist for Timiș? Every figure has its source; where nothing exists, it says not published. Two: the Lab, where forty-seven point two opens down to every statistic. Three: another country, scored live.
 
 ## 16 · Any country
 And it is not only Romanian. Same Eurostat data: Romania forty-seven point two, Bulgaria fifty-five, Poland seventy-four. The difference is what each one publishes at home.

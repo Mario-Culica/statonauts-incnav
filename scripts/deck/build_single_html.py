@@ -13,7 +13,7 @@ VIDEO defaults to media/video/Statonauts_demo_EN.mp4; pass a lighter encode to k
 import base64, mimetypes, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-DECK = os.path.join(ROOT, "deck", "pitch-scurt-final")
+DECK = os.path.join(ROOT, "deck", "pitch-10min")
 out = sys.argv[1]
 video = sys.argv[2] if len(sys.argv) > 2 else os.path.join(ROOT, "media", "video", "Statonauts_demo_EN.mp4")
 

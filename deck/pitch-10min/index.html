@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../vendor/reveal.js-5.1.0/reveal.css">
-<link rel="stylesheet" href="wow.css?v=26">
+<link rel="stylesheet" href="wow.css?v=33">
 <script type="importmap">{"imports":{"three":"../../vendor/three-0.160.0.module.js"}}</script>
 </head>
 <body>
@@ -178,7 +178,7 @@
   <aside class="notes">5:05–5:28. To follow thousands of numbers, an AI agent proposes every code with a link to the evidence, and a person has the last word. It matters: two of us coded everything again, blind, and settled each disagreement at the source; that moved Romania from forty-five point eight to forty-seven point two. Let me take the mayor's question to the app.</aside>
 </section>
 <section data-anim="app" class="s-app">
-  <p class="kicker a-up">Live demo · the mayor’s question, answered in the app <span class="live-hint">Click a screen, or press D, to open it live</span></p>
+  <p class="kicker a-up">Demo · the mayor’s question, answered in the app <span class="live-hint">Press → to play the recorded demo · click a screen, or press D, to open it live</span></p>
   <h2 class="a-up">From one question to <em>one printable page</em>, in five clicks.</h2>
   <div class="bento">
     <figure class="shot big"><div class="bar"><i></i><i></i><i></i><span>harta3d</span></div><div class="pic"><img src="img/ai-timis.jpg" alt="The assistant answers what data exist for Timiș, with sources" loading="eager"></div><figcaption><b>1 · Ask the assistant</b>“What data exist for Timiș?” Every figure with its source; “not published” where nothing exists. It flies the 3D map to the county.</figcaption></figure>
@@ -187,16 +187,16 @@
     <figure class="shot "><div class="bar"><i></i><i></i><i></i><span>evaluare</span></div><div class="pic"><img style="--o:0 0;--z:1" src="img/tour-evaluare-1.jpg" alt="Scoring form with live result" loading="eager"></div><figcaption><b>4 · Score another country</b>fill the six-statistic sheet, the score computes live</figcaption></figure>
     <figure class="shot "><div class="bar"><i></i><i></i><i></i><span>raport</span></div><div class="pic"><img style="--o:0 0;--z:1" src="img/tour-raport-1.jpg" alt="Report builder with preview" loading="eager"></div><figcaption><b>5 · Print the mayor’s page</b>choose reader and county; every figure sourced; RO, EN, UA</figcaption></figure>
   </div>
-  <span class="fragment demo-step" data-step="1"></span><span class="fragment demo-step" data-step="2"></span><span class="fragment demo-step" data-step="3"></span><span class="fragment demo-step" data-step="4"></span><span class="fragment demo-step" data-step="5"></span>
+  <div class="fragment demo-video"><video src="../../media/video/Statonauts_demo_EN.mp4" preload="auto" playsinline controls aria-label="Recorded tour of the app, 1 minute 35 seconds, with English subtitles and quiet music, no voice"></video></div>
   <p class="note a-up">Also in the app: plan the proposals year by year, the privacy and detail trade-off, a daily watch on the sources, a comparator. In English, Romanian and Ukrainian. Nothing leaves your browser.</p>
-  <aside class="notes">5:28–6:31. One: the assistant answers the mayor: what data exist for Timiș? Every figure has its source; where nothing exists, it says not published. Two: the Lab, where forty-seven point two opens down to every statistic. Three: another country, scored live.</aside>
+  <aside class="notes">5:28–7:06. Say one line, then press →: the recorded demo plays (1:35, a fast tour of the app, English subtitles, quiet music, no voice). Let it run; press → again when it ends. If the video does not play, talk over the screens: One: the assistant answers the mayor: what data exist for Timiș? Every figure has its source; where nothing exists, it says not published. Two: the Lab, where forty-seven point two opens down to every statistic. Three: another country, scored live.</aside>
 </section>
 <section data-anim="scale" class="s-scale">
   <p class="kicker a-up">Any country, any year</p>
   <h2 class="a-up">Same Eurostat data, three countries. <em>The difference is what they publish at home.</em></h2>
   <div id="scChart" class="chart"></div>
   <p class="foot a-up"><b class="big-inline" id="n31">0</b> European countries scored automatically from Eurostat and UNHCR data, 2022–2026. What each country publishes at home is checked once a year with the same form. Bulgaria and Poland: AI-assisted, then checked blind by two of us.</p>
-  <aside class="notes">6:31–6:47. And it is not only Romanian. Same Eurostat data: Romania forty-seven point two, Bulgaria fifty-five, Poland seventy-four. The difference is what each one publishes at home.</aside>
+  <aside class="notes">7:06–7:22. And it is not only Romanian. Same Eurostat data: Romania forty-seven point two, Bulgaria fifty-five, Poland seventy-four. The difference is what each one publishes at home.</aside>
 </section>
 <section data-anim="feasible" class="s-proof">
   <p class="kicker a-up">Feasible for any office, open to anyone</p>
@@ -209,7 +209,7 @@
   </div>
   <div class="methods a-up" aria-label="Accessibility"><i>Any browser, no installation</i><i>Keyboard: skip link, Ctrl K, / for the assistant</i><i>Respects reduced motion</i><i>Dark mode</i><i>Voice questions and answers</i><i>One-page printable brief</i><i>Tables as CSV and JSON</i><i>Daily source check, automatic</i></div>
   <p class="note a-up">Same form, same rules, same guide for every country. It takes one person who knows the national sources, and a second to check.</p>
-  <aside class="notes">6:47–7:00. A first coding of a new country takes one person two and a half to four hours, with public sources only, a form and a guide; a second person then codes it blind and the differences are settled at the source.</aside>
+  <aside class="notes">7:22–7:35. A first coding of a new country takes one person two and a half to four hours, with public sources only, a form and a guide; a second person then codes it blind and the differences are settled at the source.</aside>
 </section>
 <section data-anim="bonus" class="s-proof">
   <p class="kicker a-up">Bonus · the same method for the other IncNav dimensions</p>
@@ -221,14 +221,14 @@
     <div class="tl a-up"><b class="count" data-to="1">1</b><span>dimension per fact: the same evidence can serve several dimensions, but each scores it against its own question.</span></div>
   </div>
   <p class="note a-up">Sources already mapped. Participation: the UNHCR participatory assessment and household surveys (SEIS, MSNA). Production: census, labour force survey, registers; 0 of 1,939 INS TEMPO table names mention asylum, refugees or statelessness. Governance: the statistics law and the National Statistical Programme. Financing: AMIF reports and SDG 17.18.3 (PARIS21). Assumption: public documents reflect practice, which is weakest for Participation.</p>
-  <aside class="notes">7:00–7:14. The tools reach beyond dissemination. On Data Use in Romania, of twenty-four statistical statements in policy documents, only four name a public source.</aside>
+  <aside class="notes">7:35–7:49. The tools reach beyond dissemination. On Data Use in Romania, of twenty-four statistical statements in policy documents, only four name a public source.</aside>
 </section>
 <section data-anim="path" class="s-path">
   <p class="kicker a-up">With data the state already holds</p>
   <h2 class="a-up">From <em class="warm">47.2</em> to <em>84.6</em>: 12 proposals, 11 of them with data already collected.</h2>
   <div id="paChart" class="chart"></div>
   <p class="foot a-up">First step: one line in the National Statistical Programme for a monthly table with a release date (IGI, INS). All 18 proposals reach 100; only one needs new data: disability. A scenario, not a forecast.</p>
-  <aside class="notes">7:14–7:29. What would bring the number home? Twelve of our eighteen proposals take Romania from forty-seven point two to eighty-four point six, and eleven of them use data the state already holds.</aside>
+  <aside class="notes">7:49–8:04. What would bring the number home? Twelve of our eighteen proposals take Romania from forty-seven point two to eighty-four point six, and eleven of them use data the state already holds.</aside>
 </section>
 <section data-anim="ask2" class="s-ask2">
   <p class="kicker a-up">What we ask for, starting Monday</p>
@@ -239,7 +239,7 @@
     <div class="ak a-up"><span class="n">3</span><small>IGI · INS</small><b>Publish the stocks already sent to Eurostat, with definitions and a summary in Ukrainian.</b><p>Figures read correctly, by the people they count.</p></div>
   </div>
   <p class="note a-up">For UNHCR: the method already runs for 31 countries, and the coding sheet is ready for any new country, in the app.</p>
-  <aside class="notes">7:29–7:46. It starts with three decisions. A monthly table with a release date. Temporary protection by county, rounded to five. And publish at home what already goes to Eurostat, with a summary in Ukrainian.</aside>
+  <aside class="notes">8:04–8:21. It starts with three decisions. A monthly table with a release date. Temporary protection by county, rounded to five. And publish at home what already goes to Eurostat, with a summary in Ukrainian.</aside>
 </section>
 <section data-anim="monday" class="s-monday">
   <div class="mon-grid">
@@ -251,7 +251,7 @@
       <p class="note a-up">Rounded to 5, from the permits IGI already issues county by county. The mayor in Timișoara gets the county’s number; schools, doctors and services are planned where people live. Today the count is 0.</p>
     </div>
   </div>
-  <aside class="notes">7:46–8:03. Let the map fill. The day counties are published, this map goes from zero to forty-two. And in Timișoara, the mayor finally gets the number.</aside>
+  <aside class="notes">8:21–8:38. Let the map fill. The day counties are published, this map goes from zero to forty-two. And in Timișoara, the mayor finally gets the number.</aside>
 </section>
 <section data-anim="close" class="s-close">
   <h1 class="a-words">The data exist.<br><em>They just need to reach home.</em></h1>
@@ -259,7 +259,7 @@
   <p class="note a-up">An open app in English, Romanian and Ukrainian · every score recomputed in the browser · a coding sheet any country can fill in · 18 proposals, each naming who acts · the same method ready for the other five IncNav dimensions.</p>
   <div class="a-up" style="display:flex;align-items:center;gap:18px;margin-top:18px"><img src="../../media/qr_site.png" alt="QR code: razvanalecse.github.io/statonauts-incnav" width="150" height="150" style="background:#fff;padding:8px;border-radius:8px"><p style="margin:0;font-size:26px;line-height:1.35"><b>Try it yourself:</b><br> razvanalecse.github.io/statonauts-incnav</p></div>
   <p class="team a-up"><b>Statonauts</b> · Thank you</p>
-  <aside class="notes">8:03–8:10, then questions. The data exist. They just need to reach home. Thank you.</aside>
+  <aside class="notes">8:38–8:45, then questions. The data exist. They just need to reach home. Thank you.</aside>
 </section>
 </div></div>
 
@@ -268,7 +268,7 @@
 <script src="../../vendor/gsap-3.12.5.min.js"></script>
 <script src="../../vendor/d3-7.9.0.min.js"></script>
 <script src="data.js?v=26"></script>
-<script src="wow.js?v=26"></script>
+<script src="wow.js?v=33"></script>
 <script type="module" src="field.js?v=26"></script>
 </body>
 </html>
