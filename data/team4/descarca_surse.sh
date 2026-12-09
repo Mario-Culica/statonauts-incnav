@@ -8,14 +8,16 @@ cd "$(dirname "$0")"
 command -v curl >/dev/null || { echo "Lipsește curl."; exit 1; }
 if command -v sha256sum >/dev/null; then SHA="sha256sum"; else SHA="shasum -a 256"; fi
 echo "path,status,detail" > descarcare_raport.csv
-# columns: path,bytes,sha256,in_repo,evidence_id,public_url (quoted CSV)
+# columns: path,bytes,sha256,in_repo,evidence_id,public_url,note (quoted CSV)
 tail -n +2 DATE_BRUTE_manifest.csv | while IFS= read -r line; do
   path=$(printf '%s' "$line" | awk -F'","' '{gsub(/^"/,"",$1); print $1}')
   sha=$(printf '%s' "$line" | awk -F'","' '{print $3}')
   inrepo=$(printf '%s' "$line" | awk -F'","' '{print $4}')
   url=$(printf '%s' "$line" | awk -F'","' '{gsub(/"$/,"",$6); print $6}')
+  note=$(printf '%s' "$line" | awk -F'","' '{gsub(/"$/,"",$7); print $7}')
   case "$path" in *.pdf|*.html|*.htm|*.docx) ;; *) continue ;; esac
   [ "$inrepo" = "no" ] || continue
+  if [ -z "$url" ] && [ -n "$note" ]; then echo "\"$path\",nu_e_sursa,\"$note\"" >> descarcare_raport.csv; continue; fi
   if [ -z "$url" ]; then echo "\"$path\",fara_url," >> descarcare_raport.csv; continue; fi
   if [ -e "$path" ]; then echo "\"$path\",exista," >> descarcare_raport.csv; continue; fi
   mkdir -p "$(dirname "$path")"

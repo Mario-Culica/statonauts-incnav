@@ -19,14 +19,31 @@ if [ ! -d "$VENV" ]; then
 fi
 if [ -x "$VENV/bin/python" ]; then PY="$VENV/bin/python"; else PY="$VENV/Scripts/python.exe"; fi
 "$PY" -m ipykernel install --user --name incnav-venv --display-name "IncNav venv" >/dev/null 2>&1 || true
-$PY _evidenta/build_inventar.py      # 1. evidence inventory (one row per source)
+# Data-only mode: if the institutions' PDFs (group 3 in DATE_BRUTE.md, fetched by descarca_surse.sh) are missing,
+# the three steps that read only those PDFs are skipped and their saved outputs in the repository are kept;
+# pipeline.py and statistica.py reuse the saved counts for the four Data Use PDFs. Every score is still recomputed.
+MISSING_PDFS=$("$PY" - <<'PY'
+import csv, os
+rows = csv.DictReader(open("DATE_BRUTE_manifest.csv", encoding="utf-8"))
+print(sum(1 for r in rows if r["in_repo"] == "no" and r["path"].endswith(".pdf") and r["public_url"] and not os.path.exists(r["path"])))
+PY
+)
+if [ "$MISSING_PDFS" -gt 0 ]; then
+  DATA_ONLY=1
+  echo "Data-only mode: $MISSING_PDFS institution PDFs are missing (run 'bash descarca_surse.sh' to get them)."
+  echo "Skipped, saved outputs kept: _evidenta/build_inventar.py, analysis/nlp.py, analysis/accesibilitate.py."
+else
+  DATA_ONLY=0
+fi
+skip_if_data_only() { if [ "$DATA_ONLY" = 1 ]; then echo "  skipped (data-only mode): $1"; else $PY "$1"; fi; }
+skip_if_data_only _evidenta/build_inventar.py   # 1. evidence inventory (one row per source)
 $PY analysis/pipeline.py             # 2. indicators D1–D7, coherence checks, Monte Carlo (D3 capped at D1, ODIN)
 $PY analysis/statistica.py           # 3. hypothesis tests H1–H7, figures
 $PY analysis/eda.py                  # 3b. exploratory analysis E1–E10 + tests
 $PY analysis/ml.py                   # 3c. change points, anomalies, country clustering
-$PY analysis/nlp.py                  # 3d. corpus NLP: claim extraction, coherence audit, citations, topics (names redacted automatically)
+skip_if_data_only analysis/nlp.py    # 3d. corpus NLP: claim extraction, coherence audit, citations, topics (names redacted automatically)
 $PY analysis/comparatie_tari.py      # 3e. scalability test: 31 countries (data.europa.eu + Eurostat)
-$PY analysis/accesibilitate.py       # 3f. PDF accessibility audit + portal findability test (queries data.gov.ro live: a refresh, not the snapshot)
+skip_if_data_only analysis/accesibilitate.py # 3f. PDF accessibility audit + portal findability test (queries data.gov.ro live: a refresh, not the snapshot)
 $PY analysis/validitate.py           # 3g. validity check vs World Bank SPI (31 countries)
 $PY analysis/validare_kappa.py       # 3h. inter-coder agreement (Cohen kappa) for the NLP and Data Use samples
 $PY analysis/audit_v2.py             # 3i. audit 28.11.2026: corrected/extended analyses A1–A10 → analysis/audit/audit_v2_rezultate.json

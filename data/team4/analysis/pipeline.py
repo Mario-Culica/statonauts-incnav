@@ -398,7 +398,21 @@ R["sensitivity"] = {
 }
 
 # ---------------------------------------------------------------- 10. Bonus Data Use – national strategies
-def doc_stats(path):
+_SAVED_DATA_USE = None
+
+
+def doc_stats(path, key=None):
+    # Without the institutions' PDFs (only the open-data package unzipped), reuse the counts saved in
+    # analysis/out/results.json by the last full run, and mark them; nothing else in the pipeline reads PDFs.
+    global _SAVED_DATA_USE
+    if not os.path.exists(path):
+        if _SAVED_DATA_USE is None:
+            with open("analysis/out/results.json", encoding="utf-8") as fh:
+                _SAVED_DATA_USE = json.load(fh).get("data_use", {})
+        if key in _SAVED_DATA_USE:
+            print(f"  [no PDF] {path}: counts reused from analysis/out/results.json")
+            return dict(_SAVED_DATA_USE[key], reused_from_saved_results=True)
+        raise FileNotFoundError(f"{path} is missing and has no saved counts; run descarca_surse.sh first")
     t = " ".join(" ".join(p.get_text() for p in fitz.open(path)).split())
     from data_use_rules import FDP as fdp, split_sentences, is_stat, is_attributed  # v2 rules, validated by second coding
     sents = split_sentences(t)
@@ -413,10 +427,10 @@ def doc_stats(path):
 
 
 R["data_use"] = {
-    "SNI 2026–2030": doc_stats("DATA_USE/Strategii_nationale/SNI_2026-2030_Anexa_1.pdf"),
-    "SNI 2021–2024": doc_stats("DATA_USE/Strategii_nationale/SNI_2021-2024_Anexa1_Strategia_accesat_2026-11-24.pdf"),
-    "PN AMIF 2021–2027 (v2.0)": doc_stats("DATA_USE/Programul_National_AMIF/sfc2021-PRG-2021RO65AMPR001-2.0-aprobatCM.pdf"),
-    "AMIF – raport performanță 2024": doc_stats("DATA_USE/Programul_National_AMIF/FAMI2024-rap.-anual-performanta.pdf"),
+    "SNI 2026–2030": doc_stats("DATA_USE/Strategii_nationale/SNI_2026-2030_Anexa_1.pdf", "SNI 2026–2030"),
+    "SNI 2021–2024": doc_stats("DATA_USE/Strategii_nationale/SNI_2021-2024_Anexa1_Strategia_accesat_2026-11-24.pdf", "SNI 2021–2024"),
+    "PN AMIF 2021–2027 (v2.0)": doc_stats("DATA_USE/Programul_National_AMIF/sfc2021-PRG-2021RO65AMPR001-2.0-aprobatCM.pdf", "PN AMIF 2021–2027 (v2.0)"),
+    "AMIF – raport performanță 2024": doc_stats("DATA_USE/Programul_National_AMIF/FAMI2024-rap.-anual-performanta.pdf", "AMIF – raport performanță 2024"),
 }
 
 # ---------------------------------------------------------------- 11. Export for the report

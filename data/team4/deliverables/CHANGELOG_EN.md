@@ -2,6 +2,10 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 47.2, after the source check of 3 December, the human check of 6 December and the full human adjudication of 8–9 December 2026.*
 
+## 2026-12-10 · Manifest notes and data-only run (no figure changed)
+- The manifest has a new last column, `note`. The 22 rows without a URL that are not sources now say so: 4 team notes, the withheld team figure, the generated app `analysis/app/index.html` (rebuilt by `run_all.sh`, so its fingerprint differs from the one of 24.11.2026), and 16 captures that failed on 24.11.2026. `descarca_surse.sh` reports them as `nu_e_sursa`. Three more source URLs were found (the two ODIN methodology guides and the Eurostat compilers' manual); every manifest row that is a source now has a URL.
+- `run_all.sh` now works with the open-data package alone. When the institutions' PDFs are missing, it skips the three steps that read only those PDFs (evidence inventory, corpus NLP, PDF accessibility), keeps their saved outputs, and `pipeline.py` and `statistica.py` reuse the Data Use counts saved in `analysis/out/results.json`. Tested on a clean copy of the repository with only the package unzipped.
+
 ## 2026-12-10 · Raw data package published
 - `statonauts_date_brute_2026-11-24.zip` (207 open-data files, 63.7 MB) is published as the GitHub Release `date-brute-2026-11-24` of razvanalecse/statonauts-incnav, with the same file mirrored on the public repository Mario-Culica/statonauts-incnav. The downloaded file has the SHA-256 recorded in `DATE_BRUTE.md` (fa7dd9d6…d377). The PDFs of other institutions are still not redistributed.
 - The download commands are written out in `DATE_BRUTE.md`, `4_REPLICATION.md` and `JURY_START.md`: `curl -LO …` and then `unzip -o … -x DATE_BRUTE_manifest.csv`. The archive holds an older copy of the manifest, so plain `unzip` stopped at an overwrite prompt, and `-o` alone would have replaced the newer copy.

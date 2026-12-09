@@ -17,7 +17,9 @@ The data package does not contain the PDFs of other institutions, because we hav
 - The manifest gives the official URL of each one.
 - A page that has changed since 24.11.2026 will have a different fingerprint, and the script reports it.
 - Some URLs, for example on data.unhcr.org, lead to the document page, not directly to the PDF. The script marks them “different”. Download the PDF by hand from that page.
-- On 10 Dec 2026 we added 88 source URLs to the manifest, taken from the inventory (`_evidenta/inventar_dovezi.csv`), the collection logs, each saved page's own canonical address, and the links in other saved pages; every address that was inferred rather than recorded was opened to check that it exists. 25 files still have no URL: 6 files of the team (including the withheld figure), which the script skips, and, listed as `fara_url`, 16 captures that failed on 24.11.2026 (UNHCR portal error pages “429 Too Many Requests”, an empty IOM page, an OECD bot-check page, an IGI “page not found”), and 3 PDFs without a stable direct link (the two ODIN methodology guides and the Eurostat compilers' manual).
+- On 10 Dec 2026 we added 91 source URLs to the manifest, taken from the inventory (`_evidenta/inventar_dovezi.csv`), the collection logs, each saved page's own canonical address, and the links in other saved pages; every address that was inferred rather than recorded was opened to check that it exists.
+- A new last column, `note`, says why the remaining rows have no URL. They are not sources: 4 team notes (`README.md`, `ANALIZA_STATISTICA.md`, `ANALIZA_ALEGERE_DIMENSIUNE.md`, `INS_TEMPO/tabele_relevante_migratie.md`), the team figure withheld for personal names, the generated app `analysis/app/index.html`, and 16 captures that failed on 24.11.2026 (UNHCR portal error pages “429 Too Many Requests” or empty pages, an empty IOM page, an OECD bot-check page, an IGI “page not found”). The script reports these as `nu_e_sursa`.
+- `analysis/app/index.html` is in the repository, but `run_all.sh` rebuilds it, so its fingerprint no longer matches the one taken on 24.11.2026. This is expected: it is an output, not an input.
 
 **Not published at all:**
 - the organisers' internal materials (`_brief_datathon/`, `_fisiere_primite/`), given to participants only;
@@ -34,6 +36,7 @@ The data package does not contain the PDFs of other institutions, because we hav
    The folder structure matches the paths in the scripts. The archive also holds an older copy of `DATE_BRUTE_manifest.csv` (without the source URLs added on 10 Dec 2026). `-x DATE_BRUTE_manifest.csv` keeps the repository's copy, and `-o` stops `unzip` from asking before it overwrites a file.
 3. Download the public documents: `bash descarca_surse.sh`. The script checks each file against the manifest with SHA-256.
 4. Run everything: `bash run_all.sh` (Python ≥ 3.9, tested only on 3.12.10; the packages are pinned in `analysis/requirements.txt`). This rebuilds the original (v1) pipeline.
+   - **Without the institutions' PDFs** (for example when their sites cannot be reached), `run_all.sh` runs in data-only mode. It skips the three steps that read only those PDFs (the evidence inventory, the corpus NLP and the PDF accessibility audit) and keeps their saved outputs. For the four Data Use PDFs it reuses the counts saved in `analysis/out/results.json`, and marks them `reused_from_saved_results`. All the other steps and every score are recomputed from the data package.
 5. Compute the primary method: `python analysis/v2/metodologie_v2.py`. It writes `analysis/v2/rezultate_v2.json`.
 6. Expected results for Romania:
    - **Methodology v2.2 (primary): 47.2**, with a 90% interval of 31.3–67.6 (Bulgaria 55.0, Poland 74.1).

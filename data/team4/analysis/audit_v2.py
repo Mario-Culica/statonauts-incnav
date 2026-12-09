@@ -371,6 +371,12 @@ def a8():
 # =========================================================================== A9 NMF
 @section("A9_N5_stabilitate_NMF")
 def a9():
+    import glob as _glob
+    if not _glob.glob("IGI/1_Buletin_Migratia_si_Azilul/*.pdf"):
+        # open-data package only: the NLP corpus (institutions' PDFs) is missing, so keep the saved A9 result
+        saved = json.load(open(f"{OUT}/audit_v2_rezultate.json", encoding="utf-8"))["A9_N5_stabilitate_NMF"]
+        print("  [no PDF] A9: NLP corpus missing, result reused from audit_v2_rezultate.json")
+        return dict(saved, reused_from_saved_results=True)
     from sklearn.decomposition import NMF
     from sklearn.feature_extraction.text import TfidfVectorizer
     g = runpy.run_path("analysis/nlp.py", run_name="nlp_for_audit")  # re-runs nlp.py (deterministic) to get the pages

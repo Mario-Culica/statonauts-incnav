@@ -43,6 +43,8 @@ python analysis/v2/metodologie_v2.py         # scores, Monte Carlo, Sobol, diagn
 bash run_all.sh                              # tests, EDA, ML, NLP, 31 countries, validity, app data, notebook
 ```
 
+If the institutions' sites cannot be reached, skip `descarca_surse.sh`: `run_all.sh` then runs in data-only mode. It keeps the saved outputs of the three steps that read only the PDFs (evidence inventory, corpus NLP, PDF accessibility) and recomputes everything else; `DATE_BRUTE.md` gives the details.
+
 The first command unpacks the open-data files we archived on 24 November 2026. The second downloads the public PDFs and web pages and checks each against its fingerprint in the manifest, so you know you have exactly the files we used. The third computes the scores, and the fourth runs every other analysis.
 
 The first run of `run_all.sh` creates `analysis/.venv` with the pinned packages in `analysis/requirements.txt` (numpy 2.0.2, scipy 1.13.1, statsmodels 0.14.6, matplotlib 3.9.4, PyMuPDF 1.26.5). Random seeds are fixed (2026), so two runs give identical values.

@@ -355,7 +355,13 @@ save(fig, "H5_celule_mici.png")
 import fitz  # noqa: E402
 
 
-def stat_sentences(path):
+def stat_sentences(path, key):
+    if not os.path.exists(path):
+        # Open-data package only: rebuild the counts from analysis/out/results.json (same v2 rules, same PDF);
+        # the sentence texts are only needed for the coding sample, which is kept in H6_esantion_dubla_codare.csv.
+        du = RES["data_use"][key]
+        print(f"  [no PDF] {path}: H6 counts taken from analysis/out/results.json")
+        return [("", True)] * du["attributed"] + [("", False)] * (du["stat_sentences"] - du["attributed"])
     t = " ".join(" ".join(p.get_text() for p in fitz.open(path)).split())
     from data_use_rules import split_sentences, is_stat, is_attributed  # v2 rules (v1 withdrawn after second coding)
     return [(s, is_attributed(s)) for s in split_sentences(t) if is_stat(s)]
@@ -363,7 +369,7 @@ def stat_sentences(path):
 
 docs = {"SNI 2021–2024": "DATA_USE/Strategii_nationale/SNI_2021-2024_Anexa1_Strategia_accesat_2026-11-24.pdf",
         "SNI 2026–2030": "DATA_USE/Strategii_nationale/SNI_2026-2030_Anexa_1.pdf"}
-H6S = {k: stat_sentences(v) for k, v in docs.items()}
+H6S = {k: stat_sentences(v, k) for k, v in docs.items()}
 a1 = sum(x for _, x in H6S["SNI 2021–2024"]); n1 = len(H6S["SNI 2021–2024"])
 a2 = sum(x for _, x in H6S["SNI 2026–2030"]); n2 = len(H6S["SNI 2026–2030"])
 fe6 = stats.fisher_exact([[a1, n1 - a1], [a2, n2 - a2]], alternative="greater")
