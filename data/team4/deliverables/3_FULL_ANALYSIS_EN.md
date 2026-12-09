@@ -289,6 +289,25 @@ The result is inconclusive, and we report it as such. SPI scores vary little acr
 
 Neither kind of validity is demonstrated. The pillar we expected to be unrelated (data sources, ρ = 0.15) is not clearly weaker than the one we expected to be related (ρ = −0.07); all intervals include zero and overlap. Part of the reason is the restricted range. Another part is that the cross-country score only screens portals: Finland, Portugal, Slovenia and Norway score low because nothing is harvested into data.europa.eu, although they may publish on their own websites. We therefore use the automated cross-country score for **screening** only, and keep manual coding, as in the Romania pilot, for the actual assessment.
 
+### 9.5 Do the three hand-coded countries rank as general open-data indices predict?
+
+The 30-country check above uses the automated screening score. For the three countries we coded by hand we compared the ranking with three independent indices of open data in general (`analysis/validitate_indici_generali.py`; values, sources and access dates in `analysis/validitate/V2_indici_generali_surse.csv`). With three countries this is an agreement of ranking over the three pairs of countries, not a correlation.
+
+| | Poland | Romania | Bulgaria | Order |
+|---|---|---|---|---|
+| ODIN, overall (Open Data Watch, database of 9 Dec 2026) | 91 | 83 | 62 | PL > RO > BG |
+| ODIN, openness | 98 | 85 | 61 | PL > RO > BG |
+| Open Data Maturity 2025 (data.europa.eu), % | 97.8 | 74.9 | 62.9 | PL > RO > BG |
+| SPI 2024, pillar 2 data services (World Bank) | 99.0 | 94.7 | 92.5 | PL > RO > BG |
+| **Our I1, availability and findability** | **90.0** | **77.5** | **67.5** | **PL > RO > BG** |
+| **Our score** | **74.1** | **47.2** | **55.0** | **PL > BG > RO** |
+
+**Where we measure the same thing, we agree.** I1, the indicator closest to open data in general (is the statistic published, and can it be found), orders the three countries exactly as all four external measures do: 3 of 3 pairs. Poland is first everywhere.
+
+**Where we measure what they do not, the order changes.** Our overall score agrees on 2 of 3 pairs: Romania and Bulgaria swap. The swap comes from the parts that are specific to statistics on displaced and stateless people: coherence with Eurostat (D6: Bulgaria 91.7, Romania 33.3), disaggregation (D4: 36.3 against 15.0) and timeliness (D3: 45.1 against 33.7). The swap is not firm: Romania is above Bulgaria in 16% of the 20,000 common scenarios (PILOT_INTERNATIONAL §3b).
+
+**What it shows.** A country can be good at open data in general and still poor at publishing statistics on refugees and stateless people: Romania is 13th in the world in ODIN and in the "follower" group of Open Data Maturity, but scores 47.2 here. General indices cannot see this gap; this is what the dimension adds. The evidence is limited: three countries, and the external values are taken as published, without checking them.
+
 ## 10. What Romania could do
 
 A score is useful only if it points to concrete action. We applied each proposal to Romania's real codes and scored the result again with the same engine. The table gives the exact Shapley value of each proposal (`analysis/incnav_x/results/twin.json`), that is, its average contribution over all the orders in which the proposals could be adopted. The values add up to 52.8 = 100 − 47.2. They are simulations on the coding model, not causal effects. Taken in the order of the policy page, the score goes from 47.2 to 84.6 after the first 12 proposals, 92.9 after 14 and 100 after 18.

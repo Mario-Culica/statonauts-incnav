@@ -67,6 +67,7 @@ S7, internally displaced persons, counts only where a country has them.
 - **What drives the uncertainty.** We recomputed the score 20,000 times with different weights, thresholds and partial codes. About 80% of the uncertainty comes from how the three indicators are weighted, which is a value choice, not the evidence.
 - **The category.** Romania stays below 50 in two runs out of three (P(score ≥ 50) = 0.38). Less forgiving averages also keep it "low": 42.1 with the geometric mean, 36.6 with the Mazziotta–Pareto index.
 - **The six unknown codes** move the score between 42.1 and 55.4.
+- **Does it measure something real?** Our availability-and-findability indicator (I1) ranks Poland > Romania > Bulgaria, exactly as three independent open-data indices do (ODIN, the EU's Open Data Maturity 2025, World Bank SPI pillar 2). The overall score puts Bulgaria above Romania (not firmly), because of refugee-specific parts those indices do not measure: coherence with Eurostat, disaggregation, timeliness. Romania is 13th in the world in ODIN but scores 47.2 here. Full analysis §9.5.
 
 **How a country is scored, start to finish.** Six phases; colours show who does each step. The same chart is Figure 1 of the replication guide and is on the Reproduction page of the app.
 

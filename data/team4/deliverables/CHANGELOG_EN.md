@@ -2,6 +2,11 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 47.2, after the source check of 3 December, the human check of 6 December and the full human adjudication of 8–9 December 2026.*
 
+## 2026-12-09 · Agreement with general open-data indices (no score changed)
+- New check, `analysis/validitate_indici_generali.py`: the three hand-coded countries compared with ODIN (database of 9 Dec 2026), the EU's Open Data Maturity 2025 and World Bank SPI 2024 pillar 2. Values, sources and access dates in `analysis/validitate/V2_indici_generali_surse.csv`; result in `V2_indici_generali.json`.
+- Result: our I1 orders Poland > Romania > Bulgaria exactly as all four external measures (3 of 3 pairs); the overall score agrees on 2 of 3 pairs (Romania and Bulgaria swap, because of D6, D4 and D3, which general indices do not measure).
+- Added to `3_FULL_ANALYSIS_EN.md` §9.5, the jury handout, `FINAL_SCORING_MATRIX.md` 1.1, `JURY_GUIDE_SCORING_MAP.md`, `JURY_DEFENCE.md` question 55 and the Methodology page (`pages/metodologie.html#validitate-externa`).
+
 ## 2026-12-09 · Process chart in the app, the pitch and the jury material (no score changed)
 - The process chart is now where the jury looks: the Reproduction page (`pages/reproducere.html`, below the check), the jury handout (§2), and the "feasible" slide of both pitch decks (`deck/pitch-scurt-final`, `deck/pitch-10min`) as a one-row version (`img/process_flow_wide.svg`, from the same script).
 - `JURY_HANDOUT_EN.md`: the D1–D7 table still had the values from before the adjudication (D1 83.3, D3 33.3, D5 58.3, D7 70.0); now 75.0, 33.7, 66.7, 80.0, as in `rezultate_v2.json`. The Validation Lab entry no longer says only task E is done. The coverage-rule example uses a neutral 40%.

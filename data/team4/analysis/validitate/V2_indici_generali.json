@@ -1,0 +1,147 @@
+{
+ "note": "agreement of ranking over 3 country pairs, not a correlation; sources and access dates in V2_indici_generali_surse.csv",
+ "ours": {
+  "score": {
+   "values": {
+    "PL": 74.1,
+    "RO": 47.2,
+    "BG": 55.0
+   },
+   "order": [
+    "PL",
+    "BG",
+    "RO"
+   ]
+  },
+  "I1": {
+   "values": {
+    "PL": 90.0,
+    "RO": 77.5,
+    "BG": 67.5
+   },
+   "order": [
+    "PL",
+    "RO",
+    "BG"
+   ]
+  },
+  "I2": {
+   "values": {
+    "PL": 84.7,
+    "RO": 39.6,
+    "BG": 56.9
+   },
+   "order": [
+    "PL",
+    "BG",
+    "RO"
+   ]
+  },
+  "I3": {
+   "values": {
+    "PL": 47.6,
+    "RO": 24.4,
+    "BG": 40.7
+   },
+   "order": [
+    "PL",
+    "BG",
+    "RO"
+   ]
+  },
+  "D3": {
+   "values": {
+    "PL": 53.5,
+    "RO": 33.7,
+    "BG": 45.1
+   },
+   "order": [
+    "PL",
+    "BG",
+    "RO"
+   ]
+  },
+  "D4": {
+   "values": {
+    "PL": 41.7,
+    "RO": 15.0,
+    "BG": 36.3
+   },
+   "order": [
+    "PL",
+    "BG",
+    "RO"
+   ]
+  },
+  "D6": {
+   "values": {
+    "PL": 91.7,
+    "RO": 33.3,
+    "BG": 91.7
+   },
+   "order": [
+    "PL",
+    "BG",
+    "RO"
+   ]
+  }
+ },
+ "external": {
+  "ODIN overall": {
+   "values": {
+    "PL": 91.0,
+    "RO": 83.0,
+    "BG": 62.0
+   },
+   "order": [
+    "PL",
+    "RO",
+    "BG"
+   ],
+   "pairs_agree_with_score": 2,
+   "pairs_agree_with_I1": 3
+  },
+  "ODIN openness": {
+   "values": {
+    "PL": 98.0,
+    "RO": 85.0,
+    "BG": 61.0
+   },
+   "order": [
+    "PL",
+    "RO",
+    "BG"
+   ],
+   "pairs_agree_with_score": 2,
+   "pairs_agree_with_I1": 3
+  },
+  "ODM composite maturity %": {
+   "values": {
+    "PL": 97.8,
+    "RO": 74.9,
+    "BG": 62.9
+   },
+   "order": [
+    "PL",
+    "RO",
+    "BG"
+   ],
+   "pairs_agree_with_score": 2,
+   "pairs_agree_with_I1": 3
+  },
+  "SPI pillar 2 data services (IQ.SPI.PIL2)": {
+   "values": {
+    "PL": 99.0,
+    "RO": 94.7,
+    "BG": 92.5
+   },
+   "order": [
+    "PL",
+    "RO",
+    "BG"
+   ],
+   "pairs_agree_with_score": 2,
+   "pairs_agree_with_I1": 3
+  }
+ }
+}

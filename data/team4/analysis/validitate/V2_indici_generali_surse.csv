@@ -1,0 +1,13 @@
+index,edition,measure,country,value,source_url,accessed
+ODIN,"rankings page labelled 2026, database last updated 9 Dec 2026",overall,PL,91,https://odin.opendatawatch.com/rankings,2026-12-09
+ODIN,"rankings page labelled 2026, database last updated 9 Dec 2026",overall,RO,83,https://odin.opendatawatch.com/rankings,2026-12-09
+ODIN,"rankings page labelled 2026, database last updated 9 Dec 2026",overall,BG,62,https://odin.opendatawatch.com/rankings,2026-12-09
+ODIN,"rankings page labelled 2026, database last updated 9 Dec 2026",openness,PL,98,https://odin.opendatawatch.com/rankings,2026-12-09
+ODIN,"rankings page labelled 2026, database last updated 9 Dec 2026",openness,RO,85,https://odin.opendatawatch.com/rankings,2026-12-09
+ODIN,"rankings page labelled 2026, database last updated 9 Dec 2026",openness,BG,61,https://odin.opendatawatch.com/rankings,2026-12-09
+ODM,2025 (published Dec 2025),composite maturity %,PL,97.8,https://data.europa.eu/en/datawiz/data/2025/percentage_scores.json,2026-12-09
+ODM,2025 (published Dec 2025),composite maturity %,RO,74.9,https://data.europa.eu/en/datawiz/data/2025/percentage_scores.json,2026-12-09
+ODM,2025 (published Dec 2025),composite maturity %,BG,62.9,https://data.europa.eu/en/datawiz/data/2025/percentage_scores.json,2026-12-09
+SPI,2024,pillar 2 data services (IQ.SPI.PIL2),PL,99.0,https://data.worldbank.org/indicator/IQ.SPI.PIL2,2026-11-24
+SPI,2024,pillar 2 data services (IQ.SPI.PIL2),RO,94.7,https://data.worldbank.org/indicator/IQ.SPI.PIL2,2026-11-24
+SPI,2024,pillar 2 data services (IQ.SPI.PIL2),BG,92.5,https://data.worldbank.org/indicator/IQ.SPI.PIL2,2026-11-24
