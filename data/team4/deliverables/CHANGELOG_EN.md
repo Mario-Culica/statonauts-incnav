@@ -2,6 +2,13 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 47.2, after the source check of 3 December, the human check of 6 December and the full human adjudication of 8–9 December 2026.*
 
+## 2026-12-10 · Consistency check after the merge (no score changed)
+- `JURY_DEFENCE.md`: the title said 52 questions and `JURY_START.md` said 54; there are 57. Question 50 still said "one human coder so far"; it now names the real weakness (κ 0.50 between the two blind coders on the per-statistic checks; no second coder yet for the national-channel recoding).
+- `FINAL_SCORING_MATRIX.md`: the hard-questions row pointed to questions 53–64 in a §G that does not exist; it now lists questions 53–57 in §F.
+- Analysis page (and `scripts/build_analysis.py`): the D3 card said the score caps D3 at D1 = 66.7, which was the v1 rule; it now says so and gives the current D3 (33.7).
+- `AUDIT_REPORT.md` and `TEST_EXECUTION_REPORT.md`: the deck pipeline and `build_deck.sh`, removed on 9 Dec 2026, are marked as removed.
+- Checked and consistent: scores, indicators and D1–D7 for the three countries; back-test and findability figures; links between files.
+
 ## 2026-12-09 · Findability test: can a person find the 2025 figures? (no score changed)
 - New `validare/gasire/`:
   - `crawl_gasire.py` opens every page up to 2 clicks from the home page of each asylum authority (RO IGI, BG SAR, PL UdSC; 1,498 pages) and lists every file they link to that names 2025 or 2026;

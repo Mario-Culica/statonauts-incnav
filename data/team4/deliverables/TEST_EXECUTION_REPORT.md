@@ -24,7 +24,7 @@
 | 13 | `analysis/build_notebook.py` | OK after registering the `incnav-venv` kernel (first attempt: NoSuchKernel) | ~1 min |
 | 14 | `python -m nbconvert` | OK (`jupyter-nbconvert.exe` is blocked by an Application Control policy) | — |
 | 15 | `scripts/build_analysis.py` | OK (32 modules, 27 charts) | — |
-| 16 | `scripts/build_deck.sh` | OK (17 slides RO, 17 EN) | — |
+| 16 | `scripts/build_deck.sh` (removed 9 Dec 2026 with the earlier decks) | OK (17 slides RO, 17 EN) | — |
 | 17 | `bash run_all.sh` (updated) end to end | **exit 0** (log: `analysis/audit/run_all_2026-11-28.log`) | ~6 min |
 | 18 | `scripts/run_audit.sh` (headless browser) | OK, 15/15 tests | ~20 s |
 

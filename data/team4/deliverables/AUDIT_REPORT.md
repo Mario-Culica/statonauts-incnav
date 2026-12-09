@@ -39,7 +39,7 @@ Raw snapshot (24.11.2026; SHA-256 in DATE_BRUTE_manifest.csv)
 
 Website (static): index · explorator (explorer.js, C1–C4 channel index, map) · laborator (laborator.js + team4-engine.js)
   · metodologie · politici · juriu · reproducere (JS re-run of the engine) · audit.html (audit.js) · assistant.js
-Deck: deck/{ro,en}/project/slides/*.html → scripts/build_deck.sh → deck/{ro,en}/index.html
+Deck: deck/pitch-10min/index.html (the only pitch since 9 Dec 2026; the earlier decks and build_deck.sh were removed)
 Deliverables: data/team4/deliverables/*.md (+ PDFs rendered from print.html)
 ```
 

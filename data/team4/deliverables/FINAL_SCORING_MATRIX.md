@@ -65,7 +65,7 @@ Status: ✅ met with direct evidence · ◐ met with stated limitations · ☐ o
 | 10–11 inconsistencies and over-claims | p_Holm 0.0003; H1 post-hoc; equal-width cut-offs; D3 change separated from grouping; Python 3.12.10; seasonality, rounding-warning and sex/age wording limited; SPI shows no validity either way; language universe explained; new production vs existing data; single MC upper value 58.8 | card, rationale, analysis, replication, app, notebook | ✅ |
 | 12 bonus formulas | Data Use, Data Production, Participation formulas with eligibility and coding examples | `5_BONUS_EXTENSION.md` §6 | ◐ (Participation not computed) |
 | 13 jury access | repository to be made public by the team at the end | — | 👤 |
-| 15 hard questions | 12 new questions (53–64) | `JURY_DEFENCE.md` §G | ✅ |
+| 15 hard questions | questions 53–57 (confidentiality, UNHCR sources, open-data indices, change over time, findability) | `JURY_DEFENCE.md` §F | ✅ |
 | Round 2: D6 stateless check | concept difference stated; asylum-only benchmark added, same order | `VARIANTE_RECENZENT.md` | ✅ |
 | Round 2: SPI wording | all categorical “does not predict” statements removed (card, rationale, analysis, full docs, Methodology page) | — | ✅ |
 | Round 2: NLP recall | lab task R, 30 whole pages sampled independently of the extractor; recall in `calculeaza_validare.py` | `validare/` | 👤 coding pending |

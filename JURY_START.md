@@ -27,7 +27,7 @@ Bonus (other dimensions): [`5_BONUS_EXTENSION.md`](data/team4/deliverables/5_BON
 | Question | Where |
 |---|---|
 | How each official sub-criterion is met, and what is still open | [`FINAL_SCORING_MATRIX.md`](data/team4/deliverables/FINAL_SCORING_MATRIX.md) |
-| Prepared answers to 54 jury questions | [`JURY_DEFENCE.md`](data/team4/deliverables/JURY_DEFENCE.md) |
+| Prepared answers to 57 jury questions | [`JURY_DEFENCE.md`](data/team4/deliverables/JURY_DEFENCE.md) |
 | Coding rules, scales and the worked Romania example | [`CODEBOOK.md`](data/team4/deliverables/CODEBOOK.md) |
 | Uncertainty: weights, unknown codes, the coder, the bands 25/50/75 | [`METHODOLOGY_AUDIT_V2.md`](data/team4/deliverables/METHODOLOGY_AUDIT_V2.md) §5, §9.1, §9.2 |
 | Outside the EU | [`4_REPLICATION.md`](data/team4/deliverables/4_REPLICATION.md), “Outside the EU” |
