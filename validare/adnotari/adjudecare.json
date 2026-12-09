@@ -1,0 +1,1435 @@
+{
+ "tip": "adjudecare",
+ "creat": "2026-12-08T20:14:17.752Z",
+ "decizii": {
+  "E-S4-IGI_web": {
+   "decizie": "1 doar PDF sau pagină web",
+   "motiv": "IGI’s online press release reports 4,634 beneficiaries of international protection as of 7 July 2026 and 4,722 as of 26 April 2026. These are point-in-time counts of the S4 population. Neither reviewer identified a structured dataset.",
+   "cauza": "sursă greu de găsit",
+   "sarcina": "E",
+   "original_A": "necunoscut",
+   "original_B": "1 doar PDF sau pagină web",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "1 doar PDF sau pagină web",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T20:55:57.716Z"
+  },
+  "E-S3-IGI_opendata": {
+   "decizie": "0 nepublicat",
+   "motiv": "The IGI workbook reports new asylum applications and temporary protection permits. S3 requires the number of asylum applications still awaiting a decision at the end of the month. The earlier review of the workbook confirmed that this count is absent.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "E",
+   "original_A": "3 structurat și complet",
+   "original_B": "necunoscut",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "0 nepublicat",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T20:57:27.966Z"
+  },
+  "E-S2-IGI_opendata": {
+   "decizie": "0 nepublicat",
+   "motiv": "Reviewer A’s search of IGI’s data.gov.ro channel found datasets on asylum applications and return decisions. The search did not identify a dataset reporting the number of first-instance asylum decisions required for S2.",
+   "cauza": "altul",
+   "sarcina": "E",
+   "original_A": "0 nepublicat",
+   "original_B": "necunoscut",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "0 nepublicat",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T20:58:25.085Z"
+  },
+  "E-D5-pop": {
+   "decizie": "parțial (0,5)",
+   "motiv": "The dataset description identifies two groups indirectly through the records it lists: asylum applications and temporary protection permits. This gives a partial indication of the population covered, but the description does not specify who is included or excluded.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "E",
+   "original_A": "nu (0)",
+   "original_B": "parțial (0,5)",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "nu (0)",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T20:59:29.997Z"
+  },
+  "E-D5-method": {
+   "decizie": "nu (0)",
+   "motiv": "The page gives a short description and an update date, but no methodology, notes, or IGI contact.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "E",
+   "original_A": "nu (0)",
+   "original_B": "parțial (0,5)",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "nu (0)",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:00:57.046Z"
+  },
+  "E-S5-IGI_opendata": {
+   "decizie": "necunoscut",
+   "motiv": "The files list temporary protection permits, but it is unclear whether they count everyone who held protection at the end of the month.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "E",
+   "original_A": "0 nepublicat",
+   "original_B": "necunoscut",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "2 structurat, dar parțial",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:01:41.854Z"
+  },
+  "E-S3-IGI_web": {
+   "decizie": "0 nepublicat",
+   "motiv": "Reviewer B checked the 2025 report and found no count of asylum applications still pending on a specific date.",
+   "cauza": "altul",
+   "sarcina": "E",
+   "original_A": "necunoscut",
+   "original_B": "0 nepublicat",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "0 nepublicat",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:02:28.294Z"
+  },
+  "E-D4-cit": {
+   "decizie": "nu (0)",
+   "motiv": "Reviewer B found a breakdown by citizenship or country of origin in IGI’s July–December 2021 spreadsheet.",
+   "cauza": "altul",
+   "sarcina": "E",
+   "original_A": "parțial (0,5)",
+   "original_B": "da (1)",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "nu (0)",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:03:07.846Z",
+   "decizia_adjudecarii": "da (1)",
+   "corectie_fereastra": true,
+   "motiv_corectie": "The citizenship breakdown that reviewer B found is in IGI’s July–December 2021 spreadsheet, outside the window. The latest IGI release in the window (data.gov.ro) has no citizenship breakdown. Reference-window rule (CODEBOOK §0): the latest release within the 24-month window counts; an older release is not credited.",
+   "data_corectie": "2026-12-09"
+  },
+  "E-D4-age": {
+   "decizie": "parțial (0,5)",
+   "motiv": "The spreadsheet includes age groups, but some ranges, such as 18–35, differ from Eurostat’s standard age groups.",
+   "cauza": "altul",
+   "sarcina": "E",
+   "original_A": "necunoscut",
+   "original_B": "parțial (0,5)",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "parțial (0,5)",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:03:41.806Z"
+  },
+  "E-S6-INS_TEMPO": {
+   "decizie": "3 structurat și complet",
+   "motiv": "Reviewer B found that table POP105B counts stateless residents on 1 January each year from 2014 to 2025, by age and sex.",
+   "cauza": "sursă greu de găsit",
+   "sarcina": "E",
+   "original_A": "0 nepublicat",
+   "original_B": "3 structurat și complet",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "3 structurat și complet",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:04:20.806Z"
+  },
+  "E-D4-loc": {
+   "decizie": "nu (0)",
+   "motiv": "Some older IGI datasets list regional centres, but the December 2025 dataset has no breakdown by location.",
+   "cauza": "altul",
+   "sarcina": "E",
+   "original_A": "(nesigur)",
+   "original_B": "parțial (0,5)",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "nu (0)",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:05:01.726Z",
+   "decizia_adjudecarii": "parțial (0,5)",
+   "corectie_fereastra": true,
+   "motiv_corectie": "Only older IGI datasets list regional centres; the December 2025 dataset, the latest in the window, has no breakdown by location. Reference-window rule (CODEBOOK §0): the latest release within the 24-month window counts; an older release is not credited.",
+   "data_corectie": "2026-12-09"
+  },
+  "E-S5-IGI_web": {
+   "decizie": "1 doar PDF sau pagină web",
+   "motiv": "The IGI article reports 223,808 temporary protection beneficiaries as of 31 August 2026. The figure appears as webpage text.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "E",
+   "original_A": "1 doar PDF sau pagină web",
+   "original_B": "2 structurat, dar parțial",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "1 doar PDF sau pagină web",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:06:13.630Z"
+  },
+  "V-RO-S1-cov": {
+   "decizie": "necunoscut",
+   "motiv": "The October dataset description does not say whether the file covers all asylum applications in Romania that month.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "V",
+   "original_A": "toată populația statisticii",
+   "original_B": "necunoscut",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "o parte din populație (de ex. doar o cetățenie)",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:07:01.285Z"
+  },
+  "V-RO-S1-lic": {
+   "decizie": "necunoscut",
+   "motiv": "The reviewers disagree on whether the dataset lists CC BY 4.0, and I could not verify its licence.",
+   "cauza": "altul",
+   "sarcina": "V",
+   "original_A": "nu, nicio licență deschisă",
+   "original_B": "da, licență deschisă declarată",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "da, licență deschisă declarată",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:07:47.862Z"
+  },
+  "V-RO-S1-age": {
+   "decizie": "parțial (0,5)",
+   "motiv": "The spreadsheet groups asylum applicants by age, but ranges such as 18–35 and 36–55 differ from Eurostat’s standard groups.",
+   "cauza": "altul",
+   "sarcina": "V",
+   "original_A": "necunoscut",
+   "original_B": "parțial (0,5)",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "parțial (0,5)",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:08:19.998Z"
+  },
+  "V-RO-S1-reg": {
+   "decizie": "toate perioadele",
+   "motiv": "Both reviewers found a monthly release for all 24 months from November 2024 to October 2026.",
+   "cauza": "eroare de citire",
+   "sarcina": "V",
+   "original_A": "cel puțin trei sferturi",
+   "original_B": "toate perioadele",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "toate perioadele",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:09:16.302Z"
+  },
+  "V-RO-S2-cov": {
+   "decizie": "necunoscut",
+   "motiv": "The PDF gives a total for resolved applications, but neither reviewer identified a data file showing which first-instance decisions it covers.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "V",
+   "original_A": "o parte din populație (de ex. doar o cetățenie)",
+   "original_B": "necunoscut",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "toată populația statisticii",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:10:00.030Z"
+  },
+  "V-RO-S2-lag": {
+   "decizie": "necunoscut",
+   "motiv": "The April 2025 folder name does not confirm when the report was published, so the delay is unknown.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "V",
+   "original_A": "91–135 de zile",
+   "original_B": "necunoscut",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "91–135 de zile",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:10:34.877Z"
+  },
+  "V-RO-S5-age": {
+   "decizie": "parțial (0,5)",
+   "motiv": "The PT sheet reports age groups, but ranges such as 18–35 and 36–55 differ from Eurostat’s standard groups.",
+   "cauza": "altul",
+   "sarcina": "V",
+   "original_A": "necunoscut",
+   "original_B": "parțial (0,5)",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "parțial (0,5)",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:11:12.854Z"
+  },
+  "V-RO-S5-cit": {
+   "decizie": "nu (0)",
+   "motiv": "The PT sheet reports sex and age but gives no breakdown by citizenship or country of origin.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "V",
+   "original_A": "nu se aplică",
+   "original_B": "nu (0)",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "nu se aplică",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:11:49.454Z"
+  },
+  "V-RO-S6-cov": {
+   "decizie": "toată populația statisticii",
+   "motiv": "Table 1.18 gives a national total for all stateless usual residents counted in Romania’s 2021 census.",
+   "cauza": "eroare de citire",
+   "sarcina": "V",
+   "original_A": "o parte din populație (de ex. doar o cetățenie)",
+   "original_B": "toată populația statisticii",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "toată populația statisticii",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:13:06.806Z"
+  },
+  "V-RO-S6-dis": {
+   "decizie": "nu (0)",
+   "motiv": "Table 1.18 gives no disability breakdown for stateless residents.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "V",
+   "original_A": "nu se aplică",
+   "original_B": "nu (0)",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "nu (0)",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:13:40.757Z"
+  },
+  "V-BG-S1-cov": {
+   "decizie": "toată populația statisticii",
+   "motiv": "The agency lists a 2026 spreadsheet for monthly counts of people seeking protection in Bulgaria, with no stated restriction by age or nationality.",
+   "cauza": "sursă greu de găsit",
+   "sarcina": "V",
+   "original_A": "toată populația statisticii",
+   "original_B": "necunoscut",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "toată populația statisticii",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:14:46.981Z"
+  },
+  "V-BG-S1-cit": {
+   "decizie": "parțial (0,5)",
+   "motiv": "The agency lists only the top five countries of origin for asylum applications.",
+   "cauza": "eroare de citire",
+   "sarcina": "V",
+   "original_A": "parțial (0,5)",
+   "original_B": "necunoscut",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "da (1)",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:16:23.957Z"
+  },
+  "V-BG-S1-reg": {
+   "decizie": "cel puțin trei sferturi",
+   "motiv": "Monthly figures were confirmed for 22 of 24 months, from January 2025 through October 2026. November and December 2024 remain unverified.",
+   "cauza": "sursă greu de găsit",
+   "sarcina": "V",
+   "original_A": "între un sfert și trei sferturi",
+   "original_B": "cel puțin trei sferturi",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "cel puțin trei sferturi",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:17:11.749Z"
+  },
+  "V-BG-S2-cov": {
+   "decizie": "necunoscut",
+   "motiv": "The workbook reports national totals, but it does not confirm whether it covers all first-instance asylum decisions.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "V",
+   "original_A": "toată populația statisticii",
+   "original_B": "necunoscut",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "toată populația statisticii",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:17:58.686Z"
+  },
+  "V-BG-S2-sex": {
+   "decizie": "da (1)",
+   "motiv": "Reviewer B found separate counts for men (“Мъже”) and women (“Жени”) in the decisions workbook.",
+   "cauza": "altul",
+   "sarcina": "V",
+   "original_A": "necunoscut",
+   "original_B": "da (1)",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "da (1)",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:19:09.878Z"
+  },
+  "V-BG-S2-age": {
+   "decizie": "parțial (0,5)",
+   "motiv": "The oldest age group is labelled “over 65,” so it is unclear whether it includes people aged 65.",
+   "cauza": "altul",
+   "sarcina": "V",
+   "original_A": "necunoscut",
+   "original_B": "parțial (0,5)",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "da (1)",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:19:38.878Z"
+  },
+  "V-BG-S2-cit": {
+   "decizie": "da (1)",
+   "motiv": "The decisions workbook lists counts by country (“Държава”) and includes a separate category for stateless people.",
+   "cauza": "altul",
+   "sarcina": "V",
+   "original_A": "parțial (0,5)",
+   "original_B": "da (1)",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "da (1)",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:20:15.776Z"
+  },
+  "V-BG-S2-lag": {
+   "decizie": "necunoscut",
+   "motiv": "The server shows a file update on 12 November, but the publication date for the quarter ending 30 September is unconfirmed.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "V",
+   "original_A": "necunoscut",
+   "original_B": "≤ 45 de zile",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "≤ 45 de zile",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:20:51.454Z"
+  },
+  "V-BG-S2-reg": {
+   "decizie": "toate perioadele",
+   "motiv": "The monthly decision tables cover all eight quarters from Q4 2024 through Q3 2026.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "V",
+   "original_A": "niciuna",
+   "original_B": "toate perioadele",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "toate perioadele",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:22:01.830Z"
+  },
+  "V-BG-S6-cov": {
+   "decizie": "toată populația statisticii",
+   "motiv": "Bulgaria’s 2021 census table includes a “Stateless” category. The census counted 539 stateless residents nationwide.",
+   "cauza": "altul",
+   "sarcina": "V",
+   "original_A": "toată populația statisticii",
+   "original_B": "necunoscut",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "toată populația statisticii",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:23:00.774Z"
+  },
+  "V-BG-S6-sex": {
+   "decizie": "da (1)",
+   "motiv": "Bulgaria’s NSI table gives separate counts for male and female stateless residents.",
+   "cauza": "altul",
+   "sarcina": "V",
+   "original_A": "da (1)",
+   "original_B": "necunoscut",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "nu (0)",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:24:05.086Z"
+  },
+  "V-BG-S6-age": {
+   "decizie": "parțial (0,5)",
+   "motiv": "The NSI table groups stateless residents by age, but ranges such as 0–9 and 10–19 differ from Eurostat’s standard groups.",
+   "cauza": "altul",
+   "sarcina": "V",
+   "original_A": "parțial (0,5)",
+   "original_B": "necunoscut",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "nu (0)",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:24:32.774Z"
+  },
+  "V-BG-S6-loc": {
+   "decizie": "da (1)",
+   "motiv": "Bulgaria’s 2021 census table lets users select “Stateless” by region and district.",
+   "cauza": "altul",
+   "sarcina": "V",
+   "original_A": "nu (0)",
+   "original_B": "necunoscut",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "nu (0)",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:25:25.335Z"
+  },
+  "V-BG-S6-dis": {
+   "decizie": "nu (0)",
+   "motiv": "The census disability tables reviewed give no separate figures for stateless residents.",
+   "cauza": "altul",
+   "sarcina": "V",
+   "original_A": "nu (0)",
+   "original_B": "necunoscut",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "nu (0)",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:26:03.598Z"
+  },
+  "V-BG-S6-lag": {
+   "decizie": "peste 270 de zile",
+   "motiv": "Bulgaria published its September 2021 census count of 539 stateless residents in October 2022, over 270 days later.",
+   "cauza": "altul",
+   "sarcina": "V",
+   "original_A": "peste 270 de zile",
+   "original_B": "necunoscut",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "nicio publicare în fereastră",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:26:57.030Z"
+  },
+  "V-BG-S6-reg": {
+   "decizie": "necunoscut",
+   "motiv": "Bulgaria’s NSI table lists 2024, 2025 and a “Stateless” category, but a published count for each year could not be confirmed.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "V",
+   "original_A": "niciuna",
+   "original_B": "necunoscut",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "niciuna",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:27:38.990Z"
+  },
+  "V-PL-S1-cov": {
+   "decizie": "toată populația statisticii",
+   "motiv": "The national spreadsheet covers all asylum applications across citizenships and shows first-time applications separately.",
+   "cauza": "altul",
+   "sarcina": "V",
+   "original_A": "necunoscut",
+   "original_B": "toată populația statisticii",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "toată populația statisticii",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:28:19.974Z"
+  },
+  "V-PL-S1-sex": {
+   "decizie": "da (1)",
+   "motiv": "The report states that about 67% of asylum applicants were men in January–October 2026.",
+   "cauza": "altul",
+   "sarcina": "V",
+   "original_A": "necunoscut",
+   "original_B": "da (1)",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "da (1)",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:28:51.879Z"
+  },
+  "V-PL-S1-cit": {
+   "decizie": "parțial (0,5)",
+   "motiv": "The table lists some citizenships individually and groups the rest under “remaining countries.”",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "V",
+   "original_A": "parțial (0,5)",
+   "original_B": "da (1)",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "da (1)",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:29:38.006Z"
+  },
+  "V-PL-S1-loc": {
+   "decizie": "nu (0)",
+   "motiv": "The Warsaw Border Guard post registered over one third of proceedings, but the report gives no figures for each location.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "V",
+   "original_A": "nu (0)",
+   "original_B": "parțial (0,5)",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "nu (0)",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:30:38.910Z"
+  },
+  "V-PL-S2-cit": {
+   "decizie": "parțial (0,5)",
+   "motiv": "Both reviewers found decision counts for individual countries. It is unclear whether the table lists every citizenship separately.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "V",
+   "original_A": "parțial (0,5)",
+   "original_B": "da (1)",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "da (1)",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:31:23.638Z"
+  },
+  "V-PL-S2-reg": {
+   "decizie": "toate perioadele",
+   "motiv": "All eight quarters are covered. For Q4 2024 and Q4 2025, the decision count can be calculated by subtracting the January–September total from the full-year total.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "V",
+   "original_A": "toate perioadele",
+   "original_B": "cel puțin trei sferturi",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "cel puțin trei sferturi",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:32:12.390Z"
+  },
+  "V-PL-S4-cov": {
+   "decizie": "toată populația statisticii",
+   "motiv": "Table 29 gives the national count of people holding refugee status or subsidiary protection on 1 January 2026.",
+   "cauza": "sursă greu de găsit",
+   "sarcina": "V",
+   "original_A": "necunoscut",
+   "original_B": "alt concept (de ex. flux în loc de stoc)",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "toată populația statisticii",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:32:53.430Z"
+  },
+  "V-PL-S4-sex": {
+   "decizie": "necunoscut",
+   "motiv": "A sex breakdown for people holding international protection on 1 January 2026 could not be verified.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "V",
+   "original_A": "nu (0)",
+   "original_B": "necunoscut",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "nu (0)",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:33:54.430Z"
+  },
+  "V-PL-S4-age": {
+   "decizie": "necunoscut",
+   "motiv": "Neither reviewer verified whether Poland reports current protection beneficiaries by Eurostat age group.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "V",
+   "original_A": "nu (0)",
+   "original_B": "necunoscut",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "nu (0)",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:34:29.838Z"
+  },
+  "V-PL-S4-cit": {
+   "decizie": "parțial (0,5)",
+   "motiv": "Reviewer A found counts of current beneficiaries for Ukrainian and Belarusian citizens. A breakdown covering every citizenship remains unconfirmed.",
+   "cauza": "altul",
+   "sarcina": "V",
+   "original_A": "parțial (0,5)",
+   "original_B": "necunoscut",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "da (1)",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:34:57.014Z"
+  },
+  "V-PL-S4-loc": {
+   "decizie": "necunoscut",
+   "motiv": "A mentions a regional breakdown but gives no source or details showing which current beneficiaries it covers.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "V",
+   "original_A": "parțial (0,5)",
+   "original_B": "necunoscut",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "nu (0)",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:35:27.166Z"
+  },
+  "V-PL-S4-dis": {
+   "decizie": "necunoscut",
+   "motiv": "Neither reviewer confirmed whether Poland reports disability figures for people currently holding international protection.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "V",
+   "original_A": "nu (0)",
+   "original_B": "necunoscut",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "nu (0)",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:36:13.831Z"
+  },
+  "V-PL-S4-reg": {
+   "decizie": "toate perioadele",
+   "motiv": "Both years have stock figures. The 2024 report counts valid permits by protection status, and the 2025 workbook counts beneficiaries on 1 January 2026.",
+   "cauza": "sursă greu de găsit",
+   "sarcina": "V",
+   "original_A": "toate perioadele",
+   "original_B": "necunoscut",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "toate perioadele",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:36:57.742Z"
+  },
+  "V-PL-S5-cov": {
+   "decizie": "toată populația statisticii",
+   "motiv": "Poland’s annual data cover all 991,634 temporary protection beneficiaries on 31 December 2024, including 986,918 Ukrainian citizens.",
+   "cauza": "sursă greu de găsit",
+   "sarcina": "V",
+   "original_A": "toată populația statisticii",
+   "original_B": "necunoscut",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "toată populația statisticii",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:37:36.446Z"
+  },
+  "V-PL-S5-cit": {
+   "decizie": "parțial (0,5)",
+   "motiv": "At the end of 2024, Poland reported 986,918 Ukrainian citizens among 991,634 temporary protection beneficiaries. The table gives no separate counts for other citizenships.",
+   "cauza": "sursă greu de găsit",
+   "sarcina": "V",
+   "original_A": "parțial (0,5)",
+   "original_B": "necunoscut",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "da (1)",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:38:03.513Z"
+  },
+  "V-PL-S5-loc": {
+   "decizie": "parțial (0,5)",
+   "motiv": "Regional figures are available for Ukrainian citizens under temporary protection. Regional counts for other beneficiaries were not confirmed.",
+   "cauza": "altul",
+   "sarcina": "V",
+   "original_A": "parțial (0,5)",
+   "original_B": "nu (0)",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "parțial (0,5)",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:38:34.246Z"
+  },
+  "V-PL-S5-lag": {
+   "decizie": "necunoscut",
+   "motiv": "The 17 November timestamp shows when the file was updated. The publication date remains unconfirmed.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "V",
+   "original_A": "necunoscut",
+   "original_B": "≤ 30 de zile",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "≤ 30 de zile",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:39:11.560Z"
+  },
+  "V-PL-S5-reg": {
+   "decizie": "cel puțin trei sferturi",
+   "motiv": "Reviewer A identified reports for 19 of the 24 months, above the 18-month threshold.",
+   "cauza": "sursă greu de găsit",
+   "sarcina": "V",
+   "original_A": "cel puțin trei sferturi",
+   "original_B": "între un sfert și trei sferturi",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "cel puțin trei sferturi",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:39:47.614Z"
+  },
+  "V-PL-S6-sex": {
+   "decizie": "da (1)",
+   "motiv": "Table 33, based on Poland’s 2021 census, has a separate row for stateless people with figures for men and women. Polska (w tys.), 2021",
+   "cauza": "altul",
+   "sarcina": "V",
+   "original_A": "da (1)",
+   "original_B": "necunoscut",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "da (1)",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:40:22.726Z"
+  },
+  "V-PL-S6-age": {
+   "decizie": "necunoscut",
+   "motiv": "The census gives age groups for foreigners as a whole. A separate age breakdown for stateless residents could not be verified.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "V",
+   "original_A": "parțial (0,5)",
+   "original_B": "necunoscut",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "parțial (0,5)",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:41:08.015Z"
+  },
+  "V-PL-S6-loc": {
+   "decizie": "nu (0)",
+   "motiv": "The census table groups stateless residents with other non-Polish residents and gives no separate regional counts for them.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "V",
+   "original_A": "nu (0)",
+   "original_B": "necunoscut",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "da (1)",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:41:36.749Z"
+  },
+  "V-PL-S6-dis": {
+   "decizie": "necunoscut",
+   "motiv": "The census reports disability figures for the general population. A separate breakdown for stateless residents could not be verified.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "V",
+   "original_A": "nu (0)",
+   "original_B": "necunoscut",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "nu (0)",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:42:05.999Z"
+  },
+  "P-BG-S2-b": {
+   "decizie": "2 structurat, dar parțial",
+   "motiv": "The October worksheet lists refugee-status grants. Coverage of other first-instance decisions, such as refusals, was not confirmed.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "P",
+   "original_A": "2 structurat, dar parțial",
+   "original_B": "3 structurat și complet",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "3 structurat și complet",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:42:32.166Z"
+  },
+  "P-BG-S3-a": {
+   "decizie": "necunoscut",
+   "motiv": "Neither reviewer found a published count of pending asylum applications, and the census handbook could not be checked.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "P",
+   "original_A": "0 nepublicat",
+   "original_B": "necunoscut",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "0 nepublicat",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:42:59.369Z"
+  },
+  "P-BG-S3-b": {
+   "decizie": "1 doar PDF sau pagină web",
+   "motiv": "The agency’s PDF reports that 6,051 people had pending asylum cases on 31 December 2024. The reviewers found no structured data file for this count.",
+   "cauza": "sursă greu de găsit",
+   "sarcina": "P",
+   "original_A": "0 nepublicat",
+   "original_B": "1 doar PDF sau pagină web",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "1 doar PDF sau pagină web",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:43:38.735Z"
+  },
+  "P-BG-S3-c": {
+   "decizie": "temporar inaccesibil",
+   "motiv": "Both reviewers reported an access error and could not check the portal for pending asylum figures.",
+   "cauza": "altul",
+   "sarcina": "P",
+   "original_A": "temporar inaccesibil",
+   "original_B": "{\"motiv\":\"The portal returned an access error on 7 December 2026 at around 23:16 (EET). Pending asylum application datasets could not be verified.\",\"link_verificat\":\"https://data.egov.bg/\"}",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "0 nepublicat",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:44:08.174Z"
+  },
+  "P-BG-S4-a": {
+   "decizie": "necunoscut",
+   "motiv": "Neither reviewer found a separate count of people holding international protection, and the census handbook could not be checked.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "P",
+   "original_A": "0 nepublicat",
+   "original_B": "necunoscut",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "0 nepublicat",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:44:51.742Z"
+  },
+  "P-BG-S6-a": {
+   "decizie": "1 doar PDF sau pagină web",
+   "motiv": "The census PDF reports 539 stateless residents in Bulgaria on 7 September 2021.",
+   "cauza": "altul",
+   "sarcina": "P",
+   "original_A": "1 doar PDF sau pagină web",
+   "original_B": "necunoscut",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "1 doar PDF sau pagină web",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:45:30.159Z"
+  },
+  "P-BG-D4-sex": {
+   "decizie": "da (1)",
+   "motiv": "Both the application and decision tables report separate counts for men and women.",
+   "cauza": "altul",
+   "sarcina": "P",
+   "original_A": "parțial (0,5)",
+   "original_B": "da (1)",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "da (1)",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:45:56.645Z"
+  },
+  "P-BG-D7-portal": {
+   "decizie": "temporar inaccesibil",
+   "motiv": "Bulgaria’s national open-data portal returned a 403 error during the check, so the dataset listings could not be verified.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "P",
+   "original_A": "temporar inaccesibil",
+   "original_B": "necunoscut",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "nu (0)",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:46:25.031Z"
+  },
+  "P-BG-D4-cit": {
+   "decizie": "da (1)",
+   "motiv": "The agency’s detailed tables give counts by country and include a separate category for stateless people.",
+   "cauza": "sursă greu de găsit",
+   "sarcina": "P",
+   "original_A": "parțial (0,5)",
+   "original_B": "da (1)",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "da (1)",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:46:53.801Z"
+  },
+  "P-PL-S1-b": {
+   "decizie": "3 structurat și complet",
+   "motiv": "The 2025 spreadsheet covers asylum applicants nationwide for the full year and breaks them down by citizenship.",
+   "cauza": "eroare de citire",
+   "sarcina": "P",
+   "original_A": "3 structurat și complet",
+   "original_B": "2 structurat, dar parțial",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "3 structurat și complet",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:47:23.243Z"
+  },
+  "P-PL-S1-c": {
+   "decizie": "2 structurat, dar parțial",
+   "motiv": "Dataset 372 provides downloadable asylum application tables, but the latest figures cover only the first half of 2025.",
+   "cauza": "altul",
+   "sarcina": "P",
+   "original_A": "temporar inaccesibil",
+   "original_B": "2 structurat, dar parțial",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "2 structurat, dar parțial",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:47:50.325Z"
+  },
+  "P-PL-S2-c": {
+   "decizie": "necunoscut",
+   "motiv": "The reviewers found asylum application data but could not confirm whether the portal publishes first-instance decisions.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "P",
+   "original_A": "0 nepublicat",
+   "original_B": "necunoscut",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "0 nepublicat",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:48:22.289Z"
+  },
+  "P-PL-S3-b": {
+   "decizie": "1 doar PDF sau pagină web",
+   "motiv": "An official PDF reports about 6,900 asylum cases pending in Poland on 31 December 2024. No structured file was verified for this count.",
+   "cauza": "sursă greu de găsit",
+   "sarcina": "P",
+   "original_A": "2 structurat, dar parțial",
+   "original_B": "0 nepublicat",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "0 nepublicat",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:49:01.174Z"
+  },
+  "P-PL-S3-c": {
+   "decizie": "0 nepublicat",
+   "motiv": "The portal search found figures for new asylum applications, but no count of cases still pending on a specific date.",
+   "cauza": "altul",
+   "sarcina": "P",
+   "original_A": "necunoscut",
+   "original_B": "0 nepublicat",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "0 nepublicat",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:49:30.933Z"
+  },
+  "P-PL-S4-b": {
+   "decizie": "3 structurat și complet",
+   "motiv": "Table 29 gives nationwide counts by citizenship for both refugee status and subsidiary protection as of 1 January 2026.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "P",
+   "original_A": "2 structurat, dar parțial",
+   "original_B": "3 structurat și complet",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "3 structurat și complet",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:50:10.859Z"
+  },
+  "P-PL-S4-c": {
+   "decizie": "necunoscut",
+   "motiv": "Neither reviewer identified a figure on dane.gov.pl showing how many people held international protection on a specific date.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "P",
+   "original_A": "1 doar PDF sau pagină web",
+   "original_B": "necunoscut",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "1 doar PDF sau pagină web",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:50:41.338Z"
+  },
+  "P-PL-S5-b": {
+   "decizie": "3 structurat și complet",
+   "motiv": "Table 29 gives the national total of 969,248 temporary protection beneficiaries on 1 January 2026, broken down by citizenship.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "P",
+   "original_A": "2 structurat, dar parțial",
+   "original_B": "3 structurat și complet",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "3 structurat și complet",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:51:06.888Z"
+  },
+  "P-PL-S6-a": {
+   "decizie": "3 structurat și complet",
+   "motiv": "Table 12 in the census spreadsheet lists stateless residents separately and gives a national total of 66 for 2021.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "P",
+   "original_A": "2 structurat, dar parțial",
+   "original_B": "3 structurat și complet",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "2 structurat, dar parțial",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:51:41.197Z"
+  },
+  "P-PL-S6-b": {
+   "decizie": "2 structurat, dar parțial",
+   "motiv": "Table 29 counts 331 stateless people with valid residence documents on 1 January 2026. Its coverage is limited to document holders.",
+   "cauza": "eroare de citire",
+   "sarcina": "P",
+   "original_A": "1 doar PDF sau pagină web",
+   "original_B": "2 structurat, dar parțial",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "2 structurat, dar parțial",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:52:07.195Z"
+  },
+  "P-PL-S6-c": {
+   "decizie": "1 doar PDF sau pagină web",
+   "motiv": "The yearbook PDF lists stateless people with valid residence permits. It covers only permit holders.",
+   "cauza": "sursă greu de găsit",
+   "sarcina": "P",
+   "original_A": "1 doar PDF sau pagină web",
+   "original_B": "necunoscut",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "1 doar PDF sau pagină web",
+   "a_acceptat_propunerea_AI": true,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:52:54.420Z"
+  },
+  "P-PL-D5-date": {
+   "decizie": "parțial (0,5)",
+   "motiv": "The page shows its publication date, but individual files do not always show when they were published.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "P",
+   "original_A": "da (1)",
+   "original_B": "parțial (0,5)",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "da (1)",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:53:23.581Z"
+  },
+  "P-PL-D4-sex": {
+   "decizie": "parțial (0,5)",
+   "motiv": "A sex breakdown was confirmed for asylum applicants and active UKR status holders, but remains unverified for first-instance decisions.",
+   "cauza": "interpretare diferită a categoriei",
+   "sarcina": "P",
+   "original_A": "da (1)",
+   "original_B": "parțial (0,5)",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": "da (1)",
+   "a_acceptat_propunerea_AI": false,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:53:51.359Z"
+  },
+  "M-01": {
+   "decizie": "Partial (service NGOs only or a general mention)",
+   "motiv": "Page 5 mentions consultation with NGOs but does not say whether displaced people or refugee-led organisations were consulted.",
+   "cauza": "altul",
+   "sarcina": "M",
+   "original_A": "(lipsă)",
+   "original_B": "parțial (doar ONG-uri de servicii sau o mențiune generală)",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": null,
+   "a_acceptat_propunerea_AI": null,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:54:49.160Z"
+  },
+  "M-02": {
+   "decizie": "Partial (service NGOs only or a general mention)",
+   "motiv": "Chapter V mentions consultation with civil society and NGOs but does not say whether displaced people or refugee-led organisations were consulted.",
+   "cauza": "altul",
+   "sarcina": "M",
+   "original_A": "(lipsă)",
+   "original_B": "parțial (doar ONG-uri de servicii sau o mențiune generală)",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": null,
+   "a_acceptat_propunerea_AI": null,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:55:19.706Z"
+  },
+  "M-03": {
+   "decizie": "Partial (service NGOs only or a general mention)",
+   "motiv": "Section 6 (p. 49) names CNRR, AIDRom and JRS as consultees, but does not identify any displaced people or refugee-led organisations as participants.",
+   "cauza": "altul",
+   "sarcina": "M",
+   "original_A": "(lipsă)",
+   "original_B": "parțial (doar ONG-uri de servicii sau o mențiune generală)",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": null,
+   "a_acceptat_propunerea_AI": null,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:55:49.723Z"
+  },
+  "M-04": {
+   "decizie": "Partial (service NGOs only or a general mention)",
+   "motiv": "Page 4 records questions from CNRR, a service NGO, but does not identify displaced people or refugee-led organisations as participants.",
+   "cauza": "altul",
+   "sarcina": "M",
+   "original_A": "(lipsă)",
+   "original_B": "parțial (doar ONG-uri de servicii sau o mențiune generală)",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": null,
+   "a_acceptat_propunerea_AI": null,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:56:19.598Z"
+  },
+  "M-05": {
+   "decizie": "Partial (service NGOs only or a general mention)",
+   "motiv": "The factsheet reportedly mentions refugee-led partnerships but gives no example of consultation on data or policy. The link points to the M-04 annual report, so the factsheet evidence remains unverified.",
+   "cauza": "altul",
+   "sarcina": "M",
+   "original_A": "(lipsă)",
+   "original_B": "parțial (doar ONG-uri de servicii sau o mențiune generală)",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": null,
+   "a_acceptat_propunerea_AI": null,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:57:31.333Z"
+  },
+  "M-06": {
+   "decizie": "Yes, documented consultation with displaced people or refugee-led organisations",
+   "motiv": "In July–August 2025, UNHCR held 32 focus groups with 293 displaced people from Ukraine to gather their priorities and recommendations.",
+   "cauza": "altul",
+   "sarcina": "M",
+   "original_A": "(lipsă)",
+   "original_B": "da, consultare documentată cu persoane strămutate sau RLO",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "propunere_AI": null,
+   "a_acceptat_propunerea_AI": null,
+   "versiune_ghid": "ghid-v1",
+   "t": "2026-12-08T21:57:29.716Z"
+  },
+  "E-S4-IGI_opendata": {
+   "tip": "corectie_cod_convenit",
+   "decizie": "0 nepublicat",
+   "corectie_fereastra": true,
+   "motiv_corectie": "Both reviewers coded a structured but partial release; the only IGI dataset on data.gov.ro with beneficiaries of international protection dates from 2016 (integration programme), outside the window, and no structured S4 release exists within it (see the S4 note in the coding sheet). Reference-window rule (CODEBOOK §0): the latest release within the 24-month window counts; an older release is not credited.",
+   "cod_convenit_A_B": "2 structurat, dar parțial",
+   "sarcina": "E",
+   "adnotatori": [
+    "A",
+    "B"
+   ],
+   "data_corectie": "2026-12-09"
+  }
+ }
+}
