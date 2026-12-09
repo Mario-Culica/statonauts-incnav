@@ -19,6 +19,7 @@ Bonus (other dimensions): [`5_BONUS_EXTENSION.md`](data/team4/deliverables/5_BON
 ## Check it in two minutes
 
 - **Reproduce the score:** `cd data/team4 && python analysis/v2/metodologie_v2.py` (needs numpy) rewrites `rezultate_v2.json` identically. The coding sheet alone gives the same score: `python data/team4/analysis/v2/score_coding_sheet_v2.py data/team4/analysis/v2/coding_sheet_v2_RO_BG_PL_human_adjudicated.csv`.
+- **Get the raw data (63.7 MB, 207 open-data files):** from `data/team4/`, run `curl -LO https://github.com/razvanalecse/statonauts-incnav/releases/download/date-brute-2026-11-24/statonauts_date_brute_2026-11-24.zip` and then `unzip -o statonauts_date_brute_2026-11-24.zip -x DATE_BRUTE_manifest.csv`; `bash descarca_surse.sh` then downloads the institutions' PDFs and pages from the URLs in the manifest. See [`DATE_BRUTE.md`](data/team4/DATE_BRUTE.md).
 - **Open the app:** `python -m http.server 8765 --bind 127.0.0.1` at the repository root, then http://127.0.0.1:8765/.
 - **Automated checks at every push:** [`.github/workflows/checks.yml`](.github/workflows/checks.yml) (scores reproduced, adjudication reproduced from the decisions file, no superseded figure presented as current, pitch data generated from the results, every app page loads without errors).
 

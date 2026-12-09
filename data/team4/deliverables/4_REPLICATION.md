@@ -24,7 +24,7 @@ Phases 1–2 fix what is assessed and save the evidence; phase 3 turns the evide
 ## What you need
 
 - **The repository**, with the code, the outputs and the documents produced by the team.
-- **The raw inputs**, if you want to reproduce the full Romania analysis. They are too large for the repository (549 files, about 970 MB) and are published separately: the open-data package (207 files, 63.7 MB) is a GitHub Release of the repository ([download](https://github.com/Mario-Culica/statonauts-incnav/releases/download/date-brute-2026-11-24/statonauts_date_brute_2026-11-24.zip)), and the public PDFs are downloaded from their sources; `data/team4/DATE_BRUTE.md` explains where each group of files comes from, and `DATE_BRUTE_manifest.csv` lists every file with its size, SHA-256 and public URL. To score a new country you do not need them.
+- **The raw inputs**, if you want to reproduce the full Romania analysis. They are too large for the repository (549 files, about 970 MB) and are published separately: the open-data package (207 files, 63.7 MB) is a GitHub Release of the repository ([download](https://github.com/razvanalecse/statonauts-incnav/releases/download/date-brute-2026-11-24/statonauts_date_brute_2026-11-24.zip); public mirror: [download](https://github.com/Mario-Culica/statonauts-incnav/releases/download/date-brute-2026-11-24/statonauts_date_brute_2026-11-24.zip)), and the public PDFs are downloaded from their sources; `data/team4/DATE_BRUTE.md` explains where each group of files comes from, and `DATE_BRUTE_manifest.csv` lists every file with its size, SHA-256 and public URL. To score a new country you do not need them.
 - **Python ≥ 3.9.** We tested the full pipeline with Python 3.12.10 on Windows 11 (`analysis/requirements-lock-py312-windows.txt`). The scoring script needs only numpy, and the coding-sheet scorer needs only the Python standard library.
 - **A second person** for the blind check of the codes, if the result is to be reported.
 
@@ -32,11 +32,12 @@ Phases 1–2 fix what is assessed and save the evidence; phase 3 turns the evide
 
 ### A.1 Run the pipeline
 
-From `data/team4/`, four commands rebuild everything:
+From `data/team4/`, five commands rebuild everything:
 
 ```bash
-curl -LO https://github.com/Mario-Culica/statonauts-incnav/releases/download/date-brute-2026-11-24/statonauts_date_brute_2026-11-24.zip
-unzip statonauts_date_brute_2026-11-24.zip   # open-data package (GitHub Release)
+curl -LO https://github.com/razvanalecse/statonauts-incnav/releases/download/date-brute-2026-11-24/statonauts_date_brute_2026-11-24.zip
+unzip -o statonauts_date_brute_2026-11-24.zip -x DATE_BRUTE_manifest.csv
+# open-data package (GitHub Release); -x keeps the repository's newer manifest
 bash descarca_surse.sh                       # public PDFs and pages, checked against the manifest
 python analysis/v2/metodologie_v2.py         # scores, Monte Carlo, Sobol, diagnostics, policy path
 bash run_all.sh                              # tests, EDA, ML, NLP, 31 countries, validity, app data, notebook

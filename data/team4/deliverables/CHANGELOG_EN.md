@@ -3,7 +3,9 @@
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 47.2, after the source check of 3 December, the human check of 6 December and the full human adjudication of 8–9 December 2026.*
 
 ## 2026-12-10 · Raw data package published
-- `statonauts_date_brute_2026-11-24.zip` (207 open-data files, 63.7 MB) is published as the GitHub Release `date-brute-2026-11-24` of the public repository Mario-Culica/statonauts-incnav. The downloaded file has the SHA-256 recorded in `DATE_BRUTE.md` (fa7dd9d6…d377). The PDFs of other institutions are still not redistributed.
+- `statonauts_date_brute_2026-11-24.zip` (207 open-data files, 63.7 MB) is published as the GitHub Release `date-brute-2026-11-24` of razvanalecse/statonauts-incnav, with the same file mirrored on the public repository Mario-Culica/statonauts-incnav. The downloaded file has the SHA-256 recorded in `DATE_BRUTE.md` (fa7dd9d6…d377). The PDFs of other institutions are still not redistributed.
+- The download commands are written out in `DATE_BRUTE.md`, `4_REPLICATION.md` and `JURY_START.md`: `curl -LO …` and then `unzip -o … -x DATE_BRUTE_manifest.csv`. The archive holds an older copy of the manifest, so plain `unzip` stopped at an overwrite prompt, and `-o` alone would have replaced the newer copy.
+- 88 of the 113 manifest rows that were neither in the archive nor had a URL now have their source URL, so `descarca_surse.sh` can download them. The 25 left are listed in `DATE_BRUTE.md`. The jury page no longer says the package is unpublished.
 
 ## 2026-12-10 · Consistency check after the merge (no score changed)
 - `JURY_DEFENCE.md`: the title said 52 questions and `JURY_START.md` said 54; there are 57. Question 50 still said "one human coder so far"; it now names the real weakness (κ 0.50 between the two blind coders on the per-statistic checks; no second coder yet for the national-channel recoding).

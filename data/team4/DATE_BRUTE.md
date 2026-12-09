@@ -17,6 +17,7 @@ The data package does not contain the PDFs of other institutions, because we hav
 - The manifest gives the official URL of each one.
 - A page that has changed since 24.11.2026 will have a different fingerprint, and the script reports it.
 - Some URLs, for example on data.unhcr.org, lead to the document page, not directly to the PDF. The script marks them “different”. Download the PDF by hand from that page.
+- On 10 Dec 2026 we added 88 source URLs to the manifest, taken from the inventory (`_evidenta/inventar_dovezi.csv`), the collection logs, each saved page's own canonical address, and the links in other saved pages; every address that was inferred rather than recorded was opened to check that it exists. 25 files still have no URL: 6 files of the team (including the withheld figure), which the script skips, and, listed as `fara_url`, 16 captures that failed on 24.11.2026 (UNHCR portal error pages “429 Too Many Requests”, an empty IOM page, an OECD bot-check page, an IGI “page not found”), and 3 PDFs without a stable direct link (the two ODIN methodology guides and the Eurostat compilers' manual).
 
 **Not published at all:**
 - the organisers' internal materials (`_brief_datathon/`, `_fisiere_primite/`), given to participants only;
@@ -25,7 +26,12 @@ The data package does not contain the PDFs of other institutions, because we hav
 ## Steps for a new analyst
 
 1. Clone the repository and go to `data/team4/`.
-2. Unzip the data package here: `unzip statonauts_date_brute_2026-11-24.zip`. The folder structure matches the paths in the scripts.
+2. Download and unzip the data package here:
+   ```bash
+   curl -LO https://github.com/razvanalecse/statonauts-incnav/releases/download/date-brute-2026-11-24/statonauts_date_brute_2026-11-24.zip
+   unzip -o statonauts_date_brute_2026-11-24.zip -x DATE_BRUTE_manifest.csv
+   ```
+   The folder structure matches the paths in the scripts. The archive also holds an older copy of `DATE_BRUTE_manifest.csv` (without the source URLs added on 10 Dec 2026). `-x DATE_BRUTE_manifest.csv` keeps the repository's copy, and `-o` stops `unzip` from asking before it overwrites a file.
 3. Download the public documents: `bash descarca_surse.sh`. The script checks each file against the manifest with SHA-256.
 4. Run everything: `bash run_all.sh` (Python ≥ 3.9, tested only on 3.12.10; the packages are pinned in `analysis/requirements.txt`). This rebuilds the original (v1) pipeline.
 5. Compute the primary method: `python analysis/v2/metodologie_v2.py`. It writes `analysis/v2/rezultate_v2.json`.
@@ -37,7 +43,9 @@ The data package does not contain the PDFs of other institutions, because we hav
 
 ## Where the data package is published
 
-**Published on 10 Dec 2026** as a GitHub Release of the public repository: [date-brute-2026-11-24](https://github.com/Mario-Culica/statonauts-incnav/releases/tag/date-brute-2026-11-24).
+**Published on 10 Dec 2026** as a GitHub Release: [date-brute-2026-11-24](https://github.com/razvanalecse/statonauts-incnav/releases/tag/date-brute-2026-11-24).
 
-- Link: https://github.com/Mario-Culica/statonauts-incnav/releases/download/date-brute-2026-11-24/statonauts_date_brute_2026-11-24.zip
+- Link: https://github.com/razvanalecse/statonauts-incnav/releases/download/date-brute-2026-11-24/statonauts_date_brute_2026-11-24.zip
+- Public mirror (same file): https://github.com/Mario-Culica/statonauts-incnav/releases/download/date-brute-2026-11-24/statonauts_date_brute_2026-11-24.zip
+- Command: `curl -LO https://github.com/razvanalecse/statonauts-incnav/releases/download/date-brute-2026-11-24/statonauts_date_brute_2026-11-24.zip && unzip -o statonauts_date_brute_2026-11-24.zip -x DATE_BRUTE_manifest.csv`
 - SHA-256 of the archive: `fa7dd9d6f648a8610fcd0c8c9dc6c177887f0227aee7d0089dd1ad396799d377`
