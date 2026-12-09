@@ -481,3 +481,6 @@ section[data-anim="derive"] .note,section[data-anim="dimension"] .note,section[d
 .s-anat .an-chart{margin-top:44px}
 .s-anat .an-chart svg{overflow:visible}
 .s-anat .an-legend{margin-top:64px!important;flex-wrap:nowrap;gap:26px;font-size:16px}
+
+/* process chart on the "feasible" slide (scripts/build_process_diagram.py) */
+.flow{margin:14px 0 0}.flow img{display:block;width:100%;height:auto;height:auto}

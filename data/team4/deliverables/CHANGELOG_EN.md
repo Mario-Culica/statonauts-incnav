@@ -2,6 +2,12 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 47.2, after the source check of 3 December, the human check of 6 December and the full human adjudication of 8–9 December 2026.*
 
+## 2026-12-09 · Process chart in the app, the pitch and the jury material (no score changed)
+- The process chart is now where the jury looks: the Reproduction page (`pages/reproducere.html`, below the check), the jury handout (§2), and the "feasible" slide of both pitch decks (`deck/pitch-scurt-final`, `deck/pitch-10min`) as a one-row version (`img/process_flow_wide.svg`, from the same script).
+- `JURY_HANDOUT_EN.md`: the D1–D7 table still had the values from before the adjudication (D1 83.3, D3 33.3, D5 58.3, D7 70.0); now 75.0, 33.7, 66.7, 80.0, as in `rezultate_v2.json`. The Validation Lab entry no longer says only task E is done. The coverage-rule example uses a neutral 40%.
+- `JURY_GUIDE_SCORING_MAP.md`: deliverable 4 names the process chart; the "claims vs evidence" question points to the card's AI-use field; self-evaluation rows 2g and 3b marked answered (tasks E, V, P done by two people and adjudicated), with an external coder as what would remove the remaining doubt.
+- `APP_GUIDE_EN.md`: the Reproduction entry mentions the chart.
+
 ## 2026-12-09 · Process chart and AI-use statement (no score changed)
 - `4_REPLICATION.md`: new Figure 1, the process for one country in six phases (scope, collect, code, score, test, report), each step marked by who does it: a person, the AI assistant (checked by two people) or a script. Drawn by `scripts/build_process_diagram.py` into `img/process_flow.svg`.
 - `1_DIMENSION_CARD.md`: new fields "Collection method" and "AI use" (what the AI proposed, the blind re-coding by two people with κ 0.65 / 0.50 / 0.49, adjudication at source, the score uses only adjudicated codes). The AI part of "Limitations" moved there; the card stays on one page.

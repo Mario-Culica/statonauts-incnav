@@ -1,6 +1,8 @@
 """Draws the process chart of the Data Dissemination indicators (one country, start to finish).
 
-Writes data/team4/deliverables/img/process_flow.svg, used in 4_REPLICATION.md and the pitch.
+Writes data/team4/deliverables/img/process_flow.svg (tall, for documents: 4_REPLICATION.md, the jury
+handout, the reproduction page) and process_flow_wide.svg (one row, for the pitch slide "feasible"; copied
+into deck/pitch-scurt-final/img/ and deck/pitch-10min/img/).
 Each step is marked by who does it: a person, the AI assistant (always checked by people) or a script.
 Usage: python scripts/build_process_diagram.py
 """
@@ -9,6 +11,8 @@ from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).absolute().parent.parent
 OUT = ROOT / "data/team4/deliverables/img/process_flow.svg"
+OUT_WIDE = ROOT / "data/team4/deliverables/img/process_flow_wide.svg"
+DECKS = [ROOT / "deck/pitch-scurt-final/img", ROOT / "deck/pitch-10min/img"]
 
 INK, MUTED, LINE, SURFACE = "#172c37", "#5a6d79", "#c9d6de", "#ffffff"
 WHO = {  # fill, border, label colour, label
@@ -121,5 +125,45 @@ def build():
     print(OUT.relative_to(ROOT), f"{total_h:.0f} px high")
 
 
+# one row for a 16:9 slide: (phase, title, who, tag, short text)
+WIDE = [
+    ("1", "Scope", "rule", "RULE", "6 core statistics, IRRS and IROSS"),
+    ("2", "Collect", "person", "PERSON + SCRIPT", "sources mapped, every file fingerprinted"),
+    ("3", "Code", "ai", "AI, THEN 2 PEOPLE", "AI proposes; two people re-code blind and settle at source"),
+    ("4", "Score", "script", "SCRIPT", "D1–D7 → I1–I3 → score 0–100"),
+    ("5", "Test", "script", "SCRIPT", "unknowns as bounds, 20,000 runs, Sobol"),
+    ("6", "Report", "person", "PERSON", "score, interval, and who can act"),
+]
+
+
+def build_wide():
+    cols, colw, gap, size, lh, pad = len(WIDE), 250, 26, 17, 21, 12
+    width = cols * colw + (cols - 1) * gap
+    wrapped = [wrap(t, colw - 2 * pad, size) for *_, t in WIDE]
+    h = max(len(w) for w in wrapped) * lh + 2 * pad + 50
+    parts = []
+    for c, ((phase, title, who, tag, _), lines) in enumerate(zip(WIDE, wrapped)):
+        fill, stroke, lab, _ = WHO[who]
+        x = c * (colw + gap)
+        parts.append(f'<rect x="{x}" y="0" width="{colw}" height="{h}" rx="9" fill="{fill}" stroke="{stroke}" stroke-width="1.8"/>'
+                     f'<text x="{x + pad}" y="{pad + 17}" font-size="19" font-weight="800" fill="{INK}">{phase} · {title}</text>'
+                     f'<text x="{x + pad}" y="{pad + 37}" font-size="11.5" font-weight="700" letter-spacing="1" fill="{lab}">{tag}</text>')
+        tl = "".join(f'<tspan x="{x + pad}" y="{pad + 50 + size + k * lh}">{escape(s)}</tspan>' for k, s in enumerate(lines))
+        parts.append(f'<text font-size="{size}" fill="{INK}">{tl}</text>')
+        if c < cols - 1:
+            parts.append(f'<path d="M{x + colw + 3} {h / 2} h{gap - 8}" stroke="{MUTED}" stroke-width="2.2" marker-end="url(#arr)"/>')
+    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {h}" font-family="{FONT}" role="img" aria-labelledby="tw">'
+           f'<title id="tw">How a country is scored: scope, collect, code, score, test, report. People map the sources, re-code blind and '
+           f'settle disagreements; the AI proposes the first codes; scripts compute the score and its uncertainty.</title>'
+           f'<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">'
+           f'<path d="M0 0 L10 5 L0 10 z" fill="{MUTED}"/></marker></defs>' + "".join(parts) + "</svg>")
+    OUT_WIDE.write_text(svg, encoding="utf-8")
+    for d in DECKS:
+        if d.parent.exists():
+            d.mkdir(exist_ok=True); (d / OUT_WIDE.name).write_text(svg, encoding="utf-8")
+    print(OUT_WIDE.relative_to(ROOT), f"{width}x{h:.0f}", "and copied to", len(DECKS), "decks")
+
+
 if __name__ == "__main__":
     build()
+    build_wide()

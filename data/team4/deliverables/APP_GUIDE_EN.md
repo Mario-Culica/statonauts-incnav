@@ -206,7 +206,7 @@ The evidence library: the 333 records of the team's inventory, searchable and fi
 
 <img src="app_guide/reproducere.jpg" alt="Reproduction page">
 
-"Don't take our word for it." The page reads the published files and recomputes in the browser the scores of Romania, Bulgaria and Poland, from the published codes and from the coding sheet alone, and checks the SHA-256 fingerprint of every file against the register. Four checks run; at the time of the screenshot all four passed.
+"Don't take our word for it." Below the check, a process chart shows the six phases for one country and who does each step. The page reads the published files and recomputes in the browser the scores of Romania, Bulgaria and Poland, from the published codes and from the coding sheet alone, and checks the SHA-256 fingerprint of every file against the register. Four checks run; at the time of the screenshot all four passed.
 
 </section>
 

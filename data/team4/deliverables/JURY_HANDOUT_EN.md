@@ -27,12 +27,12 @@ This handout goes with our live presentation. It tells the story behind the proj
 
 | Word in the definition | Our component | Romania |
 |---|---|---|
-| accessible: is it published at all? | D1 Availability | 83.3 |
+| accessible: is it published at all? | D1 Availability | 75.0 |
 | accessible: can it be reused? | D2 Format and licence | 18.8 |
-| accessible: can people find it? | D7 Findability | 70.0 |
-| documented | D5 Metadata: present **and correct** | 58.3 |
+| accessible: can people find it? | D7 Findability | 80.0 |
+| documented | D5 Metadata: present **and correct** | 66.7 |
 | (our addition) | D6 Coherence with Eurostat | 33.3 |
-| timely | D3 Timeliness | 33.3 |
+| timely | D3 Timeliness | 33.7 |
 | appropriately disaggregated | D4 Disaggregation | 15.0 |
 | confidentiality-protected | a do-no-harm flag, outside the score | flag |
 
@@ -56,7 +56,7 @@ S7, internally displaced persons, counts only where a country has them.
 **Four rules keep the score honest.**
 1. **One defect counts in one component only.** A wrong label lowers D5, not D2, D5 and D6 at once.
 2. **The denominator is always 6.** An unpublished statistic scores 0, as in ODIN (the Open Data Inventory). Publishing more can never lower the score.
-3. **A release is credited by the share of the population it covers.** A file covering 38.5% of applicants counts as 38.5% of a release.
+3. **A release is credited by the share of the population it covers.** A file covering 40% of applicants counts as 40% of a release.
 4. **Timeliness depends on periodicity.** The lag limits are 30, 45 and 90 days for monthly, quarterly and annual statistics, following EU Regulation 862/2007.
 
 **What we built on, and what we rejected.**
@@ -67,6 +67,10 @@ S7, internally displaced persons, counts only where a country has them.
 - **What drives the uncertainty.** We recomputed the score 20,000 times with different weights, thresholds and partial codes. About 80% of the uncertainty comes from how the three indicators are weighted, which is a value choice, not the evidence.
 - **The category.** Romania stays below 50 in two runs out of three (P(score ≥ 50) = 0.38). Less forgiving averages also keep it "low": 42.1 with the geometric mean, 36.6 with the Mazziotta–Pareto index.
 - **The six unknown codes** move the score between 42.1 and 55.4.
+
+**How a country is scored, start to finish.** Six phases; colours show who does each step. The same chart is Figure 1 of the replication guide and is on the Reproduction page of the app.
+
+![How a country is scored: scope, collect, code, score, test, report, each step marked person, AI checked by people, or script](img/process_flow.svg)
 
 **Who checked the codes.**
 - **A person checked the D1–D7 coding.** On 6 December 2026 a team member re-coded the 42 D1–D7 codes for Romania without seeing ours. Agreement was 71% (Cohen's κ 0.63). A second team member then coded the same codes blind: the two people agree on 71.4% (κ 0.65).
@@ -179,6 +183,7 @@ The menu groups the pages under **Results**, **Tools**, **Evidence** and **Metho
 #### ★ Reproduction (`pages/reproducere.html`)
 - **What it shows:** "Don't take our word for it." The page recomputes the scores of Romania, Bulgaria and Poland in the browser and checks the SHA-256 fingerprint of every file.
 - **Why it matters:** the jury can verify the results in seconds, without trusting us.
+- **Below the check:** the process chart, "How a country is scored, start to finish": who does each step (person, AI checked by people, script).
 
 #### Audit (`pages/audit.html`)
 - **What it shows:** the checks of our internal audit, recomputed live from the files, with a fixed random seed. Simulations are labelled as simulations.
@@ -188,7 +193,7 @@ The menu groups the pages under **Results**, **Tools**, **Evidence** and **Metho
 
 #### Human Validation Lab (`validare/`, `pages/recodare.html`)
 - **What it shows:** independent coders work in separate profiles and cannot see the other coder's answers, the AI's codes or the score until they lock their own.
-- **What to look at:** the team-progress table. Task E is done; the other tasks are listed with what remains.
+- **What to look at:** the team-progress table. Two people coded tasks E, V and P blind; the 82 disagreements were settled at the source on 8 December 2026.
 - **Why it matters:** it turns "trust our AI-assisted coding" into a measured agreement.
 
 ### Method
