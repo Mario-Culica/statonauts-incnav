@@ -91,7 +91,7 @@ Din 16 fluxuri de date documentate, 3 structurate merg de la IGI și INS la Euro
 - **Incertitudinea.** O simulare Monte Carlo cu 20.000 de extrageri variază ponderile (Dirichlet(1)), pragurile de întârziere (±5 zile), toleranța D6, fiecare cod parțial (0,25–0,75) și fiecare necunoscută (0–1). România: interval 90% 31,3–67,6. Indicii Sobol de efect total arată că ponderile conduc cea mai mare parte a varianței (0,81 pentru România), apoi codurile necunoscute (0,12) și selecția statisticilor (0,06); pragurile de întârziere nu explică nimic (0,00).
 - **Creditul parțial.** Un cod parțial (0,5) se folosește doar unde dovezile arată că condiția e îndeplinită pentru o parte din populație sau cu o clasificare nestandard, niciodată ca valoare implicită.
 - **Toleranța și locurile D6.** 2% pentru coerent și 5% pentru o diferență minoră, pe 6 locuri fixe (S1, S2 și S5 × 2024 și 2025). Un loc a cărui cifră națională nu e publicată, sau e publicată cu alt concept, ia 0. România: 5 din 6 locuri publicate, 4 comparabile, coerență numerică 50% pe cele 4 verificate, D6 = 33,3. Auditul v1 cu 13 verificări rămâne un audit extins, fără scor.
-- **Starea codării.** Codurile v2.2 pe statistică sunt asistate de AI și așteaptă verificarea de către doi oameni (sarcinile V și P din laborator).
+- **Starea codării.** Codurile v2.2 pe statistică sunt asistate de AI, apoi codate orb de doi oameni (sarcinile V și P din laborator) și adjudecate la sursă pe 8–9 decembrie 2026.
 
 ## Istoricul versiunilor
 

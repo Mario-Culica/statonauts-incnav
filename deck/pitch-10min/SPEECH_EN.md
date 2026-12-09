@@ -24,7 +24,7 @@ We check the same six statistics in every country, taken from the international 
 Could a country game this? Six rules say no. Publishing more never lowers the score. A file about some of the people earns only part of the points: the open temporary-protection file counts permits, not the people under protection, so it earns nothing for them. And what we do not know counts as half.
 
 ## 8 · Did our choices decide the result?
-Then we tried to prove ourselves wrong, with twenty thousand different weightings. Romania stays below fifty in sixty-two percent of them. Only the weights really move the score, and every choice is written down.
+Then we tried to prove ourselves wrong, with twenty thousand different weightings. Romania stays below fifty in sixty-two percent of them. Mostly the weights move the score, then the six codes we could not check, and every choice is written down.
 
 ## 9 · Limitations
 What we cannot claim: the exact decimal. The codes were gathered with AI help; two of us coded them again, blind, and settled every disagreement at the source. The six statistics are our choice, Bulgaria has many codes nobody could settle, and this is a test of the method, not a verdict on Romania.

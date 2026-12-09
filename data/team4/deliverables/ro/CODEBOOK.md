@@ -84,7 +84,7 @@ Toate componentele sunt proporții pe 0–100. Codurile parțiale sunt 0,5. „N
 
 ## 2b. Exemplul lucrat pe România în v2.2 (metoda curentă)
 
-Codurile vin din `analysis/v2/coduri_v2.json`, rezultatele din `analysis/v2/rezultate_v2.json` (ambele scrise de `metodologie_v2.py`). Codurile pe statistică sunt **extrase cu asistență AI** din fișierele arhivate și așteaptă verificarea de către doi oameni (sarcina V din laborator).
+Codurile vin din `analysis/v2/coduri_v2.json`, rezultatele din `analysis/v2/rezultate_v2.json` (ambele scrise de `metodologie_v2.py`). Codurile pe statistică sunt **extrase cu asistență AI** din fișierele arhivate, apoi codate orb de doi oameni (sarcina V din laborator) și adjudecate la sursă pe 8–9 decembrie 2026.
 
 **Publicările codate ale României (datele de intrare).**
 

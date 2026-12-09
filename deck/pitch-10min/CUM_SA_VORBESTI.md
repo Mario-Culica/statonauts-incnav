@@ -94,7 +94,7 @@ Un singur număr: câți copii cu protecție temporară trăiesc în județul Ti
 
 **Spui:**
 
-> Then we tried to prove ourselves wrong, with twenty thousand different weightings. Romania stays below fifty in sixty-two percent of them. Only the weights really move the score, and every choice is written down.
+> Then we tried to prove ourselves wrong, with twenty thousand different weightings. Romania stays below fifty in sixty-two percent of them. Mostly the weights move the score, then the six codes we could not check, and every choice is written down.
 
 **Cum:** „We tried to prove ourselves wrong” cu un mic zâmbet. Accent pe „sixty-two percent”.
 

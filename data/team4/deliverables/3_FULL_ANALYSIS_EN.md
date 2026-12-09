@@ -311,12 +311,12 @@ A score is useful only if it points to concrete action. We applied each proposal
 | 14 | IGI | Pending cases and stocks by citizenship | new tabulation | +1.11 |
 | 15 | IGI | Applications reconciled with Eurostat | publish | +0.92 |
 | 16 | IGI | Direct links from the statistics page to the files | already in place | 0 |
-| 17 | IGI | Stable statistics pages | publish | 0 |
-| 18 | INS | Stateless persons by age | new tabulation | 0 |
+| 17 | IGI | Stable statistics pages | already in place | 0 |
+| 18 | INS | Stateless persons by age | already in place | 0 |
 | ! | IGI | Small-cell protection (rounding to 5, secondary suppression) | publish | 0 (removes the flag) |
 | – | IGI, INS | Summaries and metadata in Ukrainian and English | publish | 0 (diagnostic C5) |
 
-Most proposals need no new data. Only one proposal needs new data collection, the disability breakdown. Three are new tabulations of data the institutions already hold. All the others publish, document or link data that already exist, and most of these data already go to Eurostat. Breakdowns by county, disability, sex and age raise the modelled disclosure risk, so the small-cell protection should come first.
+Most proposals need no new data. Only one proposal needs new data collection, the disability breakdown. Two are new tabulations of data the institutions already hold, and three are already in place (0 points). All the others publish, document or link data that already exist, and most of these data already go to Eurostat. Breakdowns by county, disability, sex and age raise the modelled disclosure risk, so the small-cell protection should come first.
 
 ## 11. What the pilot changed in the method
 

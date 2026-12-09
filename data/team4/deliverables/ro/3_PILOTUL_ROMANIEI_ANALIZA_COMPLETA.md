@@ -310,12 +310,12 @@ Un scor e util doar dacă indică acțiuni concrete. Am aplicat fiecare propuner
 | 14 | IGI | Cererile în curs și stocurile pe cetățenii | tabulare nouă | +1,11 |
 | 15 | IGI | Cereri reconciliate cu Eurostat | publicare | +0,92 |
 | 16 | IGI | Linkuri directe de pe pagina de statistici spre fișiere | deja existent | 0 |
-| 17 | IGI | Pagini de statistici stabile | publicare | 0 |
-| 18 | INS | Apatrizi pe vârste | tabulare nouă | 0 |
+| 17 | IGI | Pagini de statistici stabile | deja existent | 0 |
+| 18 | INS | Apatrizi pe vârste | deja existent | 0 |
 | ! | IGI | Protecția celulelor mici (rotunjire la 5, suprimare secundară) | publicare | 0 (elimină semnalul) |
 | – | IGI, INS | Rezumate și metadate în ucraineană și engleză | publicare | 0 (diagnosticul C5) |
 
-Majoritatea propunerilor nu au nevoie de date noi. Una singură cere o colectare nouă, dezagregarea pe dizabilitate. Trei sunt tabulări noi ale unor date pe care instituțiile le au deja. Toate celelalte publică, documentează sau leagă date care există deja, iar majoritatea acestor date ajung deja la Eurostat. Dezagregările pe județ, dizabilitate, sex și vârstă cresc riscul de dezvăluire modelat, așa că protecția celulelor mici ar trebui să vină prima.
+Majoritatea propunerilor nu au nevoie de date noi. Una singură cere o colectare nouă, dezagregarea pe dizabilitate. Două sunt tabulări noi ale unor date pe care instituțiile le au deja, iar trei există deja (0 puncte). Toate celelalte publică, documentează sau leagă date care există deja, iar majoritatea acestor date ajung deja la Eurostat. Dezagregările pe județ, dizabilitate, sex și vârstă cresc riscul de dezvăluire modelat, așa că protecția celulelor mici ar trebui să vină prima.
 
 ## 11. Ce a schimbat pilotul în metodă
 
@@ -342,7 +342,7 @@ Am afirmat și că **recunoașterea a crescut în interiorul cetățeniilor**. A
 
 ## 12. Limite și lucrări rămase
 
-**Codarea.** Codurile pe statistici au fost extrase cu asistență AI și nu au fost încă verificate de două persoane independente (sarcina de laborator V). Până la această verificare, valoarea exactă a scorului trebuie citită cu prudență, chiar dacă categoria e robustă. Unele coduri cer judecată: codurile parțiale sunt variate în Monte Carlo între 0,25 și 0,75, iar o a doua codare a eșantionului NLP, asistată de AI și nu făcută de o a doua persoană, dă Cohen's κ = 1,0 pentru an, 0,66 pentru decizia de audit și 0,25 pentru „valoare corectă”, un criteriu pe care cei doi codori l-au citit diferit. La H6, a doua codare a invalidat regula de atribuire (constatarea 11). Verificarea pe care o recomandăm rămâne un codor uman care lucrează pe eșantioane noi.
+**Codarea.** Codurile pe statistici au fost extrase cu asistență AI, apoi codate orb de doi membri ai echipei (sarcina de laborator V, κ 0,50) și adjudecate la sursă pe 8 decembrie 2026. Acordul dintre cei doi oameni e doar moderat, deci valoarea exactă a scorului trebuie citită cu prudență, chiar dacă categoria e robustă. Unele coduri cer judecată: codurile parțiale sunt variate în Monte Carlo între 0,25 și 0,75, iar o a doua codare a eșantionului NLP, asistată de AI și nu făcută de o a doua persoană, dă Cohen's κ = 1,0 pentru an, 0,66 pentru decizia de audit și 0,25 pentru „valoare corectă”, un criteriu pe care cei doi codori l-au citit diferit. La H6, a doua codare a invalidat regula de atribuire (constatarea 11). Verificarea pe care o recomandăm rămâne un codor uman care lucrează pe eșantioane noi.
 
 **Alegerile normative.** Pragurile de întârziere sunt convenții stabilite din periodicitățile legale. Ponderile indicatorilor sunt o alegere normativă și determină cea mai mare parte a incertitudinii (efectul total Sobol 0,75–0,81 pentru România și Polonia; pentru Bulgaria domină codurile necunoscute, 0,74). Selecția celor 6 statistici e tot a noastră și e a doua sursă de incertitudine ca mărime; ar trebui revizuită de un statistician EGRISS sau UNHCR.
 

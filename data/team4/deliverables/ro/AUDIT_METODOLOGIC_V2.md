@@ -241,6 +241,7 @@ Toate argumentele folosesc formulele din §2, cu o valoare fixă u ∈ [0, 1] pe
 - Incertitudinea de codare dincolo de codurile necunoscute nu e inclusă; toate trei țările folosesc codurile adjudecate.
 
 **Calea de politici (România, 18 propuneri):** 12 propuneri → 84,6; 14 → 92,9; toate 18 → 100. Calea completă: 49,0, 52,8, 55,3, 62,8, 71,9, 71,9, 75,2, 77,1, 79,6, 81,4, 81,4, 84,6, 92,0, 92,9, 96,5, 98,1, 98,1, 100,0.
+- Trei pași adaugă 0 puncte: propunerea 6 (link direct de pe pagina de statistici IGI spre fișiere), 11 (pagini de statistici stabile) și 17 (apatrizi pe vârste). După adjudecarea umană din 8–9 decembrie, acestea există deja în codurile României, deci rămân în listă pentru completitudine, dar nu sunt cereri.
 - Propunerea 2 (publicarea cererilor pentru toate cetățeniile) și propunerea 5 (publicarea stocului de protecție temporară, declarat ca stoc) ridică acoperirea la 1.
 - Eurostat primește deja deciziile, cererile în curs și protecția temporară pe cetățenie, sex și vârstă. Stocul de protecție (`migr_resvalid`) are doar cetățenia, deci sexul și vârsta ar fi acolo tabulări noi. Vârsta apatrizilor nu a fost verificată.
 

@@ -243,7 +243,7 @@ The menu groups the pages under **Results**, **Tools**, **Evidence** and **Metho
 | Policy path | 84.6 after 12 proposals · 92.9 after 14 · 100 after 18 |
 | Evidence | 333 records, each with URL, access date and status |
 | Human check of the D1–D7 coding | 42 items, 71% agreement, κ 0.63; one error corrected (42.5 → 45.8) |
-| Agreement between two blind human coders | D1–D7 71.4% (κ 0.65); per-statistic checks 55.6% (κ 0.50); pilot codes 56.0% (κ 0.49); 82 disagreements to adjudicate |
+| Agreement between two blind human coders | D1–D7 71.4% (κ 0.65); per-statistic checks 55.6% (κ 0.50); pilot codes 56.0% (κ 0.49); all 82 disagreements adjudicated at source on 8–9 Dec 2026 |
 | Small cells | 34 of 42 non-zero cells in the open asylum file are 1–4 people (protection flag) |
 | Uncertainty | about 80% from the indicator weights; the unknown codes move the score only between 42.1 and 55.4 |
 

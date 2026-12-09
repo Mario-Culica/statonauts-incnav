@@ -115,7 +115,7 @@ Outside the EU, the periodicity comes from the national statistical programme or
 - Stateless persons appear once a year in INS TEMPO (matrix POP105B), with no confirmed release date or licence.
 - S3 (pending cases) is produced and sent to Eurostat, but not published nationally. S4 (protection stock) appears only as one figure in an IGI press release (17.07.2026), with no table and no breakdowns.
 
-**Transferability test (AI-assisted codes, checked blind by two team members and adjudicated):** Bulgaria 55.0, Poland 74.1. On 20,000 common scenarios, Poland is above both other countries in every scenario. Romania − Bulgaria = −7.5 (90% interval −17.6 to 5.4): Bulgaria is ahead, but not firmly (Romania higher in 16% of scenarios).
+**Transferability test (AI-assisted codes, checked blind by two team members and adjudicated):** Bulgaria 55.0, Poland 74.1. On 20,000 common scenarios, Poland is above Romania in every scenario and above Bulgaria in 99.8% of them. Romania − Bulgaria = −7.5 (90% interval −17.6 to 5.4): Bulgaria is ahead, but not firmly (Romania higher in 16% of scenarios).
 
 ## Key findings (all tested)
 

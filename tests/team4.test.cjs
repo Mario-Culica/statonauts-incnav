@@ -53,7 +53,7 @@ test('Imported files match the SHA-256 register', () => {
 test('The coding sheet alone gives the published v2.2 scores (team4-sheet-scorer.js)', () => {
  require('../assets/js/team4-sheet-scorer.js');
  const S = globalThis.Team4Sheet;
- const rows = S.parseCsv(fs.readFileSync(require('node:path').join(__dirname,'..','data/team4/analysis/v2/coding_sheet_v2_RO_BG_PL_ai_assisted.csv'),'utf8'));
+ const rows = S.parseCsv(fs.readFileSync(require('node:path').join(__dirname,'..','data/team4/analysis/v2/coding_sheet_v2_RO_BG_PL_human_adjudicated.csv'),'utf8'));
  const R = require('../data/team4/analysis/v2/rezultate_v2.json');
  for (const c of ['RO','BG','PL']) {
   const rc = rows.filter(r => r.country === c), x = S.scoreWithBounds(rc);

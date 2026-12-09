@@ -241,6 +241,7 @@ Test countries are constructed and labelled; they are not data.
 - Coding uncertainty beyond the unknown codes is not included; all three countries use the adjudicated codes.
 
 **Policy path (Romania, 18 proposals):** 12 proposals → 84.6; 14 → 92.9; all 18 → 100. Full path: 49.0, 52.8, 55.3, 62.8, 71.9, 71.9, 75.2, 77.1, 79.6, 81.4, 81.4, 84.6, 92.0, 92.9, 96.5, 98.1, 98.1, 100.0.
+- Three steps add 0 points: proposal 6 (a direct link from the IGI statistics page to the files), 11 (stable statistics pages) and 17 (stateless persons by age). After the human adjudication of 8–9 December these are already in place in Romania's codes, so they are kept in the list for completeness but are not asks.
 - Proposal 2 (publish applications for all citizenships) and proposal 5 (publish the temporary-protection stock, labelled as a stock) raise coverage to 1.
 - Eurostat already receives decisions, pending cases and temporary protection by citizenship, sex and age. The protection stock (`migr_resvalid`) has citizenship only, so sex and age there would be new tabulations. The age of stateless persons was not verified.
 

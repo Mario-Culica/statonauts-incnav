@@ -156,8 +156,8 @@
             "ONBOARDING_NEW_COUNTRY.md",
             "analysis/comparatie_tari.py"
           ],
-          "weakness": "Bulgaria and Poland codings are AI-assisted, not yet human-checked (v2.2: 55.0 and 74.1 vs Romania 47.2; v1 baseline 53.4 and 76.5 vs 49.8)",
-          "action": "human check of pilot cells"
+          "weakness": "Bulgaria and Poland codings are AI-assisted, then coded blind by two people (κ 0.49) and adjudicated at source on 8–9 Dec 2026 (v2.2: 55.0 and 74.1 vs Romania 47.2; v1 baseline 53.4 and 76.5 vs 49.8)",
+          "action": "an outside coder for the pilot cells"
         },
         {
           "id": "3.3",

@@ -108,7 +108,7 @@ Of 16 documented data flows, 3 structured ones go from IGI and INS to Eurostat a
 - **Uncertainty.** A Monte Carlo with 20,000 draws varies the weights (Dirichlet(1)), the lag thresholds (±5 days), the D6 tolerance, every partial code (0.25–0.75) and every unknown (0–1). Romania: 90% interval 31.3–67.6. Sobol total-effect indices show that the weights drive most of the variance (0.81 for Romania), then the unknown codes (0.12) and the selection of statistics (0.06); the lag thresholds explain none (0.00).
 - **Partial credit.** A partial code (0.5) is used only where the evidence shows the condition is met for part of the population or with a non-standard classification, never as a default.
 - **D6 tolerance and slots.** 2% for coherent and 5% for a minor gap, on 6 fixed slots (S1, S2 and S5 × 2024 and 2025). A slot whose national figure is not published, or is published with a different concept, scores 0. Romania: 5 of 6 slots published, 4 comparable, numeric coherence 50% on the 4 checked, D6 = 33.3. The 13-check coherence audit stays as an extended, unscored audit.
-- **Coding status.** The per-statistic codes are AI-assisted and await two-person checking (lab tasks V and P).
+- **Coding status.** The per-statistic codes are AI-assisted, then coded blind by two people (lab tasks V and P) and adjudicated at source on 8–9 December 2026.
 
 ## What we do not claim
 

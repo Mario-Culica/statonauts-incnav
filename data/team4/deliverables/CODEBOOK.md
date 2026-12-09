@@ -45,7 +45,7 @@ Codes: `analysis/v2/coduri_v2.json`. Scripts: `analysis/v2/metodologie_v2.py` an
 
 ## 2. Worked Romania example
 
-Codes from `analysis/v2/coduri_v2.json`; results from `analysis/v2/rezultate_v2.json` (both written by `metodologie_v2.py`). The per-statistic codes are **AI-assisted extractions** from archived files and await two-person checking (lab task V).
+Codes from `analysis/v2/coduri_v2.json`; results from `analysis/v2/rezultate_v2.json` (both written by `metodologie_v2.py`). The per-statistic codes are **AI-assisted extractions** from archived files, then coded blind by two people (lab task V) and adjudicated at source on 8–9 December 2026.
 
 **Romania's coded releases (inputs).**
 

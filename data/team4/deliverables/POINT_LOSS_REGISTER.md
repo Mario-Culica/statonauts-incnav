@@ -9,7 +9,7 @@ Where a demanding judge could still take points off, what we have done and what 
 | # | Criterion | Risk | Mitigation already in place | What is still open | Owner |
 |---|---|---|---|---|---|
 | R1 | Robustness (35) | single human coding; second pass AI-assisted; AI-assisted source audit (not blind) on 3 Dec 2026; human recoding planned | disclosed everywhere; Validation Lab ready (task E, two blind coders, adjudication, κ/α/AC1) | **two human codings** | team (A + B) 👤 |
-| R2 | Scalability (20) | pilot countries coded with AI assistance only | Bulgaria and Poland coded with the unchanged codebook (`PILOT_INTERNATIONAL.md`, `pages/pilot.html`); onboarding template | human check of the pilot cells | team 👤 |
+| R2 | Scalability (20) | pilot countries coded with AI assistance, then by two team members blind and adjudicated | Bulgaria and Poland coded with the unchanged codebook (`PILOT_INTERNATIONAL.md`, `pages/pilot.html`); onboarding template | an outside coder for the pilot cells | team 👤 |
 | R3 | Robustness (35) | NLP extraction not validated by humans (0 of 113 sampled sentences extracted) | reported as a finding, not hidden; tasks A–D prepared | tasks A–D | team 👤 |
 | R4 | Robustness (35) | thresholds 25/50/75 are conventions | classified in `CODEBOOK.md` §3; the score reports P(≥ 50) directly (Romania 0.38, “low”) | — | — |
 | R5 | Conceptual (25) | D1 overlaps with Production | decision tree and rule in `CODEBOOK.md` §5; for Romania S3 is produced (sent to Eurostat) but not published | done: said on the “what is scored” slide | — |

@@ -217,10 +217,10 @@
   (function () {
     var C = W.components, WT = { D1: 1 / 6, D7: 1 / 6, D2: 1 / 9, D5: 1 / 9, D6: 1 / 9, D3: 1 / 6, D4: 1 / 6 };
     var IND = { D1: 'I1', D7: 'I1', D2: 'I2', D5: 'I2', D6: 'I2', D3: 'I3', D4: 'I3' };
-    var CR = { D1: [1, 1, 0, 1, 1, 1], D2: [0.385, 0, 0, 0, 0, 0.75], D3: [0.5, 0.229, 0, 0.75, 0.021, 0.5], D4: [0.116, 0, 0, 0, 0, 0.75], D6: [1.5, 0.5, 0, 0, 0, 0] };
+    var CR = { D1: [1, 0.5, 0, 1, 1, 1], D2: [0.375, 0, 0, 0, 0, 0.75], D3: [0.5, 0.25, 0, 0.75, 0.0208, 0.5], D4: [0.15, 0, 0, 0, 0, 0.75], D6: [1.5, 0.5, 0, 0, 0, 0] };  // adjudicated codes of 08.12.2026 (coding_sheet_v2_RO_BG_PL_human_adjudicated.csv, unknown = 0.5); they add up to D1 75.0, D2 18.8, D3 33.7, D4 15.0
     var ST = [
-      { k: 'S1', n: 'Asylum applications', t: 'flow · monthly', st: 'Published, partly', cls: 'part', d: 'Open XLSX on data.gov.ro, CC BY, 14 days after each month, 24 of 24 months. It covers 38.5% of applicants; the full total is only in a press release.' },
-      { k: 'S2', n: 'First-instance decisions', t: 'flow · quarterly', st: 'PDF only', cls: 'part', d: 'Only in the IGI annual evaluation, a PDF marked “Copyright”, about 105 days after the year ends. 1 of 8 quarters.' },
+      { k: 'S1', n: 'Asylum applications', t: 'flow · monthly', st: 'Published, partly', cls: 'part', d: 'Open XLSX on data.gov.ro, 14 days after each month, 24 of 24 months. Who it covers is not stated (in 2025 it held only Ukrainian applicants, 3.1%); the full total is only in a press release.' },
+      { k: 'S2', n: 'First-instance decisions', t: 'flow · quarterly', st: 'PDF only', cls: 'part', d: 'Only in the IGI annual evaluation, a PDF marked “Copyright”, once a year; the release delay and how many decisions it covers are not stated.' },
       { k: 'S3', n: 'Pending applications', t: 'stock · monthly', st: 'Not published', cls: 'no', d: 'Produced and sent to Eurostat every month. Never published in Romania.' },
       { k: 'S4', short: 'Protection stock', n: 'Refugees and international protection', t: 'stock · annual', st: 'One figure', cls: 'part', d: 'One figure in an IGI press release (17.07.2026: 4,634 people), 10 days after the reference date; no table, no licence, no breakdowns.' },
       { k: 'S5', n: 'Temporary protection', t: 'stock · monthly · 226,710 people', st: 'Wrong concept', cls: 'part', d: 'The open sheet counts permits issued, not the people protected now. The stock appears once, in a PDF: 1 of 24 months.' },
@@ -333,7 +333,7 @@
     };
     var s = svgEl('text', { x: x(W.score), y: 32, 'text-anchor': 'middle', class: 'su-big' }, sv); s.textContent = f1(W.score);
     box.appendChild(sv);
-    var F = [['How much each question counts', 0.9], ['Which statistics we check', 0.068], ['Which Eurostat comparisons count', 0.009], ['Half credit = 0.5', 0.007], ['Things we could not check', 0.001], ['Deadlines ± 5 days', 0], ['Tolerance for differences 2% / 5%', 0]];
+    var F = [['How much each question counts', 0.809], ['Things we could not check', 0.12], ['Which statistics we check', 0.063], ['Which Eurostat comparisons count', 0.006], ['Half credit = 0.5', 0.003], ['Deadlines ± 5 days', 0], ['Tolerance for differences 2% / 5%', 0]];  // Sobol total effects for Romania, rezultate_v2.json → sensibilitate_globala.tari.RO.ST_total
     var b2 = $('#suSobol'), Wb = 700, rh = 46, sv2 = svgEl('svg', { viewBox: '0 0 ' + Wb + ' ' + (F.length * rh + 6), width: '100%' }), LL = 330;
     F.forEach(function (f, i) {
       var y = i * rh + 6, t = svgEl('text', { x: LL - 14, y: y + 24, 'text-anchor': 'end', class: 'su-f' }, sv2); t.textContent = f[0];
