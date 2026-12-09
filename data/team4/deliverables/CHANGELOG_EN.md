@@ -24,6 +24,11 @@
 - Analysis page (and `scripts/build_analysis.py`): the D3 card said the score caps D3 at D1 = 66.7, which was the v1 rule; it now says so and gives the current D3 (33.7).
 - `AUDIT_REPORT.md` and `TEST_EXECUTION_REPORT.md`: the deck pipeline and `build_deck.sh`, removed on 9 Dec 2026, are marked as removed.
 - Checked and consistent: scores, indicators and D1–D7 for the three countries; back-test and findability figures; links between files.
+## 2026-12-09 · Statistics checked by a professor: lab task A (no score changed)
+- Annotator C (a professor) coded lab task A blind on 7 Dec 2026: "does this sentence contain a statistical statement?", 66 sentences (6 calibration, 60 final; 4 training items not counted). The file is `validare/adnotari/C.json`.
+- Result: 25 of 62 decided sentences are statistical (40%), 4 unsure. The Data Use rule (`analysis/data_use_rules.py`) has precision 2 of 2 and recall 2 of 25 (8%): English 0 of 14, Romanian 2 of 11. The misses are survey percentages and counts of foreigners in general. The NLP extractor extracted none of the task A sentences, so it is not scored on them. Details in `validare/rezultate/A_profesor_vs_regula.json`.
+- Consequence: the Data Use counts (U1, U, U+) are lower bounds. This is written into `5_BONUS_EXTENSION.md` §1 and §6.1, `DATA_USE_CARD.md` and its HTML version, `DATA_USE_METADATA.md`, `OUTSTANDING_VALIDATION.md`, `3_FULL_ANALYSIS_EN.md` §12, the jury handout, and `JURY_DEFENCE.md` question 58.
+- `calculeaza_validare.py` crashed when a coding-sheet coverage was empty (a comparison with `None`); fixed. The validation report was regenerated with annotators A, B and C. Agreement between A and B is unchanged. The per-coder rescoring of task V is now computed on the current scoring engine (it had last run before the adjudication).
 
 ## 2026-12-09 · Findability test: can a person find the 2025 figures? (no score changed)
 - New `validare/gasire/`:

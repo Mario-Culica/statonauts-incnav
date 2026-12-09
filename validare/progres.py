@@ -34,6 +34,8 @@ def main():
         if f.stem.startswith("adjudecare"):
             continue
         d = json.loads(f.read_text(encoding="utf-8"))
+        if not isinstance(d.get("raspunsuri"), dict):  # not a coder's file (AI proposals, user tests)
+            continue
         tasks = {}
         for item, a in d.get("raspunsuri", {}).items():
             t = a.get("sarcina") or item.split("-")[0]

@@ -1,6 +1,6 @@
 # Raport de validare umană (generat automat)
 
-Adnotatori: A, B.
+Adnotatori: A, B, C.
 
 ## Sarcina A
 
@@ -9,25 +9,54 @@ Adnotatori: A, B.
  "itemi_in_esantion": 103,
  "completate": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 66
  },
  "nesigure": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "ghid_neclar": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "secunde_mediane_pe_item": {
   "A": null,
-  "B": null
+  "B": null,
+  "C": 30
  },
  "om_om": {
   "n": 0,
   "stare": "indisponibil"
  },
- "dezacorduri": 0
+ "dezacorduri": 0,
+ "model_vs_om": {
+  "C": {
+   "neponderat": {
+    "VP": 0,
+    "FP": 0,
+    "FN": 25.0,
+    "VN": 37.0,
+    "precizie": null,
+    "recall": 0.0,
+    "F1": null,
+    "acuratete_echilibrata": 0.5
+   },
+   "ponderat_cu_1_pe_p_includere": {
+    "VP": 0,
+    "FP": 0,
+    "FN": 2728.7,
+    "VN": 3333.45,
+    "precizie": null,
+    "recall": 0.0,
+    "F1": null,
+    "acuratete_echilibrata": 0.5
+   },
+   "nota": "Modelul (nlp.py) extrage doar cereri de azil și beneficiari PT; recall-ul mic pe afirmații statistice generale e așteptat și nu e o eroare de implementare."
+  }
+ }
 }
 ```
 
@@ -38,19 +67,23 @@ Adnotatori: A, B.
  "itemi_in_esantion": 30,
  "completate": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "nesigure": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "ghid_neclar": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "secunde_mediane_pe_item": {
   "A": null,
-  "B": null
+  "B": null,
+  "C": null
  },
  "om_om_atribuire_ordinal": {
   "n": 0,
@@ -71,19 +104,23 @@ Adnotatori: A, B.
  "itemi_in_esantion": 84,
  "completate": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "nesigure": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "ghid_neclar": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "secunde_mediane_pe_item": {
   "A": null,
-  "B": null
+  "B": null,
+  "C": null
  },
  "om_om_atribuire_ordinal": {
   "n": 0,
@@ -104,19 +141,23 @@ Adnotatori: A, B.
  "itemi_in_esantion": 30,
  "completate": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "nesigure": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "ghid_neclar": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "secunde_mediane_pe_item": {
   "A": null,
-  "B": null
+  "B": null,
+  "C": null
  },
  "om_om_acord_pe_camp_prima_afirmatie": {
   "valoare": null,
@@ -136,19 +177,23 @@ Adnotatori: A, B.
  "itemi_in_esantion": 23,
  "completate": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "nesigure": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "ghid_neclar": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "secunde_mediane_pe_item": {
   "A": null,
-  "B": null
+  "B": null,
+  "C": null
  },
  "om_om": {
   "n": 0,
@@ -165,19 +210,23 @@ Adnotatori: A, B.
  "itemi_in_esantion": 42,
  "completate": {
   "A": 42,
-  "B": 42
+  "B": 42,
+  "C": 0
  },
  "nesigure": {
   "A": 1,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "ghid_neclar": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "secunde_mediane_pe_item": {
   "A": 76,
-  "B": 54
+  "B": 54,
+  "C": null
  },
  "om_om_celule_0_3": {
   "n": 19,
@@ -456,10 +505,7 @@ Adnotatori: A, B.
     "F1": 0.75
    },
    "parțial (0,5)": {
-    "n_referinta": 2,
-    "precizie": 0.25,
-    "recall": 0.5,
-
+    "n_referinta": 2
 ```
 
 ## Sarcina F
@@ -469,19 +515,23 @@ Adnotatori: A, B.
  "itemi_in_esantion": 6,
  "completate": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "nesigure": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "ghid_neclar": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "secunde_mediane_pe_item": {
   "A": null,
-  "B": null
+  "B": null,
+  "C": null
  },
  "om_om": {
   "n": 0,
@@ -490,7 +540,8 @@ Adnotatori: A, B.
  "dezacorduri": 0,
  "pilot_utilizabilitate": {
   "A": [],
-  "B": []
+  "B": [],
+  "C": []
  }
 }
 ```
@@ -502,19 +553,23 @@ Adnotatori: A, B.
  "itemi_in_esantion": 8,
  "completate": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "nesigure": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "ghid_neclar": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "secunde_mediane_pe_item": {
   "A": null,
-  "B": null
+  "B": null,
+  "C": null
  }
 }
 ```
@@ -526,19 +581,23 @@ Adnotatori: A, B.
  "itemi_in_esantion": 50,
  "completate": {
   "A": 50,
-  "B": 50
+  "B": 50,
+  "C": 0
  },
  "nesigure": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "ghid_neclar": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "secunde_mediane_pe_item": {
   "A": 78,
-  "B": 38
+  "B": 38,
+  "C": null
  },
  "om_om_celule_0_3": {
   "n": 22,
@@ -797,9 +856,7 @@ Adnotatori: A, B.
     "nu (0)": 0,
     "parțial (0,5)": 2,
     "temporar inaccesibil": 0
-   },
-   "necunoscut": {
-    "0 nepublicat": 1,
+   }
 ```
 
 ## Sarcina R
@@ -809,19 +866,23 @@ Adnotatori: A, B.
  "itemi_in_esantion": 30,
  "completate": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "nesigure": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "ghid_neclar": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "secunde_mediane_pe_item": {
   "A": null,
-  "B": null
+  "B": null,
+  "C": null
  },
  "recall_model": {
   "A": {
@@ -835,6 +896,16 @@ Adnotatori: A, B.
    "nota": "Recall-ul se calculează doar pe mărimile pe care modelul le extrage (cereri de azil, beneficiari PT). Celelalte afirmații arată ce nu acoperă extractorul."
   },
   "B": {
+   "pagini": 0,
+   "afirmatii_statistice_gasite_de_om": 0,
+   "afirmatii_pe_tinta_modelului": 0,
+   "gasite_si_de_model": 0,
+   "recall": null,
+   "recall_ponderat_1_pe_p_includere": null,
+   "pe_pagina": [],
+   "nota": "Recall-ul se calculează doar pe mărimile pe care modelul le extrage (cereri de azil, beneficiari PT). Celelalte afirmații arată ce nu acoperă extractorul."
+  },
+  "C": {
    "pagini": 0,
    "afirmatii_statistice_gasite_de_om": 0,
    "afirmatii_pe_tinta_modelului": 0,
@@ -859,19 +930,23 @@ Adnotatori: A, B.
  "itemi_in_esantion": 108,
  "completate": {
   "A": 108,
-  "B": 108
+  "B": 108,
+  "C": 0
  },
  "nesigure": {
   "A": 2,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "ghid_neclar": {
   "A": 0,
-  "B": 1
+  "B": 1,
+  "C": 0
  },
  "secunde_mediane_pe_item": {
   "A": 35,
-  "B": 28
+  "B": 28,
+  "C": null
  },
  "om_om": {
   "n": 108,
@@ -1133,9 +1208,7 @@ Adnotatori: A, B.
     "da (1)": 5,
     "da, licență deschisă declarată": 0,
     "necunoscut": 2,
-    "niciuna": 0,
-    "nu (0)": 0,
-    "nu se aplică": 0,
+    "niciuna":
 ```
 
 ## Sarcina K
@@ -1145,19 +1218,23 @@ Adnotatori: A, B.
  "itemi_in_esantion": 35,
  "completate": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "nesigure": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "ghid_neclar": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "secunde_mediane_pe_item": {
   "A": null,
-  "B": null
+  "B": null,
+  "C": null
  },
  "om_om_nominal": {
   "n": 0,
@@ -1174,19 +1251,23 @@ Adnotatori: A, B.
  "itemi_in_esantion": 30,
  "completate": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "nesigure": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "ghid_neclar": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "secunde_mediane_pe_item": {
   "A": null,
-  "B": null
+  "B": null,
+  "C": null
  },
  "om_om_nominal": {
   "n": 0,
@@ -1203,19 +1284,23 @@ Adnotatori: A, B.
  "itemi_in_esantion": 3,
  "completate": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "nesigure": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "ghid_neclar": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "secunde_mediane_pe_item": {
   "A": null,
-  "B": null
+  "B": null,
+  "C": null
  },
  "om_om_nominal": {
   "n": 0,
@@ -1232,19 +1317,23 @@ Adnotatori: A, B.
  "itemi_in_esantion": 14,
  "completate": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "nesigure": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "ghid_neclar": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "secunde_mediane_pe_item": {
   "A": null,
-  "B": null
+  "B": null,
+  "C": null
  },
  "om_om_nominal": {
   "n": 0,
@@ -1261,19 +1350,23 @@ Adnotatori: A, B.
  "itemi_in_esantion": 21,
  "completate": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "nesigure": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "ghid_neclar": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "secunde_mediane_pe_item": {
   "A": null,
-  "B": null
+  "B": null,
+  "C": null
  },
  "om_om_nominal": {
   "n": 0,
@@ -1290,19 +1383,23 @@ Adnotatori: A, B.
  "itemi_in_esantion": 18,
  "completate": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "nesigure": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "ghid_neclar": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "secunde_mediane_pe_item": {
   "A": null,
-  "B": null
+  "B": null,
+  "C": null
  },
  "om_om_nominal": {
   "n": 0,
@@ -1319,19 +1416,23 @@ Adnotatori: A, B.
  "itemi_in_esantion": 6,
  "completate": {
   "A": 0,
-  "B": 6
+  "B": 6,
+  "C": 0
  },
  "nesigure": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "ghid_neclar": {
   "A": 0,
-  "B": 0
+  "B": 0,
+  "C": 0
  },
  "secunde_mediane_pe_item": {
   "A": null,
-  "B": 77
+  "B": 77,
+  "C": null
  },
  "om_om_nominal": {
   "n": 0,

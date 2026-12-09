@@ -247,7 +247,7 @@ def v2_score_from(ans_by_id):
                     continue
                 if f == "cov":
                     # “a part”: we keep the part we measured if the AI code also says “a part”; otherwise unknown (0.5)
-                    x["cov"] = cov_b[v] if v in cov_b else (x["cov"] if 0 < x.get("cov", 1) < 1 else .5)
+                    x["cov"] = cov_b[v] if v in cov_b else (x["cov"] if x.get("cov") is not None and 0 < x["cov"] < 1 else .5)
                 elif f == "lic" and v in V2_MAP_LIC:
                     x["lic"] = V2_MAP_LIC[v]
                 elif f in ("sex", "age", "cit", "loc", "dis") and v in V2_MAP_D4:

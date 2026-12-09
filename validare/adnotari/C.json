@@ -1,0 +1,1260 @@
+{
+ "adnotator": "C",
+ "volum": "esential",
+ "versiune": "v1-2026-11-28",
+ "ghid": "ghid-v1",
+ "creat": "2026-12-07T20:08:39.557Z",
+ "raspunsuri": {
+  "A-5e68a39727": {
+   "sarcina": "A",
+   "set": "antrenament",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "alt număr (pagină, cod, telefon)"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:14:13.887Z",
+   "secunde_pe_item": 316,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-b8133d1937": {
+   "sarcina": "A",
+   "set": "antrenament",
+   "v": {
+    "raspuns": "Da",
+    "valoare": "1,162",
+    "an": "2023",
+    "perioada": "18 May – 30 September 2023",
+    "populatie": "solicitanți de azil",
+    "geografie": "Romania",
+    "unitate": "decizii",
+    "concept": "flux (într-o perioadă)",
+    "sursa": "European Commission",
+    "claritate": "clară"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:17:09.183Z",
+   "secunde_pe_item": 175,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-d7efe421a9": {
+   "sarcina": "A",
+   "set": "antrenament",
+   "v": {
+    "raspuns": "Da",
+    "valoare": "0",
+    "an": "2022",
+    "perioada": "full year",
+    "populatie": "solicitanți de azil",
+    "geografie": "romania",
+    "unitate": "altă unitate",
+    "concept": "flux (într-o perioadă)",
+    "sursa": "IGI-DAI",
+    "claritate": "clară"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:18:28.484Z",
+   "secunde_pe_item": 79,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-71be0de3b3": {
+   "sarcina": "A",
+   "set": "antrenament",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "referință legală"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:19:51.340Z",
+   "secunde_pe_item": 83,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-bb32674c22": {
+   "sarcina": "A",
+   "set": "calibrare",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "alt număr (pagină, cod, telefon)"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:22:17.044Z",
+   "secunde_pe_item": 146,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-707e854dba": {
+   "sarcina": "A",
+   "set": "calibrare",
+   "v": {
+    "raspuns": "Da",
+    "valoare": "165",
+    "an": "2024",
+    "perioada": "01.05.2024 – 31.12.2024",
+    "populatie": "migranți / străini în general",
+    "geografie": "Romania",
+    "unitate": "persoane",
+    "concept": "flux (într-o perioadă)",
+    "sursa": "IGI",
+    "claritate": "clară"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:23:14.780Z",
+   "secunde_pe_item": 58,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-2334c35326": {
+   "sarcina": "A",
+   "set": "calibrare",
+   "v": {
+    "raspuns": "Da",
+    "valoare": "82",
+    "an": "2025",
+    "populatie": "neclar",
+    "geografie": "Romania",
+    "unitate": "procent",
+    "concept": "rată / procent",
+    "sursa": "UNHCR – SEIS 2025",
+    "claritate": "clară"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:24:25.437Z",
+   "secunde_pe_item": 71,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-b787c79527": {
+   "sarcina": "A",
+   "set": "calibrare",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "alt număr (pagină, cod, telefon)"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:26:20.188Z",
+   "secunde_pe_item": 115,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-693a94af4a": {
+   "sarcina": "A",
+   "set": "calibrare",
+   "v": {
+    "raspuns": "Da",
+    "valoare": "85",
+    "an": "2025",
+    "populatie": "neclar",
+    "geografie": "Romania",
+    "unitate": "procent",
+    "concept": "rată / procent",
+    "sursa": "UNHCR – SEIS 2025",
+    "claritate": "clară"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:27:58.884Z",
+   "secunde_pe_item": 99,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-5e53f95eae": {
+   "sarcina": "A",
+   "set": "calibrare",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "alt număr (pagină, cod, telefon)"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "The numbers refer to page numbers and section numbering in the table of contents, not statistical data about a relevant population.",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:28:26.620Z",
+   "secunde_pe_item": 28,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-8cc2fb0002": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "alt număr (pagină, cod, telefon)"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:28:45.452Z",
+   "secunde_pe_item": 19,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-e2a0682396": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "alt număr (pagină, cod, telefon)"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "The numbers refer to pages and sections in the table of contents, not observed statistical data about a relevant population.",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:29:15.852Z",
+   "secunde_pe_item": 30,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-ebccd4e166": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "alt număr (pagină, cod, telefon)"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "The numbers represent page and section numbers in the table of contents, not actual statistical figures.",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:29:42.716Z",
+   "secunde_pe_item": 27,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-89b3f92f79": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "alt număr (pagină, cod, telefon)"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "The text describes a border management exercise. The numbers refer to dates, a page number and a legal regulation, not observed statistical figures about migrants.",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:30:14.372Z",
+   "secunde_pe_item": 32,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-f95fbc8a32": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "alt număr (pagină, cod, telefon)"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "The numbers refer to bibliographic references and publication dates, not observed statistical data about a relevant population.",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:30:43.716Z",
+   "secunde_pe_item": 29,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-94126e8d78": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Da",
+    "valoare": "50",
+    "populatie": "altă populație",
+    "geografie": "EU host countries",
+    "unitate": "procent",
+    "concept": "rată / procent",
+    "sursa": "FRA – Fleeing Ukraine Survey, 2023",
+    "claritate": "clară"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "The text reports an observed proportion of respondents experiencing difficulties covering everyday expenses.",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:32:05.285Z",
+   "secunde_pe_item": 82,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-9ef63c526d": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "alt număr (pagină, cod, telefon)"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "Although the text contains actual statistical figures, they concern teachers and teaching qualifications, not a relevant population or a comparison with migrants or refugees.",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:32:42.612Z",
+   "secunde_pe_item": 37,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-8c16f03f83": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "referință legală"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "The text describes legal provisions and accommodation rights for vulnerable beneficiaries. The numbers refer to legal articles, footnotes and dates, not observed statistical figures.",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:33:08.972Z",
+   "secunde_pe_item": 26,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-d2861e8ff0": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "țintă de politică fără date observate"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:33:28.412Z",
+   "secunde_pe_item": 19,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-1ea730b858": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nesigur"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:34:58.712Z",
+   "secunde_pe_item": 90,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-089cba817b": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "alt număr (pagină, cod, telefon)"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:35:17.548Z",
+   "secunde_pe_item": 19,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-6f2069a2f3": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "responsabilitate administrativă"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:35:37.204Z",
+   "secunde_pe_item": 20,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-7cc7d42d2e": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Da",
+    "valoare": "1",
+    "an": "2018",
+    "perioada": "Full year",
+    "populatie": "solicitanți de azil",
+    "geografie": "Romania",
+    "unitate": "cereri",
+    "concept": "flux (într-o perioadă)",
+    "sursa": "IGI-DAI, 5 March 2019",
+    "claritate": "clară"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "The text reports an observed number of asylum applications dismissed on the basis of the safe third country concept in 2018.",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:36:52.061Z",
+   "secunde_pe_item": 75,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-7b6e7c3ad2": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Da",
+    "valoare": "70",
+    "an": "2022",
+    "populatie": "altă populație",
+    "geografie": "EU-10",
+    "unitate": "procent",
+    "concept": "rată / procent",
+    "sursa": "FRA, Ukraine Survey 2022",
+    "claritate": "clară"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:37:47.852Z",
+   "secunde_pe_item": 56,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-520837ba37": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "alt număr (pagină, cod, telefon)"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:38:06.908Z",
+   "secunde_pe_item": 19,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-a1c334e926": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "alt număr (pagină, cod, telefon)"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "The text provides actual statistics about the general student population in Romania, but does not use them as a point of comparison with refugees, migrants or other relevant populations.",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:38:48.236Z",
+   "secunde_pe_item": 41,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-e8f6872834": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Da",
+    "valoare": "237",
+    "an": "2025",
+    "perioada": "Full year",
+    "populatie": "solicitanți de azil",
+    "geografie": "Romania",
+    "unitate": "cereri",
+    "concept": "flux (într-o perioadă)",
+    "sursa": "Romanian Border Police",
+    "claritate": "clară"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:39:47.437Z",
+   "secunde_pe_item": 59,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-35b7ef46b2": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "referință legală"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:40:15.972Z",
+   "secunde_pe_item": 29,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-48c7401bf4": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Da",
+    "valoare": "30",
+    "an": "2022",
+    "populatie": "altă populație",
+    "geografie": "Germany",
+    "unitate": "procent",
+    "concept": "rată / procent",
+    "sursa": "FRA – Fleeing Ukraine Survey",
+    "claritate": "clară"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:41:07.428Z",
+   "secunde_pe_item": 51,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-9460a38afe": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "alt număr (pagină, cod, telefon)"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:41:23.956Z",
+   "secunde_pe_item": 17,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-02b3d3c288": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "alt număr (pagină, cod, telefon)"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:41:43.532Z",
+   "secunde_pe_item": 20,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-068ec4b366": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Da",
+    "valoare": "24",
+    "an": "2022",
+    "populatie": "altă populație",
+    "geografie": "EU-10",
+    "unitate": "procent",
+    "concept": "rată / procent",
+    "sursa": "FRA – Ukraine Survey 2022",
+    "claritate": "clară"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:45:15.453Z",
+   "secunde_pe_item": 212,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-295e21a3b2": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Da",
+    "valoare": "26",
+    "an": "2024",
+    "perioada": "27 September 2024",
+    "populatie": "altă populație",
+    "geografie": "Bucharest, Romania",
+    "unitate": "persoane",
+    "concept": "flux (într-o perioadă)",
+    "sursa": "AIDA – Temporary Protection 2024",
+    "claritate": "clară"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:46:14.669Z",
+   "secunde_pe_item": 59,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-c1edf341c9": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Da",
+    "valoare": "174",
+    "an": "2024",
+    "perioada": "Full year",
+    "populatie": "solicitanți de azil",
+    "geografie": "Romania - Bulgaria",
+    "unitate": "altă unitate",
+    "concept": "flux (într-o perioadă)",
+    "sursa": "IGI",
+    "claritate": "clară"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:47:22.333Z",
+   "secunde_pe_item": 68,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-8fb3cc911b": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "țintă de politică fără date observate"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:47:42.757Z",
+   "secunde_pe_item": 20,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-183bff14c8": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Da",
+    "valoare": "30",
+    "an": "2023",
+    "populatie": "altă populație",
+    "geografie": "Romania",
+    "unitate": "procent",
+    "concept": "rată / procent",
+    "sursa": "UNHCR – Multi-Sector Needs Assessment 2023",
+    "claritate": "clară"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:48:52.229Z",
+   "secunde_pe_item": 69,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-7bf921a7a9": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "alt număr (pagină, cod, telefon)"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "The text describes refugee support needs and future coordination plans. The numbers refer to the reporting year and page number, not observed statistical data.",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:49:35.245Z",
+   "secunde_pe_item": 43,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-a60b02bdce": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "alt număr (pagină, cod, telefon)"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:49:51.436Z",
+   "secunde_pe_item": 16,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-591f3bc8c8": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Da",
+    "valoare": "34",
+    "an": "2022",
+    "populatie": "altă populație",
+    "geografie": "EU-10",
+    "unitate": "procent",
+    "concept": "rată / procent",
+    "sursa": "FRA – Ukraine Survey 2022",
+    "claritate": "clară"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:50:44.710Z",
+   "secunde_pe_item": 53,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-b05aea771e": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "alt număr (pagină, cod, telefon)"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:51:05.573Z",
+   "secunde_pe_item": 21,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-7b3d5e0b64": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "alt număr (pagină, cod, telefon)"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:51:19.677Z",
+   "secunde_pe_item": 14,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-2d7db835bb": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "alt număr (pagină, cod, telefon)"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:51:44.285Z",
+   "secunde_pe_item": 25,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-f7be04554d": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Da",
+    "valoare": "23",
+    "an": "2024",
+    "perioada": "28 August – 3 September 2024",
+    "populatie": "migranți / străini în general",
+    "geografie": "Romania",
+    "unitate": "persoane",
+    "concept": "flux (într-o perioadă)",
+    "sursa": "IGI",
+    "claritate": "clară"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:52:54.821Z",
+   "secunde_pe_item": 71,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-ce48b7c3ea": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "referință legală"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:53:09.757Z",
+   "secunde_pe_item": 15,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-a512df1b9c": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Da",
+    "valoare": "40",
+    "an": "2023",
+    "perioada": "School year 2022/2023",
+    "populatie": "altă populație",
+    "geografie": "Romania",
+    "unitate": "procent",
+    "concept": "rată / procent",
+    "sursa": "UNHCR – Multi-Sector Needs Assessment 2023",
+    "claritate": "clară"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:54:07.725Z",
+   "secunde_pe_item": 58,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-a4f73b1318": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "alt număr (pagină, cod, telefon)"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:54:30.533Z",
+   "secunde_pe_item": 23,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-2ce4d83897": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "alt număr (pagină, cod, telefon)"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:54:44.316Z",
+   "secunde_pe_item": 14,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-83f105a979": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Da",
+    "valoare": "88",
+    "an": "2022",
+    "populatie": "altă populație",
+    "geografie": "EU-10",
+    "unitate": "procent",
+    "concept": "rată / procent",
+    "sursa": "FRA – Ukraine Survey 2022",
+    "claritate": "clară"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:55:24.540Z",
+   "secunde_pe_item": 40,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-5c9831a5ad": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "alt număr (pagină, cod, telefon)"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:55:36.324Z",
+   "secunde_pe_item": 12,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-520730f7a3": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Da",
+    "valoare": "661",
+    "an": "2025",
+    "perioada": "Full year",
+    "populatie": "migranți / străini în general",
+    "geografie": "Romania",
+    "unitate": "persoane",
+    "concept": "flux (într-o perioadă)",
+    "sursa": "IGI",
+    "claritate": "clară"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:56:26.245Z",
+   "secunde_pe_item": 50,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-9ed29dd23e": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Da",
+    "valoare": "60",
+    "an": "2022",
+    "perioada": "At the time of the survey",
+    "populatie": "altă populație",
+    "geografie": "EU-10",
+    "unitate": "procent",
+    "concept": "rată / procent",
+    "sursa": "FRA – Ukraine Survey 2022",
+    "claritate": "clară"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:57:03.293Z",
+   "secunde_pe_item": 37,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-b634f17c3b": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nesigur"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:57:13.813Z",
+   "secunde_pe_item": 11,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-2791c616cb": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "alt număr (pagină, cod, telefon)"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:57:27.997Z",
+   "secunde_pe_item": 14,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-a609b6b509": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "alt număr (pagină, cod, telefon)"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:57:44.365Z",
+   "secunde_pe_item": 16,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-d8ff6ecdcc": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Da",
+    "valoare": "Approximately 60",
+    "an": "2022",
+    "perioada": "At the time of the survey",
+    "populatie": "altă populație",
+    "geografie": "EU-10",
+    "unitate": "procent",
+    "concept": "rată / procent",
+    "claritate": "clară"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:58:27.821Z",
+   "secunde_pe_item": 43,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-94e38a685d": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "alt număr (pagină, cod, telefon)"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:58:40.917Z",
+   "secunde_pe_item": 13,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-255664aafd": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "alt număr (pagină, cod, telefon)"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:58:55.821Z",
+   "secunde_pe_item": 15,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-ed92f593e3": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "referință legală"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:59:10.869Z",
+   "secunde_pe_item": 15,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-0e2d799882": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nesigur"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:59:14.364Z",
+   "secunde_pe_item": 3,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-acfa4b3207": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Da",
+    "valoare": "14",
+    "an": "2024",
+    "perioada": "2024",
+    "populatie": "altă populație",
+    "geografie": "Romania",
+    "unitate": "procent",
+    "concept": "rată / procent",
+    "sursa": "UNHCR – SEIS Romania 2024",
+    "claritate": "clară"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T20:59:46.566Z",
+   "secunde_pe_item": 32,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-5c37232c46": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "alt număr (pagină, cod, telefon)"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T21:00:00.237Z",
+   "secunde_pe_item": 14,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-b700b30875": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "alt număr (pagină, cod, telefon)"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "The text describes an individual law enforcement case involving a Turkish citizen. The numbers refer to his age, the date of the operation and the page number, rather than statistical findings about a relevant population.",
+   "blocat": true,
+   "t_trimis": "2026-12-07T21:00:20.197Z",
+   "secunde_pe_item": 20,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-f28b1109a8": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Da",
+    "valoare": "28",
+    "an": "2022",
+    "perioada": "At the time of the survey",
+    "populatie": "altă populație",
+    "geografie": "EU-10",
+    "unitate": "procent",
+    "concept": "rată / procent",
+    "sursa": "FRA – Ukraine Survey 2022",
+    "claritate": "clară"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T21:01:01.333Z",
+   "secunde_pe_item": 41,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-8b490b1059": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "țintă de politică fără date observate"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T21:01:15.077Z",
+   "secunde_pe_item": 14,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-921520a819": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Da",
+    "valoare": "66",
+    "an": "2022",
+    "perioada": "At the time of the survey",
+    "populatie": "altă populație",
+    "geografie": "EU-10",
+    "unitate": "procent",
+    "concept": "rată / procent",
+    "sursa": "FRA – Ukraine Survey 2022",
+    "claritate": "clară"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "The text reports an observed percentage of adult respondents living with their own or their partner's children, regardless of age.",
+   "blocat": true,
+   "t_trimis": "2026-12-07T21:01:56.261Z",
+   "secunde_pe_item": 41,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-7ba79622e4": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nesigur"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T21:02:00.157Z",
+   "secunde_pe_item": 4,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-1d5efa92a8": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Da",
+    "valoare": "43",
+    "an": "2022",
+    "perioada": "At the time of the survey",
+    "populatie": "altă populație",
+    "geografie": "EU-10",
+    "unitate": "procent",
+    "concept": "rată / procent",
+    "sursa": "FRA – Ukraine Survey 2022",
+    "claritate": "clară"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T21:02:37.069Z",
+   "secunde_pe_item": 37,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-28601dcec5": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Da",
+    "valoare": "66.4",
+    "an": "2017",
+    "perioada": "Full year",
+    "populatie": "solicitanți de azil",
+    "geografie": "Romania",
+    "unitate": "procent",
+    "concept": "rată / procent",
+    "claritate": "clară"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T21:03:17.189Z",
+   "secunde_pe_item": 40,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-d53f490143": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Da",
+    "valoare": "59",
+    "an": "2022",
+    "perioada": "After fleeing Ukraine, up to the survey",
+    "populatie": "altă populație",
+    "geografie": "EU-10",
+    "unitate": "procent",
+    "concept": "rată / procent",
+    "sursa": "FRA – Ukraine Survey 2022",
+    "claritate": "clară"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T21:03:56.149Z",
+   "secunde_pe_item": 39,
+   "versiune_ghid": "ghid-v1"
+  },
+  "A-e391420718": {
+   "sarcina": "A",
+   "set": "final",
+   "v": {
+    "raspuns": "Nu",
+    "motiv_nu": "alt număr (pagină, cod, telefon)"
+   },
+   "nesigur": false,
+   "ghid_neclar": false,
+   "note": "",
+   "blocat": true,
+   "t_trimis": "2026-12-07T21:04:19.934Z",
+   "secunde_pe_item": 24,
+   "versiune_ghid": "ghid-v1"
+  }
+ },
+ "modificat": "2026-12-09T18:18:53.324Z"
+}

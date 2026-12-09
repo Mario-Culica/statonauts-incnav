@@ -201,7 +201,7 @@ The menu groups the pages under **Results**, **Tools**, **Evidence** and **Metho
 
 #### Human Validation Lab (`validare/`, `pages/recodare.html`)
 - **What it shows:** independent coders work in separate profiles and cannot see the other coder's answers, the AI's codes or the score until they lock their own.
-- **What to look at:** the team-progress table. Two people coded tasks E, V and P blind; the 82 disagreements were settled at the source on 8 December 2026.
+- **What to look at:** the team-progress table. Two people coded tasks E, V and P blind; the 82 disagreements were settled at the source on 8 December 2026. A professor coded task A (are these statistics?) blind.
 - **Why it matters:** it turns "trust our AI-assisted coding" into a measured agreement.
 
 ### Method
@@ -257,6 +257,7 @@ The menu groups the pages under **Results**, **Tools**, **Evidence** and **Metho
 | Evidence | 333 records, each with URL, access date and status |
 | Human check of the D1–D7 coding | 42 items, 71% agreement, κ 0.63; one error corrected (42.5 → 45.8) |
 | Agreement between two blind human coders | D1–D7 71.4% (κ 0.65); per-statistic checks 55.6% (κ 0.50); pilot codes 56.0% (κ 0.49); all 82 disagreements adjudicated at source on 8–9 Dec 2026 |
+| Statistics checked by a professor (lab task A) | 66 sentences coded blind; the Data Use rule makes no false detections (2 of 2) but finds only 2 of 25 statements (8%), so its counts are lower bounds |
 | Small cells | 34 of 42 non-zero cells in the open asylum file are 1–4 people (protection flag) |
 | Uncertainty | about 80% from the indicator weights; the unknown codes move the score only between 42.1 and 55.4 |
 
