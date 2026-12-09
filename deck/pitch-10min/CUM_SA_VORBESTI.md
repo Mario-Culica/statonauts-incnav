@@ -117,9 +117,9 @@ Un singur număr: câți copii cu protecție temporară trăiesc în județul Ti
 
 **Spui:**
 
-> Back to our number, and its two doors. The same thirteen statistics, scored twice: through the Romanian door, a mayor sees forty-nine; through Luxembourg, an analyst sees sixty-six. The data are not missing. They leave the country before they reach home.
+> A second check, apart from our score: where do the numbers go? We took thirteen statistics and asked four questions twice, once at the Romanian door, once at Eurostat in Luxembourg. Published at all? Reusable? On time? Broken down? Averaged, a mayor at home gets forty-nine; an analyst in Luxembourg gets sixty-six. The data are not missing. They leave the country before they reach home.
 
-**Cum:** „Back to our number” ca pe o reîntoarcere. Arată bara portocalie pe 49, cea verde pe 66.
+**Cum:** Spune clar că e o a doua verificare, separată de 47.2, ca juriul să nu le confunde. La „Published at all? Reusable? On time? Broken down?” arată cele patru rânduri; la final arată rândul de jos: 49 portocaliu, 66 verde. Dacă întreabă de 100: la Eurostat, C2 e 100, dar contează 69, pentru că nu poate depăși C1 (ce nu e publicat nu poate fi reutilizabil).
 
 ### 11 · What survives the trip · 4:11–4:25 · vorbitorul 2
 
