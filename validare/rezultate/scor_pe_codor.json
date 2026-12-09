@@ -1,0 +1,263 @@
+{
+ "metoda": "Each variant goes through exactly the same steps as the published result:     final codes (tasks E, V, P) -> fisa_din_coduri_umane.py rules -> coding sheet -> score_coding_sheet_v2.py For \"A only\" every item takes A's code; for \"B only\" B's code; \"adjudicated\" is coduri_finale_umane.json as published (agreed codes, adjudicated decisions and the team's window corrections of 9 Dec 2026). Items a coder skipped keep the adjudicated code, and the script reports how many.",
+ "variante": {
+  "adjudecat": {
+   "RO": {
+    "score": 47.2,
+    "category": "low",
+    "indicators": {
+     "I1": 77.5,
+     "I2": 39.6,
+     "I3": 24.4
+    },
+    "components": {
+     "D1": 75.0,
+     "D2": 18.8,
+     "D3": 33.7,
+     "D4": 15.0,
+     "D5": 66.7,
+     "D6": 33.3,
+     "D7": 80.0
+    },
+    "bounds_for_unknowns": [
+     42.1,
+     55.4
+    ]
+   },
+   "BG": {
+    "score": 55.0,
+    "category": "high",
+    "indicators": {
+     "I1": 67.5,
+     "I2": 56.9,
+     "I3": 40.7
+    },
+    "components": {
+     "D1": 75.0,
+     "D2": 20.8,
+     "D3": 45.1,
+     "D4": 36.3,
+     "D5": 58.3,
+     "D6": 91.7,
+     "D7": 60.0
+    },
+    "bounds_for_unknowns": [
+     39.2,
+     72.4
+    ]
+   },
+   "PL": {
+    "score": 74.1,
+    "category": "high",
+    "indicators": {
+     "I1": 90.0,
+     "I2": 84.7,
+     "I3": 47.6
+    },
+    "components": {
+     "D1": 100.0,
+     "D2": 79.2,
+     "D3": 53.5,
+     "D4": 41.7,
+     "D5": 83.3,
+     "D6": 91.7,
+     "D7": 80.0
+    },
+    "bounds_for_unknowns": [
+     65.1,
+     83.1
+    ]
+   }
+  },
+  "doar_A": {
+   "RO": {
+    "score": 55.8,
+    "category": "high",
+    "indicators": {
+     "I1": 85.9,
+     "I2": 44.4,
+     "I3": 37.1
+    },
+    "components": {
+     "D1": 91.7,
+     "D2": 41.7,
+     "D3": 48.3,
+     "D4": 25.8,
+     "D5": 58.3,
+     "D6": 33.3,
+     "D7": 80.0
+    },
+    "bounds_for_unknowns": [
+     49.7,
+     61.9
+    ]
+   },
+   "BG": {
+    "score": 47.7,
+    "category": "low",
+    "indicators": {
+     "I1": 63.4,
+     "I2": 56.9,
+     "I3": 22.7
+    },
+    "components": {
+     "D1": 66.7,
+     "D2": 20.8,
+     "D3": 20.8,
+     "D4": 24.6,
+     "D5": 58.3,
+     "D6": 91.7,
+     "D7": 60.0
+    },
+    "bounds_for_unknowns": [
+     39.1,
+     56.3
+    ]
+   },
+   "PL": {
+    "score": 67.5,
+    "category": "high",
+    "indicators": {
+     "I1": 81.7,
+     "I2": 84.7,
+     "I3": 36.1
+    },
+    "components": {
+     "D1": 83.3,
+     "D2": 70.8,
+     "D3": 43.4,
+     "D4": 28.8,
+     "D5": 91.7,
+     "D6": 91.7,
+     "D7": 80.0
+    },
+    "bounds_for_unknowns": [
+     55.0,
+     82.0
+    ]
+   },
+   "itemi_fara_raspuns_pastrati_adjudecat": 1
+  },
+  "doar_B": {
+   "RO": {
+    "score": 49.2,
+    "category": "low",
+    "indicators": {
+     "I1": 77.5,
+     "I2": 45.8,
+     "I3": 24.4
+    },
+    "components": {
+     "D1": 75.0,
+     "D2": 29.2,
+     "D3": 33.7,
+     "D4": 15.0,
+     "D5": 75.0,
+     "D6": 33.3,
+     "D7": 80.0
+    },
+    "bounds_for_unknowns": [
+     44.0,
+     57.3
+    ]
+   },
+   "BG": {
+    "score": 49.1,
+    "category": "low",
+    "indicators": {
+     "I1": 59.2,
+     "I2": 55.6,
+     "I3": 32.4
+    },
+    "components": {
+     "D1": 58.3,
+     "D2": 16.7,
+     "D3": 37.2,
+     "D4": 27.5,
+     "D5": 58.3,
+     "D6": 91.7,
+     "D7": 60.0
+    },
+    "bounds_for_unknowns": [
+     28.0,
+     73.7
+    ]
+   },
+   "PL": {
+    "score": 57.9,
+    "category": "high",
+    "indicators": {
+     "I1": 69.2,
+     "I2": 75.0,
+     "I3": 29.4
+    },
+    "components": {
+     "D1": 58.3,
+     "D2": 50.0,
+     "D3": 33.7,
+     "D4": 25.0,
+     "D5": 83.3,
+     "D6": 91.7,
+     "D7": 80.0
+    },
+    "bounds_for_unknowns": [
+     51.3,
+     64.6
+    ]
+   },
+   "itemi_fara_raspuns_pastrati_adjudecat": 1
+  }
+ },
+ "rezumat": {
+  "RO": {
+   "scoruri": {
+    "doar_A": 55.8,
+    "doar_B": 49.2,
+    "adjudecat": 47.2
+   },
+   "interval": [
+    47.2,
+    55.8
+   ],
+   "diferenta_maxima": 8.6,
+   "aceeasi_categorie": false,
+   "categorii": [
+    "high",
+    "low"
+   ]
+  },
+  "BG": {
+   "scoruri": {
+    "doar_A": 47.7,
+    "doar_B": 49.1,
+    "adjudecat": 55.0
+   },
+   "interval": [
+    47.7,
+    55.0
+   ],
+   "diferenta_maxima": 7.3,
+   "aceeasi_categorie": false,
+   "categorii": [
+    "high",
+    "low"
+   ]
+  },
+  "PL": {
+   "scoruri": {
+    "doar_A": 67.5,
+    "doar_B": 57.9,
+    "adjudecat": 74.1
+   },
+   "interval": [
+    57.9,
+    74.1
+   ],
+   "diferenta_maxima": 16.2,
+   "aceeasi_categorie": true,
+   "categorii": [
+    "high"
+   ]
+  }
+ }
+}

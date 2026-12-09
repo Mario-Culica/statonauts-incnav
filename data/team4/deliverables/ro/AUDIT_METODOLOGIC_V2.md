@@ -362,6 +362,42 @@ Rezultatele sunt raportate ca dovadă de sprijin pentru elementul „portal” d
 
 **Nefăcut:** nicio codare de doi oameni încă. Fiabilitatea între codori **nu e stabilită**. *Actualizare, 8 dec. 2026:* între timp, doi membri ai echipei au codat orb sarcinile E, V și P; acordul dintre ei e κ 0,65, 0,50 și 0,49, iar toate dezacordurile au fost adjudecate la sursă pe 8 decembrie 2026; scorurile folosesc codurile adjudecate (`VALIDARE_RAMASA.md`).
 
+### 9.1 Cât contează codorul, măsura de acord și ponderile (adăugat pe 9 dec. 2026)
+
+**Scorul cu codurile fiecărui codor în parte** (`validare/scor_pe_codor.py`, rezultat în `validare/rezultate/scor_pe_codor.json`). Același traseu ca rezultatul publicat (codurile finale ale sarcinilor E, V, P → `fisa_din_coduri_umane.py` → fișa de codare → scorer), rulat de trei ori. Scriptul verifică întâi că din codurile adjudecate iese exact fișa publicată.
+
+| Țara | Doar codorul A | Doar codorul B | Adjudecat (publicat) | Diferența | Categorii |
+|---|---|---|---|---|---|
+| România | 55,8 | 49,2 | 47,2 | 8,6 | ridicat, scăzut, scăzut |
+| Bulgaria | 47,7 | 49,1 | 55,0 | 7,3 | scăzut, scăzut, ridicat |
+| Polonia | 67,5 | 57,9 | 74,1 | 16,2 | ridicat în toate trei |
+
+- **Alegerea codorului mută scorul cu 7 până la 16 puncte, iar pentru România și Bulgaria poate schimba categoria.** Incertitudinea de codare e deci de același ordin cu cea din ponderi; rezultatul publicat se sprijină pe adjudecarea la sursă.
+- România: codorul A a creditat publicări naționale structurate pe care adjudecarea nu le-a păstrat (foaia de date deschise IGI pentru S3 și, după regula ferestrei de referință din 9 decembrie, S4) și a codat fișierul S1 ca acoperind toată populația; codorul B e aproape de rezultatul adjudecat. Din cei 23 de itemi ai României cu dezacord sau corecție, codul final e al lui B la 15, al lui A la 3 și al niciunuia la 5 (3 corecții de fereastră, 2 adjudecări).
+- Aceste diferențe nu sunt în intervalul Monte Carlo, care variază codurile necunoscute, dar ia codurile adjudecate ca date. Le raportăm aici, alături de el.
+- O recalculare anterioară pe adnotator din `raport_validare.json` (doar sarcina V, pe codurile dinainte de adjudecare) dădea România 41,6 și 42,2; cifrele de mai sus folosesc toate cele trei sarcini și traseul publicat și o înlocuiesc.
+
+**Măsurile de acord una lângă alta** (`validare/rezultate/raport_validare.json`, toate opțiunile, nominal):
+
+| Sarcina | Itemi | Acord brut | κ Cohen | AC1 Gwet | α Krippendorff |
+|---|---|---|---|---|---|
+| E · D1–D7, România | 42 | 71,4% | 0,65 | 0,68 | 0,65 |
+| V · verificările pe statistică | 108 | 55,6% | 0,50 | 0,53 | 0,49 |
+| P · Bulgaria și Polonia | 50 | 56,0% | 0,49 | 0,51 | 0,49 |
+
+AC1 e doar puțin peste κ, deci acordul moderat nu e un efect al categoriilor dezechilibrate (cazul pe care îl corectează AC1): cei doi codori chiar au citit diferit o parte din dovezi.
+
+**Ponderi mai apropiate de egalitate** (`rezultate_v2.json` → `ponderi_in_jurul_egalitatii`). Monte Carlo principal trage cele trei ponderi din Dirichlet(1), unde orice împărțire e la fel de probabilă ca treimile egale. Aceleași 20.000 de scenarii cu Dirichlet(α, α, α):
+
+| α | o pondere stă în (90%) | România: interval 90% | România: sub 50 | Bulgaria: sub 50 | Polonia: sub 50 |
+|---|---|---|---|---|---|
+| 1 (analiza principală) | 0,03–0,78 | 31,2–67,7 | 61% | 21% | 1% |
+| 2 | 0,08–0,66 | 34,7–62,4 | 63% | 16% | 0% |
+| 5 | 0,15–0,54 | 38,3–57,2 | 68% | 10% | 0% |
+| 10 | 0,20–0,48 | 40,6–54,7 | 72% | 7% | 0% |
+
+Pentru cine acceptă că cele trei întrebări contează cam la fel, România e „scăzut” în circa 7 scenarii din 10, nu în 6; intervalul trece totuși peste 50, pentru că rămân cele șase coduri necunoscute. Rezultatul principal rămâne α = 1.
+
 ## 10. Riscuri reziduale
 
 | Risc | Efect | Atenuare | Responsabil |
@@ -371,7 +407,7 @@ Rezultatele sunt raportate ca dovadă de sprijin pentru elementul „portal” d
 | v2.2 scade România cu 8 puncte | „schimbare târzie” | §4: o corecție de validitate, cu scenariul care a scos-o la iveală | echipa |
 | D5 și D7 la nivel de canal dau un reziduu de 29 la acoperire de 2% | credit prea mare pentru o acoperire neglijabilă | demonstrat și declarat (P6); scorul rămâne < 50 | — |
 | extragerea codurilor asistată de AI | „AI-ul a făcut codarea” | declarat peste tot; sarcina V | echipa |
-| acord moderat între cei doi codori (κ 0,49–0,65) | fiabilitate | sarcinile E, V, P, adjudecate | un codor extern |
+| acord moderat între cei doi codori (κ 0,49–0,65, AC1 0,51–0,68) | fiabilitate; doar cu codurile unui codor, România ar avea 49,2 sau 55,8 (§9.1) | sarcinile E, V, P, adjudecate la sursă; scorurile pe codor publicate | un codor extern |
 | benchmark-uri construite de noi | „autoconfirmare” | set de test independent, reguli înghețate, limite declarate | — |
 | ponderile explică 75–81% din varianță (România, Polonia) | arbitrar | Polonia e prima după 4 reguli de agregare | — |
 

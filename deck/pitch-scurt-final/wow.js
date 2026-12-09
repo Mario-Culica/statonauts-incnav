@@ -217,7 +217,7 @@
   (function () {
     var C = W.components, WT = { D1: 1 / 6, D7: 1 / 6, D2: 1 / 9, D5: 1 / 9, D6: 1 / 9, D3: 1 / 6, D4: 1 / 6 };
     var IND = { D1: 'I1', D7: 'I1', D2: 'I2', D5: 'I2', D6: 'I2', D3: 'I3', D4: 'I3' };
-    var CR = { D1: [1, 1, 0, 1, 1, 1], D2: [0.385, 0, 0, 0, 0, 0.75], D3: [0.5, 0.229, 0, 0.75, 0.021, 0.5], D4: [0.116, 0, 0, 0, 0, 0.75], D6: [1.5, 0.5, 0, 0, 0, 0] };
+    var CR = W.credits;  // from the adjudicated sheet via scripts/build_wow_data.py
     var ST = [
       { k: 'S1', n: 'Asylum applications', t: 'flow · monthly', st: 'Published, partly', cls: 'part', d: 'Open XLSX on data.gov.ro, CC BY, 14 days after each month, 24 of 24 months. It covers 38.5% of applicants; the full total is only in a press release.' },
       { k: 'S2', n: 'First-instance decisions', t: 'flow · quarterly', st: 'PDF only', cls: 'part', d: 'Only in the IGI annual evaluation, a PDF marked “Copyright”, about 105 days after the year ends. 1 of 8 quarters.' },
@@ -333,7 +333,7 @@
     };
     var s = svgEl('text', { x: x(W.score), y: 32, 'text-anchor': 'middle', class: 'su-big' }, sv); s.textContent = f1(W.score);
     box.appendChild(sv);
-    var F = [['How much each question counts', 0.9], ['Which statistics we check', 0.068], ['Which Eurostat comparisons count', 0.009], ['Half credit = 0.5', 0.007], ['Things we could not check', 0.001], ['Deadlines ± 5 days', 0], ['Tolerance for differences 2% / 5%', 0]];
+    var SB = W.sobol, F = [['How much each question counts', SB.ponderi], ['Things we could not check', SB.necunoscute], ['Which statistics we check', SB.selectia_statisticilor], ['Which Eurostat comparisons count', SB.selectia_verificarilor_D6], ['Half credit = 0.5', SB.cod_partial], ['Deadlines ± 5 days', SB.prag_intarziere], ['Tolerance for differences 2% / 5%', SB.toleranta_D6]];  // Sobol total effects, rezultate_v2.json via data.js
     var b2 = $('#suSobol'), Wb = 700, rh = 46, sv2 = svgEl('svg', { viewBox: '0 0 ' + Wb + ' ' + (F.length * rh + 6), width: '100%' }), LL = 330;
     F.forEach(function (f, i) {
       var y = i * rh + 6, t = svgEl('text', { x: LL - 14, y: y + 24, 'text-anchor': 'end', class: 'su-f' }, sv2); t.textContent = f[0];

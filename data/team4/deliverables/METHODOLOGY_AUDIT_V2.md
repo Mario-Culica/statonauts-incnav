@@ -362,6 +362,42 @@ The results are reported as supporting evidence for D7's "portal" element.
 
 **Not done:** no two-person coding yet. Inter-coder reliability is therefore **not established**. *Update, 8 Dec 2026:* two team members have since coded tasks E, V and P blind; agreement between them is κ 0.65, 0.50 and 0.49, and all disagreements were adjudicated at the source on 8 December 2026; the scores use the adjudicated codes (`OUTSTANDING_VALIDATION.md`).
 
+### 9.1 How much the coder, the agreement measure and the weights matter (added 9 Dec 2026)
+
+**Score with each coder's codes alone** (`validare/scor_pe_codor.py`, output `validare/rezultate/scor_pe_codor.json`). The same pipeline as the published result (final codes of tasks E, V, P → `fisa_din_coduri_umane.py` → coding sheet → scorer), run three times. The script first checks that the adjudicated codes rebuild the published sheet exactly.
+
+| Country | Coder A only | Coder B only | Adjudicated (published) | Spread | Categories |
+|---|---|---|---|---|---|
+| Romania | 55.8 | 49.2 | 47.2 | 8.6 | high, low, low |
+| Bulgaria | 47.7 | 49.1 | 55.0 | 7.3 | low, low, high |
+| Poland | 67.5 | 57.9 | 74.1 | 16.2 | high in all three |
+
+- **The choice of coder moves the score by 7 to 16 points, and for Romania and Bulgaria it can change the category.** Coding uncertainty is therefore of the same order as the uncertainty from the weights; the adjudication at the source is what the published result rests on.
+- Romania: coder A credited structured national releases that the adjudication did not keep (the IGI open-data sheet for S3 and, under the reference-window rule of 9 December, S4) and coded the S1 file as covering the whole population; coder B is close to the adjudicated result. Of the 23 Romanian items with a disagreement or a correction, the final code is B's in 15, A's in 3, and neither in 5 (3 window corrections, 2 adjudications).
+- These spreads are not in the Monte Carlo interval, which varies the unknown codes but takes the adjudicated codes as given. They are reported here, next to it.
+- An earlier per-annotator recomputation in `raport_validare.json` (task V only, on the codes before adjudication) gave Romania 41.6 and 42.2; the figures above use all three tasks and the published pipeline, and replace it.
+
+**Agreement measures side by side** (`validare/rezultate/raport_validare.json`, all options, nominal):
+
+| Task | Items | Raw agreement | Cohen's κ | Gwet's AC1 | Krippendorff's α |
+|---|---|---|---|---|---|
+| E · D1–D7, Romania | 42 | 71.4% | 0.65 | 0.68 | 0.65 |
+| V · per-statistic checks | 108 | 55.6% | 0.50 | 0.53 | 0.49 |
+| P · Bulgaria and Poland | 50 | 56.0% | 0.49 | 0.51 | 0.49 |
+
+AC1 is only slightly above κ, so the moderate agreement is not an artefact of skewed categories (the case AC1 corrects): the two coders genuinely read part of the evidence differently.
+
+**Weights closer to equal** (`rezultate_v2.json` → `ponderi_in_jurul_egalitatii`). The main Monte Carlo draws the three weights from Dirichlet(1), where any split is as likely as equal thirds. The same 20,000 scenarios with Dirichlet(α, α, α):
+
+| α | a weight lies in (90%) | Romania: 90% interval | Romania: share below 50 | Bulgaria: share below 50 | Poland: share below 50 |
+|---|---|---|---|---|---|
+| 1 (main analysis) | 0.03–0.78 | 31.2–67.7 | 61% | 21% | 1% |
+| 2 | 0.08–0.66 | 34.7–62.4 | 63% | 16% | 0% |
+| 5 | 0.15–0.54 | 38.3–57.2 | 68% | 10% | 0% |
+| 10 | 0.20–0.48 | 40.6–54.7 | 72% | 7% | 0% |
+
+For a reader who accepts that the three questions matter about equally, Romania is "low" in about 7 of 10 scenarios instead of 6; the interval still crosses 50, because the six unknown codes remain. The main result stays α = 1.
+
 ## 10. Residual risks
 
 | Risk | Effect | Mitigation | Owner |
@@ -371,7 +407,7 @@ The results are reported as supporting evidence for D7's "portal" element.
 | v2.2 lowers Romania by 8 points | "late change" | §4: a validity correction, with the scenario that exposed it | team |
 | Channel-level D5 and D7 give a residual 29 at 2% coverage | over-credit for negligible coverage | proved and stated (P6); score stays < 50 | — |
 | AI-assisted extraction of codes | "AI did the coding" | stated everywhere; task V | team |
-| moderate agreement between the two coders (κ 0.49–0.65) | reliability | tasks E, V, P, adjudicated | an external coder |
+| moderate agreement between the two coders (κ 0.49–0.65, AC1 0.51–0.68) | reliability; with one coder's codes alone Romania would score 49.2 or 55.8 (§9.1) | tasks E, V, P, adjudicated at source; per-coder scores published | an external coder |
 | Benchmarks built by us | "self-fulfilling" | independent test set, frozen rules, limits stated | — |
 | Weights drive 75–81% of the variance (Romania, Poland) | arbitrariness | Poland is first under 4 aggregation rules | — |
 

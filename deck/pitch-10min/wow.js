@@ -217,7 +217,7 @@
   (function () {
     var C = W.components, WT = { D1: 1 / 6, D7: 1 / 6, D2: 1 / 9, D5: 1 / 9, D6: 1 / 9, D3: 1 / 6, D4: 1 / 6 };
     var IND = { D1: 'I1', D7: 'I1', D2: 'I2', D5: 'I2', D6: 'I2', D3: 'I3', D4: 'I3' };
-    var CR = { D1: [1, 0.5, 0, 1, 1, 1], D2: [0.375, 0, 0, 0, 0, 0.75], D3: [0.5, 0.25, 0, 0.75, 0.0208, 0.5], D4: [0.15, 0, 0, 0, 0, 0.75], D6: [1.5, 0.5, 0, 0, 0, 0] };  // adjudicated codes of 08.12.2026 (coding_sheet_v2_RO_BG_PL_human_adjudicated.csv, unknown = 0.5); they add up to D1 75.0, D2 18.8, D3 33.7, D4 15.0
+    var CR = W.credits;  // per-statistic credits from the adjudicated sheet, written into data.js by scripts/build_wow_data.py
     var ST = [
       { k: 'S1', n: 'Asylum applications', t: 'flow · monthly', st: 'Published, partly', cls: 'part', d: 'Open XLSX on data.gov.ro, 14 days after each month, 24 of 24 months. Who it covers is not stated (in 2025 it held only Ukrainian applicants, 3.1%); the full total is only in a press release.' },
       { k: 'S2', n: 'First-instance decisions', t: 'flow · quarterly', st: 'PDF only', cls: 'part', d: 'Only in the IGI annual evaluation, a PDF marked “Copyright”, once a year; the release delay and how many decisions it covers are not stated.' },
@@ -232,7 +232,7 @@
     if (g) {
       g.innerHTML = ST.map(function (s, i) {
         return '<div class="bk ' + s.cls + '"><div class="bk-h"><span class="code">' + s.k + '</span><span class="chip">' + s.st + '</span></div><b>' + s.n + '</b><small>' + s.t + '</small><p>' + s.d + '</p>' +
-          '<div class="bk-p"><b class="count" data-to="' + pts[i].toFixed(2) + '" data-dec="1">0</b><span>of the 47.2 points</span></div></div>';
+          '<div class="bk-p"><b class="count" data-to="' + pts[i].toFixed(2) + '" data-dec="1">0</b><span>of the ' + f1(W.score) + ' points</span></div></div>';
       }).join('');
       $('#bkFoot').innerHTML = 'The rest comes from the release as a whole, a correct description and being easy to find: <b>' + f1(rel) + '</b> points. Total: ' + pts.map(function (p) { return f1(p); }).join(' + ') + ' + ' + f1(rel) + ' = <b>' + f1(W.score) + '</b>.';
     }
@@ -333,7 +333,7 @@
     };
     var s = svgEl('text', { x: x(W.score), y: 32, 'text-anchor': 'middle', class: 'su-big' }, sv); s.textContent = f1(W.score);
     box.appendChild(sv);
-    var F = [['How much each question counts', 0.809], ['Codes nobody could settle', 0.12], ['Which six statistics we chose', 0.063], ['Our 4 technical rules', 0.009]];  // Sobol total effects for Romania, rezultate_v2.json → sensibilitate_globala.tari.RO.ST_total
+    var SB = W.sobol, F = [['How much each question counts', SB.ponderi], ['Codes nobody could settle', SB.necunoscute], ['Which six statistics we chose', SB.selectia_statisticilor], ['Our 4 technical rules', SB.selectia_verificarilor_D6 + SB.cod_partial + SB.prag_intarziere + SB.toleranta_D6]];  // Sobol total effects, rezultate_v2.json via data.js
     var b2 = $('#suSobol'), Wb = 700, rh = 46, sv2 = svgEl('svg', { viewBox: '0 0 ' + Wb + ' ' + (F.length * rh + 6), width: '100%' }), LL = 330;
     F.forEach(function (f, i) {
       var y = i * rh + 6, t = svgEl('text', { x: LL - 14, y: y + 24, 'text-anchor': 'end', class: 'su-f' }, sv2); t.textContent = f[0];

@@ -596,5 +596,103 @@
    }
   },
   "nota": "Bulgaria și Polonia au coduri asistate de AI, verificate orb de doi oameni și adjudecate; diferențele nu includ incertitudinea de codare (validarea umană)."
+ },
+ "ponderi_in_jurul_egalitatii": {
+  "metoda": "aceleași scenarii ca Monte Carlo principal (praguri ±5, cod parțial 0,25–0,75, necunoscute 0–1), 20.000 pe țară, ponderi Dirichlet(α, α, α); α = 1 e analiza principală, α mai mare ține ponderile mai aproape de treimi egale; sămânța 20261209",
+  "alfa": {
+   "1": {
+    "RO": {
+     "interval_90": [
+      31.2,
+      67.7
+     ],
+     "P_sub_50": 0.61
+    },
+    "BG": {
+     "interval_90": [
+      44.3,
+      65.1
+     ],
+     "P_sub_50": 0.21
+    },
+    "PL": {
+     "interval_90": [
+      56.5,
+      87.4
+     ],
+     "P_sub_50": 0.01
+    }
+   },
+   "2": {
+    "RO": {
+     "interval_90": [
+      34.7,
+      62.4
+     ],
+     "P_sub_50": 0.63
+    },
+    "BG": {
+     "interval_90": [
+      46.3,
+      63.3
+     ],
+     "P_sub_50": 0.16
+    },
+    "PL": {
+     "interval_90": [
+      60.7,
+      85.2
+     ],
+     "P_sub_50": 0.0
+    }
+   },
+   "5": {
+    "RO": {
+     "interval_90": [
+      38.3,
+      57.2
+     ],
+     "P_sub_50": 0.68
+    },
+    "BG": {
+     "interval_90": [
+      48.5,
+      61.5
+     ],
+     "P_sub_50": 0.1
+    },
+    "PL": {
+     "interval_90": [
+      65.1,
+      82.3
+     ],
+     "P_sub_50": 0.0
+    }
+   },
+   "10": {
+    "RO": {
+     "interval_90": [
+      40.6,
+      54.7
+     ],
+     "P_sub_50": 0.72
+    },
+    "BG": {
+     "interval_90": [
+      49.3,
+      60.6
+     ],
+     "P_sub_50": 0.07
+    },
+    "PL": {
+     "interval_90": [
+      67.2,
+      80.7
+     ],
+     "P_sub_50": 0.0
+    }
+   }
+  },
+  "citire": "Analiza principală rămâne α = 1 (orice împărțire a ponderilor e la fel de probabilă). Variantele cu α mai mare arată cât de sigură e categoria pentru cine acceptă că cele trei întrebări contează cam la fel; sunt raportate alături, nu în loc."
  }
 }
