@@ -1,0 +1,141 @@
+{
+ "method": "Each of 20,000 scenarios draws the same methodological choices as the main Monte Carlo of methodology v2.2 (metodologie_v2.py, mc_once): lag thresholds shifted by U(-5, 5) days, D6 thresholds by U(-1, 1) (2 + b/2, 5 + b), 'partial' worth U(0.25, 0.75), indicator weights Dirichlet(1, 1, 1), and every unknown cell drawn U(0, 1). The scenario is applied to both dates at once, and an unknown cell present at both dates gets the same draw at both (paired), so the distribution is that of the change itself, not of two independent scores. Seed 20261209. Writes incertitudine_schimbare.json.",
+ "n": 20000,
+ "seed": 20261209,
+ "score": {
+  "past_90": [
+   26.9,
+   63.0
+  ],
+  "today_90": [
+   31.1,
+   67.9
+  ],
+  "change_median": 1.8,
+  "change_90": [
+   -8.9,
+   7.9
+  ],
+  "share_up": 0.606,
+  "share_down": 0.394
+ },
+ "D1": {
+  "past_90": [
+   50.8,
+   65.8
+  ],
+  "today_90": [
+   67.5,
+   82.5
+  ],
+  "change_median": 16.7,
+  "change_90": [
+   16.6,
+   16.7
+  ],
+  "share_up": 1.0,
+  "share_down": 0.0
+ },
+ "D2": {
+  "past_90": [
+   11.5,
+   26.6
+  ],
+  "today_90": [
+   11.5,
+   26.6
+  ],
+  "change_median": 0.0,
+  "change_90": [
+   0.0,
+   0.0
+  ],
+  "share_up": 0.0,
+  "share_down": 0.0
+ },
+ "D3": {
+  "past_90": [
+   11.4,
+   26.9
+  ],
+  "today_90": [
+   25.4,
+   47.1
+  ],
+  "change_median": 15.8,
+  "change_90": [
+   11.6,
+   24.0
+  ],
+  "share_up": 1.0,
+  "share_down": 0.0
+ },
+ "D4": {
+  "past_90": [
+   12.7,
+   17.4
+  ],
+  "today_90": [
+   12.7,
+   17.4
+  ],
+  "change_median": 0.0,
+  "change_90": [
+   0.0,
+   0.0
+  ],
+  "share_up": 0.0,
+  "share_down": 0.0
+ },
+ "D5": {
+  "past_90": [
+   59.2,
+   74.2
+  ],
+  "today_90": [
+   59.2,
+   74.2
+  ],
+  "change_median": 0.0,
+  "change_90": [
+   0.0,
+   0.0
+  ],
+  "share_up": 0.0,
+  "share_down": 0.0
+ },
+ "D6": {
+  "past_90": [
+   75.0,
+   75.0
+  ],
+  "today_90": [
+   33.3,
+   33.3
+  ],
+  "change_median": -41.7,
+  "change_90": [
+   -41.7,
+   -41.7
+  ],
+  "share_up": 0.0,
+  "share_down": 1.0
+ },
+ "D7": {
+  "past_90": [
+   80.0,
+   80.0
+  ],
+  "today_90": [
+   80.0,
+   80.0
+  ],
+  "change_median": 0.0,
+  "change_90": [
+   0.0,
+   0.0
+  ],
+  "share_up": 0.0,
+  "share_down": 0.0
+ }
+}

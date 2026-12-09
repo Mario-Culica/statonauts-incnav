@@ -22,14 +22,76 @@
   ]
  },
  "changes": {
-  "statistic S1": "data.gov.ro, weekly PT/CA files (CC-BY-4.0): 21 of 24 months Nov 2022-Oct 2024 released by 24 Nov 2024 (Aug-Oct 2024 uploaded only in Jan 2025); median lag 23 days over Nov 2023-Oct 2024; same sheets and breakdowns as today",
-  "full_release S1": "IGI press releases: 2022 total 12,368 (17.01.2023), 2023 total 10,157 (26.01.2024), February 2024: 267 (13.03.2024), April 2024: 225 (13.05.2024), H1 2024: 1,312 (08.08.2024); quarterly cumulatives in 2023; top-5 citizenships given; monthly periods 2 of 24; median lag 19.5 days (26, 13, 13, 39) over Nov 2023-Oct 2024",
+  "statistic S1": "data.gov.ro, weekly PT/CA files (CC-BY-4.0): a month counts when every day of it is covered by files uploaded by 24 Nov 2024; 18 of 24 months (missing: Nov 2022, Dec 2022, Jul 2024, Aug 2024, Sep 2024, Oct 2024); lag of a month = upload of its last file minus month end, median 29.5 days over Nov 2023-Oct 2024; same sheets and breakdowns as today",
+  "full_release S1": "IGI press releases: 2022 total 12,368 (17.01.2023), 2023 total 10,157 (26.01.2024), February 2024: 267 (13.03.2024), April 2024: 225 (13.05.2024), H1 2024: 1,312 (08.08.2024); quarterly cumulatives in 2023; top citizenships named, coded 'no' as in today's adjudicated sheet; monthly periods 2 of 24; median lag 19.5 days (26, 13, 13, 39) over Nov 2023-Oct 2024",
   "statistic S2": "Analiza IGI 2023 (PDF posted 21.06.2024): 933 positive first-instance decisions (491 refugee, 442 subsidiary), by type only; 1 of 8 expected quarters; lag 173 days. The 2022 analysis (13.06.2023) gives no decisions",
   "statistic S4": "no stock of international-protection beneficiaries found for Nov 2022-Oct 2024: IGI posts searched (4 queries) and both annual analyses",
   "statistic S5": "data.gov.ro, PT sheet of the weekly files: permits issued, not the stock (as today)",
   "full_release S5": "stock only in the IGI annual analyses: 101,077 (end 2022, posted 13.06.2023) and 146,020 (end 2023, posted 21.06.2024); 2 of 24 months; lag 173 days for the one in Nov 2023-Oct 2024"
  },
  "past_2024_11_main": {
+  "components": {
+   "D1": 58.3,
+   "D2": 18.8,
+   "D3": 18.6,
+   "D4": 15.0,
+   "D5": 66.7,
+   "D6": 75.0,
+   "D7": 80.0
+  },
+  "indicators": {
+   "I1": 69.2,
+   "I2": 53.5,
+   "I3": 16.8
+  },
+  "score": 46.5,
+  "bounds_for_unknowns": [
+   42.0,
+   52.3
+  ]
+ },
+ "delta_main": {
+  "score": 0.7,
+  "D1": 16.7,
+  "D2": 0.0,
+  "D3": 15.1,
+  "D4": 0.0,
+  "D5": 0.0,
+  "D6": -41.7,
+  "D7": 0.0
+ },
+ "past_2024_11_like_for_like": {
+  "components": {
+   "D1": 58.3,
+   "D2": 18.8,
+   "D3": 22.2,
+   "D4": 15.0,
+   "D5": 66.7,
+   "D6": 75.0,
+   "D7": 80.0
+  },
+  "indicators": {
+   "I1": 69.2,
+   "I2": 53.5,
+   "I3": 18.6
+  },
+  "score": 47.1,
+  "bounds_for_unknowns": [
+   42.0,
+   54.9
+  ]
+ },
+ "delta_like_for_like": {
+  "score": 0.1,
+  "D1": 16.7,
+  "D2": 0.0,
+  "D3": 11.5,
+  "D4": 0.0,
+  "D5": 0.0,
+  "D6": -41.7,
+  "D7": 0.0
+ },
+ "past_2024_11_s5_2022_checked": {
   "components": {
    "D1": 58.3,
    "D2": 18.8,
@@ -46,46 +108,15 @@
   },
   "score": 48.4,
   "bounds_for_unknowns": [
-   44.2,
-   54.4
+   43.9,
+   54.2
   ]
  },
- "delta_main": {
+ "delta_s5_2022_checked": {
   "score": -1.2,
   "D1": 16.7,
   "D2": 0.0,
   "D3": 15.1,
-  "D4": 0.0,
-  "D5": 0.0,
-  "D6": -58.4,
-  "D7": 0.0
- },
- "past_2024_11_like_for_like": {
-  "components": {
-   "D1": 58.3,
-   "D2": 18.8,
-   "D3": 22.2,
-   "D4": 15.0,
-   "D5": 66.7,
-   "D6": 91.7,
-   "D7": 80.0
-  },
-  "indicators": {
-   "I1": 69.2,
-   "I2": 59.1,
-   "I3": 18.6
-  },
-  "score": 49.0,
-  "bounds_for_unknowns": [
-   44.2,
-   57.0
-  ]
- },
- "delta_like_for_like": {
-  "score": -1.8,
-  "D1": 16.7,
-  "D2": 0.0,
-  "D3": 11.5,
   "D4": 0.0,
   "D5": 0.0,
   "D6": -58.4,

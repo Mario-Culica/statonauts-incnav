@@ -310,23 +310,43 @@ The 30-country check above uses the automated screening score. For the three cou
 
 ### 9.6 Does the score detect change? Romania two years earlier
 
-A monitoring indicator must move when dissemination changes, and only then. We scored Romania again for a reference date exactly two years earlier, **24 November 2024** (window November 2022 – October 2024), with the same codebook, the same scorer and the same conventions as today (`analysis/v2/trecut/build_past_sheet.py`; result in `comparatie_2024_2026.json`).
+A monitoring indicator must move when dissemination changes, and only where it changes. We scored Romania again for a reference date exactly two years earlier, **24 November 2024** (window November 2022 – October 2024), with the same codebook, the same scorer and the same conventions as today (`analysis/v2/trecut/`).
 
-**How the past was reconstructed.** Every change rests on a dated public source: the upload date of each IGI file on data.gov.ro (portal API), the posting date of each IGI press release and annual analysis (the IGI website's own API), and Eurostat's current values for 2022 and 2023. Applying the timeliness rule to today's window reproduces today's codes exactly (24 of 24 months, median lag 14 days), so the rule is applied as it was. Items we cannot date for the earlier window (metadata, findability, the INS table for stateless persons, licences and coverage) keep today's code.
+**How the past was reconstructed.** Every change rests on a dated public source:
+- the upload date of each IGI file on data.gov.ro, from the portal catalogue (139 weekly and monthly periods);
+- the posting date of each IGI press release and annual analysis, from the IGI website's own API;
+- Eurostat's current values for 2022 and 2023.
 
-| | Nov 2024 | Nov 2026 | Change | What changed in the sources |
-|---|---|---|---|---|
-| **Score** | **48.4** | **47.2** | −1.2 | none in the category: "low" both times |
-| D1 Availability | 58.3 | 75.0 | +16.7 | the stock of international-protection beneficiaries (S4) is published for the first time (IGI press release, July 2026) |
-| D3 Timeliness | 18.6 | 33.7 | +15.1 | monthly files, every month on time; before, weekly files uploaded in batches, with August–October 2024 missing until January 2025 (21 of 24 months) |
-| D6 Coherence with Eurostat | 91.7 | 33.3 | −58.4 | before, IGI published decisions and the temporary-protection stock, and both matched Eurostat within 3.3%; for 2025 it publishes no decisions and only a cumulative count |
-| D2, D4, D5, D7 | same | same | 0 | same files, same sheets and breakdowns, same pages |
+A month counts as released only when every day of it is covered by files uploaded by the reference date. This rule reproduces today's adjudicated codes exactly (24 of 24 months, median lag 14 days) before it is applied to the past. Items we cannot date for the earlier window keep today's code: metadata, findability, the INS table for stateless persons, licences and coverage. Where today's adjudicated sheet made a coding choice, the past follows it. A press release naming the top countries of origin is coded "no" for citizenship, and a cumulative count of permits issued is not compared with an end-of-year stock.
 
-With the S2 lag left unknown, as it is today, the past score is 49.0 instead of 48.4; nothing else changes.
+| | Nov 2024 | Nov 2026 | Change | 90% range of the change | Why |
+|---|---|---|---|---|---|
+| **Score** | **46.5** | **47.2** | **+0.7** | −8.9 to +7.9 | opposite moves underneath cancel out |
+| D1 Availability | 58.3 | 75.0 | +16.7 | +16.6 to +16.7 | the stock of international-protection beneficiaries (S4) is published for the first time (IGI, July 2026); none was found for 2022–2024 |
+| D3 Timeliness | 18.6 | 33.7 | +15.1 | +11.6 to +24.0 | S4 published and on time (+12.5); the S2 lag is unknown today but was known, and slow, in 2024 (+3.6) |
+| D6 Coherence with Eurostat | 75.0 | 33.3 | −41.7 | −41.7 to −41.7 | in 2022–2023 IGI published asylum applications, decisions and a temporary-protection total, matching Eurostat within 3.3%; for 2025 it publishes no decisions and only a cumulative count |
+| D2, D4, D5, D7 | same | same | 0 | 0 | same files, same sheets and breakdowns, same pages |
 
-**What it shows.** The headline barely moved, but underneath it Romania gained availability and timeliness and lost coherence with Eurostat. Each move points to a dated change in what IGI published, and the components that did not change correspond to files and pages that did not change. A single overall index would have hidden this; the components show it.
+The 90% ranges come from 20,000 paired scenarios (`incertitudine_schimbare.py`). Each scenario uses the same variations as the main Monte Carlo: thresholds, the value of "partial", indicator weights and every unknown cell. It applies them to both dates at once.
 
-**Limits.** The past codes are AI-assisted from the dated sources and have not yet been checked by a person. Items without dated evidence are held at today's code, which can hide changes there. Eurostat values are those published today, after any revisions. Third-party files are kept in the private snapshot; `trecut/SURSE_trecut.csv` lists each with its URL, posting date and SHA-256 fingerprint.
+**What it shows.**
+- **The components detect change, and only where it happened.** D1, D3 and D6 move in the same direction in every scenario, and each move traces to a dated change in what IGI published. The four components whose sources did not change do not move.
+- **The headline does not.** The overall score is practically unchanged, and its change is smaller than the method's own uncertainty, because a real gain and a real loss cancel out. This is the strongest argument for reporting the components, not the single number.
+- **One real improvement is invisible.** IGI's data files did get more regular: 18 of 24 months were complete by the reference date then, against 24 of 24 now, and the median lag fell from 29.5 to 14 days. This does not show in D3:
+  - for S1, the credit is set by the press releases, because the share of applicants the files cover is still unknown;
+  - for S5, the files do not contain the stock at all.
+
+  Establishing S1's coverage would let this improvement count.
+
+**Variants.**
+- Leaving the S2 lag unknown in 2024, as it is today, gives 47.1.
+- Comparing the 2022 permit count with Eurostat's stock gives 48.4. That is the convention today's sheet applies to 2024 but not to 2025; the main variant uses the stricter one.
+
+**Limits.**
+- The past codes are AI-assisted from the dated sources and have not yet been checked by a person.
+- Items without dated evidence are held at today's code, which can hide changes there.
+- Eurostat values are those published today, after any revisions.
+- Third-party files are kept in the private snapshot; `trecut/SURSE_trecut.csv` lists each with its URL, posting date and SHA-256 fingerprint.
 
 ## 10. What Romania could do
 

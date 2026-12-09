@@ -3,8 +3,14 @@
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 47.2, after the source check of 3 December, the human check of 6 December and the full human adjudication of 8–9 December 2026.*
 
 ## 2026-12-09 · Romania two years earlier: does the score detect change? (no current score changed)
-- New: `analysis/v2/trecut/build_past_sheet.py` builds Romania's coding sheet for 24 Nov 2024 (window Nov 2022–Oct 2024) from dated public sources (data.gov.ro upload dates, IGI website post and PDF dates, Eurostat), scores it with the unchanged scorer and writes `comparatie_2024_2026.json`. The timeliness rule reproduces today's codes exactly before it is applied to the past.
-- Result: 48.4 in Nov 2024 against 47.2 today (49.0 if the S2 lag stays unknown, as today). D1 +16.7 (S4 stock published from 2026), D3 +15.1 (monthly files on time), D6 −58.4 (decisions and the TP stock no longer published); D2, D4, D5, D7 unchanged.
+- New: `analysis/v2/trecut/build_past_sheet.py` builds Romania's coding sheet for 24 Nov 2024 (window Nov 2022–Oct 2024) from dated public sources: the data.gov.ro catalogue (`weekly_calendar.py`), IGI website post and PDF dates, and Eurostat. It scores the sheet with the unchanged scorer and writes `comparatie_2024_2026.json`. The month-release rule reproduces today's codes exactly before it is applied to the past.
+- Result: 46.5 in Nov 2024 against 47.2 today. D1 +16.7 (S4 published from 2026), D3 +15.1 (S4 +12.5, S2 lag unknown today +3.6), D6 −41.7 (decisions and the TP total no longer published); D2, D4, D5, D7 unchanged. Variants: 47.1 with the S2 lag unknown, 48.4 if the 2022 permit count is compared with the stock.
+- `incertitudine_schimbare.py`: 20,000 paired scenarios (the main Monte Carlo's variations, applied to both dates, with shared draws for unknown cells). D1, D3 and D6 move the same way in every scenario; the score change has a 90% range of −8.9 to +7.9.
+- Revised the same day after a second review, before the first version was pushed:
+  - citizenship of the 2022–2024 press releases coded "no", as in today's adjudicated sheet (was "partial");
+  - the 2022 temporary-protection figure is a count of permits issued, so it is not comparable with the stock (as S5 2025 today);
+  - months counted only when complete;
+  - the D3 explanation corrected: the rise comes from S4, not from the monthly files, whose improvement the score does not capture while S1 coverage is unknown.
 - Past codes are AI-assisted and not yet human-checked; undated items keep today's code. Third-party files (two IGI analyses, six press releases) are in the private snapshot; `trecut/SURSE_trecut.csv` lists URL, posting date and SHA-256.
 - Added to `3_FULL_ANALYSIS_EN.md` §9.6, the jury handout, `JURY_DEFENCE.md` question 56, `FINAL_SCORING_MATRIX.md` 1.1, `JURY_GUIDE_SCORING_MAP.md` and the Methodology page (`#schimbare`).
 
