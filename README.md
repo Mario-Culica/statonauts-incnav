@@ -2,7 +2,9 @@
 
 Team **Statonauts** (Team 4), UNHCR Datathon 2026 “Counted in”. IncNav dimension: **Data Dissemination**. Pilot country: Romania.
 
-**The question:** can someone find out, from public sources, how many refugees, asylum seekers, beneficiaries of temporary protection and stateless persons live in a country, and how they live?
+**Jury: start with [`JURY_START.md`](JURY_START.md)** (the five deliverables, how to check the score in two minutes, where each hard question is answered).
+
+**The question:** can someone find out, from public sources, how many refugees, asylum seekers, beneficiaries of temporary protection and stateless persons live in a country, and do those statistics reach the public at home?
 
 ## The result
 

@@ -17,7 +17,9 @@ Secțiunile 1–6 specifică v1, baseline-ul. v2 schimbă doar ce auditul final 
 - Fiecare statistică poate avea `cov`, partea din populația ei pe care o acoperă publicarea structurată, și o publicare separată pentru toată populația, `full` (de exemplu un comunicat PDF).
 - Creditul pe proprietatea k e max(cov × q_k(structurat), q_k(completă)).
 - D1 = Σ max(cov, 1 dacă există o publicare completă) / 6.
-- România: S1 cov = 0,385 (foaia CA, 1.122 din 2.915 cereri); S5 cov = 0 (foaia PT numără permise, nu stocul).
+- România: S1 cov necunoscut (foaia CA nu spune pe cine acoperă; am măsurat 1.122 din 2.915 cereri, 38,5%); S5 cov = 0 (foaia PT numără permise, nu stocul).
+
+**Regula de codare pentru acoperire, licență și data publicării (adjudecarea din 8 dec. 2026).** Un cod înregistrează ce stabilește publicarea însăși, pagina ei de metadate sau intrarea din catalog. O pondere pe care o estimăm noi, comparând un fișier cu Eurostat, e o constatare, nu un cod: fișierul român de azil conține 1.122 din 2.915 cereri (38,5%, nov. 2024–oct. 2026; 37 din 1.185, adică 3,1%, în 2025), doar ucraineni, dar nu spune pe cine acoperă, deci acoperirea lui e codată necunoscută (0,5, limite 0–1). La fel licența S1 (catalogul și pagina fișierului nu concordă) și data publicării și regularitatea S2 (data creării PDF-ului nu e o dată de publicare). Cu estimările noastre în loc (acoperirea S1 0,385 și licență deschisă; S2 acoperire completă, circa 105 zile, 1 din 8 trimestre), România are 48,4; fiecare schimbare singură dă 46,8–49,2. Categoria nu se schimbă.
 
 **Pragurile de actualitate din v2.2.**
 - Pragurile de întârziere sunt 1, 2 și 3 întârzieri de bază D, unde D = 30 de zile pentru statisticile lunare, 45 pentru cele trimestriale și 90 pentru cele anuale.
@@ -27,7 +29,7 @@ Secțiunile 1–6 specifică v1, baseline-ul. v2 schimbă doar ce auditul final 
 
 | Componentă | Definiția v2 | Scala de codare | Schimbarea față de v1 |
 |---|---|---|---|
-| D1 | statistici cu o publicare națională / 6 (× acoperire în v2.2) | 1 / 0 pe statistică | regula scrisă explicit: capacitatea de producție (datele trimise la Eurostat) nu se numără |
+| D1 | Σ acoperirea publicării naționale (o publicare pentru toată populația contează 1; necunoscut 0,5) / 6 | acoperire 0–1 pe statistică | regula scrisă explicit: capacitatea de producție (datele trimise la Eurostat) nu se numără |
 | D2 | Σ (format + licență) / 2 / 6 | format: 1 structurat (CSV, XLSX, API), 0 PDF sau text web; licență: 1 licență deschisă declarată, 0 niciuna („Copyright” = 0) | completitudinea eliminată; licența adăugată (din D5) |
 | D3 | Σ (0,5 × întârziere + 0,5 × regularitate) / 6 | întârziere: ≤ D zile 1, ≤ 2D ⅔, ≤ 3D ⅓, altfel 0 (D = 30 lunar, 45 trimestrial, 90 anual); regularitatea: ponderea perioadelor cerute (UE: S1, S3, S5 lunar; S2 trimestrial; S4, S6 anual) cu o publicare națională, nov. 2024–oct. 2026; nicio publicare în fereastră = 0 | pe statistică, nu pe o singură serie; plafonul D3 ≤ D1 eliminat (nu mai e necesar) |
 | D4 | Σ (defalcări aplicabile publicate / defalcări aplicabile) / 6 | da 1, parțial 0,5 (clase de vârstă nestandard), nu 0, nu se aplică (cetățenia la apatrizi și la protecția temporară doar pentru Ucraina) | pe statistică, nu un cod pe țară; orice format |
@@ -90,8 +92,8 @@ Codurile vin din `analysis/v2/coduri_v2.json`, rezultatele din `analysis/v2/rezu
 
 | Statistica | Publicată | Publicarea structurată | Acoperire (cov) | Publicarea pentru toată populația |
 |---|---|---|---|---|
-| S1 cereri | da | foaia CA, data.gov.ro, XLSX, CC-BY-4.0; întârziere mediană 14 zile; 24 din 24 de luni | 0,385 | comunicatul IGI din 20.01.2026 (doar totalul, fără licență, întârziere 20 de zile, fără serie) |
-| S2 decizii | da | niciuna: doar PDF-ul Evaluării IGI 2024, la ≈105 zile după an, 1 din 8 trimestre, „Copyright” | 1 (PDF) | — |
+| S1 cereri | da | foaia CA, data.gov.ro, XLSX, CC-BY-4.0 în catalog (licență codată necunoscută); întârziere mediană 14 zile; 24 din 24 de luni | necunoscut (măsurat 0,385) | comunicatul IGI din 20.01.2026 (doar totalul, fără licență, întârziere 20 de zile, fără serie) |
+| S2 decizii | da | niciuna: doar PDF-ul Evaluării IGI 2024 (creat la ≈105 zile după an; data publicării și regularitatea neconfirmate, codate necunoscute), „Copyright” | necunoscut | — |
 | S3 cereri în curs | nu (produsă, trimisă la Eurostat) | — | — | — |
 | S4 stocul de protecție | da | niciuna: o singură cifră (4.634 de beneficiari) într-un comunicat IGI din 17.07.2026, întârziere 10 zile, 1 din 2 ani, fără licență, fără dezagregări | 1 (comunicat) | — |
 | S5 protecție temporară | da | foaia PT, XLSX, CC-BY-4.0, întârziere 14 zile; numără permisele emise (un flux), nu stocul | 0 | stocul doar în PDF-ul Evaluării IGI 2024 (întârziere ≈105 zile, 1 din 24 de luni) |

@@ -15,7 +15,7 @@
 | Indicator · componentă | Numărător / numitor | România |
 |---|---|---|
 | **I1 Disponibilitate și găsire** | media D1, D7 | **77,5** |
-| D1 Disponibilitate | statistici cu o publicare națională / 6 | 75,0 |
+| D1 Disponibilitate | Σ acoperirea publicării naționale (o publicare pentru toată populația contează 1; necunoscut 0,5) / 6 | 75,0 |
 | D7 Găsibilitate | 5 elemente: linkuri, portal, calendar, site stabil, portal stabil (neutru instituțional) | 80,0 |
 | **I2 Format deschis și documentat** | media D2, D5, D6 | **39,6** |
 | D2 Format și licență | Σ acoperire × (structurat + licență deschisă) / 2 / 6 | 18,8 |
@@ -25,11 +25,11 @@
 | D3 Actualitate | Σ acoperire × (0,5 întârziere + 0,5 regularitate), praguri pe periodicitate (30/45/90 de zile) / 6 | 33,7 |
 | D4 Dezagregare | Σ acoperire × ponderea defalcărilor aplicabile (sex, vârstă, cetățenie, localizare, dizabilitate) / 6, plus semnalul de risc pentru celulele mici | 15,0 + semnal |
 
-**Limite:** codurile v2 pe statistică au fost extrase cu asistență AI din fișierele arhivate; doi oameni le-au codat orb (κ 0,50 între ei; 0,65 la codurile D1–D7), iar dezacordurile au fost adjudecate la sursă pe 8 dec. 2026. Șase coduri rămân necunoscute: licența la S1 și S6, întârzierea la S2 și S6, acoperirea la S1 și S2 (limite 42,1–55,4). Valabil la 24 nov.–3 dec. 2026. Detalii: `METHODOLOGY_AUDIT_V2.md`.
+**Limite:** codurile v2 pe statistică au fost extrase cu asistență AI din fișierele arhivate; doi oameni le-au codat orb (κ 0,50 între ei; 0,65 la codurile D1–D7), iar dezacordurile au fost adjudecate la sursă pe 8 dec. 2026. Șase coduri rămân necunoscute: licența la S1 și S6, întârzierea la S2 și S6, acoperirea la S1 și S2 (limite 42,1–55,4). Valabil la 24 nov.–9 dec. 2026. Detalii: `METHODOLOGY_AUDIT_V2.md`.
 
-**Rezultatul României (test exploratoriu al metodei, nu o evaluare IncNav oficială sau un clasament): 47,2 din 100, „scăzut”** (interval 90%: 31,3–67,6; „ridicat” sau mai bine în 7% din 20.000 de simulări). **Încredere: medie.**
+**Rezultatul României (test exploratoriu al metodei, nu o evaluare IncNav oficială sau un clasament): 47,2 din 100, „scăzut”** (interval 90%: 31,3–67,6; „ridicat” sau mai bine în 38% din 20.000 de simulări; cu cele trei întrebări ponderate aproximativ egal, 28%, interval 40,6–54,7). **Încredere: medie.**
 
-- **Ce îl trage în jos:** deciziile sunt publicate o dată în 8 trimestre cerute, ca PDF, la circa 105 zile după an. Apatrizii apar o dată pe an în INS TEMPO (POP105B), fără o dată de publicare sau o licență confirmate. Fișierul structurat de azil acoperă 38,5% din solicitanți; cel de protecție temporară numără permise, nu stocul.
+- **Ce îl trage în jos:** deciziile apar doar într-un PDF anual (data publicării și regularitatea nu sunt confirmate, codate necunoscute). Apatrizii apar o dată pe an în INS TEMPO (POP105B), fără o dată de publicare sau o licență confirmate. Fișierul structurat de azil nu spune pe cine acoperă (în 2025: 37 din 1.185 de cereri, 3,1%, doar ucraineni; codat necunoscut); cel de protecție temporară numără permise, nu stocul.
 - **Dovezi-cheie:** fișierul deschis de azil acoperă doar ucrainenii, fără să o spună; protecția temporară e „cumulat” la IGI și „stoc” la Eurostat; apatrizi: 61 (recensământ) față de 297 (INS către Eurostat).
 - **Diagnostic:** canalul național 49, cel internațional 66; UNHCR Microdata Library are 16 seturi de anchetă despre România (2022–2024, acces licențiat), niciunul de la o instituție publică română; 0 din 8 statistici publicate național (din 13 în diagnostic) în ucraineană sau engleză.
 - **Test de transferabilitate (asistat de AI, verificat orb de doi oameni și adjudecat):** Bulgaria 55,0, Polonia 74,1; Polonia e peste ambele, iar Bulgaria e înaintea României, dar nu sigur (diferența −7,5, interval 90%: −17,6 până la 5,4).

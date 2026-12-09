@@ -149,7 +149,7 @@
 "Published": "Опубліковано",
 ": any national public release in the last 24 months.": ": будь-яка національна публікація за останні 24 місяці.",
 "Coverage": "Охоплення",
-": share of the statistic's population that the structured release covers (0.385 if it covers one citizenship only; 0 if it counts another concept).": ": частка населення показника, яку охоплює структурована публікація (0,385, якщо охоплено лише одне громадянство; 0, якщо рахується інше поняття).",
+": share of the statistic's population that the structured release covers (a share below 1 if the release states that it covers part; unknown if it does not say; 0 if it counts another concept). Code what the release states, not your own estimate.": ": частка населення показника, яку охоплює структурована публікація (частка менше 1, якщо публікація вказує, що охоплює лише частину; невідомо, якщо не вказує; 0, якщо рахується інше поняття). Кодуйте те, що вказує публікація, а не власну оцінку.",
 "Lag": "Затримка",
 ": days from the end of the period to the latest release.": ": днів від кінця періоду до останньої публікації.",
 "Regularity": "Регулярність",

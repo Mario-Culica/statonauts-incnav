@@ -56,7 +56,7 @@ S7, internally displaced persons, counts only where a country has them.
 **Four rules keep the score honest.**
 1. **One defect counts in one component only.** A wrong label lowers D5, not D2, D5 and D6 at once.
 2. **The denominator is always 6.** An unpublished statistic scores 0, as in ODIN (the Open Data Inventory). Publishing more can never lower the score.
-3. **A release is credited by the share of the population it covers.** A file covering 38.5% of applicants counts as 38.5% of a release.
+3. **A release is credited by the share of the population it covers.** A file covering 40% of applicants counts as 40% of a release.
 4. **Timeliness depends on periodicity.** The lag limits are 30, 45 and 90 days for monthly, quarterly and annual statistics, following EU Regulation 862/2007.
 
 **What we built on, and what we rejected.**

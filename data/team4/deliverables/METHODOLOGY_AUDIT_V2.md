@@ -75,6 +75,7 @@ N = 6, or 7 where S7 applies.
 - **S1:**
   - the structured CA sheet covers 1,122 of 2,915 applications (38.5%, Nov 2024–Oct 2026, Eurostat reference); it is effectively the Ukrainian applicants only;
   - the full population appears only in a press release (20.01.2026: 1,200 applications in 2025) with no series, no breakdowns and no open licence.
+  - after the adjudication of 8 Dec 2026 the sheet's coverage is coded unknown, because the sheet does not state whom it covers; the 38.5% is our finding (H1), not a code (rule and sensitivity in `CODEBOOK.md` §0).
 - **S5:**
   - the PT sheet counts permits issued per month (a flow), not the stock, so it covers 0% of S5;
   - the stock appears only in the IGI 2024 evaluation PDF (162,147, published 15.04.2025).
@@ -98,7 +99,7 @@ The two rules apply to different things.
 | figure differs from the reference | D6 | D5 |
 | not findable | D7 | D1 |
 
-- **Coverage is also availability, not a second defect.** A file covering 38.5% of applicants is 38.5% of a release for that statistic.
+- **Coverage is also availability, not a second defect.** A file covering 40% of applicants is 40% of a release for that statistic.
 
 ### 2.2 Point 2: D6 decomposed
 
@@ -397,6 +398,22 @@ AC1 is only slightly above κ, so the moderate agreement is not an artefact of s
 | 10 | 0.20–0.48 | 40.6–54.7 | 72% | 7% | 0% |
 
 For a reader who accepts that the three questions matter about equally, Romania is "low" in about 7 of 10 scenarios instead of 6; the interval still crosses 50, because the six unknown codes remain. The main result stays α = 1.
+
+### 9.2 What the bands mean: anchor profiles (added 9 Dec 2026)
+
+The bands (very low < 25 ≤ low < 50 ≤ high < 75 ≤ very high) are IncNav conventions, not calibrated thresholds. To show what they separate, `analysis/v2/profiluri_ancora.py` writes synthetic coding sheets for typical publishing practices and scores them with the published scorer (output `rezultate_profiluri_ancora.json`). The profiles come from the rules alone, not from Romania.
+
+| Profile (6 core statistics) | Score | Band |
+|---|---|---|
+| nothing published nationally (data sent to Eurostat only) | 0.0 | very low |
+| two of six statistics, in PDF reports, late and irregular, little metadata | 21.1 | very low |
+| all six, but only as PDF reports, late and irregular, no breakdowns | 37.5 | low |
+| all six as open structured files, late (within 2× the deadline), totals only | 64.6 | high |
+| all six as PDF reports, on time and regular, totals only, documented | 72.2 | high |
+| all six as open structured files, on time, totals only, documented | 83.3 | very high |
+| all six as open structured files, on time, with every breakdown, documented | 100.0 | very high |
+
+Read this way: **very low** means almost nothing reaches the public at home; **low** means the statistics exist nationally but mostly as late, irregular reports; **high** means all of them are published either on time or as open data; **very high** means open, structured, timely and documented. Romania (47.2) sits between the "late PDF reports" and the "timely PDF reports" profiles, which matches its mix: one open timely file, the rest in reports or unknown. The profiles also show a limit stated in §5: the arithmetic mean is compensatory, so a country with timely open totals and no breakdowns at all still reaches "very high" (83.3); the user measure U and the breakdown component D4 are reported beside the score for that reason.
 
 ## 10. Residual risks
 

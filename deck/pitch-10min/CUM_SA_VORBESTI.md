@@ -190,7 +190,7 @@ Un singur număr: câți copii cu protecție temporară trăiesc în județul Ti
 
 **Spui:**
 
-> A new country takes one person two and a half to four hours, with public sources only, a form and a guide, and a second person to check.
+> A first coding of a new country takes one person two and a half to four hours, with public sources only, a form and a guide; a second person then codes it blind and the differences are settled at the source.
 
 **Cum:** Scurt și sigur: „two and a half to four hours”.
 
@@ -265,7 +265,7 @@ Un singur număr: câți copii cu protecție temporară trăiesc în județul Ti
 |---|---|
 | Where do the component scores come from? | From a coding sheet: for each of the six statistics, is it published, in what format, how late, with which breakdowns, each code with a link to the evidence. Fixed rules turn the codes into 0–100; for example, 5 of 6 statistics are published, and one has unknown coverage, so availability is 75.0. |
 | Who checked the codes? | AI proposed them with a link to the evidence. Two of us then coded them all again, blind: the 42 component codes (71% agreement, κ 0.65), the 108 per-statistic codes of the three countries (56%, κ 0.50) and the 50 Bulgaria–Poland codes (56%, κ 0.49). Every disagreement was settled at the source on 8 December. That moved Romania from 45.8 to 47.2, Bulgaria from 43.0 to 55.0 and Poland from 68.3 to 74.1. |
-| Doesn't publishing more put people at risk? | Almost 44% of the 2025 applicants sit in groups of one to four. Hiding only the groups under five protects the same people and keeps 99% of the detail, so protection is not a reason to publish less. |
+| Doesn't publishing more put people at risk? | We estimate that about 44% of the 2025 applicants (90% interval 39–48%) sit in groups of one to four; it is an estimate, rebuilt from Eurostat tables rounded to 5. Hiding the groups under five keeps about 99% of the detail; that is primary suppression only, and a real release also needs secondary suppression so a hidden cell cannot be worked out from the totals. Protection is a reason to publish carefully, not to publish less. |
 | Why these weights and bands? | Equal weights, because weights are a value judgement; we tested 20,000 others and Romania stays below fifty in 62%. The bands are IncNav's: very low under 25, low 25 to 50, high 50 to 75, very high 75 and over. |
 | How do you know the system works? | On the cases we built it with, our checker named 24 of 24 real data problems; simply comparing numbers got one. It runs every day, and 31 countries are recomputed from Eurostat and UNHCR. |
 | Is this an official assessment? | No. It is a test of the method, as the brief asks. |

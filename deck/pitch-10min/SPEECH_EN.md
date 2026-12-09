@@ -51,7 +51,7 @@ One: the assistant answers the mayor: what data exist for Timiș? Every figure h
 And it is not only Romanian. Same Eurostat data: Romania forty-seven point two, Bulgaria fifty-five, Poland seventy-four. The difference is what each one publishes at home.
 
 ## 17 · Feasible
-A new country takes one person two and a half to four hours, with public sources only, a form and a guide, and a second person to check.
+A first coding of a new country takes one person two and a half to four hours, with public sources only, a form and a guide; a second person then codes it blind and the differences are settled at the source.
 
 ## 18 · Bonus
 The tools reach beyond dissemination. On Data Use in Romania, of twenty-four statistical statements in policy documents, only four name a public source.

@@ -49,6 +49,10 @@ jobs:
           python validare/aplica_adjudecare.py
           python validare/fisa_din_coduri_umane.py
           git diff --exit-code -- validare/rezultate/coduri_finale_umane.json validare/rezultate/adjudecare_rezultat.json data/team4/analysis/v2/coding_sheet_v2_RO_BG_PL_human_adjudicated.csv validare/rezultate/fisa_umana_schimbari.json
+      - name: Anchor profiles for the bands (rezultate_profiluri_ancora.json is reproduced)
+        run: |
+          python data/team4/analysis/v2/profiluri_ancora.py
+          git diff --exit-code -- data/team4/analysis/v2/rezultate_profiluri_ancora.json
       - name: Score with each coder's codes alone (validare/rezultate/scor_pe_codor.json is reproduced)
         run: |
           python validare/scor_pe_codor.py

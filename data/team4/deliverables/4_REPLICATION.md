@@ -124,7 +124,7 @@ Save every file that holds one of the statistics, and record its SHA-256 fingerp
 
 For each statistic, set `status` (published, produced_not_published, not_produced, …) and set `published` = 1 if any national public release exists in the last 24 months. A statistic that is sent to Eurostat but not released nationally is `produced_not_published`, with `published` = 0; in Romania this is S3.
 
-Then set `coverage_share`, the share of the statistic's population that the structured release covers: 1 if it covers everyone, 0.385 if the file covers only one citizenship (as for Romania S1, where the open file holds 1,122 of 2,915 applications), and 0 if it counts a different concept (Romania S5 counts permits issued, not the stock). If a separate release covers the full population, such as a PDF report or a press release, add a `full_release` row for it; in Romania, the asylum total appears in an IGI press release. Put the file and a one-line reason in `evidence`.
+Then set `coverage_share`, the share of the statistic's population that the structured release covers: 1 if it covers everyone, a share such as 0.4 if the release states that it covers only part of the population, `unknown` if it does not say whom it covers (as for Romania S1: the open file holds 1,122 of 2,915 applications, Ukrainians only, but does not state it; code what the release establishes, not your own estimate), and 0 if it counts a different concept (Romania S5 counts permits issued, not the stock). If a separate release covers the full population, such as a PDF report or a press release, add a `full_release` row for it; in Romania, the asylum total appears in an IGI press release. Put the file and a one-line reason in `evidence`.
 
 **D1** = 100 × Σ max(coverage_share, 1 if a full release exists) / 6. Romania: 5 of 6 statistics have a release, but the coverage of S2 stayed unknown (0.5), so D1 = 4.5 / 6 = 75.0.
 
@@ -156,7 +156,7 @@ For each published statistic, code the five breakdowns: `yes` or `protected` = 1
 | Sub-national location | NUTS 2/3 or equivalent | some regions or institutions | absent |
 | Disability | Washington Group short set or equivalent | any other disability variable | absent |
 
-**D4** = 100 × Σ credit(mean of the applicable breakdowns) / 6. Romania example: the asylum file has sex (1), age in non-standard classes (0.5) and nothing else, so its mean is 0.3, and because it covers 38.5% of applicants it earns 0.3 × 0.385 = 0.116. Romania's D4 is 15.0.
+**D4** = 100 × Σ credit(mean of the applicable breakdowns) / 6. Romania example: the asylum file has sex (1), age in non-standard classes (0.5) and nothing else, so its mean is 0.3, and because its coverage is coded unknown (0.5) it earns 0.3 × 0.5 = 0.15. Romania's D4 is 15.0.
 
 The **do-no-harm flag** stays outside the score: raise it if any published non-zero cell has 1–4 persons without rounding, suppression or aggregation, and note it. A breakdown withheld for confidentiality is coded `protected` and is never penalised, so a country is never pushed to publish risky tables. In Romania 81% of the non-zero cells in the asylum file hold 1–4 persons, so the flag is raised.
 
@@ -221,6 +221,21 @@ The Romania analysis used the following tests. Each was chosen for the kind of d
 Because eight tests were run, the Holm correction is applied across the whole family (H1 is post-hoc, because it was formulated after looking at the data): `analysis/statistica/teste_primare_holm.csv`.
 
 ## E. Known limits for replication
+
+### Outside the EU
+
+The method has been piloted only inside the EU (Romania, Bulgaria, Poland); outside it, only portal searches were run (`analysis/incnav_x/results/cautare_non_UE/`, Serbia and Ukraine). What changes for a country without Eurostat:
+
+| Part | In the EU | Outside the EU | What is lost |
+|---|---|---|---|
+| Core statistics S1–S6 (S7 where IDPs exist) | same | same; S7 applies more often | nothing |
+| D1, D2, D4, D5, D7 | national channels | the same national channels | nothing: none of them uses Eurostat |
+| D3 lag thresholds and periodicity | Reg. 862/2007 periodicities (monthly S1, S3, S5; quarterly S2; annual S4, S6) | the periodicity the producer declares, or annual by default (90 days), written in `periodicity` | comparability of timeliness between countries |
+| D6 reference | Eurostat | UNHCR Refugee Data Finder (annual, end-year stocks and yearly flows) | monthly checks; slots without a UNHCR figure are coded `not_checked` (unknown, with bounds) |
+| Diagnostic C1–C4 | Eurostat and UNHCR | UNHCR only | the second international channel |
+
+Without an external reference, our internal checks give false alarms (pilot §7), so for D6 use UNHCR's own country figures, not the national series checked against itself. A full non-EU pilot is the next step; until then, these rows are design choices, not tested results.
+
 
 Eurostat revises its data, so values may differ from ours after 24.11.2026. Some national websites block automated access (403/502); log each failure with a timestamp and retry from a browser. Partial codes and the correctness of metadata need judgement, so use two coders and report κ.
 

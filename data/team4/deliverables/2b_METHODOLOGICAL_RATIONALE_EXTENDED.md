@@ -27,7 +27,7 @@ Dissemination for displaced populations is therefore also about whether the publ
 
 1. **One defect, one component.** Each defect of a published release is scored once: format and licence in D2, lateness in D3, missing breakdowns in D4, a wrong label in D5, a differing figure in D6, findability in D7. Otherwise the Ukrainian-only sheet would be scored up to three times (D2, D5 and D6).
 2. **A fixed denominator, with unpublished = 0 on every property.** This is ODIN's hierarchical structure: properties of a release cannot exist without the release. It is one absence read on every property, not several penalties. The alternative, a denominator of published statistics only, is not monotone: on real data Bulgaria falls from 58.2 to 57.8 when it publishes one more statistic in PDF (`test_monotonie`).
-3. **Coverage.** Each release is credited by the share of the statistic's population it covers: credit = p · max(cov × q(structured), q(full)). A file that covers 38.5% of applicants is 38.5% of a release. Without this rule, an adversarial test country with perfect files for 2% of its population scored high.
+3. **Coverage.** Each release is credited by the share of the statistic's population it covers: credit = p · max(cov × q(structured), q(full)). A file that covers 40% of applicants is 40% of a release. Without this rule, an adversarial test country with perfect files for 2% of its population scored high.
 4. **Timeliness thresholds by periodicity (PRAG).** A single 30-day threshold is wrong for annual data. The base delay D is 30 days for monthly statistics (S1, S3, S5), 45 for quarterly (S2) and 90 for annual (S4, S6, S7). The thresholds are D, 2D and 3D. Outside the EU, the national programme sets the periodicity; if it sets none, it is annual.
 
 **S7 (IDPs).** S7 enters only where the country has IDPs (UNHCR or IDMC). The denominator becomes 7, and the score on the common core of 6 is reported for comparability. It does not apply to Romania, Bulgaria or Poland.
@@ -73,7 +73,7 @@ The datathon course (S. Fierăscu, *From Counting People to Making People Count*
 
 | Layer | Evidence (Romania pilot) | Verdict |
 |---|---|---|
-| T | format and licence is a weak component (D2 = 18.8): 3 of 6 statistics have a structured file, but the asylum file covers 38.5% of applicants and the temporary-protection file 0% of the stock; decisions are PDF only; intermittent 502 errors on the IGI site | holds back |
+| T | format and licence is a weak component (D2 = 18.8): 3 of 6 statistics have a structured file, but the asylum file does not state whom it covers (it holds Ukrainians only; coverage coded unknown) and the temporary-protection file covers 0% of the stock; decisions are PDF only; intermittent 502 errors on the IGI site | holds back |
 | S | the open-data asylum sheet covers Ukrainians only without saying so (20 of 22 months); the same temporary-protection figure is “cumulative” at IGI and a “stock” at Eurostat; stateless persons 61 vs 297 | **strongest** |
 | O | the National Statistical Programme 2025 sets the IGI goal as “transmission to Eurostat”, with only a press release for the public; no release calendar | **strong** |
 | L | open licence on data.gov.ro, but the IGI site states only “Copyright”; small cells published unprotected; 0 of 8 national statistics in Ukrainian or English | partial |

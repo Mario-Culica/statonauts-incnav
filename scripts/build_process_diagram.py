@@ -94,7 +94,7 @@ def build():
     # reproduction band
     yb = y
     parts.append(f'<rect x="{LEFT}" y="{yb}" width="{RIGHT - LEFT}" height="74" rx="9" fill="{SURFACE}" stroke="{LINE}" stroke-width="1.6"/>'
-                 f'<text font-size="15.5" fill="{INK}"><tspan x="{LEFT + 14}" y="{yb + 30}"><tspan font-weight="700">Reproduce: </tspan>'
+                 f'<text font-size="15.5" fill="{INK}"><tspan x="{LEFT + 14}" y="{yb + 30}"><tspan font-weight="700">Reproduce:</tspan>&#160;'
                  f'one script rebuilds every number from a fresh clone;</tspan>'
                  f'<tspan x="{LEFT + 14}" y="{yb + 54}">a browser page recomputes the scores and checks the file fingerprints</tspan></text>')
     # header and legend
