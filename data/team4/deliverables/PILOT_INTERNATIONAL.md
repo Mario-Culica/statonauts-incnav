@@ -1,8 +1,8 @@
 # International pilot: Bulgaria and Poland
 
-**Status: preliminary.** The Bulgaria and Poland codings were made **with AI assistance** (Claude), from official files downloaded and read on 28.11.2026. They are **not human codings**. A person must check them (Human Validation Lab, task P, or the cell table in `pages/pilot.html`) before they are reported as results. Romania's country-level coding is human; its per-statistic codes were extracted with AI assistance from those files and are also awaiting a two-person check (task V).
+**Status: checked by two people and adjudicated.** The Bulgaria and Poland codings were first made **with AI assistance** (Claude), from official files downloaded and read on 28.11.2026. Two team members then coded the 50 pilot items blind (Human Validation Lab, task P: 56.0% agreement, κ 0.49), and every disagreement was adjudicated at the source on 8 December 2026. Romania's per-statistic codes went through the same check (task V). The scores below use the adjudicated codes.
 
-**Result:** Bulgaria **43.0**, Poland **68.3**, Romania **45.8** (§3).
+**Result:** Bulgaria **55.0**, Poland **74.1**, Romania **47.2** (§3).
 
 **Goal:** test the scoring sheet's question 3.2, “can the approach reasonably be applied in other countries?”, by applying the unchanged codebook to two more countries.
 
@@ -25,27 +25,27 @@ No rule, threshold or weight was changed for the pilot.
 
 ## 3. Results
 
-Source: `analysis/v2/rezultate_v2.json`, written by `analysis/v2/metodologie_v2.py` from the codes in `analysis/v2/coduri_v2.json`. All three countries' per-statistic codes are AI-assisted; Bulgaria and Poland are preliminary. **None has been checked by two people yet.**
+Source: `analysis/v2/rezultate_v2.json`, written by `analysis/v2/metodologie_v2.py` from the codes in `analysis/v2/coduri_v2.json`. All three countries' per-statistic codes are AI-assisted; **All were then coded blind by two team members and adjudicated at the source on 8 December 2026.**
 
-| | Romania | Bulgaria (preliminary) | Poland (preliminary) |
+| | Romania | Bulgaria | Poland |
 |---|---|---|---|
-| D1 Availability | 83.3 | 50.0 | 83.3 |
-| D2 Format and licence | 18.9 | 16.7 | 62.5 |
-| D3 Timeliness (thresholds by periodicity) | 33.3 | 32.6 | 46.5 |
-| D4 Disaggregation | 14.4 | 20.0 | 41.7 |
-| D5 Metadata (present and correct) | 58.3 | 50.0 | 83.3 |
+| D1 Availability | 75.0 | 75.0 | 100.0 |
+| D2 Format and licence | 18.8 | 20.8 | 79.2 |
+| D3 Timeliness (thresholds by periodicity) | 33.7 | 45.1 | 53.5 |
+| D4 Disaggregation | 15.0 | 36.3 | 41.7 |
+| D5 Metadata (present and correct) | 66.7 | 58.3 | 83.3 |
 | D6 Coherence (6 fixed slots) | 33.3 | 91.7 | 91.7 |
-| D7 Findability (institution-neutral) | 70.0 | 50.0 | 80.0 |
-| **I1 Availability and findability** | 76.7 | 50.0 | 81.7 |
-| **I2 Open, documented format** | 36.8 | 52.8 | 79.2 |
-| **I3 Timeliness and detail** | 23.9 | 26.3 | 44.1 |
-| **Score (mean of 3 indicators)** | **45.8** | **43.0** | **68.3** |
-| 90% interval · P(≥ 50) | 29.8–66.3 · 0.34 | 32.1–51.3 · 0.11 | 52.0–80.4 · 0.97 |
-| bounds for unknown values | 44.0–47.7 | 42.1–44.0 | 64.2–72.5 |
-| unknown elements | S6 licence and lag | D6 check of S5 2024 | S4 and S5 timeliness, S6 licence, D6 check of S5 2024 |
+| D7 Findability (institution-neutral) | 80.0 | 60.0 | 80.0 |
+| **I1 Availability and findability** | 77.5 | 67.5 | 90.0 |
+| **I2 Open, documented format** | 39.6 | 56.9 | 84.7 |
+| **I3 Timeliness and detail** | 24.4 | 40.7 | 47.6 |
+| **Score (mean of 3 indicators)** | **47.2** | **55.0** | **74.1** |
+| 90% interval · P(≥ 50) | 31.3–67.6 · 0.38 | 44.0–65.2 · 0.78 | 56.6–87.6 · 0.99 |
+| bounds for unknown values | 42.1–55.4 | 39.2–72.4 | 65.1–83.1 |
+| unknown elements | 6: licence of S1 and S6, lag of S2 and S6, coverage of S1 and S2 | 21 (lags, licences and breakdowns of S3 and S5, the S5 2024 coherence check, two findability items) | 17 (lags of S3–S5, breakdowns of S3 and S4, the S5 2024 coherence check) |
 
 - **Why Romania is lowest:** its structured asylum file covers 38.5% of applicants, its temporary-protection file counts permits and not the stock, and decisions appear once in 8 quarters. The score credits each release by the share of the population it covers. Bulgaria's and Poland's structured releases cover their full populations.
-- **Paired differences** (20,000 common methodological scenarios): Poland − Romania 22.6 (90% interval 10.2 to 35.9), Poland − Bulgaria 25.3 (19.3 to 30.0), Romania − Bulgaria +2.8 (−10.3 to 18.6, positive in 58% of scenarios). Poland is above both other countries; Romania and Bulgaria are not ranked. These differences do not include coding uncertainty.
+- **Paired differences** (20,000 common methodological scenarios): Poland − Romania 26.5 (90% interval 15.2 to 39.3), Poland − Bulgaria 19.1 (8.8 to 27.6), Romania − Bulgaria −7.5 (−17.6 to 5.4, positive in 16% of scenarios). Poland is above both other countries; Bulgaria is ahead of Romania, but not firmly. These differences do not include coding uncertainty.
 - **S7 (IDPs)** does not apply to any of the three countries, so N = 6 for all.
 
 ## 4. What the pilot shows
@@ -65,7 +65,7 @@ Source: `analysis/v2/rezultate_v2.json`, written by `analysis/v2/metodologie_v2.
 
 ## 5. Limitations (stated, not hidden)
 
-- **AI-assisted coding:** two team members then coded the 50 pilot items blind (task P): 56.0% agreement, κ 0.49 (Bulgaria 77.8%, Poland 53.8%); the 22 disagreements await adjudication, so the pilot scores stay preliminary.
+- **AI-assisted coding:** two team members then coded the 50 pilot items blind (task P): 56.0% agreement, κ 0.49 (Bulgaria 77.8%, Poland 53.8%); the 22 disagreements were adjudicated at the source on 8 December 2026, and the pilot scores use the adjudicated codes.
 - **One extraction date** (28.11.2026). Bulgaria's portal returned HTTP 403 twice from our location and was coded “partial” (stable access), following the rule that a failed access is never coded 0 on its own.
 - **Timeliness evidence is thinner than for Romania:**
   - Bulgaria overwrites its files, so only one release lag (12 days) could be measured;

@@ -15,8 +15,8 @@
   var S = function (T) { var x = E.score(T); return { score: x.score, groups: x.groups, ind: x.ind }; };
   var OPTS = [
     { id: 'RO', name: 'Romania', kind: 'country', r: S(C.tari.RO) },
-    { id: 'BG', name: 'Bulgaria', kind: 'country', note: 'preliminary, AI-assisted codes', r: S(C.tari.BG) },
-    { id: 'PL', name: 'Poland', kind: 'country', note: 'preliminary, AI-assisted codes', r: S(C.tari.PL) },
+    { id: 'BG', name: 'Bulgaria', kind: 'country', note: 'AI-assisted codes, checked by two people', r: S(C.tari.BG) },
+    { id: 'PL', name: 'Poland', kind: 'country', note: 'AI-assisted codes, checked by two people', r: S(C.tari.PL) },
     { id: 'RO12', name: CL.r12, kind: 'scenario', r: S(E.applyFixes(C.tari.RO, all(12))) },
     { id: 'RO18', name: CL.r18, kind: 'scenario', r: S(E.applyFixes(C.tari.RO, all(18))) }
   ];

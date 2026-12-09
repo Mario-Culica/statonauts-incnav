@@ -9,7 +9,7 @@ Istoricul versiunilor (toate sunt păstrate; niciuna nu a fost ștearsă):
 | v1 | 24 nov. | 49,8 | media celor 7 componente, D3 plafonat la D1 | `team4-engine.js`, fiecare raport v1 |
 | v2 | 30 nov. | 45,7 | un defect = o componentă, 3 indicatori | CHANGELOG |
 | v2.1 | 1 dec. | 43,7 | D6 pe 6 locuri fixe; necunoscut = 0,5 | `METHODOLOGY_AUDIT_V2_1_arhiva.md` |
-| **v2.2** | 1 dec. | **45,8** | publicările ponderate cu acoperirea populației; praguri de întârziere pe periodicitate; regula S7 pentru persoanele strămutate intern | acest document |
+| **v2.2** | 1 dec. | **47,2** | publicările ponderate cu acoperirea populației; praguri de întârziere pe periodicitate; regula S7 pentru persoanele strămutate intern | acest document |
 
 **Cod și teste.**
 - Scripturi: `analysis/v2/metodologie_v2.py` (Python) și `team4-engine-v2.js` (browser). Ambele citesc `analysis/v2/coduri_v2.json`, iar `reproducere.html` verifică că dau rezultate identice.
@@ -85,7 +85,7 @@ Cele două reguli se aplică unor lucruri diferite.
 
 - **Disponibilitatea e obiectul, nu un defect printre altele.** D2–D4 sunt proprietăți *ale unei publicări*. Dacă nu există publicare, proprietățile nu există, deci valoarea lor e 0. E structura ierarhică D_k(s) = disponibilitate × acoperire × calitate_k, ca în ODIN (acoperire × deschidere).
   - Nu sunt patru penalizări pentru același defect. E o singură absență, citită pe fiecare proprietate care cere obiectul.
-- **Alternativa încalcă o proprietate necesară.** Un numitor condiționat (doar statisticile publicate) nu are imbricare. Pe date reale nu e monoton: Bulgaria scade de la 53,7 la 51,2 când publică încă o statistică în PDF (`test_monotonie`). Un indice în care a publica mai multe date scade scorul nu poate fi apărat în fața unui decident.
+- **Alternativa încalcă o proprietate necesară.** Un numitor condiționat (doar statisticile publicate) nu are imbricare. Pe date reale nu e monoton: Bulgaria scade de la 58,2 la 57,8 când publică încă o statistică în PDF (`test_monotonie`). Un indice în care a publica mai multe date scade scorul nu poate fi apărat în fața unui decident.
 - **Defectele unei publicări existente se numără fiecare o singură dată.**
 
 | Defect | Se numără doar în | Explicit nu se numără în |
@@ -174,7 +174,7 @@ Toate argumentele folosesc formulele din §2, cu o valoare fixă u ∈ [0, 1] pe
   4. Așadar, îmbunătățirea oricărui element nu scade niciodată scorul.
 - **Unde P2 nu se mai aplică (contraexemple, motivul pentru care acele variante au fost respinse):**
   - **(a) Imputarea dependentă de date (v2: necunoscut = media elementelor măsurate).** Un element nou, slab, scade valoarea imputată celorlalte. Găsit în 39 din 600 de țări de test aleatoare.
-  - **(b) Numitorul condiționat.** Adăugarea unei statistici slabe scade media. Caz real: Bulgaria, 53,7 → 51,2.
+  - **(b) Numitorul condiționat.** Adăugarea unei statistici slabe scade media. Caz real: Bulgaria, 58,2 → 57,8.
 - **P3 Invarianță la duplicare.**
   - D6 e o funcție de *mulțimea* locurilor fixe; o verificare repetată ajunge pe același loc și e ignorată.
   - Unitatea lui D1–D4 e statistica, nu fișierul, deci împărțirea unei publicări în mai multe fișiere nu schimbă nimic.
@@ -213,17 +213,17 @@ Toate argumentele folosesc formulele din §2, cu o valoare fixă u ∈ [0, 1] pe
 
 | | România | Bulgaria* | Polonia* |
 |---|---|---|---|
-| D1 · D2 · D3 · D4 | 83,3 · 18,9 · 33,3 · 14,4 | 50,0 · 16,7 · 32,6 · 20,0 | 83,3 · 62,5 · 46,5 · 41,7 |
+| D1 · D2 · D3 · D4 | 83,3 · 18,8 · 33,3 · 15,0 | 50,0 · 16,7 · 32,6 · 20,0 | 83,3 · 62,5 · 46,5 · 41,7 |
 | D5 · D6 · D7 | 58,3 · 33,3 · 50,0 | 50,0 · 91,7 · 50,0 | 83,3 · 91,7 · 80,0 |
-| I1 · I2 · I3 | 76,7 · 36,8 · 23,9 | 50,0 · 52,8 · 26,3 | 81,7 · 79,2 · 44,1 |
-| **Scorul v2.2** | **45,8** | **43,0** | **68,3** |
-| interval 90% (20.000 de extrageri) · P(≥ 50) | 29,8–66,3 · 0,34 | 32,1–51,3 · 0,11 | 52,0–80,4 · 0,97 |
-| limitele pentru necunoscute | 44,0–47,7 | 42,1–44,0 | 64,2–72,5 |
-| v2.1 · v1 | 43,7 · 49,8 | 43,0 · 53,4 | 68,3 · 76,5 |
+| I1 · I2 · I3 | 77,5 · 39,6 · 24,4 | 67,5 · 56,9 · 40,7 | 90,0 · 84,7 · 47,6 |
+| **Scorul v2.2** | **47,2** | **55,0** | **74,1** |
+| interval 90% (20.000 de extrageri) · P(≥ 50) | 31,3–67,6 · 0,38 | 44,0–65,2 · 0,78 | 56,6–87,6 · 0,99 |
+| limitele pentru necunoscute | 42,1–55,4 | 39,2–72,4 | 65,1–83,1 |
+| v2.1 · v1 | 43,7 · 49,8 | 55,0 · 53,4 | 74,1 · 76,5 |
 
-\* Coduri preliminare, asistate de AI. Și codurile pe statistică ale României sunt extrase cu asistență AI din fișierele arhivate. **Niciunul nu a fost încă verificat de doi oameni.**
+\* Coduri asistate de AI, verificate orb de doi oameni și adjudecate. Și codurile pe statistică ale României sunt extrase cu asistență AI din fișierele arhivate. **Toate au fost apoi codate orb de doi membri ai echipei și adjudecate la sursă pe 8 decembrie 2026.**
 
-**De ce a scăzut România de la 43,7 la 35,5** (înainte de verificarea surselor din 3 decembrie 2026, care a dus-o la 42,5, apoi la 45,8 după verificarea umană din 6 decembrie)**.**
+**De ce a scăzut România de la 43,7 la 35,5** (înainte de verificarea surselor din 3 decembrie 2026, care a dus-o la 42,5, apoi la 45,8 după verificarea umană din 6 decembrie și la 47,2 după adjudecarea umană completă din 8–9 decembrie)**.**
 - v2.1 credita foile CA și PT ca și cum ar acoperi tot S1 și tot S5. Nu le acoperă: 38,5%, respectiv 0% (§2).
 - Publicările structurate ale Bulgariei și Poloniei acoperă toată populația, deci scorurile lor nu se schimbă.
 - E corectarea unei erori de validitate, făcută după ce un scenariu adversarial a scos-o la iveală („fișiere perfecte pentru 2% din populație” ieșeau mari în v2.1). Nu e o ajustare.
@@ -232,15 +232,15 @@ Toate argumentele folosesc formulele din §2, cu o valoare fixă u ∈ [0, 1] pe
 
 | | Media | Interval 90% | P(diferență > 0) |
 |---|---|---|---|
-| România − Bulgaria | +2,8 | −10,3 până la 18,6 | 0,58 |
-| Polonia − România | 22,6 | 10,2 până la 35,9 | 1,00 |
-| Polonia − Bulgaria | 25,3 | 19,3 până la 30,0 | 1,00 |
+| România − Bulgaria | −7,5 | −17,6 până la 5,4 | 0,16 |
+| Polonia − România | 26,5 | 15,2 până la 39,3 | 1,00 |
+| Polonia − Bulgaria | 19,1 | 8,8 până la 27,6 | 1,00 |
 
 - Polonia e clar peste celelalte două țări.
 - România și Bulgaria sunt practic la egalitate (România e sub în 42% din scenarii); intervalul include 0, deci **nu le ordonăm**.
-- Incertitudinea de codare nu e inclusă: Bulgaria și Polonia sunt preliminare.
+- Incertitudinea de codare dincolo de codurile necunoscute nu e inclusă; toate trei țările folosesc codurile adjudecate.
 
-**Calea de politici (România, 18 propuneri):** 12 propuneri → 87,0; 14 → 93,4; toate 18 → 100. Calea completă: 48,6, 52,5, 55,0, 62,4, 71,7, 71,7, 75,1, 76,9, 79,9, 81,7, 83,4, 87,0, 92,5, 93,4, 97,0, 98,1, 98,1, 100,0.
+**Calea de politici (România, 18 propuneri):** 12 propuneri → 84,6; 14 → 92,9; toate 18 → 100. Calea completă: 49,0, 52,8, 55,3, 62,8, 71,9, 71,9, 75,2, 77,1, 79,6, 81,4, 81,4, 84,6, 92,0, 92,9, 96,5, 98,1, 98,1, 100,0.
 - Propunerea 2 (publicarea cererilor pentru toate cetățeniile) și propunerea 5 (publicarea stocului de protecție temporară, declarat ca stoc) ridică acoperirea la 1.
 - Eurostat primește deja deciziile, cererile în curs și protecția temporară pe cetățenie, sex și vârstă. Stocul de protecție (`migr_resvalid`) are doar cetățenia, deci sexul și vârsta ar fi acolo tabulări noi. Vârsta apatrizilor nu a fost verificată.
 
@@ -248,32 +248,32 @@ Toate argumentele folosesc formulele din §2, cu o valoare fixă u ∈ [0, 1] pe
 
 | | România | Bulgaria | Polonia |
 |---|---|---|---|
-| D1 condiționat de producție | 66,7 | 75,0 | 83,3 |
+| D1 condiționat de producție | 83,3 | 100,0 | 100,0 |
 | acoperirea întregii populații de către publicările structurate | 33,3 | 33,3 | 83,3 |
 
 ## 5. Agregare și sensibilitate globală
 
 | | Media celor 3 (principal) | Geometrică | Mazziotta–Pareto | Minimul |
 |---|---|---|---|---|
-| România | 45,8 | 38,9 | 34,9 | 23,9 |
-| Bulgaria | 43,0 | 41,1 | 39,7 | 26,3 |
-| Polonia | 68,3 | 65,8 | 64,0 | 44,1 |
+| România | 47,2 | 38,9 | 34,9 | 24,4 |
+| Bulgaria | 55,0 | 53,9 | 52,8 | 40,7 |
+| Polonia | 74,1 | 71,3 | 69,3 | 47,6 |
 
-- **Ordinea:** Polonia rămâne prima la orice regulă; România și Bulgaria își schimbă locul (România peste la media aritmetică, sub la celelalte trei), ceea ce confirmă că nu se pot ordona.
-- **Profilul neuniform al României:** I1 76,7 față de I3 23,9. De aceea, regulile care limitează compensarea scad cel mai mult România (Mazziotta–Pareto −10,4, față de −3,3 pentru Bulgaria). Media aritmetică rămâne rezultatul principal, pentru transparență, și e regula *cea mai favorabilă* României.
+- **Ordinea:** Polonia, Bulgaria, România la orice regulă.
+- **Profilul neuniform al României:** I1 77,5 față de I3 24,4. De aceea, regulile care limitează compensarea scad cel mai mult România (Mazziotta–Pareto −10,6, față de −2,2 pentru Bulgaria). Media aritmetică rămâne rezultatul principal, pentru transparență, și e regula *cea mai favorabilă* României.
 
 **Indicii Sobol de efect total** (N = 4.096 pe matrice):
 
 | Sursa | România | Bulgaria | Polonia |
 |---|---|---|---|
-| ponderile indicatorilor | 0,87 | 0,66 | 0,79 |
-| selecția statisticilor | 0,09 | 0,32 | 0,11 |
-| valoarea unui cod „parțial” | 0,01 | 0,02 | 0,03 |
-| valorile necunoscute | 0,02 | 0,01 | 0,07 |
-| selecția locurilor D6 | 0,01 | 0,01 | 0,00 |
+| ponderile indicatorilor | 0,81 | 0,26 | 0,75 |
+| selecția statisticilor | 0,06 | 0,06 | 0,02 |
+| valoarea unui cod „parțial” | 0,00 | 0,00 | 0,03 |
+| valorile necunoscute | 0,12 | 0,74 | 0,28 |
+| selecția locurilor D6 | 0,01 | 0,00 | 0,00 |
 | pragurile de întârziere · toleranța D6 | 0,00 | 0,00 | 0,00 |
 
-- Cea mai mare parte a incertitudinii e normativă (ponderile), mai ales pentru România, unde indicatorii sunt foarte depărtați între ei.
+- Pentru România și Polonia, cea mai mare parte a incertitudinii e normativă (ponderile), mai ales pentru România, unde indicatorii sunt foarte depărtați între ei. Pentru Bulgaria domină codurile necunoscute (0,74): multe dintre defalcările și întârzierile ei au rămas necunoscute după adjudecare.
 - Incertitudinea de codare e o sursă separată; doar validarea de doi oameni o poate măsura.
 
 ## 6. Benchmark-uri: setul de dezvoltare și setul de test independent
@@ -359,7 +359,7 @@ Rezultatele sunt raportate ca dovadă de sprijin pentru elementul „portal” d
 - Adjudecarea (`adjudecare.html`) merge doar după ce ambii codori au blocat. Răspunsurile originale rămân neschimbate.
 - Scriptul de analiză `calculeaza_validare.py` calculează κ, α, AC1, matricile de confuzie și precizia Wilson și recalculează scorul pe fiecare codor.
 
-**Nefăcut:** nicio codare de doi oameni încă. Fiabilitatea între codori **nu e stabilită**. *Actualizare, 8 dec. 2026:* între timp, doi membri ai echipei au codat orb sarcinile E, V și P; acordul dintre ei e κ 0,65, 0,50 și 0,49, iar dezacordurile așteaptă adjudecarea (`VALIDARE_RAMASA.md`).
+**Nefăcut:** nicio codare de doi oameni încă. Fiabilitatea între codori **nu e stabilită**. *Actualizare, 8 dec. 2026:* între timp, doi membri ai echipei au codat orb sarcinile E, V și P; acordul dintre ei e κ 0,65, 0,50 și 0,49, iar toate dezacordurile au fost adjudecate la sursă pe 8 decembrie 2026; scorurile folosesc codurile adjudecate (`VALIDARE_RAMASA.md`).
 
 ## 10. Riscuri reziduale
 
@@ -370,9 +370,9 @@ Rezultatele sunt raportate ca dovadă de sprijin pentru elementul „portal” d
 | v2.2 scade România cu 8 puncte | „schimbare târzie” | §4: o corecție de validitate, cu scenariul care a scos-o la iveală | echipa |
 | D5 și D7 la nivel de canal dau un reziduu de 29 la acoperire de 2% | credit prea mare pentru o acoperire neglijabilă | demonstrat și declarat (P6); scorul rămâne < 50 | — |
 | extragerea codurilor asistată de AI | „AI-ul a făcut codarea” | declarat peste tot; sarcina V | echipa |
-| Bulgaria și Polonia preliminare | transferabilitate | sarcina P | echipa |
+| acord moderat între cei doi codori (κ 0,49–0,65) | fiabilitate | sarcinile E, V, P, adjudecate | un codor extern |
 | benchmark-uri construite de noi | „autoconfirmare” | set de test independent, reguli înghețate, limite declarate | — |
-| ponderile explică 66–90% din varianță | arbitrar | Polonia e prima după 4 reguli de agregare | — |
+| ponderile explică 75–81% din varianță (România, Polonia) | arbitrar | Polonia e prima după 4 reguli de agregare | — |
 
 ## 11. Evaluarea adversarială finală pe subcriterii oficiale (punctul 14)
 

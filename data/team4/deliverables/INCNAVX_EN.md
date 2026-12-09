@@ -5,8 +5,10 @@
 *English translation of `INCNAVX.md`.*
 
 **What stays unchanged:**
-- The dimension's headline score stays the published one: **Romania 45.8**, Bulgaria 43.0, Poland 68.3.
+- The dimension's headline score stays the published one: **Romania 47.2**, Bulgaria 55.0, Poland 74.1.
 - IncNav-X does not replace it. It adds what a static score cannot see.
+
+> **Update, 9 December 2026 (human-adjudicated codes).** IncNav-X was rerun on the codes adjudicated by two team members (8–9 Dec 2026). Current values (`analysis/incnav_x/results/summary.json`): modelled access U — Romania 6.4, Bulgaria 11.2, Poland 30.9; SII — Romania 62.4% (bounds 62.4–79.2), Bulgaria 54.0% (54.0–89.0), Poland 47.5% (47.5–81.2); for all three countries the dominant bottleneck in the access chain is now timeliness (T); Romania's inclusion gap is 77.0 points. Digital twin, medium budget: the access-optimal plan is [1, 2, 4, 5, 7, 10, 13, 19] (S 81.3, U 68.8); low budget [1, 4, 5, 13] (U 38.0); the interventions with the largest Shapley value for U are 1, 5, 4, 13 and 7. The benchmarks and the retrospective observatory check were not rerun (they need the raw snapshot and scikit-learn), and the detailed figures further down in this document come from the prototype run of 1 December 2026: read them as an illustration of the method, and the values above as current.
 
 **Where to find everything:**
 - The code: `data/team4/analysis/incnav_x/`, documented in `API.md`, with the dependencies in `requirements.txt`.
@@ -22,7 +24,6 @@
 |---|---|
 | empirical | from archived evidence |
 | AI-assisted | codes or labels that people have not checked |
-| preliminary | the results for Bulgaria and Poland |
 | simulated | scenarios computed on the real codes |
 | hypothetical | costs, durations, risk |
 | synthetic | test countries and test cases |
@@ -68,7 +69,7 @@ There are eight profiles: researcher, student, public decision-maker, journalist
 | Where the task is blocked | Share |
 |---|---|
 | at publication | 34.0% |
-| at finding | 23.9% |
+| at finding | 24.4% |
 | at coverage | 18.2% |
 | at timeliness | 14.1% |
 | at access | 3.9% |
@@ -190,11 +191,11 @@ The absence of a relation does not mean falsity.
 
 | Country | SII | Bounds | Dominant type | Blocked tasks, by population |
 |---|---|---|---|---|
-| Romania | 79.0% | 79.0–79.0 | publication | asylum applicants 70.6 · temporary protection 62.5 · refugees 100 · stateless persons 100 |
-| Bulgaria* | 78.2% | 78.2–78.2 | publication | |
-| Poland* | 62.0% | 62.0–82.0 | temporal | |
+| Romania | 62.4% | 62.4–79.2 | granularity | see `invisibility.json` → `harta_pe_populatii` |
+| Bulgaria | 54.0% | 54.0–89.0 | granularity | |
+| Poland | 47.5% | 47.5–81.2 | temporal | |
 
-\* Preliminary.
+Values of 9 December 2026, on the human-adjudicated codes.
 
 **The population map** (population × type) is in the app and in `invisibility.json`.
 
@@ -439,7 +440,7 @@ Each has a type (dissemination, new tabulation, new collection), an institution,
 | statistical | the three-set benchmark; walk-forward without leakage; sensitivity (§13) |
 | experimental | User Testing Lab ready; **no participants** |
 | human | tasks E, V, P, A, R, Q, K, I, O, X, Z, M: **not started** |
-| international | BG, PL (preliminary); 31 EU countries (existing screening); **non-EU: Ukraine, Serbia, Moldova** (§11) |
+| international | BG, PL; 31 EU countries (existing screening); **non-EU: Ukraine, Serbia, Moldova** (§11) |
 | institutional | the questions to IGI and INS (`OUTSTANDING_VALIDATION.md`) |
 | longitudinal | the register has 14 observations; it is not yet a series |
 
@@ -447,7 +448,7 @@ Each has a type (dissemination, new tabulation, new collection), an institution,
 
 Four levels, kept separate:
 1. **Automatic screening:** 31 EU/EEA countries (existing), plus 3 non-EU countries.
-2. **Full national audit:** Romania; Bulgaria and Poland preliminary.
+2. **Full national audit:** Romania; Bulgaria and Poland (adjudicated).
 3. **Human validation:** not started.
 4. **External validation:** not started.
 

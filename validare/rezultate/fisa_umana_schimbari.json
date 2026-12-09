@@ -1,0 +1,615 @@
+{
+ "schimbari": [
+  {
+   "tara": "BG",
+   "rand": "statistic S1",
+   "coloana": "age",
+   "inainte": "yes",
+   "dupa": "unknown",
+   "item": "V-BG-S1-age"
+  },
+  {
+   "tara": "BG",
+   "rand": "statistic S1",
+   "coloana": "citizenship",
+   "inainte": "yes",
+   "dupa": "partial",
+   "item": "V-BG-S1-cit"
+  },
+  {
+   "tara": "BG",
+   "rand": "statistic S1",
+   "coloana": "sex",
+   "inainte": "yes",
+   "dupa": "unknown",
+   "item": "V-BG-S1-sex"
+  },
+  {
+   "tara": "BG",
+   "rand": "statistic S2",
+   "coloana": "age",
+   "inainte": "yes",
+   "dupa": "partial",
+   "item": "V-BG-S2-age"
+  },
+  {
+   "tara": "BG",
+   "rand": "statistic S2",
+   "coloana": "coverage_share",
+   "inainte": "1",
+   "dupa": "unknown",
+   "item": "V-BG-S2-cov"
+  },
+  {
+   "tara": "BG",
+   "rand": "statistic S2",
+   "coloana": "lag_days",
+   "inainte": "12",
+   "dupa": "",
+   "item": "V-BG-S2-lag"
+  },
+  {
+   "tara": "BG",
+   "rand": "statistic S6",
+   "coloana": "age",
+   "inainte": "no",
+   "dupa": "partial",
+   "item": "V-BG-S6-age"
+  },
+  {
+   "tara": "BG",
+   "rand": "statistic S6",
+   "coloana": "lag_days",
+   "inainte": "",
+   "dupa": "300",
+   "item": "V-BG-S6-lag"
+  },
+  {
+   "tara": "BG",
+   "rand": "statistic S6",
+   "coloana": "location",
+   "inainte": "no",
+   "dupa": "yes",
+   "item": "V-BG-S6-loc"
+  },
+  {
+   "tara": "BG",
+   "rand": "statistic S6",
+   "coloana": "regularity_share",
+   "inainte": "0",
+   "dupa": "",
+   "item": "V-BG-S6-reg"
+  },
+  {
+   "tara": "BG",
+   "rand": "statistic S6",
+   "coloana": "sex",
+   "inainte": "no",
+   "dupa": "yes",
+   "item": "V-BG-S6-sex"
+  },
+  {
+   "tara": "PL",
+   "rand": "statistic S1",
+   "coloana": "age",
+   "inainte": "no",
+   "dupa": "unknown",
+   "item": "V-PL-S1-age"
+  },
+  {
+   "tara": "PL",
+   "rand": "statistic S1",
+   "coloana": "citizenship",
+   "inainte": "yes",
+   "dupa": "partial",
+   "item": "V-PL-S1-cit"
+  },
+  {
+   "tara": "PL",
+   "rand": "statistic S1",
+   "coloana": "lag_days",
+   "inainte": "21.5",
+   "dupa": "45",
+   "item": "V-PL-S1-lag"
+  },
+  {
+   "tara": "PL",
+   "rand": "statistic S1",
+   "coloana": "regularity_share",
+   "inainte": "0.7083333333333334",
+   "dupa": "0.75",
+   "item": "V-PL-S1-reg"
+  },
+  {
+   "tara": "PL",
+   "rand": "statistic S2",
+   "coloana": "citizenship",
+   "inainte": "yes",
+   "dupa": "partial",
+   "item": "V-PL-S2-cit"
+  },
+  {
+   "tara": "PL",
+   "rand": "statistic S2",
+   "coloana": "open_licence",
+   "inainte": "0",
+   "dupa": "1",
+   "item": "V-PL-S2-lic"
+  },
+  {
+   "tara": "PL",
+   "rand": "statistic S2",
+   "coloana": "regularity_share",
+   "inainte": "0.875",
+   "dupa": "1",
+   "item": "V-PL-S2-reg"
+  },
+  {
+   "tara": "PL",
+   "rand": "statistic S2",
+   "coloana": "sex",
+   "inainte": "yes",
+   "dupa": "no",
+   "item": "V-PL-S2-sex"
+  },
+  {
+   "tara": "PL",
+   "rand": "statistic S4",
+   "coloana": "age",
+   "inainte": "no",
+   "dupa": "unknown",
+   "item": "V-PL-S4-age"
+  },
+  {
+   "tara": "PL",
+   "rand": "statistic S4",
+   "coloana": "citizenship",
+   "inainte": "yes",
+   "dupa": "partial",
+   "item": "V-PL-S4-cit"
+  },
+  {
+   "tara": "PL",
+   "rand": "statistic S4",
+   "coloana": "disability",
+   "inainte": "no",
+   "dupa": "unknown",
+   "item": "V-PL-S4-dis"
+  },
+  {
+   "tara": "PL",
+   "rand": "statistic S4",
+   "coloana": "open_licence",
+   "inainte": "0",
+   "dupa": "1",
+   "item": "V-PL-S4-lic"
+  },
+  {
+   "tara": "PL",
+   "rand": "statistic S4",
+   "coloana": "location",
+   "inainte": "no",
+   "dupa": "unknown",
+   "item": "V-PL-S4-loc"
+  },
+  {
+   "tara": "PL",
+   "rand": "statistic S4",
+   "coloana": "regularity_share",
+   "inainte": "",
+   "dupa": "1",
+   "item": "V-PL-S4-reg"
+  },
+  {
+   "tara": "PL",
+   "rand": "statistic S4",
+   "coloana": "sex",
+   "inainte": "no",
+   "dupa": "unknown",
+   "item": "V-PL-S4-sex"
+  },
+  {
+   "tara": "PL",
+   "rand": "statistic S5",
+   "coloana": "age",
+   "inainte": "yes",
+   "dupa": "partial",
+   "item": "V-PL-S5-age"
+  },
+  {
+   "tara": "PL",
+   "rand": "statistic S5",
+   "coloana": "citizenship",
+   "inainte": "n/a",
+   "dupa": "partial",
+   "item": "V-PL-S5-cit"
+  },
+  {
+   "tara": "PL",
+   "rand": "statistic S5",
+   "coloana": "location",
+   "inainte": "yes",
+   "dupa": "partial",
+   "item": "V-PL-S5-loc"
+  },
+  {
+   "tara": "PL",
+   "rand": "statistic S5",
+   "coloana": "regularity_share",
+   "inainte": "",
+   "dupa": "0.75",
+   "item": "V-PL-S5-reg"
+  },
+  {
+   "tara": "PL",
+   "rand": "statistic S6",
+   "coloana": "age",
+   "inainte": "yes",
+   "dupa": "unknown",
+   "item": "V-PL-S6-age"
+  },
+  {
+   "tara": "PL",
+   "rand": "statistic S6",
+   "coloana": "disability",
+   "inainte": "no",
+   "dupa": "unknown",
+   "item": "V-PL-S6-dis"
+  },
+  {
+   "tara": "PL",
+   "rand": "statistic S6",
+   "coloana": "lag_days",
+   "inainte": "",
+   "dupa": "300",
+   "item": "V-PL-S6-lag"
+  },
+  {
+   "tara": "PL",
+   "rand": "statistic S6",
+   "coloana": "open_licence",
+   "inainte": "",
+   "dupa": "0",
+   "item": "V-PL-S6-lic"
+  },
+  {
+   "tara": "PL",
+   "rand": "statistic S6",
+   "coloana": "location",
+   "inainte": "yes",
+   "dupa": "no",
+   "item": "V-PL-S6-loc"
+  },
+  {
+   "tara": "RO",
+   "rand": "statistic S1",
+   "coloana": "coverage_share",
+   "inainte": "0.385",
+   "dupa": "unknown",
+   "item": "V-RO-S1-cov"
+  },
+  {
+   "tara": "RO",
+   "rand": "statistic S1",
+   "coloana": "open_licence",
+   "inainte": "1",
+   "dupa": "",
+   "item": "V-RO-S1-lic"
+  },
+  {
+   "tara": "RO",
+   "rand": "statistic S2",
+   "coloana": "coverage_share",
+   "inainte": "1",
+   "dupa": "unknown",
+   "item": "V-RO-S2-cov"
+  },
+  {
+   "tara": "RO",
+   "rand": "statistic S2",
+   "coloana": "lag_days",
+   "inainte": "105",
+   "dupa": "",
+   "item": "V-RO-S2-lag"
+  },
+  {
+   "tara": "RO",
+   "rand": "statistic S2",
+   "coloana": "regularity_share",
+   "inainte": "0.125",
+   "dupa": "",
+   "item": "V-RO-S2-reg"
+  },
+  {
+   "tara": "RO",
+   "rand": "statistic S5",
+   "coloana": "citizenship",
+   "inainte": "n/a",
+   "dupa": "no",
+   "item": "V-RO-S5-cit"
+  },
+  {
+   "tara": "RO",
+   "rand": "metadata pop",
+   "coloana": "code",
+   "inainte": "no",
+   "dupa": "partial",
+   "item": "E-D5-pop"
+  },
+  {
+   "tara": "RO",
+   "rand": "findability stable_site",
+   "coloana": "code",
+   "inainte": "partial",
+   "dupa": "yes",
+   "item": "E-D7-stable_site"
+  },
+  {
+   "tara": "BG",
+   "rand": "metadata concept",
+   "coloana": "code",
+   "inainte": "partial",
+   "dupa": "yes",
+   "item": "P-BG-D5-concept"
+  },
+  {
+   "tara": "BG",
+   "rand": "findability portal",
+   "coloana": "code",
+   "inainte": "no",
+   "dupa": "unknown",
+   "item": "P-BG-D7-portal"
+  },
+  {
+   "tara": "BG",
+   "rand": "findability stable_portal",
+   "coloana": "code",
+   "inainte": "partial",
+   "dupa": "unknown",
+   "item": "P-BG-D7-stable_portal"
+  },
+  {
+   "tara": "PL",
+   "rand": "metadata concept",
+   "coloana": "code",
+   "inainte": "partial",
+   "dupa": "yes",
+   "item": "P-PL-D5-concept"
+  },
+  {
+   "tara": "PL",
+   "rand": "metadata date",
+   "coloana": "code",
+   "inainte": "yes",
+   "dupa": "partial",
+   "item": "P-PL-D5-date"
+  },
+  {
+   "tara": "BG",
+   "rand": "statistic S3",
+   "coloana": "published",
+   "inainte": "0",
+   "dupa": "1",
+   "item": "P-BG-S3-a, P-BG-S3-b, P-BG-S3-c"
+  },
+  {
+   "tara": "BG",
+   "rand": "statistic S3",
+   "coloana": "status",
+   "inainte": "produced_not_published",
+   "dupa": "published",
+   "item": "P-BG-S3-a, P-BG-S3-b, P-BG-S3-c"
+  },
+  {
+   "tara": "BG",
+   "rand": "statistic S3",
+   "coloana": "coverage_share",
+   "inainte": "",
+   "dupa": "1",
+   "item": "P-BG-S3-a, P-BG-S3-b, P-BG-S3-c"
+  },
+  {
+   "tara": "BG",
+   "rand": "statistic S3",
+   "coloana": "structured",
+   "inainte": "",
+   "dupa": "0",
+   "item": "P-BG-S3-a, P-BG-S3-b, P-BG-S3-c"
+  },
+  {
+   "tara": "BG",
+   "rand": "statistic S3",
+   "coloana": "sex",
+   "inainte": "",
+   "dupa": "unknown",
+   "item": "P-BG-S3-a, P-BG-S3-b, P-BG-S3-c"
+  },
+  {
+   "tara": "BG",
+   "rand": "statistic S3",
+   "coloana": "age",
+   "inainte": "",
+   "dupa": "unknown",
+   "item": "P-BG-S3-a, P-BG-S3-b, P-BG-S3-c"
+  },
+  {
+   "tara": "BG",
+   "rand": "statistic S3",
+   "coloana": "citizenship",
+   "inainte": "",
+   "dupa": "unknown",
+   "item": "P-BG-S3-a, P-BG-S3-b, P-BG-S3-c"
+  },
+  {
+   "tara": "BG",
+   "rand": "statistic S3",
+   "coloana": "location",
+   "inainte": "",
+   "dupa": "unknown",
+   "item": "P-BG-S3-a, P-BG-S3-b, P-BG-S3-c"
+  },
+  {
+   "tara": "BG",
+   "rand": "statistic S3",
+   "coloana": "disability",
+   "inainte": "",
+   "dupa": "unknown",
+   "item": "P-BG-S3-a, P-BG-S3-b, P-BG-S3-c"
+  },
+  {
+   "tara": "BG",
+   "rand": "statistic S5",
+   "coloana": "published",
+   "inainte": "0",
+   "dupa": "1",
+   "item": "P-BG-S5-a, P-BG-S5-b, P-BG-S5-c"
+  },
+  {
+   "tara": "BG",
+   "rand": "statistic S5",
+   "coloana": "status",
+   "inainte": "not_published_production_unverified",
+   "dupa": "published",
+   "item": "P-BG-S5-a, P-BG-S5-b, P-BG-S5-c"
+  },
+  {
+   "tara": "BG",
+   "rand": "statistic S5",
+   "coloana": "coverage_share",
+   "inainte": "",
+   "dupa": "1",
+   "item": "P-BG-S5-a, P-BG-S5-b, P-BG-S5-c"
+  },
+  {
+   "tara": "BG",
+   "rand": "statistic S5",
+   "coloana": "structured",
+   "inainte": "",
+   "dupa": "0",
+   "item": "P-BG-S5-a, P-BG-S5-b, P-BG-S5-c"
+  },
+  {
+   "tara": "BG",
+   "rand": "statistic S5",
+   "coloana": "sex",
+   "inainte": "",
+   "dupa": "unknown",
+   "item": "P-BG-S5-a, P-BG-S5-b, P-BG-S5-c"
+  },
+  {
+   "tara": "BG",
+   "rand": "statistic S5",
+   "coloana": "age",
+   "inainte": "",
+   "dupa": "unknown",
+   "item": "P-BG-S5-a, P-BG-S5-b, P-BG-S5-c"
+  },
+  {
+   "tara": "BG",
+   "rand": "statistic S5",
+   "coloana": "citizenship",
+   "inainte": "",
+   "dupa": "n/a",
+   "item": "P-BG-S5-a, P-BG-S5-b, P-BG-S5-c"
+  },
+  {
+   "tara": "BG",
+   "rand": "statistic S5",
+   "coloana": "location",
+   "inainte": "",
+   "dupa": "unknown",
+   "item": "P-BG-S5-a, P-BG-S5-b, P-BG-S5-c"
+  },
+  {
+   "tara": "BG",
+   "rand": "statistic S5",
+   "coloana": "disability",
+   "inainte": "",
+   "dupa": "unknown",
+   "item": "P-BG-S5-a, P-BG-S5-b, P-BG-S5-c"
+  },
+  {
+   "tara": "PL",
+   "rand": "statistic S3",
+   "coloana": "published",
+   "inainte": "0",
+   "dupa": "1",
+   "item": "P-PL-S3-a, P-PL-S3-b, P-PL-S3-c"
+  },
+  {
+   "tara": "PL",
+   "rand": "statistic S3",
+   "coloana": "status",
+   "inainte": "produced_not_published",
+   "dupa": "published",
+   "item": "P-PL-S3-a, P-PL-S3-b, P-PL-S3-c"
+  },
+  {
+   "tara": "PL",
+   "rand": "statistic S3",
+   "coloana": "coverage_share",
+   "inainte": "",
+   "dupa": "1",
+   "item": "P-PL-S3-a, P-PL-S3-b, P-PL-S3-c"
+  },
+  {
+   "tara": "PL",
+   "rand": "statistic S3",
+   "coloana": "structured",
+   "inainte": "",
+   "dupa": "0",
+   "item": "P-PL-S3-a, P-PL-S3-b, P-PL-S3-c"
+  },
+  {
+   "tara": "PL",
+   "rand": "statistic S3",
+   "coloana": "sex",
+   "inainte": "",
+   "dupa": "unknown",
+   "item": "P-PL-S3-a, P-PL-S3-b, P-PL-S3-c"
+  },
+  {
+   "tara": "PL",
+   "rand": "statistic S3",
+   "coloana": "age",
+   "inainte": "",
+   "dupa": "unknown",
+   "item": "P-PL-S3-a, P-PL-S3-b, P-PL-S3-c"
+  },
+  {
+   "tara": "PL",
+   "rand": "statistic S3",
+   "coloana": "citizenship",
+   "inainte": "",
+   "dupa": "unknown",
+   "item": "P-PL-S3-a, P-PL-S3-b, P-PL-S3-c"
+  },
+  {
+   "tara": "PL",
+   "rand": "statistic S3",
+   "coloana": "location",
+   "inainte": "",
+   "dupa": "unknown",
+   "item": "P-PL-S3-a, P-PL-S3-b, P-PL-S3-c"
+  },
+  {
+   "tara": "PL",
+   "rand": "statistic S3",
+   "coloana": "disability",
+   "inainte": "",
+   "dupa": "unknown",
+   "item": "P-PL-S3-a, P-PL-S3-b, P-PL-S3-c"
+  }
+ ],
+ "note": [
+  "V-RO-S6-age = nu (0): reported, not applied (task V checked the 2021 census table; the score uses INS TEMPO POP105B (task E: structured, complete))",
+  "V-RO-S6-cit = nu se aplică: reported, not applied (task V checked the 2021 census table; the score uses INS TEMPO POP105B (task E: structured, complete))",
+  "V-RO-S6-cov = toată populația statisticii: reported, not applied (task V checked the 2021 census table; the score uses INS TEMPO POP105B (task E: structured, complete))",
+  "V-RO-S6-dis = nu (0): reported, not applied (task V checked the 2021 census table; the score uses INS TEMPO POP105B (task E: structured, complete))",
+  "V-RO-S6-lag = peste 270 de zile: reported, not applied (task V checked the 2021 census table; the score uses INS TEMPO POP105B (task E: structured, complete))",
+  "V-RO-S6-lic = nu, nicio licență deschisă: reported, not applied (task V checked the 2021 census table; the score uses INS TEMPO POP105B (task E: structured, complete))",
+  "V-RO-S6-loc = da (1): reported, not applied (task V checked the 2021 census table; the score uses INS TEMPO POP105B (task E: structured, complete))",
+  "V-RO-S6-reg = niciuna: reported, not applied (task V checked the 2021 census table; the score uses INS TEMPO POP105B (task E: structured, complete))",
+  "V-RO-S6-sex = da (1): reported, not applied (task V checked the 2021 census table; the score uses INS TEMPO POP105B (task E: structured, complete))"
+ ]
+}

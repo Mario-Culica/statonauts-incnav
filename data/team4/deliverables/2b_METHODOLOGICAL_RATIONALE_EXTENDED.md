@@ -14,7 +14,7 @@ We answer them with 3 indicators, each built from measurable components:
 - **I2 Open, documented format** (D2, D5, D6): the second illustrative indicator and question 1 (in an open format);
 - **I3 Timeliness and detail** (D3, D4): questions 2 and 3.
 
-The score is the mean of the 3 indicators: Romania I1 76.7, I2 36.8, I3 23.9, score **45.8** (“low”). The 7 components stay visible underneath, so a user can see which property is weak.
+The score is the mean of the 3 indicators: Romania I1 77.5, I2 39.6, I3 24.4, score **47.2** (“low”). The 7 components stay visible underneath, so a user can see which property is weak.
 
 The Romania pilot showed that availability and format are not enough. Statistics can be found, opened and up to date and still lead a user to a wrong number. The national open-data file on asylum applications is the case in point. It is structured, published monthly under an open licence, and listed on the national portal. Yet it silently covers only Ukrainian citizens: 20 of 22 months match that subpopulation (McNemar exact p_Holm = 0.0003), and read as a total it undercounts 2025 by 97%.
 
@@ -26,13 +26,13 @@ Dissemination for displaced populations is therefore also about whether the publ
 ## The four rules, and why
 
 1. **One defect, one component.** Each defect of a published release is scored once: format and licence in D2, lateness in D3, missing breakdowns in D4, a wrong label in D5, a differing figure in D6, findability in D7. Otherwise the Ukrainian-only sheet would be scored up to three times (D2, D5 and D6).
-2. **A fixed denominator, with unpublished = 0 on every property.** This is ODIN's hierarchical structure: properties of a release cannot exist without the release. It is one absence read on every property, not several penalties. The alternative, a denominator of published statistics only, is not monotone: on real data Bulgaria falls from 53.7 to 51.2 when it publishes one more statistic in PDF (`test_monotonie`).
+2. **A fixed denominator, with unpublished = 0 on every property.** This is ODIN's hierarchical structure: properties of a release cannot exist without the release. It is one absence read on every property, not several penalties. The alternative, a denominator of published statistics only, is not monotone: on real data Bulgaria falls from 58.2 to 57.8 when it publishes one more statistic in PDF (`test_monotonie`).
 3. **Coverage.** Each release is credited by the share of the statistic's population it covers: credit = p · max(cov × q(structured), q(full)). A file that covers 38.5% of applicants is 38.5% of a release. Without this rule, an adversarial test country with perfect files for 2% of its population scored high.
 4. **Timeliness thresholds by periodicity (PRAG).** A single 30-day threshold is wrong for annual data. The base delay D is 30 days for monthly statistics (S1, S3, S5), 45 for quarterly (S2) and 90 for annual (S4, S6, S7). The thresholds are D, 2D and 3D. Outside the EU, the national programme sets the periodicity; if it sets none, it is annual.
 
 **S7 (IDPs).** S7 enters only where the country has IDPs (UNHCR or IDMC). The denominator becomes 7, and the score on the common core of 6 is reported for comparability. It does not apply to Romania, Bulgaria or Poland.
 
-**Unknown ≠ 0.** An element we could not measure takes 0.5, with the bounds 0 and 1 reported. The midpoint, not the mean of the measured elements, keeps the score monotone. Romania has two unknowns (licence and release lag of S6 in INS TEMPO); their bounds are 44.0–47.7.
+**Unknown ≠ 0.** An element we could not measure takes 0.5, with the bounds 0 and 1 reported. The midpoint, not the mean of the measured elements, keeps the score monotone. Romania has six unknowns (licence of S1 and S6, release lag of S2 and S6, coverage of S1 and S2); their bounds are 42.1–55.4.
 
 ## How the set builds on existing frameworks
 
@@ -73,7 +73,7 @@ The datathon course (S. Fierăscu, *From Counting People to Making People Count*
 
 | Layer | Evidence (Romania pilot) | Verdict |
 |---|---|---|
-| T | format and licence is a weak component (D2 = 18.9): 3 of 6 statistics have a structured file, but the asylum file covers 38.5% of applicants and the temporary-protection file 0% of the stock; decisions are PDF only; intermittent 502 errors on the IGI site | holds back |
+| T | format and licence is a weak component (D2 = 18.8): 3 of 6 statistics have a structured file, but the asylum file covers 38.5% of applicants and the temporary-protection file 0% of the stock; decisions are PDF only; intermittent 502 errors on the IGI site | holds back |
 | S | the open-data asylum sheet covers Ukrainians only without saying so (20 of 22 months); the same temporary-protection figure is “cumulative” at IGI and a “stock” at Eurostat; stateless persons 61 vs 297 | **strongest** |
 | O | the National Statistical Programme 2025 sets the IGI goal as “transmission to Eurostat”, with only a press release for the public; no release calendar | **strong** |
 | L | open licence on data.gov.ro, but the IGI site states only “Copyright”; small cells published unprotected; 0 of 8 national statistics in Ukrainian or English | partial |
@@ -87,11 +87,11 @@ Of 16 documented data flows, 3 structured ones go from IGI and INS to Eurostat a
 - **Analytic properties.** The score is bounded, monotone, invariant to duplicated checks and to file splitting, and gives 0 to an empty country and 100 to a perfect one. The proofs and automated tests are in `METHODOLOGY_AUDIT_V2.md` §3.
 - **SPI comparison (30 countries).** Our cross-country score shows no clear correlation with any SPI pillar (data services ρ = −0.07, CI −0.42 to 0.32; data sources ρ = 0.15, CI −0.22 to 0.46). All intervals include zero and overlap, so this check shows neither convergent nor discriminant validity. SPI scores vary little across these 30 countries, which limits any correlation.
 - **Adversarial test (13 attempts to raise the score without making the data more useful, on Romania's real codes).** The score does not move when datasets are duplicated twenty times, split into daily files or padded with hundreds of irrelevant statistics, which add +70 points to a count of files. Legitimate rounding, justified suppression of small cells, a real population shock and an institutional reorganisation do not change it either, so the score does not penalise good practice. Four attempts do move it, and we report them: frequent but incomplete releases (+1.1), working links that cannot be discovered (+1.7), an API that does not return what it promises (−3.4 instead of a larger fall) and publishing small cells (+5.0). The last one is why protection is a separate signal (above). Results: `analysis/incnav_x/results/adversarial.json`.
-- **What is not yet shown.** Convergent validity against an external measure of dissemination for displaced populations; none exists yet. Inter-coder reliability is measured but not settled: two people coded blind (κ 0.65 on D1–D7, 0.50 on the per-statistic checks, 0.49 on the pilot codes) and their 82 disagreements await adjudication.
+- **What is not yet shown.** Convergent validity against an external measure of dissemination for displaced populations; none exists yet. Inter-coder reliability is measured but not settled: two people coded blind (κ 0.65 on D1–D7, 0.50 on the per-statistic checks, 0.49 on the pilot codes) and all 82 disagreements were adjudicated at the source on 8 December 2026.
 
 ## Alternatives we considered and rejected
 
-1. **A conditional denominator** (published statistics only). Rejected because it is not monotone: publishing one more weak statistic can lower the score (Bulgaria 53.7 → 51.2). It is reported as a variant (Romania 38.5).
+1. **A conditional denominator** (published statistics only). Rejected because it is not monotone: publishing one more weak statistic can lower the score (Bulgaria 58.2 → 57.8). It is reported as a variant (Romania 38.5).
 2. **Unknown = mean of the measured elements.** Rejected because a new weak element lowers the imputed value of the others, which breaks monotonicity. The midpoint 0.5 with bounds replaced it.
 3. **Crediting a partial-coverage file as a full release.** Rejected after the adversarial coverage test: it would have credited Romania's Ukrainian-only asylum file as full availability. Bulgaria and Poland did not change, because their structured releases cover their full populations.
 4. **Counting datasets on the portal.** Rejected because volume is not coverage. Romania has the second-largest number of displacement datasets among 31 European countries (424 on data.europa.eu), yet 38% are operational (transit centres, payments), its statistics office publishes none, and only 12% reach the “good” metadata-quality level. Across countries, volume and coverage are correlated (Spearman ρ = 0.83), but volume alone hides these gaps.
@@ -102,10 +102,10 @@ Of 16 documented data flows, 3 structured ones go from IGI and INS to Eurostat a
 
 ## Scoring choices
 
-- **Aggregation.** Each indicator is the mean of its components; the score is the mean of the 3 indicators, so weights do not depend on how many components an indicator has. Alternative rules do not change the conclusions: for Romania the geometric mean is 40.7, Mazziotta–Pareto 34.8 and the minimum indicator 23.9, and Poland stays above Romania and Bulgaria, which cannot be told apart (Romania − Bulgaria +2.8, 90%: −10.3 to 18.6). This is a test of the method, not a ranking.
+- **Aggregation.** Each indicator is the mean of its components; the score is the mean of the 3 indicators, so weights do not depend on how many components an indicator has. Alternative rules do not change the conclusions: for Romania the geometric mean is 42.1, Mazziotta–Pareto 36.6 and the minimum indicator 24.4, and the order Poland, Bulgaria, Romania holds, though Bulgaria's lead over Romania is not firm (Romania − Bulgaria −7.5, 90%: −17.6 to 5.4). This is a test of the method, not a ranking.
 - **Compensation, a known limit.** The mean lets strong components offset a weak one. On synthetic test countries (`tests/rezultate_proprietati_v2.json`), a single severe defect leaves a high score: every release PDF-only and unlicensed 88.9, correct but impossible to find 83.3, late and irregular 83.3. We keep the mean for transparency and report two safeguards: the non-compensatory aggregations above (minimum indicator, geometric mean, Mazziotta–Pareto) and IncNav-X's user measure U, in which a statistic nobody can find counts for nothing (findability 0 → U = 0, `tests/test_incnavx.py`). The arithmetic mean is the most favourable rule for Romania, and it stays the headline for transparency.
-- **Scale and categories.** Each component is a proportion on 0–100, following ODIN. The four IncNav categories use fixed, equally spaced cut-offs at 25, 50 and 75 (not quartiles of any observed distribution). They are conventions, so we report P(score ≥ 50) directly: 0.34 for Romania.
-- **Uncertainty.** A Monte Carlo with 20,000 draws varies the weights (Dirichlet(1)), the lag thresholds (±5 days), the D6 tolerance, every partial code (0.25–0.75) and every unknown (0–1). Romania: 90% interval 29.8–66.3. Sobol total-effect indices show that the weights drive most of the variance (0.90 for Romania), then the selection of statistics (0.06); the lag thresholds explain none (0.00).
+- **Scale and categories.** Each component is a proportion on 0–100, following ODIN. The four IncNav categories use fixed, equally spaced cut-offs at 25, 50 and 75 (not quartiles of any observed distribution). They are conventions, so we report P(score ≥ 50) directly: 0.38 for Romania.
+- **Uncertainty.** A Monte Carlo with 20,000 draws varies the weights (Dirichlet(1)), the lag thresholds (±5 days), the D6 tolerance, every partial code (0.25–0.75) and every unknown (0–1). Romania: 90% interval 31.3–67.6. Sobol total-effect indices show that the weights drive most of the variance (0.81 for Romania), then the unknown codes (0.12) and the selection of statistics (0.06); the lag thresholds explain none (0.00).
 - **Partial credit.** A partial code (0.5) is used only where the evidence shows the condition is met for part of the population or with a non-standard classification, never as a default.
 - **D6 tolerance and slots.** 2% for coherent and 5% for a minor gap, on 6 fixed slots (S1, S2 and S5 × 2024 and 2025). A slot whose national figure is not published, or is published with a different concept, scores 0. Romania: 5 of 6 slots published, 4 comparable, numeric coherence 50% on the 4 checked, D6 = 33.3. The 13-check coherence audit stays as an extended, unscored audit.
 - **Coding status.** The per-statistic codes are AI-assisted and await two-person checking (lab tasks V and P).
@@ -114,5 +114,5 @@ Of 16 documented data flows, 3 structured ones go from IGI and INS to Eurostat a
 
 - This is not an official assessment of Romania.
 - We do not claim the temporary-protection series is wrong. We show that the official definitions of the same figure contradict each other, and that a 9.8% gap in 2024 is unexplained.
-- We do not claim the codes are final: they are AI-assisted and not yet checked by two people.
+- We do not claim the codes are certain: they are AI-assisted, checked blind by two team members (κ 0.49–0.65) and adjudicated, and six Romanian codes stay unknown.
 - Double-coding is part of the method, and it matters. Second coding of the Data Use sample showed that the automated attribution rule counted “Responsabil: MAI prin IGI” as a source (κ = 0), so the earlier Data Use result (56% → 8%) was withdrawn.

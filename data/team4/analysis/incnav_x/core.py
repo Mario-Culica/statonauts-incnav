@@ -27,7 +27,7 @@ RAW = os.environ.get("INCNAV_RAW", os.path.join(os.path.expanduser("~"), "stw"))
 STATUS = {
     "empirical": "calculat din dovezi reale arhivate",
     "ai_assisted": "codat sau etichetat cu asistență AI; neverificat de oameni",
-    "preliminary": "preliminar (Bulgaria, Polonia)",
+    "preliminary": "adjudecat de oameni (codurile RO, BG, PL după 8–9.12.2026)",
     "simulated": "scenariu simulat pe codurile reale; nu e un efect cauzal demonstrat",
     "synthetic": "țară sau date de test construite controlat; nu sunt date",
     "hypothetical": "parametri ipotetici (de ex. costuri normalizate); nu sunt valori reale",
@@ -143,6 +143,11 @@ MODULE_MAP = {
 STAGES = ["A disponibil", "Cov acoperă populația", "F găsibil", "Acc accesibil", "R reutilizabil", "T la zi", "C interpretat corect"]
 
 
+def covv(st):
+    """Coverage of a statistic's structured release: missing = 1; None (a human code 'unknown') = 0.5, as in the score."""
+    return .5 if ("cov" in st and st["cov"] is None) else st.get("cov", 1)
+
+
 def _tri(v):
     return {"yes": 1.0, "protected": 1.0, "partial": .5, "no": 0.0}.get(v, .5)
 
@@ -185,12 +190,12 @@ def stage_values(T, s, n, u, users=USERS, lang_ok=None):
     rel = [st] + ([st["full"]] if st.get("full") else [])
 
     def best(q):  # the best publication for property q, weighted by coverage (as in v2.2)
-        vals = [(st.get("cov", 1) if r is st else 1.0) * q(r) for r in rel]
+        vals = [(covv(st) if r is st else 1.0) * q(r) for r in rel]
         return max(vals) if vals else 0.0
     A = 1.0 if st.get("p") else 0.0
     if not A:
         return dict(zip(STAGES, [0.0] * 7)), "A"
-    cov = max(st.get("cov", 1), 1.0 if st.get("full") else 0.0)
+    cov = max(covv(st), 1.0 if st.get("full") else 0.0)
     if n in ("total", "serie"):
         detail = 1.0
     else:

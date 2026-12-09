@@ -6,7 +6,7 @@ Aceste sarcini nu pot fi făcute de software. Niciuna nu a fost simulată sau co
 
 | Sarcina | Ce există | Ce lipsește | Unde |
 |---|---|---|---|
-| Recodarea codurilor D1–D7 pentru România (sarcina E, 42 de itemi) | **făcută pe 6 dec. 2026 de un membru al echipei, orb**: acord 71% cu codurile asistate de AI, κ 0,63; 12 diferențe adjudecate la sursă; o eroare corectată (legătura IGI, 42,5 → 45,8); codurile asistate de AI corecte la 39 din 42 după adjudecare | un al doilea membru al echipei a codat orb aceiași 42 de itemi pe 8 dec. 2026: acord 71,4% între cei doi oameni, κ 0,65; cele 12 dezacorduri om–om așteaptă adjudecarea | `validare/adnotari/A.json`, `validare/adnotari/adjudecare_E.json`, `validare/rezultate/E_A_vs_model.json` |
+| Recodarea codurilor D1–D7 pentru România (sarcina E, 42 de itemi) | **făcută pe 6 dec. 2026 de un membru al echipei, orb**: acord 71% cu codurile asistate de AI, κ 0,63; 12 diferențe adjudecate la sursă; o eroare corectată (legătura IGI, 42,5 → 45,8); codurile asistate de AI corecte la 39 din 42 după adjudecare | un al doilea membru al echipei a codat orb aceiași 42 de itemi pe 8 dec. 2026: acord 71,4% între cei doi oameni, κ 0,65; cele 12 dezacorduri om–om au fost adjudecate la sursă pe 8 dec. 2026 | `validare/adnotari/A.json`, `validare/adnotari/adjudecare_E.json`, `validare/rezultate/E_A_vs_model.json` |
 | Verificările pe statistică (sarcina V, 108 itemi) și codurile pilot pentru Bulgaria și Polonia (sarcina P, 50 de itemi) | **codate orb de doi membri ai echipei**: V 55,6%, κ 0,50; P 56,0%, κ 0,49 | adjudecarea celor 48 (V) și 22 (P) dezacorduri, apoi recalcularea din codurile adjudecate | `validare/adnotari/A.json`, `validare/adnotari/B.json`, `validare/rezultate/RAPORT_VALIDARE.md` |
 | Codul D7 „link” pentru Polonia | verificarea automată (6 dec. 2026) nu găsește un link direct de pe pagina UdSC „Statystyki migracyjne” la fișiere sau la dane.gov.pl, doar submeniuri (Raporty okresowe → Raporty miesięczne → an); fișa spune da | un om decide dacă un link la trei clicuri contează | `validare/rezultate/D7_link_autocheck.json` |
 | Recodarea canalului național (24 de celule: 6 statistici de bază × 4 canale) | fișa goală, instrucțiunile, scriptul kappa, formularul în browser; un audit al surselor asistat de AI (nu e orb, 3 dec. 2026) | un al doilea codor uman, orb față de codarea echipei (planificat) | `recodare/`, `pages/recodare.html` |
@@ -43,7 +43,7 @@ Aceste sarcini nu pot fi făcute de software. Niciuna nu a fost simulată sau co
 
 ## 4. Evaluări suplimentare de țară
 
-Analiza pe 31 de țări e o **triere automată pe portal**, nu o evaluare națională completă. E nevoie de o evaluare manuală completă, cu aceeași fișă de codare, pentru cel puțin două țări cu acoperire contrastantă pe portal (de exemplu una fără seturi colectate, ca Finlanda, și una cu multe, ca Grecia). Nefăcută; nu pretindem nicio replicare de către evaluatori independenți. Bulgaria și Polonia sunt piloți preliminari, codați cu asistență AI.
+Analiza pe 31 de țări e o **triere automată pe portal**, nu o evaluare națională completă. E nevoie de o evaluare manuală completă, cu aceeași fișă de codare, pentru cel puțin două țări cu acoperire contrastantă pe portal (de exemplu una fără seturi colectate, ca Finlanda, și una cu multe, ca Grecia). Nefăcută; nu pretindem nicio replicare de către evaluatori independenți. Bulgaria și Polonia sunt piloți, codați cu asistență AI, verificați orb de doi oameni și adjudecați.
 
 ## 5. Validarea de către experți externi
 

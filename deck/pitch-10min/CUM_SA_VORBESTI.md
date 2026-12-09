@@ -37,13 +37,13 @@ Un singur număr: câți copii cu protecție temporară trăiesc în județul Ti
 
 ### 3 · Where the number goes · 1:01–1:29 · vorbitorul 1
 
-**Apeși:** → o dată: apare întrebarea. Încă un click: inelul se umple la 45.8.
+**Apeși:** → o dată: apare întrebarea. Încă un click: inelul se umple la 47.2.
 
 **Spui:**
 
-> So where does it go? To Bucharest, then to Eurostat in Luxembourg. Romania's statistics programme says it plainly: these figures exist for transmission to Eurostat. We measured how much makes the trip back. Out of a hundred, Romania scores forty-five point eight. In IncNav's bands, that is low.
+> So where does it go? To Bucharest, then to Eurostat in Luxembourg. Romania's statistics programme says it plainly: these figures exist for transmission to Eurostat. We measured how much makes the trip back. Out of a hundred, Romania scores forty-seven point two. In IncNav's bands, that is low.
 
-**Cum:** Click pe „We measured how much makes the trip back”. Când inelul se umple: „Forty-five… point eight.” Pauză. „Low.”
+**Cum:** Click pe „We measured how much makes the trip back”. Când inelul se umple: „Forty-seven… point two.” Pauză. „Low.”
 
 
 ## Capitolul 2 · Cum măsurăm
@@ -58,13 +58,13 @@ Un singur număr: câți copii cu protecție temporară trăiesc în județul Ti
 
 **Cum:** „We did not invent a ruler” apăsat. Cele trei întrebări le spui ca întrebări, cu mâna pe diagramă.
 
-### 5 · How 45.8 is computed · 2:04–2:24 · vorbitorul 1
+### 5 · How 47.2 is computed · 2:04–2:24 · vorbitorul 1
 
-**Apeși:** → o dată; cele trei cifre cad și se adună în 45.8.
+**Apeși:** → o dată; cele trei cifre cad și se adună în 47.2.
 
 **Spui:**
 
-> For Romania: finding the numbers, seventy-seven. Opening and understanding them, thirty-seven. Getting them on time and in detail, twenty-four: decisions come once a year, in a PDF. The average is forty-five point eight.
+> For Romania: finding the numbers, seventy-seven and a half. Opening and understanding them, forty. Getting them on time and in detail, twenty-four: decisions come once a year, in a PDF. The average is forty-seven point two.
 
 **Cum:** Fiecare cifră când apare. Pe „twenty-four” încetinește: acolo e problema.
 
@@ -84,9 +84,9 @@ Un singur număr: câți copii cu protecție temporară trăiesc în județul Ti
 
 **Spui:**
 
-> Could a country game this? Six rules say no. Publishing more never lowers the score. A file about some of the people earns only part of the points: the open asylum file covers thirty-eight percent of applicants, so it earns thirty-eight percent. And what we do not know counts as half.
+> Could a country game this? Six rules say no. Publishing more never lowers the score. A file about some of the people earns only part of the points: the open temporary-protection file counts permits, not the people under protection, so it earns nothing for them. And what we do not know counts as half.
 
-**Cum:** Ritm alert. Accent pe „never lowers the score” și pe 38%.
+**Cum:** Ritm alert. Accent pe „never lowers the score” și pe „nothing”.
 
 ### 8 · Did our choices decide the result? · 3:09–3:27 · vorbitorul 1
 
@@ -94,9 +94,9 @@ Un singur număr: câți copii cu protecție temporară trăiesc în județul Ti
 
 **Spui:**
 
-> Then we tried to prove ourselves wrong, with twenty thousand different weightings. Romania stays below fifty in sixty-six percent of them. Only the weights really move the score, and every choice is written down.
+> Then we tried to prove ourselves wrong, with twenty thousand different weightings. Romania stays below fifty in sixty-two percent of them. Only the weights really move the score, and every choice is written down.
 
-**Cum:** „We tried to prove ourselves wrong” cu un mic zâmbet. Accent pe „sixty-six percent”.
+**Cum:** „We tried to prove ourselves wrong” cu un mic zâmbet. Accent pe „sixty-two percent”.
 
 ### 9 · Limitations · 3:27–3:50 · vorbitorul 1
 
@@ -104,7 +104,7 @@ Un singur număr: câți copii cu protecție temporară trăiesc în județul Ti
 
 **Spui:**
 
-> What we cannot claim yet: the exact decimal. The codes were gathered with AI help; one of us re-checked them blind, and a second check is being compared. The six statistics are our choice, Bulgaria and Poland are preliminary, and this is a test of the method, not a verdict on Romania.
+> What we cannot claim: the exact decimal. The codes were gathered with AI help; two of us coded them again, blind, and settled every disagreement at the source. The six statistics are our choice, Bulgaria has many codes nobody could settle, and this is a test of the method, not a verdict on Romania.
 
 **Cum:** Fără ton de scuză. Ultima frază rar, apoi predai vorbitorului 2.
 
@@ -160,7 +160,7 @@ Un singur număr: câți copii cu protecție temporară trăiesc în județul Ti
 
 **Spui:**
 
-> To follow thousands of numbers, an AI agent proposes every code with a link to the evidence, and a person has the last word. It matters: coding blind, one of us agreed with the AI seven times in ten, and caught the one error that moved the score. Let me take the mayor's question to the app.
+> To follow thousands of numbers, an AI agent proposes every code with a link to the evidence, and a person has the last word. It matters: two of us coded everything again, blind, and settled each disagreement at the source; that moved Romania from forty-five point eight to forty-seven point two. Let me take the mayor's question to the app.
 
 **Cum:** „A person has the last word” rar. Ultima frază face trecerea: vorbitorul 3 preia.
 
@@ -170,7 +170,7 @@ Un singur număr: câți copii cu protecție temporară trăiesc în județul Ti
 
 **Spui:**
 
-> One: the assistant answers the mayor: what data exist for Timiș? Every figure has its source; where nothing exists, it says not published. Two: the Lab, where forty-five point eight opens down to every statistic. Three: another country, scored live.
+> One: the assistant answers the mayor: what data exist for Timiș? Every figure has its source; where nothing exists, it says not published. Two: the Lab, where forty-seven point two opens down to every statistic. Three: another country, scored live.
 
 **Cum:** Ai ~60 s, nu mai mult. Dacă o pagină se încarcă greu, nu aștepta: povestește ecranul și mergi mai departe.
 
@@ -180,7 +180,7 @@ Un singur număr: câți copii cu protecție temporară trăiesc în județul Ti
 
 **Spui:**
 
-> And it is not only Romanian. Same Eurostat data: Romania forty-five point eight, Bulgaria forty-three, Poland sixty-eight. The difference is what each one publishes at home.
+> And it is not only Romanian. Same Eurostat data: Romania forty-seven point two, Bulgaria fifty-five, Poland seventy-four. The difference is what each one publishes at home.
 
 **Cum:** Cele trei cifre pe rând, arătând barele.
 
@@ -209,11 +209,11 @@ Un singur număr: câți copii cu protecție temporară trăiesc în județul Ti
 
 ### 19 · The path · 7:14–7:29 · vorbitorul 3
 
-**Apeși:** → o dată; punctul aleargă pe drum de la 45,8 la 87.
+**Apeși:** → o dată; punctul aleargă pe drum de la 47,2 la 84,6.
 
 **Spui:**
 
-> What would bring the number home? Twelve of our eighteen proposals take Romania from forty-five point eight to eighty-seven, and eleven of them use data the state already holds.
+> What would bring the number home? Twelve of our eighteen proposals take Romania from forty-seven point two to eighty-four point six, and eleven of them use data the state already holds.
 
 **Cum:** Încet. Urmărește drumul cu mâna. Accent pe „data the state already holds”.
 
@@ -263,10 +263,10 @@ Un singur număr: câți copii cu protecție temporară trăiesc în județul Ti
 
 | Întrebare | Răspuns |
 |---|---|
-| Where do the component scores come from? | From a coding sheet: for each of the six statistics, is it published, in what format, how late, with which breakdowns, each code with a link to the evidence. Fixed rules turn the codes into 0–100; for example, 5 of 6 statistics are published, so availability is 83.3. |
-| Who checked the codes? | AI proposed them with a link to the evidence. One of us re-coded the 42 component codes blind: 71% agreement (κ 0.63), and the one error found raised Romania from 42.5 to 45.8. A second team member then coded the same items blind: the two of us agree on 71% (κ 0.65), and the disagreements go to adjudication. |
+| Where do the component scores come from? | From a coding sheet: for each of the six statistics, is it published, in what format, how late, with which breakdowns, each code with a link to the evidence. Fixed rules turn the codes into 0–100; for example, 5 of 6 statistics are published, and one has unknown coverage, so availability is 75.0. |
+| Who checked the codes? | AI proposed them with a link to the evidence. Two of us then coded them all again, blind: the 42 component codes (71% agreement, κ 0.65), the 108 per-statistic codes of the three countries (56%, κ 0.50) and the 50 Bulgaria–Poland codes (56%, κ 0.49). Every disagreement was settled at the source on 8 December. That moved Romania from 45.8 to 47.2, Bulgaria from 43.0 to 55.0 and Poland from 68.3 to 74.1. |
 | Doesn't publishing more put people at risk? | Almost 44% of the 2025 applicants sit in groups of one to four. Hiding only the groups under five protects the same people and keeps 99% of the detail, so protection is not a reason to publish less. |
-| Why these weights and bands? | Equal weights, because weights are a value judgement; we tested 20,000 others and Romania stays below fifty in 66%. The bands are IncNav's: very low under 25, low 25 to 50, high 50 to 75, very high 75 and over. |
+| Why these weights and bands? | Equal weights, because weights are a value judgement; we tested 20,000 others and Romania stays below fifty in 62%. The bands are IncNav's: very low under 25, low 25 to 50, high 50 to 75, very high 75 and over. |
 | How do you know the system works? | On the cases we built it with, our checker named 24 of 24 real data problems; simply comparing numbers got one. It runs every day, and 31 countries are recomputed from Eurostat and UNHCR. |
 | Is this an official assessment? | No. It is a test of the method, as the brief asks. |
 | Did you use UNHCR's own data? | Yes, as context: the portal's dashboards and the SEIS survey. UNHCR's Microdata Library has 16 survey datasets on Romania, none from the Romanian state, so even the survey data live abroad. They do not change the score, which counts national releases only. |

@@ -1,0 +1,500 @@
+{
+ "versiune": "v2.2 · 01.12.2026 (acoperirea publicării; praguri pe periodicitate)",
+ "periodicitate_legala": {
+  "S1": "lunar",
+  "S2": "trimestrial",
+  "S3": "lunar",
+  "S4": "anual",
+  "S5": "lunar",
+  "S6": "anual",
+  "S7": "anual"
+ },
+ "tari": {
+  "RO": {
+   "statistici": {
+    "S1": {
+     "p": 1,
+     "f": 1,
+     "lic": null,
+     "lag": 14,
+     "reg": 1.0,
+     "t": 1.0,
+     "d4": {
+      "sex": "yes",
+      "age": "partial",
+      "cit": "no",
+      "loc": "no",
+      "dis": "no"
+     },
+     "cov": null,
+     "full": {
+      "f": 0,
+      "lic": 0,
+      "lag": 20,
+      "reg": 0,
+      "d4": {
+       "sex": "no",
+       "age": "no",
+       "cit": "no",
+       "loc": "no",
+       "dis": "no"
+      },
+      "sursa": "comunicatele IGI din 20.01.2026 (1.200 de cereri în 2025), 14.09.2026 (935 în ian.–aug. 2026, din care 466 ale ucrainenilor) și 28.10.2026 (1.369 în ian.–sep. 2026): totaluri anuale sau cumulate de la începutul anului, fără serie lunară, fără defalcări; site „Copyright”. Ca la comunicatul din ianuarie, totalurile cumulate nu se numără ca perioade lunare (regularitate 0); întârzierea mediană 20 de zile (20, 14, 28)",
+      "t": 0.5
+     },
+     "sursa": "data.gov.ro, foaia CA (CC-BY-4.0 în catalogul CKAN); întârziere mediană 14 zile, 24/24 luni; acoperă doar 38,5% din cereri; analiza IGI 2025 nu dă cererile pe cetățenii"
+    },
+    "S2": {
+     "p": 1,
+     "f": 0,
+     "lic": 0,
+     "lag": null,
+     "reg": null,
+     "t": null,
+     "d4": {
+      "sex": "no",
+      "age": "no",
+      "cit": "no",
+      "loc": "no",
+      "dis": "no"
+     },
+     "sursa": "doar Evaluarea IGI 2024 (PDF creat pe 15.04.2025, ≈105 zile după anul de referință; 1 publicare din 8 trimestre așteptate); decizii doar pe tip; site „Copyright © DGCTI”, fără licență deschisă",
+     "cov": null
+    },
+    "S3": {
+     "p": 0
+    },
+    "S4": {
+     "p": 1,
+     "f": 0,
+     "lic": 0,
+     "lag": 10,
+     "reg": 0.5,
+     "t": 0.75,
+     "d4": {
+      "sex": "no",
+      "age": "no",
+      "cit": "no",
+      "loc": "no",
+      "dis": "no"
+     },
+     "sursa": "comunicatul IGI din 17.07.2026: 4.634 de beneficiari de protecție internațională cu drept de ședere valabil la 7 iulie 2026 (4.722 la 26 aprilie); text, fără tabel, fără defalcări, site fără licență deschisă; o publicare confirmată în fereastră din două anuale (găsit la verificarea surselor din 03.12.2026)"
+    },
+    "S5": {
+     "p": 1,
+     "f": 1,
+     "lic": 1,
+     "lag": 14,
+     "reg": 1.0,
+     "t": 1.0,
+     "d4": {
+      "sex": "yes",
+      "age": "partial",
+      "cit": "no",
+      "loc": "no",
+      "dis": "no"
+     },
+     "cov": 0.0,
+     "full": {
+      "f": 0,
+      "lic": 0,
+      "lag": 105,
+      "reg": 0.041666666666666664,
+      "d4": {
+       "sex": "no",
+       "age": "no",
+       "cit": "n/a",
+       "loc": "no",
+       "dis": "no"
+      },
+      "sursa": "stocul apare doar în Evaluarea IGI 2024 (162.147, PDF din 15.04.2025); analiza 2025 (21.05.2026) dă doar cumulul 201.890",
+      "t": 0.020833333333333332
+     },
+     "sursa": "data.gov.ro, foaia PT (CC-BY-4.0): permise emise lunar, nu stocul; fără defalcare pe cetățenie (adjudecare 08.12.2026: «nu», nu «nu se aplică»)"
+    },
+    "S6": {
+     "p": 1,
+     "f": 1,
+     "lic": null,
+     "lag": null,
+     "reg": 0.5,
+     "t": null,
+     "d4": {
+      "sex": "yes",
+      "age": "yes",
+      "cit": "n/a",
+      "loc": "yes",
+      "dis": "no"
+     },
+     "sursa": "INS TEMPO, matricea POP105B (populația rezidentă la 1 ianuarie pe vârste, sexe și cetățenie), categoria „Apatrid”: 296 (2024), 293 (2025), serie anuală 2014–2025, actualizată pe 19.10.2026 (găsit la verificarea surselor din 03.12.2026); data primei publicări a fiecărei valori nu e confirmată, deci întârzierea rămâne necunoscută; regularitate 0,5. Defalcarea pe județe vine din recensământul 2021, tabelul 1.18. Licența: insse.ro permite reutilizarea „conform licenței pentru o guvernare deschisă”, dar pagina TEMPO și site-ul recensământului nu o repetă; rămâne necunoscută"
+    }
+   },
+   "meta": {
+    "pop": "partial",
+    "concept": "partial",
+    "period": "yes",
+    "producer": "yes",
+    "date": "yes",
+    "method": "no"
+   },
+   "meta_corectitudine": "pop testat și greșit (H1: foaia CA are doar ucraineni, titlul nu spune); concept parțial (H2: „cumulat” prezentat ca beneficiari); celelalte elemente nu au un test de corectitudine",
+   "d6_nucleu": [
+    [
+     "S1",
+     2024,
+     2467,
+     2400,
+     "C03"
+    ],
+    [
+     "S1",
+     2025,
+     1200,
+     1185,
+     "C04"
+    ],
+    [
+     "S2",
+     2024,
+     724,
+     745,
+     "Evaluarea IGI 2024: 724 soluționate pozitiv vs Eurostat 745"
+    ],
+    [
+     "S5",
+     2024,
+     162147,
+     179735,
+     "C09"
+    ]
+   ],
+   "d6_lipsa": [
+    [
+     "S2",
+     2025,
+     "nepublicat"
+    ],
+    [
+     "S5",
+     2025,
+     "necomparabil"
+    ]
+   ],
+   "d6_exclus": [
+    "S2 2025: nepublicat național (0 în D6, ca la celelalte componente)",
+    "S5 2025: cumulat vs stoc, concept diferit (C10; 0 în D6)",
+    "S6: recensământ vs UNHCR și vs INS→Eurostat, concepte diferite (C12, C13)"
+   ],
+   "find": {
+    "link": "yes",
+    "portal": "yes",
+    "calendar": "no",
+    "stable_site": "yes",
+    "stable_portal": "yes"
+   },
+   "status": "coduri pe statistică extrase cu asistență AI din fișierele arhivate, apoi verificate orb de doi membri ai echipei (sarcinile E și V); cele 12 + 48 de dezacorduri adjudecate pe 08.12.2026, iar regula ferestrei aplicată pe 09.12.2026 la 3 itemi; foaia folosită: coding_sheet_v2_RO_BG_PL_human_adjudicated.csv"
+  },
+  "BG": {
+   "statistici": {
+    "S1": {
+     "p": 1,
+     "f": 1,
+     "lic": 0,
+     "lag": 12,
+     "reg": 0.9166666666666666,
+     "t": 0.9583333333333333,
+     "d4": {
+      "sex": "unknown",
+      "age": "unknown",
+      "cit": "partial",
+      "loc": "no",
+      "dis": "no"
+     },
+     "sursa": "ДАБ, XLSX lunar; fără licență pe pagină sau în fișiere; clase de vârstă Eurostat"
+    },
+    "S2": {
+     "p": 1,
+     "f": 1,
+     "lic": 0,
+     "lag": null,
+     "reg": 1.0,
+     "t": null,
+     "d4": {
+      "sex": "yes",
+      "age": "partial",
+      "cit": "yes",
+      "loc": "no",
+      "dis": "no"
+     },
+     "sursa": "ДАБ, XLSX lunar cu decizii pe tip, cetățenie, sex, vârstă; toate trimestrele acoperite",
+     "cov": null
+    },
+    "S3": {
+     "p": 1,
+     "f": 0,
+     "d4": {
+      "sex": "unknown",
+      "age": "unknown",
+      "cit": "unknown",
+      "loc": "unknown",
+      "dis": "unknown"
+     }
+    },
+    "S4": {
+     "p": 0
+    },
+    "S5": {
+     "p": 1,
+     "f": 0,
+     "d4": {
+      "sex": "unknown",
+      "age": "unknown",
+      "cit": "n/a",
+      "loc": "unknown",
+      "dis": "unknown"
+     }
+    },
+    "S6": {
+     "p": 1,
+     "f": 0,
+     "lic": 0,
+     "lag": 300,
+     "reg": null,
+     "t": null,
+     "d4": {
+      "sex": "yes",
+      "age": "partial",
+      "cit": "n/a",
+      "loc": "yes",
+      "dis": "no"
+     },
+     "sursa": "NSI, recensământul 2021, doar text PDF (539)"
+    }
+   },
+   "meta": {
+    "pop": "partial",
+    "concept": "yes",
+    "period": "yes",
+    "producer": "yes",
+    "date": "no",
+    "method": "no"
+   },
+   "meta_corectitudine": "netestat",
+   "d6_nucleu": [
+    [
+     "S1",
+     2024,
+     12250,
+     12260,
+     ""
+    ],
+    [
+     "S1",
+     2025,
+     3895,
+     3895,
+     ""
+    ],
+    [
+     "S2",
+     2024,
+     8091,
+     8220,
+     ""
+    ],
+    [
+     "S2",
+     2025,
+     4662,
+     4655,
+     ""
+    ],
+    [
+     "S5",
+     2025,
+     20418,
+     20385,
+     "înregistrări, același concept ca migr_asytpfm"
+    ]
+   ],
+   "d6_lipsa": [
+    [
+     "S5",
+     2024,
+     "neverificat"
+    ]
+   ],
+   "d6_exclus": [
+    "S6: recensământ vs UNHCR, concepte diferite",
+    "S5 2024: neverificat de noi (necunoscut, cu limite)"
+   ],
+   "find": {
+    "link": "yes",
+    "portal": "unknown",
+    "calendar": "no",
+    "stable_site": "yes",
+    "stable_portal": "unknown"
+   },
+   "status": "asistat de AI, apoi verificat orb de doi membri ai echipei (sarcinile P și V); dezacordurile adjudecate pe 08.12.2026"
+  },
+  "PL": {
+   "statistici": {
+    "S1": {
+     "p": 1,
+     "f": 1,
+     "lic": 1,
+     "lag": 45,
+     "reg": 0.75,
+     "t": 0.7083333333333333,
+     "d4": {
+      "sex": "yes",
+      "age": "unknown",
+      "cit": "partial",
+      "loc": "no",
+      "dis": "no"
+     },
+     "sursa": "UdSC XLSX anual și lunar; pe dane.gov.pl un set (Poliția de Frontieră) cu CC0; tabelele de azil fără clase de vârstă"
+    },
+    "S2": {
+     "p": 1,
+     "f": 1,
+     "lic": 1,
+     "lag": 21.5,
+     "reg": 1,
+     "t": 1.0,
+     "d4": {
+      "sex": "no",
+      "age": "no",
+      "cit": "partial",
+      "loc": "no",
+      "dis": "no"
+     },
+     "sursa": "UdSC XLSX pe gov.pl, fără licență declarată (CC0 doar pe dane.gov.pl); 7 din 8 trimestre"
+    },
+    "S3": {
+     "p": 1,
+     "f": 0,
+     "d4": {
+      "sex": "unknown",
+      "age": "unknown",
+      "cit": "unknown",
+      "loc": "unknown",
+      "dis": "unknown"
+     }
+    },
+    "S4": {
+     "p": 1,
+     "f": 1,
+     "lic": 1,
+     "t": null,
+     "d4": {
+      "sex": "unknown",
+      "age": "unknown",
+      "cit": "partial",
+      "loc": "unknown",
+      "dis": "unknown"
+     },
+     "sursa": "UdSC, stocul documentelor valabile la 01.01.2026, pe cetățenie; actualitatea nemăsurată",
+     "reg": 1
+    },
+    "S5": {
+     "p": 1,
+     "f": 1,
+     "lic": 1,
+     "t": null,
+     "d4": {
+      "sex": "yes",
+      "age": "partial",
+      "cit": "partial",
+      "loc": "partial",
+      "dis": "no"
+     },
+     "sursa": "dane.gov.pl, lunar, pe powiat, sex și an de naștere, CC0; actualitatea nemăsurată",
+     "reg": 0.75
+    },
+    "S6": {
+     "p": 1,
+     "f": 1,
+     "lic": 0,
+     "lag": 300,
+     "reg": 0,
+     "t": 0.0,
+     "d4": {
+      "sex": "yes",
+      "age": "unknown",
+      "cit": "n/a",
+      "loc": "no",
+      "dis": "unknown"
+     },
+     "sursa": "GUS, recensământul 2021, XLSX (sex, vârstă, voievodat); licența neverificată"
+    }
+   },
+   "meta": {
+    "pop": "yes",
+    "concept": "yes",
+    "period": "yes",
+    "producer": "yes",
+    "date": "partial",
+    "method": "partial"
+   },
+   "meta_corectitudine": "netestat",
+   "d6_nucleu": [
+    [
+     "S1",
+     2024,
+     17053,
+     16910,
+     ""
+    ],
+    [
+     "S1",
+     2025,
+     13232,
+     13230,
+     ""
+    ],
+    [
+     "S2",
+     2024,
+     8553,
+     8580,
+     ""
+    ],
+    [
+     "S2",
+     2025,
+     7587,
+     7590,
+     ""
+    ],
+    [
+     "S5",
+     2025,
+     969248,
+     969250,
+     "stoc la 01.01.2026"
+    ]
+   ],
+   "d6_lipsa": [
+    [
+     "S5",
+     2024,
+     "neverificat"
+    ]
+   ],
+   "d6_exclus": [
+    "S1 2025 pe harta migracje.gov.pl: cereri vs persoane, nedocumentat (notat în D5)",
+    "S6: recensământ vs UNHCR, concepte diferite",
+    "S5 2024: neverificat de noi (necunoscut, cu limite)"
+   ],
+   "find": {
+    "link": "yes",
+    "portal": "partial",
+    "calendar": "partial",
+    "stable_site": "yes",
+    "stable_portal": "yes"
+   },
+   "status": "asistat de AI, apoi verificat orb de doi membri ai echipei (sarcinile P și V); dezacordurile adjudecate pe 08.12.2026"
+  }
+ }
+}

@@ -101,17 +101,17 @@ Codurile vin din `analysis/v2/coduri_v2.json`, rezultatele din `analysis/v2/rezu
 
 | | Calculul | Valoarea |
 |---|---|---|
-| **D1** | S1 max(0,385, 1) = 1 · S2 1 · S3 0 · S4 1 (comunicatul IGI, 17.07.2026) · S5 max(0, 1) = 1 · S6 1 → 5 / 6 | **83,3** |
-| **D2** | q = (format + licență) / 2. S1 max(0,385 × 1, 0) = 0,385 · S2 0 · S5 max(0 × 1, 0) = 0 · S6 (1 + 0,5 necunoscut) / 2 = 0,75 → 1,135 / 6 | **18,9** |
-| **D3** | q = 0,5 × scorul întârzierii + 0,5 × regularitate. S1: structurat 1 × 0,385 = 0,385; comunicatul 0,5 × 1 + 0,5 × 0 = 0,5 → 0,5 · S2: trimestrial, D = 45, 105 zile ≤ 135 → ⅓; 0,5 × ⅓ + 0,5 × 0,125 = 0,229 · S5: structurat × 0 = 0; PDF: lunar, D = 30, 105 zile > 90 → 0; 0,5 × 0 + 0,5 × 1/24 = 0,021 · S4: anual, D = 90, 10 zile → 1; 0,5 × 1 + 0,5 × 0,5 = 0,75 · S6: întârziere necunoscută, regularitate 0,5 → necunoscut, numărat la mijloc 0,5 → 2,000 / 6 | **33,3** |
-| **D4** | q = defalcări aplicabile publicate / aplicabile. S1: sex 1, vârstă 0,5, cetățenie 0, localizare 0, dizabilitate 0 → 0,3; × 0,385 = 0,116 · S2 0 · S5: 4 aplicabile (cetățenia nu se aplică) → 0,375; × 0 = 0 · S4: fără defalcări → 0 · S6: sex 1, vârstă 1, localizare 1, dizabilitate 0 (cetățenia nu se aplică) → 0,75 → 0,866 / 6 | **14,4** |
-| **D5** | populație 0 (H1: foaia CA are doar ucraineni, titlul nu o spune) · concept 0,5 (H2: „cumulat” prezentat ca beneficiari) · perioadă 1 · producător 1 · dată 1 · metodă 0 → 3,5 / 6 | **58,3** |
+| **D1** | S1 max(necunoscut 0,5, 1) = 1 · S2 acoperire necunoscută → 0,5 · S3 0 · S4 1 (comunicatul IGI, 17.07.2026) · S5 max(0, 1) = 1 · S6 1 → 4,5 / 6 | **75,0** |
+| **D2** | q = (format + licență) / 2. S1 max(0,5 acoperire necunoscută × (1 + 0,5 licență necunoscută) / 2, 0) = 0,375 · S2 0 · S5 max(0 × 1, 0) = 0 · S6 (1 + 0,5 necunoscut) / 2 = 0,75 → 1,125 / 6 | **18,8** |
+| **D3** | q = 0,5 × scorul întârzierii + 0,5 × regularitate. S1: structurat 1 × 0,5 (acoperire necunoscută) = 0,5; comunicatul 0,5 × 1 + 0,5 × 0 = 0,5 → 0,5 · S2: acoperire, întârziere și regularitate necunoscute → 0,5 × 0,5 = 0,25 · S5: structurat × 0 = 0; PDF: lunar, D = 30, 105 zile > 90 → 0; 0,5 × 0 + 0,5 × 1/24 = 0,021 · S4: anual, D = 90, 10 zile → 1; 0,5 × 1 + 0,5 × 0,5 = 0,75 · S6: întârziere necunoscută, regularitate 0,5 → necunoscut, numărat la mijloc 0,5 → 2,021 / 6 | **33,7** |
+| **D4** | q = defalcări aplicabile publicate / aplicabile. S1: sex 1, vârstă 0,5, cetățenie 0, localizare 0, dizabilitate 0 → 0,3; × 0,5 (acoperire necunoscută) = 0,15 · S2 0 · S5: cetățenia se aplică (adjudecat: „nu”, nu „nu se aplică”) → 0,3; × 0 = 0 · S4: fără defalcări → 0 · S6: sex 1, vârstă 1, localizare 1, dizabilitate 0 (cetățenia nu se aplică) → 0,75 → 0,9 / 6 | **15,0** |
+| **D5** | populație 0,5 (H1: foaia CA are doar ucraineni, titlul nu o spune; adjudecat ca parțial) · concept 0,5 (H2: „cumulat” prezentat ca beneficiari) · perioadă 1 · producător 1 · dată 1 · metodă 0 → 4 / 6 | **66,7** |
 | **D6** | S1 2024: 2.467 vs 2.400 (+2,8%) → 0,5 · S1 2025: 1.200 vs 1.185 (+1,3%) → 1 · S2 2024: 724 vs 745 (−2,8%) → 0,5 · S5 2024: 162.147 vs 179.735 (−9,8%) → 0 · S2 2025: nepublicat → 0 · S5 2025: cumulat, nu stoc (necomparabil) → 0 → 2 / 6 | **33,3** |
-| **D7** | link 1 („Date deschise”, corectat după verificarea umană din 6 dec. 2026) · portal 1 · calendar 0 · site stabil 0,5 · portal stabil 1 → 3,5 / 5 | **70,0** |
+| **D7** | link 1 („Date deschise”, corectat după verificarea umană din 6 dec. 2026) · portal 1 · calendar 0 · site stabil 1 (adjudecat) · portal stabil 1 → 4 / 5 | **80,0** |
 
-**Indicatorii:** I1 = (83,3 + 70,0) / 2 = **76,7** · I2 = (18,9 + 58,3 + 33,3) / 3 = **36,8** · I3 = (33,3 + 14,4) / 2 = **23,9**.
-**Scorul v2.2:** (76,7 + 36,8 + 23,9) / 3 = **45,8**, „scăzut”. Rotunjirea e la o zecimală, jumătatea în sus, ca în `assets/js/team4-engine-v2.js`.
-**Incertitudinea:** interval Monte Carlo 90% 29,8–66,3; P(≥ 50) = 0,34. Limitele pentru cele două necunoscute (licența și întârzierea S6 în INS TEMPO): 44,0 (necunoscut = 0) până la 47,7 (necunoscut = 1).
+**Indicatorii:** I1 = (75,0 + 80,0) / 2 = **77,5** · I2 = (18,8 + 66,7 + 33,3) / 3 = **39,6** · I3 = (33,7 + 15,0) / 2 = **24,4**.
+**Scorul v2.2:** (77,5 + 39,6 + 24,4) / 3 = **47,2**, „scăzut”. Rotunjirea e la o zecimală, jumătatea în sus, ca în `assets/js/team4-engine-v2.js`.
+**Incertitudinea:** interval Monte Carlo 90% 31,3–67,6; P(≥ 50) = 0,38. Limitele pentru cele șase necunoscute (licența la S1 și S6, întârzierea la S2 și S6, acoperirea la S1 și S2): 42,1 (necunoscut = 0) până la 55,4 (necunoscut = 1).
 
 ## 3. De ce a fost făcută fiecare alegere
 
@@ -127,8 +127,8 @@ Niciun prag de mai jos nu e calibrat empiric.
 | Alegere | Valoare | Clasă | Sursă sau motiv | Ce se întâmplă dacă se schimbă |
 |---|---|---|---|---|
 | scala | 0–100 | C | ODIN și SPI raportează pe 0–100 | nimic (rescalare liniară) |
-| categoriile | 25 / 50 / 75 | O | IncNav propune patru niveluri; pragurile egal distanțate sunt o convenție, nu un standard validat | v1: România stă pe 50: P(scor ≥ 47,5) = 0,67, P(≥ 52,5) = 0,34 (`audit_v2_rezultate.json` A5); v2.2: P(≥ 50) = 0,34 |
-| ponderi egale | 1/7 (v1); 1/3 pe indicator (v2) | C | nu există dovezi publicate pentru ponderi inegale; agregatele ODIN și SPI sunt medii neponderate | sensibilitate Dirichlet: v1 39,7–58,8; v2.2 29,8–66,3 |
+| categoriile | 25 / 50 / 75 | O | IncNav propune patru niveluri; pragurile egal distanțate sunt o convenție, nu un standard validat | v1: România stă pe 50: P(scor ≥ 47,5) = 0,67, P(≥ 52,5) = 0,38 (`audit_v2_rezultate.json` A5); v2.2: P(≥ 50) = 0,38 |
+| ponderi egale | 1/7 (v1); 1/3 pe indicator (v2) | C | nu există dovezi publicate pentru ponderi inegale; agregatele ODIN și SPI sunt medii neponderate | sensibilitate Dirichlet: v1 39,7–58,8; v2.2 31,3–67,6 |
 | cod parțial | 0,5 | O | mijlocul dintre absent și prezent; folosit doar cu dovezi de acoperire parțială | codarea ±0,25 explică circa 3% din varianța scorului (A5); în v2.2, 0,01 (Sobol) |
 | plafonul de acoperire (v1) | D3 ≤ D1 | S (adaptat) | ODIN, metadatele ODD 17.18.1, p. 2 și p. 4: elementele 2–5 „cannot score higher … than coverage element 1 … to prevent inflated coverage scores based on the publication of just a few indicators”; l-am aplicat actualității | fără plafon 54,6 (ridicat); în v2 plafonul nu mai e necesar, pentru că D3 e pe statistică |
 | pragurile de întârziere | v1: 30 / 60 / 90 de zile; v2.2: D, 2D, 3D | O | o, două, trei perioade de raportare; nu e un standard publicat | ±5 zile: 0% din varianță (Sobol v2.2) |
@@ -190,10 +190,10 @@ Există dovezi că statistica e colectată sau compilată?
   - în v1, „necunoscut” și „temporar inaccesibil” se înregistrau și se notau după reîncercări;
   - **limitele sunt acum calculate** (`pages/audit.html`, blocul `Limite_L1`): fiecare element codat parțial doar pentru că accesul a eșuat ia „nu” (limita de jos) și „da” (limita de sus);
   - limitele v1: România (site-ul IGI, erori 502 intermitente) **48,7 – 49,8 – 51,0**; pilotul Bulgariei (portal 403) 52,2 – 53,4 – 54,6;
-  - în v2.2, necunoscutele iau 0,5, cu limitele 0 și 1: România 44,0–47,7.
+  - în v2.2, necunoscutele iau 0,5, cu limitele 0 și 1: România 42,1–55,4.
 - **L2 Suprimarea justificată:**
   - există acum un cod separat, **„protected”**: o defalcare publicată cu celule suprimate după o regulă documentată se numără „da”, deci protecția nu e penalizată niciodată;
   - în codarea României, nicio defalcare nu e parțială din cauza suprimării (vârsta e parțială pentru că clasele nu sunt standard), deci scorul nu se schimbă;
   - un test din `pages/audit.html` și unul din `tests/test_v2_proprietati.py` verifică regula.
 - **L3 Judecata:** codurile parțiale și toleranțele D6 implică judecată; fiabilitatea între doi codori umani orbi: sarcina E 71,4% (κ 0,65), sarcina V 55,6% (κ 0,50), sarcina P 56,0% (κ 0,49); dezacordurile sunt în adjudecare.
-- **L4 O singură țară:** codebook-ul a fost aplicat complet doar României; analiza pe 31 de țări e o triere automată pe portal, iar Bulgaria și Polonia sunt piloți preliminari.
+- **L4 O singură țară:** codebook-ul a fost aplicat complet doar României; analiza pe 31 de țări e o triere automată pe portal, iar Bulgaria și Polonia sunt piloți, cu coduri verificate orb de doi oameni și adjudecate.

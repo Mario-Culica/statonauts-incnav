@@ -13,7 +13,8 @@ if os.name == "nt":  # Windows: paths over 260 characters need the \\?\ form
     V2 = "\\\\?\\" + os.path.abspath(V2)
 from score_coding_sheet_v2 import CORE, FIND5, META6, score_country  # noqa: E402
 
-rows = list(csv.DictReader(open(os.path.join(V2, "coding_sheet_v2_RO_BG_PL_ai_assisted.csv"), encoding="utf-8-sig")))
+# the sheet the scores use since 09.12.2026: AI-assisted codes replaced by the two coders' adjudicated codes
+rows = list(csv.DictReader(open(os.path.join(V2, "coding_sheet_v2_RO_BG_PL_human_adjudicated.csv"), encoding="utf-8-sig")))
 ref = json.load(open(os.path.join(V2, "rezultate_v2.json"), encoding="utf-8"))["tari"]
 fails = 0
 for c in ("RO", "BG", "PL"):
@@ -23,6 +24,22 @@ for c in ("RO", "BG", "PL"):
         and [score_country(rc, 0)["score"], score_country(rc, 1)["score"]] == list(ref[c]["limite_necunoscute"].values())
     print(("PASS" if ok else "FAIL"), c, got["score"], "vs", ref[c]["scor"])
     fails += not ok
+
+# the earlier AI-assisted sheet still scores as published before the human check (kept for the record)
+ai = list(csv.DictReader(open(os.path.join(V2, "coding_sheet_v2_RO_BG_PL_ai_assisted.csv"), encoding="utf-8-sig")))
+for c, want in (("RO", 45.8), ("BG", 43.0), ("PL", 68.3)):
+    got = score_country([r for r in ai if r["country"] == c])["score"]
+    print(("PASS" if got == want else "FAIL"), c, "AI-assisted sheet", got)
+    fails += got != want
+
+# a coverage coded "unknown" by the coders takes 0.5, and 0 or 1 for the bounds
+u = [dict(r) for r in rows if r["country"] == "PL"]
+for r in u:
+    if r["record_type"] == "statistic" and r["item"] == "S1":
+        r["coverage_share"] = "unknown"
+lo, mid, hi = (score_country(u, x)["score"] for x in (0, .5, 1))
+print(("PASS" if lo <= mid <= hi and lo < hi else "FAIL"), "unknown coverage bounds", lo, mid, hi)
+fails += not (lo <= mid <= hi and lo < hi)
 
 cols = rows[0].keys()
 

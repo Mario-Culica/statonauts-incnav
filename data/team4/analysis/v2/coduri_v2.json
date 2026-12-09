@@ -15,7 +15,7 @@
     "S1": {
      "p": 1,
      "f": 1,
-     "lic": 1,
+     "lic": null,
      "lag": 14,
      "reg": 1.0,
      "t": 1.0,
@@ -26,7 +26,7 @@
       "loc": "no",
       "dis": "no"
      },
-     "cov": 0.385,
+     "cov": null,
      "full": {
       "f": 0,
       "lic": 0,
@@ -48,9 +48,9 @@
      "p": 1,
      "f": 0,
      "lic": 0,
-     "lag": 105,
-     "reg": 0.125,
-     "t": 0.22916666666666666,
+     "lag": null,
+     "reg": null,
+     "t": null,
      "d4": {
       "sex": "no",
       "age": "no",
@@ -58,7 +58,8 @@
       "loc": "no",
       "dis": "no"
      },
-     "sursa": "doar Evaluarea IGI 2024 (PDF creat pe 15.04.2025, ≈105 zile după anul de referință; 1 publicare din 8 trimestre așteptate); decizii doar pe tip; site „Copyright © DGCTI”, fără licență deschisă"
+     "sursa": "doar Evaluarea IGI 2024 (PDF creat pe 15.04.2025, ≈105 zile după anul de referință; 1 publicare din 8 trimestre așteptate); decizii doar pe tip; site „Copyright © DGCTI”, fără licență deschisă",
+     "cov": null
     },
     "S3": {
      "p": 0
@@ -89,7 +90,7 @@
      "d4": {
       "sex": "yes",
       "age": "partial",
-      "cit": "n/a",
+      "cit": "no",
       "loc": "no",
       "dis": "no"
      },
@@ -109,7 +110,7 @@
       "sursa": "stocul apare doar în Evaluarea IGI 2024 (162.147, PDF din 15.04.2025); analiza 2025 (21.05.2026) dă doar cumulul 201.890",
       "t": 0.020833333333333332
      },
-     "sursa": "data.gov.ro, foaia PT (CC-BY-4.0): permise emise lunar, nu stocul; cetățenia nu se aplică"
+     "sursa": "data.gov.ro, foaia PT (CC-BY-4.0): permise emise lunar, nu stocul; fără defalcare pe cetățenie (adjudecare 08.12.2026: «nu», nu «nu se aplică»)"
     },
     "S6": {
      "p": 1,
@@ -129,7 +130,7 @@
     }
    },
    "meta": {
-    "pop": "no",
+    "pop": "partial",
     "concept": "partial",
     "period": "yes",
     "producer": "yes",
@@ -188,10 +189,10 @@
     "link": "yes",
     "portal": "yes",
     "calendar": "no",
-    "stable_site": "partial",
+    "stable_site": "yes",
     "stable_portal": "yes"
    },
-   "status": "coduri v2 pe statistică extrase cu asistență AI din fișierele arhivate; codurile D1–D7 pe canale verificate orb de un membru al echipei (sarcina E, 06.12.2026: acord 71%, κ 0,63; o eroare corectată: legătura „Date deschise”); codurile pe statistică (sarcina V) încă neverificate"
+   "status": "coduri pe statistică extrase cu asistență AI din fișierele arhivate, apoi verificate orb de doi membri ai echipei (sarcinile E și V); cele 12 + 48 de dezacorduri adjudecate pe 08.12.2026, iar regula ferestrei aplicată pe 09.12.2026 la 3 itemi; foaia folosită: coding_sheet_v2_RO_BG_PL_human_adjudicated.csv"
   },
   "BG": {
    "statistici": {
@@ -203,9 +204,9 @@
      "reg": 0.9166666666666666,
      "t": 0.9583333333333333,
      "d4": {
-      "sex": "yes",
-      "age": "yes",
-      "cit": "yes",
+      "sex": "unknown",
+      "age": "unknown",
+      "cit": "partial",
       "loc": "no",
       "dis": "no"
      },
@@ -215,39 +216,56 @@
      "p": 1,
      "f": 1,
      "lic": 0,
-     "lag": 12,
+     "lag": null,
      "reg": 1.0,
-     "t": 1.0,
+     "t": null,
      "d4": {
       "sex": "yes",
-      "age": "yes",
+      "age": "partial",
       "cit": "yes",
       "loc": "no",
       "dis": "no"
      },
-     "sursa": "ДАБ, XLSX lunar cu decizii pe tip, cetățenie, sex, vârstă; toate trimestrele acoperite"
+     "sursa": "ДАБ, XLSX lunar cu decizii pe tip, cetățenie, sex, vârstă; toate trimestrele acoperite",
+     "cov": null
     },
     "S3": {
-     "p": 0
+     "p": 1,
+     "f": 0,
+     "d4": {
+      "sex": "unknown",
+      "age": "unknown",
+      "cit": "unknown",
+      "loc": "unknown",
+      "dis": "unknown"
+     }
     },
     "S4": {
      "p": 0
     },
     "S5": {
-     "p": 0
+     "p": 1,
+     "f": 0,
+     "d4": {
+      "sex": "unknown",
+      "age": "unknown",
+      "cit": "n/a",
+      "loc": "unknown",
+      "dis": "unknown"
+     }
     },
     "S6": {
      "p": 1,
      "f": 0,
      "lic": 0,
-     "lag": null,
-     "reg": 0,
-     "t": 0.0,
+     "lag": 300,
+     "reg": null,
+     "t": null,
      "d4": {
-      "sex": "no",
-      "age": "no",
+      "sex": "yes",
+      "age": "partial",
       "cit": "n/a",
-      "loc": "no",
+      "loc": "yes",
       "dis": "no"
      },
      "sursa": "NSI, recensământul 2021, doar text PDF (539)"
@@ -255,7 +273,7 @@
    },
    "meta": {
     "pop": "partial",
-    "concept": "partial",
+    "concept": "yes",
     "period": "yes",
     "producer": "yes",
     "date": "no",
@@ -312,12 +330,12 @@
    ],
    "find": {
     "link": "yes",
-    "portal": "no",
+    "portal": "unknown",
     "calendar": "no",
     "stable_site": "yes",
-    "stable_portal": "partial"
+    "stable_portal": "unknown"
    },
-   "status": "preliminar, asistat de AI; de verificat de doi oameni (sarcina P)"
+   "status": "asistat de AI, apoi verificat orb de doi membri ai echipei (sarcinile P și V); dezacordurile adjudecate pe 08.12.2026"
   },
   "PL": {
    "statistici": {
@@ -325,13 +343,13 @@
      "p": 1,
      "f": 1,
      "lic": 1,
-     "lag": 21.5,
-     "reg": 0.7083333333333334,
-     "t": 0.8541666666666667,
+     "lag": 45,
+     "reg": 0.75,
+     "t": 0.7083333333333333,
      "d4": {
       "sex": "yes",
-      "age": "no",
-      "cit": "yes",
+      "age": "unknown",
+      "cit": "partial",
       "loc": "no",
       "dis": "no"
      },
@@ -340,35 +358,44 @@
     "S2": {
      "p": 1,
      "f": 1,
-     "lic": 0,
+     "lic": 1,
      "lag": 21.5,
-     "reg": 0.875,
-     "t": 0.9375,
+     "reg": 1,
+     "t": 1.0,
      "d4": {
-      "sex": "yes",
+      "sex": "no",
       "age": "no",
-      "cit": "yes",
+      "cit": "partial",
       "loc": "no",
       "dis": "no"
      },
      "sursa": "UdSC XLSX pe gov.pl, fără licență declarată (CC0 doar pe dane.gov.pl); 7 din 8 trimestre"
     },
     "S3": {
-     "p": 0
+     "p": 1,
+     "f": 0,
+     "d4": {
+      "sex": "unknown",
+      "age": "unknown",
+      "cit": "unknown",
+      "loc": "unknown",
+      "dis": "unknown"
+     }
     },
     "S4": {
      "p": 1,
      "f": 1,
-     "lic": 0,
+     "lic": 1,
      "t": null,
      "d4": {
-      "sex": "no",
-      "age": "no",
-      "cit": "yes",
-      "loc": "no",
-      "dis": "no"
+      "sex": "unknown",
+      "age": "unknown",
+      "cit": "partial",
+      "loc": "unknown",
+      "dis": "unknown"
      },
-     "sursa": "UdSC, stocul documentelor valabile la 01.01.2026, pe cetățenie; actualitatea nemăsurată"
+     "sursa": "UdSC, stocul documentelor valabile la 01.01.2026, pe cetățenie; actualitatea nemăsurată",
+     "reg": 1
     },
     "S5": {
      "p": 1,
@@ -377,36 +404,37 @@
      "t": null,
      "d4": {
       "sex": "yes",
-      "age": "yes",
-      "cit": "n/a",
-      "loc": "yes",
+      "age": "partial",
+      "cit": "partial",
+      "loc": "partial",
       "dis": "no"
      },
-     "sursa": "dane.gov.pl, lunar, pe powiat, sex și an de naștere, CC0; actualitatea nemăsurată"
+     "sursa": "dane.gov.pl, lunar, pe powiat, sex și an de naștere, CC0; actualitatea nemăsurată",
+     "reg": 0.75
     },
     "S6": {
      "p": 1,
      "f": 1,
-     "lic": null,
-     "lag": null,
+     "lic": 0,
+     "lag": 300,
      "reg": 0,
      "t": 0.0,
      "d4": {
       "sex": "yes",
-      "age": "yes",
+      "age": "unknown",
       "cit": "n/a",
-      "loc": "yes",
-      "dis": "no"
+      "loc": "no",
+      "dis": "unknown"
      },
      "sursa": "GUS, recensământul 2021, XLSX (sex, vârstă, voievodat); licența neverificată"
     }
    },
    "meta": {
     "pop": "yes",
-    "concept": "partial",
+    "concept": "yes",
     "period": "yes",
     "producer": "yes",
-    "date": "yes",
+    "date": "partial",
     "method": "partial"
    },
    "meta_corectitudine": "netestat",
@@ -466,7 +494,7 @@
     "stable_site": "yes",
     "stable_portal": "yes"
    },
-   "status": "preliminar, asistat de AI; de verificat de doi oameni (sarcina P)"
+   "status": "asistat de AI, apoi verificat orb de doi membri ai echipei (sarcinile P și V); dezacordurile adjudecate pe 08.12.2026"
   }
  }
 }

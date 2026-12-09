@@ -3,7 +3,7 @@
   {
    "test": "The shared engine gives exactly the published v2.2 scores (RO, BG, PL)",
    "trecut": true,
-   "detaliu": "{'RO': 45.8, 'BG': 43.0, 'PL': 68.3}"
+   "detaliu": "{'RO': 47.2, 'BG': 55.0, 'PL': 74.1}"
   },
   {
    "test": "The path of the 18 interventions is identical to metodologie_v2.py",
@@ -28,12 +28,12 @@
   {
    "test": "Justified suppression does not raise granularity invisibility",
    "trecut": true,
-   "detaliu": "(0.484, 0.452)"
+   "detaliu": "(0.471, 0.438)"
   },
   {
    "test": "\"Perfect\" country (synthetic): with all interventions, translation and machine-readable files, U = 100; without machine-readable files, U < 100",
    "trecut": true,
-   "detaliu": "(88.0, 100.0)"
+   "detaliu": "(88.12, 100.0)"
   },
   {
    "test": "KG: every claim conforms to the shape (SHACL, checked in Python)",
@@ -81,24 +81,24 @@
    "detaliu": ""
   },
   {
-   "test": "Twin: empty plan = 45.8 and all 18 = 100",
+   "test": "Twin: empty plan = Romania's score (47.2) and all 18 = 100",
    "trecut": true,
-   "detaliu": ""
+   "detaliu": "(np.float64(47.2), np.float64(100.0))"
   },
   {
    "test": "Shapley: efficiency (sum of phi = v(N) - v(empty)) for S",
    "trecut": true,
-   "detaliu": "(54.19, np.float64(54.2))"
+   "detaliu": "(52.81, np.float64(52.8))"
   },
   {
    "test": "Shapley: efficiency for U (18 interventions + translation)",
    "trecut": true,
-   "detaliu": "(85.13, np.float64(85.16))"
+   "detaliu": "(81.75, np.float64(81.75))"
   },
   {
    "test": "Twin: the U-optimal plan has U >= the S-optimal plan, at the same budget",
    "trecut": true,
-   "detaliu": "{'S': {'plan': [1, 2, 3, 4, 5, 7, 13, 15], 'S': 84.2, 'U': 61.2, 'risc': 45.5, 'cost': 8.0}, 'U': {'plan': [1, 2, 4, 5, 7, 10, 11, 13], 'S': 81.5, 'U': 63.2, 'risc': 31.8, 'cost': 8.0}}"
+   "detaliu": "{'S': {'plan': [1, 2, 3, 4, 5, 7, 13, 15], 'S': 85.6, 'U': 67.8, 'risc': 41.7, 'cost': 8.0}, 'U': {'plan': [1, 2, 4, 5, 7, 10, 13, 19], 'S': 81.3, 'U': 68.8, 'risc': 29.2, 'cost': 8.0}}"
   },
   {
    "test": "Twin: the cost-U Pareto frontier is monotone",
@@ -158,7 +158,7 @@
   {
    "test": "Documented residual: no statistics, but with channel metadata and findability, S > 0 (D5, D7 at channel level), while U = 0",
    "trecut": true,
-   "detaliu": "21.8"
+   "detaliu": "24.4"
   },
   {
    "test": "Compensability: with no findability at all, S stays high (compensatory), U falls to 0 (non-compensatory)",

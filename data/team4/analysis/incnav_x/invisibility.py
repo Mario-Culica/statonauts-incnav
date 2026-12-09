@@ -46,8 +46,8 @@ def cell(T, stare, s, n, u, flags, users=core.USERS):
     tri = {"yes": 1.0, "protected": 1.0, "partial": .5, "no": 0.0}
 
     def best(q, cov_w=True):
-        return max(((st.get("cov", 1) if (r is st and cov_w) else 1.0) * q(r)) for r in rel)
-    v["3 acoperire"] = max(st.get("cov", 1), 1.0 if st.get("full") else 0.0)
+        return max(((core.covv(st) if (r is st and cov_w) else 1.0) * q(r)) for r in rel)
+    v["3 acoperire"] = max(core.covv(st), 1.0 if st.get("full") else 0.0)
     sem = (tri.get(T["meta"]["pop"], .5) + tri.get(T["meta"]["concept"], .5)) / 2
     if "undeclared_subpopulation" in flags.get(s, set()):
         sem = min(sem, .5)
@@ -129,7 +129,7 @@ def inclusion_gap(c):
     """Statistical Inclusion Gap: nominal availability → coverage → effective access → correct interpretation."""
     T = core.country(c); st = T["statistici"]; S6 = [k for k in core.engine()["S"]]
     nominal = 100 * sum(1 for k in S6 if st[k].get("p")) / 6
-    covered = 100 * sum(max(st[k].get("cov", 1), 1 if st[k].get("full") else 0) for k in S6 if st[k].get("p")) / 6
+    covered = 100 * sum(max(core.covv(st[k]), 1 if st[k].get("full") else 0) for k in S6 if st[k].get("p")) / 6
     ei = core.effective_inclusion(T)
     pc = ei["P_cumulat"]
     return {"disponibilitate_nominala": round(nominal, 1), "acoperire_ajustata": round(covered, 1),

@@ -9,25 +9,25 @@ This is the story of one number: about Romania, the people who fled to it, and t
 It starts in Timișoara. A school has to plan its places, and the mayor needs one number: how many children under temporary protection live in the county? The mayor asks the immigration authority, the open-data portal, the employment agency, Eurostat, UNHCR. Five doors, five near-misses. Yet every permit is issued in a county office, in Timișoara itself. The number is born a few streets away, and it never comes back.
 
 ## 3 · Where the number goes
-So where does it go? To Bucharest, then to Eurostat in Luxembourg. Romania's statistics programme says it plainly: these figures exist for transmission to Eurostat. We measured how much makes the trip back. Out of a hundred, Romania scores forty-five point eight. In IncNav's bands, that is low.
+So where does it go? To Bucharest, then to Eurostat in Luxembourg. Romania's statistics programme says it plainly: these figures exist for transmission to Eurostat. We measured how much makes the trip back. Out of a hundred, Romania scores forty-seven point two. In IncNav's bands, that is low.
 
 ## 4 · How we chose the indicators
 We did not invent a ruler. We took IncNav's own definition of dissemination, timely, accessible, documented, disaggregated and confidential, and turned each word into a check. Can you find it at home? Indicator one. Can you open it, see who it counts, and does it match Eurostat? Indicator two. Does it arrive on time, with the detail a mayor needs? Indicator three. Protecting people never costs points.
 
-## 5 · How 45.8 is computed
-For Romania: finding the numbers, seventy-seven. Opening and understanding them, thirty-seven. Getting them on time and in detail, twenty-four: decisions come once a year, in a PDF. The average is forty-five point eight.
+## 5 · How 47.2 is computed
+For Romania: finding the numbers, seventy-seven and a half. Opening and understanding them, forty. Getting them on time and in detail, twenty-four: decisions come once a year, in a PDF. The average is forty-seven point two.
 
 ## 6 · The six statistics
 We check the same six statistics in every country, taken from the international recommendations, so no country is judged only on what it chooses to show. Pending asylum applications: produced every month, sent to Eurostat every month, never published in Romania.
 
 ## 7 · Six rules
-Could a country game this? Six rules say no. Publishing more never lowers the score. A file about some of the people earns only part of the points: the open asylum file covers thirty-eight percent of applicants, so it earns thirty-eight percent. And what we do not know counts as half.
+Could a country game this? Six rules say no. Publishing more never lowers the score. A file about some of the people earns only part of the points: the open temporary-protection file counts permits, not the people under protection, so it earns nothing for them. And what we do not know counts as half.
 
 ## 8 · Did our choices decide the result?
-Then we tried to prove ourselves wrong, with twenty thousand different weightings. Romania stays below fifty in sixty-six percent of them. Only the weights really move the score, and every choice is written down.
+Then we tried to prove ourselves wrong, with twenty thousand different weightings. Romania stays below fifty in sixty-two percent of them. Only the weights really move the score, and every choice is written down.
 
 ## 9 · Limitations
-What we cannot claim yet: the exact decimal. The codes were gathered with AI help; one of us re-checked them blind, and a second check is being compared. The six statistics are our choice, Bulgaria and Poland are preliminary, and this is a test of the method, not a verdict on Romania.
+What we cannot claim: the exact decimal. The codes were gathered with AI help; two of us coded them again, blind, and settled every disagreement at the source. The six statistics are our choice, Bulgaria has many codes nobody could settle, and this is a test of the method, not a verdict on Romania.
 
 ## 10 · Two doors
 Back to our number, and its two doors. The same thirteen statistics, scored twice: through the Romanian door, a mayor sees forty-nine; through Luxembourg, an analyst sees sixty-six. The data are not missing. They leave the country before they reach home.
@@ -42,13 +42,13 @@ And what comes home can be wrong. The open file called asylum applications count
 It also comes home in Romanian only. Not one national statistic exists in Ukrainian or English. So we built the page ourselves, in Ukrainian, with the help lines.
 
 ## 14 · AI, with a person deciding
-To follow thousands of numbers, an AI agent proposes every code with a link to the evidence, and a person has the last word. It matters: coding blind, one of us agreed with the AI seven times in ten, and caught the one error that moved the score. Let me take the mayor's question to the app.
+To follow thousands of numbers, an AI agent proposes every code with a link to the evidence, and a person has the last word. It matters: two of us coded everything again, blind, and settled each disagreement at the source; that moved Romania from forty-five point eight to forty-seven point two. Let me take the mayor's question to the app.
 
 ## 15 · Live demo
-One: the assistant answers the mayor: what data exist for Timiș? Every figure has its source; where nothing exists, it says not published. Two: the Lab, where forty-five point eight opens down to every statistic. Three: another country, scored live.
+One: the assistant answers the mayor: what data exist for Timiș? Every figure has its source; where nothing exists, it says not published. Two: the Lab, where forty-seven point two opens down to every statistic. Three: another country, scored live.
 
 ## 16 · Any country
-And it is not only Romanian. Same Eurostat data: Romania forty-five point eight, Bulgaria forty-three, Poland sixty-eight. The difference is what each one publishes at home.
+And it is not only Romanian. Same Eurostat data: Romania forty-seven point two, Bulgaria fifty-five, Poland seventy-four. The difference is what each one publishes at home.
 
 ## 17 · Feasible
 A new country takes one person two and a half to four hours, with public sources only, a form and a guide, and a second person to check.
@@ -57,7 +57,7 @@ A new country takes one person two and a half to four hours, with public sources
 The tools reach beyond dissemination. On Data Use in Romania, of twenty-four statistical statements in policy documents, only four name a public source.
 
 ## 19 · The path
-What would bring the number home? Twelve of our eighteen proposals take Romania from forty-five point eight to eighty-seven, and eleven of them use data the state already holds.
+What would bring the number home? Twelve of our eighteen proposals take Romania from forty-seven point two to eighty-four point six, and eleven of them use data the state already holds.
 
 ## 20 · What we ask
 It starts with three decisions. A monthly table with a release date. Temporary protection by county, rounded to five. And publish at home what already goes to Eurostat, with a summary in Ukrainian.

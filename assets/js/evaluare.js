@@ -128,7 +128,7 @@
   $('#evJson').addEventListener('click', function () { var x = window.__evResult || {}; download('score_v2_' + ($('#evCountry').value || 'XX') + '.json', 'application/json', JSON.stringify({ country: $('#evCountry').value, method: 'Statonauts IncNav Data Dissemination', computed_in: 'evaluare.html (team4-sheet-scorer.js)', result: x, sheet: rows }, null, 1)); });
 
   rows = blankRows('XX'); render();
-  fetch('../data/team4/analysis/v2/coding_sheet_v2_RO_BG_PL_ai_assisted.csv', { cache: 'no-store' }).then(function (r) { return r.text(); }).then(function (t) {
+  fetch('../data/team4/analysis/v2/coding_sheet_v2_RO_BG_PL_human_adjudicated.csv', { cache: 'no-store' }).then(function (r) { return r.text(); }).then(function (t) {
     example = S.parseCsv(t);
     var q = new URLSearchParams(location.search).get('tara');
     load(q && /^(RO|BG|PL)$/.test(q) ? q : 'RO');

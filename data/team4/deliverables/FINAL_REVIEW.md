@@ -1,6 +1,6 @@
 # Final critical review · after the audit of 28 November 2026
 
-> **Historical record (methodology v1, 28 Nov 2026).** The scores below (49.8 and its components) are the v1 baseline. The current headline is methodology v2.2: Romania 45.8 (90% interval 29.8–66.3), Bulgaria 43.0, Poland 68.3; see `METHODOLOGY_AUDIT_V2.md`.
+> **Historical record (methodology v1, 28 Nov 2026).** The scores below (49.8 and its components) are the v1 baseline. The current headline is methodology v2.2: Romania 47.2 (90% interval 31.3–67.6), Bulgaria 55.0, Poland 74.1; see `METHODOLOGY_AUDIT_V2.md`.
 
 Written as an attempt to falsify our own conclusions, not to defend them.
 
@@ -12,7 +12,7 @@ Written as an attempt to falsify our own conclusions, not to defend them.
 | I1 Availability and findability (D1 66.7, D7 50) | 66.7 | high |
 | I2 Open, documented format (D2 25, D5 64.3, D6 46.2) | 45.2 | low |
 | I3 Timeliness and detail (D3 66.7 capped from 100, D4 30) | 48.4 | low |
-| Methodological uncertainty interval (5–95%) | 39.7–58.9 (Python), 39.7–58.8 (JS) | — |
+| Methodological uncertainty interval (5–95%) | 52.8–58.9 (Python), 39.7–58.8 (JS) | — |
 | P(score ≥ 50) | 0.50 (weights, thresholds, partial codes); 0.51 (weights only) | — |
 | Dirichlet analytical check | mean 49.84, SD 5.67 (simulated 5.69) | — |
 | Alternative aggregations | geometric mean 46.9; median 50; minimum 25; mean of the 3 indicators 50.7 | — |

@@ -6,7 +6,7 @@ Pitch: `deck/pitch-scurt-final/index.html` · 25 de slide-uri · țintă 12–13
 
 Tot pitch-ul urmărește **un singur număr**: câți copii cu protecție temporară trăiesc în județul Timiș. Numărul se naște la Timișoara, în biroul care eliberează permisele. Pleacă la București, apoi la Luxemburg, la Eurostat. Acasă nu se mai întoarce. Fiecare capitol e o etapă a drumului lui:
 
-1. **Un singur număr** (1–4): primarul din Timișoara îl caută și nu-l găsește; cât de mult din ce știe statul ajunge înapoi acasă: 45,8 din 100.
+1. **Un singur număr** (1–4): primarul din Timișoara îl caută și nu-l găsește; cât de mult din ce știe statul ajunge înapoi acasă: 47,2 din 100.
 2. **Cum măsurăm** (5–10): cum am transformat definiția oficială în trei indicatori, cum calculăm, de ce nu se poate trișa, cât de siguri suntem, ce nu putem afirma.
 3. **Unde se duce numărul** (11–15): pleacă din țară (49 acasă, 66 la Luxemburg), se pierde pe drum (2%), uneori se întoarce greșit, în limba greșită, și nu din cauza protecției datelor.
 4. **Ce am construit** (16–21): cum îl urmărim cu AI și un om care decide, demo-ul cu întrebarea primarului, dovezile, alte țări, cât costă, celelalte dimensiuni.
@@ -59,13 +59,13 @@ Pentru fiecare slide: **când** (cronometru, ritm de ~130 de cuvinte pe minut, c
 
 ### 4 · Where the number goes · 1:29–2:05 · vorbitorul 1
 
-**Apeși:** → o dată: apare întrebarea. Încă un click: inelul se umple la 45.8.
+**Apeși:** → o dată: apare întrebarea. Încă un click: inelul se umple la 47.2.
 
 **Spui:**
 
-> So where does the number go? To Bucharest, and then to Luxembourg, to Eurostat. Romania's own statistics programme says it plainly: these figures exist for transmission to Eurostat. For the public at home, there is a press release. We measured how much makes the trip back. Out of a hundred, Romania scores forty-five point eight. In IncNav's four bands, from very low to very high, that is low.
+> So where does the number go? To Bucharest, and then to Luxembourg, to Eurostat. Romania's own statistics programme says it plainly: these figures exist for transmission to Eurostat. For the public at home, there is a press release. We measured how much makes the trip back. Out of a hundred, Romania scores forty-seven point two. In IncNav's four bands, from very low to very high, that is low.
 
-**Cum:** Pune întrebarea și lasă-o o clipă în aer. Click pe „We measured how much makes the trip back”. Când inelul se umple: „Forty-five… point eight.” Pauză. „Low.”
+**Cum:** Pune întrebarea și lasă-o o clipă în aer. Click pe „We measured how much makes the trip back”. Când inelul se umple: „Forty-seven… point two.” Pauză. „Low.”
 
 
 ## Capitolul 2 · Cum măsurăm
@@ -80,15 +80,15 @@ Pentru fiecare slide: **când** (cronometru, ritm de ~130 de cuvinte pe minut, c
 
 **Cum:** „We did not invent a ruler” apăsat: e fraza care arată că indicatorii vin din definiția oficială. Apoi mergi rând cu rând pe diagramă, cu mâna, de la cuvânt la indicator. Cele trei întrebări le spui ca întrebări, cu intonație. Variantele respinse, mai repede.
 
-### 6 · How 45.8 is computed · 2:59–3:29 · vorbitorul 1
+### 6 · How 47.2 is computed · 2:59–3:29 · vorbitorul 1
 
-**Apeși:** → o dată; cele trei cifre cad și se adună în 45.8.
+**Apeși:** → o dată; cele trei cifre cad și se adună în 47.2.
 
 **Spui:**
 
-> For Romania, finding the numbers scores seventy-seven. Opening and understanding them, thirty-seven. Getting them on time and in detail, twenty-four: decisions arrive once a year in a PDF, with nothing by county and nothing by disability. The average is forty-five point eight. Each problem costs points only once, and a file earns credit only for the people it actually covers.
+> For Romania, finding the numbers scores seventy-seven and a half. Opening and understanding them, forty. Getting them on time and in detail, twenty-four: decisions arrive once a year in a PDF, with nothing by county and nothing by disability. The average is forty-seven point two. Each problem costs points only once, and a file earns credit only for the people it actually covers.
 
-**Cum:** Spune fiecare cifră când apare pe ecran. Pe „twenty-four” încetinește: acolo e problema. „The average is forty-five point eight” când apare 45.8.
+**Cum:** Spune fiecare cifră când apare pe ecran. Pe „twenty-four” încetinește: acolo e problema. „The average is forty-seven point two” când apare 47.2.
 
 ### 7 · The six statistics · 3:29–4:04 · vorbitorul 1
 
@@ -106,9 +106,9 @@ Pentru fiecare slide: **când** (cronometru, ritm de ~130 de cuvinte pe minut, c
 
 **Spui:**
 
-> Could a country game this? We wrote six rules so it can't. Publishing more never lowers the score: even one bare PDF would lift Romania from forty-five point eight to forty-eight point six. A file about some of the people earns only part of the points: the open asylum file covers thirty-eight percent of applicants, so it gets thirty-eight percent. The list never shrinks, so checking less never looks better. And what we do not know counts as half, with the best and the worst case shown.
+> Could a country game this? We wrote six rules so it can't. Publishing more never lowers the score: even one bare PDF would lift Romania from forty-seven point two to fifty. A file about some of the people earns only part of the points: the open temporary-protection file counts permits, not the people under protection, so it earns nothing for them. The list never shrinks, so checking less never looks better. And what we do not know counts as half, with the best and the worst case shown.
 
-**Cum:** Începe cu întrebarea, pe ton curios. Ritm alert. Accent pe „never lowers the score” și pe cele două cifre, 45 și 38%.
+**Cum:** Începe cu întrebarea, pe ton curios. Ritm alert. Accent pe „never lowers the score” și pe cele două cifre, 47,2 și 50.
 
 ### 9 · Did our choices decide the result? · 4:40–5:06 · vorbitorul 1
 
@@ -116,9 +116,9 @@ Pentru fiecare slide: **când** (cronometru, ritm de ~130 de cuvinte pe minut, c
 
 **Spui:**
 
-> Then we tried to prove ourselves wrong. We weighed the three indicators twenty thousand different ways. Nine times out of ten Romania lands between thirty and sixty-six, and below fifty in sixty-six percent of them. Our deadlines and our tolerances barely matter. Only the weights do, and every one of those choices is written down.
+> Then we tried to prove ourselves wrong. We weighed the three indicators twenty thousand different ways. Nine times out of ten Romania lands between thirty-one and sixty-eight, and below fifty in sixty-two percent of them. Our deadlines and our tolerances barely matter. Only the weights do, and every one of those choices is written down.
 
-**Cum:** „We tried to prove ourselves wrong” e un moment bun: spune-l cu un mic zâmbet. Lasă animația să ruleze cât spui fraza cu 20.000. Accent pe „sixty-six percent”.
+**Cum:** „We tried to prove ourselves wrong” e un moment bun: spune-l cu un mic zâmbet. Lasă animația să ruleze cât spui fraza cu 20.000. Accent pe „sixty-two percent”.
 
 ### 10 · Limitations · 5:06–5:30 · vorbitorul 1
 
@@ -126,7 +126,7 @@ Pentru fiecare slide: **când** (cronometru, ritm de ~130 de cuvinte pe minut, c
 
 **Spui:**
 
-> So here is what we cannot claim yet. The exact decimal is not settled. The codes were gathered with AI help; one of us has re-checked them blind, and a second independent check is still being compared. The six statistics are our choice. Bulgaria and Poland are preliminary. And this is a test of the method, not an official verdict on Romania.
+> So here is what we cannot claim. The exact decimal is not settled. The codes were gathered with AI help; two of us coded them again, blind, and settled every disagreement at the source. They agreed on a little over half to seven in ten codes. The six statistics are our choice. Bulgaria has many codes nobody could settle. And this is a test of the method, not an official verdict on Romania.
 
 **Cum:** Fără ton de scuză: e un semn de seriozitate. Spune limitările una câte una, calm. Ultima frază rar. Apoi predai: vorbitorul 2 preia povestea numărului.
 
@@ -192,7 +192,7 @@ Pentru fiecare slide: **când** (cronometru, ritm de ~130 de cuvinte pe minut, c
 
 **Spui:**
 
-> To follow thousands of numbers, we had help. An AI agent searches the public sources and proposes every code, with a link to the evidence. A scanner recomputes thirty-one countries. An assistant answers questions, with the source of every figure. A person always has the last word. And it matters: coding blind, one of us agreed with the AI seven times in ten, and caught the one error that moved the score. Let me take the mayor's question back to the app.
+> To follow thousands of numbers, we had help. An AI agent searches the public sources and proposes every code, with a link to the evidence. A scanner recomputes thirty-one countries. An assistant answers questions, with the source of every figure. A person always has the last word. And it matters: two of us coded everything again, blind, and settled each disagreement at the source. That moved Romania from forty-five point eight to forty-seven point two. Let me take the mayor's question back to the app.
 
 **Cum:** Patru roluri, ca o echipă: agent, scanner, asistent, om. „A person always has the last word” rar. Ultima frază face trecerea la demo: vorbitorul 3 preia.
 
@@ -224,7 +224,7 @@ Apoi lași videoul să ruleze: subtitrările spun tot. Poți adăuga un cuvânt-
 
 **Spui:**
 
-> And the story is not only Romanian. Same Eurostat data, three countries: Romania forty-five point eight, Bulgaria forty-three, Poland sixty-eight. The difference is what each one publishes at home.
+> And the story is not only Romanian. Same Eurostat data, three countries: Romania forty-seven point two, Bulgaria fifty-five, Poland seventy-four. The difference is what each one publishes at home.
 
 **Cum:** Cele trei cifre pe rând, arătând barele. Ultima frază e mesajul: „what each one publishes at home”.
 
@@ -253,11 +253,11 @@ Apoi lași videoul să ruleze: subtitrările spun tot. Poți adăuga un cuvânt-
 
 ### 22 · The path · 11:17–11:43 · vorbitorul 3
 
-**Apeși:** → o dată; punctul aleargă pe drum de la 45,8 la 87.
+**Apeși:** → o dată; punctul aleargă pe drum de la 47,2 la 84,6.
 
 **Spui:**
 
-> So what would bring the number home? We ordered eighteen proposals, each naming who acts. The first twelve take Romania from forty-five point eight to eighty-seven, and eleven of them use data the state already holds. All eighteen reach a hundred. Only one needs new data: disability. It is a scenario, not a forecast.
+> So what would bring the number home? We ordered eighteen proposals, each naming who acts. The first twelve take Romania from forty-seven point two to eighty-four point six, and eleven of them use data the state already holds. All eighteen reach a hundred. Only one needs new data: disability. It is a scenario, not a forecast.
 
 **Cum:** Întrebarea readuce povestea: spune-o încet. Urmărește cu mâna drumul pe grafic. Accent pe „eleven of them use data the state already holds”.
 
@@ -315,12 +315,13 @@ Apoi lași videoul să ruleze: subtitrările spun tot. Poți adăuga un cuvânt-
 
 | Întrebare | Răspuns |
 |---|---|
-| Where do the component scores come from? | From a coding sheet: for each of the six statistics, is it published, in what format, how late, with which breakdowns, each code with a link to the evidence. Fixed rules turn the codes into 0–100; for example, 5 of 6 statistics are published, so availability is 83.3. |
-| Who checked the codes? | AI proposed them with a link to the evidence. One of us re-coded the 42 component codes blind: 71% agreement (κ 0.63), and the one error found raised Romania from 42.5 to 45.8. A second team member then coded the same items blind: the two of us agree on 71% (κ 0.65), and the disagreements go to adjudication. |
-| Why these weights and bands? | Equal weights, because weights are a value judgement; we tested 20,000 others and Romania stays below fifty in 66%. The four bands are IncNav's: very low under 25, low 25 to 50, high 50 to 75, very high 75 and over. |
+| Where do the component scores come from? | From a coding sheet: for each of the six statistics, is it published, in what format, how late, with which breakdowns, each code with a link to the evidence. Fixed rules turn the codes into 0–100; for example, 5 of 6 statistics are published, and one has unknown coverage, so availability is 75.0. |
+| Who checked the codes? | AI proposed them with a link to the evidence. Two of us then coded them all again, blind: the 42 component codes (71% agreement, κ 0.65), the 108 per-statistic codes of the three countries (56%, κ 0.50) and the 50 Bulgaria–Poland codes (56%, κ 0.49). Every disagreement was settled at the source on 8 December. That moved Romania from 45.8 to 47.2, Bulgaria from 43.0 to 55.0 and Poland from 68.3 to 74.1. |
+| Why these weights and bands? | Equal weights, because weights are a value judgement; we tested 20,000 others and Romania stays below fifty in 62%. The four bands are IncNav's: very low under 25, low 25 to 50, high 50 to 75, very high 75 and over. |
 | Why these six statistics? | They come from the EGRISS recommendations, IRRS and IROSS. Which ones are in the list is our choice, so we report it as a limitation. |
 | Isn't this Data Production? | No. We only score statistics that are already produced. Whether people are counted is Production. |
 | Does it work outside Romania? | Yes. Bulgaria and Poland, and 31 countries automatically. One person needs 2.5–4 hours per country. |
+| Why is Bulgaria above Romania? | The people found more than the AI did: Bulgaria publishes pending applications and temporary protection, as PDFs. Many Bulgarian codes stay unknown, so its range is wide (39.2–72.4), and the gap with Romania is not firm: −7.5, 90% interval −17.6 to 5.4. |
 | Is this an official assessment? | No. It is a test of the method, as the brief asks. |
 | Did you use UNHCR's own data? | Yes, as context: the portal's dashboards and the SEIS survey. UNHCR's Microdata Library has 16 survey datasets on Romania, none from the Romanian state, so even the survey data live abroad. They do not change the score, which counts national releases only. |
 

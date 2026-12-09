@@ -17,7 +17,7 @@ Fă-le în ordinea asta. Primele două au cel mai mare efect asupra punctajului 
 | 7 | **Licența INS TEMPO (POP105B) și a tabelelor de recensământ GUS** | oricine | 10 min | caută pe paginile INS TEMPO o licență și pe paginile GUS „licencja” sau „termeni de utilizare”; trimite-mi linkul și textul. |
 | 8 | **Actualitatea S4 și S5 pentru Polonia** | oricine | 15 min | pe gov.pl/udsc și dane.gov.pl notează data ultimei publicări a stocului de documente valabile și a protecției temporare. |
 | 9 | **Lista de microdate UNHCR pentru România** (verificare, în afara scorului) | oricine | 10 min | deschide https://microdata.unhcr.org/index.php/catalog/EURO/?page=1&country%5B%5D=179&ps=15&repo=EURO (2 pagini). Verifică: sunt 16 seturi, toate marcate „Licensed data files”, niciunul produs de o instituție publică română. Notează orice set nou sau diferit și trimite-mi lista. Nu trebuie să ceri microdatele. |
-| 10 | **Repetiția pitch-ului** cu cifrele v2.2 (45,8 → 87,0 → 93,4 → 100) și o frază despre corecția acoperirii | toată echipa | 1 oră | `deck/REPETITIE.md`; cronometrează: timpul planificat nu lasă rezervă. |
+| 10 | **Repetiția pitch-ului** cu cifrele v2.2 (47,2 → 84,6 → 92,9 → 100) și o frază despre corecția acoperirii | toată echipa | 1 oră | `deck/REPETITIE.md`; cronometrează: timpul planificat nu lasă rezervă. |
 | 11 | Repository-ul public, apoi linkul în README | tu | 5 min | la final |
 | 12 | Traducerea finală în engleză a tuturor livrabilelor | eu, când îmi spui | — | la final |
 
@@ -121,7 +121,7 @@ Rezultatele validării nu se scriu în niciun raport până nu există ambele fi
 | Recall NLP (R, 30 de pagini) | tu și colegul | P1 | ≈ 60 min fiecare | de făcut |
 | Sarcinile B, C, D, G, F (volum recomandat) | tu și colegul | P1 | ≈ 65 min fiecare | de făcut |
 | Adjudecarea dezacordurilor | amândoi, împreună | P1 | 15–30 min | după adnotare |
-| Repetiția pitch-ului (v2.2: 45,8 → 87,0 → 93,4 → 100) | toată echipa | P1 | 1 oră | de făcut |
+| Repetiția pitch-ului (v2.2: 47,2 → 84,6 → 92,9 → 100) | toată echipa | P1 | 1 oră | de făcut |
 | Clarificări instituționale (IGI: scopul foii CA, „cumulat” vs stoc; INS: apatrizii trimiși la Eurostat) | echipa, prin e-mail | P2 | 30 min de scris | de trimis (nu se așteaptă răspuns înainte de predare) |
 | Recenzie de expert (EGRISS/UNHCR, confidențialitate) | mentora sau un expert | P2 | — | de cerut |
 | Totul în afară de acestea (eșantionare, extragere, calcule, rapoarte) | — | — | 0 min | **automat, gata** |

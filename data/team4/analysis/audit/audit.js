@@ -143,7 +143,7 @@
     const gr3 = sc.groups;
     OUT.scor = { componente: sc.ind, indicatori: gr3, scor_media_7: r(sc.dim, 3), media_3_indicatori: r(mean(Object.values(gr3)), 3), D3_necalculat_plafon: sc.d3raw,
       H7_momente_Dirichlet: mc, leave_one_out: loo, agregari_alternative: { media_aritmetica: r(dbar, 2), media_geometrica: r(geo, 2), minimul_non_compensator: Math.min(...d), mediana: quant(d, 0.5), media_3_indicatori: r(mean(Object.values(gr3)), 2), minimul_pe_indicatori: Math.min(...Object.values(gr3)) },
-      nota_MC_istoric: 'v1 baseline. The values 0.68 / 0.70 and 41.5–69.2 / 41.9–68.9 come from simulations without the ODIN cap on D3 (D3 = 100): pipeline.py (weights + thresholds + partial codes) and statistica.py (another generator, another set of perturbations). The v1 value with the cap is P = 0.503 and 39.7–58.8 (scripts/sensibilitate_plafon_odin.js). The simulation here varies only the weights and gives 40.0–58.8 (α = 1), almost identical to 39.7–58.8: the uncertainty of the capped score comes almost entirely from the weights; the thresholds and partial codes add very little. The primary result is methodology v2.2 (45.8, 90% interval 29.8–66.3).' };
+      nota_MC_istoric: 'v1 baseline. The values 0.68 / 0.70 and 41.5–69.2 / 41.9–68.9 come from simulations without the ODIN cap on D3 (D3 = 100): pipeline.py (weights + thresholds + partial codes) and statistica.py (another generator, another set of perturbations). The v1 value with the cap is P = 0.503 and 39.7–58.8 (scripts/sensibilitate_plafon_odin.js). The simulation here varies only the weights and gives 40.0–58.8 (α = 1), almost identical to 39.7–58.8: the uncertainty of the capped score comes almost entirely from the weights; the thresholds and partial codes add very little. The primary result is methodology v2.2 (47.2, 90% interval 31.3–67.6).' };
 
     // D3: variants
     const reg = parseCSV(await get('data/team4/analysis/out/igi_regularity_24m.csv'));
@@ -287,7 +287,7 @@
     ok('H2: slope and intercept reproduce statistica.py', Math.abs(f.b - 1.02066) < 1e-4 && Math.abs(f.a + 418.92) < 0.05, f.b + ', ' + f.a);
     ok('v1 baseline score = 49.8', r(sc.dim, 1) === 49.8, r(sc.dim, 3));
     (OUT.Scenarii.teste || []).forEach(t => T.push({ test: "Scenario: " + t.test, trecut: t.trecut, detaliu: t.detaliu }));
-    /* International pilot (preliminary, AI-assisted coding): same engine, same rules */
+    /* International pilot (AI-assisted coding, checked blind by two people and adjudicated): same engine, same rules */
     try {
       const P = await get('data/team4/analysis/pilot/pilot_tari.json', 'json'), ps = {};
       P.tari.forEach(t => { const s = eng.score(t); ps[t.cod] = { scor: r(s.dim, 1), componente: s.ind, indicatori: s.groups, d3_inainte_de_plafon: s.d3raw }; });

@@ -7,8 +7,8 @@ This guide follows the official scoring sheet line by line. For each question it
 All results are an **exploratory test of the indicators and the method**. They are not an official IncNav assessment, classification or ranking of any country.
 
 **Headline.**
-- **Romania:** 45.8 / 100, "low" (90% interval 29.8–66.3; P(≥ 50) = 0.34).
-- **Three indicators:** I1 Availability and findability 76.7 · I2 Open, documented format 36.8 · I3 Timeliness and detail 23.9.
+- **Romania:** 47.2 / 100, "low" (90% interval 31.3–67.6; P(≥ 50) = 0.38).
+- **Three indicators:** I1 Availability and findability 77.5 · I2 Open, documented format 39.6 · I3 Timeliness and detail 24.4.
 - **Methodology:** the score weights each release by the share of the population it covers: Romania's structured asylum sheet covers 38.5% of applicants, and the temporary-protection sheet counts permits, not the stock.
 - **Finding:** the data exist and are transmitted to Eurostat, but at home they are released late, in fragments and with few breakdowns.
 
@@ -32,7 +32,7 @@ All results are an **exploratory test of the indicators and the method**. They a
 | Scoring and thresholds justified | codebook §0–3 and methodology audit §2 |
 | EGRISS-consistent concepts | populations follow IRRS and IROSS; citizenship is never used as protection status |
 | Do no harm | small-cell flag; justified suppression is not penalised; names redacted in text mining |
-| Applicable across contexts | same rules applied to Bulgaria and Poland (preliminary); onboarding protocol; non-EU limits stated |
+| Applicable across contexts | same rules applied to Bulgaria and Poland; onboarding protocol; non-EU limits stated |
 
 ## 2. The scoring sheet, question by question
 
@@ -49,18 +49,18 @@ All results are an **exploratory test of the indicators and the method**. They a
 |---|---|---|---|
 | Are definitions, numerator/denominator or coding rules explicit? | card (computation table); codebook §0; methodology audit §1–2; coding sheets | each component has a formula, a denominator (6 statistics, or 7 where IDPs exist; 6 fixed coherence slots), a population-coverage weight and an applicability rule. A taxonomy of 9 statuses separates not applicable, produced but not published, suppressed by rule, unknown and others. | every rule is linked to the test or adversarial scenario that justifies it |
 | Are innovative data approaches and alternative open data sources explored and critically assessed? | pilot §4–6 (EDA, machine learning, text mining); methodology audit §6 (benchmark); methodology page in the app | the benchmark injects defects into real Eurostat series. Our rules: F1 0.98 with an external reference, 0.79 without, against 0.12–0.32 for availability-, volume- or timeliness-only checks. Alternative sources include the UNHCR dashboard, SEIS, the UNHCR Microdata Library (16 licensed survey datasets on Romania, none national), portal APIs, ANOFM, the Ministry of Education and DGASPC. | an independent test set (Bulgaria, Poland, 3 seeds, 3 noise levels, new scenarios; rules frozen): F1 0.98–0.99, false alarms 0–0.05 with the monthly rule chosen on the development set; both sets are built by us from real series |
-| Are classifications and scoring rules justified? | methodology audit §2–3 and §5 | analytic proofs of boundedness, monotonicity, duplicate invariance, unknown bounds and manipulation resistance, with counterexamples where variants fail; 17 of 17 automated property tests pass, including an adversarial coverage scenario. The rejected conditional denominator breaks monotonicity on real data (Bulgaria 53.7 → 51.2). Poland stays first under every rule; Romania and Bulgaria swap places (Romania above under the arithmetic mean, below under the other three), consistent with their difference not being distinguishable. | the 25/50/75 categories and the periodicity-specific lag thresholds are conventions (Sobol: thresholds explain 0% of the variance) |
+| Are classifications and scoring rules justified? | methodology audit §2–3 and §5 | analytic proofs of boundedness, monotonicity, duplicate invariance, unknown bounds and manipulation resistance, with counterexamples where variants fail; 17 of 17 automated property tests pass, including an adversarial coverage scenario. The rejected conditional denominator breaks monotonicity on real data (Bulgaria 58.2 → 57.8). Poland stays first under every rule; Romania and Bulgaria swap places (Romania above under the arithmetic mean, below under the other three), consistent with their difference not being distinguishable. | the 25/50/75 categories and the periodicity-specific lag thresholds are conventions (Sobol: thresholds explain 0% of the variance) |
 | Are EGRISS recommendations (e.g. IRRS/ISRS) and other relevant statistical standards applied appropriately? | codebook §4; rationale | IRRS and IROSS populations; stock, flow and cumulative distinguished; required periodicities (Reg. 862/2007, 2020/851) with periodicity-specific lag thresholds; IDPs (S7) added where they apply; ODIN openness elements; ESS coherence | "citizenship not applicable to temporary protection" is our judgement |
-| Are data gaps, missing evidence, and uncertainty acknowledged and handled transparently? | card ("Limitations"); methodology audit §3–5, §10–11 | unknown ≠ 0 (midpoint 0.5 with bounds 44.0–47.7); Monte Carlo interval; paired country differences on common scenarios; Sobol: weights explain 66–90% of the variance, the choice of statistics 9–32%; open items listed | **inter-coder reliability is not yet established**: two-person coding is prepared in the Validation Lab but not completed |
+| Are data gaps, missing evidence, and uncertainty acknowledged and handled transparently? | card ("Limitations"); methodology audit §3–5, §10–11 | unknown ≠ 0 (midpoint 0.5 with bounds 42.1–55.4); Monte Carlo interval; paired country differences on common scenarios; Sobol: weights explain 75–81% of the variance for Romania and Poland (for Bulgaria the unknown codes explain 74%), the choice of statistics 2–6%; open items listed | **inter-coder reliability is only moderate** (κ 0.49–0.65; all disagreements adjudicated) |
 | Are protection/confidentiality issues recognized? | codebook (do-no-harm flag); pilot (H5) | contextual risk flag (small cells × granularity × sensitive combinations × differencing). For Romania, 81% of non-zero cells in the asylum sheet are 1–4 persons, in a monthly table of citizenship × sex × age, so the flag is high. Justified suppression is not penalised (property test) | the threshold of 5 is a convention, not a universal standard; the flag is outside the score |
-| Does the team avoid claims that exceed the evidence? | audit report (withdrawn claims); pilot §8; methodology audit §10–11 | withdrawn claims are listed. Post-hoc tests are labelled as such. AI-assisted coding is always labelled. Bulgaria and Poland are preliminary. | the per-statistic codes are AI-assisted extractions and not yet human-checked |
+| Does the team avoid claims that exceed the evidence? | audit report (withdrawn claims); pilot §8; methodology audit §10–11 | withdrawn claims are listed. Post-hoc tests are labelled as such. AI-assisted coding is always labelled. Bulgaria and Poland use the same human-checked, adjudicated codes. | the per-statistic codes are AI-assisted extractions and not yet human-checked |
 
 ### 3. Reproducibility and scalability (20%)
 
 | Official question | Where it is answered | Evidence | Limitation we state |
 |---|---|---|---|
 | Is appropriate evidence available? | evidence register; pilot §0b | every figure traces to a public source with URL, date, HTTP status and SHA-256; 93 project files are fingerprinted and checked in the browser | the licence and release lag of S6 in INS TEMPO are unverified |
-| Can the approach reasonably be applied in other countries? | `07_Supporting/` (Bulgaria and Poland; onboarding); methodology audit §6 | the same rules give Bulgaria 43.0 and Poland 68.3. Paired differences: Poland is above both (P = 1.00); Romania and Bulgaria are not ranked (Romania − Bulgaria +2.8, 90% interval −10.3 to 18.6); about 2.5–4 hours per country for one coder; what can be automated is listed | pilots are AI-assisted and preliminary; outside the EU the coherence check needs another external reference (UNHCR Refugee Data Finder) |
+| Can the approach reasonably be applied in other countries? | `07_Supporting/` (Bulgaria and Poland; onboarding); methodology audit §6 | the same rules give Bulgaria 55.0 and Poland 74.1. Paired differences: Poland is above both (P = 1.00); Bulgaria is ahead of Romania, but not firmly (Romania − Bulgaria −7.5, 90% interval −17.6 to 5.4; P = 0.16 that Romania is higher); about 2.5–4 hours per country for one coder; what can be automated is listed | pilots are AI-assisted, checked blind by two people and adjudicated; outside the EU the coherence check needs another external reference (UNHCR Refugee Data Finder) |
 | Is documentation/code/steps sufficient for another analyst to reproduce the result? | `04_Replication/`; in-browser reproduction page | Python and browser engines give identical results (checked automatically); coding sheets; fresh-clone run tested | tested on Windows only; the code repository becomes public at submission |
 
 ### 4. Clarity and presentation (20%)
@@ -68,7 +68,7 @@ All results are an **exploratory test of the indicators and the method**. They a
 | Official question | Where it is answered | Evidence | Limitation we state |
 |---|---|---|---|
 | Is the work communicated clearly and convincingly within the time available? | `deck/pitch-scurt-final/` with speaker notes | 25 slides timed to 12:34: one number, one reason, three findings, method, validation, transfer, what institutions can do | about 2.5 minutes of buffer; to be rehearsed with a timer |
-| Is the narrative of the presentation clear, and are the visuals effective? | slides; interactive application | one message per slide; the map, the 22-month IGI vs Eurostat chart, a simulator from 45.8 to 100 with 18 proposals, each naming who acts | — |
+| Is the narrative of the presentation clear, and are the visuals effective? | slides; interactive application | one message per slide; the map, the 22-month IGI vs Eurostat chart, a simulator from 47.2 to 100 with 18 proposals, each naming who acts | — |
 
 ### Bonus (max +5): extension to additional dimensions
 
@@ -88,8 +88,8 @@ All results are an **exploratory test of the indicators and the method**. They a
 - Everything is public, fingerprinted and reproducible in the browser.
 
 **Weaknesses.**
-- Two-person validation of the coding is not yet complete.
-- The per-statistic codes and the Bulgaria and Poland pilots are AI-assisted and preliminary.
+- Two-person coding agrees only moderately (κ 0.49–0.65); six Romanian codes stayed unknown after adjudication.
+- The per-statistic codes and the Bulgaria and Poland pilots are AI-assisted, checked blind by two people and adjudicated.
 - Weights and thresholds are normative.
 - The method was revised three times in the last days, for documented reasons; all versions are kept and labelled.
 
@@ -120,9 +120,9 @@ For each sub-criterion, the table gives:
 | 2a · explicit rules | "nested penalties double-count" | audit §2.1: hierarchical structure, defect-to-component table; the conditional alternative fails monotonicity | — | answered |
 | 2b · innovative approaches | "the benchmark is self-made" | independent test set with frozen rules; limits stated | a benchmark on real, independently found defects | partly answered |
 | 2c · justified scoring | "thresholds are arbitrary" | periodicity-specific thresholds; Sobol 0% for thresholds | — | conventions, stated |
-| 2c · justified scoring | "weights are arbitrary" | weights explain 66–90% of the variance; Poland first under 4 rules | — | stated |
+| 2c · justified scoring | "weights are arbitrary" | weights explain 75–81% of the variance for Romania and Poland; Poland first under 4 rules | — | stated |
 | 2d · EGRISS standards | "citizenship not applicable to temporary protection is a judgement" | stated as our judgement | expert review | open |
-| 2e · uncertainty | **"no inter-coder reliability"** | two people coded tasks E, V and P blind: κ 0.65, 0.50 and 0.49 (`validare/rezultate/RAPORT_VALIDARE.md`) | **adjudication of the 82 disagreements** | **partly closed: agreement measured, adjudication open** |
+| 2e · uncertainty | **"no inter-coder reliability"** | two people coded tasks E, V and P blind: κ 0.65, 0.50 and 0.49 (`validare/rezultate/RAPORT_VALIDARE.md`) | an external coder | **closed: agreement measured (moderate), all 82 disagreements adjudicated on 8 Dec 2026** |
 | 2f · confidentiality | "a threshold of 5 is not a standard" | contextual flag with 4 factors; justified suppression not penalised | — | answered |
 | 2g · claims vs evidence | "AI-assisted coding" | labelled everywhere; never shown as human | human tasks V, E, P | open |
 | 3a · evidence | "INS TEMPO (S6) licence and release date, GUS census licence unverified" | treated as unknown, with bounds | ask INS; check the GUS site (10 minutes) | open |

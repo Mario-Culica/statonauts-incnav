@@ -34,7 +34,7 @@ and is reported alongside. v2 changes only what is conceptually wrong or redunda
   monotone; the bounds (unknown = 0 and = 1) are always reported, and each unknown is put on the list to check.
 
 The v2 per-statistic codes come from the archived files. For Romania we extracted them with AI assistance from files the team
-had already coded at country level; for Bulgaria and Poland they are preliminary (AI-assisted). All must be checked by
+had already coded at country level; for Bulgaria and Poland they are AI-assisted. All were then coded blind by two team members and adjudicated (8 Dec 2026); originally they were to be checked by
 a person (the lab, tasks E and P). Since 1 Dec 2026 the coding sheet (CSV) is the authority for the codes (see apply_sheet).
 Run: python metodologie_v2.py [repo_root]"""
 import json
@@ -51,6 +51,17 @@ META6 = ["pop", "concept", "period", "producer", "date", "method"]
 FIND5 = ["link", "portal", "calendar", "stable_site", "stable_portal"]
 TRI = {"yes": 1, "protected": 1, "partial": .5, "no": 0}
 U = None  # necunoscut
+
+
+def tv(x, u=.5):
+    """A breakdown, metadata or findability code as a number: 'unknown' (human code: necunoscut or temporarily inaccessible)
+    takes the unknown value u (0.5, or the bound); Monte Carlo and Sobol may put a drawn number in its place."""
+    return x if isinstance(x, (int, float)) else (u if x == "unknown" else TRI[x])
+
+
+def cov_of(c, u=.5):
+    """Share of the statistic's population covered by the structured release: missing = 1; None = unknown (u)."""
+    return (u if c["cov"] is None else c["cov"]) if "cov" in c else 1
 LEG = {"S1": "lunar", "S2": "trimestrial", "S3": "lunar", "S4": "anual", "S5": "lunar", "S6": "anual", "S7": "anual"}  # S7 (internally displaced persons): annual, like IDMC/UNHCR reporting
 
 
@@ -104,7 +115,7 @@ RO = {
                "cov": 0.0,  # sheet PT counts the permits issued in the month (a flow), not the stock: it does not cover statistic S5 (stock)
                "full": {"f": 0, "lic": 0, "lag": 105, "reg": 1 / 24, "d4": {"sex": "no", "age": "no", "cit": "n/a", "loc": "no", "dis": "no"},
                         "sursa": "stocul apare doar în Evaluarea IGI 2024 (162.147, PDF din 15.04.2025); analiza 2025 (21.05.2026) dă doar cumulul 201.890"},
-               "sursa": "data.gov.ro, foaia PT (CC-BY-4.0): permise emise lunar, nu stocul; cetățenia nu se aplică"},
+               "sursa": "data.gov.ro, foaia PT (CC-BY-4.0): permise emise lunar, nu stocul; fără defalcare pe cetățenie (adjudecare 08.12.2026: «nu», nu «nu se aplică»)"},
         "S6": {"p": 1, "f": 1, "lic": U, "lag": None, "reg": 0.5, "t": None, "d4": {"sex": "yes", "age": "yes", "cit": "n/a", "loc": "yes", "dis": "no"},
                "sursa": "INS TEMPO, matricea POP105B (populația rezidentă la 1 ianuarie pe vârste, sexe și cetățenie), categoria „Apatrid”: 296 (2024), 293 (2025), serie anuală 2014–2025, actualizată pe 19.10.2026 (găsit la verificarea surselor din 03.12.2026); data primei publicări a fiecărei valori nu e confirmată, deci întârzierea rămâne necunoscută; regularitate 0,5. Defalcarea pe județe vine din recensământul 2021, tabelul 1.18. Licența: insse.ro permite reutilizarea „conform licenței pentru o guvernare deschisă”, dar pagina TEMPO și site-ul recensământului nu o repetă; rămâne necunoscută"},
     },
@@ -116,7 +127,7 @@ RO = {
     "d6_exclus": ["S2 2025: nepublicat național (0 în D6, ca la celelalte componente)", "S5 2025: cumulat vs stoc, concept diferit (C10; 0 în D6)",
                   "S6: recensământ vs UNHCR și vs INS→Eurostat, concepte diferite (C12, C13)"],
     "find": {"link": "yes", "portal": "yes", "calendar": "no", "stable_site": "partial", "stable_portal": "yes"},
-    "status": "coduri v2 pe statistică extrase cu asistență AI din fișierele arhivate; codurile D1–D7 pe canale verificate orb de un membru al echipei (sarcina E, 06.12.2026: acord 71%, κ 0,63; o eroare corectată: legătura „Date deschise”); codurile pe statistică (sarcina V) încă neverificate",
+    "status": "coduri pe statistică extrase cu asistență AI din fișierele arhivate, apoi verificate orb de doi membri ai echipei (sarcinile E și V); cele 12 + 48 de dezacorduri adjudecate pe 08.12.2026, iar regula ferestrei aplicată pe 09.12.2026 la 3 itemi; foaia folosită: coding_sheet_v2_RO_BG_PL_human_adjudicated.csv",
 }
 BG = {
     "statistici": {
@@ -134,7 +145,7 @@ BG = {
     "d6_lipsa": [("S5", 2024, "neverificat")],
     "d6_exclus": ["S6: recensământ vs UNHCR, concepte diferite", "S5 2024: neverificat de noi (necunoscut, cu limite)"],
     "find": {"link": "yes", "portal": "no", "calendar": "no", "stable_site": "yes", "stable_portal": "partial"},
-    "status": "preliminar, asistat de AI; de verificat de doi oameni (sarcina P)",
+    "status": "asistat de AI, apoi verificat orb de doi membri ai echipei (sarcinile P și V); dezacordurile adjudecate pe 08.12.2026",
 }
 PL = {
     "statistici": {
@@ -156,7 +167,7 @@ PL = {
     "d6_lipsa": [("S5", 2024, "neverificat")],
     "d6_exclus": ["S1 2025 pe harta migracje.gov.pl: cereri vs persoane, nedocumentat (notat în D5)", "S6: recensământ vs UNHCR, concepte diferite", "S5 2024: neverificat de noi (necunoscut, cu limite)"],
     "find": {"link": "yes", "portal": "partial", "calendar": "partial", "stable_site": "yes", "stable_portal": "yes"},
-    "status": "preliminar, asistat de AI; de verificat de doi oameni (sarcina P)",
+    "status": "asistat de AI, apoi verificat orb de doi membri ai echipei (sarcinile P și V); dezacordurile adjudecate pe 08.12.2026",
 }
 TARI = {"RO": RO, "BG": BG, "PL": PL}
 
@@ -172,7 +183,7 @@ def apply_sheet(tari, path):
     if not os.path.exists(path):
         print("coding sheet not found, embedded codes used:", path)
         return []
-    num = lambda v: None if v.strip() == "" else (int(float(v)) if float(v).is_integer() and "." not in v else float(v))
+    num = lambda v: None if v.strip() in ("", "unknown") else (int(float(v)) if float(v).is_integer() and "." not in v else float(v))
     D4 = {"sex": "sex", "age": "age", "citizenship": "cit", "location": "loc", "disability": "dis"}
     ST = {"not_published": "nepublicat", "not_comparable": "necomparabil", "not_checked": "neverificat"}
     changes = []
@@ -196,7 +207,7 @@ def apply_sheet(tari, path):
                 if not rel["p"]:
                     continue
                 cov = num(r["coverage_share"])
-                put(rel, "cov", 1 if cov is None else cov, where, default=1)
+                put(rel, "cov", None if r["coverage_share"].strip() == "unknown" else 1 if cov is None else cov, where, default=1)
             put(rel, "f", num(r["structured"]), where)
             put(rel, "lic", num(r["open_licence"]), where)
             if "lag" in rel or r["lag_days"].strip() or r["regularity_share"].strip():
@@ -230,12 +241,14 @@ def apply_sheet(tari, path):
     return changes
 
 
-SHEET_CHANGES = apply_sheet(TARI, os.path.join(os.path.dirname(os.path.abspath(__file__)), "coding_sheet_v2_RO_BG_PL_ai_assisted.csv"))
+# 9 Dec 2026: the scored sheet is the human-adjudicated one (two blind coders, 82 disagreements adjudicated, window rule
+# applied to 3 items), built by validare/fisa_din_coduri_umane.py; the AI-assisted sheet stays as the starting point.
+SHEET_CHANGES = apply_sheet(TARI, os.path.join(os.path.dirname(os.path.abspath(__file__)), "coding_sheet_v2_RO_BG_PL_human_adjudicated.csv"))
 
 
-def d4_stat(c):
+def d4_stat(c, u=.5):
     app = [k for k in DIMS if c["d4"][k] != "n/a"]
-    return sum(TRI[c["d4"][k]] for k in app) / len(app)
+    return sum(tv(c["d4"][k], u) for k in app) / len(app)
 
 
 def d6(T, fill="medie"):
@@ -270,17 +283,17 @@ def comp(T, fill="medie", conditional=False, core6=False):
 
     def credit(k, q):
         """v2.2: a property is credited on the release that has it, multiplied by how much of the statistic's population that release covers."""
-        c = st[k]; best = c.get("cov", 1) * q(c)
+        c = st[k]; best = cov_of(c, u) * q(c)
         return max(best, q(c["full"])) if c.get("full") else best
 
     den = len(pub) if conditional else N
-    v = {"D1": 100 * sum(max(st[k].get("cov", 1), 1 if st[k].get("full") else 0) for k in pub) / N,
+    v = {"D1": 100 * sum(max(cov_of(st[k], u), 1 if st[k].get("full") else 0) for k in pub) / N,
          "D2": 100 * sum(credit(k, lambda r: (r["f"] + val(r, "lic")) / 2) for k in pub) / den,
          "D3": 100 * sum(credit(k, lambda r: val(r, "t")) for k in pub) / den,
-         "D4": 100 * sum(credit(k, d4_stat) for k in pub) / den,
-         "D5": 100 * sum(TRI[T["meta"][k]] for k in META6) / 6,
+         "D4": 100 * sum(credit(k, lambda r: d4_stat(r, u)) for k in pub) / den,
+         "D5": 100 * sum(tv(T["meta"][k], u) for k in META6) / 6,
          "D6": d6(T, fill),
-         "D7": 100 * sum(TRI[T["find"][k]] for k in FIND5) / 5}
+         "D7": 100 * sum(tv(T["find"][k], u) for k in FIND5) / 5}
     v = {k: rh(x) for k, x in v.items()}
     ind = {"I1": rh((v["D1"] + v["D7"]) / 2), "I2": rh((v["D2"] + v["D5"] + v["D6"]) / 3), "I3": rh((v["D3"] + v["D4"]) / 2)}
     return {"componente": v, "indicatori": ind, "scor": rh(sum(ind.values()) / 3)}
@@ -299,6 +312,9 @@ for c, T in TARI.items():
     r["varianta_conditionata_pe_publicate"] = comp(T, conditional=True)["scor"]
     r["baseline_v1"] = BASE[c]
     r["necunoscute"] = [f"{k} {f}" for k in S for f in ("lic", "t") if T["statistici"][k].get("p") and T["statistici"][k].get(f) is None] \
+        + [f"{k} acoperire" for k in S if T["statistici"][k].get("p") and "cov" in T["statistici"][k] and T["statistici"][k]["cov"] is None] \
+        + [f"{k} {d}" for k in S if T["statistici"][k].get("p") for d in DIMS if T["statistici"][k]["d4"].get(d) == "unknown"] \
+        + [f"{part} {k}" for part in ("meta", "find") for k, x in T[part].items() if x == "unknown"] \
         + [f"D6 {x[0]} {x[1]}" for x in T.get("d6_lipsa", []) if x[2] == "neverificat"]  # D6 slots we did not check also take 0.5, with bounds
     r["d4_matrice"] = {k: round(100 * d4_stat(T["statistici"][k]), 1) for k in S if T["statistici"][k].get("p")}
     r["d6_nucleu"] = [{"statistica": s, "an": y, "national": n, "eurostat": rf, "puncte": pts(n, rf), "nota": note} for s, y, n, rf, note in T["d6_nucleu"]]
@@ -327,7 +343,7 @@ def fx(T, f):
     T = json.loads(json.dumps(T)); st = T["statistici"]
     full = lambda d4: {"p": 1, "f": 1, "lic": 1, "t": 1.0, "d4": d4}  # noqa: E731
     if f == 1: T["meta"]["pop"] = "yes"; T["meta"]["concept"] = "yes"
-    if f == 2: st["S1"]["d4"].update(cit="yes", age="yes"); st["S1"]["cov"] = 1.0
+    if f == 2: st["S1"]["d4"].update(cit="yes", age="yes"); st["S1"].update(cov=1.0, lic=1)  # published as open data on data.gov.ro
     if f == 3: st["S4"] = full({d: "no" for d in DIMS})
     if f == 4: st["S3"] = full({d: "no" for d in DIMS})  # noqa: E701
     if f == 5:
@@ -349,6 +365,7 @@ def fx(T, f):
             if st[k].get("p"): st[k]["d4"]["dis"] = "yes"
     if f == 13:
         st["S2"].update(f=1, lic=1, t=1.0, lag=0, reg=1.0); st["S2"]["d4"]["cit"] = "yes"
+        if "cov" in st["S2"]: st["S2"]["cov"] = 1.0  # the full quarterly series covers all decisions
         T["d6_lipsa"] = [(a_, y, "neverificat") if (a_ == "S2" and r_ == "nepublicat") else (a_, y, r_) for a_, y, r_ in T.get("d6_lipsa", [])]  # published, but not yet compared
     if f == 14: T["d6_nucleu"] = [x if x[0] != "S1" else (x[0], x[1], x[3], x[3], "reconciliat") for x in T["d6_nucleu"]]
     # 15–18: the gaps left after the first 14; Eurostat has S2, S3, S5 by citizenship, sex and age, but S4 (migr_resvalid) without sex and age
@@ -356,7 +373,7 @@ def fx(T, f):
         for k in ("S1", "S2", "S3", "S4", "S5"):
             if st[k].get("p"): st[k]["d4"]["sex"] = "yes"; st[k]["d4"]["age"] = "yes"
     if f == 16:
-        for k in ("S3", "S4"):
+        for k in ("S3", "S4", "S5"):  # S5 added 09.12.2026: the coders found no citizenship breakdown of the PT sheet
             if st[k].get("p") and st[k]["d4"]["cit"] != "n/a": st[k]["d4"]["cit"] = "yes"
     if f == 17 and st["S6"].get("p"): st["S6"]["d4"]["age"] = "yes"
     if f == 18:
@@ -381,11 +398,12 @@ out["interventii_RO_v2"] = {"scor_dupa_fiecare_cumulat": path, "nota": "aceeași
 #     · insufficient evidence → unknown, with bounds.
 STARE = {
     "RO": {"S1": "publicat", "S2": "publicat", "S3": "produs_nepublicat", "S4": "publicat", "S5": "publicat", "S6": "publicat"},  # S4: IGI release of 17.07.2026, found in the source check of 03.12.2026
-    "BG": {"S1": "publicat", "S2": "publicat", "S3": "produs_nepublicat", "S4": "nepublicat_productie_neverificata", "S5": "nepublicat_productie_neverificata", "S6": "publicat"},
-    "PL": {"S1": "publicat", "S2": "publicat", "S3": "produs_nepublicat", "S4": "publicat", "S5": "publicat", "S6": "publicat"},
+    # BG S3, S5 and PL S3: found by the human coders (task P) as PDF releases (BG: 6,051 pending on 31.12.2024; PL: about 6,900)
+    "BG": {"S1": "publicat", "S2": "publicat", "S3": "publicat", "S4": "nepublicat_productie_neverificata", "S5": "publicat", "S6": "publicat"},
+    "PL": {"S1": "publicat", "S2": "publicat", "S3": "publicat", "S4": "publicat", "S5": "publicat", "S6": "publicat"},
 }
 DOVADA_PRODUS = {"RO": "Eurostat are S3 (migr_asypenctzm) și S4 (migr_resvalid) pentru România (fișa de codare, nivel 3)",
-                 "BG": "Eurostat are S3 (migr_asypenctzm: 905 în sept. 2026); pentru S4 și S5 (stoc) nu am verificat",
+                 "BG": "Eurostat are S3 (migr_asypenctzm: 905 în sept. 2026); pentru S4 (stoc) nu am verificat",
                  "PL": "Eurostat are S3 (migr_asypenctzm: 10.640 în aug. 2026)"}
 # coverage of the structured release (diagnostic; in the score, an undeclared subpopulation is scored once, in D5)
 ACOP_STRUCT = {"RO": {"S1": .5, "S2": 0, "S5": .5, "S6": 1}, "BG": {"S1": 1, "S2": 1, "S6": 0}, "PL": {"S1": 1, "S2": 1, "S4": 1, "S5": 1, "S6": 1}}
@@ -419,6 +437,28 @@ import random  # noqa: E402
 rng = random.Random(2026)
 
 
+def fill_unknowns(T2, draw):
+    """Puts a drawn value in place of every unknown, in a fixed order: licence and timeliness (None), as before;
+    then coverage (None) and the human code 'unknown' for breakdowns, metadata and findability."""
+    for c in T2["statistici"].values():
+        if c.get("p"):
+            for f in ("lic", "t"):
+                if c.get(f) is None:
+                    c[f] = draw()
+    for c in T2["statistici"].values():
+        if c.get("p"):
+            for rel in (c, c.get("full")):
+                if rel and "cov" in rel and rel["cov"] is None:
+                    rel["cov"] = draw()
+                for d in DIMS:
+                    if rel and rel.get("d4", {}).get(d) == "unknown":
+                        rel["d4"][d] = draw()
+    for part in ("meta", "find"):
+        for k, x in T2[part].items():
+            if x == "unknown":
+                T2[part][k] = draw()
+
+
 def mc_once(T):
     global lag_score, pts
     a, b = rng.uniform(-5, 5), rng.uniform(-1, 1)
@@ -427,11 +467,7 @@ def mc_once(T):
     pts = lambda n, r: (lambda d: 1 if d <= 2 + b * .5 else .5 if d <= 5 + b else 0)(abs((n - r) / r * 100))  # noqa: E731
     TRI["partial"] = rng.uniform(.25, .75)
     T2 = json.loads(json.dumps(T))
-    for k, c in T2["statistici"].items():
-        if c.get("p"):
-            for f in ("lic", "t"):
-                if c.get(f) is None:
-                    c[f] = rng.random()
+    fill_unknowns(T2, rng.random)
     r = comp(T2)
     lag_score, pts, TRI["partial"] = old_lag, old_pts, .5
     g = [rng.gammavariate(1, 1) for _ in range(3)]
@@ -463,11 +499,7 @@ def model(T, x):
     pts = lambda n, r: (lambda d: 1 if d <= 2 + b * .5 else .5 if d <= 5 + b else 0)(abs((n - r) / r * 100))  # noqa: E731
     TRI["partial"] = .25 + .5 * x[3]
     T2 = json.loads(json.dumps(T))
-    for c in T2["statistici"].values():
-        if c.get("p"):
-            for f in ("lic", "t"):
-                if c.get(f) is None:
-                    c[f] = x[4]
+    fill_unknowns(T2, lambda: x[4])
     drop = int(x[5] * 7)
     if 1 <= drop <= 6:  # without one statistic: the denominator becomes 5
         k = S[drop - 1]; T2["statistici"][k] = {"p": 0, "_exclus": True}
@@ -555,11 +587,7 @@ def eval_params(T, prm, rng):
     pts = lambda n, r: (lambda d: 1 if d <= 2 + b * .5 else .5 if d <= 5 + b else 0)(abs((n - r) / r * 100))  # noqa: E731
     TRI["partial"] = part
     T2 = json.loads(json.dumps(T))
-    for cc in T2["statistici"].values():
-        if cc.get("p"):
-            for f in ("lic", "t"):
-                if cc.get(f) is None:
-                    cc[f] = rng.random()  # the unknowns stay specific to each country
+    fill_unknowns(T2, rng.random)  # the unknowns stay specific to each country
     r = comp(T2)
     lag_score, pts, TRI["partial"] = o_lag, o_pts, .5
     return sum(wi * r["indicatori"][k] for wi, k in zip(w, ("I1", "I2", "I3")))
@@ -575,7 +603,7 @@ for _ in range(20000):
 out["diferente_intre_tari"] = {"metoda": "20.000 de scenarii metodologice comune (ponderi Dirichlet, praguri, cod parțial), aplicate simultan tuturor țărilor; necunoscutele sunt trase separat pe țară",
                                "tari": {k: {"medie": round(float(np.mean(v)), 1), "interval_90": [round(float(np.quantile(v, .05)), 1), round(float(np.quantile(v, .95)), 1)],
                                             "P_diferenta_pozitiva": round(float(np.mean(np.array(v) > 0)), 3)} for k, v in diffs.items()},
-                               "nota": "Bulgaria și Polonia au coduri preliminare, asistate de AI; diferențele nu includ incertitudinea de codare (validarea umană)."}
+                               "nota": "Bulgaria și Polonia au coduri asistate de AI, verificate orb de doi oameni și adjudecate; diferențele nu includ incertitudinea de codare (validarea umană)."}
 print("diferențe:", out["diferente_intre_tari"]["tari"])
 
 dest = os.path.join(A, "v2")

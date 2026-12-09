@@ -1,6 +1,15 @@
 # Changelog
 
-*English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 45.8, after the source check of 3 December and the human check of 6 December 2026.*
+*English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 47.2, after the source check of 3 December, the human check of 6 December and the full human adjudication of 8–9 December 2026.*
+
+## 2026-12-09 · Scores on the human-adjudicated codes: Romania 47.2, Bulgaria 55.0, Poland 74.1
+- The third team member adjudicated at the source all 82 disagreements between the two blind coders (12 in task E, 48 in task V, 22 in task P), on 8 December 2026. The adjudicated sheet is `analysis/v2/coding_sheet_v2_RO_BG_PL_human_adjudicated.csv`; the earlier AI-assisted sheet stays next to it for comparison. The adjudicators' decisions are kept as they were.
+- 9 December: the reference-window rule used everywhere else in the method (latest release within the window) was applied to three Romanian items whose adjudication had not used it. Each change is noted in the sheet. Bulgaria's and Poland's items were checked against the same rule and needed no change (their 2021 census is the latest census release).
+- Results (`analysis/v2/rezultate_v2.json`): Romania 47.2 “low” (I1 77.5, I2 39.6, I3 24.4; D1 75.0, D2 18.8, D3 33.7, D4 15.0, D5 66.7, D6 33.3, D7 80.0), 90% interval 31.3–67.6, P(≥ 50) = 0.38, bounds for its six unknown codes 42.1–55.4; Bulgaria 55.0 “high” (44.0–65.2, P = 0.78); Poland 74.1 “high” (56.6–87.6, P = 0.99). Order Poland, Bulgaria, Romania under every aggregation; Romania − Bulgaria −7.5 (90% interval −17.6 to 5.4, so not firm). Sobol: for Romania, weights 0.81, unknown codes 0.12, choice of statistics 0.06; for Bulgaria the unknown codes dominate (0.74).
+- Romania's six unknown codes: licence of S1 and S6, release lag of S2 and S6, coverage of S1 and S2. The adjudication left S1 coverage and licence unknown, although the project had measured 38.5% coverage (Ukrainian applicants only) and a CC-BY-4.0 licence on data.gov.ro; the human codes were kept as adjudicated.
+- Engine changes (Python, JavaScript, sheet scorer; identical results): “unknown” is accepted for coverage, licence and other numeric fields and takes 0.5 with bounds 0 and 1. Policy path re-checked: 47.2 → 84.6 after 12 proposals → 92.9 after 14 → 100 after 18; three interventions now also settle S1 licence, S2 coverage and S5 citizenship.
+- IncNav-X rerun on the adjudicated codes: U 6.4 / 11.2 / 30.9, SII 62.4 / 54.0 / 47.5, dominant bottleneck timeliness. Benchmarks and the retrospective observatory check were not rerun (raw snapshot and scikit-learn not available here).
+- Updated: app pages, assistant, translations (RO, UA), all deliverables (EN, RO), jury guides, pitch decks and speaking notes, README, the offline IncNav-X demo, the analysis app and the provenance register.
 
 ## 2026-12-08 · Annotator B done; agreement between two people measured
 - Annotator B locked tasks E (42), V (108), P (50) and M (6). Both annotators' answers are now in git (`validare/adnotari/A.json`, `B.json`).

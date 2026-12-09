@@ -15,8 +15,8 @@
 <p class="footnote">What runs: <code>assets/js/team4-engine-v2.js</code> (on <code>data/team4/analysis/v2/coduri_v2.json</code>, compared with <code>rezultate_v2.json</code>), <code>assets/js/team4-sheet-scorer.js</code> (on the coding sheet) and the register <code>data/provenance.json</code>. Text-file fingerprints are computed with LF line endings, as in git. The same calculation from the command line: <code>node tests/team4.test.cjs</code> and <code>bash data/team4/run_all.sh</code> (see <a href="../data/team4/DATE_BRUTE.md">DATE_BRUTE.md</a>).</p></section>
 </main><footer class="site-footer"><div><a class="wordmark" href="index.html">statonauts</a><p>Data that make people visible.</p></div><div><span>UNHCR Datathon 2026 · Romania</span><p>Independent exploratory analysis.</p><a href="../data/provenance.json">File provenance</a><br><a href="juriu.html" lang="en">For the jury</a> · <a href="reproducere.html">Reproduction</a> · <a href="audit.html">Audit</a> · <a href="pilot.html">International pilot</a> · <a href="../validare/">Human validation</a></div></footer>
 <script src="../assets/js/lang.js" defer></script><script src="../assets/js/palette.js" defer></script><script src="../assets/js/product.js" defer></script><script src="../assets/js/glossary.js" defer></script><script src="../assets/js/team4-engine.js"></script>
-<script src="../assets/js/team4-engine-v2.js"></script>
-<script src="../assets/js/team4-sheet-scorer.js"></script>
+<script src="../assets/js/team4-engine-v2.js?v=2026-12-09"></script>
+<script src="../assets/js/team4-sheet-scorer.js?v=2026-12-09"></script>
 <script src="../scripts/sensibilitate_plafon_odin.js"></script>
 <script>
 (function () {
@@ -51,15 +51,16 @@
       var same = ['RO', 'BG', 'PL'].every(function (c) { return E2.score(C2.tari[c]).score === R2.tari[c].scor && E2.score(C2.tari[c], { fill: 0 }).score === R2.tari[c].limite_necunoscute['necunoscut = 0'] && E2.score(C2.tari[c], { fill: 1 }).score === R2.tari[c].limite_necunoscute['necunoscut = 1']; });
       t(item(same, 'Score and bounds, three countries', 'The score, with the bounds for unknown values, recalculated in the browser for Romania, Bulgaria and Poland; identical to metodologie_v2.py.', 'RO ' + fmt(E2.score(C2.tari.RO).score) + ' · BG ' + fmt(E2.score(C2.tari.BG).score) + ' · PL ' + fmt(E2.score(C2.tari.PL).score)));
       var bare = JSON.parse(JSON.stringify(C2.tari.RO)); bare.statistici.S3 = { p: 1, f: 0, lic: 0, t: 0, d4: { sex: 'no', age: 'no', cit: 'no', loc: 'no', dis: 'no' } };
-      var bareBG = JSON.parse(JSON.stringify(C2.tari.BG)); bareBG.statistici.S3 = bare.statistici.S3;
+      // add a bare PDF for a statistic the country does not publish (Romania: S3; Bulgaria: S4, after the human check)
+      var bareBG = JSON.parse(JSON.stringify(C2.tari.BG)), missBG = ['S1', 'S2', 'S3', 'S4', 'S5', 'S6'].filter(function (k) { return !C2.tari.BG.statistici[k].p; })[0]; bareBG.statistici[missBG] = bare.statistici.S3;
       var mono = E2.score(bare).score >= E2.score(C2.tari.RO).score && E2.score(bareBG).score >= E2.score(C2.tari.BG).score && E2.score(bareBG, { conditional: true }).score < E2.score(C2.tari.BG, { conditional: true }).score;
       t(item(mono, 'Publishing more never lowers the score', 'A new statistic, PDF only, with no licence, breakdowns or timeliness: the score rises (Romania, Bulgaria); the variant on published statistics only would fall for Bulgaria (which is why it is not adopted).', 'RO ' + fmt(E2.score(C2.tari.RO).score) + ' → ' + fmt(E2.score(bare).score) + ' · BG conditional ' + fmt(E2.score(C2.tari.BG, { conditional: true }).score) + ' → ' + fmt(E2.score(bareBG, { conditional: true }).score)));
       // the coding sheet (CSV) alone gives the same scores: what an analyst in another country fills in
-      var sheet = await (await fetch('../data/team4/analysis/v2/coding_sheet_v2_RO_BG_PL_ai_assisted.csv', { cache: 'no-store' })).text();
+      var sheet = await (await fetch('../data/team4/analysis/v2/coding_sheet_v2_RO_BG_PL_human_adjudicated.csv', { cache: 'no-store' })).text();
       var SR = Team4Sheet.parseCsv(sheet);
       var fromSheet = function (c, u) { var x = Team4Sheet.score(SR.filter(function (r) { return r.country === c; }), u); return { D: x.components, score: x.score }; };
       var sheetOk = ['RO', 'BG', 'PL'].every(function (c) { var x = fromSheet(c, 0.5); return x.score === R2.tari[c].scor && Object.keys(x.D).every(function (k) { return x.D[k] === R2.tari[c].componente[k]; }) && fromSheet(c, 0).score === R2.tari[c].limite_necunoscute['necunoscut = 0'] && fromSheet(c, 1).score === R2.tari[c].limite_necunoscute['necunoscut = 1']; });
-      t(item(sheetOk, 'The same result from the coding sheet alone', 'The filled CSV that any analyst can produce (coding_sheet_v2_RO_BG_PL_ai_assisted.csv) gives the same components, scores and bounds as metodologie_v2.py; the same scorer (team4-sheet-scorer.js) runs the “Score a country” page; score_coding_sheet_v2.py does the same in Python.', 'RO ' + fmt(fromSheet('RO', 0.5).score) + ' · BG ' + fmt(fromSheet('BG', 0.5).score) + ' · PL ' + fmt(fromSheet('PL', 0.5).score)));
+      t(item(sheetOk, 'The same result from the coding sheet alone', 'The filled CSV that any analyst can produce (coding_sheet_v2_RO_BG_PL_human_adjudicated.csv) gives the same components, scores and bounds as metodologie_v2.py; the same scorer (team4-sheet-scorer.js) runs the “Score a country” page; score_coding_sheet_v2.py does the same in Python.', 'RO ' + fmt(fromSheet('RO', 0.5).score) + ' · BG ' + fmt(fromSheet('BG', 0.5).score) + ' · PL ' + fmt(fromSheet('PL', 0.5).score)));
       status.textContent = 'Checking the file fingerprints…';
       var P = await (await fetch('../data/provenance.json', { cache: 'no-store' })).json(), ok = 0, bad = [];
       for (var i = 0; i < P.files.length; i++) {
@@ -80,4 +81,4 @@
   document.getElementById('rpRun').addEventListener('click', go);
   if (window.crypto && crypto.subtle) go(); else status.textContent = 'The browser does not allow the SHA-256 calculation here; open the page through localhost.';
 })();
-</script><script src="../assets/js/reveal.js" defer></script><script src="../data/asistent/judete.js" defer></script><script src="../assets/js/assistant.js" defer></script></body></html>
+</script><script src="../assets/js/reveal.js" defer></script><script src="../data/asistent/judete.js" defer></script><script src="../assets/js/assistant.js?v=2026-12-09" defer></script></body></html>

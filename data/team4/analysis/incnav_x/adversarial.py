@@ -130,7 +130,7 @@ def counterexample_search(c="RO", iters=3000, seed=20261203):
         elif m[0] in ("lic", "f"):
             T["statistici"][m[1]][m[0]] = 1 if up else 0
         elif m[0] == "cov":
-            st = T["statistici"][m[1]]; st["cov"] = round(max(0, min(1, st.get("cov", 1) + (.25 if up else -.25))), 2)
+            st = T["statistici"][m[1]]; st["cov"] = round(max(0, min(1, core.covv(st) + (.25 if up else -.25))), 2)
         else:
             st = T["statistici"][m[1]]; v = st["d4"][m[2]]; i = LV.index(v) if v in LV else 1; st["d4"][m[2]] = LV[max(0, min(2, i + (1 if up else -1)))]
         return T

@@ -1,8 +1,8 @@
 {
  "niveluri": {
   "screening automat": "31 de țări UE/SEE + 3 non-UE",
-  "audit național complet": "România; Bulgaria și Polonia preliminar (AI-assisted)",
-  "validare umană": "neîncepută",
+  "audit național complet": "România, Bulgaria și Polonia (asistat de AI, codat orb de doi oameni, adjudecat 8–9.12.2026)",
+  "validare umană": "făcută pentru coduri (doi membri ai echipei, orb, adjudecat); nefăcută pentru screening-ul non-UE",
   "validare externă": "neîncepută"
  },
  "non_UE": {

@@ -72,7 +72,8 @@ test("Kaplan-Meier (synthetic): S(10) = 0.8, S(30) = 0.533, censoring respected"
 tw = res("twin.json"); tb = res("twin_tables.json")
 dec = lambda s, sc: np.frombuffer(base64.b64decode(s), dtype=np.uint16) / sc  # noqa: E731
 S = dec(tb["S_x10"], 10); U0 = dec(tb["U0_x100"], 100); U1 = dec(tb["U1_x100"], 100)
-test("Twin: empty plan = 45.8 and all 18 = 100", abs(S[0] - 45.8) < .05 and abs(S[-1] - 100) < .05)
+S0 = core.rd("v2", "rezultate_v2.json")["tari"]["RO"]["scor"]  # Romania's score from the human-adjudicated codes
+test(f"Twin: empty plan = Romania's score ({S0}) and all 18 = 100", abs(S[0] - S0) < .05 and abs(S[-1] - 100) < .05, (S[0], S[-1]))
 phiS = sum(x["Shapley_S"] for x in tw["shapley"])
 test("Shapley: efficiency (sum of phi = v(N) - v(empty)) for S", abs(phiS - (S[-1] - S[0])) < .2, (round(phiS, 2), round(S[-1] - S[0], 2)))
 phiU = sum(x["Shapley_U"] for x in tw["shapley"])

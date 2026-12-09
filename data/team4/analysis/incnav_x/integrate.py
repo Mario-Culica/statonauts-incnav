@@ -33,7 +33,7 @@ def detection_matrix():
     has = lambda t, per=None: any(a["type"] == t and (per is None or per in str(a["period"])) for a in al)  # noqa: E731
     W = {
         "P1 foaia CA = doar ucraineni, nedeclarat": {
-            "v2.2 (D1–D7)": core.country("RO")["statistici"]["S1"].get("cov", 1) < 1, "Knowledge Graph": has("undeclared_subpopulation"),
+            "v2.2 (D1–D7)": core.covv(core.country("RO")["statistici"]["S1"]) < 1, "Knowledge Graph": has("undeclared_subpopulation"),
             "Invisibility": heat["S1"]["3 acoperire"] > 0 or heat["S1"]["4 semantică"] > 0, "Observatory": False, "User Retrieval": True, "Adversarial": True, "Digital Twin": False},
         "P2 schimbare temporară de acoperire (iul.–aug. 2026)": {
             "v2.2 (D1–D7)": False, "Knowledge Graph": has("definition_change"), "Invisibility": False,
@@ -42,7 +42,7 @@ def detection_matrix():
             "v2.2 (D1–D7)": v22["D5"] < 100, "Knowledge Graph": has("concept_conflict"), "Invisibility": heat["S5"]["10 interpretare"] > 0,
             "Observatory": False, "User Retrieval": True, "Adversarial": False, "Digital Twin": False},
         "P4 fișierul PT numără permise (flux), nu stocul": {
-            "v2.2 (D1–D7)": core.country("RO")["statistici"]["S5"].get("cov", 1) == 0, "Knowledge Graph": any(e["type"] == "incompatibleWith" and "permits" in str(e["from"]) + str(e["to"]) for e in kg["relatii"]),
+            "v2.2 (D1–D7)": core.covv(core.country("RO")["statistici"]["S5"]) == 0, "Knowledge Graph": any(e["type"] == "incompatibleWith" and "permits" in str(e["from"]) + str(e["to"]) for e in kg["relatii"]),
             "Invisibility": heat["S5"]["3 acoperire"] > 0 or heat["S5"]["7 temporală"] > 0, "Observatory": False, "User Retrieval": False, "Adversarial": False, "Digital Twin": False},
         "P5 apatrizi: 61 (recensământ) vs 297 (INS→Eurostat)": {
             "v2.2 (D1–D7)": False, "Knowledge Graph": any(p["KG"] == "not_comparable" and p["a"].startswith(("C12", "C13")) for p in kg["perechi"]),

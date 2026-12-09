@@ -2,7 +2,7 @@
 # Fiecare scenă: capitol (eticheta din colț), pagina și o listă de pași (text subtitrare/narațiune + acțiune pe pagină).
 # Cifrele sunt cele din aplicație (verificate pe 28.11.2026); nu se inventează nimic aici.
 # ISTORIC: cifrele de mai jos (49,8) au fost înlocuite. Videoul final (scripts/video_final) nu folosește acest fișier.
-# Cifrele curente: 45,8; I1 76,7 · I2 36,8 · I3 23,9; interval 90% 29,8–66,3.
+# Cifrele curente: 47,2; I1 77,5 · I2 39,6 · I3 24,4; interval 90% 31,3–67,6.
 
 SCENE = [
     ("Bun venit", "index.html", [
@@ -13,7 +13,7 @@ SCENE = [
     ("Scorul României", "index.html", [
         ("Răspunsul îl rezumăm într-un singur scor, de la 0 la 100. România obține 49,8, adică „scăzut”, chiar la limita cu „ridicat”.", ("find", "Un scor.")),
         ("Scorul vine din 3 indicatori: disponibilitate și găsire, 58,4; format deschis și documentat, 45,2; actualitate și detaliu, 48,4.", None),
-        ("Fiecare indicator are componente măsurabile, numite D1 până la D7. Intervalul de sensibilitate este 39,7 – 58,8, deci rezultatul e prudent, nu exact.", None),
+        ("Fiecare indicator are componente măsurabile, numite D1 până la D7. Intervalul de sensibilitate este 52,8 – 58,8, deci rezultatul e prudent, nu exact.", None),
     ]),
     ("De ce nu e mai mare", "index.html", [
         ("De ce nu e scorul mai mare? Diagnosticul arată că datele există, dar ajung la public mai ales prin Eurostat și UNHCR, nu prin canalele naționale.", ("find", "Dar nu acasă")),

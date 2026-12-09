@@ -38,7 +38,7 @@ The round button at the bottom right of most pages opens the assistant. It answe
 
 <img src="app_guide/index.jpg" alt="Home page">
 
-The home page asks the project's question, "The data exist. But can they be seen?", and gives the answer in two numbers: the dimension score for Romania (45.8 out of 100) and the gap between what national channels publish and what Eurostat and UNHCR publish on the same statistics (49 against 66). The county map answers the pointer, and three paths lead on: explore the data, see the analysis, or go to the page for the jury.
+The home page asks the project's question, "The data exist. But can they be seen?", and gives the answer in two numbers: the dimension score for Romania (47.2 out of 100) and the gap between what national channels publish and what Eurostat and UNHCR publish on the same statistics (49 against 66). The county map answers the pointer, and three paths lead on: explore the data, see the analysis, or go to the page for the jury.
 
 </section>
 
@@ -88,7 +88,7 @@ A one-page sheet per country (Romania, Bulgaria, Poland): the score, the three i
 
 <img src="app_guide/politici.jpg" alt="Policy proposals">
 
-Concrete proposals for publishing the data the Romanian state already holds. Each says who acts, through which instrument, what decision becomes possible and who gains. The page shows how far the score would move, from 45.8 towards 100, without counting anyone again.
+Concrete proposals for publishing the data the Romanian state already holds. Each says who acts, through which instrument, what decision becomes possible and who gains. The page shows how far the score would move, from 47.2 towards 100, without counting anyone again.
 
 </section>
 
@@ -120,7 +120,7 @@ Put each intervention in the year it could happen, from 2027 to 2030, by draggin
 
 <img src="app_guide/compara.jpg" alt="Compare page">
 
-Two or three profiles side by side: a country, Romania after some of the proposals, or a plan from the scenario studio. All are scored at the moment with the same engine and codebook, down to the seven components. Bulgaria and Poland are preliminary, AI-assisted codes.
+Two or three profiles side by side: a country, Romania after some of the proposals, or a plan from the scenario studio. All are scored at the moment with the same engine and codebook, down to the seven components. Bulgaria and Poland are AI-assisted codes, checked blind by two people and adjudicated.
 
 </section>
 
@@ -272,7 +272,7 @@ How much of the information produced about asylum applicants reaches the public,
 
 <img src="app_guide/pilot.jpg" alt="International pilot">
 
-The same rules as for Romania (codebook, six statistics, three national channels, thresholds) applied to the official sources of Bulgaria and Poland, downloaded on 28 November 2026. The scores are calculated in the browser by the app engine, and the coding sheet can be read cell by cell. The codes are preliminary and AI-assisted.
+The same rules as for Romania (codebook, six statistics, three national channels, thresholds) applied to the official sources of Bulgaria and Poland, downloaded on 28 November 2026. The scores are calculated in the browser by the app engine, and the coding sheet can be read cell by cell. The codes are AI-assisted, checked blind by two people and adjudicated.
 
 </section>
 

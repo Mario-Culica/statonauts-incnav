@@ -74,7 +74,7 @@ PARTS = [
     ("6", "Bonus: other IncNav dimensions", "Data Use (piloted), Meaningful Participation, Data Production, Governance, Financing.",
      [("Bonus extension", D + "5_BONUS_EXTENSION.md"),
       ("Data Use card", D + "DATA_USE_CARD.pdf")]),
-    ("7", "Applying the method in other countries", "Bulgaria and Poland with the unchanged codebook (preliminary, AI-assisted coding) and the onboarding template.",
+    ("7", "Applying the method in other countries", "Bulgaria and Poland with the unchanged codebook (AI-assisted coding, checked blind by two people and adjudicated) and the onboarding template.",
      [("International pilot: Bulgaria and Poland", D + "PILOT_INTERNATIONAL.md"),
       ("Onboarding a new country", D + "ONBOARDING_NEW_COUNTRY.md")]),
     ("8", "IncNav-X: research extension", "From published statistics to effective statistical inclusion: knowledge graph, invisibility index, adversarial audit, user-centric retrieval, digital twin, continuous observatory.",

@@ -28,7 +28,7 @@
      "la": "data.gov.ro",
      "statistica": "S1",
      "exista": true,
-     "acoperire": 0.385,
+     "acoperire": 0.5,
      "la_utilizatori": true
     },
     {
@@ -44,7 +44,7 @@
      "la": "igi.mai.gov.ro",
      "statistica": "S2",
      "exista": true,
-     "acoperire": 1,
+     "acoperire": 0.5,
      "la_utilizatori": true
     },
     {
@@ -112,7 +112,8 @@
    ],
    "blocaje": [
     "S3: ajunge la Eurostat, nu ajunge la public",
-    "S1: publicat structurat doar pentru 38% din populație",
+    "S1: publicat structurat doar pentru 50% din populație",
+    "S2: publicat structurat doar pentru 50% din populație",
     "S5: publicat structurat doar pentru 0% din populație"
    ],
    "dependente": [
@@ -191,7 +192,7 @@
      "la": "data.gov.ro",
      "statistica": "S2",
      "exista": true,
-     "acoperire": 1,
+     "acoperire": 0.5,
      "la_utilizatori": true
     },
     {
@@ -206,9 +207,9 @@
      "de_la": "baza IGI (registrul de azil și imigrare)",
      "la": "igi.mai.gov.ro",
      "statistica": "S3",
-     "exista": false,
-     "acoperire": 0,
-     "la_utilizatori": false
+     "exista": true,
+     "acoperire": 1,
+     "la_utilizatori": true
     },
     {
      "de_la": "baza IGI (registrul de azil și imigrare)",
@@ -238,9 +239,9 @@
      "de_la": "baza IGI (registrul de azil și imigrare)",
      "la": "igi.mai.gov.ro",
      "statistica": "S5",
-     "exista": false,
-     "acoperire": 0,
-     "la_utilizatori": false
+     "exista": true,
+     "acoperire": 1,
+     "la_utilizatori": true
     },
     {
      "de_la": "INS",
@@ -258,9 +259,8 @@
     }
    ],
    "blocaje": [
-    "S3: ajunge la Eurostat, nu ajunge la public",
     "S4: ajunge la Eurostat, nu ajunge la public",
-    "S5: ajunge la Eurostat, nu ajunge la public"
+    "S2: publicat structurat doar pentru 50% din populație"
    ],
    "dependente": [
     {
@@ -353,9 +353,9 @@
      "de_la": "baza IGI (registrul de azil și imigrare)",
      "la": "igi.mai.gov.ro",
      "statistica": "S3",
-     "exista": false,
-     "acoperire": 0,
-     "la_utilizatori": false
+     "exista": true,
+     "acoperire": 1,
+     "la_utilizatori": true
     },
     {
      "de_la": "baza IGI (registrul de azil și imigrare)",
@@ -404,9 +404,7 @@
      "la_utilizatori": false
     }
    ],
-   "blocaje": [
-    "S3: ajunge la Eurostat, nu ajunge la public"
-   ],
+   "blocaje": [],
    "dependente": [
     {
      "interventie": 17,
@@ -450,12 +448,12 @@
     5,
     7,
     10,
-    11,
-    13
+    13,
+    19
    ],
-   "S": 81.5,
-   "U": 63.2,
-   "risc": 31.8,
+   "S": 81.3,
+   "U": 68.8,
+   "risc": 29.2,
    "cost": 8.0
   },
   "cautare_locala": {
@@ -466,47 +464,47 @@
     5,
     7,
     10,
-    11,
-    13
+    13,
+    19
    ],
-   "U": 63.2,
+   "U": 68.8,
    "cost": 8.0,
-   "S": 81.5
+   "S": 81.3
   },
   "diferenta_U": 0.0
  },
  "shapley_26_parghii (permutări)": {
   "1": {
-   "phi_U": 35.17,
-   "eroare_standard": 0.85,
+   "phi_U": 24.2,
+   "eroare_standard": 0.56,
    "nume": "Definiții și populație declarate corect (IGI)",
    "tip": "diseminare",
    "institutie": "IGI"
   },
   "2": {
-   "phi_U": 5.96,
-   "eroare_standard": 0.16,
+   "phi_U": 6.84,
+   "eroare_standard": 0.12,
    "nume": "Cererile de azil pentru toate cetățeniile, cu vârstă (IGI)",
    "tip": "diseminare",
    "institutie": "IGI"
   },
   "3": {
-   "phi_U": 3.78,
-   "eroare_standard": 0.12,
+   "phi_U": 4.54,
+   "eroare_standard": 0.1,
    "nume": "Publicarea stocului de beneficiari de protecție internațională (IGI)",
    "tip": "diseminare",
    "institutie": "IGI"
   },
   "4": {
-   "phi_U": 7.7,
-   "eroare_standard": 0.23,
+   "phi_U": 9.23,
+   "eroare_standard": 0.18,
    "nume": "Publicarea cererilor în curs (IGI)",
    "tip": "diseminare",
    "institutie": "IGI"
   },
   "5": {
-   "phi_U": 7.61,
-   "eroare_standard": 0.22,
+   "phi_U": 9.8,
+   "eroare_standard": 0.18,
    "nume": "Stocul de protecție temporară ca date deschise, declarat stoc (IGI)",
    "tip": "diseminare",
    "institutie": "IGI"
@@ -519,8 +517,8 @@
    "institutie": "IGI"
   },
   "7": {
-   "phi_U": 7.93,
-   "eroare_standard": 0.28,
+   "phi_U": 8.84,
+   "eroare_standard": 0.25,
    "nume": "Calendar de publicare (IGI)",
    "tip": "diseminare",
    "institutie": "IGI"
@@ -533,22 +531,22 @@
    "institutie": "IGI"
   },
   "9": {
-   "phi_U": 3.34,
+   "phi_U": 3.77,
    "eroare_standard": 0.13,
    "nume": "Defalcare pe județ (IGI)",
    "tip": "tabulare nouă",
    "institutie": "IGI"
   },
   "10": {
-   "phi_U": 4.43,
-   "eroare_standard": 0.12,
+   "phi_U": 5.35,
+   "eroare_standard": 0.09,
    "nume": "Apatrizii: licență și publicare la zi (INS)",
    "tip": "diseminare",
    "institutie": "INS"
   },
   "11": {
-   "phi_U": 3.69,
-   "eroare_standard": 0.14,
+   "phi_U": 0.0,
+   "eroare_standard": 0.0,
    "nume": "Site stabil (IGI)",
    "tip": "diseminare",
    "institutie": "IGI"
@@ -561,8 +559,8 @@
    "institutie": "IGI"
   },
   "13": {
-   "phi_U": 6.98,
-   "eroare_standard": 0.2,
+   "phi_U": 9.01,
+   "eroare_standard": 0.17,
    "nume": "Deciziile trimestriale, structurate, pe cetățenie (IGI)",
    "tip": "diseminare",
    "institutie": "IGI"
@@ -575,14 +573,14 @@
    "institutie": "IGI"
   },
   "15": {
-   "phi_U": 2.89,
-   "eroare_standard": 0.12,
+   "phi_U": 3.26,
+   "eroare_standard": 0.11,
    "nume": "Toate tabelele pe sex și clase de vârstă (IGI)",
    "tip": "diseminare",
    "institutie": "IGI"
   },
   "16": {
-   "phi_U": 0.68,
+   "phi_U": 0.81,
    "eroare_standard": 0.03,
    "nume": "Cereri în curs și stocuri pe cetățenie (IGI)",
    "tip": "tabulare nouă",
@@ -603,8 +601,8 @@
    "institutie": "IGI"
   },
   "19": {
-   "phi_U": 2.6,
-   "eroare_standard": 0.09,
+   "phi_U": 2.98,
+   "eroare_standard": 0.08,
    "nume": "Rezumate și metadate în ucraineană și engleză (IGI, INS)",
    "tip": "diseminare",
    "institutie": "IGI, INS"
@@ -631,14 +629,14 @@
    "institutie": "data.gov.ro"
   },
   "23": {
-   "phi_U": 0.28,
+   "phi_U": 0.33,
    "eroare_standard": 0.01,
    "nume": "PDF-uri accesibile (etichetate) pentru publicările complete (IGI, INS)",
    "tip": "diseminare",
    "institutie": "IGI, INS"
   },
   "24": {
-   "phi_U": 0.15,
+   "phi_U": 0.23,
    "eroare_standard": 0.02,
    "nume": "Agregate alternative cu protecție: trimestre și grupuri de cetățenii (IGI)",
    "tip": "tabulare nouă",
@@ -652,8 +650,8 @@
    "institutie": "IGI"
   },
   "26": {
-   "phi_U": 3.97,
-   "eroare_standard": 0.16,
+   "phi_U": 4.42,
+   "eroare_standard": 0.15,
    "nume": "Fișiere ordonate, citibile automat: un tabel pe foaie, antetul pe primul rând (IGI, INS)",
    "tip": "diseminare",
    "institutie": "IGI, INS"
@@ -665,11 +663,11 @@
     1,
     4,
     5,
-    7
+    13
    ],
-   "U": 33.8,
+   "U": 38.0,
    "cost": 4.0,
-   "S": 68.6
+   "S": 72.3
   },
   "mediu": {
    "plan": [
@@ -679,12 +677,12 @@
     5,
     7,
     10,
-    11,
-    13
+    13,
+    19
    ],
-   "U": 63.2,
+   "U": 68.8,
    "cost": 8.0,
-   "S": 81.5
+   "S": 81.3
   },
   "ridicat": {
    "plan": [
@@ -696,7 +694,6 @@
     7,
     9,
     10,
-    11,
     13,
     15,
     16,
@@ -704,107 +701,107 @@
     26
    ],
    "U": 100.0,
-   "cost": 15.5,
-   "S": 91.8
+   "cost": 14.5,
+   "S": 91.9
   }
  },
  "constrangeri": {
   "capacitate IGI ≤ 4 intervenții": {
    "plan": [
     1,
-    4,
     5,
     7,
-    10
+    10,
+    13
    ],
-   "U": 40.1,
+   "U": 44.6,
    "cost": 5.0,
-   "S": 70.5
+   "S": 70.1
   },
   "timp: ≤ 12 luni de lucru pe instituție": {
    "plan": [
     1,
-    4,
     5,
     7,
-    10
+    10,
+    13
    ],
-   "U": 40.1,
+   "U": 44.6,
    "cost": 5.0,
-   "S": 70.5
+   "S": 70.1
   },
   "ambele": {
    "plan": [
     1,
-    4,
     5,
     7,
-    10
+    10,
+    13
    ],
-   "U": 40.1,
+   "U": 44.6,
    "cost": 5.0,
-   "S": 70.5
+   "S": 70.1
   }
  },
  "cost_de_oportunitate": {
   "planul_optim_dupa_scor": {
-   "U": 61.2,
-   "U_pierdut_fata_de_optimul_dupa_acces": 2.0,
+   "U": 67.8,
+   "U_pierdut_fata_de_optimul_dupa_acces": 1.0,
    "la_acelasi_buget": 8.0
   },
   "pe_interventie (U pierdut dacă bugetul ei mergea la cea mai bună alternativă)": {
    "1": 0.0,
-   "2": 29.21,
-   "3": 31.39,
-   "4": 27.47,
-   "5": 27.56,
-   "6": 35.17,
-   "7": 27.24,
-   "8": 35.17,
-   "9": 67.0,
-   "10": 30.74,
-   "11": 31.48,
-   "12": 140.68,
-   "13": 28.19,
-   "14": 35.17,
-   "15": 32.28,
-   "16": 69.66,
-   "17": 70.34,
-   "18": 35.17,
-   "19": 32.57,
-   "20": 52.76,
-   "21": 52.76,
-   "22": 17.59,
-   "23": 34.89,
-   "24": 52.61,
-   "25": 70.34,
-   "26": 13.62
+   "2": 17.36,
+   "3": 19.66,
+   "4": 14.97,
+   "5": 14.4,
+   "6": 24.2,
+   "7": 15.36,
+   "8": 24.2,
+   "9": 44.63,
+   "10": 18.85,
+   "11": 24.2,
+   "12": 96.8,
+   "13": 15.19,
+   "14": 24.2,
+   "15": 20.94,
+   "16": 47.59,
+   "17": 48.4,
+   "18": 24.2,
+   "19": 21.22,
+   "20": 36.3,
+   "21": 36.3,
+   "22": 12.1,
+   "23": 23.87,
+   "24": 36.07,
+   "25": 48.4,
+   "26": 7.68
   }
  },
  "scenarii_suplimentare": {
   "fără șoc": {
-   "S": 81.5,
-   "U": 63.2
+   "S": 81.3,
+   "U": 68.8
   },
   "creștere bruscă a cererilor (+30 de zile întârziere, ipotetic)": {
-   "S": 80.6,
-   "U": 60.2
+   "S": 80.4,
+   "U": 65.3
   },
   "modificare legislativă: o statistică nouă obligatorie": {
-   "S": 74.8,
-   "U": 54.1
+   "S": 74.6,
+   "U": 58.9
   }
  },
  "distributii_U (P5, mediana, P95; cod parțial 0,35–0,65)": {
   "plan_optim_U": [
-   63.1,
-   63.3,
-   63.4
+   68.7,
+   68.8,
+   68.9
   ],
   "plan_optim_S": [
-   59.3,
-   61.4,
-   63.1
+   67.8,
+   67.8,
+   67.8
   ]
  },
  "planul_optim_U_e_mai_bun_in": 1.0

@@ -32,7 +32,7 @@ select.ix-sel{padding:7px;border-radius:8px;border:1px solid #b9c6c9;font:inheri
 <section class="page-intro"><div class="overline">INCNAV-X · RESEARCH PROTOTYPE · EXTENSION OF THE DATA DISSEMINATION DIMENSION</div>
 <h1>Published does not mean<br><em>included.</em></h1>
 <p>A population can exist in administrative databases, be reported to Eurostat and still stay invisible to anyone looking for the figures at home. IncNav-X follows the whole path: <b>production → publication → finding → access → reuse → correct interpretation</b>. Each module answers one question, on Romania's real data.</p>
-<p class="ix-small">The primary score of the dimension remains <b>45.8</b>. IncNav-X does not replace it. Labels: <span class="tag t-emp">empirical</span><span class="tag t-ai">AI-assisted</span><span class="tag t-pre">preliminary</span><span class="tag t-sim">simulated</span><span class="tag t-hyp">hypothetical</span><span class="tag t-syn">synthetic</span><span class="tag t-pend">pending validation</span>. No result has yet been validated by two people.</p>
+<p class="ix-small">The primary score of the dimension remains <b>47.2</b>. IncNav-X does not replace it. Labels: <span class="tag t-emp">empirical</span><span class="tag t-ai">AI-assisted</span><span class="tag t-pre">human-adjudicated</span><span class="tag t-sim">simulated</span><span class="tag t-hyp">hypothetical</span><span class="tag t-syn">synthetic</span><span class="tag t-pend">pending validation</span>. No result has yet been validated by two people.</p>
 </section>
 <section class="page-section">
 <div class="ix-tabs" role="tablist" id="tabs"></div>
@@ -55,7 +55,7 @@ select.ix-sel{padding:7px;border-radius:8px;border:1px solid #b9c6c9;font:inheri
 <div class="ix-p" id="p-more"></div>
 </section></main>
 <footer class="site-footer"><div><a class="wordmark" href="index.html">statonauts</a><p>Data that make people visible.</p></div><div><span>UNHCR Datathon 2026 · Romania</span><p>Independent exploratory analysis.</p><a href="../data/team4/deliverables/INCNAVX.md">IncNav-X documentation</a> · <a href="juriu.html" lang="en">For the jury</a> · <a href="reproducere.html">Reproduction</a> · <a href="../validare/">Human validation</a></div></footer>
-<script src="../assets/js/lang.js" defer></script><script src="../assets/js/palette.js" defer></script><script src="../assets/js/product.js" defer></script><script src="../assets/js/glossary.js" defer></script><script src="../assets/js/team4-engine-v2.js"></script>
+<script src="../assets/js/lang.js" defer></script><script src="../assets/js/palette.js" defer></script><script src="../assets/js/product.js" defer></script><script src="../assets/js/glossary.js" defer></script><script src="../assets/js/team4-engine-v2.js?v=2026-12-09"></script>
 <script>
 (function () {
   'use strict';
@@ -277,7 +277,7 @@ select.ix-sel{padding:7px;border-radius:8px;border:1px solid #b9c6c9;font:inheri
     /* ---------- dashboard ---------- */
     const T = SM.tari;
     $('#p-dash').innerHTML = `<p class="ix-q">The question: how far is “published” from “included”?</p>
-      <div class="ix-grid">${['RO', 'BG', 'PL'].map(c => `<div class="ix-card"><h3>${CN[c]} ${c !== 'RO' ? '<span class="tag t-pre">preliminary</span>' : ''}</h3>
+      <div class="ix-grid">${['RO', 'BG', 'PL'].map(c => `<div class="ix-card"><h3>${CN[c]} <span class="tag t-pre">human-adjudicated</span></h3>
         <div class="ix-row"><div><div class="ix-big">${nf(T[c]['S_v2.2'])}</div><div class="ix-small">score (compensatory)</div></div><div><div class="ix-big">${nf(T[c].SII)}%</div><div class="ix-small">information needs blocked (SII)</div></div></div>
         <p class="ix-small">Nominal availability ${nf(T[c].gap.disponibilitate_nominala)} → access up to reuse ${nf(T[c].gap['acces_efectiv_model (până la reutilizare)'])} → correct interpretation ${nf(T[c].gap.interpretat_corect_model)} <span class="tag t-pend">uncalibrated model</span><br>Dominant bottleneck: <b>${et(T[c].gap.blocaj_dominant)}</b></p></div>`).join('')}</div>
       <div class="ix-grid">
@@ -325,7 +325,7 @@ select.ix-sel{padding:7px;border-radius:8px;border:1px solid #b9c6c9;font:inheri
     /* ---------- invisibility ---------- */
     const IT = INV.tipuri;
     $('#p-inv').innerHTML = `<p class="ix-q">Which populations and which information needs stay invisible, even though data exist?</p>
-      ${['RO', 'BG', 'PL'].map(c => { const x = INV.tari[c]; return `<div class="ix-card ix-wrap"><h3>${c} · SII ${nf(x.SII)}% ${x.SII_limite[0] !== x.SII_limite[1] ? '(bounds ' + nf(x.SII_limite[0]) + '–' + nf(x.SII_limite[1]) + ')' : ''} ${c !== 'RO' ? '<span class="tag t-pre">preliminary</span>' : '<span class="tag t-emp">real codes</span><span class="tag t-ai">AI-assisted</span>'}</h3>
+      ${['RO', 'BG', 'PL'].map(c => { const x = INV.tari[c]; return `<div class="ix-card ix-wrap"><h3>${c} · SII ${nf(x.SII)}% ${x.SII_limite[0] !== x.SII_limite[1] ? '(bounds ' + nf(x.SII_limite[0]) + '–' + nf(x.SII_limite[1]) + ')' : ''} <span class="tag t-emp">real codes</span><span class="tag t-ai">AI-assisted</span><span class="tag t-pre">human-adjudicated</span></h3>
         <table class="ix hm"><thead><tr><th style="color:#163f3e">statistic</th>${IT.map(t => '<th style="color:#163f3e;font-size:11px">' + et(t) + '</th>').join('')}</tr></thead><tbody>${Object.entries(x.harta).map(([s, r]) => '<tr><th style="color:#163f3e">' + s + '</th>' + IT.map(t => r[t] == null ? '<td style="background:#eee;color:#666">n/a</td>' : `<td style="background:${color(r[t])}">${Math.round(100 * r[t])}</td>`).join('') + '</tr>').join('')}</tbody></table>
         <p class="ix-small">Deficit by type (0 = visible, 100 = invisible). By population (blocked tasks): ${Object.entries(x.pe_populatie).map(([k, v]) => et(k) + ' ' + nf(v) + '%').join(' · ')}. Production invisibility is reported separately (Data Production). Protected cells excluded: ${x.celule_protejate_excluse}.</p></div>`; }).join('')}
       <div class="ix-card ix-wrap"><h3>Persons not covered, only where a valid denominator exists</h3><table class="ix"><thead><tr><th>Statistic</th><th>Period</th><th>In the structured file</th><th>Denominator</th><th>Not covered</th><th>Note</th></tr></thead><tbody>${INV.persoane_neacoperite.map(p => `<tr><td>${et(p.statistica)}</td><td>${esc(p.perioada)}</td><td>${nf(p.in_publicarea_structurata, 0)}</td><td>${p.numitor_Eurostat == null ? '–' : nf(p.numitor_Eurostat, 0)}</td><td>${p.pondere == null ? 'bounds ' + p.limite.join('–') : nf(p.pondere) + '%'}</td><td class="ix-small">${et(p.nota)}</td></tr>`).join('')}</tbody></table></div>
@@ -350,7 +350,7 @@ select.ix-sel{padding:7px;border-radius:8px;border:1px solid #b9c6c9;font:inheri
     const nm = TB.nume, tp = TB.tip; const saved = {};
     $('#p-twin').innerHTML = `<p class="ix-q">Which interventions unblock effective access, not just the score? <span class="tag t-sim">simulated</span><span class="tag t-hyp">hypothetical costs</span></p>
       <div class="ix-card"><div class="ix-fix" id="twFix">${Array.from({ length: N + 2 }, (_, i) => `<label><input type="checkbox" data-i="${i}"> <span><b>P${i + 1}</b> ${et(nm[i + 1])} <span class="ix-small">· ${et(tp[i + 1])} · cost ${nf(C[i])}</span></span></label>`).join('')}</div>
-      <div class="ix-row" style="margin-top:12px"><label>Country <select class="ix-sel" id="twC"><option value="RO">Romania</option><option value="BG">Bulgaria (preliminary)</option><option value="PL">Poland (preliminary)</option></select></label><label>Hypothetical budget <input type="range" id="twB" min="0" max="30" step="1" value="8" aria-label="hypothetical budget"> <b id="twBv">8</b></label>
+      <div class="ix-row" style="margin-top:12px"><label>Country <select class="ix-sel" id="twC"><option value="RO">Romania</option><option value="BG">Bulgaria</option><option value="PL">Poland</option></select></label><label>Hypothetical budget <input type="range" id="twB" min="0" max="30" step="1" value="8" aria-label="hypothetical budget"> <b id="twBv">8</b></label>
       <label>Priority: <select class="ix-sel" id="twO"><option value="U">effective access (U)</option><option value="S">score (S)</option><option value="M">balanced (½ S + ½ U)</option></select></label>
       <button class="button secondary small" id="twBest">Find the optimal plan</button><button class="button secondary small" id="twClear">Clear</button><button class="button secondary small" id="twExp">Export the plan (JSON)</button><button class="button secondary small" id="twA">Save as scenario A</button><button class="button secondary small" id="twBb">Save as scenario B</button></div>
       <p class="ix-small" id="twNote">The interventions were written for Romania; for Bulgaria and Poland they are applied mechanically.</p></div>
@@ -413,7 +413,7 @@ select.ix-sel{padding:7px;border-radius:8px;border:1px solid #b9c6c9;font:inheri
       const IND = { I1: 'Availability and findability (D1, D7)', I2: 'Open, documented format (D2, D5, D6)', I3: 'Timeliness and detail (D3, D4)' };
       const cell = v => `<td style="background:${color(1 - v / 100)};color:#fff;text-align:center">${nf(v)}</td>`;
       $('#p-ind').innerHTML = `<p class="ix-q">The question: where exactly does each country lose points, component by component?</p>
-        <div class="ix-card ix-wrap"><h3>The score <span class="tag t-emp">empirical</span> ${CC.some(c => c !== 'RO') ? '<span class="tag t-pre">BG, PL preliminary · AI-assisted codes</span>' : ''}</h3>
+        <div class="ix-card ix-wrap"><h3>The score <span class="tag t-emp">empirical</span> <span class="tag t-pre">AI-assisted codes, human-adjudicated</span></h3>
         <table class="ix"><thead><tr><th>Component</th>${CC.map(c => '<th>' + CN[c] + '</th>').join('')}</tr></thead><tbody>
         ${comp.map(k => `<tr><td><b>${k}</b> · ${NAMES[k]}</td>${CC.map(c => cell(V2.tari[c].componente[k])).join('')}</tr>`).join('')}
         ${Object.keys(IND).map(k => `<tr><td><b>${k}</b> · ${IND[k]}</td>${CC.map(c => cell(V2.tari[c].indicatori[k])).join('')}</tr>`).join('')}
@@ -423,7 +423,7 @@ select.ix-sel{padding:7px;border-radius:8px;border:1px solid #b9c6c9;font:inheri
         <tr><td>Bounds for unknown evidence (unknown = 0 / 1)</td>${CC.map(c => { const b = V2.tari[c].limite_necunoscute || {}; const v = Object.values(b); return `<td style="text-align:center">${v.length ? nf(v[0]) + '–' + nf(v[1]) : '–'}</td>`; }).join('')}</tr>
         <tr><td>Unknown items</td>${CC.map(c => `<td style="text-align:center">${esc((V2.tari[c].necunoscute || []).join(', ') || 'none')}</td>`).join('')}</tr>
         </tbody></table>
-        <p class="ix-small">Read from <code>data/team4/analysis/v2/rezultate_v2.json</code>, written by <code>metodologie_v2.py</code>, the single scoring source shared with IncNav-X (<code>core.py</code>). Colour: darker = lower. The codes per statistic are AI-assisted extractions awaiting two human coders (lab task V).</p></div>
+        <p class="ix-small">Read from <code>data/team4/analysis/v2/rezultate_v2.json</code>, written by <code>metodologie_v2.py</code>, the single scoring source shared with IncNav-X (<code>core.py</code>). Colour: darker = lower. The codes per statistic are AI-assisted extractions, coded blind by two team members and adjudicated (lab task V).</p></div>
         <div class="ix-card"><h3>Go further</h3><p class="ix-small"><a href="laborator.html">Statonauts Lab</a>: tick interventions and recompute the score in your browser (same engine, <code>assets/js/team4-engine-v2.js</code>). <a href="metodologie.html">Methodology</a>: the rule behind each component. <a href="reproducere.html">Reproduction</a>: 4 checks, including the scores recomputed from the coding sheet alone. <a href="pilot.html">International pilot</a>: the cell-by-cell coding for Bulgaria and Poland.</p></div>`;
     } else {
       $('#p-ind').innerHTML = '<p class="ix-small">The results file could not be loaded. Open the <a href="laborator.html">Statonauts Lab</a>.</p>';
@@ -457,7 +457,7 @@ select.ix-sel{padding:7px;border-radius:8px;border:1px solid #b9c6c9;font:inheri
     /* ---------- country assessment ---------- */
     function country(c) {
       const t = SM.tari[c], inv = INV.tari[c], hp = INV.harta_pe_populatii ? INV.harta_pe_populatii[c] : null, g = TE && TE.sistem ? TE.sistem[c] : null;
-      $('#cBody').innerHTML = `<div class="ix-grid"><div class="ix-card"><h3>The score</h3><div class="ix-big">${nf(t['S_v2.2'])}</div><p class="ix-small">compensatory, from D1–D7 ${c !== 'RO' ? '<span class="tag t-pre">preliminary</span>' : ''}</p></div>
+      $('#cBody').innerHTML = `<div class="ix-grid"><div class="ix-card"><h3>The score</h3><div class="ix-big">${nf(t['S_v2.2'])}</div><p class="ix-small">compensatory, from D1–D7 <span class="tag t-pre">human-adjudicated</span></p></div>
         <div class="ix-card"><h3>Effective access (model)</h3><div class="ix-big">${nf(t.U_model)}</div><p class="ix-small">non-compensatory; not calibrated on users <span class="tag t-pend">pending</span></p></div>
         <div class="ix-card"><h3>Blocked needs (SII)</h3><div class="ix-big">${nf(t.SII)}%</div><p class="ix-small">bounds ${nf(t.SII_limite[0])}–${nf(t.SII_limite[1])}</p></div>
         <div class="ix-card"><h3>Dominant bottleneck</h3><div class="ix-big" style="font-size:24px">${et(t.gap.blocaj_dominant)}</div><p class="ix-small">nominal ${nf(t.gap.disponibilitate_nominala)} → correctly interpreted ${nf(t.gap.interpretat_corect_model)}</p></div></div>

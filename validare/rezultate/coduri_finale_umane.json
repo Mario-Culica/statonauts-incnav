@@ -1,0 +1,1002 @@
+{
+ "E-D4-age": {
+  "cod": "parțial (0,5)",
+  "sarcina": "E",
+  "sursa": "adjudecare"
+ },
+ "E-D4-cit": {
+  "cod": "nu (0)",
+  "sarcina": "E",
+  "sursa": "corectie_fereastra"
+ },
+ "E-D4-dis": {
+  "cod": "nu (0)",
+  "sarcina": "E",
+  "sursa": "acord_A_B"
+ },
+ "E-D4-loc": {
+  "cod": "nu (0)",
+  "sarcina": "E",
+  "sursa": "corectie_fereastra"
+ },
+ "E-D4-sex": {
+  "cod": "da (1)",
+  "sarcina": "E",
+  "sursa": "acord_A_B"
+ },
+ "E-D5-concept": {
+  "cod": "parțial (0,5)",
+  "sarcina": "E",
+  "sursa": "acord_A_B"
+ },
+ "E-D5-date": {
+  "cod": "da (1)",
+  "sarcina": "E",
+  "sursa": "acord_A_B"
+ },
+ "E-D5-licence": {
+  "cod": "da (1)",
+  "sarcina": "E",
+  "sursa": "acord_A_B"
+ },
+ "E-D5-method": {
+  "cod": "nu (0)",
+  "sarcina": "E",
+  "sursa": "adjudecare"
+ },
+ "E-D5-period": {
+  "cod": "da (1)",
+  "sarcina": "E",
+  "sursa": "acord_A_B"
+ },
+ "E-D5-pop": {
+  "cod": "parțial (0,5)",
+  "sarcina": "E",
+  "sursa": "adjudecare"
+ },
+ "E-D5-producer": {
+  "cod": "da (1)",
+  "sarcina": "E",
+  "sursa": "acord_A_B"
+ },
+ "E-D7-calendar": {
+  "cod": "nu (0)",
+  "sarcina": "E",
+  "sursa": "acord_A_B"
+ },
+ "E-D7-link": {
+  "cod": "da (1)",
+  "sarcina": "E",
+  "sursa": "acord_A_B"
+ },
+ "E-D7-nso": {
+  "cod": "nu (0)",
+  "sarcina": "E",
+  "sursa": "acord_A_B"
+ },
+ "E-D7-portal": {
+  "cod": "da (1)",
+  "sarcina": "E",
+  "sursa": "acord_A_B"
+ },
+ "E-D7-stable_portal": {
+  "cod": "da (1)",
+  "sarcina": "E",
+  "sursa": "acord_A_B"
+ },
+ "E-D7-stable_site": {
+  "cod": "da (1)",
+  "sarcina": "E",
+  "sursa": "acord_A_B"
+ },
+ "E-S1-IGI_opendata": {
+  "cod": "2 structurat, dar parțial",
+  "sarcina": "E",
+  "sursa": "acord_A_B"
+ },
+ "E-S1-IGI_web": {
+  "cod": "1 doar PDF sau pagină web",
+  "sarcina": "E",
+  "sursa": "acord_A_B"
+ },
+ "E-S1-INS_TEMPO": {
+  "cod": "0 nepublicat",
+  "sarcina": "E",
+  "sursa": "acord_A_B"
+ },
+ "E-S1-INS_census": {
+  "cod": "0 nepublicat",
+  "sarcina": "E",
+  "sursa": "acord_A_B"
+ },
+ "E-S2-IGI_opendata": {
+  "cod": "0 nepublicat",
+  "sarcina": "E",
+  "sursa": "adjudecare"
+ },
+ "E-S2-IGI_web": {
+  "cod": "1 doar PDF sau pagină web",
+  "sarcina": "E",
+  "sursa": "acord_A_B"
+ },
+ "E-S2-INS_TEMPO": {
+  "cod": "0 nepublicat",
+  "sarcina": "E",
+  "sursa": "acord_A_B"
+ },
+ "E-S2-INS_census": {
+  "cod": "0 nepublicat",
+  "sarcina": "E",
+  "sursa": "acord_A_B"
+ },
+ "E-S3-IGI_opendata": {
+  "cod": "0 nepublicat",
+  "sarcina": "E",
+  "sursa": "adjudecare"
+ },
+ "E-S3-IGI_web": {
+  "cod": "0 nepublicat",
+  "sarcina": "E",
+  "sursa": "adjudecare"
+ },
+ "E-S3-INS_TEMPO": {
+  "cod": "0 nepublicat",
+  "sarcina": "E",
+  "sursa": "acord_A_B"
+ },
+ "E-S3-INS_census": {
+  "cod": "0 nepublicat",
+  "sarcina": "E",
+  "sursa": "acord_A_B"
+ },
+ "E-S4-IGI_opendata": {
+  "cod": "0 nepublicat",
+  "sarcina": "E",
+  "sursa": "corectie_fereastra"
+ },
+ "E-S4-IGI_web": {
+  "cod": "1 doar PDF sau pagină web",
+  "sarcina": "E",
+  "sursa": "adjudecare"
+ },
+ "E-S4-INS_TEMPO": {
+  "cod": "0 nepublicat",
+  "sarcina": "E",
+  "sursa": "acord_A_B"
+ },
+ "E-S4-INS_census": {
+  "cod": "0 nepublicat",
+  "sarcina": "E",
+  "sursa": "acord_A_B"
+ },
+ "E-S5-IGI_opendata": {
+  "cod": "necunoscut",
+  "sarcina": "E",
+  "sursa": "adjudecare"
+ },
+ "E-S5-IGI_web": {
+  "cod": "1 doar PDF sau pagină web",
+  "sarcina": "E",
+  "sursa": "adjudecare"
+ },
+ "E-S5-INS_TEMPO": {
+  "cod": "0 nepublicat",
+  "sarcina": "E",
+  "sursa": "acord_A_B"
+ },
+ "E-S5-INS_census": {
+  "cod": "0 nepublicat",
+  "sarcina": "E",
+  "sursa": "acord_A_B"
+ },
+ "E-S6-IGI_opendata": {
+  "cod": "0 nepublicat",
+  "sarcina": "E",
+  "sursa": "acord_A_B"
+ },
+ "E-S6-IGI_web": {
+  "cod": "0 nepublicat",
+  "sarcina": "E",
+  "sursa": "acord_A_B"
+ },
+ "E-S6-INS_TEMPO": {
+  "cod": "3 structurat și complet",
+  "sarcina": "E",
+  "sursa": "adjudecare"
+ },
+ "E-S6-INS_census": {
+  "cod": "3 structurat și complet",
+  "sarcina": "E",
+  "sursa": "acord_A_B"
+ },
+ "V-BG-S1-age": {
+  "cod": "necunoscut",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-BG-S1-cit": {
+  "cod": "parțial (0,5)",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-BG-S1-cov": {
+  "cod": "toată populația statisticii",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-BG-S1-dis": {
+  "cod": "nu (0)",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-BG-S1-lag": {
+  "cod": "≤ 30 de zile",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-BG-S1-lic": {
+  "cod": "nu, nicio licență deschisă",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-BG-S1-loc": {
+  "cod": "nu (0)",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-BG-S1-reg": {
+  "cod": "cel puțin trei sferturi",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-BG-S1-sex": {
+  "cod": "necunoscut",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-BG-S2-age": {
+  "cod": "parțial (0,5)",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-BG-S2-cit": {
+  "cod": "da (1)",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-BG-S2-cov": {
+  "cod": "necunoscut",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-BG-S2-dis": {
+  "cod": "nu (0)",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-BG-S2-lag": {
+  "cod": "necunoscut",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-BG-S2-lic": {
+  "cod": "nu, nicio licență deschisă",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-BG-S2-loc": {
+  "cod": "nu (0)",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-BG-S2-reg": {
+  "cod": "toate perioadele",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-BG-S2-sex": {
+  "cod": "da (1)",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-BG-S6-age": {
+  "cod": "parțial (0,5)",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-BG-S6-cit": {
+  "cod": "nu se aplică",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-BG-S6-cov": {
+  "cod": "toată populația statisticii",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-BG-S6-dis": {
+  "cod": "nu (0)",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-BG-S6-lag": {
+  "cod": "peste 270 de zile",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-BG-S6-lic": {
+  "cod": "nu, nicio licență deschisă",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-BG-S6-loc": {
+  "cod": "da (1)",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-BG-S6-reg": {
+  "cod": "necunoscut",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-BG-S6-sex": {
+  "cod": "da (1)",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-PL-S1-age": {
+  "cod": "necunoscut",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-PL-S1-cit": {
+  "cod": "parțial (0,5)",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-PL-S1-cov": {
+  "cod": "toată populația statisticii",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-PL-S1-dis": {
+  "cod": "nu (0)",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-PL-S1-lag": {
+  "cod": "31–60 de zile",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-PL-S1-lic": {
+  "cod": "da, licență deschisă declarată",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-PL-S1-loc": {
+  "cod": "nu (0)",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-PL-S1-reg": {
+  "cod": "cel puțin trei sferturi",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-PL-S1-sex": {
+  "cod": "da (1)",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-PL-S2-age": {
+  "cod": "nu (0)",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-PL-S2-cit": {
+  "cod": "parțial (0,5)",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-PL-S2-cov": {
+  "cod": "toată populația statisticii",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-PL-S2-dis": {
+  "cod": "nu (0)",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-PL-S2-lag": {
+  "cod": "≤ 45 de zile",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-PL-S2-lic": {
+  "cod": "da, licență deschisă declarată",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-PL-S2-loc": {
+  "cod": "nu (0)",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-PL-S2-reg": {
+  "cod": "toate perioadele",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-PL-S2-sex": {
+  "cod": "nu (0)",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-PL-S4-age": {
+  "cod": "necunoscut",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-PL-S4-cit": {
+  "cod": "parțial (0,5)",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-PL-S4-cov": {
+  "cod": "toată populația statisticii",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-PL-S4-dis": {
+  "cod": "necunoscut",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-PL-S4-lag": {
+  "cod": "necunoscut",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-PL-S4-lic": {
+  "cod": "da, licență deschisă declarată",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-PL-S4-loc": {
+  "cod": "necunoscut",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-PL-S4-reg": {
+  "cod": "toate perioadele",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-PL-S4-sex": {
+  "cod": "necunoscut",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-PL-S5-age": {
+  "cod": "parțial (0,5)",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-PL-S5-cit": {
+  "cod": "parțial (0,5)",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-PL-S5-cov": {
+  "cod": "toată populația statisticii",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-PL-S5-dis": {
+  "cod": "nu (0)",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-PL-S5-lag": {
+  "cod": "necunoscut",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-PL-S5-lic": {
+  "cod": "da, licență deschisă declarată",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-PL-S5-loc": {
+  "cod": "parțial (0,5)",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-PL-S5-reg": {
+  "cod": "cel puțin trei sferturi",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-PL-S5-sex": {
+  "cod": "da (1)",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-PL-S6-age": {
+  "cod": "necunoscut",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-PL-S6-cit": {
+  "cod": "nu se aplică",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-PL-S6-cov": {
+  "cod": "toată populația statisticii",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-PL-S6-dis": {
+  "cod": "necunoscut",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-PL-S6-lag": {
+  "cod": "peste 270 de zile",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-PL-S6-lic": {
+  "cod": "nu, nicio licență deschisă",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-PL-S6-loc": {
+  "cod": "nu (0)",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-PL-S6-reg": {
+  "cod": "niciuna",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-PL-S6-sex": {
+  "cod": "da (1)",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-RO-S1-age": {
+  "cod": "parțial (0,5)",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-RO-S1-cit": {
+  "cod": "nu (0)",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-RO-S1-cov": {
+  "cod": "necunoscut",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-RO-S1-dis": {
+  "cod": "nu (0)",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-RO-S1-lag": {
+  "cod": "≤ 30 de zile",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-RO-S1-lic": {
+  "cod": "necunoscut",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-RO-S1-loc": {
+  "cod": "nu (0)",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-RO-S1-reg": {
+  "cod": "toate perioadele",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-RO-S1-sex": {
+  "cod": "da (1)",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-RO-S2-age": {
+  "cod": "nu (0)",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-RO-S2-cit": {
+  "cod": "nu (0)",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-RO-S2-cov": {
+  "cod": "necunoscut",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-RO-S2-dis": {
+  "cod": "nu (0)",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-RO-S2-lag": {
+  "cod": "necunoscut",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-RO-S2-lic": {
+  "cod": "nu, nicio licență deschisă",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-RO-S2-loc": {
+  "cod": "nu (0)",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-RO-S2-reg": {
+  "cod": "necunoscut",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-RO-S2-sex": {
+  "cod": "nu (0)",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-RO-S5-age": {
+  "cod": "parțial (0,5)",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-RO-S5-cit": {
+  "cod": "nu (0)",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-RO-S5-cov": {
+  "cod": "alt concept (de ex. flux în loc de stoc)",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-RO-S5-dis": {
+  "cod": "nu (0)",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-RO-S5-lag": {
+  "cod": "≤ 30 de zile",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-RO-S5-lic": {
+  "cod": "da, licență deschisă declarată",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-RO-S5-loc": {
+  "cod": "nu (0)",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-RO-S5-reg": {
+  "cod": "toate perioadele",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-RO-S5-sex": {
+  "cod": "da (1)",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-RO-S6-age": {
+  "cod": "nu (0)",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-RO-S6-cit": {
+  "cod": "nu se aplică",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-RO-S6-cov": {
+  "cod": "toată populația statisticii",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-RO-S6-dis": {
+  "cod": "nu (0)",
+  "sarcina": "V",
+  "sursa": "adjudecare"
+ },
+ "V-RO-S6-lag": {
+  "cod": "peste 270 de zile",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-RO-S6-lic": {
+  "cod": "nu, nicio licență deschisă",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-RO-S6-loc": {
+  "cod": "da (1)",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-RO-S6-reg": {
+  "cod": "niciuna",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "V-RO-S6-sex": {
+  "cod": "da (1)",
+  "sarcina": "V",
+  "sursa": "acord_A_B"
+ },
+ "P-BG-D4-cit": {
+  "cod": "da (1)",
+  "sarcina": "P",
+  "sursa": "adjudecare"
+ },
+ "P-BG-D4-sex": {
+  "cod": "da (1)",
+  "sarcina": "P",
+  "sursa": "adjudecare"
+ },
+ "P-BG-D5-concept": {
+  "cod": "da (1)",
+  "sarcina": "P",
+  "sursa": "acord_A_B"
+ },
+ "P-BG-D5-date": {
+  "cod": "nu (0)",
+  "sarcina": "P",
+  "sursa": "acord_A_B"
+ },
+ "P-BG-D7-portal": {
+  "cod": "temporar inaccesibil",
+  "sarcina": "P",
+  "sursa": "adjudecare"
+ },
+ "P-BG-D7-stable_portal": {
+  "cod": "temporar inaccesibil",
+  "sarcina": "P",
+  "sursa": "acord_A_B"
+ },
+ "P-BG-D7-stable_site": {
+  "cod": "da (1)",
+  "sarcina": "P",
+  "sursa": "acord_A_B"
+ },
+ "P-BG-S1-a": {
+  "cod": "0 nepublicat",
+  "sarcina": "P",
+  "sursa": "acord_A_B"
+ },
+ "P-BG-S1-b": {
+  "cod": "3 structurat și complet",
+  "sarcina": "P",
+  "sursa": "acord_A_B"
+ },
+ "P-BG-S1-c": {
+  "cod": "temporar inaccesibil",
+  "sarcina": "P",
+  "sursa": "acord_A_B"
+ },
+ "P-BG-S2-a": {
+  "cod": "0 nepublicat",
+  "sarcina": "P",
+  "sursa": "acord_A_B"
+ },
+ "P-BG-S2-b": {
+  "cod": "2 structurat, dar parțial",
+  "sarcina": "P",
+  "sursa": "adjudecare"
+ },
+ "P-BG-S2-c": {
+  "cod": "temporar inaccesibil",
+  "sarcina": "P",
+  "sursa": "acord_A_B"
+ },
+ "P-BG-S3-a": {
+  "cod": "necunoscut",
+  "sarcina": "P",
+  "sursa": "adjudecare"
+ },
+ "P-BG-S3-b": {
+  "cod": "1 doar PDF sau pagină web",
+  "sarcina": "P",
+  "sursa": "adjudecare"
+ },
+ "P-BG-S3-c": {
+  "cod": "temporar inaccesibil",
+  "sarcina": "P",
+  "sursa": "adjudecare"
+ },
+ "P-BG-S4-a": {
+  "cod": "necunoscut",
+  "sarcina": "P",
+  "sursa": "adjudecare"
+ },
+ "P-BG-S4-b": {
+  "cod": "0 nepublicat",
+  "sarcina": "P",
+  "sursa": "acord_A_B"
+ },
+ "P-BG-S4-c": {
+  "cod": "temporar inaccesibil",
+  "sarcina": "P",
+  "sursa": "acord_A_B"
+ },
+ "P-BG-S5-a": {
+  "cod": "0 nepublicat",
+  "sarcina": "P",
+  "sursa": "acord_A_B"
+ },
+ "P-BG-S5-b": {
+  "cod": "1 doar PDF sau pagină web",
+  "sarcina": "P",
+  "sursa": "acord_A_B"
+ },
+ "P-BG-S5-c": {
+  "cod": "temporar inaccesibil",
+  "sarcina": "P",
+  "sursa": "acord_A_B"
+ },
+ "P-BG-S6-a": {
+  "cod": "1 doar PDF sau pagină web",
+  "sarcina": "P",
+  "sursa": "adjudecare"
+ },
+ "P-BG-S6-b": {
+  "cod": "0 nepublicat",
+  "sarcina": "P",
+  "sursa": "acord_A_B"
+ },
+ "P-BG-S6-c": {
+  "cod": "temporar inaccesibil",
+  "sarcina": "P",
+  "sursa": "acord_A_B"
+ },
+ "P-PL-D4-age": {
+  "cod": "parțial (0,5)",
+  "sarcina": "P",
+  "sursa": "acord_A_B"
+ },
+ "P-PL-D4-sex": {
+  "cod": "parțial (0,5)",
+  "sarcina": "P",
+  "sursa": "adjudecare"
+ },
+ "P-PL-D5-concept": {
+  "cod": "da (1)",
+  "sarcina": "P",
+  "sursa": "acord_A_B"
+ },
+ "P-PL-D5-date": {
+  "cod": "parțial (0,5)",
+  "sarcina": "P",
+  "sursa": "adjudecare"
+ },
+ "P-PL-D5-licence": {
+  "cod": "da (1)",
+  "sarcina": "P",
+  "sursa": "acord_A_B"
+ },
+ "P-PL-D5-period": {
+  "cod": "da (1)",
+  "sarcina": "P",
+  "sursa": "acord_A_B"
+ },
+ "P-PL-D5-pop": {
+  "cod": "da (1)",
+  "sarcina": "P",
+  "sursa": "acord_A_B"
+ },
+ "P-PL-S1-a": {
+  "cod": "0 nepublicat",
+  "sarcina": "P",
+  "sursa": "acord_A_B"
+ },
+ "P-PL-S1-b": {
+  "cod": "3 structurat și complet",
+  "sarcina": "P",
+  "sursa": "adjudecare"
+ },
+ "P-PL-S1-c": {
+  "cod": "2 structurat, dar parțial",
+  "sarcina": "P",
+  "sursa": "adjudecare"
+ },
+ "P-PL-S2-a": {
+  "cod": "0 nepublicat",
+  "sarcina": "P",
+  "sursa": "acord_A_B"
+ },
+ "P-PL-S2-b": {
+  "cod": "3 structurat și complet",
+  "sarcina": "P",
+  "sursa": "acord_A_B"
+ },
+ "P-PL-S2-c": {
+  "cod": "necunoscut",
+  "sarcina": "P",
+  "sursa": "adjudecare"
+ },
+ "P-PL-S3-a": {
+  "cod": "0 nepublicat",
+  "sarcina": "P",
+  "sursa": "acord_A_B"
+ },
+ "P-PL-S3-b": {
+  "cod": "1 doar PDF sau pagină web",
+  "sarcina": "P",
+  "sursa": "adjudecare"
+ },
+ "P-PL-S3-c": {
+  "cod": "0 nepublicat",
+  "sarcina": "P",
+  "sursa": "adjudecare"
+ },
+ "P-PL-S4-a": {
+  "cod": "0 nepublicat",
+  "sarcina": "P",
+  "sursa": "acord_A_B"
+ },
+ "P-PL-S4-b": {
+  "cod": "3 structurat și complet",
+  "sarcina": "P",
+  "sursa": "adjudecare"
+ },
+ "P-PL-S4-c": {
+  "cod": "necunoscut",
+  "sarcina": "P",
+  "sursa": "adjudecare"
+ },
+ "P-PL-S5-a": {
+  "cod": "0 nepublicat",
+  "sarcina": "P",
+  "sursa": "acord_A_B"
+ },
+ "P-PL-S5-b": {
+  "cod": "3 structurat și complet",
+  "sarcina": "P",
+  "sursa": "adjudecare"
+ },
+ "P-PL-S5-c": {
+  "cod": "2 structurat, dar parțial",
+  "sarcina": "P",
+  "sursa": "acord_A_B"
+ },
+ "P-PL-S6-a": {
+  "cod": "3 structurat și complet",
+  "sarcina": "P",
+  "sursa": "adjudecare"
+ },
+ "P-PL-S6-b": {
+  "cod": "2 structurat, dar parțial",
+  "sarcina": "P",
+  "sursa": "adjudecare"
+ },
+ "P-PL-S6-c": {
+  "cod": "1 doar PDF sau pagină web",
+  "sarcina": "P",
+  "sursa": "adjudecare"
+ }
+}

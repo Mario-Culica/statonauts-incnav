@@ -89,24 +89,24 @@ Outside the EU, the periodicity comes from the national statistical programme or
 
 | | Score | Category |
 |---|---|---|
-| **I1 Availability and findability** | **76.7** | **High** |
-| D1 | 83.3 | High |
-| D7 | 70.0 | High |
-| **I2 Open, documented format** | **36.8** | **Low** |
-| D2 | 18.9 | Very low |
-| D5 | 58.3 | High |
+| **I1 Availability and findability** | **77.5** | **High** |
+| D1 | 75.0 | Very high |
+| D7 | 80.0 | Very high |
+| **I2 Open, documented format** | **39.6** | **Low** |
+| D2 | 18.8 | Very low |
+| D5 | 66.7 | High |
 | D6 | 33.3 | Low |
-| **I3 Timeliness and detail** | **23.9** | **Very low** |
-| D3 | 33.3 | Very low |
-| D4 | 14.4 | Very low (+ small-cell risk flag, outside the score) |
-| **Dimension** | **45.8** | **Low** |
+| **I3 Timeliness and detail** | **24.4** | **Very low** |
+| D3 | 33.7 | Low |
+| D4 | 15.0 | Very low (+ small-cell risk flag, outside the score) |
+| **Dimension** | **47.2** | **Low** |
 
-- **Uncertainty:** 90% interval 29.8–66.3. The score reaches 50 or more in 34% of the draws (P(≥50) = 0.34).
-- **Bounds for unknown values:** 44.0–47.7. Two codes are unknown, both for S6 in INS TEMPO: the licence and the release lag.
-- **What drives the uncertainty:** the indicator weights (Sobol total effect 0.90), then the selection of statistics (0.06). Lag thresholds explain none of it (0.00).
-- **Aggregation check:** geometric mean 40.7, Mazziotta–Pareto 34.8, minimum indicator 23.9. The arithmetic mean is the most favourable rule for Romania, because its profile is uneven (I1 76.7 against I3 23.9).
+- **Uncertainty:** 90% interval 31.3–67.6. The score reaches 50 or more in 38% of the draws (P(≥50) = 0.38).
+- **Bounds for unknown values:** 42.1–55.4. Six codes are unknown after the human adjudication: the licence of S1 and S6, the release lag of S2 and S6, and the coverage of S1 and S2.
+- **What drives the uncertainty:** the indicator weights (Sobol total effect 0.81), then the selection of statistics (0.06). Lag thresholds explain none of it (0.00).
+- **Aggregation check:** geometric mean 42.1, Mazziotta–Pareto 36.6, minimum indicator 24.4. The arithmetic mean is the most favourable rule for Romania, because its profile is uneven (I1 77.5 against I3 24.4).
 - **Conditional variant** (denominator = published statistics only): 38.5. It is reported, not used, because it is not monotone.
-- **Confidence:** medium. The per-statistic codes are AI-assisted extractions from archived files. Two people coded these blind (lab task V): 55.6% agreement, κ 0.50; the 48 disagreements await adjudication. The 42 D1–D7 codes were re-coded blind by one person on 6 Dec 2026: 71% agreement, κ 0.63; after adjudication the AI-assisted codes were right on 39 of 42 (93%) and one error was corrected (42.5 → 45.8). A second team member then coded the same 42 codes blind: the two people agree on 71.4% (κ 0.65).
+- **Confidence:** medium. The per-statistic codes are AI-assisted extractions from archived files. Two people coded these blind (lab task V): 55.6% agreement, κ 0.50; the 48 disagreements were adjudicated at the source on 8 Dec 2026. The 42 D1–D7 codes were re-coded blind by one person on 6 Dec 2026: 71% agreement, κ 0.63; after adjudication the AI-assisted codes were right on 39 of 42 (93%) and one error was corrected (42.5 → 45.8). A second team member then coded the same 42 codes blind: the two people agree on 71.4% (κ 0.65).
 
 **What pulls the score down:**
 - The structured asylum sheet (CA) covers 1,122 of 2,915 applications (38.5%). The full population appears only in a press release.
@@ -115,7 +115,7 @@ Outside the EU, the periodicity comes from the national statistical programme or
 - Stateless persons appear once a year in INS TEMPO (matrix POP105B), with no confirmed release date or licence.
 - S3 (pending cases) is produced and sent to Eurostat, but not published nationally. S4 (protection stock) appears only as one figure in an IGI press release (17.07.2026), with no table and no breakdowns.
 
-**Transferability test (preliminary, AI-assisted codes):** Bulgaria 43.0, Poland 68.3. On 20,000 common scenarios, Poland is above both other countries in every scenario. Romania − Bulgaria = +2.8 (90% interval −10.3 to 18.6), so the two are not ranked.
+**Transferability test (AI-assisted codes, checked blind by two team members and adjudicated):** Bulgaria 55.0, Poland 74.1. On 20,000 common scenarios, Poland is above both other countries in every scenario. Romania − Bulgaria = −7.5 (90% interval −17.6 to 5.4): Bulgaria is ahead, but not firmly (Romania higher in 16% of scenarios).
 
 ## Key findings (all tested)
 
@@ -129,14 +129,14 @@ Outside the EU, the periodicity comes from the national statistical programme or
 
 ## Top fixes for Romania
 
-The 18 proposals, applied in order to Romania's codes, give the path **45.8 → 87.0 (first 12) → 93.4 (14) → 100 (18)** (`rezultate_v2.json → interventii_RO_v2`). This is a counterfactual under the scoring rules, not a forecast.
+The 18 proposals, applied in order to Romania's codes, give the path **47.2 → 84.6 (first 12) → 92.9 (14) → 100 (18)** (`rezultate_v2.json → interventii_RO_v2`). This is a counterfactual under the scoring rules, not a forecast.
 
 The largest exact Shapley values on the score (`incnav_x/results/twin.json`; status: simulated on Romania's real codes, not a demonstrated causal effect):
-- publish the temporary-protection stock as open data, labelled as a stock (+10.19);
-- publish the stock of beneficiaries of international protection (+8.79);
-- publish pending cases (+8.79);
-- publish first-instance decisions quarterly, structured, by citizenship (+5.94);
-- publish asylum applications for all citizenships, with age (+4.16).
+- publish the temporary-protection stock as open data, labelled as a stock (+10.08);
+- publish pending cases (+8.80);
+- publish first-instance decisions quarterly, structured, by citizenship (+7.81);
+- publish asylum applications for all citizenships, with age (+4.00);
+- publish a release calendar (+3.33).
 
 Most proposals publish or document data the institutions already hold. Eurostat already receives decisions, pending cases and temporary protection by citizenship, sex and age. The protection stock (`migr_resvalid`) has citizenship only, so sex and age there would be new tabulations.
 
@@ -144,7 +144,7 @@ Most proposals publish or document data the institutions already hold. Eurostat 
 
 ## Limitations
 
-- The per-statistic codes for Romania were extracted with AI assistance from files the team had coded at country level. Bulgaria and Poland codes are preliminary and AI-assisted. **None has been checked by two people yet** (lab tasks V and P).
+- The per-statistic codes for Romania were extracted with AI assistance from files the team had coded at country level. Bulgaria and Poland codes are AI-assisted, checked blind by two people and adjudicated. **None has been checked by two people yet** (lab tasks V and P).
 - Coding partial elements takes judgement, so the coding sheet is public and partial codes are varied in the Monte Carlo.
 - Lag thresholds and the 25/50/75 categories are conventions, not calibrated values.
 - NLP extraction is validated on 40 cases (85% value precision). A second, AI-assisted coding pass (Claude, not a second human) gives Cohen's κ = 1.0 on the year, 0.66 on the audit decision and 0.25 on “value correct”, a criterion the two coders read differently.

@@ -87,7 +87,7 @@ with open(os.path.join(OUT, "coding_sheet_v2_RO_BG_PL_ai_assisted.csv"), "w", en
 with open(os.path.join(OUT, "coding_sheet_v2_instructions.txt"), "w", encoding="utf-8", newline="\n") as f:
     f.write("Statonauts · IncNav Data Dissemination · coding sheet v2.2 (1 Dec 2026)\n")
     f.write("One row per statistic, metadata element, findability element and D6 slot. Score with analysis/v2/metodologie_v2.py or team4-engine-v2.js.\n")
-    f.write("The filled RO/BG/PL file is AI-assisted and preliminary: it has not been checked by two independent people.\n\n")
+    f.write("The filled RO/BG/PL file is AI-assisted, checked blind by two people and adjudicated: it has not been checked by two independent people.\n\n")
     for k, v in HELP.items():
         f.write(f"- {k}: {v}\n")
 print("scris: coding_sheet_v2_blank.csv, coding_sheet_v2_RO_BG_PL_ai_assisted.csv, coding_sheet_v2_instructions.txt")

@@ -9,7 +9,7 @@ Version history (all versions are kept; none was deleted):
 | v1 | 24 Nov | 49.8 | mean of 7 components, D3 capped by D1 | `team4-engine.js`, every v1 report |
 | v2 | 30 Nov | 45.7 | one defect = one component, 3 indicators | CHANGELOG |
 | v2.1 | 1 Dec | 43.7 | D6 on 6 fixed slots; unknown = 0.5 | `METHODOLOGY_AUDIT_V2_1_arhiva.md` |
-| **v2.2** | 1 Dec | **45.8** | releases weighted by population coverage; lag thresholds by periodicity; S7 rule for IDPs | this document |
+| **v2.2** | 1 Dec | **47.2** | releases weighted by population coverage; lag thresholds by periodicity; S7 rule for IDPs | this document |
 
 **Code and tests.**
 - Scripts: `analysis/v2/metodologie_v2.py` (Python) and `team4-engine-v2.js` (browser). Both read `analysis/v2/coduri_v2.json`, and `reproducere.html` checks they give identical results.
@@ -85,7 +85,7 @@ The two rules apply to different things.
 
 - **Availability is the object, not a defect among others.** D2–D4 are properties *of a release*. If no release exists, the properties do not exist, so their value is 0. This is the hierarchical structure D_k(s) = availability × coverage × quality_k, as in ODIN (coverage × openness).
   - It is not four penalties for one defect. It is one absence, read on every property that requires the object.
-- **The alternative fails a required property.** A conditional denominator (only published statistics) has no nesting. On real data it is not monotone: Bulgaria falls from 53.7 to 51.2 when it publishes one more statistic in PDF (`test_monotonie`). An index in which publishing more data lowers the score cannot be defended to a policy maker.
+- **The alternative fails a required property.** A conditional denominator (only published statistics) has no nesting. On real data it is not monotone: Bulgaria falls from 58.2 to 57.8 when it publishes one more statistic in PDF (`test_monotonie`). An index in which publishing more data lowers the score cannot be defended to a policy maker.
 - **Defects of a published release are each counted once.**
 
 | Defect | Counted only in | Explicitly not counted in |
@@ -174,7 +174,7 @@ All arguments use the formulas in §2 with a fixed unknown value u ∈ [0, 1].
   4. Therefore an improvement in any element never lowers the score.
 - **Where P2 fails (counterexamples, which is why those variants were rejected):**
   - **(a) Data-dependent imputation (v2: unknown = mean of measured elements).** A new weak element lowers the imputed value of the others. Found in 39 of 600 random test countries.
-  - **(b) Conditional denominator.** Adding a weak statistic lowers the mean. Real case: Bulgaria, 53.7 → 51.2.
+  - **(b) Conditional denominator.** Adding a weak statistic lowers the mean. Real case: Bulgaria, 58.2 → 57.8.
 - **P3 Duplicate invariance.**
   - D6 is a function of the *set* of fixed slots; a repeated check maps to the same slot and is ignored.
   - The unit of D1–D4 is the statistic, not the file, so splitting a release into several files changes nothing.
@@ -213,17 +213,17 @@ Test countries are constructed and labelled; they are not data.
 
 | | Romania | Bulgaria* | Poland* |
 |---|---|---|---|
-| D1 · D2 · D3 · D4 | 83.3 · 18.9 · 33.3 · 14.4 | 50.0 · 16.7 · 32.6 · 20.0 | 83.3 · 62.5 · 46.5 · 41.7 |
+| D1 · D2 · D3 · D4 | 83.3 · 18.8 · 33.3 · 15.0 | 50.0 · 16.7 · 32.6 · 20.0 | 83.3 · 62.5 · 46.5 · 41.7 |
 | D5 · D6 · D7 | 58.3 · 33.3 · 50.0 | 50.0 · 91.7 · 50.0 | 83.3 · 91.7 · 80.0 |
-| I1 · I2 · I3 | 76.7 · 36.8 · 23.9 | 50.0 · 52.8 · 26.3 | 81.7 · 79.2 · 44.1 |
-| **Score v2.2** | **45.8** | **43.0** | **68.3** |
-| 90% interval (20,000 draws) · P(≥ 50) | 29.8–66.3 · 0.34 | 32.1–51.3 · 0.11 | 52.0–80.4 · 0.97 |
-| bounds for unknowns | 44.0–47.7 | 42.1–44.0 | 64.2–72.5 |
-| v2.1 · v1 | 43.7 · 49.8 | 43.0 · 53.4 | 68.3 · 76.5 |
+| I1 · I2 · I3 | 77.5 · 39.6 · 24.4 | 67.5 · 56.9 · 40.7 | 90.0 · 84.7 · 47.6 |
+| **Score v2.2** | **47.2** | **55.0** | **74.1** |
+| 90% interval (20,000 draws) · P(≥ 50) | 31.3–67.6 · 0.38 | 44.0–65.2 · 0.78 | 56.6–87.6 · 0.99 |
+| bounds for unknowns | 42.1–55.4 | 39.2–72.4 | 65.1–83.1 |
+| v2.1 · v1 | 43.7 · 49.8 | 55.0 · 53.4 | 74.1 · 76.5 |
 
-\* Preliminary, AI-assisted codes. Romania's per-statistic codes are also AI-assisted extractions from archived files. **None has yet been checked by two people.**
+\* AI-assisted codes, checked blind by two people and adjudicated. Romania's per-statistic codes are also AI-assisted extractions from archived files. **None has yet been checked by two people.**
 
-**Why Romania fell from 43.7 to 35.5** (before the source check of 3 December 2026, which raised it to 42.5, then to 45.8 after the human check of 6 December)**.**
+**Why Romania fell from 43.7 to 35.5** (before the source check of 3 December 2026, which raised it to 42.5, then to 45.8 after the human check of 6 December, and to 47.2 after the full human adjudication of 8–9 December)**.**
 - v2.1 credited the CA and PT sheets as if they covered all of S1 and S5. They do not: 38.5% and 0% respectively (§2).
 - Bulgaria's and Poland's structured releases cover their full populations, so their scores do not change.
 - This is a correction of a validity error, made after an adversarial scenario exposed it ("perfect files for 2% of the population" scored high in v2.1). It is not tuning.
@@ -232,15 +232,15 @@ Test countries are constructed and labelled; they are not data.
 
 | | Mean | 90% interval | P(difference > 0) |
 |---|---|---|---|
-| Romania − Bulgaria | +2.8 | −10.3 to 18.6 | 0.58 |
-| Poland − Romania | 22.6 | 10.2 to 35.9 | 1.00 |
-| Poland − Bulgaria | 25.3 | 19.3 to 30.0 | 1.00 |
+| Romania − Bulgaria | −7.5 | −17.6 to 5.4 | 0.16 |
+| Poland − Romania | 26.5 | 15.2 to 39.3 | 1.00 |
+| Poland − Bulgaria | 19.1 | 8.8 to 27.6 | 1.00 |
 
 - Poland is clearly above both other countries.
-- Romania and Bulgaria are practically level (Romania is below in 42% of scenarios); the interval includes 0, so **we do not rank them**.
-- Coding uncertainty is not included: Bulgaria and Poland are preliminary.
+- Bulgaria is ahead of Romania in 84% of scenarios; the interval still includes 0, so the gap is **not firm**.
+- Coding uncertainty beyond the unknown codes is not included; all three countries use the adjudicated codes.
 
-**Policy path (Romania, 18 proposals):** 12 proposals → 87.0; 14 → 93.4; all 18 → 100. Full path: 48.6, 52.5, 55.0, 62.4, 71.7, 71.7, 75.1, 76.9, 79.9, 81.7, 83.4, 87.0, 92.5, 93.4, 97.0, 98.1, 98.1, 100.0.
+**Policy path (Romania, 18 proposals):** 12 proposals → 84.6; 14 → 92.9; all 18 → 100. Full path: 49.0, 52.8, 55.3, 62.8, 71.9, 71.9, 75.2, 77.1, 79.6, 81.4, 81.4, 84.6, 92.0, 92.9, 96.5, 98.1, 98.1, 100.0.
 - Proposal 2 (publish applications for all citizenships) and proposal 5 (publish the temporary-protection stock, labelled as a stock) raise coverage to 1.
 - Eurostat already receives decisions, pending cases and temporary protection by citizenship, sex and age. The protection stock (`migr_resvalid`) has citizenship only, so sex and age there would be new tabulations. The age of stateless persons was not verified.
 
@@ -248,32 +248,32 @@ Test countries are constructed and labelled; they are not data.
 
 | | Romania | Bulgaria | Poland |
 |---|---|---|---|
-| D1 conditional on production | 66.7 | 75.0 | 83.3 |
+| D1 conditional on production | 83.3 | 100.0 | 100.0 |
 | full-population coverage of structured releases | 33.3 | 33.3 | 83.3 |
 
 ## 5. Aggregation and global sensitivity
 
 | | Mean of 3 (headline) | Geometric | Mazziotta–Pareto | Minimum |
 |---|---|---|---|---|
-| Romania | 45.8 | 40.7 | 34.8 | 23.9 |
-| Bulgaria | 43.0 | 41.1 | 39.7 | 26.3 |
-| Poland | 68.3 | 65.8 | 64.0 | 44.1 |
+| Romania | 47.2 | 42.1 | 36.6 | 24.4 |
+| Bulgaria | 55.0 | 53.9 | 52.8 | 40.7 |
+| Poland | 74.1 | 71.3 | 69.3 | 47.6 |
 
-- **Order:** Poland stays first under every rule; Romania and Bulgaria swap places (Romania above under the arithmetic mean, below under the other three), consistent with their difference not being distinguishable.
-- **Romania's uneven profile:** I1 76.7 against I3 23.9. Rules that limit compensation therefore lower Romania most (Mazziotta–Pareto −10.4, against −3.3 for Bulgaria). The arithmetic mean stays the headline for transparency, and it is the *most favourable* rule for Romania.
+- **Order:** Poland, Bulgaria, Romania under every rule.
+- **Romania's uneven profile:** I1 77.5 against I3 24.4. Rules that limit compensation therefore lower Romania most (Mazziotta–Pareto −10.6, against −2.2 for Bulgaria). The arithmetic mean stays the headline for transparency, and it is the *most favourable* rule for Romania.
 
 **Sobol total-effect indices** (N = 4,096 per matrix):
 
 | Source | Romania | Bulgaria | Poland |
 |---|---|---|---|
-| indicator weights | 0.87 | 0.66 | 0.79 |
-| selection of statistics | 0.09 | 0.32 | 0.11 |
-| value of a "partial" code | 0.01 | 0.02 | 0.03 |
-| unknown values | 0.02 | 0.01 | 0.07 |
-| D6 slot selection | 0.01 | 0.01 | 0.00 |
+| indicator weights | 0.81 | 0.26 | 0.75 |
+| selection of statistics | 0.06 | 0.06 | 0.02 |
+| value of a "partial" code | 0.00 | 0.00 | 0.03 |
+| unknown values | 0.12 | 0.74 | 0.28 |
+| D6 slot selection | 0.01 | 0.00 | 0.00 |
 | lag thresholds · D6 tolerance | 0.00 | 0.00 | 0.00 |
 
-- Most uncertainty is normative (the weights), especially for Romania, where the indicators are far apart.
+- For Romania and Poland most uncertainty is normative (the weights), most of all for Romania, where the indicators are far apart. For Bulgaria the unknown codes dominate (0.74): many of its breakdowns and lags stayed unknown after adjudication.
 - Coding uncertainty is a separate source; only two-person validation can measure it.
 
 ## 6. Benchmarks: development set and independent test set
@@ -359,7 +359,7 @@ The results are reported as supporting evidence for D7's "portal" element.
 - Adjudication (`adjudecare.html`) works only after both coders lock. Original answers stay unchanged.
 - The analysis script `calculeaza_validare.py` computes κ, α, AC1, confusion matrices and Wilson precision, and recomputes the score per coder.
 
-**Not done:** no two-person coding yet. Inter-coder reliability is therefore **not established**. *Update, 8 Dec 2026:* two team members have since coded tasks E, V and P blind; agreement between them is κ 0.65, 0.50 and 0.49, and the disagreements await adjudication (`OUTSTANDING_VALIDATION.md`).
+**Not done:** no two-person coding yet. Inter-coder reliability is therefore **not established**. *Update, 8 Dec 2026:* two team members have since coded tasks E, V and P blind; agreement between them is κ 0.65, 0.50 and 0.49, and all disagreements were adjudicated at the source on 8 December 2026; the scores use the adjudicated codes (`OUTSTANDING_VALIDATION.md`).
 
 ## 10. Residual risks
 
@@ -370,9 +370,9 @@ The results are reported as supporting evidence for D7's "portal" element.
 | v2.2 lowers Romania by 8 points | "late change" | §4: a validity correction, with the scenario that exposed it | team |
 | Channel-level D5 and D7 give a residual 29 at 2% coverage | over-credit for negligible coverage | proved and stated (P6); score stays < 50 | — |
 | AI-assisted extraction of codes | "AI did the coding" | stated everywhere; task V | team |
-| Bulgaria and Poland preliminary | transferability | task P | team |
+| moderate agreement between the two coders (κ 0.49–0.65) | reliability | tasks E, V, P, adjudicated | an external coder |
 | Benchmarks built by us | "self-fulfilling" | independent test set, frozen rules, limits stated | — |
-| Weights drive 66–90% of the variance | arbitrariness | Poland is first under 4 aggregation rules | — |
+| Weights drive 75–81% of the variance (Romania, Poland) | arbitrariness | Poland is first under 4 aggregation rules | — |
 
 ## 11. Final adversarial evaluation per official sub-criterion (point 14)
 

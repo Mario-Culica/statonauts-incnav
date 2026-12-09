@@ -62,17 +62,17 @@ Codes from `analysis/v2/coduri_v2.json`; results from `analysis/v2/rezultate_v2.
 
 | | Calculation | Value |
 |---|---|---|
-| **D1** | S1 max(0.385, 1) = 1 · S2 1 · S3 0 · S4 1 (IGI release, 17.07.2026) · S5 max(0, 1) = 1 · S6 1 → 5 / 6 | **83.3** |
-| **D2** | q = (format + licence) / 2. S1 max(0.385 × 1, 0) = 0.385 · S2 0 · S5 max(0 × 1, 0) = 0 · S6 (1 + 0.5 unknown) / 2 = 0.75 → 1.135 / 6 | **18.9** |
-| **D3** | q = 0.5 × lag score + 0.5 × regularity. S1: structured 1 × 0.385 = 0.385; press release 0.5 × 1 + 0.5 × 0 = 0.5 → 0.5 · S2: quarterly, D = 45, 105 days ≤ 135 → ⅓; 0.5 × ⅓ + 0.5 × 0.125 = 0.229 · S5: structured × 0 = 0; PDF: monthly, D = 30, 105 days > 90 → 0; 0.5 × 0 + 0.5 × 1/24 = 0.021 · S4: annual, D = 90, 10 days → 1; 0.5 × 1 + 0.5 × 0.5 = 0.75 · S6: lag unknown, regularity 0.5 → unknown, counted at the midpoint 0.5 → 2.000 / 6 | **33.3** |
-| **D4** | q = applicable breakdowns published / applicable. S1: sex 1, age 0.5, citizenship 0, location 0, disability 0 → 0.3; × 0.385 = 0.116 · S2 0 · S5: 4 applicable (citizenship n/a) → 0.375; × 0 = 0 · S4: no breakdowns → 0 · S6: sex 1, age 1, location 1, disability 0 (citizenship n/a) → 0.75 → 0.866 / 6 | **14.4** |
-| **D5** | population 0 (H1: the CA sheet holds only Ukrainians, the title does not say so) · concept 0.5 (H2: “cumulative” presented as beneficiaries) · period 1 · producer 1 · date 1 · method 0 → 3.5 / 6 | **58.3** |
+| **D1** | S1 max(unknown 0.5, 1) = 1 · S2 coverage unknown → 0.5 · S3 0 · S4 1 (IGI release, 17.07.2026) · S5 max(0, 1) = 1 · S6 1 → 4.5 / 6 | **75.0** |
+| **D2** | q = (format + licence) / 2. S1 max(0.5 coverage unknown × (1 + 0.5 licence unknown) / 2, 0) = 0.375 · S2 0 · S5 max(0 × 1, 0) = 0 · S6 (1 + 0.5 unknown) / 2 = 0.75 → 1.125 / 6 | **18.8** |
+| **D3** | q = 0.5 × lag score + 0.5 × regularity. S1: structured 1 × 0.5 (coverage unknown) = 0.5; press release 0.5 × 1 + 0.5 × 0 = 0.5 → 0.5 · S2: coverage, lag and regularity unknown → 0.5 × 0.5 = 0.25 · S5: structured × 0 = 0; PDF: monthly, D = 30, 105 days > 90 → 0; 0.5 × 0 + 0.5 × 1/24 = 0.021 · S4: annual, D = 90, 10 days → 1; 0.5 × 1 + 0.5 × 0.5 = 0.75 · S6: lag unknown, regularity 0.5 → unknown, counted at the midpoint 0.5 → 2.021 / 6 | **33.7** |
+| **D4** | q = applicable breakdowns published / applicable. S1: sex 1, age 0.5, citizenship 0, location 0, disability 0 → 0.3; × 0.5 (coverage unknown) = 0.15 · S2 0 · S5: citizenship applies (adjudicated: “no”, not “n/a”) → 0.3; × 0 = 0 · S4: no breakdowns → 0 · S6: sex 1, age 1, location 1, disability 0 (citizenship n/a) → 0.75 → 0.9 / 6 | **15.0** |
+| **D5** | population 0.5 (H1: the CA sheet holds only Ukrainians, the title does not say so; adjudicated as partial) · concept 0.5 (H2: “cumulative” presented as beneficiaries) · period 1 · producer 1 · date 1 · method 0 → 4 / 6 | **66.7** |
 | **D6** | S1 2024: 2,467 vs 2,400 (+2.8%) → 0.5 · S1 2025: 1,200 vs 1,185 (+1.3%) → 1 · S2 2024: 724 vs 745 (−2.8%) → 0.5 · S5 2024: 162,147 vs 179,735 (−9.8%) → 0 · S2 2025: not published → 0 · S5 2025: cumulative, not a stock (not comparable) → 0 → 2 / 6 | **33.3** |
-| **D7** | link 1 (“Date deschise”, corrected after the human check of 6 Dec 2026) · portal 1 · calendar 0 · stable site 0.5 · stable portal 1 → 3.5 / 5 | **70.0** |
+| **D7** | link 1 (“Date deschise”, corrected after the human check of 6 Dec 2026) · portal 1 · calendar 0 · stable site 1 (adjudicated) · stable portal 1 → 4 / 5 | **80.0** |
 
-**Indicators:** I1 = (83.3 + 70.0) / 2 = **76.7** · I2 = (18.9 + 58.3 + 33.3) / 3 = **36.8** · I3 = (33.3 + 14.4) / 2 = **23.9**.
-**Score v2.2:** (76.7 + 36.8 + 23.9) / 3 = **45.8**, “low”. Rounding is half up to one decimal, as in `assets/js/team4-engine-v2.js`. Each component is rounded first and the indicators are computed from the rounded components, so every table can be recomputed by hand from the values shown. Computed from unrounded components, I2 would be 36.9 (I1 and I3 stay 76.7 and 23.9); the score is 45.8 either way.
-**Uncertainty:** Monte Carlo 90% interval 29.8–66.3; P(≥ 50) = 0.34. Bounds for the two unknowns (licence and release lag of S6 in INS TEMPO): 44.0 (unknown = 0) to 47.7 (unknown = 1).
+**Indicators:** I1 = (75.0 + 80.0) / 2 = **77.5** · I2 = (18.8 + 66.7 + 33.3) / 3 = **39.6** · I3 = (33.7 + 15.0) / 2 = **24.4**.
+**Score v2.2:** (77.5 + 39.6 + 24.4) / 3 = **47.2**, “low”. Rounding is half up to one decimal, as in `assets/js/team4-engine-v2.js`. Each component is rounded first and the indicators are computed from the rounded components, so every table can be recomputed by hand from the values shown. Computed from unrounded components, I3 would be 24.3 and the score 47.1 (I1 and I2 stay 77.5 and 39.6).
+**Uncertainty:** Monte Carlo 90% interval 31.3–67.6; P(≥ 50) = 0.38. Bounds for the six unknowns (licence of S1 and S6, release lag of S2 and S6, coverage of S1 and S2): 42.1 (unknown = 0) to 55.4 (unknown = 1).
 
 ## 3. Why each choice was made
 
@@ -81,15 +81,15 @@ Classification: **S** internationally established standard · **C** convention i
 | Choice | Value | Class | Source or reason | What happens if it changes |
 |---|---|---|---|---|
 | Scale | 0–100 | C | ODIN and SPI report 0–100 | none (linear rescaling) |
-| Categories | 25 / 50 / 75 | O | IncNav proposes four levels; equal-width cut-offs are a convention, not a validated standard | Romania: P(≥ 50) = 0.34 |
-| Equal weights | 1/3 per indicator | C | no published evidence for unequal weights; the ODIN and SPI aggregates are unweighted means | Dirichlet sensitivity: 29.8–66.3 |
+| Categories | 25 / 50 / 75 | O | IncNav proposes four levels; equal-width cut-offs are a convention, not a validated standard | Romania: P(≥ 50) = 0.38 |
+| Equal weights | 1/3 per indicator | C | no published evidence for unequal weights; the ODIN and SPI aggregates are unweighted means | Dirichlet sensitivity: 31.3–67.6 |
 | Partial code | 0.5 | O | midpoint between absent and present; used only with evidence of partial coverage | Sobol total effect 0.01 |
 | Delay thresholds | D, 2D, 3D (D = 30 monthly, 45 quarterly, 90 annual) | O | one, two, three reporting periods; not a published standard | ±5 days: 0% of the variance (Sobol) |
 | Window | 24 months (regularity), 12 months (delay) | O | two full annual cycles; recent behaviour | per-release delay score 97.2 instead of 100 (audit D3 variants) |
 | Coherence tolerance | 2% / 5% | J | wider than the rounding error for annual totals (≤ ±24 on ≥ 1,000) | 2024 asylum (+2.8%) moves between 0.5 and 0 |
 | Small-cell screening | non-zero cells < 5 | C | common screening rule in disclosure control; not a universal disclosure threshold | it is a flag, not part of the score |
 | Dirichlet concentration | α = 1 | C | uniform over weight vectors; α = 0.5, 2, 5, 20 also reported | SD of the score 7.6 (α = 0.5) to 1.4 (α = 20); mean unchanged |
-| Category confidence | none | — | the project uses **no** confidence threshold: it reports P(score ≥ 50) directly (Romania: 0.34, “low”) | a fixed threshold such as 0.8 would only change the label; it is not used |
+| Category confidence | none | — | the project uses **no** confidence threshold: it reports P(score ≥ 50) directly (Romania: 0.38, “low”) | a fixed threshold such as 0.8 would only change the label; it is not used |
 
 ## 4. Conceptual mapping (primary sources, archived)
 
@@ -131,7 +131,7 @@ Is there evidence that the statistic is collected or compiled?
 
 ## 6. Limitations of the codebook
 
-- **L1 Missing evidence:** “unknown” and “temporarily inaccessible” are recorded and scored after retries. Unknowns take 0.5, with the bounds 0 and 1 reported: Romania 44.0–47.7.
+- **L1 Missing evidence:** “unknown” and “temporarily inaccessible” are recorded and scored after retries. Unknowns take 0.5, with the bounds 0 and 1 reported: Romania 42.1–55.4.
 - **L2 Justified suppression:** a separate code **“protected”** now exists (`assets/js/team4-engine.js`): a breakdown published with cells suppressed under a documented rule counts as “yes”, so protection is never penalised. In the Romania coding no breakdown is partial because of suppression (age is partial because the classes are not standard), so the score does not change; a test in `pages/audit.html` checks the rule.
 - **L3 Judgement:** partial codes and D6 tolerances involve judgement; inter-rater reliability for D1–D7 (task E, 6 Dec 2026, one person vs the AI-assisted codes): 71% agreement, κ 0.63; between two blind human coders: task E 71.4% (κ 0.65), task V 55.6% (κ 0.50), task P 56.0% (κ 0.49); disagreements under adjudication.
 - **L4 One country:** the codebook has been applied fully to Romania only; the 31-country analysis is an automated portal screening.

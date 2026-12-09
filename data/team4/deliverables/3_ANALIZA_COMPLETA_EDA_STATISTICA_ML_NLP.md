@@ -1,7 +1,7 @@
 # Analiza completă: EDA, statistică, machine learning și NLP
 **UNHCR Datathon 2026 · Statonauts (echipa 4) · IncNav – Data Dissemination · România**
 
-> **Structura indicatorilor.** Scorul vine din 3 indicatori: I1 Disponibilitate și găsire (D1, D7) 76,7 · I2 Format deschis și documentat (D2, D5, D6) 36,8 · I3 Actualitate și detaliu (D3, D4) 23,9. Scorul de 45,8 e media celor trei indicatori. Analiza de mai jos lucrează pe cele 7 componente D1–D7. Diagnosticul (canal C1–C4, limbă C5) nu intră în scor.
+> **Structura indicatorilor.** Scorul vine din 3 indicatori: I1 Disponibilitate și găsire (D1, D7) 77,5 · I2 Format deschis și documentat (D2, D5, D6) 39,6 · I3 Actualitate și detaliu (D3, D4) 24,4. Scorul de 47,2 e media celor trei indicatori. Analiza de mai jos lucrează pe cele 7 componente D1–D7. Diagnosticul (canal C1–C4, limbă C5) nu intră în scor.
 
 Date accesate pe 24.11.2026. Totul se reconstruiește cu o singură comandă:
 ```bash
@@ -348,10 +348,10 @@ Am rulat 12 căutări pe care le-ar face un utilizator și am notat poziția pri
 
 | D1 | D2 | D3 | D4 | D5 | D6 | D7 | Dimensiune |
 |---|---|---|---|---|---|---|---|
-| 83,3 | 18,9 | 33,3 | 14,4 | 58,3 | 33,3 | 50,0 | **45,8** |
+| 83,3 | 18,8 | 33,3 | 15,0 | 58,3 | 33,3 | 50,0 | **47,2** |
 
-- Indicatori: I1 76,7 · I2 36,8 · I3 23,9; scorul e media celor trei (`analysis/v2/rezultate_v2.json`).
-- Analiza de sensibilitate Sobol: interval 90% 29,8–66,3, P(scor ≥ 50) = 0,34; codurile necunoscute mută scorul doar între 44,0 și 47,7. Intervalul e de incertitudine metodologică, nu un interval de încredere statistic.
+- Indicatori: I1 77,5 · I2 39,6 · I3 24,4; scorul e media celor trei (`analysis/v2/rezultate_v2.json`).
+- Analiza de sensibilitate Sobol: interval 90% 31,3–67,6, P(scor ≥ 50) = 0,38; codurile necunoscute mută scorul doar între 42,1 și 55,4. Intervalul e de incertitudine metodologică, nu un interval de încredere statistic.
 - **Date noi (a doua recoltare):**
   - Eurostat **migr_pop1ctz** arată că INS transmite anual numărul de apatrizi (268–319; 297 la 1.1.2022), și îl publică în TEMPO (matricea POP105B, găsită la verificarea surselor din 3 decembrie 2026). Avem deci trei cifre oficiale (61 / 297 / 316) și o nouă verificare, C13 (INS vs INS).
   - **migr_resvalid** completează S4: 4.594 de permise valabile pentru refugiați și protecție subsidiară la finalul lui 2025.
@@ -360,7 +360,7 @@ Am rulat 12 căutări pe care le-ar face un utilizator și am notat poziția pri
 - **La reîncercare** (01:22 UTC), site-urile IGI și fed.mai.gov.ro au răspuns cu 200. Erorile 502 au fost intermitente, deci D7 primește 0,5 la acces stabil. Au fost recuperate arhiva evaluărilor și documentele AMIF.
 - **Documentele AMIF:** cu regula corectată, Programul Național AMIF 2021–2027 are 8 afirmații statistice, dintre care 1 cu sursă (Eurostat); raportul de performanță 2024 nu are niciuna (`5_EXTENSIE_BONUS.md`). Cifra anterioară (46 de afirmații, 3 cu sursă) nu se poate reproduce cu regula actuală și a fost înlocuită.
 - **Comitetul de Monitorizare AMIF:** UNHCR e membru, dar nicio organizație a refugiaților nu e.
-- Ponderile celor trei indicatori explică aproximativ 90% din varianța scorului (Sobol); alegerea statisticilor, aproximativ 6%.
+- Ponderile celor trei indicatori explică aproximativ 80% din varianța scorului (Sobol); alegerea statisticilor, aproximativ 6%.
 
 ## Ce schimbă analiza în propunerea IncNav
 

@@ -1,7 +1,7 @@
 {
   "source": "UNHCR Datathon 2026 - Counted in, official scoring sheet",
   "checked": "2026-11-28",
-  "note": "Weights per criterion only; questions are not weighted. Current method: v2.2 (1 Dec 2026), Romania 45.8 (90% interval 29.8-66.3), Bulgaria 43.0, Poland 68.3; values from analysis/v2/rezultate_v2.json. Score statements updated to v2.2 on 2026-12-01; v1 figures (Romania 49.8) are the baseline. Evidence checked on 2026-11-28.",
+  "note": "Weights per criterion only; questions are not weighted. Current method: v2.2 (1 Dec 2026), Romania 47.2 (90% interval 31.3-67.6), Bulgaria 55.0, Poland 74.1; values from analysis/v2/rezultate_v2.json. Score statements updated to v2.2 on 2026-12-01; v1 figures (Romania 49.8) are the baseline. Evidence checked on 2026-11-28.",
   "status_codes": {
     "met": "direct evidence",
     "partial": "met with stated limitations",
@@ -76,7 +76,7 @@
           "evidence": [
             "CODEBOOK.md#3"
           ],
-          "weakness": "categories 25/50/75 are conventions; v2.2: Romania low, P(>=50) = 0.34 (v1 sat on the threshold)",
+          "weakness": "categories 25/50/75 are conventions; v2.2: Romania low, P(>=50) = 0.38 (v1 sat on the threshold)",
           "action": "stated in deck and card"
         },
         {
@@ -100,7 +100,7 @@
             "OUTSTANDING_VALIDATION.md",
             "analysis/v2/rezultate_v2.json"
           ],
-          "weakness": "v2.2: unknown = 0.5, bounds 44.0-47.7 (two unknowns (licence and release lag of S6 in INS TEMPO)); v1 bounds were 48.7-51.0",
+          "weakness": "v2.2: unknown = 0.5, bounds 42.1-55.4 (six unknowns (licence of S1 and S6, release lag of S2 and S6, coverage of S1 and S2)); v1 bounds were 48.7-51.0",
           "action": null
         },
         {
@@ -156,7 +156,7 @@
             "ONBOARDING_NEW_COUNTRY.md",
             "analysis/comparatie_tari.py"
           ],
-          "weakness": "Bulgaria and Poland codings are AI-assisted, not yet human-checked (v2.2: 43.0 and 68.3 vs Romania 45.8; v1 baseline 53.4 and 76.5 vs 49.8)",
+          "weakness": "Bulgaria and Poland codings are AI-assisted, not yet human-checked (v2.2: 55.0 and 74.1 vs Romania 47.2; v1 baseline 53.4 and 76.5 vs 49.8)",
           "action": "human check of pilot cells"
         },
         {

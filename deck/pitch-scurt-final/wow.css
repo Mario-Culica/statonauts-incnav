@@ -431,8 +431,8 @@ html,body{margin:0;height:100%;background:radial-gradient(120% 90% at 70% 10%,#0
 /* limits: the 66 / 34 split */
 .lim-bar{display:flex;height:58px;margin-top:26px;border-radius:12px;overflow:hidden;gap:3px}
 .lim-bar i{display:flex;align-items:center;padding:12px 18px;font-style:normal}
-.lim-bar .lo{flex:66;background:#7a4a24}
-.lim-bar .hi{flex:34;background:#1f5a55}
+.lim-bar .lo{flex:62;background:#7a4a24}
+.lim-bar .hi{flex:38;background:#1f5a55}
 .lim-bar span{font-size:19px;font-weight:600;color:#fff;white-space:nowrap}
 .s-limits .tiles{margin-top:24px}
 /* demo: the screen in focus, the others step back */

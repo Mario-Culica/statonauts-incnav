@@ -1,6 +1,6 @@
 # Audit task tracker (persistent)
 
-> **Historical record (status on 28 Nov 2026, methodology v1).** The current headline is methodology v2.2: Romania 45.8 (90% interval 29.8–66.3), Bulgaria 43.0, Poland 68.3; see `METHODOLOGY_AUDIT_V2.md`.
+> **Historical record (status on 28 Nov 2026, methodology v1).** The current headline is methodology v2.2: Romania 47.2 (90% interval 31.3–67.6), Bulgaria 55.0, Poland 74.1; see `METHODOLOGY_AUDIT_V2.md`.
 
 Status on 28.11.2026. ✅ done and checked · ◐ partly done · ☐ not done (reason in FINAL_REVIEW.md §5 or OUTSTANDING_VALIDATION.md)
 

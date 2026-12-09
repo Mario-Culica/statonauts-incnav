@@ -2,7 +2,7 @@
 
 *English translation of `3b_ANALIZA_STATISTICA_RO.md`.*
 
-> **Methodology note.** The hypothesis tests H1–H6 test facts about the published data, so they do not depend on the scoring method. Only H7 (sensitivity of the score) and the D3 remark under H3 depend on it; they use the published method: Romania 45.8, 90% interval 29.8–66.3, P(≥ 50) = 0.34; the weights between the three indicators explain about 90% of the variance, the choice of statistics 6%, the lag thresholds none (`analysis/v2/rezultate_v2.json`, `3_FULL_ANALYSIS_EN.md` §5).
+> **Methodology note.** The hypothesis tests H1–H6 test facts about the published data, so they do not depend on the scoring method. Only H7 (sensitivity of the score) and the D3 remark under H3 depend on it; they use the published method: Romania 47.2, 90% interval 31.3–67.6, P(≥ 50) = 0.38; the weights between the three indicators explain about 80% of the variance, the choice of statistics 6%, the lag thresholds none (`analysis/v2/rezultate_v2.json`, `3_FULL_ANALYSIS_EN.md` §5).
 
 > **Indicator structure.** The score comes from 3 indicators: I1 Availability and findability (D1, D7), I2 Open, documented format (D2, D5, D6), I3 Timeliness and detail (D3, D4). The tests below work on the 7 components D1–D7.
 
@@ -28,7 +28,7 @@ It runs in the project's virtual environment, with numpy 2.0, scipy 1.13, statsm
 | H4 | IGI annual totals differ from Eurostat beyond the rounding error | deterministic rounding bound | 2023 (+57) and 2024 (+67) exceed the maximum possible bound (±24 on integer values) | **Confirmed** for 2023–2024 (deterministic argument) |
 | H5 | IGI files publish unprotected small cells (1–4 persons) | Wilson; Fisher | 81% of the non-zero cells in the CA sheet | **Confirmed descriptively** (a screening flag, not a demonstrated risk) |
 | H6 | (Data Use) Source attribution fell from SNI 2021–2024 to SNI 2026–2030 | exact Fisher; Newcombe CI | initial rule invalidated by double coding (κ = 0); corrected rule: 0/1 → 3/15 | **Withdrawn** |
-| H7 | What drives the dimension score | Sobol indices (4,096 draws per matrix) | weights total effect 0.90, choice of statistics 0.06, lag thresholds 0.00; P(score ≥ 50) = 0.34 | The category “low” is robust; we report the profile next to the score |
+| H7 | What drives the dimension score | Sobol indices (4,096 draws per matrix) | weights total effect 0.81, unknown codes 0.12, choice of statistics 0.06, lag thresholds 0.00; P(score ≥ 50) = 0.38 | The category “low” is robust; we report the profile next to the score |
 
 > **Updated at the audit of 28.11.2026.** All figures below were reproduced with Python 3.12 on the snapshot of 24.11.2026 (`analysis/audit/reproducere_comparatie.json`). The corrections made at the audit are in `deliverables/AUDIT_REPORT.md`. Tests H1–H6 were formulated after a first look at the data, so they are **post-hoc**; the Holm correction does not remove this bias.
 
@@ -135,7 +135,7 @@ It runs in the project's virtual environment, with numpy 2.0, scipy 1.13, statsm
 **Interpretation:**
 - **We have no evidence that publication became faster**, but no evidence that the speed is the same either: the result is inconclusive. The claim “faster after 2024” must be removed.
 - Regularity looks better, but the difference does not stay significant after Holm.
-- D3 is computed per statistic, weighted by the population each release covers, with lag thresholds by periodicity: D3 = 33.3. A single fast monthly series that covers only Ukrainian applicants cannot make the whole component high.
+- D3 is computed per statistic, weighted by the population each release covers, with lag thresholds by periodicity: D3 = 33.7. A single fast monthly series that covers only Ukrainian applicants cannot make the whole component high.
 
 ![H3](../analysis/statistica/H3_actualitate.png)
 
@@ -238,12 +238,12 @@ For temporary protection:
 **Method:** Sobol global sensitivity analysis (Saltelli 2010 for first-order indices, Jansen 1999 for total indices), 4,096 draws per matrix, seed 2026. Seven factors: the weights of the three indicators (one Dirichlet(1) group), the lag thresholds, the D6 tolerance, the partial codes, the unknown codes, the choice of statistics and the choice of D6 checks (`analysis/v2/metodologie_v2.py`, `analysis/v2/rezultate_v2.json`).
 
 **Results (Romania):**
-- Score 45.8; 90% interval 29.8–66.3; P(score ≥ 50, that is “high”) = 0.34.
-- The weights of the three indicators explain about 90% of the variance (total index 0.90); the choice of statistics about 6%; the lag thresholds and the D6 tolerance almost nothing.
-- Unknown codes move the score only between 44.0 and 47.7.
+- Score 47.2; 90% interval 31.3–67.6; P(score ≥ 50, that is “high”) = 0.38.
+- The weights of the three indicators explain about 80% of the variance (total index 0.81); the choice of statistics about 6%; the lag thresholds and the D6 tolerance almost nothing.
+- Unknown codes move the score only between 42.1 and 55.4.
 
 **Interpretation:**
-- The category is robust: Romania stays “low” in 66% of the draws, and other aggregations (geometric mean 40.7, Mazziotta–Pareto 34.8) also keep it “low”.
+- The category is robust: Romania stays “low” in 62% of the draws, and other aggregations (geometric mean 42.1, Mazziotta–Pareto 36.6) also keep it “low”.
 - Because the weights dominate, we report the **profile** (3 indicators, 7 components) next to the score. The interval is one of methodological uncertainty, not a statistical confidence interval.
 
 ---

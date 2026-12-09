@@ -5,7 +5,9 @@ Inputs, none of them modified:
     validare/adnotari/adjudecare.json     decisions saved from validare/adjudecare.html
     validare/date/referinta_{E,V,P}.json  the AI-assisted codes used in the pipeline
 
-Output: validare/rezultate/adjudecare_rezultat.json, and a short summary on screen:
+Output: validare/rezultate/adjudecare_rezultat.json, validare/rezultate/coduri_finale_umane.json (the final human code
+of every item: the shared code where A and B agree, the adjudicated decision where they differ, and the team's window
+corrections of 9 Dec 2026, see "corectii_fereastra" in adjudecare.json), and a short summary on screen:
     - agreement and Cohen's kappa between A and B (unchanged by adjudication, reported for reference)
     - how many disagreements are decided, and why they arose
     - how often the AI-assisted code matches the final human code, per task
@@ -77,6 +79,7 @@ def main():
     ADJ = json.loads(adj_path.read_text(encoding="utf-8")).get("decizii", {}) if adj_path.exists() else {}
 
     report = {"sarcini": {}}
+    FINAL = {}
     for t in TASKS:
         ref = json.loads((HERE / "date" / f"referinta_{t}.json").read_text(encoding="utf-8"))
         ids = sorted(i for i in A if A[i]["sarcina"] == t and A[i].get("set") != "antrenament" and i in B)
@@ -84,12 +87,16 @@ def main():
         pairs = [(str(code(A[i])), str(code(B[i]))) for i in ids]
         dis = [i for i, (a, b) in zip(ids, pairs) if a != b]
         decided = [i for i in dis if ADJ.get(i, {}).get("decizie")]
-        final = {}
+        final, raw = {}, {}
         for i, (a, b) in zip(ids, pairs):
             if a == b:
-                final[i] = norm(code(A[i]))
+                raw[i] = ADJ[i]["decizie"] if ADJ.get(i, {}).get("tip") == "corectie_cod_convenit" else code(A[i])
             elif i in decided:
-                final[i] = norm(ADJ[i]["decizie"])
+                raw[i] = ADJ[i]["decizie"]
+            if i in raw:
+                final[i] = norm(raw[i])
+        FINAL.update({i: {"cod": raw[i], "sarcina": t, "sursa": ("corectie_fereastra" if ADJ.get(i, {}).get("corectie_fereastra")
+                                                                 else "adjudecare" if i in decided else "acord_A_B")} for i in raw})
         ai_hits = [(norm(ai_code(ref, i)) == final[i]) for i in final if ai_code(ref, i) is not None]
         report["sarcini"][t] = {
             "itemi": len(ids),
@@ -106,9 +113,11 @@ def main():
             "decizii_care_au_acceptat_propunerea_AI": sum(bool(ADJ[i].get("a_acceptat_propunerea_AI")) for i in decided),
             "decizii_care_au_schimbat_propunerea_AI": sum(ADJ[i].get("a_acceptat_propunerea_AI") is False for i in decided),
             "cod_AI_corect_fata_de_final": f"{sum(ai_hits)}/{len(ai_hits)}",
+            "corectii_fereastra": sorted(i for i in final if ADJ.get(i, {}).get("corectie_fereastra")),
         }
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
+    (OUT.parent / "coduri_finale_umane.json").write_text(json.dumps(FINAL, ensure_ascii=False, indent=1), encoding="utf-8")
 
     total = sum(r["dezacorduri"] for r in report["sarcini"].values())
     done = sum(r["adjudecate"] for r in report["sarcini"].values())

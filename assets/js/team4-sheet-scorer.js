@@ -7,7 +7,7 @@
   var META6 = ['pop', 'concept', 'period', 'producer', 'date', 'method'];
   var FIND5 = ['link', 'portal', 'calendar', 'stable_site', 'stable_portal'];
   var CORE = ['S1', 'S2', 'S3', 'S4', 'S5', 'S6'];
-  var TRI = { yes: 1, protected: 1, partial: 0.5, no: 0, unknown: 0.5 };
+  var TRI = { yes: 1, protected: 1, partial: 0.5, no: 0 };  // 'unknown' takes u (0.5, or 0 / 1 for the bounds)
   var PRAG = { monthly: 30, quarterly: 45, annual: 90 };
 
   function parseCsv(txt) {
@@ -32,7 +32,7 @@
   }
 
   var rh = function (x) { return Math.floor(x * 10 + 0.5 + 1e-9) / 10; };
-  var num = function (v) { v = v == null ? '' : String(v).trim(); return v === '' ? null : +v; };
+  var num = function (v) { v = v == null ? '' : String(v).trim(); return v === '' || v === 'unknown' ? null : +v; };
   var category = function (x) { return x >= 75 ? 'very high' : x >= 50 ? 'high' : x >= 25 ? 'low' : 'very low'; };
 
   /* rows: the sheet rows of one country; u: the value given to unknowns (0.5, or 0 / 1 for the bounds) */
@@ -54,7 +54,8 @@
     var lag = function (d, D) { return d <= D ? 1 : d <= 2 * D ? 2 / 3 : d <= 3 * D ? 1 / 3 : 0; };
     var tim = function (r) { var l = num(r.lag_days), g = num(r.regularity_share); if (l == null && g === 0) return 0; if (l == null || g == null) return u; return 0.5 * lag(l, PRAG[r.periodicity] || 90) + 0.5 * g; };
     var brk = function (r) { var a = DIMS.filter(function (d) { return String(r[d] || '').trim() !== 'n/a'; }); return a.length ? a.reduce(function (s, d) { var c = String(r[d] || '').trim() || 'unknown'; return s + (c in TRI ? TRI[c] : u); }, 0) / a.length : 0; };
-    var cov = function (k) { var v = num(st[k].coverage_share); return v == null ? 1 : v; };
+    // coverage_share: blank = the whole population (1); 'unknown' = not established by the coders (u)
+    var cov = function (k) { var c = String(st[k].coverage_share || '').trim(); return c === 'unknown' ? u : c === '' ? 1 : +c; };
     var credit = function (k, q) { var b = cov(k) * q(st[k]); return full[k] ? Math.max(b, q(full[k])) : b; };
     var sum = function (q) { return pub.reduce(function (s, k) { return s + credit(k, q); }, 0); };
     var tri = function (list) { return list.reduce(function (s, m) { var c = code[m] || 'unknown'; return s + (c in TRI ? TRI[c] : u); }, 0) / list.length; };

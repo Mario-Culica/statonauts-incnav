@@ -39,7 +39,7 @@ Prima rulare a lui `run_all.sh` creează `analysis/.venv` cu pachetele fixate î
 
 ### A.2 Ce ar trebui să obțineți
 
-În `analysis/v2/rezultate_v2.json` ar trebui să găsiți România **45,8** (interval 90% 29,8–66,3, P(≥ 50) = 0,34; necunoscutele limitate la 44,0–47,7), Bulgaria 43,0 și Polonia 68,3. Calea de politici ajunge la 87,0 după 12 propuneri, la 93,4 după 14 și la 100 după 18.
+În `analysis/v2/rezultate_v2.json` ar trebui să găsiți România **47,2** (interval 90% 31,3–67,6, P(≥ 50) = 0,38; necunoscutele limitate la 42,1–55,4), Bulgaria 55,0 și Polonia 74,1. Calea de politici ajunge la 84,6 după 12 propuneri, la 92,9 după 14 și la 100 după 18.
 
 Scripturile rulează în ordinea de mai jos, iar fiecare își scrie rezultatele în propriul dosar:
 
@@ -118,13 +118,13 @@ Pentru fiecare statistică, completați `status` (published, produced_not_publis
 
 Apoi completați `coverage_share`, ponderea din populația statisticii pe care o acoperă publicarea structurată: 1 dacă acoperă pe toată lumea, 0,385 dacă fișierul acoperă o singură cetățenie (ca la S1 în România, unde fișierul deschis are 1.122 din 2.915 cereri) și 0 dacă numără alt concept (S5 în România numără permisele emise, nu stocul). Dacă o publicare separată acoperă întreaga populație, de exemplu un raport PDF sau un comunicat de presă, adăugați pentru ea un rând `full_release`; în România, totalul cererilor de azil apare într-un comunicat IGI. În `evidence` puneți fișierul și o justificare de un rând.
 
-**D1** = 100 × Σ max(coverage_share, 1 dacă există o publicare completă) / 6. România: 5 din 6 statistici au o publicare, deci D1 = 83,3.
+**D1** = 100 × Σ max(coverage_share, 1 dacă există o publicare completă) / 6. România: 5 din 6 statistici au o publicare, dar acoperirea S2 a rămas necunoscută (0,5), deci D1 = 4,5 / 6 = 75,0.
 
 ### Pasul 5: formatul și licența (D2)
 
 Codați `structured` = 1 pentru CSV, XLSX, JSON sau un API și 0 pentru PDF sau text pe o pagină web, pentru că doar primele pot fi citite de un program. Codați `open_licence` = 1 pentru o licență deschisă declarată (CC BY, CC0, OGL) și 0 dacă nu există ("Copyright" înseamnă 0). Lăsați câmpul gol dacă licența nu poate fi stabilită; un câmp gol se notează cu 0,5, cu limite. În România licența INS TEMPO nu a putut fi stabilită, deci câmpul e gol.
 
-**D2** = 100 × Σ credit((structured + open_licence) / 2) / 6, unde **credit(q) = max(coverage_share × q(rândul statisticii), q(rândul full_release))**. Regula de credit ia valoarea mai bună dintre publicarea principală, ponderată cu ponderea populației pe care o acoperă, și o publicare completă separată. D3 și D4 folosesc aceeași regulă. România: D2 = 18,9.
+**D2** = 100 × Σ credit((structured + open_licence) / 2) / 6, unde **credit(q) = max(coverage_share × q(rândul statisticii), q(rândul full_release))**. Regula de credit ia valoarea mai bună dintre publicarea principală, ponderată cu ponderea populației pe care o acoperă, și o publicare completă separată. D3 și D4 folosesc aceeași regulă. România: D2 = 18,8.
 
 Pașii 4 și 5 durează împreună 30–60 de minute.
 
@@ -134,7 +134,7 @@ Pașii 4 și 5 durează împreună 30–60 de minute.
 
 Actualitatea = 0,5 × scorul de întârziere + 0,5 × regularitatea. Scorul de întârziere e 1 până la D zile, ⅔ până la 2D, ⅓ până la 3D și 0 dincolo de asta, cu **D = 30 (lunar), 45 (trimestrial), 90 (anual)**. Întârzierea de bază crește cu periodicitatea, pentru că nu e rezonabil să aștepți o statistică anuală într-o lună. O statistică fără publicare în fereastră (lag gol, regularitate 0) primește 0. **D3** = 100 × Σ credit(actualitate) / 6.
 
-Exemplul României: deciziile (S2, trimestriale) au apărut la circa 105 zile după an, adică în limita a 3 × 45 de zile, deci scorul de întârziere e ⅓; au apărut în 1 din 8 trimestre, deci regularitatea e 0,125, iar actualitatea e 0,5 × ⅓ + 0,5 × 0,125 = 0,229. D3 pentru România e 33,3.
+Exemplul României: deciziile (S2, trimestriale) au apărut la circa 105 zile după an, adică în limita a 3 × 45 de zile, deci scorul de întârziere e ⅓; au apărut în 1 din 8 trimestre, deci regularitatea e 0,125, iar actualitatea ar fi 0,5 × ⅓ + 0,5 × 0,125 = 0,229 (după adjudecarea umană, întârzierea, regularitatea și acoperirea S2 au rămas necunoscute, deci S2 numără 0,5 × 0,5 = 0,25). D3 pentru România e 33,7.
 
 ### Pasul 7: dezagregarea (D4) și semnalul „do no harm”
 
@@ -148,7 +148,7 @@ Pentru fiecare statistică publicată, codați cele cinci dezagregări: `yes` sa
 | Localizare subnațională | NUTS 2/3 sau echivalent | unele regiuni sau instituții | absentă |
 | Dizabilitate | setul scurt Washington Group sau echivalent | orice altă variabilă de dizabilitate | absentă |
 
-**D4** = 100 × Σ credit(media dezagregărilor aplicabile) / 6. Exemplul României: fișierul de azil are sexul (1), vârsta în clase nestandard (0,5) și nimic altceva, deci media e 0,3, iar pentru că acoperă 38,5% dintre solicitanți primește 0,3 × 0,385 = 0,116. D4 pentru România e 14,4.
+**D4** = 100 × Σ credit(media dezagregărilor aplicabile) / 6. Exemplul României: fișierul de azil are sexul (1), vârsta în clase nestandard (0,5) și nimic altceva, deci media e 0,3, iar pentru că acoperă 38,5% dintre solicitanți primește 0,3 × 0,385 = 0,116. D4 pentru România e 15,0.
 
 **Semnalul „do no harm”** rămâne în afara scorului: ridicați-l dacă vreo celulă nenulă publicată are 1–4 persoane fără rotunjire, suprimare sau agregare și notați acest lucru. O dezagregare reținută din motive de confidențialitate e codată `protected` și nu e penalizată niciodată, ca nicio țară să nu fie împinsă să publice tabele riscante. În România 81% dintre celulele nenule din fișierul de azil au 1–4 persoane, deci semnalul e ridicat.
 
@@ -172,7 +172,7 @@ O diferență de cel mult 2% aduce 1 punct, de cel mult 5% aduce 0,5, iar una ma
 python analysis/v2/score_coding_sheet_v2.py <your_sheet>.csv
 ```
 
-Scriptul afișează D1–D7, I1–I3, scorul, categoria și limitele obținute punând toate necunoscutele pe 0 sau pe 1. Scrie și `<your_sheet>_scores.json`. Categoriile sunt cele IncNav, folosite ca convenții: foarte ridicat ≥ 75, ridicat 50–74,9, scăzut 25–49,9, foarte scăzut < 25. Componentele sunt rotunjite la o zecimală (jumătatea în sus) înainte de calculul indicatorilor. Din componentele nerotunjite, I2 al României ar fi 36,9 (I1 și I3 rămân 76,7 și 23,9), iar scorul e 45,8 în ambele cazuri.
+Scriptul afișează D1–D7, I1–I3, scorul, categoria și limitele obținute punând toate necunoscutele pe 0 sau pe 1. Scrie și `<your_sheet>_scores.json`. Categoriile sunt cele IncNav, folosite ca convenții: foarte ridicat ≥ 75, ridicat 50–74,9, scăzut 25–49,9, foarte scăzut < 25. Componentele sunt rotunjite la o zecimală (jumătatea în sus) înainte de calculul indicatorilor. Din componentele nerotunjite, I3 al României ar fi 24,3, iar scorul 47,1 (I1 și I2 rămân 77,5 și 39,6).
 
 **Fișa de codare e autoritatea pentru coduri.** `metodologie_v2.py` citește `coding_sheet_v2_RO_BG_PL_ai_assisted.csv`, iar unde un cod de acolo diferă de valoarea din script (de exemplu după verificarea umană), folosește fișa și afișează schimbarea. Ca să corectați un cod, modificați fișa și rulați din nou scriptul. Ca să afișați țara în `pages/pilot.html`, adăugați blocul ei în `analysis/pilot/pilot_tari.json` și în lista paginii.
 

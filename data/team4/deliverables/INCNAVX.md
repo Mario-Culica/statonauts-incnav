@@ -3,8 +3,10 @@
 **Prototip de cercetare · Statonauts (Team 4) · 1 decembrie 2026, versiunea a doua · extensie metodologică a dimensiunii Data Dissemination**
 
 **Ce rămâne neschimbat:**
-- Scorul principal al dimensiunii rămâne cel publicat: **România 45,8**, Bulgaria 43,0, Polonia 68,3.
+- Scorul principal al dimensiunii rămâne cel publicat: **România 47,2**, Bulgaria 55,0, Polonia 74,1.
 - IncNav-X nu îl înlocuiește. Adaugă ce un scor static nu poate vedea.
+
+> **Actualizare, 9 decembrie 2026 (coduri adjudecate de oameni).** IncNav-X a fost rulat din nou pe codurile adjudecate de doi membri ai echipei (8–9 dec. 2026). Valorile curente (`analysis/incnav_x/results/summary.json`): accesul modelat U — România 6,4, Bulgaria 11,2, Polonia 30,9; SII — România 62,4% (limite 62,4–79,2), Bulgaria 54,0% (54,0–89,0), Polonia 47,5% (47,5–81,2); pentru toate trei țările, blocajul dominant din lanțul de acces e acum actualitatea (T); decalajul de incluziune al României e 77,0 puncte. Geamănul digital, buget mediu: planul optim după acces e [1, 2, 4, 5, 7, 10, 13, 19] (S 81,3, U 68,8); buget redus [1, 4, 5, 13] (U 38,0); intervențiile cu cea mai mare valoare Shapley pentru U sunt 1, 5, 4, 13 și 7. Benchmark-urile și verificarea retrospectivă a observatorului nu au fost rulate din nou (au nevoie de instantaneul brut și de scikit-learn), iar cifrele detaliate de mai jos din acest document vin din rularea prototipului din 1 decembrie 2026: citește-le ca ilustrare a metodei, iar valorile de mai sus ca valori curente.
 
 **Unde găsești totul:**
 - Codul: `data/team4/analysis/incnav_x/`, documentat în `API.md`, cu dependențele în `requirements.txt`.
@@ -20,7 +22,6 @@
 |---|---|
 | empiric | din dovezi arhivate |
 | asistat de AI | coduri sau etichete pe care oamenii nu le-au verificat |
-| preliminar | rezultatele pentru Bulgaria și Polonia |
 | simulat | scenarii calculate pe codurile reale |
 | ipotetic | costuri, durate, risc |
 | sintetic | țări și cazuri de test |
@@ -66,7 +67,7 @@ Profilurile sunt opt: cercetător, student, decident public, jurnalist, ONG loca
 | Unde se blochează sarcina | Proporție |
 |---|---|
 | la publicare | 34,0% |
-| la găsire | 23,9% |
+| la găsire | 24,4% |
 | la acoperire | 18,2% |
 | la actualitate | 14,1% |
 | la acces | 3,9% |
@@ -188,11 +189,11 @@ Lipsa unei relații nu înseamnă falsitate.
 
 | Țara | SII | Limite | Tipul dominant | Sarcini blocate, pe populații |
 |---|---|---|---|---|
-| România | 79,0% | 79,0–79,0 | publicare | solicitanți de azil 70,6 · protecție temporară 62,5 · refugiați 100 · apatrizi 100 |
-| Bulgaria* | 78,2% | 78,2–78,2 | publicare | |
-| Polonia* | 62,0% | 62,0–82,0 | temporală | |
+| România | 62,4% | 62,4–79,2 | granularitate | vezi `invisibility.json` → `harta_pe_populatii` |
+| Bulgaria | 54,0% | 54,0–89,0 | granularitate | |
+| Polonia | 47,5% | 47,5–81,2 | temporală | |
 
-\* Preliminar.
+Valori din 9 decembrie 2026, pe codurile adjudecate de oameni.
 
 **Harta pe populații** (populație × tip) e în aplicație și în `invisibility.json`.
 
@@ -427,7 +428,7 @@ Fiecare are tipul (diseminare, tabulare nouă, colectare nouă), instituția, un
 | statistică | benchmarkul cu trei seturi; walk-forward fără scurgere; sensibilitate (§13) |
 | experimentală | User Testing Lab gata; **fără participanți** |
 | umană | sarcinile E, V, P, A, R, Q, K, I, O, X, Z, M: **neîncepute** |
-| internațională | BG, PL (preliminar); 31 de țări UE (screening existent); **non-UE: Ucraina, Serbia, Moldova** (§11) |
+| internațională | BG, PL; 31 de țări UE (screening existent); **non-UE: Ucraina, Serbia, Moldova** (§11) |
 | instituțională | întrebările către IGI și INS (`OUTSTANDING_VALIDATION.md`) |
 | longitudinală | registrul are 14 observații; nu e încă o serie |
 
@@ -435,7 +436,7 @@ Fiecare are tipul (diseminare, tabulare nouă, colectare nouă), instituția, un
 
 Patru niveluri, separate:
 1. **Screening automat:** 31 de țări UE/SEE (existent), plus 3 țări non-UE.
-2. **Audit național complet:** România; Bulgaria și Polonia preliminar.
+2. **Audit național complet:** România; Bulgaria și Polonia (adjudecat).
 3. **Validare umană:** neîncepută.
 4. **Validare externă:** neîncepută.
 

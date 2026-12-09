@@ -1,8 +1,8 @@
 # Pilotul internațional: Bulgaria și Polonia
 
-**Stare: preliminar.** Codările pentru Bulgaria și Polonia au fost făcute **cu asistență AI** (Claude), pe fișiere oficiale descărcate și citite pe 28.11.2026. **Nu sunt codări umane.** O persoană trebuie să le verifice (Human Validation Lab, sarcina E, sau tabelul de celule din `pages/pilot.html`) înainte să fie raportate ca rezultate. Codarea v1 a României e umană; codurile ei v2.2 pe statistică au fost extrase cu asistență AI din acele fișiere și așteaptă și ele verificarea de către doi oameni (sarcina V).
+**Stare: verificat de doi oameni și adjudecat.** Codările pentru Bulgaria și Polonia au fost făcute întâi **cu asistență AI** (Claude), pe fișiere oficiale descărcate și citite pe 28.11.2026. Apoi doi membri ai echipei au codat orb cei 50 de itemi pilot (Human Validation Lab, sarcina P: acord 56,0%, κ 0,49), iar toate dezacordurile au fost adjudecate la sursă pe 8 decembrie 2026. Codurile pe statistică ale României au trecut prin aceeași verificare (sarcina V). Scorurile de mai jos folosesc codurile adjudecate.
 
-**Metodologia v2.2 (principală din 1 dec. 2026):** Bulgaria **43,0**, Polonia **68,3**, România **45,8** (§3b; `AUDIT_METODOLOGIC_V2.md` §4). Tabelul din §3 a fost calculat cu v1 (Bulgaria 53,4, Polonia 76,5, România 49,8) și e păstrat ca baseline.
+**Metodologia v2.2 (principală din 1 dec. 2026):** Bulgaria **55,0**, Polonia **74,1**, România **47,2** (§3b; `AUDIT_METODOLOGIC_V2.md` §4). Tabelul din §3 a fost calculat cu v1 (Bulgaria 53,4, Polonia 76,5, România 49,8) și e păstrat ca baseline.
 
 **Scopul:** testarea întrebării 3.2 din fișa de evaluare, „poate abordarea să fie aplicată rezonabil în alte țări?”, aplicând codebook-ul neschimbat la încă două țări.
 
@@ -25,9 +25,9 @@ Nicio regulă, niciun prag și nicio pondere nu au fost schimbate pentru pilot.
 
 ## 3. Rezultate, baseline v1 (ieșirea motorului v1, 28.11.2026)
 
-| | România (codare umană) | Bulgaria (preliminar) | Polonia (preliminar) |
+| | România (codare umană) | Bulgaria (adjudecat) | Polonia (adjudecat) |
 |---|---|---|---|
-| D1 Disponibilitate | 83,3 | 50 | 83,3 |
+| D1 Disponibilitate | 75,0 | 75.0 | 100,0 |
 | D2 Format deschis | 25 | 33,3 | 75 |
 | D3 Actualitate (plafonat la D1) | 66,7 (brut 100) | 50 (brut 95,8) | 83,3 (brut 85,4) |
 | D4 Dezagregare | 30 | 60 | 60 |
@@ -41,28 +41,28 @@ Sensibilitate pentru Bulgaria (v1): dacă PDF-ul lunar cu înregistrările de pr
 
 ## 3b. Rezultate în metodologia v2.2 (principală)
 
-Sursa: `analysis/v2/rezultate_v2.json`, scris de `analysis/v2/metodologie_v2.py` din codurile din `analysis/v2/coduri_v2.json`. Codurile pe statistică ale tuturor celor trei țări sunt asistate de AI; cele pentru Bulgaria și Polonia sunt preliminare. **Niciunul nu a fost încă verificat de doi oameni.**
+Sursa: `analysis/v2/rezultate_v2.json`, scris de `analysis/v2/metodologie_v2.py` din codurile din `analysis/v2/coduri_v2.json`. Codurile pe statistică ale tuturor celor trei țări sunt asistate de AI; **Toate au fost apoi codate orb de doi membri ai echipei și adjudecate la sursă pe 8 decembrie 2026.**
 
-| | România | Bulgaria (preliminar) | Polonia (preliminar) |
+| | România | Bulgaria | Polonia |
 |---|---|---|---|
-| D1 Disponibilitate | 83,3 | 50,0 | 83,3 |
-| D2 Format și licență | 18,9 | 16,7 | 62,5 |
-| D3 Actualitate (praguri pe periodicitate) | 33,3 | 32,6 | 46,5 |
-| D4 Dezagregare | 14,4 | 20,0 | 41,7 |
-| D5 Metadate (prezente și corecte) | 58,3 | 50,0 | 83,3 |
+| D1 Disponibilitate | 75,0 | 75,0 | 100,0 |
+| D2 Format și licență | 18,8 | 20,8 | 79,2 |
+| D3 Actualitate (praguri pe periodicitate) | 33,7 | 45,1 | 53,5 |
+| D4 Dezagregare | 15,0 | 36,3 | 41,7 |
+| D5 Metadate (prezente și corecte) | 66,7 | 58,3 | 83,3 |
 | D6 Coerență (6 locuri fixe) | 33,3 | 91,7 | 91,7 |
-| D7 Găsibilitate (neutră instituțional) | 70,0 | 50,0 | 80,0 |
-| **I1 Disponibilitate și găsire** | 76,7 | 50,0 | 81,7 |
-| **I2 Format deschis și documentat** | 36,8 | 52,8 | 79,2 |
-| **I3 Actualitate și detaliu** | 23,9 | 26,3 | 44,1 |
-| **Scor v2.2 (media celor 3 indicatori)** | **45,8** | **43,0** | **68,3** |
-| interval 90% · P(≥ 50) | 29,8–66,3 · 0,34 | 32,1–51,3 · 0,11 | 52,0–80,4 · 0,97 |
-| limitele pentru valorile necunoscute | 44,0–47,7 | 42,1–44,0 | 64,2–72,5 |
-| elemente necunoscute | licența S6 | niciunul | actualitatea S4 și S5, licența S6 |
+| D7 Găsibilitate (neutră instituțional) | 80,0 | 60,0 | 80,0 |
+| **I1 Disponibilitate și găsire** | 77,5 | 67,5 | 90,0 |
+| **I2 Format deschis și documentat** | 39,6 | 56,9 | 84,7 |
+| **I3 Actualitate și detaliu** | 24,4 | 40,7 | 47,6 |
+| **Scor v2.2 (media celor 3 indicatori)** | **47,2** | **55,0** | **74,1** |
+| interval 90% · P(≥ 50) | 31,3–67,6 · 0,38 | 44,0–65,2 · 0,78 | 56,6–87,6 · 0,99 |
+| limitele pentru valorile necunoscute | 42,1–55,4 | 39,2–72,4 | 65,1–83,1 |
+| elemente necunoscute | 6: licența S1 și S6, întârzierea S2 și S6, acoperirea S1 și S2 | 21 (întârzieri, licențe și defalcări la S3 și S5, verificarea de coerență S5 2024, două elemente de găsibilitate) | 17 (întârzierile S3–S5, defalcările S3 și S4, verificarea de coerență S5 2024) |
 | baseline v1 | 49,8 | 53,4 | 76,5 |
 
 - **De ce România e mai jos decât în v1:** fișierul ei structurat de azil acoperă 38,5% din solicitanți, fișierul de protecție temporară numără permise, nu stocul, iar deciziile apar o dată în 8 trimestre. v2.2 creditează fiecare publicare cu partea din populație pe care o acoperă. Publicările structurate ale Bulgariei și Poloniei acoperă toată populația.
-- **Diferențele pereche** (20.000 de scenarii metodologice comune): Polonia − România 22,6 (interval 90% 10,2 până la 35,9), Polonia − Bulgaria 25,3 (19,3 până la 30,0), România − Bulgaria +2,8 (−10,3 până la 18,6, pozitivă în 58% din scenarii). Polonia e peste celelalte două țări; România și Bulgaria nu se ordonează. Diferențele nu includ incertitudinea de codare.
+- **Diferențele pereche** (20.000 de scenarii metodologice comune): Polonia − România 26,5 (interval 90% 15,2 până la 39,3), Polonia − Bulgaria 19,1 (8,8 până la 27,6), România − Bulgaria −7,5 (−17,6 până la 5,4, pozitivă în 16% din scenarii). Polonia e peste celelalte două țări; Bulgaria e înaintea României, dar nu sigur. Diferențele nu includ incertitudinea de codare.
 - **S7 (IDP)** nu se aplică niciuneia dintre cele trei țări, deci N = 6 pentru toate.
 
 ## 4. Ce arată pilotul
@@ -82,7 +82,7 @@ Sursa: `analysis/v2/rezultate_v2.json`, scris de `analysis/v2/metodologie_v2.py`
 
 ## 5. Limite (declarate, nu ascunse)
 
-- **Codare asistată de AI:** apoi doi membri ai echipei au codat orb cei 50 de itemi pilot (sarcina P): acord 56,0%, κ 0,49 (Bulgaria 77,8%, Polonia 53,8%); cele 22 de dezacorduri așteaptă adjudecarea, deci scorurile pilot rămân preliminare.
+- **Codare asistată de AI:** apoi doi membri ai echipei au codat orb cei 50 de itemi pilot (sarcina P): acord 56,0%, κ 0,49 (Bulgaria 77,8%, Polonia 53,8%); cele 22 de dezacorduri au fost adjudecate la sursă pe 8 decembrie 2026, iar scorurile pilot folosesc codurile adjudecate.
 - **O singură dată de extragere** (28.11.2026). Portalul Bulgariei a răspuns de două ori cu HTTP 403 din locația noastră și a fost codat „parțial” (acces stabil), după regula că un acces eșuat nu e niciodată codat 0 de unul singur.
 - **Dovezile de actualitate sunt mai subțiri decât pentru România:**
   - Bulgaria își suprascrie fișierele, deci s-a putut măsura o singură întârziere (12 zile);

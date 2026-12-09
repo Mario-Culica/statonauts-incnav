@@ -1,6 +1,7 @@
 """Fallback offline demo: pages/incnavx_offline.html, with all results embedded in the page (works without a server or network, by double-click)."""
 import json
 import os
+import re
 
 import core
 
@@ -17,7 +18,8 @@ def main():
             data[n] = json.load(open(core.L(p), encoding="utf-8"))
     eng = open(core.L(os.path.join(core.ROOT, "assets", "js", "team4-engine-v2.js")), encoding="utf-8").read()
     shim = ("<script>window.__IX__ = " + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + ";</script>\n<script>" + eng + "</script>")
-    out = src.replace('<script src="../assets/js/team4-engine-v2.js"></script>', shim)
+    out, n = re.subn(r'<script src="\.\./assets/js/team4-engine-v2\.js(\?v=[^"]*)?"></script>', lambda m: shim, src)
+    assert n == 1, "the engine script tag was not found"
     out = out.replace("const get = n => fetch(R + n, { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(n); return r.json(); });",
                       "const get = n => window.__IX__ && window.__IX__[n] ? Promise.resolve(window.__IX__[n]) : Promise.reject(new Error(n));")
     out = out.replace("<title>IncNav-X · Statonauts</title>", "<title>IncNav-X · Statonauts (offline demo)</title>")

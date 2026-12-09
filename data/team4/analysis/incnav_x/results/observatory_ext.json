@@ -40,15 +40,15 @@
   },
   "concluzie": "detectorii generici se compară cu regula de apartenență (observatory.json); îi păstrăm doar dacă aduc un câștig demonstrat"
  },
- "instantaneu": "results\\snapshots\\2026-12-06",
+ "instantaneu": "results/snapshots/2026-12-09",
  "reproducere_istorica": {
-  "data": "2026-12-06",
-  "instantaneu": "2026-12-06",
+  "data": "2026-12-09",
+  "instantaneu": "2026-12-09",
   "hash_uri_intacte": true,
   "scoruri": {
-   "RO": 45.8,
-   "BG": 43.0,
-   "PL": 68.3
+   "RO": 47.2,
+   "BG": 55.0,
+   "PL": 74.1
   },
   "observatii_disponibile_la_data": 14
  },
@@ -58,10 +58,10 @@
    "5": "verificat: efectul se vede în date",
    "7": "nu se vede încă"
   },
-  "S_inainte": 45.8,
-  "S_dupa": 57.7,
-  "U_inainte": 2.8,
-  "U_dupa": 5.7
+  "S_inainte": 47.2,
+  "S_dupa": 58.8,
+  "U_inainte": 6.4,
+  "U_dupa": 13.1
  },
  "status": "conectori live (la cerere) · detectori: simulated walk-forward · bucla: demonstrație pe date sintetice"
 }

@@ -1,7 +1,7 @@
 # Pilotul României: testarea indicatorilor Data Dissemination pe dovezi publice
 **UNHCR Datathon 2026 · Statonauts (Echipa 4) · IncNav – Data Dissemination**
 
-**Rezumat.** Am aplicat indicatorii noștri de Data Dissemination României, folosind doar dovezi la care are acces orice persoană. Întrebarea a fost simplă: poate cineva din România să afle, din surse oficiale naționale, câți refugiați, solicitanți de azil și apatrizi trăiesc în țară și ce se știe despre ei? România obține **45,8 din 100**, în categoria „scăzut” (interval 90% 29,8–66,3). Cele mai multe statistici de bază există, iar cinci din șase sunt publicate național într-o formă sau alta, dar ajung la utilizatori târziu, în formate greu de refolosit, cu puține dezagregări și cu descrieri uneori greșite. Fișierul deschis despre azil, de exemplu, numără doar solicitanții ucraineni și nu spune asta. Metoda a putut fi aplicată doar cu dovezi publice, în câteva ore pe țară, iar aceeași fișă de codare a separat Polonia (68,3) de România și Bulgaria (43,0). E un test exploratoriu al metodei, nu o evaluare IncNav oficială a României.
+**Rezumat.** Am aplicat indicatorii noștri de Data Dissemination României, folosind doar dovezi la care are acces orice persoană. Întrebarea a fost simplă: poate cineva din România să afle, din surse oficiale naționale, câți refugiați, solicitanți de azil și apatrizi trăiesc în țară și ce se știe despre ei? România obține **47,2 din 100**, în categoria „scăzut” (interval 90% 31,3–67,6). Cele mai multe statistici de bază există, iar cinci din șase sunt publicate național într-o formă sau alta, dar ajung la utilizatori târziu, în formate greu de refolosit, cu puține dezagregări și cu descrieri uneori greșite. Fișierul deschis despre azil, de exemplu, numără doar solicitanții ucraineni și nu spune asta. Metoda a putut fi aplicată doar cu dovezi publice, în câteva ore pe țară, iar aceeași fișă de codare a separat Polonia (74,1) de România și Bulgaria (55,0). E un test exploratoriu al metodei, nu o evaluare IncNav oficială a României.
 
 ## 1. Introducere
 
@@ -50,7 +50,7 @@ Pentru fiecare statistică am căutat unde ar căuta un utilizator: paginile „
 
 Codarea e înregistrată într-un singur tabel, fișa de codare. Fiecare statistică are un rând cu statutul ei (publicată, produsă dar nepublicată, neprodusă), ponderea populației acoperite de publicare, formatul și licența, întârzierea și regularitatea, și dezagregările. Încă șase rânduri înregistrează elementele de metadate, cinci elementele de găsire și șase verificările de coerență cu Eurostat. Fiecare cod are alături fișierul din care provine și o justificare de un rând.
 
-Codurile pe statistici pentru România au fost extrase din fișierele arhivate cu asistență AI. Nu au fost încă verificate de două persoane independente; verificarea e pregătită în laboratorul nostru de validare umană (sarcina V) și e cea mai importantă lucrare rămasă. Când un cod nu a putut fi stabilit din dovezi, e înregistrat ca **necunoscut** și numărat 0,5, la jumătatea drumului între absent și prezent, iar noi raportăm cât s-ar mișca scorul dacă ar fi 0 sau 1. Pentru România două coduri sunt necunoscute, ambele la S6: licența și data publicării seriei din INS TEMPO.
+Codurile pe statistici pentru România au fost extrase din fișierele arhivate cu asistență AI. Au fost apoi codate orb de doi membri ai echipei în laboratorul de validare umană (sarcina V), iar dezacordurile au fost adjudecate la sursă pe 8 decembrie 2026. Când un cod nu a putut fi stabilit din dovezi, e înregistrat ca **necunoscut** și numărat 0,5, la jumătatea drumului între absent și prezent, iar noi raportăm cât s-ar mișca scorul dacă ar fi 0 sau 1. Pentru România șase coduri sunt necunoscute după adjudecarea umană: licența la S1 și S6, întârzierea la S2 și S6 și acoperirea la S1 și S2.
 
 **Verificare umană (6 decembrie 2026).** Un membru al echipei a recodat orb cele 42 de coduri D1–D7 pentru România (sarcina E), fără să vadă codurile asistate de AI până la blocarea răspunsurilor: acord 71%, κ Cohen 0,63 (IÎ 95% 0,46–0,79). Cele 12 diferențe au fost verificate la sursă: codul asistat de AI era corect de 9 ori, omul o dată (pagina IGI chiar trimite la datele deschise, „Date deschise”, ceea ce a ridicat România de la 42,5 la 45,8), niciunul o dată, iar un caz e la limită. Față de codurile adjudecate, codarea asistată de AI a fost corectă la 39 din 42 (93%, IÎ 95% 81–97%), omul singur la 31 din 42 (74%). O verificare automată a legăturilor (`validare/verificare_automata_D7.py`) acoperă acum singura eroare cu efect. Codurile pe statistică (sarcina V) și cele pentru Bulgaria și Polonia (sarcina P) nu au fost încă verificate de un om. Apoi un al doilea membru al echipei a codat orb aceleași sarcini. Între cei doi oameni: acord 71,4% la cele 42 de coduri D1–D7 (κ 0,65, IÎ 95% 0,49–0,80, substanțial), 55,6% la verificările pe statistică (sarcina V, 108 itemi, κ 0,50) și 56,0% la codurile Bulgariei și Poloniei (sarcina P, 50 de itemi, κ 0,49), ambele moderate. Cele 82 de dezacorduri merg la adjudecare (`validare/rezultate/RAPORT_VALIDARE.md`).
 
@@ -114,19 +114,19 @@ Tabelul arată componentele, indicatorii și scorul României. Ca să vedem dac�
 
 | | România | Bulgaria* | Polonia* |
 |---|---|---|---|
-| D1 Disponibilitate | 83,3 | 50,0 | 83,3 |
-| D2 Format și licență, ponderate cu acoperirea | 18,9 | 16,7 | 62,5 |
-| D3 Actualitate, pe statistică, praguri după periodicitate | 33,3 | 32,6 | 46,5 |
-| D4 Dezagregare, ponderată cu acoperirea | 14,4 | 20,0 | 41,7 |
-| D5 Metadate, prezente și corecte | 58,3 | 50,0 | 83,3 |
+| D1 Disponibilitate | 75,0 | 75,0 | 100,0 |
+| D2 Format și licență, ponderate cu acoperirea | 18,8 | 20,8 | 79,2 |
+| D3 Actualitate, pe statistică, praguri după periodicitate | 33,7 | 45,1 | 53,5 |
+| D4 Dezagregare, ponderată cu acoperirea | 15,0 | 36,3 | 41,7 |
+| D5 Metadate, prezente și corecte | 66,7 | 58,3 | 83,3 |
 | D6 Coerență, 6 comparații fixe | 33,3 | 91,7 | 91,7 |
-| D7 Găsire | 70,0 | 50,0 | 80,0 |
-| I1 · I2 · I3 | 76,7 · 36,8 · 23,9 | 50,0 · 52,8 · 26,3 | 81,7 · 79,2 · 44,1 |
-| **Scorul (media celor 3 indicatori)** | **45,8, scăzut** | **43,0, scăzut** | **68,3, ridicat** |
-| Interval 90% · P(scor ≥ 50) | 29,8–66,3 · 0,34 | 32,1–51,3 · 0,11 | 52,0–80,4 · 0,97 |
-| Limitele pentru valorile necunoscute | 44,0–47,7 | 42,1–44,0 | 64,2–72,5 |
+| D7 Găsire | 80,0 | 60,0 | 80,0 |
+| I1 · I2 · I3 | 77,5 · 39,6 · 24,4 | 67,5 · 56,9 · 40,7 | 90,0 · 84,7 · 47,6 |
+| **Scorul (media celor 3 indicatori)** | **47,2, scăzut** | **55,0, scăzut** | **74,1, ridicat** |
+| Interval 90% · P(scor ≥ 50) | 31,3–67,6 · 0,38 | 44,0–65,2 · 0,78 | 56,6–87,6 · 0,99 |
+| Limitele pentru valorile necunoscute | 42,1–55,4 | 39,2–72,4 | 65,1–83,1 |
 
-\* Coduri preliminare, cu asistență AI, de verificat de două persoane (sarcinile de laborator P și V).
+\* Coduri asistate de AI, codate apoi orb de doi oameni (sarcinile de laborator P și V) și adjudecate la sursă pe 8 decembrie 2026.
 
 ### 5.2 Cum s-a calculat scorul României
 
@@ -134,27 +134,27 @@ Fiecare valoare din tabel poate fi recalculată de mână din codurile din §4. 
 
 | Componenta | Calculul | Valoarea |
 |---|---|---|
-| D1 | S1: comunicatul acoperă pe toată lumea, deci 1 · S2 1 · S3 0 · S4 1 · S5 1 (stocul din PDF) · S6 1 → 5 / 6 | 83,3 |
-| D2 | (format + licență) / 2: S1 0,385 × 1 = 0,385 · S2 0 · S3 0 · S4 0 · S5 0 × 1 = 0 · S6 (1 + 0,5 necunoscut) / 2 = 0,75 → 1,135 / 6 | 18,9 |
-| D3 | 0,5 × scorul de întârziere + 0,5 × regularitatea: S1 0,5 (comunicatul; fișierul aduce doar 0,385) · S2 0,229 (105 zile, trimestrial → ⅓; 1 din 8 trimestre) · S3 0 · S4 0,75 (10 zile, anual → 1; regularitate 0,5) · S5 0,021 (stocul din PDF: 105 zile, lunar → 0; 1 din 24 de luni) · S6 0,5 (necunoscut) → 2,000 / 6 | 33,3 |
-| D4 | ponderea dezagregărilor aplicabile: S1 0,3 × 0,385 = 0,116 · S2 0 · S3 0 · S4 0 · S5 0 (fișierul acoperă 0% din stoc) · S6 0,75 (sex, vârstă, județ; fără dizabilitate) → 0,866 / 6 | 14,4 |
-| D5 | populația 0 · conceptul 0,5 · perioada 1 · producătorul 1 · data 1 · metoda 0 → 3,5 / 6 | 58,3 |
+| D1 | S1: comunicatul acoperă pe toată lumea, deci 1 · S2 0,5 (acoperire necunoscută) · S3 0 · S4 1 · S5 1 (stocul din PDF) · S6 1 → 4,5 / 6 | 75,0 |
+| D2 | (format + licență) / 2: S1 0,5 (acoperire necunoscută) × (1 + 0,5 licență necunoscută) / 2 = 0,375 · S2 0 · S3 0 · S4 0 · S5 0 × 1 = 0 · S6 (1 + 0,5 necunoscut) / 2 = 0,75 → 1,125 / 6 | 18,8 |
+| D3 | 0,5 × scorul de întârziere + 0,5 × regularitatea: S1 0,5 (comunicatul, iar fișierul la acoperirea 0,5) · S2 0,25 (acoperire, întârziere și regularitate necunoscute) · S3 0 · S4 0,75 (10 zile, anual → 1; regularitate 0,5) · S5 0,021 (stocul din PDF: 105 zile, lunar → 0; 1 din 24 de luni) · S6 0,5 (necunoscut) → 2,021 / 6 | 33,7 |
+| D4 | ponderea dezagregărilor aplicabile: S1 0,3 × 0,5 (acoperire necunoscută) = 0,15 · S2 0 · S3 0 · S4 0 · S5 0 (fișierul acoperă 0% din stoc) · S6 0,75 (sex, vârstă, județ; fără dizabilitate) → 0,9 / 6 | 15,0 |
+| D5 | populația 0,5 · conceptul 0,5 · perioada 1 · producătorul 1 · data 1 · metoda 0 → 4 / 6 | 66,7 |
 | D6 | S1 2024 +2,8% → 0,5 · S1 2025 +1,3% → 1 · S2 2024 −2,8% → 0,5 · S2 2025 nepublicat → 0 · S5 2024 −9,8% → 0 · S5 2025 necomparabil → 0 → 2 / 6 | 33,3 |
-| D7 | linkuri 1 · portal 1 · calendar 0 · site stabil 0,5 · portal stabil 1 → 3,5 / 5 | 70,0 |
+| D7 | linkuri 1 · portal 1 · calendar 0 · site stabil 1 · portal stabil 1 → 4 / 5 | 80,0 |
 
-Urmează indicatorii: I1 = (83,3 + 70,0) / 2 = 76,7, I2 = (18,9 + 58,3 + 33,3) / 3 = 36,8 și I3 = (33,3 + 14,4) / 2 = 23,9, deci scorul e (76,7 + 36,8 + 23,9) / 3 = 45,8. Din componentele nerotunjite, I2 ar fi 36,9; scorul e 45,8 în ambele cazuri.
+Urmează indicatorii: I1 = (75,0 + 80,0) / 2 = 77,5, I2 = (18,8 + 66,7 + 33,3) / 3 = 39,6 și I3 = (33,7 + 15,0) / 2 = 24,4, deci scorul e (77,5 + 39,6 + 24,4) / 3 = 47,2. Din componentele nerotunjite, I3 ar fi 24,3, iar scorul 47,1.
 
 ### 5.3 De ce România are un scor scăzut
 
-Profilul spune povestea mai bine decât scorul. Disponibilitatea e bună: cinci din șase statistici au o publicare națională, deci D1 e 83,3. Aproape tot ce urmează e slab. Deciziile apar o dată în 8 trimestre așteptate, într-un PDF publicat la circa 105 zile după an. Apatrizii apar o dată pe an în INS TEMPO (POP105B), fără o dată de publicare confirmată. Puține statistici au dezagregări. Fișierul structurat de azil acoperă doar 38,5% dintre solicitanți, pentru că numără doar ucrainenii, iar fișierul de protecție temporară numără permisele emise, nu numărul persoanelor protejate acum. Pentru că metoda creditează o publicare doar cu ponderea populației pe care o acoperă efectiv, aceste două fișiere deschise, care arată bine pe hârtie, contează puțin. Actualitatea și detaliul (I3, 23,9) e indicatorul cel mai slab.
+Profilul spune povestea mai bine decât scorul. Disponibilitatea e bună: cinci din șase statistici au o publicare națională, iar acoperirea uneia (deciziile) a rămas necunoscută, deci D1 e 75,0. Aproape tot ce urmează e slab. Deciziile apar o dată în 8 trimestre așteptate, într-un PDF publicat la circa 105 zile după an. Apatrizii apar o dată pe an în INS TEMPO (POP105B), fără o dată de publicare confirmată. Puține statistici au dezagregări. Fișierul structurat de azil acoperă doar 38,5% dintre solicitanți, pentru că numără doar ucrainenii, iar fișierul de protecție temporară numără permisele emise, nu numărul persoanelor protejate acum. Pentru că metoda creditează o publicare doar cu ponderea populației pe care o acoperă efectiv, aceste două fișiere deschise, care arată bine pe hârtie, contează puțin. Actualitatea și detaliul (I3, 24,4) e indicatorul cel mai slab.
 
 ### 5.4 Cât de sigur e rezultatul
 
-Circa 90% din varianța scorului României vine din felul în care sunt ponderați cei trei indicatori (indicele Sobol total 0,90). Alegerea statisticilor explică încă 6%, iar pragurile de întârziere nu explică nimic. Cu alte cuvinte, incertitudinea vine dintr-o alegere normativă, ponderile, și aproape deloc din dovezi. Categoria e destul de stabilă: România rămâne sub 50 în două rulări din trei (66%; P(scor ≥ 50) = 0,34), iar cele două medii mai puțin îngăduitoare o țin și ele la „scăzut”, cu 40,7 pentru media geometrică și 34,8 pentru indicele Mazziotta–Pareto. Cele două coduri necunoscute mută scorul doar între 44,0 și 47,7. Categoria e deci probabilă, dar nu sigură, iar valoarea exactă e mai incertă până la verificarea umană a codurilor pe statistică.
+Circa 80% din varianța scorului României vine din felul în care sunt ponderați cei trei indicatori (indicele Sobol total 0,81). Cele șase coduri necunoscute explică 12%, alegerea statisticilor încă 6%, iar pragurile de întârziere nu explică nimic. Cu alte cuvinte, incertitudinea vine mai ales dintr-o alegere normativă, ponderile, și puțin din dovezi. Categoria e destul de stabilă: România rămâne sub 50 în circa trei rulări din cinci (62%; P(scor ≥ 50) = 0,38), iar cele două medii mai puțin îngăduitoare o țin și ele la „scăzut”, cu 42,1 pentru media geometrică și 36,6 pentru indicele Mazziotta–Pareto. Cele șase coduri necunoscute mută scorul între 42,1 și 55,4. Categoria e deci probabilă, dar nu sigură.
 
 ### 5.5 Comparația cu Bulgaria și Polonia
 
-Comparația folosește aceleași 20.000 de scenarii simulate pentru toate trei țările. Polonia e peste România cu 22,6 puncte (interval 90% de la 10,2 la 35,9), iar România și Bulgaria diferă doar cu +2,8 (de la −10,3 la 18,6). Polonia e deci clar peste ambele, dar România și Bulgaria nu pot fi deosebite. Ordinea Polonia, Bulgaria, România rămâne aceeași la toate felurile de medie încercate. E un test al capacității metodei de a deosebi țările, nu un clasament.
+Comparația folosește aceleași 20.000 de scenarii simulate pentru toate trei țările. Polonia e peste România cu 26,5 puncte (interval 90% de la 15,2 la 39,3), iar România e sub Bulgaria cu 7,5 (de la −17,6 la 5,4). Polonia e deci clar peste ambele, iar Bulgaria e înaintea României, dar nu sigur. Ordinea Polonia, Bulgaria, România rămâne aceeași la toate felurile de medie încercate. E un test al capacității metodei de a deosebi țările, nu un clasament.
 
 ### 5.6 Lângă scor: diagnosticul și protecția
 
@@ -237,7 +237,7 @@ Testele formează o familie de opt, ajustate împreună cu corecția Holm. O val
 | H4 | IGI ≠ Eurostat peste rotunjire (2024) | limita deterministă de rotunjire (testul z, istoric) | +67 > limita ±24 | – (aritmetic) | Susținută |
 | H5 | Celule mici neprotejate | Wilson; Fisher CA față de PT | 81% dintre celulele de azil nenule | binomialul față de 0 nu are sens | Susținută descriptiv (semnal de triere) |
 | H6 | Atribuirea surselor a scăzut (Data Use) | Fisher; IÎ Newcombe | regula inițială invalidă (κ = 0); regula corectată: 0/1 → 3/15 | 1,0 | **Retrasă** |
-| H7 | Ce determină scorul | Monte Carlo (20.000 de extrageri); indici Sobol | efectul total al ponderilor 0,90, alegerea statisticilor 0,06, pragurile de întârziere 0,00; P(scor ≥ 50) = 0,34 | – | Descriptivă |
+| H7 | Ce determină scorul | Monte Carlo (20.000 de extrageri); indici Sobol | efectul total al ponderilor 0,81, codurile necunoscute 0,12, alegerea statisticilor 0,06, pragurile de întârziere 0,00; P(scor ≥ 50) = 0,38 | – | Descriptivă |
 
 ## 9. Analize de sprijin
 
@@ -290,28 +290,28 @@ Niciun tip de validitate nu e demonstrat. Pilonul despre care ne așteptam să n
 
 ## 10. Ce ar putea face România
 
-Un scor e util doar dacă indică acțiuni concrete. Am aplicat fiecare propunere pe codurile reale ale României și am recalculat rezultatul cu același motor. Tabelul dă valoarea Shapley exactă a fiecărei propuneri (`analysis/incnav_x/results/twin.json`), adică aportul ei mediu peste toate ordinile în care ar putea fi adoptate propunerile. Valorile se adună la 57,5 = 100 − 45,8. Sunt simulări pe modelul de codare, nu efecte cauzale. Luate în ordinea de pe pagina de politici, scorul urcă de la 45,8 la 87,0 după primele 12 propuneri, la 93,4 după 14 și la 100 după 18.
+Un scor e util doar dacă indică acțiuni concrete. Am aplicat fiecare propunere pe codurile reale ale României și am recalculat rezultatul cu același motor. Tabelul dă valoarea Shapley exactă a fiecărei propuneri (`analysis/incnav_x/results/twin.json`), adică aportul ei mediu peste toate ordinile în care ar putea fi adoptate propunerile. Valorile se adună la 52,8 = 100 − 47,2. Sunt simulări pe modelul de codare, nu efecte cauzale. Luate în ordinea de pe pagina de politici, scorul urcă de la 47,2 la 84,6 după primele 12 propuneri, la 92,9 după 14 și la 100 după 18.
 
 | # | Cine | Propunerea | Tipul | Shapley (puncte) |
 |---|---|---|---|---|
-| 1 | IGI | Stocul de protecție temporară ca date deschise, etichetat drept stoc | publicare | +10,19 |
-| 2 | IGI | Stocul beneficiarilor de protecție internațională | publicare | +8,79 |
-| 3 | IGI | Cererile de azil în curs | publicare | +8,79 |
-| 4 | IGI | Decizii în primă instanță trimestriale, structurate, pe cetățenii | publicare | +5,94 |
-| 5 | IGI | Cererile de azil pentru toate cetățeniile, cu vârsta | publicare | +4,16 |
-| 6 | IGI | Linkuri directe de pe pagina de statistici spre fișiere | deja existent | 0 |
-| 7 | IGI | Calendar de publicare | publicare | +3,33 |
-| 8 | INS | Apatrizi: licență deschisă și o publicare anuală la zi | publicare | +3,24 |
-| 9 | IGI | Populația și definițiile declarate corect în fiecare fișier | publicare | +2,78 |
-| 10 | IGI | Dezagregarea pe dizabilitate (Washington Group) | **colectare nouă** | +2,54 |
-| 11 | IGI | Toate tabelele pe sexe și clase standard de vârstă | publicare | +2,45 |
-| 12 | IGI | Note metodologice | publicare | +1,86 |
-| 13 | IGI | Dezagregarea pe județe | tabulare nouă | +1,84 |
-| 14 | IGI | Pagini de statistici stabile | publicare | +1,67 |
-| 15 | IGI | Decizii reconciliate cu Eurostat | publicare | +1,40 |
-| 16 | IGI | Cereri reconciliate cu Eurostat | publicare | +0,93 |
-| 17 | INS | Apatrizi pe vârste | tabulare nouă | +0,69 |
-| 18 | IGI | Cererile în curs și stocurile pe cetățenii | tabulare nouă | +0,55 |
+| 1 | IGI | Stocul de protecție temporară ca date deschise, etichetat drept stoc | publicare | +10,08 |
+| 2 | IGI | Cererile de azil în curs | publicare | +8,80 |
+| 3 | IGI | Decizii în primă instanță trimestriale, structurate, pe cetățenii | publicare | +7,81 |
+| 4 | IGI | Cererile de azil pentru toate cetățeniile, cu vârsta | publicare | +4,00 |
+| 5 | IGI | Calendar de publicare | publicare | +3,33 |
+| 6 | IGI | Toate tabelele pe sexe și clase standard de vârstă | publicare | +2,71 |
+| 7 | IGI | Dezagregarea pe dizabilitate (Washington Group) | **colectare nouă** | +2,64 |
+| 8 | IGI | Stocul beneficiarilor de protecție internațională | publicare | +2,54 |
+| 9 | IGI | Dezagregarea pe județe | tabulare nouă | +1,94 |
+| 10 | IGI | Populația și definițiile declarate corect în fiecare fișier | publicare | +1,85 |
+| 11 | IGI | Note metodologice | publicare | +1,85 |
+| 12 | INS | Apatrizi: licență deschisă și o publicare anuală la zi | publicare | +1,84 |
+| 13 | IGI | Decizii reconciliate cu Eurostat | publicare | +1,39 |
+| 14 | IGI | Cererile în curs și stocurile pe cetățenii | tabulare nouă | +1,11 |
+| 15 | IGI | Cereri reconciliate cu Eurostat | publicare | +0,92 |
+| 16 | IGI | Linkuri directe de pe pagina de statistici spre fișiere | deja existent | 0 |
+| 17 | IGI | Pagini de statistici stabile | publicare | 0 |
+| 18 | INS | Apatrizi pe vârste | tabulare nouă | 0 |
 | ! | IGI | Protecția celulelor mici (rotunjire la 5, suprimare secundară) | publicare | 0 (elimină semnalul) |
 | – | IGI, INS | Rezumate și metadate în ucraineană și engleză | publicare | 0 (diagnosticul C5) |
 
@@ -344,11 +344,11 @@ Am afirmat și că **recunoașterea a crescut în interiorul cetățeniilor**. A
 
 **Codarea.** Codurile pe statistici au fost extrase cu asistență AI și nu au fost încă verificate de două persoane independente (sarcina de laborator V). Până la această verificare, valoarea exactă a scorului trebuie citită cu prudență, chiar dacă categoria e robustă. Unele coduri cer judecată: codurile parțiale sunt variate în Monte Carlo între 0,25 și 0,75, iar o a doua codare a eșantionului NLP, asistată de AI și nu făcută de o a doua persoană, dă Cohen's κ = 1,0 pentru an, 0,66 pentru decizia de audit și 0,25 pentru „valoare corectă”, un criteriu pe care cei doi codori l-au citit diferit. La H6, a doua codare a invalidat regula de atribuire (constatarea 11). Verificarea pe care o recomandăm rămâne un codor uman care lucrează pe eșantioane noi.
 
-**Alegerile normative.** Pragurile de întârziere sunt convenții stabilite din periodicitățile legale. Ponderile indicatorilor sunt o alegere normativă și determină cea mai mare parte a incertitudinii (efectul total Sobol 0,66–0,90 în cele trei țări). Selecția celor 6 statistici e tot a noastră și e a doua sursă de incertitudine ca mărime; ar trebui revizuită de un statistician EGRISS sau UNHCR.
+**Alegerile normative.** Pragurile de întârziere sunt convenții stabilite din periodicitățile legale. Ponderile indicatorilor sunt o alegere normativă și determină cea mai mare parte a incertitudinii (efectul total Sobol 0,75–0,81 pentru România și Polonia; pentru Bulgaria domină codurile necunoscute, 0,74). Selecția celor 6 statistici e tot a noastră și e a doua sursă de incertitudine ca mărime; ar trebui revizuită de un statistician EGRISS sau UNHCR.
 
 **Datele.** Eșantioanele sunt mici: 22 de luni pentru H1, 27 de fișiere lunare și 4 ani pentru H4, de aceea am folosit teste exacte și neparametrice. Valorile Eurostat sunt rotunjite și pot fi revizuite după data accesării, deci rezultatele sunt valabile la data extragerii. Măsurile între țări depind de ce colectează fiecare țară în data.europa.eu, iar 8 țări nu au acolo niciun set de date potrivit. Recensământul măsoară apatridia prin autodeclarare, ceea ce diferă de conceptul IROSS.
 
-**Întrebări pentru instituții.** Unele constatări au nevoie de un răspuns pe care îl pot da doar producătorii. IGI ar putea explica de ce foaia deschisă de azil acoperă doar cetățenii ucraineni și de ce iulie–august 2026 urmează totalul, dacă valoarea „cumulativă” (201.890) e gândită ca stoc și diferența din 2024 față de Eurostat. INS ar putea confirma data publicării și licența de reutilizare ale matricei TEMPO POP105B, ceea ce ar elimina cele două coduri necunoscute.
+**Întrebări pentru instituții.** Unele constatări au nevoie de un răspuns pe care îl pot da doar producătorii. IGI ar putea explica de ce foaia deschisă de azil acoperă doar cetățenii ucraineni și de ce iulie–august 2026 urmează totalul, dacă valoarea „cumulativă” (201.890) e gândită ca stoc și diferența din 2024 față de Eurostat. INS ar putea confirma data publicării și licența de reutilizare ale matricei TEMPO POP105B, ceea ce ar elimina două dintre cele șase coduri necunoscute.
 
 **Transparența.** Extragerea NLP nu folosește modele lingvistice mari: regulile ei sunt publice și rulează offline. Separat, codurile pe statistici și a doua codare au fost asistate de AI, și spunem asta oriunde sunt folosite. Cetățenia ucraineană nu e folosită niciodată ca substitut al statutului de protecție.
 
@@ -358,7 +358,7 @@ Datele brute nu sunt în git; `data/team4/DATE_BRUTE.md` explică unde sunt și 
 
 | Ce | Comanda (din rădăcina depozitului) | Rezultatul așteptat |
 |---|---|---|
-| Scorurile | `cd data/team4 && python analysis/v2/metodologie_v2.py` | România 45,8, Bulgaria 43,0, Polonia 68,3 în `analysis/v2/rezultate_v2.json` |
+| Scorurile | `cd data/team4 && python analysis/v2/metodologie_v2.py` | România 47,2, Bulgaria 55,0, Polonia 74,1 în `analysis/v2/rezultate_v2.json` |
 | Teste, EDA, ML, NLP, 31 de țări, validitate, accesibilitate | `bash data/team4/run_all.sh` | rezultatele în `data/team4/analysis/*/` |
 | Aplicația | `python -m http.server 8765 --bind 127.0.0.1`, apoi deschideți http://127.0.0.1:8765/ | pagina Analiză (`pages/analiza.html`) arată analiza cu toate graficele |
 
@@ -413,7 +413,7 @@ Am testat cu Python 3.12.10 pe Windows 11; e nevoie de Python ≥ 3.9, iar pache
 |---|---|
 | Simulare Monte Carlo | Repetarea unui calcul de multe ori, cu intrări variate la întâmplare, ca să vedem cât se mișcă rezultatul |
 | Interval de 90% | Domeniul în care cade rezultatul în 90% dintre rulările simulate |
-| Indice Sobol | Ponderea din variația scorului care vine dintr-o sursă, de exemplu ponderile; 0,90 înseamnă 90% |
+| Indice Sobol | Ponderea din variația scorului care vine dintr-o sursă, de exemplu ponderile; 0,81 înseamnă 81% |
 | Valoare Shapley | Câștigul mediu adus de o propunere peste toate ordinile în care ar putea fi adoptate propunerile |
 | Valoare p, corecția Holm, post-hoc | Probabilitatea unui rezultat cel puțin la fel de puternic din întâmplare; o ajustare care face fiecare test mai strict când se rulează mai multe; o ipoteză formulată după ce au fost văzute datele |
 | IÎ (interval de încredere) | Domeniul valorilor compatibile cu datele, aici la 95% |

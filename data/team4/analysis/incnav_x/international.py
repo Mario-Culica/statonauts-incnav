@@ -2,8 +2,8 @@
 
 Keeps four levels clearly separate:
   1. automatic screening: the 31 EU/EEA countries (from the existing analysis in tari/), plus a new NON-EU screening (Ukraine, Serbia, Republic of Moldova);
-  2. full national audit: only Romania (human + AI coding), Bulgaria and Poland (preliminary, AI-assisted);
-  3. human validation: not started (lab);
+  2. full national audit: Romania, Bulgaria and Poland (AI-assisted coding, then coded blind by two team members and adjudicated, 8–9 Dec 2026);
+  3. human validation: done for the codes (two team members, blind, adjudicated 8–9 Dec 2026); not done for the non-EU screening;
   4. external validation: not started (IGI, INS, expert).
 The non-EU screening tests independence from Eurostat: the reference is UNHCR (annual), and the national portals are queried with fixed searches in the
 national language (Ukrainian, Serbian). The absence of a result does not mean the statistic does not exist: it only means the protocol did not find it.
@@ -65,8 +65,8 @@ def redact(o):
 
 def main():
     stamp = datetime.datetime.now().strftime("%Y-%m-%dT%H%M"); arch = os.path.join(core.RESULTS, "cautare_non_UE", stamp); os.makedirs(core.L(arch), exist_ok=True)
-    out = {"niveluri": {"screening automat": "31 de țări UE/SEE + 3 non-UE", "audit național complet": "România; Bulgaria și Polonia preliminar (AI-assisted)",
-                        "validare umană": "neîncepută", "validare externă": "neîncepută"}, "non_UE": {}}
+    out = {"niveluri": {"screening automat": "31 de țări UE/SEE + 3 non-UE", "audit național complet": "România, Bulgaria și Polonia (asistat de AI, codat orb de doi oameni, adjudecat 8–9.12.2026)",
+                        "validare umană": "făcută pentru coduri (doi membri ai echipei, orb, adjudecat); nefăcută pentru screening-ul non-UE", "validare externă": "neîncepută"}, "non_UE": {}}
     ref = unhcr_reference()
     for c, cfg in NONEU.items():
         x = {"tara": cfg["nume"], "portal": cfg["portal"], "limba": cfg["limba"], "referinta_UNHCR": ref.get(c)}

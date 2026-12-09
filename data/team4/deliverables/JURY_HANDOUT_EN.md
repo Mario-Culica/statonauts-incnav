@@ -12,14 +12,14 @@ This handout goes with our live presentation. It tells the story behind the proj
 
 **What we found in Romania.** The data exist. Romanian institutions produce them and send them to Eurostat every month. But much of what reaches Brussels does not reach the Romanian public.
 
-- **A national score of 45.8 out of 100, in the IncNav band "low"** (90% interval 29.8–66.3).
+- **A national score of 47.2 out of 100, in the IncNav band "low"** (90% interval 31.3–67.6).
 - **National channels score 49, while Eurostat and UNHCR score 66 on the same statistics.** The gap is in dissemination, not in production.
 - **Pending asylum cases are sent to Eurostat by the immigration authority (IGI) but not published nationally.** The open asylum file is structured and monthly, but in 20 of 22 months it silently covers Ukrainian citizens only. Nothing in its title or metadata says so.
 - **34 of the 42 non-zero cells of that file are groups of 1–4 people, unrounded.** More data is not always better: we flag this as a protection risk, and it never adds to the score.
 
 **Our one-sentence answer:** *the data exist, but they cannot be seen*. Hence the project's tagline, "Data that make people visible".
 
-**What we propose.** Eighteen concrete publication steps, each naming who acts and through which instrument. Most only publish what the state already sends to Eurostat. The first twelve take Romania from 45.8 to 87.0, and all eighteen to 100, without collecting anything new and without counting anyone twice.
+**What we propose.** Eighteen concrete publication steps, each naming who acts and through which instrument. Most only publish what the state already sends to Eurostat. The first twelve take Romania from 47.2 to 84.6, and all eighteen to 100, without collecting anything new and without counting anyone twice.
 
 ## 2. How we designed the indicators
 
@@ -28,20 +28,20 @@ This handout goes with our live presentation. It tells the story behind the proj
 | Word in the definition | Our component | Romania |
 |---|---|---|
 | accessible: is it published at all? | D1 Availability | 83.3 |
-| accessible: can it be reused? | D2 Format and licence | 18.9 |
+| accessible: can it be reused? | D2 Format and licence | 18.8 |
 | accessible: can people find it? | D7 Findability | 70.0 |
 | documented | D5 Metadata: present **and correct** | 58.3 |
 | (our addition) | D6 Coherence with Eurostat | 33.3 |
 | timely | D3 Timeliness | 33.3 |
-| appropriately disaggregated | D4 Disaggregation | 14.4 |
+| appropriately disaggregated | D4 Disaggregation | 15.0 |
 | confidentiality-protected | a do-no-harm flag, outside the score | flag |
 
 **Three indicators answer the organisers' three questions.**
-- **I1 Availability and findability** (D1, D7) = **76.7**. Can people find the statistics?
-- **I2 Open, documented format** (D2, D5, D6) = **36.8**. Are they in an accessible, open format?
-- **I3 Timeliness and detail** (D3, D4) = **23.9**. How often are they updated, and how detailed are they?
+- **I1 Availability and findability** (D1, D7) = **77.5**. Can people find the statistics?
+- **I2 Open, documented format** (D2, D5, D6) = **39.6**. Are they in an accessible, open format?
+- **I3 Timeliness and detail** (D3, D4) = **24.4**. How often are they updated, and how detailed are they?
 
-The score is the mean of the three: (76.7 + 36.8 + 23.9) / 3 = **45.8**.
+The score is the mean of the three: (77.5 + 39.6 + 24.4) / 3 = **47.2**.
 
 **What we measure.** Six core statistics taken from the UN recommendations EGRISS published for refugee statistics (IRRS) and for statelessness statistics (IROSS):
 - S1 asylum applications;
@@ -64,14 +64,14 @@ S7, internally displaced persons, counts only where a country has them.
 - **Rejected, each with a stated reason:** counting portal datasets, estimating hidden populations, using Ukrainian citizenship as a proxy for protection status, expert ratings, and search-rank metrics.
 
 **How sure we are.**
-- **What drives the uncertainty.** We recomputed the score 20,000 times with different weights, thresholds and partial codes. About 90% of the uncertainty comes from how the three indicators are weighted, which is a value choice, not the evidence.
-- **The category.** Romania stays below 50 in two runs out of three (P(score ≥ 50) = 0.34). Less forgiving averages also keep it "low": 40.7 with the geometric mean, 34.8 with the Mazziotta–Pareto index.
-- **The two unknown codes** move the score only between 44.0 and 47.7.
+- **What drives the uncertainty.** We recomputed the score 20,000 times with different weights, thresholds and partial codes. About 80% of the uncertainty comes from how the three indicators are weighted, which is a value choice, not the evidence.
+- **The category.** Romania stays below 50 in two runs out of three (P(score ≥ 50) = 0.38). Less forgiving averages also keep it "low": 42.1 with the geometric mean, 36.6 with the Mazziotta–Pareto index.
+- **The six unknown codes** move the score between 42.1 and 55.4.
 
 **Who checked the codes.**
 - **A person checked the D1–D7 coding.** On 6 December 2026 a team member re-coded the 42 D1–D7 codes for Romania without seeing ours. Agreement was 71% (Cohen's κ 0.63). A second team member then coded the same codes blind: the two people agree on 71.4% (κ 0.65).
 - **The disagreements were settled at the source.** Of the 12, our AI-assisted code was right 9 times, and the person found the one error that mattered: the IGI statistics page does link to its open data. Correcting it raised Romania from 42.5 to 45.8.
-- **What is not yet checked by a person:** the per-statistic codes and the Bulgaria and Poland codes.
+- **What two people checked:** all codes, blind, with moderate agreement (κ 0.49–0.65); every disagreement was adjudicated at the source on 8 December 2026.
 
 ## 3. What the application is, and who it helps
 
@@ -95,7 +95,7 @@ The application is a set of web pages that opens in any browser. It needs no acc
 The menu groups the pages under **Results**, **Tools**, **Evidence** and **Method**. In the live demo we follow the route marked ★. The other pages are there for questions.
 
 ### ★ Home (`index.html`)
-- **What it shows:** the project's question, "The data exist. But can they be seen?", answered with two numbers: Romania's score (45.8) and the channel gap (national 49 against international 66).
+- **What it shows:** the project's question, "The data exist. But can they be seen?", answered with two numbers: Romania's score (47.2) and the channel gap (national 49 against international 66).
 - **What to look at:** the two numbers, then the three paths: explore the data, see the analysis, or go to the page for the jury.
 - **Why it matters:** the whole finding fits on one screen.
 
@@ -119,7 +119,7 @@ The menu groups the pages under **Results**, **Tools**, **Evidence** and **Metho
 - **Why it matters:** it is what a statistical office would put on a desk.
 
 #### ★ Proposals (`pages/politici.html`)
-- **What it shows:** 18 publication steps, each with who acts, the instrument, the decision it enables and who gains. The path runs from 45.8 to 87.0 after 12 steps and 100 after 18.
+- **What it shows:** 18 publication steps, each with who acts, the instrument, the decision it enables and who gains. The path runs from 47.2 to 84.6 after 12 steps and 100 after 18.
 - **What to look at:** each proposal's contribution (its Shapley value: its average effect over every possible order of applying the proposals), and the fact that direct links from the IGI page are already in place, so that proposal adds 0.
 - **Why it matters:** the project ends in actions with an owner, not in a ranking.
 
@@ -202,8 +202,8 @@ The menu groups the pages under **Results**, **Tools**, **Evidence** and **Metho
 - **Why it matters:** protecting people behind small numbers counts as protection, never as a gap.
 
 #### International pilot (`pages/pilot.html`)
-- **What it shows:** the same rules applied to Bulgaria (43.0) and Poland (68.3). Poland is above both; Romania and Bulgaria cannot be ranked against each other.
-- **What to keep in mind:** these codes are preliminary and AI-assisted.
+- **What it shows:** the same rules applied to Bulgaria (55.0) and Poland (74.1). Poland is above both; Bulgaria is ahead of Romania, but not firmly.
+- **What to keep in mind:** these codes are AI-assisted, checked blind by two people and adjudicated.
 
 #### For the jury (`pages/juriu.html`)
 - **What it shows:** every question of the official scoring sheet, in its order, with our answer and a link to where it can be checked.
@@ -216,11 +216,11 @@ The menu groups the pages under **Results**, **Tools**, **Evidence** and **Metho
 
 | Minutes | Page | The point to make |
 |---|---|---|
-| 0–1 | Home | The data exist but cannot be seen: 45.8 and the 49 vs 66 gap |
+| 0–1 | Home | The data exist but cannot be seen: 47.2 and the 49 vs 66 gap |
 | 1–3 | Methodology | One component per word of the official definition; three indicators; four rules |
 | 3–5 | Statonauts Lab | Take the score apart; move the weights; the category is likely "low", not certain |
 | 5–6 | Sources → Reproduction | Every code has evidence, and the jury can recompute everything |
-| 6–8 | Proposals | 18 steps with owners; 45.8 → 87.0 after 12, mostly by publishing what Eurostat already receives |
+| 6–8 | Proposals | 18 steps with owners; 47.2 → 84.6 after 12, mostly by publishing what Eurostat already receives |
 | 8–9 | Score a country | The method scales: any country in the browser |
 | 9–10 | AI Assistant, Human Validation Lab | How AI was used, and how a person checked it |
 
@@ -236,15 +236,15 @@ The menu groups the pages under **Results**, **Tools**, **Evidence** and **Metho
 
 | Figure | Value |
 |---|---|
-| Romania, dimension score | **45.8 / 100, "low"** (90% interval 29.8–66.3; P(≥ 50) = 0.34) |
-| Indicators | I1 76.7 · I2 36.8 · I3 23.9 |
+| Romania, dimension score | **47.2 / 100, "low"** (90% interval 31.3–67.6; P(≥ 50) = 0.38) |
+| Indicators | I1 77.5 · I2 39.6 · I3 24.4 |
 | Channel diagnostic | national 49 vs international 66 |
-| Other countries (preliminary) | Bulgaria 43.0 · Poland 68.3 |
-| Policy path | 87.0 after 12 proposals · 93.4 after 14 · 100 after 18 |
+| Other countries | Bulgaria 55.0 · Poland 74.1 |
+| Policy path | 84.6 after 12 proposals · 92.9 after 14 · 100 after 18 |
 | Evidence | 333 records, each with URL, access date and status |
 | Human check of the D1–D7 coding | 42 items, 71% agreement, κ 0.63; one error corrected (42.5 → 45.8) |
 | Agreement between two blind human coders | D1–D7 71.4% (κ 0.65); per-statistic checks 55.6% (κ 0.50); pilot codes 56.0% (κ 0.49); 82 disagreements to adjudicate |
 | Small cells | 34 of 42 non-zero cells in the open asylum file are 1–4 people (protection flag) |
-| Uncertainty | about 90% from the indicator weights; the unknown codes move the score only between 44.0 and 47.7 |
+| Uncertainty | about 80% from the indicator weights; the unknown codes move the score only between 42.1 and 55.4 |
 
 *Statonauts (Team 4) · UNHCR Datathon 2026 · Repository: github.com/razvanalecse/statonauts-incnav (public)*

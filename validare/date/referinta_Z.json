@@ -33,15 +33,15 @@
  },
  "Z-BG-S3": {
   "cod_ai": "produsă (există la Eurostat sau într-o sursă oficială)",
-  "stare_ai": "produs_nepublicat"
+  "stare_ai": "publicat"
  },
  "Z-BG-S4": {
   "cod_ai": "dovezi insuficiente",
   "stare_ai": "nepublicat_productie_neverificata"
  },
  "Z-BG-S5": {
-  "cod_ai": "dovezi insuficiente",
-  "stare_ai": "nepublicat_productie_neverificata"
+  "cod_ai": "produsă (există la Eurostat sau într-o sursă oficială)",
+  "stare_ai": "publicat"
  },
  "Z-BG-S6": {
   "cod_ai": "produsă (există la Eurostat sau într-o sursă oficială)",
@@ -57,7 +57,7 @@
  },
  "Z-PL-S3": {
   "cod_ai": "produsă (există la Eurostat sau într-o sursă oficială)",
-  "stare_ai": "produs_nepublicat"
+  "stare_ai": "publicat"
  },
  "Z-PL-S4": {
   "cod_ai": "produsă (există la Eurostat sau într-o sursă oficială)",

@@ -93,7 +93,7 @@ def system_graph(c="RO"):
         flows.append({"de_la": "baza IGI (registrul de azil și imigrare)", "la": "Eurostat", "statistica": s, "exista": True, "sursa": "Reg. 862/2007; seriile Eurostat RO"})
         nat = st[s].get("p")
         flows.append({"de_la": "baza IGI (registrul de azil și imigrare)", "la": "data.gov.ro" if st[s].get("f") else "igi.mai.gov.ro", "statistica": s, "exista": bool(nat),
-                      "acoperire": st[s].get("cov", 1) if nat else 0})
+                      "acoperire": core.covv(st[s]) if nat else 0})
     flows.append({"de_la": "INS", "la": "INS (recensământ, Tempo)", "statistica": "S6", "exista": bool(st["S6"].get("p"))})
     flows.append({"de_la": "INS", "la": "Eurostat", "statistica": "S6", "exista": True})
     for f in flows:

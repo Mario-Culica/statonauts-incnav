@@ -7,8 +7,8 @@ Ghidul urmează fișa oficială de evaluare rând cu rând. Pentru fiecare într
 Toate rezultatele sunt un **test exploratoriu al indicatorilor și al metodei**. Nu sunt o evaluare IncNav oficială, o clasificare sau un clasament al vreunei țări.
 
 **Pe scurt.**
-- **România:** 45,8 / 100, „scăzut” (interval 90% 29,8–66,3; P(≥ 50) = 0,34).
-- **Trei indicatori:** I1 Disponibilitate și găsibilitate 76,7 · I2 Format deschis și documentat 36,8 · I3 Actualitate și detaliu 23,9.
+- **România:** 47,2 / 100, „scăzut” (interval 90% 31,3–67,6; P(≥ 50) = 0,38).
+- **Trei indicatori:** I1 Disponibilitate și găsibilitate 77,5 · I2 Format deschis și documentat 39,6 · I3 Actualitate și detaliu 24,4.
 - **Metodologia:** v2.2. Versiunile anterioare sunt păstrate și documentate: v1 49,8, v2 45,7, v2.1 43,7. v2.2 ponderează fiecare publicare cu partea din populație pe care o acoperă: foaia structurată de azil a României acoperă 38,5% din solicitanți, iar foaia de protecție temporară numără permise, nu stocul.
 - **Rezultatul:** datele există și sunt transmise la Eurostat, dar acasă sunt publicate târziu, pe bucăți și cu puține defalcări.
 
@@ -32,7 +32,7 @@ Toate rezultatele sunt un **test exploratoriu al indicatorilor și al metodei**.
 | Scorarea și pragurile justificate | codebook §0–3 și auditul metodologic §2 |
 | Concepte conforme EGRISS | populațiile urmează IRRS și IROSS; cetățenia nu e folosită niciodată ca statut de protecție |
 | Do no harm | semnalul pentru celulele mici; suprimarea justificată nu e penalizată; numele redactate în analiza de text |
-| Aplicabil în contexte diferite | aceleași reguli aplicate Bulgariei și Poloniei (preliminar); protocol pentru o țară nouă; limitele din afara UE declarate |
+| Aplicabil în contexte diferite | aceleași reguli aplicate Bulgariei și Poloniei (coduri adjudecate); protocol pentru o țară nouă; limitele din afara UE declarate |
 
 ## 2. Fișa de evaluare, întrebare cu întrebare
 
@@ -49,18 +49,18 @@ Toate rezultatele sunt un **test exploratoriu al indicatorilor și al metodei**.
 |---|---|---|---|
 | Sunt explicite definițiile, numărătorul/numitorul sau regulile de codare? | fișa (tabelul de calcul); codebook §0; auditul metodologic §1–2; fișele de codare | fiecare componentă are o formulă, un numitor (6 statistici sau 7 unde există IDP; 6 locuri fixe de coerență), o pondere de acoperire a populației și o regulă de aplicabilitate. O taxonomie cu 9 stări separă „nu se aplică”, „produs, dar nepublicat”, „suprimat după regulă”, „necunoscut” și altele. | v2.2 e a patra versiune; fiecare schimbare e înregistrată cu testul sau scenariul adversarial care a declanșat-o, iar toate versiunile sunt păstrate |
 | Sunt explorate și evaluate critic abordări inovatoare și surse alternative de date deschise? | pilotul §4–6 (EDA, învățare automată, analiză de text); auditul metodologic §6 (benchmark); pagina de metodologie din aplicație | benchmark-ul injectează defecte în serii Eurostat reale. Regulile noastre: F1 0,98 cu o referință externă, 0,79 fără, față de 0,12–0,32 pentru verificările doar de disponibilitate, volum sau actualitate. Sursele alternative includ dashboard-ul UNHCR, SEIS, UNHCR Microdata Library (16 seturi de anchetă despre România cu acces licențiat, niciunul național), API-urile portalurilor, ANOFM, Ministerul Educației și DGASPC. | un set de test independent (Bulgaria, Polonia, 3 seed-uri, 3 niveluri de zgomot, scenarii noi; reguli înghețate): F1 0,98–0,99, alarme false 0–0,05 cu regula lunară v2.2 aleasă pe setul de dezvoltare; ambele seturi sunt construite de noi din serii reale |
-| Sunt justificate clasificările și regulile de scorare? | auditul metodologic §2–3 și §5 | demonstrații analitice pentru mărginire, monotonie, invarianța la duplicate, limitele necunoscutelor și rezistența la manipulare, cu contraexemple unde variantele eșuează; 17 din 17 teste automate de proprietăți trec, inclusiv un scenariu adversarial de acoperire. Numitorul condițional respins strică monotonia pe date reale (Bulgaria 53,7 → 51,2). Polonia rămâne prima la orice regulă; România și Bulgaria își schimbă locul (România peste la media aritmetică, sub la celelalte trei), ceea ce confirmă că nu se pot ordona. | categoriile 25/50/75 și pragurile de întârziere pe periodicitate sunt convenții (Sobol: pragurile explică 0% din varianță) |
+| Sunt justificate clasificările și regulile de scorare? | auditul metodologic §2–3 și §5 | demonstrații analitice pentru mărginire, monotonie, invarianța la duplicate, limitele necunoscutelor și rezistența la manipulare, cu contraexemple unde variantele eșuează; 17 din 17 teste automate de proprietăți trec, inclusiv un scenariu adversarial de acoperire. Numitorul condițional respins strică monotonia pe date reale (Bulgaria 58,2 → 57,8). Polonia rămâne prima la orice regulă; România și Bulgaria își schimbă locul (România peste la media aritmetică, sub la celelalte trei), ceea ce confirmă că nu se pot ordona. | categoriile 25/50/75 și pragurile de întârziere pe periodicitate sunt convenții (Sobol: pragurile explică 0% din varianță) |
 | Sunt aplicate corect recomandările EGRISS (de ex. IRRS/ISRS) și alte standarde statistice relevante? | codebook §4; justificarea | populațiile IRRS și IROSS; stoc, flux și cumulat separate; periodicitățile cerute (Reg. 862/2007, 2020/851) cu praguri de întârziere pe periodicitate; IDP (S7) adăugați unde se aplică; elementele de deschidere ODIN; coerența ESS | „cetățenia nu se aplică protecției temporare” e judecata noastră |
-| Sunt recunoscute și tratate transparent lipsurile de date, dovezile lipsă și incertitudinea? | fișa („Limite”); auditul metodologic §3–5, §10–11 | necunoscut ≠ 0 (mijlocul 0,5, cu limitele 44,0–47,7); interval Monte Carlo; diferențe pereche între țări pe scenarii comune; Sobol: ponderile explică 66–90% din varianță, alegerea statisticilor 9–32%; elementele deschise listate | **fiabilitatea între codori nu e încă stabilită**: codarea de către două persoane e pregătită în Validation Lab, dar nefăcută |
+| Sunt recunoscute și tratate transparent lipsurile de date, dovezile lipsă și incertitudinea? | fișa („Limite”); auditul metodologic §3–5, §10–11 | necunoscut ≠ 0 (mijlocul 0,5, cu limitele 42,1–55,4); interval Monte Carlo; diferențe pereche între țări pe scenarii comune; Sobol: ponderile explică 75–81% din varianță pentru România și Polonia (la Bulgaria, codurile necunoscute explică 74%), alegerea statisticilor 2–6%; elementele deschise listate | **fiabilitatea între codori e doar moderată** (κ 0,49–0,65; toate dezacordurile adjudecate) |
 | Sunt recunoscute problemele de protecție și confidențialitate? | codebook (semnalul de protecție); pilotul (H5) | un semnal de risc contextual (celule mici × granularitate × combinații sensibile × diferențiere). Pentru România, 81% din celulele nenule ale foii de azil au 1–4 persoane, într-un tabel lunar cetățenie × sex × vârstă, deci semnalul e ridicat. Suprimarea justificată nu e penalizată (test de proprietate). | pragul 5 e o convenție, nu un standard universal; semnalul e în afara scorului |
-| Evită echipa afirmațiile care depășesc dovezile? | raportul de audit (afirmațiile retrase); pilotul §8; auditul metodologic §10–11 | afirmațiile retrase sunt listate. Testele post-hoc sunt etichetate ca atare. Codarea asistată de AI e etichetată mereu. Bulgaria și Polonia sunt preliminare. | codurile v2 pe statistică sunt extrageri asistate de AI, neverificate încă de oameni |
+| Evită echipa afirmațiile care depășesc dovezile? | raportul de audit (afirmațiile retrase); pilotul §8; auditul metodologic §10–11 | afirmațiile retrase sunt listate. Testele post-hoc sunt etichetate ca atare. Codarea asistată de AI e etichetată mereu. Toate codurile au fost verificate orb de doi oameni și adjudecate. | acordul dintre cei doi oameni e doar moderat (κ 0,49–0,65) |
 
 ### 3. Reproductibilitate și scalabilitate (20%)
 
 | Întrebarea oficială | Unde e acoperită | Dovezi | Limita pe care o declarăm |
 |---|---|---|---|
 | Sunt disponibile dovezi potrivite? | registrul de dovezi; pilotul §0b | fiecare cifră duce la o sursă publică, cu URL, dată, stare HTTP și SHA-256; 93 de fișiere ale proiectului au amprente verificate în browser | licența tabelului de recensământ INS e neverificată |
-| Poate abordarea să fie aplicată rezonabil în alte țări? | partea 7 (Bulgaria și Polonia; ghidul pentru o țară nouă); auditul metodologic §6 | aceleași reguli dau Bulgariei 43,0 și Poloniei 68,3. Diferențe pereche: Polonia e peste ambele (P = 1,00); România și Bulgaria nu sunt ordonate (România − Bulgaria +2,8, interval 90% de la −10,3 la 18,6); circa 2,5–4 ore pe țară pentru un codor; ce se poate automatiza e listat | piloții sunt asistați de AI și preliminari; în afara UE, verificarea de coerență are nevoie de altă referință externă (UNHCR Refugee Data Finder) |
+| Poate abordarea să fie aplicată rezonabil în alte țări? | partea 7 (Bulgaria și Polonia; ghidul pentru o țară nouă); auditul metodologic §6 | aceleași reguli dau Bulgariei 55,0 și Poloniei 74,1. Diferențe pereche: Polonia e peste ambele (P = 1,00); Bulgaria e înaintea României, dar nu sigur (România − Bulgaria −7,5, interval 90% de la −17,6 la 5,4; P = 0,16 ca România să fie mai sus); circa 2,5–4 ore pe țară pentru un codor; ce se poate automatiza e listat | piloții sunt asistați de AI, verificați de doi oameni, cu acord moderat (κ 0,49); în afara UE, verificarea de coerență are nevoie de altă referință externă (UNHCR Refugee Data Finder) |
 | Sunt documentația, codul și pașii suficienți pentru ca alt analist să reproducă rezultatul? | partea 4; pagina de reproducere în browser | motoarele Python și browser dau rezultate identice (verificat automat); fișele de codare v2.2; rularea dintr-o clonă nouă testată; IncNav-X reprodus pe o copie curată (35/35 teste) | testat doar pe Windows; repository-ul devine public la predare |
 
 ### 4. Claritate și prezentare (20%)
@@ -68,7 +68,7 @@ Toate rezultatele sunt un **test exploratoriu al indicatorilor și al metodei**.
 | Întrebarea oficială | Unde e acoperită | Dovezi | Limita pe care o declarăm |
 |---|---|---|---|
 | E comunicată munca clar și convingător în timpul disponibil? | partea 5, cu note pentru vorbitor | 25 de slide-uri cronometrate la 12:34: un număr, un motiv, trei rezultate, metoda, validarea, transferul, ce pot face instituțiile | circa 2,5 minute de rezervă; de repetat cu cronometrul |
-| E clară narațiunea prezentării, iar vizualizările sunt eficiente? | slide-urile; aplicația interactivă | un mesaj pe slide; harta, graficul IGI vs Eurostat pe 22 de luni, un simulator de la 45,8 la 100 cu 18 propuneri, fiecare cu cine acționează | metoda s-a schimbat târziu (v2.2 pe 1 decembrie), iar un slide explică de ce |
+| E clară narațiunea prezentării, iar vizualizările sunt eficiente? | slide-urile; aplicația interactivă | un mesaj pe slide; harta, graficul IGI vs Eurostat pe 22 de luni, un simulator de la 47,2 la 100 cu 18 propuneri, fiecare cu cine acționează | metoda s-a schimbat târziu (v2.2 pe 1 decembrie), iar un slide explică de ce |
 
 ### Bonus (max. +5): extinderea la alte dimensiuni
 
@@ -88,8 +88,8 @@ Toate rezultatele sunt un **test exploratoriu al indicatorilor și al metodei**.
 - Totul e public, amprentat și reproductibil în browser.
 
 **Puncte slabe.**
-- Validarea codării de către două persoane nu e încă făcută.
-- Codurile v2 pe statistică și piloții Bulgaria și Polonia sunt asistați de AI și preliminari.
+- Codarea de către două persoane are un acord doar moderat (κ 0,49–0,65); șase coduri ale României au rămas necunoscute după adjudecare.
+- Codurile v2 pe statistică și piloții Bulgaria și Polonia sunt asistați de AI, verificați orb de doi oameni și adjudecați; acordul e moderat.
 - Ponderile și pragurile sunt normative.
 - Metoda a fost revizuită de trei ori în ultimele zile, din motive documentate; toate versiunile sunt păstrate și etichetate.
 
@@ -121,9 +121,9 @@ Pentru fiecare subcriteriu, tabelul dă:
 | 2a · reguli explicite | „penalizările imbricate numără de două ori” | auditul §2.1: structura ierarhică, tabelul defect → componentă; alternativa condițională eșuează la monotonie | — | răspuns dat |
 | 2b · abordări inovatoare | „benchmark-ul e făcut de voi” | set de test independent, cu reguli înghețate; limite declarate | un benchmark pe defecte reale găsite independent | răspuns parțial |
 | 2c · scorare justificată | „pragurile sunt arbitrare” | praguri pe periodicitate; Sobol 0% pentru praguri | — | convenții, declarate |
-| 2c · scorare justificată | „ponderile sunt arbitrare” | ponderile explică 66–90% din varianță; Polonia prima sub 4 reguli | — | declarat |
+| 2c · scorare justificată | „ponderile sunt arbitrare” | ponderile explică 75–81% din varianță (România, Polonia); Polonia prima sub 4 reguli | — | declarat |
 | 2d · standardele EGRISS | „cetățenia nu se aplică protecției temporare e o judecată” | declarat ca judecata noastră | revizuirea unui expert | deschis |
-| 2e · incertitudinea | **„nicio fiabilitate între codori”** | două persoane au codat orb sarcinile E, V și P: κ 0,65, 0,50 și 0,49 (`validare/rezultate/RAPORT_VALIDARE.md`) | **adjudecarea celor 82 de dezacorduri** | **parțial închis: acordul e măsurat, adjudecarea e deschisă** |
+| 2e · incertitudinea | **„nicio fiabilitate între codori”** | două persoane au codat orb sarcinile E, V și P: κ 0,65, 0,50 și 0,49 (`validare/rezultate/RAPORT_VALIDARE.md`) | un codor extern | **închis: acordul e măsurat (moderat), toate cele 82 de dezacorduri adjudecate pe 8 dec. 2026** |
 | 2f · confidențialitatea | „pragul 5 nu e un standard” | semnal contextual cu 4 factori; suprimarea justificată nu e penalizată | — | răspuns dat |
 | 2g · afirmații vs dovezi | „codare asistată de AI” | etichetată peste tot; niciodată prezentată ca umană | sarcinile umane V, E, P | deschis |
 | 3a · dovezi | „licențele de recensământ INS și GUS neverificate” | tratate ca necunoscute, cu limite | verificarea site-urilor INS și GUS (10 minute) | deschis |
@@ -131,5 +131,5 @@ Pentru fiecare subcriteriu, tabelul dă:
 | 3b · alte țări | „în afara UE nu există referința Eurostat” | periodicitate implicită în afara UE; referința UNHCR | un pilot în afara UE | deschis |
 | 3c · reproductibil | „doar Windows; repository privat” | reproducere în browser; rezultate identice Python și JS | repository-ul făcut public; o rulare pe Linux | deschis (utilizatorul, la predare) |
 | 4a · clar în timpul dat | „prea multe numere” | un număr principal, un interval, un traseu | repetiție cu cifrele v2.2 | deschis (echipa) |
-| 4b · narațiune și vizualizări | „cifra principală a coborât de la 43,7 la 35,5, apoi a urcat la 42,5, apoi la 45,8 după verificarea umană din 6 decembrie” | un slide explică corectura | repetiție | deschis (echipa) |
+| 4b · narațiune și vizualizări | „cifra principală a coborât de la 43,7 la 35,5, apoi a urcat la 42,5, apoi la 45,8 după verificarea umană din 6 decembrie și la 47,2 după adjudecarea completă din 8–9 decembrie” | un slide explică corectura | repetiție | deschis (echipa) |
 | Bonus | „Participation necalculat” | declarat: nicio înregistrare colectată | — | declarat |

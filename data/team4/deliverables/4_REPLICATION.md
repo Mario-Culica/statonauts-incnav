@@ -39,7 +39,7 @@ The first run of `run_all.sh` creates `analysis/.venv` with the pinned packages 
 
 ### A.2 What you should get
 
-In `analysis/v2/rezultate_v2.json` you should find Romania **45.8** (90% interval 29.8–66.3, P(≥ 50) = 0.34; unknowns bounded 44.0–47.7), Bulgaria 43.0 and Poland 68.3. The policy path reaches 87.0 after 12 proposals, 93.4 after 14 and 100 after 18.
+In `analysis/v2/rezultate_v2.json` you should find Romania **47.2** (90% interval 31.3–67.6, P(≥ 50) = 0.38; unknowns bounded 42.1–55.4), Bulgaria 55.0 and Poland 74.1. The policy path reaches 84.6 after 12 proposals, 92.9 after 14 and 100 after 18.
 
 The scripts run in this order, and each writes its results to its own folder:
 
@@ -118,13 +118,13 @@ For each statistic, set `status` (published, produced_not_published, not_produce
 
 Then set `coverage_share`, the share of the statistic's population that the structured release covers: 1 if it covers everyone, 0.385 if the file covers only one citizenship (as for Romania S1, where the open file holds 1,122 of 2,915 applications), and 0 if it counts a different concept (Romania S5 counts permits issued, not the stock). If a separate release covers the full population, such as a PDF report or a press release, add a `full_release` row for it; in Romania, the asylum total appears in an IGI press release. Put the file and a one-line reason in `evidence`.
 
-**D1** = 100 × Σ max(coverage_share, 1 if a full release exists) / 6. Romania: 5 of 6 statistics have a release, so D1 = 83.3.
+**D1** = 100 × Σ max(coverage_share, 1 if a full release exists) / 6. Romania: 5 of 6 statistics have a release, but the coverage of S2 stayed unknown (0.5), so D1 = 4.5 / 6 = 75.0.
 
 ### Step 5: format and licence (D2)
 
 Code `structured` = 1 for CSV, XLSX, JSON or an API, and 0 for PDF or web text, because only the first can be read by software. Code `open_licence` = 1 for a declared open licence (CC BY, CC0, OGL) and 0 for none ("Copyright" counts as 0). Leave it blank if the licence cannot be established; a blank is scored 0.5, with bounds. In Romania the INS TEMPO licence could not be established, so it is blank.
 
-**D2** = 100 × Σ credit((structured + open_licence) / 2) / 6, where **credit(q) = max(coverage_share × q(statistic row), q(full_release row))**. The credit rule takes the better of the main release, weighted by the share of the population it covers, and a separate full release. D3 and D4 use the same rule. Romania: D2 = 18.9.
+**D2** = 100 × Σ credit((structured + open_licence) / 2) / 6, where **credit(q) = max(coverage_share × q(statistic row), q(full_release row))**. The credit rule takes the better of the main release, weighted by the share of the population it covers, and a separate full release. D3 and D4 use the same rule. Romania: D2 = 18.8.
 
 Steps 4 and 5 together take 30–60 minutes.
 
@@ -134,7 +134,7 @@ Steps 4 and 5 together take 30–60 minutes.
 
 Timeliness = 0.5 × lag score + 0.5 × regularity. The lag score is 1 up to D days, ⅔ up to 2D, ⅓ up to 3D and 0 beyond, with **D = 30 (monthly), 45 (quarterly), 90 (annual)**. The base delay grows with the periodicity because an annual statistic cannot reasonably be expected within a month. A statistic with no release in the window (lag blank, regularity 0) scores 0. **D3** = 100 × Σ credit(timeliness) / 6.
 
-Romania example: decisions (S2, quarterly) appeared about 105 days after the year, which is within 3 × 45 days, so the lag score is ⅓; they appeared in 1 of 8 quarters, so regularity is 0.125, and timeliness is 0.5 × ⅓ + 0.5 × 0.125 = 0.229. Romania's D3 is 33.3.
+Romania example: decisions (S2, quarterly) appeared about 105 days after the year, which is within 3 × 45 days, so the lag score is ⅓; they appeared in 1 of 8 quarters, so regularity is 0.125, and timeliness would be 0.5 × ⅓ + 0.5 × 0.125 = 0.229 (after the human adjudication, the lag, regularity and coverage of S2 stayed unknown, so S2 counts 0.5 × 0.5 = 0.25). Romania's D3 is 33.7.
 
 ### Step 7: disaggregation (D4) and the do-no-harm flag
 
@@ -148,7 +148,7 @@ For each published statistic, code the five breakdowns: `yes` or `protected` = 1
 | Sub-national location | NUTS 2/3 or equivalent | some regions or institutions | absent |
 | Disability | Washington Group short set or equivalent | any other disability variable | absent |
 
-**D4** = 100 × Σ credit(mean of the applicable breakdowns) / 6. Romania example: the asylum file has sex (1), age in non-standard classes (0.5) and nothing else, so its mean is 0.3, and because it covers 38.5% of applicants it earns 0.3 × 0.385 = 0.116. Romania's D4 is 14.4.
+**D4** = 100 × Σ credit(mean of the applicable breakdowns) / 6. Romania example: the asylum file has sex (1), age in non-standard classes (0.5) and nothing else, so its mean is 0.3, and because it covers 38.5% of applicants it earns 0.3 × 0.385 = 0.116. Romania's D4 is 15.0.
 
 The **do-no-harm flag** stays outside the score: raise it if any published non-zero cell has 1–4 persons without rounding, suppression or aggregation, and note it. A breakdown withheld for confidentiality is coded `protected` and is never penalised, so a country is never pushed to publish risky tables. In Romania 81% of the non-zero cells in the asylum file hold 1–4 persons, so the flag is raised.
 
@@ -172,7 +172,7 @@ A difference of at most 2% earns 1 point, at most 5% earns 0.5, and anything lar
 python analysis/v2/score_coding_sheet_v2.py <your_sheet>.csv
 ```
 
-The script prints D1–D7, I1–I3, the score, the category, and the bounds you get by setting every unknown to 0 or to 1. It also writes `<your_sheet>_scores.json`. The categories are the IncNav bands, used as conventions: very high ≥ 75, high 50–74.9, low 25–49.9, very low < 25. Components are rounded to one decimal (half up) before the indicators are computed. From unrounded components Romania's I2 would be 36.9 (I1 and I3 stay 76.7 and 23.9), and the score is 45.8 either way.
+The script prints D1–D7, I1–I3, the score, the category, and the bounds you get by setting every unknown to 0 or to 1. It also writes `<your_sheet>_scores.json`. The categories are the IncNav bands, used as conventions: very high ≥ 75, high 50–74.9, low 25–49.9, very low < 25. Components are rounded to one decimal (half up) before the indicators are computed. From unrounded components Romania's I3 would be 24.3 and the score 47.1 (I1 and I2 stay 77.5 and 39.6).
 
 **The coding sheet is the authority for the codes.** `metodologie_v2.py` reads `coding_sheet_v2_RO_BG_PL_ai_assisted.csv`, and where a code there differs from the value embedded in the script (for example after the human check), it uses the sheet and prints the change. To correct a code, edit the sheet and run the script again. To show the country in `pages/pilot.html`, add its block to `analysis/pilot/pilot_tari.json` and to the page's list.
 

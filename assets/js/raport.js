@@ -43,7 +43,7 @@
   // ---------- the options ----------
   var counties = M.counties.slice().sort(function (a, b) { return a.name.localeCompare(b.name, 'ro'); });
   $('#rbCounty').innerHTML = '<option value="">No county</option>' + counties.map(function (c) { return '<option value="' + c.key + '">' + esc(c.name) + '</option>'; }).join('');
-  var blocks = [['sum', 'The score and the 3 indicators', true], ['chan', 'Where the data reach the public (49 vs 66)', true], ['path', 'The path of the proposals (45.8 → 100)', true], ['county', 'The chosen county, all layers', true], ['plan', 'Your plan from the scenario studio', Object.keys(plan).length > 0]];
+  var blocks = [['sum', 'The score and the 3 indicators', true], ['chan', 'Where the data reach the public (49 vs 66)', true], ['path', 'The path of the proposals (47.2 → 100)', true], ['county', 'The chosen county, all layers', true], ['plan', 'Your plan from the scenario studio', Object.keys(plan).length > 0]];
   $('#rbBlocks').innerHTML = blocks.map(function (b) { return '<label><input type="checkbox" data-block="' + b[0] + '"' + (b[2] ? ' checked' : '') + '> ' + b[1] + '</label>'; }).join('') +
     '<div class="rb-k">Key figures</div>' + K.figures.map(function (f) { return '<label><input type="checkbox" data-fig="' + f.id + '"' + (picked.indexOf('fig:' + f.id) >= 0 || !picked.length && /asylum-applications-2025|temporary-protection-stock|stateless/.test(f.id) ? ' checked' : '') + '> ' + esc(tf(f, 'title')) + '</label>'; }).join('');
   // ---------- the brief ----------

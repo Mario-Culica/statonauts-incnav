@@ -74,7 +74,7 @@ Marcajul **[DE COMPLETAT]** indică secțiunile care așteaptă validarea umană
 8. **Knowledge Graph, Statistical Invisibility, Adversarial evaluation, User-centric retrieval, Digital twin, Continuous observatory:** `INCNAVX.md` §3–8.
 9. **Experimental design:** set de dezvoltare vs test; walk-forward; protocolul cu utilizatori; validarea umană (K, I, O, Q, V, E).
 10. **Romania case study:** foaia CA; protecția temporară; apatrizii.
-11. **International validation:** BG și PL (preliminar). [DE COMPLETAT: un context non-UE]
+11. **International validation:** BG și PL. [DE COMPLETAT: un context non-UE]
 12. **Results:** acordul dintre doi codori umani orbi: κ 0,65 (D1–D7), 0,50 (verificările pe statistică), 0,49 (codurile pilot); [DE COMPLETAT pentru U empiric]
 13. **Ablation studies, Sensitivity analysis:** `INCNAVX.md` §9; Sobol.
 14. **Ethical considerations:** do no harm; celulele mici; consimțământul în testul cu utilizatori; fără date personale.

@@ -4,12 +4,12 @@
   "planuri": 262144,
   "cu_P19_P20": 1048576,
   "S_min_max": [
-   45.79999923706055,
+   47.20000076293945,
    100.0
   ],
   "U_min_max": [
-   2.84,
-   88.0
+   6.37,
+   88.12
   ]
  },
  "shapley": [
@@ -17,8 +17,8 @@
    "interventie": 1,
    "nume": "Definiții și populație declarate corect (IGI)",
    "tip": "diseminare",
-   "Shapley_S": 2.78,
-   "Shapley_U": 33.05,
+   "Shapley_S": 1.85,
+   "Shapley_U": 22.87,
    "Shapley_risc": 0.0,
    "cost_ipotetic": 1.0
   },
@@ -26,17 +26,17 @@
    "interventie": 2,
    "nume": "Cererile de azil pentru toate cetățeniile, cu vârstă (IGI)",
    "tip": "diseminare",
-   "Shapley_S": 4.16,
-   "Shapley_U": 5.43,
-   "Shapley_risc": 7.12,
+   "Shapley_S": 4.0,
+   "Shapley_U": 6.38,
+   "Shapley_risc": 6.53,
    "cost_ipotetic": 1.0
   },
   {
    "interventie": 3,
    "nume": "Publicarea stocului de beneficiari de protecție internațională (IGI)",
    "tip": "diseminare",
-   "Shapley_S": 2.55,
-   "Shapley_U": 3.57,
+   "Shapley_S": 2.54,
+   "Shapley_U": 4.33,
    "Shapley_risc": 0.0,
    "cost_ipotetic": 1.0
   },
@@ -44,8 +44,8 @@
    "interventie": 4,
    "nume": "Publicarea cererilor în curs (IGI)",
    "tip": "diseminare",
-   "Shapley_S": 8.79,
-   "Shapley_U": 7.22,
+   "Shapley_S": 8.8,
+   "Shapley_U": 8.7,
    "Shapley_risc": 0.0,
    "cost_ipotetic": 1.0
   },
@@ -53,8 +53,8 @@
    "interventie": 5,
    "nume": "Stocul de protecție temporară ca date deschise, declarat stoc (IGI)",
    "tip": "diseminare",
-   "Shapley_S": 10.19,
-   "Shapley_U": 7.07,
+   "Shapley_S": 10.08,
+   "Shapley_U": 9.15,
    "Shapley_risc": 0.0,
    "cost_ipotetic": 1.0
   },
@@ -72,7 +72,7 @@
    "nume": "Calendar de publicare (IGI)",
    "tip": "diseminare",
    "Shapley_S": 3.33,
-   "Shapley_U": 7.11,
+   "Shapley_U": 8.02,
    "Shapley_risc": 0.0,
    "cost_ipotetic": 1.0
   },
@@ -80,7 +80,7 @@
    "interventie": 8,
    "nume": "Note metodologice (IGI)",
    "tip": "diseminare",
-   "Shapley_S": 1.86,
+   "Shapley_S": 1.85,
    "Shapley_U": 0.0,
    "Shapley_risc": 0.0,
    "cost_ipotetic": 1.0
@@ -89,17 +89,17 @@
    "interventie": 9,
    "nume": "Defalcare pe județ (IGI)",
    "tip": "tabulare nouă",
-   "Shapley_S": 2.12,
-   "Shapley_U": 2.16,
-   "Shapley_risc": 16.36,
+   "Shapley_S": 1.94,
+   "Shapley_U": 2.48,
+   "Shapley_risc": 15.0,
    "cost_ipotetic": 2.0
   },
   {
    "interventie": 10,
    "nume": "Apatrizii: licență și publicare la zi (INS)",
    "tip": "diseminare",
-   "Shapley_S": 1.85,
-   "Shapley_U": 4.02,
+   "Shapley_S": 1.84,
+   "Shapley_U": 4.93,
    "Shapley_risc": 0.0,
    "cost_ipotetic": 1.0
   },
@@ -107,8 +107,8 @@
    "interventie": 11,
    "nume": "Site stabil (IGI)",
    "tip": "diseminare",
-   "Shapley_S": 1.67,
-   "Shapley_U": 3.56,
+   "Shapley_S": 0.0,
+   "Shapley_U": 0.0,
    "Shapley_risc": 0.0,
    "cost_ipotetic": 1.0
   },
@@ -116,18 +116,18 @@
    "interventie": 12,
    "nume": "Defalcare pe dizabilitate (IGI)",
    "tip": "colectare nouă",
-   "Shapley_S": 2.81,
+   "Shapley_S": 2.64,
    "Shapley_U": 0.0,
-   "Shapley_risc": 16.36,
+   "Shapley_risc": 15.0,
    "cost_ipotetic": 4.0
   },
   {
    "interventie": 13,
    "nume": "Deciziile trimestriale, structurate, pe cetățenie (IGI)",
    "tip": "diseminare",
-   "Shapley_S": 5.94,
-   "Shapley_U": 6.34,
-   "Shapley_risc": 5.45,
+   "Shapley_S": 7.81,
+   "Shapley_U": 8.28,
+   "Shapley_risc": 5.0,
    "cost_ipotetic": 1.0
   },
   {
@@ -143,18 +143,18 @@
    "interventie": 15,
    "nume": "Toate tabelele pe sex și clase de vârstă (IGI)",
    "tip": "diseminare",
-   "Shapley_S": 3.0,
-   "Shapley_U": 2.44,
-   "Shapley_risc": 9.85,
+   "Shapley_S": 2.71,
+   "Shapley_U": 2.77,
+   "Shapley_risc": 9.03,
    "cost_ipotetic": 1.0
   },
   {
    "interventie": 16,
    "nume": "Cereri în curs și stocuri pe cetățenie (IGI)",
    "tip": "tabulare nouă",
-   "Shapley_S": 0.83,
-   "Shapley_U": 0.69,
-   "Shapley_risc": 0.0,
+   "Shapley_S": 1.11,
+   "Shapley_U": 0.97,
+   "Shapley_risc": 5.0,
    "cost_ipotetic": 2.0
   },
   {
@@ -180,7 +180,7 @@
    "nume": "Rezumate și metadate în ucraineană și engleză (IGI, INS)",
    "tip": "diseminare",
    "Shapley_S": 0.0,
-   "Shapley_U": 2.47,
+   "Shapley_U": 2.87,
    "Shapley_risc": 0.0,
    "cost_ipotetic": 1.0
   },
@@ -190,7 +190,7 @@
    "tip": "diseminare",
    "Shapley_S": 0.0,
    "Shapley_U": 0.0,
-   "Shapley_risc": -44.24,
+   "Shapley_risc": -43.89,
    "cost_ipotetic": 1.5
   }
  ],
@@ -200,7 +200,7 @@
     1,
     5
    ],
-   "interactiune_U": 7.69,
+   "interactiune_U": 5.709,
    "tip": "sinergie"
   },
   {
@@ -208,15 +208,7 @@
     1,
     4
    ],
-   "interactiune_U": 7.65,
-   "tip": "sinergie"
-  },
-  {
-   "pereche": [
-    1,
-    7
-   ],
-   "interactiune_U": 6.981,
+   "interactiune_U": 5.347,
    "tip": "sinergie"
   },
   {
@@ -224,7 +216,15 @@
     1,
     13
    ],
-   "interactiune_U": 6.86,
+   "interactiune_U": 5.138,
+   "tip": "sinergie"
+  },
+  {
+   "pereche": [
+    1,
+    7
+   ],
+   "interactiune_U": 4.626,
    "tip": "sinergie"
   },
   {
@@ -232,7 +232,7 @@
     1,
     2
    ],
-   "interactiune_U": 6.038,
+   "interactiune_U": 4.048,
    "tip": "sinergie"
   },
   {
@@ -240,7 +240,7 @@
     1,
     10
    ],
-   "interactiune_U": 4.463,
+   "interactiune_U": 3.119,
    "tip": "sinergie"
   },
   {
@@ -248,31 +248,7 @@
     1,
     3
    ],
-   "interactiune_U": 3.905,
-   "tip": "sinergie"
-  },
-  {
-   "pereche": [
-    1,
-    11
-   ],
-   "interactiune_U": 3.491,
-   "tip": "sinergie"
-  },
-  {
-   "pereche": [
-    1,
-    15
-   ],
-   "interactiune_U": 2.396,
-   "tip": "sinergie"
-  },
-  {
-   "pereche": [
-    1,
-    9
-   ],
-   "interactiune_U": 2.279,
+   "interactiune_U": 2.729,
    "tip": "sinergie"
   },
   {
@@ -280,7 +256,7 @@
     5,
     7
    ],
-   "interactiune_U": 1.508,
+   "interactiune_U": 1.903,
    "tip": "sinergie"
   },
   {
@@ -288,7 +264,31 @@
     4,
     7
    ],
-   "interactiune_U": 1.5,
+   "interactiune_U": 1.782,
+   "tip": "sinergie"
+  },
+  {
+   "pereche": [
+    7,
+    13
+   ],
+   "interactiune_U": 1.713,
+   "tip": "sinergie"
+  },
+  {
+   "pereche": [
+    1,
+    15
+   ],
+   "interactiune_U": 1.639,
+   "tip": "sinergie"
+  },
+  {
+   "pereche": [
+    1,
+    9
+   ],
+   "interactiune_U": 1.532,
    "tip": "sinergie"
   }
  ],
@@ -302,9 +302,9 @@
      5,
      13
     ],
-    "S": 71.9,
-    "U": 9.8,
-    "risc": 31.8,
+    "S": 74.3,
+    "U": 22.5,
+    "risc": 29.2,
     "cost": 4.0
    },
    "U": {
@@ -312,11 +312,11 @@
      1,
      4,
      5,
-     7
+     13
     ],
-    "S": 68.6,
-    "U": 33.8,
-    "risc": 9.1,
+    "S": 72.3,
+    "U": 38.0,
+    "risc": 16.7,
     "cost": 4.0
    }
   },
@@ -332,9 +332,9 @@
      13,
      15
     ],
-    "S": 84.2,
-    "U": 61.2,
-    "risc": 45.5,
+    "S": 85.6,
+    "U": 67.8,
+    "risc": 41.7,
     "cost": 8.0
    },
    "U": {
@@ -345,12 +345,12 @@
      5,
      7,
      10,
-     11,
-     13
+     13,
+     19
     ],
-    "S": 81.5,
-    "U": 63.2,
-    "risc": 31.8,
+    "S": 81.3,
+    "U": 68.8,
+    "risc": 29.2,
     "cost": 8.0
    }
   },
@@ -366,15 +366,15 @@
      8,
      9,
      10,
-     11,
      13,
+     14,
      15,
      16,
      18
     ],
-    "S": 95.5,
-    "U": 82.0,
-    "risc": 72.7,
+    "S": 96.5,
+    "U": 82.2,
+    "risc": 75.0,
     "cost": 16.0
    },
    "U": {
@@ -387,16 +387,15 @@
      7,
      9,
      10,
-     11,
      13,
      15,
      16,
      19
     ],
-    "S": 91.8,
-    "U": 88.0,
-    "risc": 72.7,
-    "cost": 15.0
+    "S": 91.9,
+    "U": 88.1,
+    "risc": 75.0,
+    "cost": 14.0
    }
   }
  },
@@ -409,22 +408,22 @@
   {
    "interventie": 2,
    "nume": "Cererile de azil pentru toate cetățeniile, cu vârstă (IGI)",
-   "frecventa_in_planul_optim_U": 0.655
+   "frecventa_in_planul_optim_U": 0.682
   },
   {
    "interventie": 3,
    "nume": "Publicarea stocului de beneficiari de protecție internațională (IGI)",
-   "frecventa_in_planul_optim_U": 0.31
+   "frecventa_in_planul_optim_U": 0.325
   },
   {
    "interventie": 4,
    "nume": "Publicarea cererilor în curs (IGI)",
-   "frecventa_in_planul_optim_U": 0.917
+   "frecventa_in_planul_optim_U": 0.882
   },
   {
    "interventie": 5,
    "nume": "Stocul de protecție temporară ca date deschise, declarat stoc (IGI)",
-   "frecventa_in_planul_optim_U": 0.958
+   "frecventa_in_planul_optim_U": 0.965
   },
   {
    "interventie": 6,
@@ -434,7 +433,7 @@
   {
    "interventie": 7,
    "nume": "Calendar de publicare (IGI)",
-   "frecventa_in_planul_optim_U": 0.98
+   "frecventa_in_planul_optim_U": 0.988
   },
   {
    "interventie": 8,
@@ -444,17 +443,17 @@
   {
    "interventie": 9,
    "nume": "Defalcare pe județ (IGI)",
-   "frecventa_in_planul_optim_U": 0.007
+   "frecventa_in_planul_optim_U": 0.018
   },
   {
    "interventie": 10,
    "nume": "Apatrizii: licență și publicare la zi (INS)",
-   "frecventa_in_planul_optim_U": 0.53
+   "frecventa_in_planul_optim_U": 0.545
   },
   {
    "interventie": 11,
    "nume": "Site stabil (IGI)",
-   "frecventa_in_planul_optim_U": 0.33
+   "frecventa_in_planul_optim_U": 0.0
   },
   {
    "interventie": 12,
@@ -464,7 +463,7 @@
   {
    "interventie": 13,
    "nume": "Deciziile trimestriale, structurate, pe cetățenie (IGI)",
-   "frecventa_in_planul_optim_U": 0.843
+   "frecventa_in_planul_optim_U": 0.925
   },
   {
    "interventie": 14,
@@ -474,12 +473,12 @@
   {
    "interventie": 15,
    "nume": "Toate tabelele pe sex și clase de vârstă (IGI)",
-   "frecventa_in_planul_optim_U": 0.255
+   "frecventa_in_planul_optim_U": 0.245
   },
   {
    "interventie": 16,
    "nume": "Cereri în curs și stocuri pe cetățenie (IGI)",
-   "frecventa_in_planul_optim_U": 0.0
+   "frecventa_in_planul_optim_U": 0.003
   },
   {
    "interventie": 17,
@@ -494,7 +493,7 @@
   {
    "interventie": 19,
    "nume": "Rezumate și metadate în ucraineană și engleză (IGI, INS)",
-   "frecventa_in_planul_optim_U": 0.15
+   "frecventa_in_planul_optim_U": 0.182
   },
   {
    "interventie": 20,
@@ -507,16 +506,16 @@
   {
    "plan": [],
    "cost": 0.0,
-   "U": 2.8,
-   "S": 45.8
+   "U": 6.4,
+   "S": 47.2
   },
   {
    "plan": [
     1
    ],
    "cost": 1.0,
-   "U": 11.4,
-   "S": 48.6
+   "U": 12.7,
+   "S": 49.0
   },
   {
    "plan": [
@@ -524,29 +523,29 @@
     5
    ],
    "cost": 2.0,
-   "U": 19.3,
-   "S": 57.9
+   "U": 22.1,
+   "S": 58.1
   },
   {
    "plan": [
     1,
-    4,
-    5
+    5,
+    13
    ],
    "cost": 3.0,
-   "U": 26.3,
-   "S": 65.3
+   "U": 30.1,
+   "S": 64.9
   },
   {
    "plan": [
     1,
     4,
     5,
-    7
+    13
    ],
    "cost": 4.0,
-   "U": 33.8,
-   "S": 68.6
+   "U": 38.0,
+   "S": 72.3
   },
   {
    "plan": [
@@ -557,8 +556,8 @@
     13
    ],
    "cost": 5.0,
-   "U": 42.4,
-   "S": 74.1
+   "U": 47.5,
+   "S": 75.7
   },
   {
    "plan": [
@@ -570,8 +569,8 @@
     13
    ],
    "cost": 6.0,
-   "U": 50.6,
-   "S": 78.0
+   "U": 56.2,
+   "S": 79.5
   },
   {
    "plan": [
@@ -584,8 +583,8 @@
     13
    ],
    "cost": 7.0,
-   "U": 56.9,
-   "S": 79.8
+   "U": 63.1,
+   "S": 81.3
   },
   {
    "plan": [
@@ -595,28 +594,12 @@
     5,
     7,
     10,
-    11,
-    13
-   ],
-   "cost": 8.0,
-   "U": 63.2,
-   "S": 81.5
-  },
-  {
-   "plan": [
-    1,
-    2,
-    4,
-    5,
-    7,
-    10,
-    11,
     13,
     19
    ],
-   "cost": 9.0,
-   "U": 69.0,
-   "S": 81.5
+   "cost": 8.0,
+   "U": 68.8,
+   "S": 81.3
   },
   {
    "plan": [
@@ -627,31 +610,29 @@
     5,
     7,
     10,
-    11,
     13,
     15
    ],
+   "cost": 9.0,
+   "U": 74.8,
+   "S": 87.5
+  },
+  {
+   "plan": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    10,
+    13,
+    15,
+    19
+   ],
    "cost": 10.0,
-   "U": 75.0,
-   "S": 87.7
-  },
-  {
-   "plan": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    7,
-    10,
-    11,
-    13,
-    15,
-    19
-   ],
-   "cost": 11.0,
-   "U": 81.0,
-   "S": 87.7
+   "U": 80.7,
+   "S": 87.5
   },
   {
    "plan": [
@@ -663,14 +644,13 @@
     7,
     9,
     10,
-    11,
     13,
     15,
     19
    ],
-   "cost": 13.0,
-   "U": 86.0,
-   "S": 90.7
+   "cost": 12.0,
+   "U": 85.6,
+   "S": 90.2
   },
   {
    "plan": [
@@ -682,31 +662,30 @@
     7,
     9,
     10,
-    11,
     13,
     15,
     16,
     19
    ],
-   "cost": 15.0,
-   "U": 88.0,
-   "S": 91.8
+   "cost": 14.0,
+   "U": 88.1,
+   "S": 91.9
   }
  ],
  "pareto_cost_S": [
   {
    "plan": [],
    "cost": 0.0,
-   "U": 2.8,
-   "S": 45.8
+   "U": 6.4,
+   "S": 47.2
   },
   {
    "plan": [
     5
    ],
    "cost": 1.0,
-   "U": 4.8,
-   "S": 55.1
+   "U": 11.0,
+   "S": 56.3
   },
   {
    "plan": [
@@ -714,8 +693,8 @@
     5
    ],
    "cost": 2.0,
-   "U": 6.6,
-   "S": 62.5
+   "U": 15.0,
+   "S": 63.7
   },
   {
    "plan": [
@@ -724,8 +703,8 @@
     13
    ],
    "cost": 3.0,
-   "U": 8.3,
-   "S": 68.0
+   "U": 19.0,
+   "S": 70.5
   },
   {
    "plan": [
@@ -735,8 +714,8 @@
     13
    ],
    "cost": 4.0,
-   "U": 9.8,
-   "S": 71.9
+   "U": 22.5,
+   "S": 74.3
   },
   {
    "plan": [
@@ -747,8 +726,8 @@
     15
    ],
    "cost": 5.0,
-   "U": 10.8,
-   "S": 75.6
+   "U": 24.6,
+   "S": 77.9
   },
   {
    "plan": [
@@ -760,13 +739,13 @@
     15
    ],
    "cost": 6.0,
-   "U": 13.8,
-   "S": 78.9
+   "U": 30.7,
+   "S": 81.2
   },
   {
    "plan": [
-    1,
     2,
+    3,
     4,
     5,
     7,
@@ -774,8 +753,8 @@
     15
    ],
    "cost": 7.0,
-   "U": 55.3,
-   "S": 81.7
+   "U": 33.9,
+   "S": 83.8
   },
   {
    "plan": [
@@ -789,8 +768,8 @@
     15
    ],
    "cost": 8.0,
-   "U": 61.2,
-   "S": 84.2
+   "U": 67.8,
+   "S": 85.6
   },
   {
    "plan": [
@@ -805,8 +784,8 @@
     15
    ],
    "cost": 9.0,
-   "U": 61.2,
-   "S": 86.1
+   "U": 67.8,
+   "S": 87.5
   },
   {
    "plan": [
@@ -822,8 +801,8 @@
     15
    ],
    "cost": 10.0,
-   "U": 67.5,
-   "S": 87.9
+   "U": 74.8,
+   "S": 89.3
   },
   {
    "plan": [
@@ -840,8 +819,8 @@
     18
    ],
    "cost": 11.0,
-   "U": 67.5,
-   "S": 89.8
+   "U": 74.8,
+   "S": 91.2
   },
   {
    "plan": [
@@ -852,15 +831,14 @@
     5,
     7,
     8,
+    9,
     10,
-    11,
     13,
-    15,
-    18
+    15
    ],
    "cost": 12.0,
-   "U": 75.0,
-   "S": 91.4
+   "U": 79.7,
+   "S": 92.1
   },
   {
    "plan": [
@@ -878,8 +856,8 @@
     18
    ],
    "cost": 13.0,
-   "U": 72.0,
-   "S": 92.7
+   "U": 79.7,
+   "S": 93.9
   },
   {
    "plan": [
@@ -892,35 +870,14 @@
     8,
     9,
     10,
-    11,
-    13,
-    15,
-    18
-   ],
-   "cost": 14.0,
-   "U": 80.0,
-   "S": 94.4
-  },
-  {
-   "plan": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    7,
-    8,
-    9,
-    10,
-    11,
     13,
     14,
     15,
     18
    ],
-   "cost": 15.0,
-   "U": 80.0,
-   "S": 95.3
+   "cost": 14.0,
+   "U": 79.7,
+   "S": 94.9
   },
   {
    "plan": [
@@ -933,15 +890,35 @@
     8,
     9,
     10,
-    11,
     13,
+    15,
+    16,
+    18
+   ],
+   "cost": 15.0,
+   "U": 82.2,
+   "S": 95.6
+  },
+  {
+   "plan": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    13,
+    14,
     15,
     16,
     18
    ],
    "cost": 16.0,
-   "U": 82.0,
-   "S": 95.5
+   "U": 82.2,
+   "S": 96.5
   },
   {
    "plan": [
@@ -954,16 +931,14 @@
     8,
     9,
     10,
-    11,
+    12,
     13,
-    14,
     15,
-    16,
     18
    ],
    "cost": 17.0,
-   "U": 82.0,
-   "S": 96.4
+   "U": 79.7,
+   "S": 97.4
   },
   {
    "plan": [
@@ -976,15 +951,15 @@
     8,
     9,
     10,
-    11,
     12,
     13,
+    14,
     15,
     18
    ],
    "cost": 18.0,
-   "U": 80.0,
-   "S": 98.0
+   "U": 79.7,
+   "S": 98.3
   },
   {
    "plan": [
@@ -997,37 +972,14 @@
     8,
     9,
     10,
-    11,
-    12,
-    13,
-    14,
-    15,
-    18
-   ],
-   "cost": 19.0,
-   "U": 80.0,
-   "S": 98.9
-  },
-  {
-   "plan": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    7,
-    8,
-    9,
-    10,
-    11,
     12,
     13,
     15,
     16,
     18
    ],
-   "cost": 20.0,
-   "U": 82.0,
+   "cost": 19.0,
+   "U": 82.2,
    "S": 99.1
   },
   {
@@ -1041,7 +993,6 @@
     8,
     9,
     10,
-    11,
     12,
     13,
     14,
@@ -1049,60 +1000,60 @@
     16,
     18
    ],
-   "cost": 21.0,
-   "U": 82.0,
+   "cost": 20.0,
+   "U": 82.2,
    "S": 100.0
   }
  ],
  "socuri": {
   "fără șoc": {
    "plan_optim_U": {
-    "S": 81.5,
-    "U": 63.2
+    "S": 81.3,
+    "U": 68.8
    },
    "plan_optim_S": {
-    "S": 84.2,
-    "U": 61.2
+    "S": 85.6,
+    "U": 67.8
    }
   },
   "portal căzut": {
    "plan_optim_U": {
-    "S": 74.8,
-    "U": 38.0
+    "S": 74.6,
+    "U": 41.3
    },
    "plan_optim_S": {
-    "S": 77.6,
-    "U": 34.0
+    "S": 78.9,
+    "U": 40.7
    }
   },
   "întârzieri administrative (+60 de zile)": {
    "plan_optim_U": {
-    "S": 79.2,
-    "U": 55.7
+    "S": 79.0,
+    "U": 60.4
    },
    "plan_optim_S": {
-    "S": 81.9,
-    "U": 54.0
+    "S": 83.3,
+    "U": 59.7
    }
   },
   "schimbare de definiție nedocumentată": {
    "plan_optim_U": {
-    "S": 79.7,
-    "U": 31.6
+    "S": 79.4,
+    "U": 34.4
    },
    "plan_optim_S": {
-    "S": 82.4,
-    "U": 30.6
+    "S": 83.8,
+    "U": 33.9
    }
   },
   "confidențialitate mai strictă": {
    "plan_optim_U": {
-    "S": 81.8,
-    "U": 63.8
+    "S": 81.6,
+    "U": 69.3
    },
    "plan_optim_S": {
-    "S": 84.2,
-    "U": 61.2
+    "S": 85.6,
+    "U": 67.8
    }
   }
  },

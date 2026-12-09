@@ -166,7 +166,7 @@ function renderHead(){
  if(!r){el.hidden=true;return;}
  el.hidden=false;
  const I=r.indicatori||{};
- el.innerHTML=`<div class="hs-main"><span class="hs-lab">IncNav Data Dissemination score · ${NAMES[C]}</span><b>${f1(r.scor)}<small>/100</small></b><span>${CATS[cat(r.scor)][0]} · 90% interval ${f1(r.monte_carlo_90[0])}–${f1(r.monte_carlo_90[1])}${C==="RO"?"":" · preliminary, AI-assisted codes"}</span></div>
+ el.innerHTML=`<div class="hs-main"><span class="hs-lab">IncNav Data Dissemination score · ${NAMES[C]}</span><b>${f1(r.scor)}<small>/100</small></b><span>${CATS[cat(r.scor)][0]} · 90% interval ${f1(r.monte_carlo_90[0])}–${f1(r.monte_carlo_90[1])}${C==="RO"?"":" · AI-assisted codes, checked blind by two people and adjudicated"}</span></div>
   <div class="hs-ind">${[["I1","Availability and findability"],["I2","Open and documented format"],["I3","Timeliness and detail"]].map(([k,n])=>`<div><span>${k} ${n}</span><b>${f1(I[k])}</b></div>`).join("")}</div>
   <p class="hs-note">This is the project's score. The two figures below are a different measure: the channel diagnostic, which scores the same statistics once on the national channel and once on Eurostat and UNHCR. <a href="fisa.html?tara=${C}">Country sheet</a> · <a href="metodologie.html">How it is computed</a></p>`;
 }
