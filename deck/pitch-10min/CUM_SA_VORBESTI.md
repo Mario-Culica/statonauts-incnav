@@ -117,9 +117,9 @@ Un singur număr: câți copii cu protecție temporară trăiesc în județul Ti
 
 **Spui:**
 
-> A second check, apart from our score: where do the numbers go? We took thirteen statistics and asked four questions twice, once at the Romanian door, once at Eurostat in Luxembourg. Published at all? Reusable? On time? Broken down? Averaged, a mayor at home gets forty-nine; an analyst in Luxembourg gets sixty-six. The data are not missing. They leave the country before they reach home.
+> Where do the numbers go? We took thirteen statistics and asked four questions twice: once at home, once at Eurostat in Luxembourg. Published at all? Reusable? On time? Broken down? On every question, Eurostat gets more of Romania's data than Romanians do. The data are not missing. They leave the country before they reach home.
 
-**Cum:** Spune clar că e o a doua verificare, separată de 47.2, ca juriul să nu le confunde. La „Published at all? Reusable? On time? Broken down?” arată cele patru rânduri; la final arată rândul de jos: 49 portocaliu, 66 verde. Dacă întreabă de 100: la Eurostat, C2 e 100, dar contează 69, pentru că nu poate depăși C1 (ce nu e publicat nu poate fi reutilizabil).
+**Cum:** La „Published at all? Reusable? On time? Broken down?” arată pe rând cele patru perechi de bare: portocaliu acasă, verde la Eurostat. Verdele e mai lung peste tot. Dacă juriul întreabă: aplicația face și un indice din cele patru (49 acasă, 66 la Eurostat), dar e altă măsură decât scorul 47.2, pe 13 statistici, nu pe 6.
 
 ### 11 · What survives the trip · 4:11–4:25 · vorbitorul 2
 
@@ -258,7 +258,7 @@ Apoi lași videoul să ruleze: subtitrările spun tot. Poți adăuga un cuvânt-
 - „This is the story of one number.”
 - „The number is born a few streets away, and it never comes back.”
 - „We did not invent a ruler.”
-- „Through the Romanian door, a mayor sees forty-nine. Through Luxembourg, sixty-six.”
+- „Eurostat gets more of Romania's data than Romanians do.”
 - „The data exist. They just need to reach home.”
 
 ## Întrebările probabile (răspuns în două fraze)

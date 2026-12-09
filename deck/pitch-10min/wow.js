@@ -41,34 +41,21 @@
   })();
 
   // ---------- 3 · channels ----------
-  // channel diagnostic (data/team4/analysis/v2/diagnostic_channel_RO.json): index = mean of C1, min(C2, C1), min(C3, C1), C4
+  // channel diagnostic C1-C4 (data/team4/analysis/v2/diagnostic_channel_RO.json)
   var CH = [['C1 · Published at all', 62, 69], ['C2 · Reusable and described', 50, 100], ['C3 · On time', 54, 69], ['C4 · Broken down (age, sex, county…)', 32, 58]];
   function svgEl(tag, attrs, parent) { var e = document.createElementNS(NS, tag); for (var k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
   (function () {
-    var cap = function (c, j) { return (c === CH[1] || c === CH[2]) ? Math.min(c[j], CH[0][j]) : c[j]; };
-    var idx = [49, 66];  // as the app's explorer shows them (national 49.5 from unrounded C1-C4 values, international 66.25)
-    var w = 1500, rowH = 92, h = (CH.length + 1) * rowH + 34, L = 400, R = 330, bw = w - L - R;
-    var s = svgEl('svg', { viewBox: '0 0 ' + w + ' ' + h, role: 'img', 'aria-label': 'Channel diagnostic: ' + CH.map(function (c) { return c[0] + ' national ' + c[1] + ', international ' + c[2]; }).join('; ') + '; index national ' + idx[0] + ', international ' + idx[1] });
-    function row(y, label, a, b, strong) {
-      svgEl('text', { x: 0, y: y + 36, class: 'lab' + (strong ? ' lab-strong' : '') }, s).textContent = label;
-      [[a, 'warm', 0, 1], [b, 'cool', 36, 2]].forEach(function (v) {
-        svgEl('rect', { x: L, y: y + v[2], width: bw, height: 28, rx: 8, class: 'track' }, s);
-        svgEl('rect', { x: L, y: y + v[2], width: bw * v[0] / 100, height: 28, rx: 8, class: 'bar-' + v[1] + ' grow' }, s);
-        var t = svgEl('text', { x: L + bw * v[0] / 100 + 16, y: y + v[2] + 25, class: 'val ' + v[1] + ' count' + (strong ? ' val-strong' : ''), 'data-to': v[0] }, s); t.textContent = v[0];
-        return t;
-      });
-    }
+    var w = 1500, rowH = 108, h = CH.length * rowH, L = 400, R = 110, bw = w - L - R;
+    var s = svgEl('svg', { viewBox: '0 0 ' + w + ' ' + h, role: 'img', 'aria-label': 'Channel diagnostic: ' + CH.map(function (c) { return c[0] + ' national ' + c[1] + ', international ' + c[2]; }).join('; ') });
     CH.forEach(function (c, i) {
-      var y = i * rowH + 8;
-      row(y, c[0], c[1], c[2]);
-      [1, 2].forEach(function (j) {
-        var used = cap(c, j);
-        if (used !== c[j]) svgEl('text', { x: L + bw * c[j] / 100 + 80, y: y + (j === 1 ? 0 : 36) + 25, class: 'capnote' }, s).textContent = 'counts as ' + used + ': not more than C1';
+      var y = i * rowH + 14;
+      svgEl('text', { x: 0, y: y + 40, class: 'lab' }, s).textContent = c[0];
+      [[c[1], 'warm', 0], [c[2], 'cool', 40]].forEach(function (b) {
+        svgEl('rect', { x: L, y: y + b[2], width: bw, height: 30, rx: 8, class: 'track' }, s);
+        svgEl('rect', { x: L, y: y + b[2], width: bw * b[0] / 100, height: 30, rx: 8, class: 'bar-' + b[1] + ' grow' }, s);
+        var t = svgEl('text', { x: L + bw * b[0] / 100 + 16, y: y + b[2] + 26, class: 'val ' + b[1] + ' count', 'data-to': b[0] }, s); t.textContent = b[0];
       });
     });
-    var yI = CH.length * rowH + 34;
-    svgEl('line', { x1: 0, x2: w - 20, y1: yI - 14, y2: yI - 14, class: 'sep' }, s);
-    row(yI, 'Index = average of the four', idx[0], idx[1], true);
     if ($('#chChart')) $('#chChart').appendChild(s);
   })();
 

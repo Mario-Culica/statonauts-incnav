@@ -30,7 +30,7 @@ Then we tried to prove ourselves wrong, with twenty thousand different weighting
 What we cannot claim: the exact decimal. The codes were gathered with AI help; two of us coded them again, blind, and settled every disagreement at the source. The six statistics are our choice, Bulgaria has many codes nobody could settle, and this is a test of the method, not a verdict on Romania.
 
 ## 10 · Two doors
-A second check, apart from our score: where do the numbers go? We took thirteen statistics and asked four questions twice, once at the Romanian door, once at Eurostat in Luxembourg. Published at all? Reusable? On time? Broken down? Averaged, a mayor at home gets forty-nine; an analyst in Luxembourg gets sixty-six. The data are not missing. They leave the country before they reach home.
+Where do the numbers go? We took thirteen statistics and asked four questions twice: once at home, once at Eurostat in Luxembourg. Published at all? Reusable? On time? Broken down? On every question, Eurostat gets more of Romania's data than Romanians do. The data are not missing. They leave the country before they reach home.
 
 ## 11 · What survives the trip
 Of the full asylum table Romania sends to Eurostat, two percent reaches the Romanian public, and one percent in a form you can find and reuse.
