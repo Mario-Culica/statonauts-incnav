@@ -493,7 +493,14 @@ section[data-anim="derive"] .note,section[data-anim="dimension"] .note,section[d
 .chart .lab-strong{fill:#fff;font-weight:800}
 .chart .val-strong{font-size:38px}
 
-/* bonus: three pilot results */
-.s-bonus .tiles{grid-template-columns:repeat(4,1fr)}
-.s-bonus .tl span strong{color:#fff}
-.s-bonus .tl b{font-size:68px;white-space:nowrap}
+/* bonus: the six IncNav dimensions, by how far we took each */
+.s-bonus .bk-grid{margin-top:30px}
+.s-bonus .bk.dx-ours{border:2px solid var(--warm)}
+.s-bonus .bk.dx-ours .chip{background:var(--warm);color:#2a0d02;border-color:var(--warm)}
+.s-bonus .bk.dx-ours .code,.s-bonus .bk.dx-ours .bk-p b{color:var(--warm)}
+.s-bonus .bk.dx-built{border:2px solid var(--cool)}
+.s-bonus .bk.dx-built .chip{background:var(--cool);color:#03211d;border-color:var(--cool)}
+.s-bonus .bk.dx-map{border-style:dashed}
+.s-bonus .bk.dx-map .chip{color:#9fb9b5;border-color:#3a5753}
+.s-bonus .bk-p b{font-size:30px}
+.s-bonus .bk-p b{white-space:nowrap}
