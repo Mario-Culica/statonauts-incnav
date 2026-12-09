@@ -69,6 +69,12 @@ S7, internally displaced persons, counts only where a country has them.
 - **The six unknown codes** move the score between 42.1 and 55.4.
 - **Does it measure something real?** Our availability-and-findability indicator (I1) ranks Poland > Romania > Bulgaria, exactly as three independent open-data indices do (ODIN, the EU's Open Data Maturity 2025, World Bank SPI pillar 2). The overall score puts Bulgaria above Romania (not firmly), because of refugee-specific parts those indices do not measure: coherence with Eurostat, disaggregation, timeliness. Romania is 13th in the world in ODIN but scores 47.2 here. Full analysis §9.5.
 - **Does it detect change?** Scored again for November 2024 with the same rules, Romania gets 46.5 (today 47.2). The headline barely moved, but underneath it availability rose (+16.7: the protection stock is now published) and coherence with Eurostat fell (−41.7: decisions and the temporary-protection total are no longer published). Both moves hold in all 20,000 scenarios of the uncertainty analysis; the headline change does not. Unchanged sources leave the other components unchanged. AI-assisted, not yet checked by a person. Full analysis §9.6.
+- **Can a person find the figures?** A script opened every page up to 2 clicks from each asylum authority's home page and read every file they link to (1,498 pages, 376 files); every hit was then read in context.
+  - **Romania:** the statistics page cannot be reached within 3 clicks, and the 2025 figure is found only inside the annual analysis PDF, at 3 clicks.
+  - **Bulgaria:** statistics page at 1 click, figures at 2. But its printed "total decisions" (7,090) is 52% above the Eurostat-comparable total (4,662), which has to be added up from three columns.
+  - **Poland:** 1 click to the statistics page, 3 to both figures.
+
+  D7 misses this depth. Adding it would move Romania from 47.2 to 44.9 and change no ranking. The test with people is ready in the lab, with no participants yet. Full analysis §9.7.
 
 **How a country is scored, start to finish.** Six phases; colours show who does each step. The same chart is Figure 1 of the replication guide and is on the Reproduction page of the app.
 

@@ -1,0 +1,2195 @@
+{
+ "run": "2026-12-09T22:25",
+ "rules": {
+  "pages_opened_up_to_clicks": 2,
+  "links_and_files_up_to_clicks": 3
+ },
+ "files_read": 80,
+ "files_readable": 80,
+ "pages_visited": 1078,
+ "pages_failed": 2,
+ "stats_page_clicks": 1,
+ "stats_page_path": [
+  {
+   "click": "Statystyki migracyjne",
+   "to": "https://www.gov.pl/web/udsc/statystyki-migracyjne"
+  }
+ ],
+ "first_statistical_file_clicks": 3,
+ "first_statistical_file": "https://www.gov.pl/attachment/aec08dc2-fecc-4bb5-b8ef-55c835aeda01",
+ "first_statistical_file_path": [
+  {
+   "click": "",
+   "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+  },
+  {
+   "click": "Sprawozdanie finansowe Urzędu do Spraw Cudzoziemców za 2025 rok",
+   "to": "https://www.gov.pl/web/udsc/sprawozdanie-finansowe-urzedu-do-spraw-cudzoziemcow-za-2025-rok"
+  },
+  {
+   "click": "Pobierz plik Bilans 2025 rok Rozmiar: 0.16MB Format: pdf Bilans 2025 rok Bilans​_2025​_rok.pdf 0.16MB",
+   "to": "https://www.gov.pl/attachment/aec08dc2-fecc-4bb5-b8ef-55c835aeda01"
+  }
+ ],
+ "candidate_files": 85,
+ "figure_2025": {
+  "T1": {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/0129c7d8-7a04-427d-bb24-32918b4d10fd",
+   "where": "file",
+   "on_page": "https://www.gov.pl/web/udsc/raporty2026",
+   "text": "Pobierz plik Informacja o działalności UdSC 2026.10 Rozmiar: 0.16MB Format: xlsx Informacja o działalności UdSC 2026.10 Informacja​_o​_dział",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "2026",
+     "to": "https://www.gov.pl/web/udsc/raporty2026"
+    },
+    {
+     "click": "Pobierz plik Informacja o działalności UdSC 2026.10 Rozmiar: 0.16MB Format: xlsx Informacja o działalności UdSC 2026.10 Informacja​_o​_dział",
+     "to": "https://www.gov.pl/attachment/0129c7d8-7a04-427d-bb24-32918b4d10fd"
+    }
+   ],
+   "contexts": [
+    {
+     "task": "T1",
+     "value": 13230,
+     "context": "YWATELA UE) wnioski 4 41 WNIOSEK O WYDANIE KARTY STAŁEGO POBYTU (CZŁONKA RODZINY OBYWATELA UE) wydane dokumenty 4 Lp Sprawa Liczba Opis Lp_opis 1 pobyt czasowy 13230 odwołanie 1 2 pobyt stały 1167 odwołanie 1 3 pobyt rezydenta długoterminowego U"
+    }
+   ]
+  },
+  "T2": {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/e188330f-8be0-4775-878b-fcb70d28d532",
+   "where": "file",
+   "on_page": "https://www.gov.pl/web/udsc/raporty2026",
+   "text": "Pobierz plik Informacja o działalności UdSC 2026.09 Rozmiar: 0.16MB Format: xlsx Informacja o działalności UdSC 2026.09 Informacja​_o​_dział",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "2026",
+     "to": "https://www.gov.pl/web/udsc/raporty2026"
+    },
+    {
+     "click": "Pobierz plik Informacja o działalności UdSC 2026.09 Rozmiar: 0.16MB Format: xlsx Informacja o działalności UdSC 2026.09 Informacja​_o​_dział",
+     "to": "https://www.gov.pl/attachment/e188330f-8be0-4775-878b-fcb70d28d532"
+    }
+   ],
+   "contexts": [
+    {
+     "task": "T1",
+     "value": 13040,
+     "context": " obyw. UE 11 1 suma 692 453 Sprawa wnioski decyzje 01.01.2026 - 30.09.2026 r. pozytywne negatywne umorzenia pobyt czasowy 396697 210344 18560 12786 pobyt stały 13040 10626 2021 1075 pobyt rezyd. UE 21951 14600 2135 1491 suma 431688 235570 22716 "
+    },
+    {
+     "task": "T2",
+     "value": 7708,
+     "context": "ji danych z udziałem 9% (0,4 tys. spraw). IV. Konsultacje wizowe Wnioskujący wnioski decyzje inne państwo 75167 74598 obligatoryjne 5959 5711 fakultatywne 8221 7708 Razem 89347 88017 W analizowanym okresie sprawozdawczym odnotowano 89 tys. wpły"
+    }
+   ]
+  }
+ },
+ "pages_rechecked": [],
+ "files_checked": [
+  {
+   "clicks": 2,
+   "url": "https://www.gov.pl/attachment/0107b63a-4d29-42e6-9f53-f57e5923e089",
+   "text": "Pobierz plik zarządzenie Nr 2 Szefa UdSC z dnia 3.02.2025 w sprawie wprowadzenia Polityki przeciwdziałania nieprawidłowościom w UdSC i Zasad",
+   "on_page": "https://www.gov.pl/web/udsc/zglos-naruszenie-prawa",
+   "path": [
+    {
+     "click": "Zgłoś naruszenie prawa",
+     "to": "https://www.gov.pl/web/udsc/zglos-naruszenie-prawa"
+    },
+    {
+     "click": "Pobierz plik zarządzenie Nr 2 Szefa UdSC z dnia 3.02.2025 w sprawie wprowadzenia Polityki przeciwdziałania nieprawidłowościom w UdSC i Zasad",
+     "to": "https://www.gov.pl/attachment/0107b63a-4d29-42e6-9f53-f57e5923e089"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/45cab0d3-d389-4de7-acca-4640d550f7d6",
+   "text": "Pobierz plik OGŁOSZENIE​_o​_wolnym​_stanowisku​_pracy​_-​_Kucharz​_Ośrodek​_dla​_Cudzoziemców​_Podkowa​_Leśna​_-​_Dębak​_UDSC​_2025 Rozmiar:",
+   "on_page": "https://www.gov.pl/web/udsc/ogloszenie-o-wolnym-stanowisku-pracy---kucharz-w-osrodku-dla-cudzoziemcow-podkowa-lesna---debak-dps-udsc",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "OGŁOSZENIE o wolnym stanowisku pracy - Kucharz w Ośrodku dla Cudzoziemców Podkowa Leśna - Dębak DPS UDSC",
+     "to": "https://www.gov.pl/web/udsc/ogloszenie-o-wolnym-stanowisku-pracy---kucharz-w-osrodku-dla-cudzoziemcow-podkowa-lesna---debak-dps-udsc"
+    },
+    {
+     "click": "Pobierz plik OGŁOSZENIE​_o​_wolnym​_stanowisku​_pracy​_-​_Kucharz​_Ośrodek​_dla​_Cudzoziemców​_Podkowa​_Leśna​_-​_Dębak​_UDSC​_2025 Rozmiar:",
+     "to": "https://www.gov.pl/attachment/45cab0d3-d389-4de7-acca-4640d550f7d6"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/ca45ce82-6707-4789-b8ad-a9e1daf42e09",
+   "text": "Pobierz plik Plan działalności UdSC na rok 2025 Rozmiar: 0.10MB Format: pdf Plan działalności UdSC na rok 2025 Plan​_działalności​_UdSC​_na​",
+   "on_page": "https://www.gov.pl/web/udsc/plan-dzialalnosci-urzedu-do-spraw-cudzoziemcow-na-rok-2022",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Plan działalności Urzędu do Spraw Cudzoziemców",
+     "to": "https://www.gov.pl/web/udsc/plan-dzialalnosci-urzedu-do-spraw-cudzoziemcow-na-rok-2022"
+    },
+    {
+     "click": "Pobierz plik Plan działalności UdSC na rok 2025 Rozmiar: 0.10MB Format: pdf Plan działalności UdSC na rok 2025 Plan​_działalności​_UdSC​_na​",
+     "to": "https://www.gov.pl/attachment/ca45ce82-6707-4789-b8ad-a9e1daf42e09"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/45e18d37-87fe-4ea2-b983-8ef19e00f4fb",
+   "text": "Pobierz plik Plan​_działalności​_UdSC​_na​_rok​_2026 Rozmiar: 0.05MB Format: pdf Plan​_działalności​_UdSC​_na​_rok​_2026 Plan​_działalności​",
+   "on_page": "https://www.gov.pl/web/udsc/plan-dzialalnosci-urzedu-do-spraw-cudzoziemcow-na-rok-2022",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Plan działalności Urzędu do Spraw Cudzoziemców",
+     "to": "https://www.gov.pl/web/udsc/plan-dzialalnosci-urzedu-do-spraw-cudzoziemcow-na-rok-2022"
+    },
+    {
+     "click": "Pobierz plik Plan​_działalności​_UdSC​_na​_rok​_2026 Rozmiar: 0.05MB Format: pdf Plan​_działalności​_UdSC​_na​_rok​_2026 Plan​_działalności​",
+     "to": "https://www.gov.pl/attachment/45e18d37-87fe-4ea2-b983-8ef19e00f4fb"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/e440810e-bc2b-47ce-bedb-b465bee21848",
+   "text": "Pobierz plik Sprawozdanie z wykonania planu działalności UdSC za 2025 rok Rozmiar: 0.13MB Format: pdf Sprawozdanie z wykonania planu działal",
+   "on_page": "https://www.gov.pl/web/udsc/sprawozdanie-z-wykonania-planu-dzialalnosci-urzedu-do-spraw-cudzoziemcow-za-2021-r",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Sprawozdanie z wykonania planu działalności Urzędu do Spraw Cudzoziemców",
+     "to": "https://www.gov.pl/web/udsc/sprawozdanie-z-wykonania-planu-dzialalnosci-urzedu-do-spraw-cudzoziemcow-za-2021-r"
+    },
+    {
+     "click": "Pobierz plik Sprawozdanie z wykonania planu działalności UdSC za 2025 rok Rozmiar: 0.13MB Format: pdf Sprawozdanie z wykonania planu działal",
+     "to": "https://www.gov.pl/attachment/e440810e-bc2b-47ce-bedb-b465bee21848"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/35f0a409-59c1-4d67-9350-26bf725bc0dd",
+   "text": "Pobierz plik Oświadczenie Szefa UdSC o stanie kontroli zarządczej za rok 2025 Rozmiar: 0.07MB Format: pdf Oświadczenie Szefa UdSC o stanie k",
+   "on_page": "https://www.gov.pl/web/udsc/oswiadczenie-o-stanie-kontroli-zarzadczej-za-2021-rok",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Oświadczenie o stanie kontroli zarządczej Szefa UdSC",
+     "to": "https://www.gov.pl/web/udsc/oswiadczenie-o-stanie-kontroli-zarzadczej-za-2021-rok"
+    },
+    {
+     "click": "Pobierz plik Oświadczenie Szefa UdSC o stanie kontroli zarządczej za rok 2025 Rozmiar: 0.07MB Format: pdf Oświadczenie Szefa UdSC o stanie k",
+     "to": "https://www.gov.pl/attachment/35f0a409-59c1-4d67-9350-26bf725bc0dd"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/aec08dc2-fecc-4bb5-b8ef-55c835aeda01",
+   "text": "Pobierz plik Bilans 2025 rok Rozmiar: 0.16MB Format: pdf Bilans 2025 rok Bilans​_2025​_rok.pdf 0.16MB",
+   "on_page": "https://www.gov.pl/web/udsc/sprawozdanie-finansowe-urzedu-do-spraw-cudzoziemcow-za-2025-rok",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Sprawozdanie finansowe Urzędu do Spraw Cudzoziemców za 2025 rok",
+     "to": "https://www.gov.pl/web/udsc/sprawozdanie-finansowe-urzedu-do-spraw-cudzoziemcow-za-2025-rok"
+    },
+    {
+     "click": "Pobierz plik Bilans 2025 rok Rozmiar: 0.16MB Format: pdf Bilans 2025 rok Bilans​_2025​_rok.pdf 0.16MB",
+     "to": "https://www.gov.pl/attachment/aec08dc2-fecc-4bb5-b8ef-55c835aeda01"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/18b0a4a0-9367-4fe4-92e6-5832e41f4f1e",
+   "text": "Pobierz plik Informacja dodatkowa 2025 rok Rozmiar: 0.61MB Format: pdf Informacja dodatkowa 2025 rok Informacja​_dodatkowa​_2025​_rok.pdf 0.",
+   "on_page": "https://www.gov.pl/web/udsc/sprawozdanie-finansowe-urzedu-do-spraw-cudzoziemcow-za-2025-rok",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Sprawozdanie finansowe Urzędu do Spraw Cudzoziemców za 2025 rok",
+     "to": "https://www.gov.pl/web/udsc/sprawozdanie-finansowe-urzedu-do-spraw-cudzoziemcow-za-2025-rok"
+    },
+    {
+     "click": "Pobierz plik Informacja dodatkowa 2025 rok Rozmiar: 0.61MB Format: pdf Informacja dodatkowa 2025 rok Informacja​_dodatkowa​_2025​_rok.pdf 0.",
+     "to": "https://www.gov.pl/attachment/18b0a4a0-9367-4fe4-92e6-5832e41f4f1e"
+    }
+   ],
+   "key_hits": [],
+   "error": "TimeoutError: stopped after 115 s and 524288 bytes",
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/2e5d6173-e3bb-4fdc-a6e3-6315847113a0",
+   "text": "Pobierz plik Rachunek zysków i strat 2025 rok Rozmiar: 0.12MB Format: pdf Rachunek zysków i strat 2025 rok Rachunek​_Zysków​_i​_Strat​_2025​",
+   "on_page": "https://www.gov.pl/web/udsc/sprawozdanie-finansowe-urzedu-do-spraw-cudzoziemcow-za-2025-rok",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Sprawozdanie finansowe Urzędu do Spraw Cudzoziemców za 2025 rok",
+     "to": "https://www.gov.pl/web/udsc/sprawozdanie-finansowe-urzedu-do-spraw-cudzoziemcow-za-2025-rok"
+    },
+    {
+     "click": "Pobierz plik Rachunek zysków i strat 2025 rok Rozmiar: 0.12MB Format: pdf Rachunek zysków i strat 2025 rok Rachunek​_Zysków​_i​_Strat​_2025​",
+     "to": "https://www.gov.pl/attachment/2e5d6173-e3bb-4fdc-a6e3-6315847113a0"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/c1c0090f-5b7d-45d7-a1d1-1544ebc96de3",
+   "text": "Pobierz plik Zestawienie zmian w Funduszu Jednostki 2025 rok Rozmiar: 0.10MB Format: pdf Zestawienie zmian w Funduszu Jednostki 2025 rok Zes",
+   "on_page": "https://www.gov.pl/web/udsc/sprawozdanie-finansowe-urzedu-do-spraw-cudzoziemcow-za-2025-rok",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Sprawozdanie finansowe Urzędu do Spraw Cudzoziemców za 2025 rok",
+     "to": "https://www.gov.pl/web/udsc/sprawozdanie-finansowe-urzedu-do-spraw-cudzoziemcow-za-2025-rok"
+    },
+    {
+     "click": "Pobierz plik Zestawienie zmian w Funduszu Jednostki 2025 rok Rozmiar: 0.10MB Format: pdf Zestawienie zmian w Funduszu Jednostki 2025 rok Zes",
+     "to": "https://www.gov.pl/attachment/c1c0090f-5b7d-45d7-a1d1-1544ebc96de3"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/a664160e-4c2c-4e04-924e-c84c08ef6a17",
+   "text": "Pobierz plik Wykaz zużytych składników majątku ruchomego w Urzędzie do Spraw Cudzoziemców 17.11.2026 Rozmiar: 3.16MB Format: pdf Wykaz zużyt",
+   "on_page": "https://www.gov.pl/web/udsc/informacja-o-zuzytych-skladnikach-majatku-ruchomego---17112026",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Informacja o zużytych składnikach majątku ruchomego - 17.11.2026",
+     "to": "https://www.gov.pl/web/udsc/informacja-o-zuzytych-skladnikach-majatku-ruchomego---17112026"
+    },
+    {
+     "click": "Pobierz plik Wykaz zużytych składników majątku ruchomego w Urzędzie do Spraw Cudzoziemców 17.11.2026 Rozmiar: 3.16MB Format: pdf Wykaz zużyt",
+     "to": "https://www.gov.pl/attachment/a664160e-4c2c-4e04-924e-c84c08ef6a17"
+    }
+   ],
+   "key_hits": [],
+   "error": "TimeoutError: stopped after 93 s and 524288 bytes",
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/745643b6-b040-4f6e-aad2-684405bce754",
+   "text": "Pobierz plik Wykaz zużytych składników majątku ruchomego w Urzędzie do Spraw Cudzoziemców 08.2026 - Czerwony Bór 2 Rozmiar: 0.13MB Format: p",
+   "on_page": "https://www.gov.pl/web/udsc/wykaz-zuzytych-skladnikow-majatku-ruchomego-w-urzedzie-do-spraw-cudzoziemcow-082026---czerwony-bor-2",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Wykaz zużytych składników majątku ruchomego w Urzędzie do Spraw Cudzoziemców 08.2026 - Czerwony Bór 2",
+     "to": "https://www.gov.pl/web/udsc/wykaz-zuzytych-skladnikow-majatku-ruchomego-w-urzedzie-do-spraw-cudzoziemcow-082026---czerwony-bor-2"
+    },
+    {
+     "click": "Pobierz plik Wykaz zużytych składników majątku ruchomego w Urzędzie do Spraw Cudzoziemców 08.2026 - Czerwony Bór 2 Rozmiar: 0.13MB Format: p",
+     "to": "https://www.gov.pl/attachment/745643b6-b040-4f6e-aad2-684405bce754"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/7882b63b-be98-4583-8f4a-1f9b980a4e6a",
+   "text": "Pobierz plik Wykaz zużytych składników majątku ruchomego w Urzędzie do Spraw Cudzoziemców 08.2026 - Czerwony Bór Rozmiar: 0.12MB Format: pdf",
+   "on_page": "https://www.gov.pl/web/udsc/wykaz-zuzytych-skladnikow-majatku-ruchomego-w-urzedzie-do-spraw-cudzoziemcow-082026---czerwony-bor",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Wykaz zużytych składników majątku ruchomego w Urzędzie do Spraw Cudzoziemców 08.2026 - Czerwony Bór",
+     "to": "https://www.gov.pl/web/udsc/wykaz-zuzytych-skladnikow-majatku-ruchomego-w-urzedzie-do-spraw-cudzoziemcow-082026---czerwony-bor"
+    },
+    {
+     "click": "Pobierz plik Wykaz zużytych składników majątku ruchomego w Urzędzie do Spraw Cudzoziemców 08.2026 - Czerwony Bór Rozmiar: 0.12MB Format: pdf",
+     "to": "https://www.gov.pl/attachment/7882b63b-be98-4583-8f4a-1f9b980a4e6a"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/db94ae65-7374-46de-af46-e359e13abbc6",
+   "text": "Pobierz plik Wykaz zużytych składników majątku ruchomego w Urzędzie do Spraw Cudzoziemców 08.2026 - Dębak Rozmiar: 0.14MB Format: pdf Wykaz ",
+   "on_page": "https://www.gov.pl/web/udsc/wykaz-zuzytych-skladnikow-majatku-ruchomego-w-urzedzie-do-spraw-cudzoziemcow-082026---debak",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Wykaz zużytych składników majątku ruchomego w Urzędzie do Spraw Cudzoziemców 08.2026 - Dębak",
+     "to": "https://www.gov.pl/web/udsc/wykaz-zuzytych-skladnikow-majatku-ruchomego-w-urzedzie-do-spraw-cudzoziemcow-082026---debak"
+    },
+    {
+     "click": "Pobierz plik Wykaz zużytych składników majątku ruchomego w Urzędzie do Spraw Cudzoziemców 08.2026 - Dębak Rozmiar: 0.14MB Format: pdf Wykaz ",
+     "to": "https://www.gov.pl/attachment/db94ae65-7374-46de-af46-e359e13abbc6"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/dcbd503a-fe60-419f-9055-b8d8e4b17199",
+   "text": "Pobierz plik Wykaz zużytych składników majątku ruchomego w Urzędzie do Spraw Cudzoziemców 29.07.2026 Rozmiar: 0.14MB Format: pdf Wykaz zużyt",
+   "on_page": "https://www.gov.pl/web/udsc/wykaz-zuzytych-skladnikow-majatku-ruchomego-w-urzedzie-do-spraw-cudzoziemcow-29072026",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Wykaz zużytych składników majątku ruchomego w Urzędzie do Spraw Cudzoziemców - 29.07.2026",
+     "to": "https://www.gov.pl/web/udsc/wykaz-zuzytych-skladnikow-majatku-ruchomego-w-urzedzie-do-spraw-cudzoziemcow-29072026"
+    },
+    {
+     "click": "Pobierz plik Wykaz zużytych składników majątku ruchomego w Urzędzie do Spraw Cudzoziemców 29.07.2026 Rozmiar: 0.14MB Format: pdf Wykaz zużyt",
+     "to": "https://www.gov.pl/attachment/dcbd503a-fe60-419f-9055-b8d8e4b17199"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/c2db1028-4be8-4d2b-a3d8-3a0b24b318e7",
+   "text": "Pobierz plik Wykaz zużytych składników majątku ruchomego Urzędu do Spraw Cudzoziemców - 16.07.2026 Rozmiar: 0.48MB Format: pdf Wykaz zużytyc",
+   "on_page": "https://www.gov.pl/web/udsc/wykaz-zuzytych-skladnikow-majatku-ruchomego-urzedu-do-spraw-cudzoziemcow---16072026-2",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Wykaz zużytych składników majątku ruchomego Urzędu do Spraw Cudzoziemców - 16.07.2026",
+     "to": "https://www.gov.pl/web/udsc/wykaz-zuzytych-skladnikow-majatku-ruchomego-urzedu-do-spraw-cudzoziemcow---16072026-2"
+    },
+    {
+     "click": "Pobierz plik Wykaz zużytych składników majątku ruchomego Urzędu do Spraw Cudzoziemców - 16.07.2026 Rozmiar: 0.48MB Format: pdf Wykaz zużytyc",
+     "to": "https://www.gov.pl/attachment/c2db1028-4be8-4d2b-a3d8-3a0b24b318e7"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/062fd45e-f345-4ba7-8b40-840a6dcce431",
+   "text": "Pobierz plik Wykaz zużytych składników majątku ruchomego w Urzędzie do Spraw Cudzoziemców 072026 - 3 Rozmiar: 0.08MB Format: pdf Wykaz zużyt",
+   "on_page": "https://www.gov.pl/web/udsc/wykaz-zuzytych-skladnikow-majatku-ruchomego-urzedu-do-spraw-cudzoziemcow---16072026",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Wykaz zużytych składników majątku ruchomego Urzędu do Spraw Cudzoziemców - 16.07.2026",
+     "to": "https://www.gov.pl/web/udsc/wykaz-zuzytych-skladnikow-majatku-ruchomego-urzedu-do-spraw-cudzoziemcow---16072026"
+    },
+    {
+     "click": "Pobierz plik Wykaz zużytych składników majątku ruchomego w Urzędzie do Spraw Cudzoziemców 072026 - 3 Rozmiar: 0.08MB Format: pdf Wykaz zużyt",
+     "to": "https://www.gov.pl/attachment/062fd45e-f345-4ba7-8b40-840a6dcce431"
+    }
+   ],
+   "key_hits": [],
+   "error": "TimeoutError: The read operation timed out",
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/b945af3c-d9f2-4bd1-8606-0f708b8b3f31",
+   "text": "Pobierz plik Wykaz zużytych składników majątku ruchomego w Urzędzie do Spraw Cudzoziemców - 07.2026 - 2 Rozmiar: 1.83MB Format: pdf Wykaz zu",
+   "on_page": "https://www.gov.pl/web/udsc/Informacja-o-zuzytych-skladnikach-rzeczowych-majatku-ruchomego-w-urzedzie-do-spraw-cudzoziemcow",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Informacja o zużytych składnikach rzeczowych majątku ruchomego w Urzędzie do Spraw Cudzoziemców",
+     "to": "https://www.gov.pl/web/udsc/Informacja-o-zuzytych-skladnikach-rzeczowych-majatku-ruchomego-w-urzedzie-do-spraw-cudzoziemcow"
+    },
+    {
+     "click": "Pobierz plik Wykaz zużytych składników majątku ruchomego w Urzędzie do Spraw Cudzoziemców - 07.2026 - 2 Rozmiar: 1.83MB Format: pdf Wykaz zu",
+     "to": "https://www.gov.pl/attachment/b945af3c-d9f2-4bd1-8606-0f708b8b3f31"
+    }
+   ],
+   "key_hits": [],
+   "error": "TimeoutError: The read operation timed out",
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/f8d3fc3f-15ec-4acb-b2bc-fa8ec4856f3f",
+   "text": "Pobierz plik Wykaz zużytych składników majątku ruchomego w Urzędzie do Spraw Cudzoziemców - 07.07.2026 Rozmiar: 0.31MB Format: pdf Wykaz zuż",
+   "on_page": "https://www.gov.pl/web/udsc/wykaz-zuzytych-skladnikow-majatku-ruchomego-urzedu-do-spraw-cudzoziemcow---072026",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Wykaz zużytych składników majątku ruchomego Urzędu do Spraw Cudzoziemców - 07.07.2026",
+     "to": "https://www.gov.pl/web/udsc/wykaz-zuzytych-skladnikow-majatku-ruchomego-urzedu-do-spraw-cudzoziemcow---072026"
+    },
+    {
+     "click": "Pobierz plik Wykaz zużytych składników majątku ruchomego w Urzędzie do Spraw Cudzoziemców - 07.07.2026 Rozmiar: 0.31MB Format: pdf Wykaz zuż",
+     "to": "https://www.gov.pl/attachment/f8d3fc3f-15ec-4acb-b2bc-fa8ec4856f3f"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/9e9bb4b4-797d-4b68-a907-9d7b9043a193",
+   "text": "Pobierz plik Wykaz zużytych składników majątku ruchomego w Urzędzie do Spraw Cudzoziemców - 07.2026 Rozmiar: 0.25MB Format: pdf Wykaz zużyty",
+   "on_page": "https://www.gov.pl/web/udsc/informacja-o-zuzytych-skladnikach-rzeczowych-majatku-ruchomego-w-urzedzie-do-spraw-cudzoziemcow",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Informacja o zużytych składnikach rzeczowych majątku ruchomego w Urzędzie do Spraw Cudzoziemców",
+     "to": "https://www.gov.pl/web/udsc/informacja-o-zuzytych-skladnikach-rzeczowych-majatku-ruchomego-w-urzedzie-do-spraw-cudzoziemcow"
+    },
+    {
+     "click": "Pobierz plik Wykaz zużytych składników majątku ruchomego w Urzędzie do Spraw Cudzoziemców - 07.2026 Rozmiar: 0.25MB Format: pdf Wykaz zużyty",
+     "to": "https://www.gov.pl/attachment/9e9bb4b4-797d-4b68-a907-9d7b9043a193"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/fa1df9c6-ebfc-4ebd-b461-41694f6d2dca",
+   "text": "Pobierz plik Wykaz zużytych składników majątku ruchomego Urzędu do Spraw Cudzoziemców - 24.06.2026 Rozmiar: 0.17MB Format: pdf Wykaz zużytyc",
+   "on_page": "https://www.gov.pl/web/udsc/wykaz-zuzytych-skladnikow-majatku-ruchomego-urzedu-do-spraw-cudzoziemcow---24062026",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Wykaz zużytych składników majątku ruchomego Urzędu do Spraw Cudzoziemców - 24.06.2026",
+     "to": "https://www.gov.pl/web/udsc/wykaz-zuzytych-skladnikow-majatku-ruchomego-urzedu-do-spraw-cudzoziemcow---24062026"
+    },
+    {
+     "click": "Pobierz plik Wykaz zużytych składników majątku ruchomego Urzędu do Spraw Cudzoziemców - 24.06.2026 Rozmiar: 0.17MB Format: pdf Wykaz zużytyc",
+     "to": "https://www.gov.pl/attachment/fa1df9c6-ebfc-4ebd-b461-41694f6d2dca"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/f694255e-926b-4e79-ae5f-168b1aed9551",
+   "text": "Pobierz plik Wykaz zużytych składników majątku ruchomego w Urzędzie do Spraw Cudzoziemców - 02.06.2026 Rozmiar: 0.19MB Format: pdf Wykaz zuż",
+   "on_page": "https://www.gov.pl/web/udsc/wykaz-zuzytych-skladnikow-majatku-ruchomego-w-urzedzie-do-spraw-cudzoziemcow-przy-ul-taborowej-33---02062026",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Wykaz zużytych składników majątku ruchomego w Urzędzie do Spraw Cudzoziemców przy ul. Taborowej 33 - 02.06.2026",
+     "to": "https://www.gov.pl/web/udsc/wykaz-zuzytych-skladnikow-majatku-ruchomego-w-urzedzie-do-spraw-cudzoziemcow-przy-ul-taborowej-33---02062026"
+    },
+    {
+     "click": "Pobierz plik Wykaz zużytych składników majątku ruchomego w Urzędzie do Spraw Cudzoziemców - 02.06.2026 Rozmiar: 0.19MB Format: pdf Wykaz zuż",
+     "to": "https://www.gov.pl/attachment/f694255e-926b-4e79-ae5f-168b1aed9551"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/174ce8d1-6c7c-4ea1-997a-4793e4c81d09",
+   "text": "Pobierz plik Wykaz zużytych składników majątku UdSC 2026 Rozmiar: 0.19MB Format: pdf Wykaz zużytych składników majątku UdSC 2026 Wykaz​_zuży",
+   "on_page": "https://www.gov.pl/web/udsc/wykaz-zuzytych-skladnikow-majatku-ruchomego-w-urzedzie-do-spraw-cudzoziemcow-przy-ulicy-taborowej-33-29.04.2026",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Wykaz zużytych składników majątku ruchomego w Urzędzie do Spraw Cudzoziemców przy ul. Taborowej 33 - 29.04.2026",
+     "to": "https://www.gov.pl/web/udsc/wykaz-zuzytych-skladnikow-majatku-ruchomego-w-urzedzie-do-spraw-cudzoziemcow-przy-ulicy-taborowej-33-29.04.2026"
+    },
+    {
+     "click": "Pobierz plik Wykaz zużytych składników majątku UdSC 2026 Rozmiar: 0.19MB Format: pdf Wykaz zużytych składników majątku UdSC 2026 Wykaz​_zuży",
+     "to": "https://www.gov.pl/attachment/174ce8d1-6c7c-4ea1-997a-4793e4c81d09"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/63b22765-f33a-4927-9ea0-4ae1b10974f6",
+   "text": "Pobierz plik Wykaz zużytych składników majątku ruchomego UdSC - 2026 Rozmiar: 0.32MB Format: pdf Wykaz zużytych składników majątku ruchomego",
+   "on_page": "https://www.gov.pl/web/udsc/wykaz-zuzytych-skladnikow-majatku-ruchomego-udsc---2026",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Wykaz zużytych składników majątku ruchomego UdSC - 2026",
+     "to": "https://www.gov.pl/web/udsc/wykaz-zuzytych-skladnikow-majatku-ruchomego-udsc---2026"
+    },
+    {
+     "click": "Pobierz plik Wykaz zużytych składników majątku ruchomego UdSC - 2026 Rozmiar: 0.32MB Format: pdf Wykaz zużytych składników majątku ruchomego",
+     "to": "https://www.gov.pl/attachment/63b22765-f33a-4927-9ea0-4ae1b10974f6"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/60368303-0203-42de-88eb-29673ede2c29",
+   "text": "Pobierz plik Wykaz​_BI​_2025 Rozmiar: 0.14MB Format: pdf Wykaz​_BI​_2025 Wykaz​_BI​_2025.pdf 0.14MB",
+   "on_page": "https://www.gov.pl/web/udsc/wykaz-zbednych-i-zuzytych-skladnikow-rzeczowych-majatku-ruchomego-w-obiekcie-urzedu-do-spraw-cudzoziemcow-przy-ul-taborowej-34",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Wykaz zbędnych i zużytych składników rzeczowych majątku ruchomego w obiekcie Urzędu do Spraw Cudzoziemców przy ul. Taborowej 33",
+     "to": "https://www.gov.pl/web/udsc/wykaz-zbednych-i-zuzytych-skladnikow-rzeczowych-majatku-ruchomego-w-obiekcie-urzedu-do-spraw-cudzoziemcow-przy-ul-taborowej-34"
+    },
+    {
+     "click": "Pobierz plik Wykaz​_BI​_2025 Rozmiar: 0.14MB Format: pdf Wykaz​_BI​_2025 Wykaz​_BI​_2025.pdf 0.14MB",
+     "to": "https://www.gov.pl/attachment/60368303-0203-42de-88eb-29673ede2c29"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/0388f76b-d5a5-40fa-8172-12bfc3e4f0fd",
+   "text": "Pobierz plik PETYCJA UCHWAŁA NR XXIII-220-2025 RADY MIEJSKIEJ W NOWEJ DĘBIE Rozmiar: 3.04MB Format: pdf PETYCJA UCHWAŁA NR XXIII-220-2025 RA",
+   "on_page": "https://www.gov.pl/web/udsc/petycja-uchwala-nr-xxiii-220-2025-rady-miejskiej-w-nowej-debie",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "PETYCJA UCHWAŁA NR XXIII-220-2025 RADY MIEJSKIEJ W NOWEJ DĘBIE",
+     "to": "https://www.gov.pl/web/udsc/petycja-uchwala-nr-xxiii-220-2025-rady-miejskiej-w-nowej-debie"
+    },
+    {
+     "click": "Pobierz plik PETYCJA UCHWAŁA NR XXIII-220-2025 RADY MIEJSKIEJ W NOWEJ DĘBIE Rozmiar: 3.04MB Format: pdf PETYCJA UCHWAŁA NR XXIII-220-2025 RA",
+     "to": "https://www.gov.pl/attachment/0388f76b-d5a5-40fa-8172-12bfc3e4f0fd"
+    }
+   ],
+   "key_hits": [],
+   "error": "TimeoutError: The read operation timed out",
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/20424acf-b528-4c56-94ee-afaff9835407",
+   "text": "Pobierz plik PETYCJA UCHWAŁA NR XXIII-219-2025 RADY MIEJSKIEJ W NOWEJ DĘBIE PETYCJA Rozmiar: 0.30MB Format: pdf PETYCJA UCHWAŁA NR XXIII-219",
+   "on_page": "https://www.gov.pl/web/udsc/petycja-uchwala-nr-xxiii-219-2025-rady-miejskiej-w-nowej-debie",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "PETYCJA UCHWAŁA NR XXIII-219-2025 RADY MIEJSKIEJ W NOWEJ DĘBIE",
+     "to": "https://www.gov.pl/web/udsc/petycja-uchwala-nr-xxiii-219-2025-rady-miejskiej-w-nowej-debie"
+    },
+    {
+     "click": "Pobierz plik PETYCJA UCHWAŁA NR XXIII-219-2025 RADY MIEJSKIEJ W NOWEJ DĘBIE PETYCJA Rozmiar: 0.30MB Format: pdf PETYCJA UCHWAŁA NR XXIII-219",
+     "to": "https://www.gov.pl/attachment/20424acf-b528-4c56-94ee-afaff9835407"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/6035626a-3f6d-4291-843f-620be6fad479",
+   "text": "Pobierz plik Plan​_postępowań​_o​_udzielenie​_zamówień​_2025​_r​_ Rozmiar: 0.08MB Format: pdf Plan​_postępowań​_o​_udzielenie​_zamówień​_202",
+   "on_page": "https://www.gov.pl/web/udsc/plan-postepowan-o-udzielenie-zamowien-na-2025-r",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Plan postępowań o udzielenie zamówień na 2025 r.",
+     "to": "https://www.gov.pl/web/udsc/plan-postepowan-o-udzielenie-zamowien-na-2025-r"
+    },
+    {
+     "click": "Pobierz plik Plan​_postępowań​_o​_udzielenie​_zamówień​_2025​_r​_ Rozmiar: 0.08MB Format: pdf Plan​_postępowań​_o​_udzielenie​_zamówień​_202",
+     "to": "https://www.gov.pl/attachment/6035626a-3f6d-4291-843f-620be6fad479"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/fbb655cd-f7e8-45c5-9cd4-92bc7cdb703f",
+   "text": "Pobierz plik Plan​_postępowań​_o​_udzielenie​_zamówień​_publicznych​_na​_rok​_2026 Rozmiar: 0.09MB Format: pdf Plan​_postępowań​_o​_udzielen",
+   "on_page": "https://www.gov.pl/web/udsc/plan-postepowan-o-udzielenie-zamowien-publicznych-na-2026-r",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Plan postępowań o udzielenie zamówień publicznych na 2026 r.",
+     "to": "https://www.gov.pl/web/udsc/plan-postepowan-o-udzielenie-zamowien-publicznych-na-2026-r"
+    },
+    {
+     "click": "Pobierz plik Plan​_postępowań​_o​_udzielenie​_zamówień​_publicznych​_na​_rok​_2026 Rozmiar: 0.09MB Format: pdf Plan​_postępowań​_o​_udzielen",
+     "to": "https://www.gov.pl/attachment/fbb655cd-f7e8-45c5-9cd4-92bc7cdb703f"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/3d794cc3-723f-4f85-80e5-ad6e73966f94",
+   "text": "Pobierz plik Plan​_postępowań​_o​_udzielenie​_zamówień​_na​_rok​_2026​_-​_wersja​_nr​_2 Rozmiar: 0.07MB Format: pdf Plan​_postępowań​_o​_udz",
+   "on_page": "https://www.gov.pl/web/udsc/plan-postepowan-o-udzielenie-zamowien-publicznych-na-2026-r",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Plan postępowań o udzielenie zamówień publicznych na 2026 r.",
+     "to": "https://www.gov.pl/web/udsc/plan-postepowan-o-udzielenie-zamowien-publicznych-na-2026-r"
+    },
+    {
+     "click": "Pobierz plik Plan​_postępowań​_o​_udzielenie​_zamówień​_na​_rok​_2026​_-​_wersja​_nr​_2 Rozmiar: 0.07MB Format: pdf Plan​_postępowań​_o​_udz",
+     "to": "https://www.gov.pl/attachment/3d794cc3-723f-4f85-80e5-ad6e73966f94"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/a6ed6f14-3b30-42d8-90cc-ea7e7275a8be",
+   "text": "Pobierz plik Plan​_postępowań​_o​_udzielenie​_zamówień​_na​_rok​_2026​_-​_wersja​_nr​_3 Rozmiar: 0.07MB Format: pdf Plan​_postępowań​_o​_udz",
+   "on_page": "https://www.gov.pl/web/udsc/plan-postepowan-o-udzielenie-zamowien-publicznych-na-2026-r",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Plan postępowań o udzielenie zamówień publicznych na 2026 r.",
+     "to": "https://www.gov.pl/web/udsc/plan-postepowan-o-udzielenie-zamowien-publicznych-na-2026-r"
+    },
+    {
+     "click": "Pobierz plik Plan​_postępowań​_o​_udzielenie​_zamówień​_na​_rok​_2026​_-​_wersja​_nr​_3 Rozmiar: 0.07MB Format: pdf Plan​_postępowań​_o​_udz",
+     "to": "https://www.gov.pl/attachment/a6ed6f14-3b30-42d8-90cc-ea7e7275a8be"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/0bcd6c70-87a0-4862-aa7d-7cfc5b017514",
+   "text": "Pobierz plik Raport o stanie zapewnienia dostępności​_stan na 01.01.2025 Rozmiar: 0.14MB Format: pdf Raport o stanie zapewnienia dostępności",
+   "on_page": "https://www.gov.pl/web/udsc/raporty-o-stanie-dostepnosci",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Raporty o stanie dostępności",
+     "to": "https://www.gov.pl/web/udsc/raporty-o-stanie-dostepnosci"
+    },
+    {
+     "click": "Pobierz plik Raport o stanie zapewnienia dostępności​_stan na 01.01.2025 Rozmiar: 0.14MB Format: pdf Raport o stanie zapewnienia dostępności",
+     "to": "https://www.gov.pl/attachment/0bcd6c70-87a0-4862-aa7d-7cfc5b017514"
+    }
+   ],
+   "key_hits": [],
+   "error": "TimeoutError: The read operation timed out",
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/0129c7d8-7a04-427d-bb24-32918b4d10fd",
+   "text": "Pobierz plik Informacja o działalności UdSC 2026.10 Rozmiar: 0.16MB Format: xlsx Informacja o działalności UdSC 2026.10 Informacja​_o​_dział",
+   "on_page": "https://www.gov.pl/web/udsc/raporty2026",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "2026",
+     "to": "https://www.gov.pl/web/udsc/raporty2026"
+    },
+    {
+     "click": "Pobierz plik Informacja o działalności UdSC 2026.10 Rozmiar: 0.16MB Format: xlsx Informacja o działalności UdSC 2026.10 Informacja​_o​_dział",
+     "to": "https://www.gov.pl/attachment/0129c7d8-7a04-427d-bb24-32918b4d10fd"
+    }
+   ],
+   "key_hits": [
+    "T1"
+   ],
+   "error": null,
+   "contexts": [
+    {
+     "task": "T1",
+     "value": 13230,
+     "context": "YWATELA UE) wnioski 4 41 WNIOSEK O WYDANIE KARTY STAŁEGO POBYTU (CZŁONKA RODZINY OBYWATELA UE) wydane dokumenty 4 Lp Sprawa Liczba Opis Lp_opis 1 pobyt czasowy 13230 odwołanie 1 2 pobyt stały 1167 odwołanie 1 3 pobyt rezydenta długoterminowego U"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/e188330f-8be0-4775-878b-fcb70d28d532",
+   "text": "Pobierz plik Informacja o działalności UdSC 2026.09 Rozmiar: 0.16MB Format: xlsx Informacja o działalności UdSC 2026.09 Informacja​_o​_dział",
+   "on_page": "https://www.gov.pl/web/udsc/raporty2026",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "2026",
+     "to": "https://www.gov.pl/web/udsc/raporty2026"
+    },
+    {
+     "click": "Pobierz plik Informacja o działalności UdSC 2026.09 Rozmiar: 0.16MB Format: xlsx Informacja o działalności UdSC 2026.09 Informacja​_o​_dział",
+     "to": "https://www.gov.pl/attachment/e188330f-8be0-4775-878b-fcb70d28d532"
+    }
+   ],
+   "key_hits": [
+    "T1",
+    "T2"
+   ],
+   "error": null,
+   "contexts": [
+    {
+     "task": "T1",
+     "value": 13040,
+     "context": " obyw. UE 11 1 suma 692 453 Sprawa wnioski decyzje 01.01.2026 - 30.09.2026 r. pozytywne negatywne umorzenia pobyt czasowy 396697 210344 18560 12786 pobyt stały 13040 10626 2021 1075 pobyt rezyd. UE 21951 14600 2135 1491 suma 431688 235570 22716 "
+    },
+    {
+     "task": "T2",
+     "value": 7708,
+     "context": "ji danych z udziałem 9% (0,4 tys. spraw). IV. Konsultacje wizowe Wnioskujący wnioski decyzje inne państwo 75167 74598 obligatoryjne 5959 5711 fakultatywne 8221 7708 Razem 89347 88017 W analizowanym okresie sprawozdawczym odnotowano 89 tys. wpły"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/9728abda-ab7b-4d54-bff3-c74c54b64c59",
+   "text": "Pobierz plik Informacja o działalności UdSC 2026.08 Rozmiar: 0.16MB Format: xlsx Informacja o działalności UdSC 2026.08 Informacja​_o​_dział",
+   "on_page": "https://www.gov.pl/web/udsc/raporty2026",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "2026",
+     "to": "https://www.gov.pl/web/udsc/raporty2026"
+    },
+    {
+     "click": "Pobierz plik Informacja o działalności UdSC 2026.08 Rozmiar: 0.16MB Format: xlsx Informacja o działalności UdSC 2026.08 Informacja​_o​_dział",
+     "to": "https://www.gov.pl/attachment/9728abda-ab7b-4d54-bff3-c74c54b64c59"
+    }
+   ],
+   "key_hits": [
+    "T1"
+   ],
+   "error": null,
+   "contexts": [
+    {
+     "task": "T1",
+     "value": 13138,
+     "context": " decyzje 01.01.2026 - 31.08.2026 r. pozytywne negatywne umorzenia pobyt czasowy 352584 181541 16590 11119 pobyt stały 12061 9526 1780 984 pobyt rezyd. UE 19556 13138 1879 1336 suma 384201 204205 20249 13439 Sprawa wnioski wydane dokumenty prawo "
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/722b125a-5121-4a8d-b5ff-06f791f85b95",
+   "text": "Pobierz plik Informacja o działalności UdSC 2026.07 Rozmiar: 0.16MB Format: xlsx Informacja o działalności UdSC 2026.07 Informacja​_o​_dział",
+   "on_page": "https://www.gov.pl/web/udsc/raporty2026",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "2026",
+     "to": "https://www.gov.pl/web/udsc/raporty2026"
+    },
+    {
+     "click": "Pobierz plik Informacja o działalności UdSC 2026.07 Rozmiar: 0.16MB Format: xlsx Informacja o działalności UdSC 2026.07 Informacja​_o​_dział",
+     "to": "https://www.gov.pl/attachment/722b125a-5121-4a8d-b5ff-06f791f85b95"
+    }
+   ],
+   "key_hits": [
+    "T1"
+   ],
+   "error": null,
+   "contexts": [
+    {
+     "task": "T1",
+     "value": 13399,
+     "context": " 4 0 0 0 29 120 polski dokument tożsamości cudzoziemca 3 1 1 0 0 0 0 0 1 3 wiza (nowa + Schengen) 7 3 0 0 3 0 0 0 2 8 Razem 12103 2961 4490 3355 241 2 0 2 2348 13399 Sprawa wnioski wydane zezwolenia inne decyzje pob. stały dla członków rodzin re"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/f58d2ec4-405d-4abb-b69d-468a79f1a739",
+   "text": "Pobierz plik Informacja o działalności UdSC - I połowa 2026 r. Rozmiar: 0.15MB Format: xlsx Informacja o działalności UdSC - I połowa 2026 r",
+   "on_page": "https://www.gov.pl/web/udsc/raporty2026",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "2026",
+     "to": "https://www.gov.pl/web/udsc/raporty2026"
+    },
+    {
+     "click": "Pobierz plik Informacja o działalności UdSC - I połowa 2026 r. Rozmiar: 0.15MB Format: xlsx Informacja o działalności UdSC - I połowa 2026 r",
+     "to": "https://www.gov.pl/attachment/f58d2ec4-405d-4abb-b69d-468a79f1a739"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/e6c913b3-0385-407b-ab90-d2ca491205f8",
+   "text": "Pobierz plik Informacja o działalności UdSC 2026.05 Rozmiar: 0.16MB Format: xlsx Informacja o działalności UdSC 2026.05 Informacja​_o​_dział",
+   "on_page": "https://www.gov.pl/web/udsc/raporty2026",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "2026",
+     "to": "https://www.gov.pl/web/udsc/raporty2026"
+    },
+    {
+     "click": "Pobierz plik Informacja o działalności UdSC 2026.05 Rozmiar: 0.16MB Format: xlsx Informacja o działalności UdSC 2026.05 Informacja​_o​_dział",
+     "to": "https://www.gov.pl/attachment/e6c913b3-0385-407b-ab90-d2ca491205f8"
+    }
+   ],
+   "key_hits": [
+    "T2"
+   ],
+   "error": null,
+   "contexts": [
+    {
+     "task": "T2",
+     "value": 7711,
+     "context": "wne uchylenie i przekazanie do ponownego rozp. uchylenie i umorzenie pobyt humanitarny pobyt tolerowany cofnięcie zakazu wjazdu inne Suma decyzji pobyt czasowy 7711 1395 3062 2157 120 0 0 0 670 7404 pobyt stały 513 311 88 74 5 0 0 0 70 548 poby"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/c28af99d-9c6c-4cdf-9ca0-feae889c6528",
+   "text": "Pobierz plik Informacja o działalności UdSC 2026.04 Rozmiar: 0.16MB Format: xlsx Informacja o działalności UdSC 2026.04 Informacja​_o​_dział",
+   "on_page": "https://www.gov.pl/web/udsc/raporty2026",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "2026",
+     "to": "https://www.gov.pl/web/udsc/raporty2026"
+    },
+    {
+     "click": "Pobierz plik Informacja o działalności UdSC 2026.04 Rozmiar: 0.16MB Format: xlsx Informacja o działalności UdSC 2026.04 Informacja​_o​_dział",
+     "to": "https://www.gov.pl/attachment/c28af99d-9c6c-4cdf-9ca0-feae889c6528"
+    }
+   ],
+   "key_hits": [
+    "T2"
+   ],
+   "error": null,
+   "contexts": [
+    {
+     "task": "T2",
+     "value": 7673,
+     "context": "dz. obyw. UE 10 6 suma 514 434 Sprawa wnioski decyzje 01.01.2026 - 30.04.2026 r. pozytywne negatywne umorzenia pobyt czasowy 212137 92667 7805 4784 pobyt stały 7673 4722 788 565 pobyt rezyd. UE 9866 6804 901 672 suma 229676 104193 9494 6021 Spr"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/5f99024c-d507-43d8-982f-1fcf28fa6ac0",
+   "text": "Pobierz plik Informacja o działalności UdSC 2026.03 Rozmiar: 0.15MB Format: xlsx Informacja o działalności UdSC 2026.03 Informacja​_o​_dział",
+   "on_page": "https://www.gov.pl/web/udsc/raporty2026",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "2026",
+     "to": "https://www.gov.pl/web/udsc/raporty2026"
+    },
+    {
+     "click": "Pobierz plik Informacja o działalności UdSC 2026.03 Rozmiar: 0.15MB Format: xlsx Informacja o działalności UdSC 2026.03 Informacja​_o​_dział",
+     "to": "https://www.gov.pl/attachment/5f99024c-d507-43d8-982f-1fcf28fa6ac0"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/edd12afc-26ac-4f96-b2d6-f9b7beff4bd5",
+   "text": "Pobierz plik Informacja o działalności UDSC 2026.02 Rozmiar: 0.15MB Format: xlsx Informacja o działalności UDSC 2026.02 Informacja​_o​_dział",
+   "on_page": "https://www.gov.pl/web/udsc/raporty2026",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "2026",
+     "to": "https://www.gov.pl/web/udsc/raporty2026"
+    },
+    {
+     "click": "Pobierz plik Informacja o działalności UDSC 2026.02 Rozmiar: 0.15MB Format: xlsx Informacja o działalności UDSC 2026.02 Informacja​_o​_dział",
+     "to": "https://www.gov.pl/attachment/edd12afc-26ac-4f96-b2d6-f9b7beff4bd5"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/6dc92993-25ee-49ae-9dc9-9eb0cc987464",
+   "text": "Pobierz plik Informacja o działalności UdSC 2026.01 Rozmiar: 0.13MB Format: xlsx Informacja o działalności UdSC 2026.01 Informacja​_o​_dział",
+   "on_page": "https://www.gov.pl/web/udsc/raporty2026",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "2026",
+     "to": "https://www.gov.pl/web/udsc/raporty2026"
+    },
+    {
+     "click": "Pobierz plik Informacja o działalności UdSC 2026.01 Rozmiar: 0.13MB Format: xlsx Informacja o działalności UdSC 2026.01 Informacja​_o​_dział",
+     "to": "https://www.gov.pl/attachment/6dc92993-25ee-49ae-9dc9-9eb0cc987464"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/384e0769-5f13-4f3a-8254-45fe0bd8ba4c",
+   "text": "Pobierz plik Informacja o działalności UdSC 2025.02 Rozmiar: 0.14MB Format: xlsx Informacja o działalności UdSC 2025.02 Informacja​_o​_dział",
+   "on_page": "https://www.gov.pl/web/udsc/2025r",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "2025",
+     "to": "https://www.gov.pl/web/udsc/2025r"
+    },
+    {
+     "click": "Pobierz plik Informacja o działalności UdSC 2025.02 Rozmiar: 0.14MB Format: xlsx Informacja o działalności UdSC 2025.02 Informacja​_o​_dział",
+     "to": "https://www.gov.pl/attachment/384e0769-5f13-4f3a-8254-45fe0bd8ba4c"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/83133508-082b-4cdb-889d-8bc8f3977f04",
+   "text": "Pobierz plik Informacja o działalności UdSC 2025.03 Rozmiar: 0.14MB Format: xlsx Informacja o działalności UdSC 2025.03 Informacja​_o​_dział",
+   "on_page": "https://www.gov.pl/web/udsc/2025r",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "2025",
+     "to": "https://www.gov.pl/web/udsc/2025r"
+    },
+    {
+     "click": "Pobierz plik Informacja o działalności UdSC 2025.03 Rozmiar: 0.14MB Format: xlsx Informacja o działalności UdSC 2025.03 Informacja​_o​_dział",
+     "to": "https://www.gov.pl/attachment/83133508-082b-4cdb-889d-8bc8f3977f04"
+    }
+   ],
+   "key_hits": [
+    "T2"
+   ],
+   "error": null,
+   "contexts": [
+    {
+     "task": "T2",
+     "value": 7685,
+     "context": "awa wnioski decyzje 01.01.2025 - 31.03.2025 r. pozytywne negatywne umorzenia pobyt czasowy 119884 86602 6685 2680 pobyt stały 5541 4008 613 296 pobyt rezyd. UE 7685 4862 767 487 suma 133110 95472 8065 3463 Sprawa wnioski wydane dokumenty prawo "
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/6adafe21-55c6-4b2d-b94f-3ea8d85b8521",
+   "text": "Pobierz plik Informacja o działalności UdSC 2025.04 Rozmiar: 0.14MB Format: xlsx Informacja o działalności UdSC 2025.04 Informacja​_o​_dział",
+   "on_page": "https://www.gov.pl/web/udsc/2025r",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "2025",
+     "to": "https://www.gov.pl/web/udsc/2025r"
+    },
+    {
+     "click": "Pobierz plik Informacja o działalności UdSC 2025.04 Rozmiar: 0.14MB Format: xlsx Informacja o działalności UdSC 2025.04 Informacja​_o​_dział",
+     "to": "https://www.gov.pl/attachment/6adafe21-55c6-4b2d-b94f-3ea8d85b8521"
+    }
+   ],
+   "key_hits": [
+    "T2"
+   ],
+   "error": null,
+   "contexts": [
+    {
+     "task": "T2",
+     "value": 7579,
+     "context": " 3 0 0 0 0 37 65 polski dokument tożsamości cudzoziemca 0 0 0 0 0 0 0 0 2 2 wiza (nowa + Schengen) 3 2 0 0 3 0 0 0 2 7 Razem 7408 1482 3150 1377 125 0 0 2 1443 7579 Sprawa wnioski wydane zezwolenia inne decyzje pob. stały dla członków rodzin re"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/a0edf48b-4be7-4eb9-b0ca-f66a37ea82f4",
+   "text": "Pobierz plik Informacja o działalności UdSC 2025.05 Rozmiar: 0.14MB Format: xlsx Informacja o działalności UdSC 2025.05 Informacja​_o​_dział",
+   "on_page": "https://www.gov.pl/web/udsc/2025r",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "2025",
+     "to": "https://www.gov.pl/web/udsc/2025r"
+    },
+    {
+     "click": "Pobierz plik Informacja o działalności UdSC 2025.05 Rozmiar: 0.14MB Format: xlsx Informacja o działalności UdSC 2025.05 Informacja​_o​_dział",
+     "to": "https://www.gov.pl/attachment/a0edf48b-4be7-4eb9-b0ca-f66a37ea82f4"
+    }
+   ],
+   "key_hits": [
+    "T1"
+   ],
+   "error": null,
+   "contexts": [
+    {
+     "task": "T1",
+     "value": 13416,
+     "context": "5 r. pozytywne negatywne umorzenia pobyt czasowy 207089 145208 11063 4586 pobyt stały 9019 7142 1113 496 pobyt rezyd. UE 12849 8230 1240 851 suma 228957 160580 13416 5933 Sprawa wnioski wydane dokumenty prawo pob. obyw. UE 2129 1619 prawo st. po"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/19d65c1b-63fb-4f1f-994a-7ad55c325070",
+   "text": "Pobierz plik Informacja o działalności UdSC 2025.06 Rozmiar: 0.14MB Format: xlsx Informacja o działalności UdSC 2025.06 Informacja​_o​_dział",
+   "on_page": "https://www.gov.pl/web/udsc/2025r",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "2025",
+     "to": "https://www.gov.pl/web/udsc/2025r"
+    },
+    {
+     "click": "Pobierz plik Informacja o działalności UdSC 2025.06 Rozmiar: 0.14MB Format: xlsx Informacja o działalności UdSC 2025.06 Informacja​_o​_dział",
+     "to": "https://www.gov.pl/attachment/19d65c1b-63fb-4f1f-994a-7ad55c325070"
+    }
+   ],
+   "key_hits": [
+    "T1"
+   ],
+   "error": null,
+   "contexts": [
+    {
+     "task": "T1",
+     "value": 13146,
+     "context": "ędzynarodowej: Obywatelstwo 01.06.2025 - 30.06.2025 r. Status uchodźcy Ochrona uzupełniająca Pobyt tolerowany Negatywna Umorzenie UKRAINA 0 2 0 304 88 BIAŁORUŚ 13 146 0 11 15 ROSJA 8 5 0 17 11 TADŻYKISTAN 0 0 0 4 17 ETIOPIA 0 7 0 0 13 Pozostałe 4"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/5c14748c-d4d9-4b27-a169-a5840cefea52",
+   "text": "Pobierz plik Informacja o działalności UdSC 2025.08 Rozmiar: 0.15MB Format: xlsx Informacja o działalności UdSC 2025.08 Informacja​_o​_dział",
+   "on_page": "https://www.gov.pl/web/udsc/2025r",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "2025",
+     "to": "https://www.gov.pl/web/udsc/2025r"
+    },
+    {
+     "click": "Pobierz plik Informacja o działalności UdSC 2025.08 Rozmiar: 0.15MB Format: xlsx Informacja o działalności UdSC 2025.08 Informacja​_o​_dział",
+     "to": "https://www.gov.pl/attachment/5c14748c-d4d9-4b27-a169-a5840cefea52"
+    }
+   ],
+   "key_hits": [],
+   "error": "URLError: <urlopen error [WinError 10054] An existing connection was forcibly closed by th",
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/e6b41089-e842-4b7d-919c-c02f0045f710",
+   "text": "Pobierz plik Informacja o działalności UdSC 2025.09 Rozmiar: 0.15MB Format: xlsx Informacja o działalności UdSC 2025.09 Informacja​_o​_dział",
+   "on_page": "https://www.gov.pl/web/udsc/2025r",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "2025",
+     "to": "https://www.gov.pl/web/udsc/2025r"
+    },
+    {
+     "click": "Pobierz plik Informacja o działalności UdSC 2025.09 Rozmiar: 0.15MB Format: xlsx Informacja o działalności UdSC 2025.09 Informacja​_o​_dział",
+     "to": "https://www.gov.pl/attachment/e6b41089-e842-4b7d-919c-c02f0045f710"
+    }
+   ],
+   "key_hits": [],
+   "error": "TimeoutError: The read operation timed out",
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/abc65c1e-b129-4a01-b2b8-e28ef7889bc4",
+   "text": "Pobierz plik Informacja o działalności UdSC 2025.10 Rozmiar: 0.15MB Format: xlsx Informacja o działalności UdSC 2025.10 Informacja​_o​_dział",
+   "on_page": "https://www.gov.pl/web/udsc/2025r",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "2025",
+     "to": "https://www.gov.pl/web/udsc/2025r"
+    },
+    {
+     "click": "Pobierz plik Informacja o działalności UdSC 2025.10 Rozmiar: 0.15MB Format: xlsx Informacja o działalności UdSC 2025.10 Informacja​_o​_dział",
+     "to": "https://www.gov.pl/attachment/abc65c1e-b129-4a01-b2b8-e28ef7889bc4"
+    }
+   ],
+   "key_hits": [
+    "T1"
+   ],
+   "error": null,
+   "contexts": [
+    {
+     "task": "T1",
+     "value": 13137,
+     "context": ". UE 7 7 suma 591 478 Sprawa wnioski decyzje 01.01.2025 - 31.10.2025 r. pozytywne negatywne umorzenia pobyt czasowy 423266 280871 22270 10064 pobyt stały 17730 13137 2335 984 pobyt rezyd. UE 28780 16112 2594 1734 suma 469776 310120 27199 12782 S"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/a35ec6fc-8d00-4cb5-ab43-f98ad43b8711",
+   "text": "Pobierz plik Zestawienie roczne - 2025 r. Rozmiar: 0.18MB Format: xlsx Zestawienie roczne - 2025 r. Zestawienie​_roczne​_-​_2025​_r.xlsx 0.1",
+   "on_page": "https://www.gov.pl/web/udsc/zestawienia-roczne",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Zestawienia roczne",
+     "to": "https://www.gov.pl/web/udsc/zestawienia-roczne"
+    },
+    {
+     "click": "Pobierz plik Zestawienie roczne - 2025 r. Rozmiar: 0.18MB Format: xlsx Zestawienie roczne - 2025 r. Zestawienie​_roczne​_-​_2025​_r.xlsx 0.1",
+     "to": "https://www.gov.pl/attachment/a35ec6fc-8d00-4cb5-ab43-f98ad43b8711"
+    }
+   ],
+   "key_hits": [
+    "T1"
+   ],
+   "error": null,
+   "contexts": [
+    {
+     "task": "T1",
+     "value": 13232,
+     "context": ".007557436517533253 Wietnam 1 13 14 0.10580411124546554 Wybrzeże Kości Słoniowej 1 4 5 0.037787182587666265 Zimbabwe 4 15 19 0.1435912938331318 Razem 4239 8993 13232 100 Tabela 2: Liczba osób, wobec których w 2025 r. Szef Urzędu do Spraw Cudzozi"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/96593d2e-0ecf-418a-b7d0-cd951b8c050d",
+   "text": "Pobierz plik Raport na temat obywateli Białorusi - stan na 1 grudnia 2026 r. Rozmiar: 0.10MB Format: docx Raport na temat obywateli Białorus",
+   "on_page": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-bialorusi",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Raporty dotyczące obywateli Białorusi",
+     "to": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-bialorusi"
+    },
+    {
+     "click": "Pobierz plik Raport na temat obywateli Białorusi - stan na 1 grudnia 2026 r. Rozmiar: 0.10MB Format: docx Raport na temat obywateli Białorus",
+     "to": "https://www.gov.pl/attachment/96593d2e-0ecf-418a-b7d0-cd951b8c050d"
+    }
+   ],
+   "key_hits": [],
+   "error": "TimeoutError: The read operation timed out",
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/a5625be4-7a45-44ef-8d9d-924831826c92",
+   "text": "Pobierz plik Raport na temat obywateli Białorusi - stan na 1 listopada 2026 r. Rozmiar: 0.68MB Format: docx Raport na temat obywateli Białor",
+   "on_page": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-bialorusi",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Raporty dotyczące obywateli Białorusi",
+     "to": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-bialorusi"
+    },
+    {
+     "click": "Pobierz plik Raport na temat obywateli Białorusi - stan na 1 listopada 2026 r. Rozmiar: 0.68MB Format: docx Raport na temat obywateli Białor",
+     "to": "https://www.gov.pl/attachment/a5625be4-7a45-44ef-8d9d-924831826c92"
+    }
+   ],
+   "key_hits": [],
+   "error": "TimeoutError: stopped after 121 s and 712193 bytes",
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/365422fd-edd2-4ac7-b845-c4b25145b7e7",
+   "text": "Pobierz plik Raport na temat obywateli Białorusi - stan na 1 października 2026 r. Rozmiar: 0.10MB Format: docx Raport na temat obywateli Bia",
+   "on_page": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-bialorusi",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Raporty dotyczące obywateli Białorusi",
+     "to": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-bialorusi"
+    },
+    {
+     "click": "Pobierz plik Raport na temat obywateli Białorusi - stan na 1 października 2026 r. Rozmiar: 0.10MB Format: docx Raport na temat obywateli Bia",
+     "to": "https://www.gov.pl/attachment/365422fd-edd2-4ac7-b845-c4b25145b7e7"
+    }
+   ],
+   "key_hits": [],
+   "error": "TimeoutError: The read operation timed out",
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/aed3b2b4-0d8d-4034-a7b0-97f068a72f4a",
+   "text": "Pobierz plik Raport na temat obywateli Białorusi - stan na 1 września 2026 r. Rozmiar: 0.10MB Format: docx Raport na temat obywateli Białoru",
+   "on_page": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-bialorusi",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Raporty dotyczące obywateli Białorusi",
+     "to": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-bialorusi"
+    },
+    {
+     "click": "Pobierz plik Raport na temat obywateli Białorusi - stan na 1 września 2026 r. Rozmiar: 0.10MB Format: docx Raport na temat obywateli Białoru",
+     "to": "https://www.gov.pl/attachment/aed3b2b4-0d8d-4034-a7b0-97f068a72f4a"
+    }
+   ],
+   "key_hits": [
+    "T1"
+   ],
+   "error": null,
+   "contexts": [
+    {
+     "task": "T1",
+     "value": 13109,
+     "context": "02 6 (stan na dzień 1. 0 9 .20 26 r. ) OBYWATELSTWO 2022 2023 2024 2025 2026* od 24.02.2022 BIAŁORUŚ 3 132 3 713 3 944 2 995 1 166 14 950 POZOSTAŁE 6 801 5 800 13 109 10 237 2 815 38 762 SUMA 9 933 9 513 17 053 13 232 3 981 53 712 Statystyka decy"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/7089372c-4050-4051-80ad-a7983a4353dc",
+   "text": "Pobierz plik Raport na temat obywateli Białorusi - stan na 1 sierpnia 2026 r. Rozmiar: 0.10MB Format: docx Raport na temat obywateli Białoru",
+   "on_page": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-bialorusi",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Raporty dotyczące obywateli Białorusi",
+     "to": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-bialorusi"
+    },
+    {
+     "click": "Pobierz plik Raport na temat obywateli Białorusi - stan na 1 sierpnia 2026 r. Rozmiar: 0.10MB Format: docx Raport na temat obywateli Białoru",
+     "to": "https://www.gov.pl/attachment/7089372c-4050-4051-80ad-a7983a4353dc"
+    }
+   ],
+   "key_hits": [
+    "T1"
+   ],
+   "error": null,
+   "contexts": [
+    {
+     "task": "T1",
+     "value": 13109,
+     "context": "02 6 (stan na dzień 1. 0 8 .20 26 r. ) OBYWATELSTWO 2022 2023 2024 2025 2026* od 24.02.2022 BIAŁORUŚ 3 132 3 713 3 944 2 995 1 077 14 861 POZOSTAŁE 6 801 5 800 13 109 10 237 2 529 38 476 SUMA 9 933 9 513 17 053 13 232 3 606 53 337 Statystyka decy"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/eea8fd87-82d0-47c5-82bb-09b04f8cbd24",
+   "text": "Pobierz plik Raport na temat obywateli Białorusi - stan na 1 lipca 2026 r. Rozmiar: 0.08MB Format: docx Raport na temat obywateli Białorusi ",
+   "on_page": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-bialorusi",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Raporty dotyczące obywateli Białorusi",
+     "to": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-bialorusi"
+    },
+    {
+     "click": "Pobierz plik Raport na temat obywateli Białorusi - stan na 1 lipca 2026 r. Rozmiar: 0.08MB Format: docx Raport na temat obywateli Białorusi ",
+     "to": "https://www.gov.pl/attachment/eea8fd87-82d0-47c5-82bb-09b04f8cbd24"
+    }
+   ],
+   "key_hits": [
+    "T1"
+   ],
+   "error": null,
+   "contexts": [
+    {
+     "task": "T1",
+     "value": 13109,
+     "context": "-202 6 (stan na dzień 1. 0 7 .20 26 r. ) OBYWATELSTWO 2022 2023 2024 2025 2026* od 24.02.2022 BIAŁORUŚ 3 132 3 713 3 944 2 995 957 14 741 POZOSTAŁE 6 801 5 800 13 109 10 237 2 196 38 143 SUMA 9 933 9 513 17 053 13 232 3 153 52 884 Statystyka decy"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/be8fbc99-917f-4328-9efc-dbc67b8be152",
+   "text": "Pobierz plik Raport na temat obywateli Białorusi - stan na 1 czerwca 2026 r. Rozmiar: 0.46MB Format: docx Raport na temat obywateli Białorus",
+   "on_page": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-bialorusi",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Raporty dotyczące obywateli Białorusi",
+     "to": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-bialorusi"
+    },
+    {
+     "click": "Pobierz plik Raport na temat obywateli Białorusi - stan na 1 czerwca 2026 r. Rozmiar: 0.46MB Format: docx Raport na temat obywateli Białorus",
+     "to": "https://www.gov.pl/attachment/be8fbc99-917f-4328-9efc-dbc67b8be152"
+    }
+   ],
+   "key_hits": [
+    "T1"
+   ],
+   "error": null,
+   "contexts": [
+    {
+     "task": "T1",
+     "value": 13109,
+     "context": "-202 6 (stan na dzień 1. 0 6 .20 26 r. ) OBYWATELSTWO 2022 2023 2024 2025 2026* od 24.02.2022 BIAŁORUŚ 3 132 3 713 3 944 2 995 816 14 600 POZOSTAŁE 6 801 5 800 13 109 10 237 1 880 37 827 SUMA 9 933 9 513 17 053 13 232 2 696 52 427 Rzeczpospolita "
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/06ec67ab-c4af-4ccc-a943-283c34157c84",
+   "text": "Pobierz plik Raport na temat obywateli Białorusi - stan na 1 maja 2026 r. Rozmiar: 0.08MB Format: docx Raport na temat obywateli Białorusi -",
+   "on_page": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-bialorusi",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Raporty dotyczące obywateli Białorusi",
+     "to": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-bialorusi"
+    },
+    {
+     "click": "Pobierz plik Raport na temat obywateli Białorusi - stan na 1 maja 2026 r. Rozmiar: 0.08MB Format: docx Raport na temat obywateli Białorusi -",
+     "to": "https://www.gov.pl/attachment/06ec67ab-c4af-4ccc-a943-283c34157c84"
+    }
+   ],
+   "key_hits": [
+    "T1"
+   ],
+   "error": null,
+   "contexts": [
+    {
+     "task": "T1",
+     "value": 13109,
+     "context": "-202 6 (stan na dzień 1. 0 5 .20 26 r. ) OBYWATELSTWO 2022 2023 2024 2025 2026* od 24.02.2022 BIAŁORUŚ 3 132 3 713 3 944 2 995 654 14 438 POZOSTAŁE 6 801 5 800 13 109 10 237 1 528 37 475 SUMA 9 933 9 513 17 053 13 232 2 182 51 913 Polska pozostaj"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/d7eb9d42-3db1-4077-b82a-7cba2d283e08",
+   "text": "Pobierz plik Raport na temat obywateli Białorusi - stan na 1 kwietnia 2026 r. Rozmiar: 0.26MB Format: docx Raport na temat obywateli Białoru",
+   "on_page": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-bialorusi",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Raporty dotyczące obywateli Białorusi",
+     "to": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-bialorusi"
+    },
+    {
+     "click": "Pobierz plik Raport na temat obywateli Białorusi - stan na 1 kwietnia 2026 r. Rozmiar: 0.26MB Format: docx Raport na temat obywateli Białoru",
+     "to": "https://www.gov.pl/attachment/d7eb9d42-3db1-4077-b82a-7cba2d283e08"
+    }
+   ],
+   "key_hits": [
+    "T1"
+   ],
+   "error": null,
+   "contexts": [
+    {
+     "task": "T1",
+     "value": 13109,
+     "context": "-202 6 (stan na dzień 1. 0 4 .20 26 r. ) OBYWATELSTWO 2022 2023 2024 2025 2026* od 24.02.2022 BIAŁORUŚ 3 132 3 713 3 944 2 995 506 14 290 POZOSTAŁE 6 801 5 800 13 109 10 237 1 133 37 080 SUMA 9 933 9 513 17 053 13 232 1 639 51 370 Polska rejestru"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/10d5b904-b6b2-4058-b88e-11fe90313a22",
+   "text": "Pobierz plik Raport na temat obywateli Białorusi - stan na 1 marca 2026 r. Rozmiar: 0.07MB Format: docx Raport na temat obywateli Białorusi ",
+   "on_page": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-bialorusi",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Raporty dotyczące obywateli Białorusi",
+     "to": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-bialorusi"
+    },
+    {
+     "click": "Pobierz plik Raport na temat obywateli Białorusi - stan na 1 marca 2026 r. Rozmiar: 0.07MB Format: docx Raport na temat obywateli Białorusi ",
+     "to": "https://www.gov.pl/attachment/10d5b904-b6b2-4058-b88e-11fe90313a22"
+    }
+   ],
+   "key_hits": [
+    "T1"
+   ],
+   "error": null,
+   "contexts": [
+    {
+     "task": "T1",
+     "value": 13109,
+     "context": " -202 6 (stan na dzień 1. 03 .20 26 r. ) OBYWATELSTWO 2022 2023 2024 2025 2026* od 24.02.2022 BIAŁORUŚ 3 132 3 713 3 944 2 995 343 14 127 POZOSTAŁE 6 801 5 800 13 109 10 237 737 36 684 SUMA 9 933 9 513 17 053 13 232 1 080 50 811 Polska rejestruje"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/2c17e311-d72d-4e73-abcc-8b2bb9293206",
+   "text": "Pobierz plik Raport na temat obywateli Białorusi - stan na 1 lutego 2026 r. Rozmiar: 0.06MB Format: docx Raport na temat obywateli Białorusi",
+   "on_page": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-bialorusi",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Raporty dotyczące obywateli Białorusi",
+     "to": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-bialorusi"
+    },
+    {
+     "click": "Pobierz plik Raport na temat obywateli Białorusi - stan na 1 lutego 2026 r. Rozmiar: 0.06MB Format: docx Raport na temat obywateli Białorusi",
+     "to": "https://www.gov.pl/attachment/2c17e311-d72d-4e73-abcc-8b2bb9293206"
+    }
+   ],
+   "key_hits": [
+    "T1"
+   ],
+   "error": null,
+   "contexts": [
+    {
+     "task": "T1",
+     "value": 13109,
+     "context": " -202 6 (stan na dzień 1.0 2 .20 26 r. ) OBYWATELSTWO 2022 2023 2024 2025 2026* od 24.02.2022 BIAŁORUŚ 3 132 3 713 3 944 2 995 188 13 665 POZOSTAŁE 6 801 5 800 13 109 10 237 361 35 713 SUMA 9 933 9 513 17 053 13 232 549 49 378 W okresie od 9 sier"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/ecf6a54a-dfaa-4b7e-beb6-4f7a5f519474",
+   "text": "Pobierz plik Raport na temat obywateli Białorusi - stan na 1 stycznia 2026 r. Rozmiar: 0.07MB Format: docx Raport na temat obywateli Białoru",
+   "on_page": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-bialorusi",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Raporty dotyczące obywateli Białorusi",
+     "to": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-bialorusi"
+    },
+    {
+     "click": "Pobierz plik Raport na temat obywateli Białorusi - stan na 1 stycznia 2026 r. Rozmiar: 0.07MB Format: docx Raport na temat obywateli Białoru",
+     "to": "https://www.gov.pl/attachment/ecf6a54a-dfaa-4b7e-beb6-4f7a5f519474"
+    }
+   ],
+   "key_hits": [
+    "T1"
+   ],
+   "error": null,
+   "contexts": [
+    {
+     "task": "T1",
+     "value": 13204,
+     "context": "narodowej w latach 2020-202 5 (stan na dzień 1.01 .20 26 ) OBYWATELSTWO 2020 2021 2022 2023 2024 2025* od 24.02.2022 BIAŁORUŚ 407 2 257 3 132 3 713 3 944 2 990 13 204 POZOSTAŁE 2 396 5 442 6 801 5 800 13 109 10 216 34 960 SUMA 2 803 7 699 9 933 9"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/5fe8a4ff-4286-48e9-87fa-10ad1530cfee",
+   "text": "Pobierz plik Raport na temat obywateli Ukrainy - stan na 1 listopada 2026 r. Rozmiar: 0.12MB Format: docx Raport na temat obywateli Ukrainy ",
+   "on_page": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-Ukrainy",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Raporty dotyczące obywateli Ukrainy",
+     "to": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-Ukrainy"
+    },
+    {
+     "click": "Pobierz plik Raport na temat obywateli Ukrainy - stan na 1 listopada 2026 r. Rozmiar: 0.12MB Format: docx Raport na temat obywateli Ukrainy ",
+     "to": "https://www.gov.pl/attachment/5fe8a4ff-4286-48e9-87fa-10ad1530cfee"
+    }
+   ],
+   "key_hits": [],
+   "error": "TimeoutError: The read operation timed out",
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/fffa5034-630d-4370-97e3-eef377511ecd",
+   "text": "Pobierz plik Raport na temat obywateli Ukrainy - stan na 1 października 2026 r. Rozmiar: 0.14MB Format: docx Raport na temat obywateli Ukrai",
+   "on_page": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-Ukrainy",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Raporty dotyczące obywateli Ukrainy",
+     "to": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-Ukrainy"
+    },
+    {
+     "click": "Pobierz plik Raport na temat obywateli Ukrainy - stan na 1 października 2026 r. Rozmiar: 0.14MB Format: docx Raport na temat obywateli Ukrai",
+     "to": "https://www.gov.pl/attachment/fffa5034-630d-4370-97e3-eef377511ecd"
+    }
+   ],
+   "key_hits": [
+    "T2"
+   ],
+   "error": null,
+   "contexts": [
+    {
+     "task": "T2",
+     "value": 7506,
+     "context": "cja Praca Inne Razem 2017 Ukraina 4 260 6 933 53 391 5 684 70 268 pozostałe 4 720 5 325 19 689 3 217 32 951 suma 8 980 12 258 73 080 8 901 103 219 2018 Ukraina 7 506 6 095 58 394 8 236 80 231 pozostałe 5 693 5 655 17 874 4 602 33 824 suma 13 199"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/37d33a76-f989-498e-8b7a-bd54e830c229",
+   "text": "Pobierz plik Raport na temat obywateli Ukrainy - stan na 1 września 2026 r. Rozmiar: 0.14MB Format: docx Raport na temat obywateli Ukrainy -",
+   "on_page": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-Ukrainy",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Raporty dotyczące obywateli Ukrainy",
+     "to": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-Ukrainy"
+    },
+    {
+     "click": "Pobierz plik Raport na temat obywateli Ukrainy - stan na 1 września 2026 r. Rozmiar: 0.14MB Format: docx Raport na temat obywateli Ukrainy -",
+     "to": "https://www.gov.pl/attachment/37d33a76-f989-498e-8b7a-bd54e830c229"
+    }
+   ],
+   "key_hits": [
+    "T2"
+   ],
+   "error": null,
+   "contexts": [
+    {
+     "task": "T2",
+     "value": 7675,
+     "context": "3 Razem 377 960 86 211 14 927 29 011 508 109 2026 Ukraina 173 171 29 848 1 032 35 424 239 475 pozostałe 82 100 10 897 6 643 13 469 113 109 Razem 255 271 40 745 7 675 48 893 352 584 Suma 2 667 039 366 437 159 823 383 859 3 577 158 Decyzje pozytyw"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/3f480a63-bef8-4aea-91fe-a437880dffa7",
+   "text": "Pobierz plik Raport na temat obywateli Ukrainy - stan na 1 sierpnia 2026 r. Rozmiar: 0.14MB Format: docx Raport na temat obywateli Ukrainy -",
+   "on_page": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-Ukrainy",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Raporty dotyczące obywateli Ukrainy",
+     "to": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-Ukrainy"
+    },
+    {
+     "click": "Pobierz plik Raport na temat obywateli Ukrainy - stan na 1 sierpnia 2026 r. Rozmiar: 0.14MB Format: docx Raport na temat obywateli Ukrainy -",
+     "to": "https://www.gov.pl/attachment/3f480a63-bef8-4aea-91fe-a437880dffa7"
+    }
+   ],
+   "key_hits": [
+    "T2"
+   ],
+   "error": null,
+   "contexts": [
+    {
+     "task": "T2",
+     "value": 7506,
+     "context": "cja Praca Inne Razem 2017 Ukraina 4 260 6 933 53 391 5 684 70 268 pozostałe 4 720 5 325 19 689 3 217 32 951 suma 8 980 12 258 73 080 8 901 103 219 2018 Ukraina 7 506 6 095 58 394 8 236 80 231 pozostałe 5 693 5 655 17 874 4 602 33 824 suma 13 199"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/388c2208-3c00-47f3-94bb-88d5f2c5013e",
+   "text": "Pobierz plik Raport na temat obywateli Ukrainy - stan na 1 lipca 2026 r. Rozmiar: 0.14MB Format: docx Raport na temat obywateli Ukrainy - st",
+   "on_page": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-Ukrainy",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Raporty dotyczące obywateli Ukrainy",
+     "to": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-Ukrainy"
+    },
+    {
+     "click": "Pobierz plik Raport na temat obywateli Ukrainy - stan na 1 lipca 2026 r. Rozmiar: 0.14MB Format: docx Raport na temat obywateli Ukrainy - st",
+     "to": "https://www.gov.pl/attachment/388c2208-3c00-47f3-94bb-88d5f2c5013e"
+    }
+   ],
+   "key_hits": [
+    "T2"
+   ],
+   "error": null,
+   "contexts": [
+    {
+     "task": "T2",
+     "value": 7506,
+     "context": "cja Praca Inne Razem 2017 Ukraina 4 260 6 933 53 391 5 684 70 268 pozostałe 4 720 5 325 19 689 3 217 32 951 suma 8 980 12 258 73 080 8 901 103 219 2018 Ukraina 7 506 6 095 58 394 8 236 80 231 pozostałe 5 693 5 655 17 874 4 602 33 824 suma 13 199"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/3acd1153-1a96-41d1-a8b2-df9d83b09162",
+   "text": "Pobierz plik Raport na temat obywateli Ukrainy - stan na 1 czerwca 2026 r. Rozmiar: 0.13MB Format: docx Raport na temat obywateli Ukrainy - ",
+   "on_page": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-Ukrainy",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Raporty dotyczące obywateli Ukrainy",
+     "to": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-Ukrainy"
+    },
+    {
+     "click": "Pobierz plik Raport na temat obywateli Ukrainy - stan na 1 czerwca 2026 r. Rozmiar: 0.13MB Format: docx Raport na temat obywateli Ukrainy - ",
+     "to": "https://www.gov.pl/attachment/3acd1153-1a96-41d1-a8b2-df9d83b09162"
+    }
+   ],
+   "key_hits": [
+    "T2"
+   ],
+   "error": null,
+   "contexts": [
+    {
+     "task": "T2",
+     "value": 7506,
+     "context": "cja Praca Inne Razem 2017 Ukraina 4 260 6 933 53 391 5 684 70 268 pozostałe 4 720 5 325 19 689 3 217 32 951 suma 8 980 12 258 73 080 8 901 103 219 2018 Ukraina 7 506 6 095 58 394 8 236 80 231 pozostałe 5 693 5 655 17 874 4 602 33 824 suma 13 199"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/bd9887dc-9196-42f0-8df9-f60d1f222cbd",
+   "text": "Pobierz plik Raport na temat obywateli Ukrainy - stan na 1 maja 2026 r. Rozmiar: 0.13MB Format: docx Raport na temat obywateli Ukrainy - sta",
+   "on_page": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-Ukrainy",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Raporty dotyczące obywateli Ukrainy",
+     "to": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-Ukrainy"
+    },
+    {
+     "click": "Pobierz plik Raport na temat obywateli Ukrainy - stan na 1 maja 2026 r. Rozmiar: 0.13MB Format: docx Raport na temat obywateli Ukrainy - sta",
+     "to": "https://www.gov.pl/attachment/bd9887dc-9196-42f0-8df9-f60d1f222cbd"
+    }
+   ],
+   "key_hits": [
+    "T2"
+   ],
+   "error": null,
+   "contexts": [
+    {
+     "task": "T2",
+     "value": 7506,
+     "context": "cja Praca Inne Razem 2017 Ukraina 4 260 6 933 53 391 5 684 70 268 pozostałe 4 720 5 325 19 689 3 217 32 951 suma 8 980 12 258 73 080 8 901 103 219 2018 Ukraina 7 506 6 095 58 394 8 236 80 231 pozostałe 5 693 5 655 17 874 4 602 33 824 suma 13 199"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/9de578bc-2e3d-4591-8715-f84e59fc724a",
+   "text": "Pobierz plik Raport na temat obywateli Ukrainy - stan na 1 kwietnia 2026 r. Rozmiar: 0.12MB Format: docx Raport na temat obywateli Ukrainy -",
+   "on_page": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-Ukrainy",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Raporty dotyczące obywateli Ukrainy",
+     "to": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-Ukrainy"
+    },
+    {
+     "click": "Pobierz plik Raport na temat obywateli Ukrainy - stan na 1 kwietnia 2026 r. Rozmiar: 0.12MB Format: docx Raport na temat obywateli Ukrainy -",
+     "to": "https://www.gov.pl/attachment/9de578bc-2e3d-4591-8715-f84e59fc724a"
+    }
+   ],
+   "key_hits": [
+    "T2"
+   ],
+   "error": null,
+   "contexts": [
+    {
+     "task": "T2",
+     "value": 7577,
+     "context": "objętych wnioskami o udzielenie zezwolenia na pobyt czasowy według celu złożenia wniosku: Cel pobytu Praca Rodzina Edukacja Pozostałe Razem 2017 Ukraina 86 511 7 577 7 605 11 210 112 903 pozostałe 36 182 6 993 7 093 6 984 57 252 Razem 122 693 14"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/39cd503e-20c8-4106-8628-16051dde4d5c",
+   "text": "Pobierz plik Raport na temat obywateli​_Ukrainy - stan na 1 marca 2026 r. Rozmiar: 1.33MB Format: docx Raport na temat obywateli​_Ukrainy - ",
+   "on_page": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-Ukrainy",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Raporty dotyczące obywateli Ukrainy",
+     "to": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-Ukrainy"
+    },
+    {
+     "click": "Pobierz plik Raport na temat obywateli​_Ukrainy - stan na 1 marca 2026 r. Rozmiar: 1.33MB Format: docx Raport na temat obywateli​_Ukrainy - ",
+     "to": "https://www.gov.pl/attachment/39cd503e-20c8-4106-8628-16051dde4d5c"
+    }
+   ],
+   "key_hits": [],
+   "error": "TimeoutError: stopped after 127 s and 786432 bytes",
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/dffac426-12f1-4fd3-83d1-4c7180b72537",
+   "text": "Pobierz plik Raport na temat obywateli​_Ukrainy - stan na 1 lutego 2026 r. Rozmiar: 0.12MB Format: docx Raport na temat obywateli​_Ukrainy -",
+   "on_page": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-Ukrainy",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Raporty dotyczące obywateli Ukrainy",
+     "to": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-Ukrainy"
+    },
+    {
+     "click": "Pobierz plik Raport na temat obywateli​_Ukrainy - stan na 1 lutego 2026 r. Rozmiar: 0.12MB Format: docx Raport na temat obywateli​_Ukrainy -",
+     "to": "https://www.gov.pl/attachment/dffac426-12f1-4fd3-83d1-4c7180b72537"
+    }
+   ],
+   "key_hits": [
+    "T1",
+    "T2"
+   ],
+   "error": null,
+   "contexts": [
+    {
+     "task": "T1",
+     "value": 13232,
+     "context": "669 4 135 2019 434 3 662 4 096 2020 318 2 485 2 803 2021 261 7 438 7 699 2022 1 778 8 155 9 933 2023 1 771 7 742 9 513 2024 7 060 9 993 17 053 2025 7 008 6 224 13 232 2026 187 362 549 suma 19 954 54 137 74 091 Pod względem liczby składanych wnios"
+    },
+    {
+     "task": "T2",
+     "value": 7577,
+     "context": "objętych wnioskami o udzielenie zezwolenia na pobyt czasowy według celu złożenia wniosku: Cel pobytu Praca Rodzina Edukacja Pozostałe Razem 2017 Ukraina 86 511 7 577 7 605 11 210 112 903 pozostałe 36 182 6 993 7 093 6 984 57 252 Razem 122 693 14"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/556c8e0e-5dd9-4311-b4f9-ea3c4a15ccd1",
+   "text": "Pobierz plik Raport na temat obywateli Ukrainy - stan na 1 stycznia 2026 r. Rozmiar: 0.12MB Format: docx Raport na temat obywateli Ukrainy -",
+   "on_page": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-Ukrainy",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Raporty dotyczące obywateli Ukrainy",
+     "to": "https://www.gov.pl/web/udsc/raporty-dotyczace-obywateli-Ukrainy"
+    },
+    {
+     "click": "Pobierz plik Raport na temat obywateli Ukrainy - stan na 1 stycznia 2026 r. Rozmiar: 0.12MB Format: docx Raport na temat obywateli Ukrainy -",
+     "to": "https://www.gov.pl/attachment/556c8e0e-5dd9-4311-b4f9-ea3c4a15ccd1"
+    }
+   ],
+   "key_hits": [
+    "T1",
+    "T2"
+   ],
+   "error": null,
+   "contexts": [
+    {
+     "task": "T1",
+     "value": 13206,
+     "context": "669 4 135 2019 434 3 662 4 096 2020 318 2 485 2 803 2021 261 7 438 7 699 2022 1 778 8 155 9 933 2023 1 770 7 741 9 511 2024 7 010 9 947 16 957 2025 6 992 6 214 13 206 suma 23 311 73 160 96 471 Pod względem liczby składanych wniosków o ochronę w 2"
+    },
+    {
+     "task": "T2",
+     "value": 7708,
+     "context": "ch wnioskami o udzielenie zezwolenia na pobyt czasowy według celu złożenia wniosku: Cel pobytu Praca Rodzina Edukacja Pozostałe Razem 2016 Ukraina 66 335 5 771 7 708 8 122 87 936 pozostałe 21 396 6 259 5 795 6 010 39 460 Razem 87 731 12 030 13 5"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/8a5572b2-12a1-41f3-9bbf-98e0fa3afe7b",
+   "text": "Pobierz plik Ochrona międzynarodowa - stan na 1 grudnia 2026 r. Rozmiar: 0.11MB Format: docx Ochrona międzynarodowa - stan na 1 grudnia 2026",
+   "on_page": "https://www.gov.pl/web/udsc/ochrona-miedzynarodowa-statystyki",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Ochrona międzynarodowa",
+     "to": "https://www.gov.pl/web/udsc/ochrona-miedzynarodowa-statystyki"
+    },
+    {
+     "click": "Pobierz plik Ochrona międzynarodowa - stan na 1 grudnia 2026 r. Rozmiar: 0.11MB Format: docx Ochrona międzynarodowa - stan na 1 grudnia 2026",
+     "to": "https://www.gov.pl/attachment/8a5572b2-12a1-41f3-9bbf-98e0fa3afe7b"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/833da98e-7b9d-49b4-b016-89ad87fa9631",
+   "text": "Pobierz plik Ochrona międzynarodowa - stan na 1 listopada 2026 Rozmiar: 0.11MB Format: docx Ochrona międzynarodowa - stan na 1 listopada 202",
+   "on_page": "https://www.gov.pl/web/udsc/ochrona-miedzynarodowa-statystyki",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Ochrona międzynarodowa",
+     "to": "https://www.gov.pl/web/udsc/ochrona-miedzynarodowa-statystyki"
+    },
+    {
+     "click": "Pobierz plik Ochrona międzynarodowa - stan na 1 listopada 2026 Rozmiar: 0.11MB Format: docx Ochrona międzynarodowa - stan na 1 listopada 202",
+     "to": "https://www.gov.pl/attachment/833da98e-7b9d-49b4-b016-89ad87fa9631"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/6f9e3271-095e-4c90-8c7a-582cd34d55cb",
+   "text": "Pobierz plik Ochrona międzynarodowa - stan na 1 października 2026 r. Rozmiar: 0.11MB Format: docx Ochrona międzynarodowa - stan na 1 paździe",
+   "on_page": "https://www.gov.pl/web/udsc/ochrona-miedzynarodowa-statystyki",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Ochrona międzynarodowa",
+     "to": "https://www.gov.pl/web/udsc/ochrona-miedzynarodowa-statystyki"
+    },
+    {
+     "click": "Pobierz plik Ochrona międzynarodowa - stan na 1 października 2026 r. Rozmiar: 0.11MB Format: docx Ochrona międzynarodowa - stan na 1 paździe",
+     "to": "https://www.gov.pl/attachment/6f9e3271-095e-4c90-8c7a-582cd34d55cb"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/ff86f388-25d7-465d-ad45-a298d5f5fb71",
+   "text": "Pobierz plik Ochrona międzynarodowa 2026 - stan na 1 kwietnia 2026 r Rozmiar: 0.09MB Format: docx Ochrona międzynarodowa 2026 - stan na 1 kw",
+   "on_page": "https://www.gov.pl/web/udsc/ochrona-miedzynarodowa-statystyki",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Ochrona międzynarodowa",
+     "to": "https://www.gov.pl/web/udsc/ochrona-miedzynarodowa-statystyki"
+    },
+    {
+     "click": "Pobierz plik Ochrona międzynarodowa 2026 - stan na 1 kwietnia 2026 r Rozmiar: 0.09MB Format: docx Ochrona międzynarodowa 2026 - stan na 1 kw",
+     "to": "https://www.gov.pl/attachment/ff86f388-25d7-465d-ad45-a298d5f5fb71"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.gov.pl/attachment/df567d18-def8-4698-aeec-0ab670a5d44a",
+   "text": "Pobierz plik Ochrona międzynarodowa w 2025 r. Rozmiar: 0.09MB Format: docx Ochrona międzynarodowa w 2025 r. Ochrona​_międzynarodowa​_w​_2025",
+   "on_page": "https://www.gov.pl/web/udsc/ochrona-miedzynarodowa-statystyki",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Ochrona międzynarodowa",
+     "to": "https://www.gov.pl/web/udsc/ochrona-miedzynarodowa-statystyki"
+    },
+    {
+     "click": "Pobierz plik Ochrona międzynarodowa w 2025 r. Rozmiar: 0.09MB Format: docx Ochrona międzynarodowa w 2025 r. Ochrona​_międzynarodowa​_w​_2025",
+     "to": "https://www.gov.pl/attachment/df567d18-def8-4698-aeec-0ab670a5d44a"
+    }
+   ],
+   "key_hits": [],
+   "error": null,
+   "contexts": []
+  },
+  {
+   "clicks": 3,
+   "url": "https://www.malopolska.uw.gov.pl/doc/Lista%20zadan%CC%81%20zatwierdzonych%20do%20dofinansowania%20w%202026%20roku%20Nabo%CC%81r%2012%20-%20ma%C5%82opolskie.pdf",
+   "text": "Lista zadań zatwierdzonych do dofinansowania w 2026 roku w ramach Rządowego Funduszu Rozwoju Dróg",
+   "on_page": "https://www.gov.pl/web/udsc/wizyta-szefa-udsc-w-malopolskim-urzedzie-wojewodzkim",
+   "path": [
+    {
+     "click": "",
+     "to": "https://www.gov.pl/web/udsc/mapa-strony?show-bip=true"
+    },
+    {
+     "click": "Wizyta Szefa UdSC w Małopolskim Urzędzie Wojewódzkim",
+     "to": "https://www.gov.pl/web/udsc/wizyta-szefa-udsc-w-malopolskim-urzedzie-wojewodzkim"
+    },
+    {
+     "click": "Lista zadań zatwierdzonych do dofinansowania w 2026 roku w ramach Rządowego Funduszu Rozwoju Dróg",
+     "to": "https://www.malopolska.uw.gov.pl/doc/Lista%20zadan%CC%81%20zatwierdzonych%20do%20dofinansowania%20w%202026%20roku%20Nabo%CC%81r%2012%20-%20ma%C5%82opolskie.pdf"
+    }
+   ],
+   "key_hits": [],
+   "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl",
+   "contexts": []
+  }
+ ]
+}

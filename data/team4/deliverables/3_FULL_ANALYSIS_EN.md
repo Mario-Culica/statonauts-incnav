@@ -105,7 +105,7 @@ For **metadata (D5)**, an element counts only if it is present and correct. The 
 
 For **coherence (D6)**, six fixed comparisons are made with Eurostat: asylum applications, decisions and temporary protection, each for 2024 and 2025. Applications differ by +2.8% in 2024 and +1.3% in 2025. Decisions differ by −2.8% in 2024 and were not published for 2025. Temporary protection differs by −9.8% in 2024, and in 2025 a cumulative count would have to be compared with a stock, which is not comparable.
 
-For **findability (D7)**, the IGI statistics page links to its datasets on the national portal (first link, “Date deschise”), and the datasets are listed there. This link was first coded as missing; the human check of 6 December 2026 corrected it. There is no release calendar. The IGI site is only partly stable, with intermittent 502 errors, while the portal is stable.
+For **findability (D7)**, the IGI statistics page links to its datasets on the national portal (first link, “Date deschise”), and the datasets are listed there. This link was first coded as missing; the human check of 6 December 2026 corrected it. There is no release calendar. The IGI site is only partly stable, with intermittent 502 errors, while the portal is stable. A findability test (§9.7) adds what D7 does not measure: the statistics page itself is not reachable within 3 clicks of the IGI home page.
 
 ## 5. Results
 
@@ -347,6 +347,42 @@ The 90% ranges come from 20,000 paired scenarios (`incertitudine_schimbare.py`).
 - Items without dated evidence are held at today's code, which can hide changes there.
 - Eurostat values are those published today, after any revisions.
 - Third-party files are kept in the private snapshot; `trecut/SURSE_trecut.csv` lists each with its URL, posting date and SHA-256 fingerprint.
+
+### 9.7 Can a person find the figures? A findability test
+
+D7 is coded from what the producer offers: a link from the statistics page to the data, the national portal, a release calendar and stable addresses. It does not measure the path a person takes. We therefore tested navigation directly, on the same two questions in the three countries:
+- **T1:** how many people applied for international protection in 2025?
+- **T2:** how many first-instance decisions were taken in 2025 (positive and negative)?
+
+The answer keys are the national values of the adjudicated sheet: T1 RO 1,200, BG 3,895, PL 13,232; T2 BG 4,662, PL 7,587, and "not published" for Romania.
+
+**Method** (`validare/gasire/`):
+- A script starts at the home page of each asylum authority (IGI, SAR, UdSC). It follows every link, breadth-first, inside the authority's site, its own statistics portal and the national open-data portal. It renders pages in a browser when their menus are built by scripts.
+- Every page up to 2 clicks deep was opened: 180 pages in Romania, 240 in Bulgaria and 1,078 in Poland, with no failures in Romania and Bulgaria and 2 in Poland. Every file linked from those pages that names 2025 or 2026 was read: 128, 168 and 80 spreadsheets, PDFs and documents. The search is therefore complete up to 3 clicks.
+- A number within 2% of the key, next to a word about the task, is a candidate hit. **Every candidate was then read in its context** (`rezultate/verificari_manuale.json`). This matters: in Poland the first automatic hits were residence permits and visas, and in Romania a chart axis tick of "1200".
+- Breadth-first search finds the fewest clicks, so the results are a lower bound on a person's effort.
+
+| | Statistics page | 2025 applications (T1) | 2025 decisions (T2) | D7 |
+|---|---|---|---|---|
+| **Romania** | **not reachable within 3 clicks** | 3 clicks, inside the annual analysis PDF ("1,199 asylum applications") | not published | 80.0 |
+| **Bulgaria** | 1 click | 2 clicks, a row in the statistics spreadsheet | 2 clicks, but **not printed**: refugee 62 + humanitarian 897 + refusals 3,703 = 4,662; the file's own "total decisions", 7,090, adds 2,428 discontinued procedures | 60.0 |
+| **Poland** | 1 click | 3 clicks, the 2025 annual summary (via the site map; deeper through the menus) | 3 clicks, **not printed**: Geneva 311 + subsidiary 3,357 + tolerated 0 + negative 3,919 = 7,587 | 80.0 |
+
+**What it shows.**
+- **D7 misses depth.** Romania's statistics page links to the open data, which is why D7 gives it 80. But the page itself cannot be reached from the home page within 3 clicks, and the 2025 figure is found only on page 9 of a 12-page annual analysis PDF, at 3 clicks. Bulgaria, coded lowest on D7 (60), is the easiest to navigate: statistics page at 1 click, figures at 2. Bulgaria's lower D7 comes from two elements coded "unknown" (its national portal), not from its site.
+- **Found is not the same as usable.** In Bulgaria and Poland the decisions total comparable with Eurostat is not printed; a reader must add three or four columns. In Bulgaria the printed total is a trap: it is 52% higher because it counts discontinued procedures. This is a D5 (metadata) problem as much as a D7 one.
+- **Romania's figure turns up in unexpected places.** The same 1,199 also appears in three EU-funding guides and a clarification note: easier to meet by accident than to find on purpose.
+
+**Sensitivity.** If D7 had a sixth element, "the statistics page is at most 2 clicks from the home page", D7 would be RO 66.7, BG 66.7, PL 83.3. The scores would be RO 44.9 (−2.3), BG 56.1 (+1.1), PL 74.7 (+0.6). The order and Romania's "low" category do not change. We report this and do not change the official method: the codebook was fixed before the test, and a new element should be validated on more countries first.
+
+**With people.** The same tasks are ready in the Validation Lab (`validare/utilizatori.html?set=tari`). Each participant starts on the authority's home page, may use the site and its own search but no web search engine, and works against a 10-minute timer. The analysis is written (`analiza_gasire.py`); it reports the share of right answers, time, clicks, give-ups, and how many people took Bulgaria's 7,090 for the answer. There are **no participants yet**, so no human results are reported. The protocol is `validare/gasire/PROTOCOL_FINDABILITY_TEST_EN.md`.
+
+**Limits.**
+- The crawl measures the shortest path, not the path people take.
+- It does not read images or maps, so a figure shown only in an interactive map, as on migracje.gov.pl, is missed.
+- It was run once, on 9 December 2026; sites change.
+- The hit checks are AI-assisted readings and have not yet been checked by a person.
+- A web-search variant was dropped: the search engine flagged our automated queries as bot traffic, and we did not try to get around that.
 
 ## 10. What Romania could do
 

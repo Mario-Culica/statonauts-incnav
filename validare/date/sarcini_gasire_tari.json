@@ -1,0 +1,56 @@
+[
+ {
+  "id": "G-RO1",
+  "tara": "RO",
+  "q": "How many asylum applications were lodged in Romania in 2025?",
+  "tip": "număr",
+  "stat": "S1",
+  "start": "https://igi.mai.gov.ro/",
+  "autoritate": "General Inspectorate for Immigration (IGI)"
+ },
+ {
+  "id": "G-BG1",
+  "tara": "BG",
+  "q": "How many people applied for international protection in Bulgaria in 2025?",
+  "tip": "număr",
+  "stat": "S1",
+  "start": "https://aref.government.bg/",
+  "autoritate": "State Agency for Refugees (SAR)"
+ },
+ {
+  "id": "G-PL1",
+  "tara": "PL",
+  "q": "How many people applied for international protection in Poland in 2025?",
+  "tip": "număr",
+  "stat": "S1",
+  "start": "https://www.gov.pl/web/udsc",
+  "autoritate": "Office for Foreigners (UdSC)"
+ },
+ {
+  "id": "G-RO2",
+  "tara": "RO",
+  "q": "How many first-instance decisions on applications for international protection were taken in Romania in 2025 (all outcomes: positive and negative)?",
+  "tip": "număr",
+  "stat": "S2",
+  "start": "https://igi.mai.gov.ro/",
+  "autoritate": "General Inspectorate for Immigration (IGI)"
+ },
+ {
+  "id": "G-BG2",
+  "tara": "BG",
+  "q": "How many first-instance decisions on applications for international protection were taken in Bulgaria in 2025 (all outcomes: positive and negative)?",
+  "tip": "număr",
+  "stat": "S2",
+  "start": "https://aref.government.bg/",
+  "autoritate": "State Agency for Refugees (SAR)"
+ },
+ {
+  "id": "G-PL2",
+  "tara": "PL",
+  "q": "How many first-instance decisions on applications for international protection were taken in Poland in 2025 (all outcomes: positive and negative)?",
+  "tip": "număr",
+  "stat": "S2",
+  "start": "https://www.gov.pl/web/udsc",
+  "autoritate": "Office for Foreigners (UdSC)"
+ }
+]

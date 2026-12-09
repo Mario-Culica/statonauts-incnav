@@ -1,0 +1,3874 @@
+{
+ "country": "RO",
+ "run": "2026-12-09T20:57",
+ "rules": {
+  "pages_opened_up_to_clicks": 2,
+  "links_and_files_up_to_clicks": 3
+ },
+ "start": "https://igi.mai.gov.ro/",
+ "stats_page": "https://igi.mai.gov.ro/informatii-publice/statistici/",
+ "pages_visited": 180,
+ "pages_failed": 0,
+ "found": {
+  "B_statistical_file_2025_26": {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/03/AP-28860.pdf",
+   "text": "Raport privind vizita Avocatului Poporului la Centrul de Cazare a Străinilor Luați în Custodie Publică Otopeni",
+   "on_page": "https://igi.mai.gov.ro/category/rapoarte-si-studii/",
+   "path": [
+    {
+     "click": "Rapoarte și studii",
+     "to": "https://igi.mai.gov.ro/category/rapoarte-si-studii/"
+    },
+    {
+     "click": "Raport privind vizita Avocatului Poporului la Centrul de Cazare a Străinilor Luați în Custodie Publică Otopeni",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/03/AP-28860.pdf"
+    }
+   ]
+  }
+ },
+ "candidate_files": [
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/05/ORDONANTA-DE-URGENTA-nr.-32-din-23-aprilie-2026.pdf",
+   "text": "ORDONANŢĂ DE URGENŢĂ nr. 32 din 23 aprilie 2026 privind accesul străinilor pe piaţa muncii din România, precum şi pentru modificarea şi comp",
+   "on_page": "https://igi.mai.gov.ro/legislatie/",
+   "path": [
+    {
+     "click": "Legislație",
+     "to": "https://igi.mai.gov.ro/legislatie/"
+    },
+    {
+     "click": "ORDONANŢĂ DE URGENŢĂ nr. 32 din 23 aprilie 2026 privind accesul străinilor pe piaţa muncii din România, precum şi pentru modificarea şi comp",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/05/ORDONANTA-DE-URGENTA-nr.-32-din-23-aprilie-2026.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/04/ORDONANTA-DE-URGENTA-nr.-194-din-12-decembrie-2002.pdf",
+   "text": "OUG nr. 194 din 12 decembrie 2002 privind regimul străinilor în România (formă actualizată aprilie 2026)",
+   "on_page": "https://igi.mai.gov.ro/legislatie/",
+   "path": [
+    {
+     "click": "Legislație",
+     "to": "https://igi.mai.gov.ro/legislatie/"
+    },
+    {
+     "click": "OUG nr. 194 din 12 decembrie 2002 privind regimul străinilor în România (formă actualizată aprilie 2026)",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/04/ORDONANTA-DE-URGENTA-nr.-194-din-12-decembrie-2002.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/06/REGULAMENT-din-31-ianuarie-2017.pdf",
+   "text": "Regulamentul de organizare si functionare a aparatului propriu al Inspectoratului General pentru Imigrari",
+   "on_page": "https://igi.mai.gov.ro/legislatie/",
+   "path": [
+    {
+     "click": "Legislație",
+     "to": "https://igi.mai.gov.ro/legislatie/"
+    },
+    {
+     "click": "Regulamentul de organizare si functionare a aparatului propriu al Inspectoratului General pentru Imigrari",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/06/REGULAMENT-din-31-ianuarie-2017.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/05/ORDONANTA-nr.-25-din-26-august-2014.pdf",
+   "text": "OG nr. 25 din 26 august 2014 privind încadrarea în muncă şi detaşarea străinilor pe teritoriul României şi pentru modificarea şi completarea",
+   "on_page": "https://igi.mai.gov.ro/legislatie/",
+   "path": [
+    {
+     "click": "Legislație",
+     "to": "https://igi.mai.gov.ro/legislatie/"
+    },
+    {
+     "click": "OG nr. 25 din 26 august 2014 privind încadrarea în muncă şi detaşarea străinilor pe teritoriul României şi pentru modificarea şi completarea",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/05/ORDONANTA-nr.-25-din-26-august-2014.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/03/AP-28860.pdf",
+   "text": "Raport privind vizita Avocatului Poporului la Centrul de Cazare a Străinilor Luați în Custodie Publică Otopeni",
+   "on_page": "https://igi.mai.gov.ro/category/rapoarte-si-studii/",
+   "path": [
+    {
+     "click": "Rapoarte și studii",
+     "to": "https://igi.mai.gov.ro/category/rapoarte-si-studii/"
+    },
+    {
+     "click": "Raport privind vizita Avocatului Poporului la Centrul de Cazare a Străinilor Luați în Custodie Publică Otopeni",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/03/AP-28860.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/02/adresa-1.pdf",
+   "text": "Răspunsul Inspectoratului General pentru Imigrări",
+   "on_page": "https://igi.mai.gov.ro/category/rapoarte-si-studii/",
+   "path": [
+    {
+     "click": "Rapoarte și studii",
+     "to": "https://igi.mai.gov.ro/category/rapoarte-si-studii/"
+    },
+    {
+     "click": "Răspunsul Inspectoratului General pentru Imigrări",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/02/adresa-1.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/05/RAPORT-DE-EVALUARE-IGI-2025.pdf",
+   "text": "2025",
+   "on_page": "https://igi.mai.gov.ro/solicitare-informatii-legislatie/",
+   "path": [
+    {
+     "click": "Solicitare informații. Legislație",
+     "to": "https://igi.mai.gov.ro/solicitare-informatii-legislatie/"
+    },
+    {
+     "click": "2025",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/05/RAPORT-DE-EVALUARE-IGI-2025.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/04/RAPORT-DE-EVALUARE-IGI-2025.pdf",
+   "text": "2024",
+   "on_page": "https://igi.mai.gov.ro/solicitare-informatii-legislatie/",
+   "path": [
+    {
+     "click": "Solicitare informații. Legislație",
+     "to": "https://igi.mai.gov.ro/solicitare-informatii-legislatie/"
+    },
+    {
+     "click": "2024",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/04/RAPORT-DE-EVALUARE-IGI-2025.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/02/SalPDF_IANUARIE_2025.pdf",
+   "text": "Ianuarie",
+   "on_page": "https://igi.mai.gov.ro/category/buget/",
+   "path": [
+    {
+     "click": "Buget",
+     "to": "https://igi.mai.gov.ro/category/buget/"
+    },
+    {
+     "click": "Ianuarie",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/02/SalPDF_IANUARIE_2025.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/03/SalPDF_FEBRUARIE_2025.pdf",
+   "text": "Februarie",
+   "on_page": "https://igi.mai.gov.ro/category/buget/",
+   "path": [
+    {
+     "click": "Buget",
+     "to": "https://igi.mai.gov.ro/category/buget/"
+    },
+    {
+     "click": "Februarie",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/03/SalPDF_FEBRUARIE_2025.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/04/SalPDF_MARTIE_2025.pdf",
+   "text": "Martie",
+   "on_page": "https://igi.mai.gov.ro/category/buget/",
+   "path": [
+    {
+     "click": "Buget",
+     "to": "https://igi.mai.gov.ro/category/buget/"
+    },
+    {
+     "click": "Martie",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/04/SalPDF_MARTIE_2025.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/05/SalPDF_APRILIE_2025.pdf",
+   "text": "Aprilie ,",
+   "on_page": "https://igi.mai.gov.ro/category/buget/",
+   "path": [
+    {
+     "click": "Buget",
+     "to": "https://igi.mai.gov.ro/category/buget/"
+    },
+    {
+     "click": "Aprilie ,",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/05/SalPDF_APRILIE_2025.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/06/SalPDF_MAI_2025.pdf",
+   "text": "Mai",
+   "on_page": "https://igi.mai.gov.ro/category/buget/",
+   "path": [
+    {
+     "click": "Buget",
+     "to": "https://igi.mai.gov.ro/category/buget/"
+    },
+    {
+     "click": "Mai",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/06/SalPDF_MAI_2025.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/07/SalPDF_IUNIE_2025.pdf",
+   "text": "Iunie,",
+   "on_page": "https://igi.mai.gov.ro/category/buget/",
+   "path": [
+    {
+     "click": "Buget",
+     "to": "https://igi.mai.gov.ro/category/buget/"
+    },
+    {
+     "click": "Iunie,",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/07/SalPDF_IUNIE_2025.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/09/SalPDF-AUGUST-2025.pdf",
+   "text": "August",
+   "on_page": "https://igi.mai.gov.ro/category/buget/",
+   "path": [
+    {
+     "click": "Buget",
+     "to": "https://igi.mai.gov.ro/category/buget/"
+    },
+    {
+     "click": "August",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/09/SalPDF-AUGUST-2025.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/10/SalPDF_septembrie_2025.pdf",
+   "text": "Septembrie,",
+   "on_page": "https://igi.mai.gov.ro/category/buget/",
+   "path": [
+    {
+     "click": "Buget",
+     "to": "https://igi.mai.gov.ro/category/buget/"
+    },
+    {
+     "click": "Septembrie,",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/10/SalPDF_septembrie_2025.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/11/SalPDF_octombrie_2025.pdf",
+   "text": "Octombrie",
+   "on_page": "https://igi.mai.gov.ro/category/buget/",
+   "path": [
+    {
+     "click": "Buget",
+     "to": "https://igi.mai.gov.ro/category/buget/"
+    },
+    {
+     "click": "Octombrie",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/11/SalPDF_octombrie_2025.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/12/SalPDF_NOIEMBRIE_2025.pdf",
+   "text": "Noiembrie",
+   "on_page": "https://igi.mai.gov.ro/category/buget/",
+   "path": [
+    {
+     "click": "Buget",
+     "to": "https://igi.mai.gov.ro/category/buget/"
+    },
+    {
+     "click": "Noiembrie",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/12/SalPDF_NOIEMBRIE_2025.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/01/SalPDF_decembrie_2024.pdf",
+   "text": "Decembrie",
+   "on_page": "https://igi.mai.gov.ro/category/buget/",
+   "path": [
+    {
+     "click": "Buget",
+     "to": "https://igi.mai.gov.ro/category/buget/"
+    },
+    {
+     "click": "Decembrie",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/01/SalPDF_decembrie_2024.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/03/Bilant.pdf",
+   "text": "Bilanț contabil 2025",
+   "on_page": "https://igi.mai.gov.ro/bilanturi-contabile/",
+   "path": [
+    {
+     "click": "Bilanțuri contabile",
+     "to": "https://igi.mai.gov.ro/bilanturi-contabile/"
+    },
+    {
+     "click": "Bilanț contabil 2025",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/03/Bilant.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/04/BILANT-LA-31.12.2024.pdf",
+   "text": "Bilanț contabil 2024",
+   "on_page": "https://igi.mai.gov.ro/bilanturi-contabile/",
+   "path": [
+    {
+     "click": "Bilanțuri contabile",
+     "to": "https://igi.mai.gov.ro/bilanturi-contabile/"
+    },
+    {
+     "click": "Bilanț contabil 2024",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/04/BILANT-LA-31.12.2024.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/03/Protocol-de-cooperare-incheiat-intre-Inspectoratul-General-pentru-Imigrari-si-Orasul-Voluntari-Directia-Economica-Serviciul-Impozite-si-Taxe-Locale-Voluntari.pdf",
+   "text": "Protocol de cooperare între Inspectoratul General pentru Imigrări și Orașul Voluntari - Direcția Economică - Serviciul Impozite și Taxe Loca",
+   "on_page": "https://igi.mai.gov.ro/category/bunuri-transmise-fara-plata-sponsorizari/oferta-sponsorizare-organizatia-mondiala-a-sanatatii/",
+   "path": [
+    {
+     "click": "Utile",
+     "to": "https://igi.mai.gov.ro/category/bunuri-transmise-fara-plata-sponsorizari/oferta-sponsorizare-organizatia-mondiala-a-sanatatii/"
+    },
+    {
+     "click": "Protocol de cooperare între Inspectoratul General pentru Imigrări și Orașul Voluntari - Direcția Economică - Serviciul Impozite și Taxe Loca",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/03/Protocol-de-cooperare-incheiat-intre-Inspectoratul-General-pentru-Imigrari-si-Orasul-Voluntari-Directia-Economica-Serviciul-Impozite-si-Taxe-Locale-Voluntari.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/08/Protocol-de-Colaborare-intre-Ministerul-Justitiei-Parchetul-de-pe-langa-Inalta-Curte-de-Casatie-si-Justitie-si-Inspectoratul-General-pentru-Imigrari.pdf",
+   "text": "Protocol de Colaborare între Ministerul Justiției, Parchetul de pe lângă Înalta Curte de Casație și Justiție și Inspectoratul General pentru",
+   "on_page": "https://igi.mai.gov.ro/category/bunuri-transmise-fara-plata-sponsorizari/oferta-sponsorizare-organizatia-mondiala-a-sanatatii/",
+   "path": [
+    {
+     "click": "Utile",
+     "to": "https://igi.mai.gov.ro/category/bunuri-transmise-fara-plata-sponsorizari/oferta-sponsorizare-organizatia-mondiala-a-sanatatii/"
+    },
+    {
+     "click": "Protocol de Colaborare între Ministerul Justiției, Parchetul de pe lângă Înalta Curte de Casație și Justiție și Inspectoratul General pentru",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/08/Protocol-de-Colaborare-intre-Ministerul-Justitiei-Parchetul-de-pe-langa-Inalta-Curte-de-Casatie-si-Justitie-si-Inspectoratul-General-pentru-Imigrari.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/04/Protocol-de-cooperare-intre-Insectoratul-General-pentru-Imigrari-Municipiul-Cluj-Napoca.pdf",
+   "text": "Protocol de cooperare între Insectoratul General pentru Imigrari și Municipiul Cluj Napoca",
+   "on_page": "https://igi.mai.gov.ro/category/bunuri-transmise-fara-plata-sponsorizari/oferta-sponsorizare-organizatia-mondiala-a-sanatatii/",
+   "path": [
+    {
+     "click": "Utile",
+     "to": "https://igi.mai.gov.ro/category/bunuri-transmise-fara-plata-sponsorizari/oferta-sponsorizare-organizatia-mondiala-a-sanatatii/"
+    },
+    {
+     "click": "Protocol de cooperare între Insectoratul General pentru Imigrari și Municipiul Cluj Napoca",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/04/Protocol-de-cooperare-intre-Insectoratul-General-pentru-Imigrari-Municipiul-Cluj-Napoca.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/03/Protocol-IGI-Directia-Generela-Venituri-Buget-Local-Sector-2.pdf",
+   "text": "Protocol de cooperare între Inspectoratul General pentru Imigrări și Direcția Generală Venituri Buget Local Sector 2",
+   "on_page": "https://igi.mai.gov.ro/category/bunuri-transmise-fara-plata-sponsorizari/oferta-sponsorizare-organizatia-mondiala-a-sanatatii/",
+   "path": [
+    {
+     "click": "Utile",
+     "to": "https://igi.mai.gov.ro/category/bunuri-transmise-fara-plata-sponsorizari/oferta-sponsorizare-organizatia-mondiala-a-sanatatii/"
+    },
+    {
+     "click": "Protocol de cooperare între Inspectoratul General pentru Imigrări și Direcția Generală Venituri Buget Local Sector 2",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/03/Protocol-IGI-Directia-Generela-Venituri-Buget-Local-Sector-2.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/09/Nota-de-informare-privind-prelucrarea-datelor-in-SIS-si-VIS.pdf",
+   "text": "Notă de informare privind prelucrarea datelor cu caracter personal în SIS și VIS",
+   "on_page": "https://igi.mai.gov.ro/protectia-datelor/",
+   "path": [
+    {
+     "click": "Protecția datelor",
+     "to": "https://igi.mai.gov.ro/protectia-datelor/"
+    },
+    {
+     "click": "Notă de informare privind prelucrarea datelor cu caracter personal în SIS și VIS",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/09/Nota-de-informare-privind-prelucrarea-datelor-in-SIS-si-VIS.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/01/MA-76.pdf",
+   "text": "Vezi detaliile slide-ului",
+   "on_page": "https://igi.mai.gov.ro/buletin-informativ-migratia-si-azilul/",
+   "path": [
+    {
+     "click": "Buletin informativ „Migrația și Azilul”",
+     "to": "https://igi.mai.gov.ro/buletin-informativ-migratia-si-azilul/"
+    },
+    {
+     "click": "Vezi detaliile slide-ului",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/01/MA-76.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/05/REVISTA77.pdf",
+   "text": "Vezi detaliile slide-ului",
+   "on_page": "https://igi.mai.gov.ro/buletin-informativ-migratia-si-azilul/",
+   "path": [
+    {
+     "click": "Buletin informativ „Migrația și Azilul”",
+     "to": "https://igi.mai.gov.ro/buletin-informativ-migratia-si-azilul/"
+    },
+    {
+     "click": "Vezi detaliile slide-ului",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/05/REVISTA77.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/10/REVISTA78Copy.pdf",
+   "text": "Vezi detaliile slide-ului",
+   "on_page": "https://igi.mai.gov.ro/buletin-informativ-migratia-si-azilul/",
+   "path": [
+    {
+     "click": "Buletin informativ „Migrația și Azilul”",
+     "to": "https://igi.mai.gov.ro/buletin-informativ-migratia-si-azilul/"
+    },
+    {
+     "click": "Vezi detaliile slide-ului",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/10/REVISTA78Copy.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/05/MA73-1.pdf",
+   "text": "Vezi detaliile slide-ului",
+   "on_page": "https://igi.mai.gov.ro/buletin-informativ-migratia-si-azilul/",
+   "path": [
+    {
+     "click": "Buletin informativ „Migrația și Azilul”",
+     "to": "https://igi.mai.gov.ro/buletin-informativ-migratia-si-azilul/"
+    },
+    {
+     "click": "Vezi detaliile slide-ului",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/05/MA73-1.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/08/MA74final.pdf",
+   "text": "Vezi detaliile slide-ului",
+   "on_page": "https://igi.mai.gov.ro/buletin-informativ-migratia-si-azilul/",
+   "path": [
+    {
+     "click": "Buletin informativ „Migrația și Azilul”",
+     "to": "https://igi.mai.gov.ro/buletin-informativ-migratia-si-azilul/"
+    },
+    {
+     "click": "Vezi detaliile slide-ului",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/08/MA74final.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/12/MA75-1.pdf",
+   "text": "Vezi detaliile slide-ului",
+   "on_page": "https://igi.mai.gov.ro/buletin-informativ-migratia-si-azilul/",
+   "path": [
+    {
+     "click": "Buletin informativ „Migrația și Azilul”",
+     "to": "https://igi.mai.gov.ro/buletin-informativ-migratia-si-azilul/"
+    },
+    {
+     "click": "Vezi detaliile slide-ului",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/12/MA75-1.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/04/MA-70.pdf",
+   "text": "Vezi detaliile slide-ului",
+   "on_page": "https://igi.mai.gov.ro/buletin-informativ-migratia-si-azilul/",
+   "path": [
+    {
+     "click": "Buletin informativ „Migrația și Azilul”",
+     "to": "https://igi.mai.gov.ro/buletin-informativ-migratia-si-azilul/"
+    },
+    {
+     "click": "Vezi detaliile slide-ului",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/04/MA-70.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/04/MA-71.pdf",
+   "text": "Vezi detaliile slide-ului",
+   "on_page": "https://igi.mai.gov.ro/buletin-informativ-migratia-si-azilul/",
+   "path": [
+    {
+     "click": "Buletin informativ „Migrația și Azilul”",
+     "to": "https://igi.mai.gov.ro/buletin-informativ-migratia-si-azilul/"
+    },
+    {
+     "click": "Vezi detaliile slide-ului",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/04/MA-71.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/04/MA-72.pdf",
+   "text": "Vezi detaliile slide-ului",
+   "on_page": "https://igi.mai.gov.ro/buletin-informativ-migratia-si-azilul/",
+   "path": [
+    {
+     "click": "Buletin informativ „Migrația și Azilul”",
+     "to": "https://igi.mai.gov.ro/buletin-informativ-migratia-si-azilul/"
+    },
+    {
+     "click": "Vezi detaliile slide-ului",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/04/MA-72.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/04/ORDONANTA-DE-URGENTA-nr.-204-din-23-noiembrie-2020.pdf",
+   "text": "Ordonanța de urgență nr. 204 din 23 noiembrie 2020.",
+   "on_page": "https://igi.mai.gov.ro/brexit/",
+   "path": [
+    {
+     "click": "BREXIT",
+     "to": "https://igi.mai.gov.ro/brexit/"
+    },
+    {
+     "click": "Ordonanța de urgență nr. 204 din 23 noiembrie 2020.",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/04/ORDONANTA-DE-URGENTA-nr.-204-din-23-noiembrie-2020.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://www.mai.gov.ro/wp-content/uploads/2026/11/Contract-colectiv-de-munca-2026-de-transmis-DIRP.pdf",
+   "text": "Acordului colectiv privind raporturile de serviciu ale funcționarilor publici cu statut special – polițiști din Ministerul Afacerilor Intern",
+   "on_page": "https://igi.mai.gov.ro/acordului-colectiv-privind-raporturile-de-serviciu-ale-functionarilor-publici-cu-statut-special-politisti-din-ministerul-afacerilor-interne/",
+   "path": [
+    {
+     "click": "Acordului colectiv privind raporturile de serviciu ale funcționarilor publici cu statut special – polițiști din Ministerul Afacerilor Intern",
+     "to": "https://igi.mai.gov.ro/acordului-colectiv-privind-raporturile-de-serviciu-ale-functionarilor-publici-cu-statut-special-politisti-din-ministerul-afacerilor-interne/"
+    },
+    {
+     "click": "Acordului colectiv privind raporturile de serviciu ale funcționarilor publici cu statut special – polițiști din Ministerul Afacerilor Intern",
+     "to": "https://www.mai.gov.ro/wp-content/uploads/2026/11/Contract-colectiv-de-munca-2026-de-transmis-DIRP.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/11/INFORMARE-PROGRAM-PT-URI-1-DECEMBRIE.pdf",
+   "text": "Programul de înregistrare pentru beneficiarii de protecție temporară și emiterea permisului de ședere în perioada 30 noiembrie – 1 decembrie",
+   "on_page": "https://igi.mai.gov.ro/ucraina/",
+   "path": [
+    {
+     "click": "UCRAINA",
+     "to": "https://igi.mai.gov.ro/ucraina/"
+    },
+    {
+     "click": "Programul de înregistrare pentru beneficiarii de protecție temporară și emiterea permisului de ședere în perioada 30 noiembrie – 1 decembrie",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/11/INFORMARE-PROGRAM-PT-URI-1-DECEMBRIE.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/11/en-PROGRAM-PT-URI-1-DECEMBRIE.pdf",
+   "text": "Working Schedule for the registration of beneficiaries of temporary protection and the issuance of residence permits on 30 November and 1 De",
+   "on_page": "https://igi.mai.gov.ro/ucraina/",
+   "path": [
+    {
+     "click": "UCRAINA",
+     "to": "https://igi.mai.gov.ro/ucraina/"
+    },
+    {
+     "click": "Working Schedule for the registration of beneficiaries of temporary protection and the issuance of residence permits on 30 November and 1 De",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/11/en-PROGRAM-PT-URI-1-DECEMBRIE.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/11/ucr-PROGRAM-PT-URI-1-DECEMBRIE.pdf",
+   "text": "Графік роботи з реєстрації отримувачів тимчасового захисту та видачі посвідок на проживання 30 листопада та 01 грудня 2026 року",
+   "on_page": "https://igi.mai.gov.ro/ucraina/",
+   "path": [
+    {
+     "click": "UCRAINA",
+     "to": "https://igi.mai.gov.ro/ucraina/"
+    },
+    {
+     "click": "Графік роботи з реєстрації отримувачів тимчасового захисту та видачі посвідок на проживання 30 листопада та 01 грудня 2026 року",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/11/ucr-PROGRAM-PT-URI-1-DECEMBRIE.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/11/In-atentia-beneficiarilor-protectiei-temporare-in-Romania-6.docx",
+   "text": "In atentia beneficiarilor protectiei temporare in Romania",
+   "on_page": "https://igi.mai.gov.ro/ucraina/",
+   "path": [
+    {
+     "click": "UCRAINA",
+     "to": "https://igi.mai.gov.ro/ucraina/"
+    },
+    {
+     "click": "In atentia beneficiarilor protectiei temporare in Romania",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/11/In-atentia-beneficiarilor-protectiei-temporare-in-Romania-6.docx"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/11/Attention-beneficiaries-of-temporary-protection-in-Romania.docx",
+   "text": "Attention beneficiaries of temporary protection in Romania",
+   "on_page": "https://igi.mai.gov.ro/ucraina/",
+   "path": [
+    {
+     "click": "UCRAINA",
+     "to": "https://igi.mai.gov.ro/ucraina/"
+    },
+    {
+     "click": "Attention beneficiaries of temporary protection in Romania",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/11/Attention-beneficiaries-of-temporary-protection-in-Romania.docx"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/11/До-уваги-бенефіціарів-тимчасового-захисту-в-Румунії.docx",
+   "text": "До уваги бенефіціарів тимчасового захисту в Румунії",
+   "on_page": "https://igi.mai.gov.ro/ucraina/",
+   "path": [
+    {
+     "click": "UCRAINA",
+     "to": "https://igi.mai.gov.ro/ucraina/"
+    },
+    {
+     "click": "До уваги бенефіціарів тимчасового захисту в Румунії",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/11/До-уваги-бенефіціарів-тимчасового-захисту-в-Румунії.docx"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/11/Intrebari-frecvente-protectie-temporara-romana-2-7.docx",
+   "text": "Informații pentru persoanele strămutate din Ucraina",
+   "on_page": "https://igi.mai.gov.ro/ucraina/",
+   "path": [
+    {
+     "click": "UCRAINA",
+     "to": "https://igi.mai.gov.ro/ucraina/"
+    },
+    {
+     "click": "Informații pentru persoanele strămutate din Ucraina",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/11/Intrebari-frecvente-protectie-temporara-romana-2-7.docx"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/11/01.08.2024-UKR-intrebari-frecvente-protectie-temporara-1.docx",
+   "text": "Інформація для переміщених осіб з України",
+   "on_page": "https://igi.mai.gov.ro/ucraina/",
+   "path": [
+    {
+     "click": "UCRAINA",
+     "to": "https://igi.mai.gov.ro/ucraina/"
+    },
+    {
+     "click": "Інформація для переміщених осіб з України",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/11/01.08.2024-UKR-intrebari-frecvente-protectie-temporara-1.docx"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/11/en-Frequently-asked-questions-temporary-protection.docx",
+   "text": "Frequently asked questions temporary protection",
+   "on_page": "https://igi.mai.gov.ro/ucraina/",
+   "path": [
+    {
+     "click": "UCRAINA",
+     "to": "https://igi.mai.gov.ro/ucraina/"
+    },
+    {
+     "click": "Frequently asked questions temporary protection",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/11/en-Frequently-asked-questions-temporary-protection.docx"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/06/INVITATIA-PENTRU-VIZITA.pdf",
+   "text": "vizita",
+   "on_page": "https://igi.mai.gov.ro/category/diverse/migratie/",
+   "path": [
+    {
+     "click": "MIGRAȚIE",
+     "to": "https://igi.mai.gov.ro/category/diverse/migratie/"
+    },
+    {
+     "click": "vizita",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/06/INVITATIA-PENTRU-VIZITA.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/06/INVITATIA-PENTRU-TURISM.pdf",
+   "text": "turism",
+   "on_page": "https://igi.mai.gov.ro/category/diverse/migratie/",
+   "path": [
+    {
+     "click": "MIGRAȚIE",
+     "to": "https://igi.mai.gov.ro/category/diverse/migratie/"
+    },
+    {
+     "click": "turism",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/06/INVITATIA-PENTRU-TURISM.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/06/INVITATIA-PENTRU-AFACERI.pdf",
+   "text": "afaceri",
+   "on_page": "https://igi.mai.gov.ro/category/diverse/migratie/",
+   "path": [
+    {
+     "click": "MIGRAȚIE",
+     "to": "https://igi.mai.gov.ro/category/diverse/migratie/"
+    },
+    {
+     "click": "afaceri",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/06/INVITATIA-PENTRU-AFACERI.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 2,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/06/Exceptii-viza-de-scurta-sedere.pdf",
+   "text": "lista excepţiilor",
+   "on_page": "https://igi.mai.gov.ro/category/diverse/migratie/",
+   "path": [
+    {
+     "click": "MIGRAȚIE",
+     "to": "https://igi.mai.gov.ro/category/diverse/migratie/"
+    },
+    {
+     "click": "lista excepţiilor",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/06/Exceptii-viza-de-scurta-sedere.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/06/Tabel-rezultate-finale-obtinute-proba-interviu.doc",
+   "text": "Tabel rezultate finale obținute proba interviu.",
+   "on_page": "https://igi.mai.gov.ro/precizari-tabel-rezultate-finale-in-urma-desfasurarii-probei-interviu-in-vederea-promovarii-intr-o-treapta-profesionala-superioara-a-personaluluicontractual-incadrat-in-functia-de-referen/",
+   "path": [
+    {
+     "click": "Carieră",
+     "to": "https://igi.mai.gov.ro/category/cariera/"
+    },
+    {
+     "click": "",
+     "to": "https://igi.mai.gov.ro/precizari-tabel-rezultate-finale-in-urma-desfasurarii-probei-interviu-in-vederea-promovarii-intr-o-treapta-profesionala-superioara-a-personaluluicontractual-incadrat-in-functia-de-referen/"
+    },
+    {
+     "click": "Tabel rezultate finale obținute proba interviu.",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/06/Tabel-rezultate-finale-obtinute-proba-interviu.doc"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/06/Tabel-rezultate-obtinute-proba-interviu.doc",
+   "text": "Tabel rezultate obținute proba interviu.",
+   "on_page": "https://igi.mai.gov.ro/precizari-rezultate-obtinute-in-urma-desfasurarii-probei-pentru-promovarea-intr-o-treapta-profesionala-superioara-a-personalului-contractual-referent-de-specialitate/",
+   "path": [
+    {
+     "click": "Carieră",
+     "to": "https://igi.mai.gov.ro/category/cariera/"
+    },
+    {
+     "click": "",
+     "to": "https://igi.mai.gov.ro/precizari-rezultate-obtinute-in-urma-desfasurarii-probei-pentru-promovarea-intr-o-treapta-profesionala-superioara-a-personalului-contractual-referent-de-specialitate/"
+    },
+    {
+     "click": "Tabel rezultate obținute proba interviu.",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/06/Tabel-rezultate-obtinute-proba-interviu.doc"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/06/PRECIZARI-rezultate-FINALE-proba-practica-OSPATARI-2025.docx",
+   "text": "PRECIZARI rezultate FINALE probă practica OSPĂTARI 2025",
+   "on_page": "https://igi.mai.gov.ro/precizari-rezultate-proba-practica-a-candidatilor-inscrisi-la-examenul-in-vederea-promovarii-in-treapta-profesionala-imediat-superioara-a-personalului-contractual-din-cadrul-inspectoratului/",
+   "path": [
+    {
+     "click": "Carieră",
+     "to": "https://igi.mai.gov.ro/category/cariera/"
+    },
+    {
+     "click": "",
+     "to": "https://igi.mai.gov.ro/precizari-rezultate-proba-practica-a-candidatilor-inscrisi-la-examenul-in-vederea-promovarii-in-treapta-profesionala-imediat-superioara-a-personalului-contractual-din-cadrul-inspectoratului/"
+    },
+    {
+     "click": "PRECIZARI rezultate FINALE probă practica OSPĂTARI 2025",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/06/PRECIZARI-rezultate-FINALE-proba-practica-OSPATARI-2025.docx"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/06/PRECIZARI-note-obtinute-proba-practica-FINALE-instalator.docx",
+   "text": "PRECIZARI note obtinute probă practica FINALE – instalator",
+   "on_page": "https://igi.mai.gov.ro/precizari-rezultate-finale-proba-practica-a-candidatilor-inscrisi-la-examenul-in-vederea-promovarii-in-treapta-profesionala-imediat-superioara-a-personalului-contractual-din-cadrul-inspector-2/",
+   "path": [
+    {
+     "click": "Carieră",
+     "to": "https://igi.mai.gov.ro/category/cariera/"
+    },
+    {
+     "click": "",
+     "to": "https://igi.mai.gov.ro/precizari-rezultate-finale-proba-practica-a-candidatilor-inscrisi-la-examenul-in-vederea-promovarii-in-treapta-profesionala-imediat-superioara-a-personalului-contractual-din-cadrul-inspector-2/"
+    },
+    {
+     "click": "PRECIZARI note obtinute probă practica FINALE – instalator",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/06/PRECIZARI-note-obtinute-proba-practica-FINALE-instalator.docx"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/06/PRECIZARI-note-obtinute-FINALE-FOCHISTI-1.pdf",
+   "text": "PRECIZARI note obtinute – FINALE – FOCHISTI",
+   "on_page": "https://igi.mai.gov.ro/precizari-rezultate-finale-proba-practica-a-candidatilor-inscrisi-la-examenul-in-vederea-promovarii-in-treapta-profesionala-imediat-superioara-a-personalului-contractual-din-cadrul-inspector/",
+   "path": [
+    {
+     "click": "Carieră",
+     "to": "https://igi.mai.gov.ro/category/cariera/"
+    },
+    {
+     "click": "",
+     "to": "https://igi.mai.gov.ro/precizari-rezultate-finale-proba-practica-a-candidatilor-inscrisi-la-examenul-in-vederea-promovarii-in-treapta-profesionala-imediat-superioara-a-personalului-contractual-din-cadrul-inspector/"
+    },
+    {
+     "click": "PRECIZARI note obtinute – FINALE – FOCHISTI",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/06/PRECIZARI-note-obtinute-FINALE-FOCHISTI-1.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/06/PRECIZARI-note-obtinute-proba-practica-de-postat.docx",
+   "text": "PRECIZARI note obtinute probă practica de postat",
+   "on_page": "https://igi.mai.gov.ro/precizari-rezultate-proba-practica-a-candidatilor-inscrisi-la-examenul-in-vederea-promovarii-in-treapta-profesionala-imediat-superioara-a-personalului-contractual-din-cadrul-inspectoratului-general-3/",
+   "path": [
+    {
+     "click": "Carieră",
+     "to": "https://igi.mai.gov.ro/category/cariera/"
+    },
+    {
+     "click": "",
+     "to": "https://igi.mai.gov.ro/precizari-rezultate-proba-practica-a-candidatilor-inscrisi-la-examenul-in-vederea-promovarii-in-treapta-profesionala-imediat-superioara-a-personalului-contractual-din-cadrul-inspectoratului-general-3/"
+    },
+    {
+     "click": "PRECIZARI note obtinute probă practica de postat",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/06/PRECIZARI-note-obtinute-proba-practica-de-postat.docx"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/06/PRECIZARI-note-obtinute-proba-practica-promovare-instalator.docx",
+   "text": "PRECIZARI note obtinute probă practica – promovare instalator",
+   "on_page": "https://igi.mai.gov.ro/precizari-rezultate-proba-practica-a-candidatilor-inscrisi-la-examenul-in-vederea-promovarii-in-treapta-profesionala-imediat-superioara-a-personalului-contractual-din-cadrul-inspectoratului-general-2/",
+   "path": [
+    {
+     "click": "Carieră",
+     "to": "https://igi.mai.gov.ro/category/cariera/"
+    },
+    {
+     "click": "",
+     "to": "https://igi.mai.gov.ro/precizari-rezultate-proba-practica-a-candidatilor-inscrisi-la-examenul-in-vederea-promovarii-in-treapta-profesionala-imediat-superioara-a-personalului-contractual-din-cadrul-inspectoratului-general-2/"
+    },
+    {
+     "click": "PRECIZARI note obtinute probă practica – promovare instalator",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/06/PRECIZARI-note-obtinute-proba-practica-promovare-instalator.docx"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/06/PRECIZARI-note-obtinute-proba-practica-FOCHISTI.pdf",
+   "text": "PRECIZARI note obtinute probă practica – FOCHISTI",
+   "on_page": "https://igi.mai.gov.ro/precizari-rezultate-proba-practica-a-candidatilor-inscrisi-la-examenul-in-vederea-promovarii-in-treapta-profesionala-imediat-superioara-a-personalului-contractual-din-cadrul-inspectoratului-general/",
+   "path": [
+    {
+     "click": "Carieră",
+     "to": "https://igi.mai.gov.ro/category/cariera/"
+    },
+    {
+     "click": "",
+     "to": "https://igi.mai.gov.ro/precizari-rezultate-proba-practica-a-candidatilor-inscrisi-la-examenul-in-vederea-promovarii-in-treapta-profesionala-imediat-superioara-a-personalului-contractual-din-cadrul-inspectoratului-general/"
+    },
+    {
+     "click": "PRECIZARI note obtinute probă practica – FOCHISTI",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/06/PRECIZARI-note-obtinute-proba-practica-FOCHISTI.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/05/Tabel-cu-rezultat-final-selectiei-dosar.docx",
+   "text": "Tabel cu rezultat final selectiei dosar.",
+   "on_page": "https://igi.mai.gov.ro/tabel-cu-rezultatul-final-al-selectiei-dosarului-de-candidat-la-concursul-organizat-de-inspectoratul-general-pentru-imigrari-in-vederea-promovariiin-treapta-profesionala-imediat-superioara-celei-detin/",
+   "path": [
+    {
+     "click": "Carieră",
+     "to": "https://igi.mai.gov.ro/category/cariera/"
+    },
+    {
+     "click": "",
+     "to": "https://igi.mai.gov.ro/tabel-cu-rezultatul-final-al-selectiei-dosarului-de-candidat-la-concursul-organizat-de-inspectoratul-general-pentru-imigrari-in-vederea-promovariiin-treapta-profesionala-imediat-superioara-celei-detin/"
+    },
+    {
+     "click": "Tabel cu rezultat final selectiei dosar.",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/05/Tabel-cu-rezultat-final-selectiei-dosar.docx"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/05/ANALIZA-IGI-PENTRU-ANUL-2025-SITE.pdf",
+   "text": "Evaluarea activității în anul 2025",
+   "on_page": "https://igi.mai.gov.ro/evaluari/",
+   "path": [
+    {
+     "click": "Rapoarte și studii",
+     "to": "https://igi.mai.gov.ro/category/rapoarte-si-studii/"
+    },
+    {
+     "click": "Evaluări",
+     "to": "https://igi.mai.gov.ro/evaluari/"
+    },
+    {
+     "click": "Evaluarea activității în anul 2025",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/05/ANALIZA-IGI-PENTRU-ANUL-2025-SITE.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/04/Evaluare.pdf",
+   "text": "Evaluarea activității în anul 2024",
+   "on_page": "https://igi.mai.gov.ro/evaluari/",
+   "path": [
+    {
+     "click": "Rapoarte și studii",
+     "to": "https://igi.mai.gov.ro/category/rapoarte-si-studii/"
+    },
+    {
+     "click": "Evaluări",
+     "to": "https://igi.mai.gov.ro/evaluari/"
+    },
+    {
+     "click": "Evaluarea activității în anul 2024",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/04/Evaluare.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/02/TOTAL-plati-IGI-luna-ianuarie-2026.xlsx",
+   "text": "Ianuarie 2026",
+   "on_page": "https://igi.mai.gov.ro/situatia-platilor/",
+   "path": [
+    {
+     "click": "Buget",
+     "to": "https://igi.mai.gov.ro/category/buget/"
+    },
+    {
+     "click": "Situația plăților",
+     "to": "https://igi.mai.gov.ro/situatia-platilor/"
+    },
+    {
+     "click": "Ianuarie 2026",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/02/TOTAL-plati-IGI-luna-ianuarie-2026.xlsx"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/03/TOTAL-plati-IGI-luna-februarie-2026.xlsx",
+   "text": "Februarie 2026",
+   "on_page": "https://igi.mai.gov.ro/situatia-platilor/",
+   "path": [
+    {
+     "click": "Buget",
+     "to": "https://igi.mai.gov.ro/category/buget/"
+    },
+    {
+     "click": "Situația plăților",
+     "to": "https://igi.mai.gov.ro/situatia-platilor/"
+    },
+    {
+     "click": "Februarie 2026",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/03/TOTAL-plati-IGI-luna-februarie-2026.xlsx"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/05/TOTAL-plati-IGI-luna-MARTIE-2026.xlsx",
+   "text": "Martie 2026",
+   "on_page": "https://igi.mai.gov.ro/situatia-platilor/",
+   "path": [
+    {
+     "click": "Buget",
+     "to": "https://igi.mai.gov.ro/category/buget/"
+    },
+    {
+     "click": "Situația plăților",
+     "to": "https://igi.mai.gov.ro/situatia-platilor/"
+    },
+    {
+     "click": "Martie 2026",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/05/TOTAL-plati-IGI-luna-MARTIE-2026.xlsx"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/05/TOTAL-plati-IGI-luna-APRILIE-2026.xlsx",
+   "text": "Aprilie 2026",
+   "on_page": "https://igi.mai.gov.ro/situatia-platilor/",
+   "path": [
+    {
+     "click": "Buget",
+     "to": "https://igi.mai.gov.ro/category/buget/"
+    },
+    {
+     "click": "Situația plăților",
+     "to": "https://igi.mai.gov.ro/situatia-platilor/"
+    },
+    {
+     "click": "Aprilie 2026",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/05/TOTAL-plati-IGI-luna-APRILIE-2026.xlsx"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/03/TOTAL-plati-IGI-luna-ian-2025.xlsx",
+   "text": "Ianuarie2025",
+   "on_page": "https://igi.mai.gov.ro/situatia-platilor/",
+   "path": [
+    {
+     "click": "Buget",
+     "to": "https://igi.mai.gov.ro/category/buget/"
+    },
+    {
+     "click": "Situația plăților",
+     "to": "https://igi.mai.gov.ro/situatia-platilor/"
+    },
+    {
+     "click": "Ianuarie2025",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/03/TOTAL-plati-IGI-luna-ian-2025.xlsx"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/03/TOTAL-plati-IGI-luna-feb.-2025.xlsx",
+   "text": "Februarie2025",
+   "on_page": "https://igi.mai.gov.ro/situatia-platilor/",
+   "path": [
+    {
+     "click": "Buget",
+     "to": "https://igi.mai.gov.ro/category/buget/"
+    },
+    {
+     "click": "Situația plăților",
+     "to": "https://igi.mai.gov.ro/situatia-platilor/"
+    },
+    {
+     "click": "Februarie2025",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/03/TOTAL-plati-IGI-luna-feb.-2025.xlsx"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/05/TOTAL-plati-IGI-luna-aprilie-2025.xlsx",
+   "text": "Aprilie2025",
+   "on_page": "https://igi.mai.gov.ro/situatia-platilor/",
+   "path": [
+    {
+     "click": "Buget",
+     "to": "https://igi.mai.gov.ro/category/buget/"
+    },
+    {
+     "click": "Situația plăților",
+     "to": "https://igi.mai.gov.ro/situatia-platilor/"
+    },
+    {
+     "click": "Aprilie2025",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/05/TOTAL-plati-IGI-luna-aprilie-2025.xlsx"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/06/TOTAL-plati-IGI-luna-MAI-2025.xlsx",
+   "text": "Mai2025",
+   "on_page": "https://igi.mai.gov.ro/situatia-platilor/",
+   "path": [
+    {
+     "click": "Buget",
+     "to": "https://igi.mai.gov.ro/category/buget/"
+    },
+    {
+     "click": "Situația plăților",
+     "to": "https://igi.mai.gov.ro/situatia-platilor/"
+    },
+    {
+     "click": "Mai2025",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/06/TOTAL-plati-IGI-luna-MAI-2025.xlsx"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/07/TOTAL-plati-IGI-luna-IUNIE-2025.xlsx",
+   "text": "Iunie2025",
+   "on_page": "https://igi.mai.gov.ro/situatia-platilor/",
+   "path": [
+    {
+     "click": "Buget",
+     "to": "https://igi.mai.gov.ro/category/buget/"
+    },
+    {
+     "click": "Situația plăților",
+     "to": "https://igi.mai.gov.ro/situatia-platilor/"
+    },
+    {
+     "click": "Iunie2025",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/07/TOTAL-plati-IGI-luna-IUNIE-2025.xlsx"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/09/TOTAL-plati-IGI-luna-IULIE-2025.xlsx",
+   "text": "iulie2025",
+   "on_page": "https://igi.mai.gov.ro/situatia-platilor/",
+   "path": [
+    {
+     "click": "Buget",
+     "to": "https://igi.mai.gov.ro/category/buget/"
+    },
+    {
+     "click": "Situația plăților",
+     "to": "https://igi.mai.gov.ro/situatia-platilor/"
+    },
+    {
+     "click": "iulie2025",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/09/TOTAL-plati-IGI-luna-IULIE-2025.xlsx"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/09/TOTAL-plati-IGI-luna-AUGUST-2025.xlsx",
+   "text": "august2025",
+   "on_page": "https://igi.mai.gov.ro/situatia-platilor/",
+   "path": [
+    {
+     "click": "Buget",
+     "to": "https://igi.mai.gov.ro/category/buget/"
+    },
+    {
+     "click": "Situația plăților",
+     "to": "https://igi.mai.gov.ro/situatia-platilor/"
+    },
+    {
+     "click": "august2025",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/09/TOTAL-plati-IGI-luna-AUGUST-2025.xlsx"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/10/TOTAL-plati-IGI-septembrie-2025.xlsx",
+   "text": "Septembrie2025",
+   "on_page": "https://igi.mai.gov.ro/situatia-platilor/",
+   "path": [
+    {
+     "click": "Buget",
+     "to": "https://igi.mai.gov.ro/category/buget/"
+    },
+    {
+     "click": "Situația plăților",
+     "to": "https://igi.mai.gov.ro/situatia-platilor/"
+    },
+    {
+     "click": "Septembrie2025",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/10/TOTAL-plati-IGI-septembrie-2025.xlsx"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/12/TOTAL-plati-IGI-luna-noiembrie-2025.xlsx",
+   "text": "Noiembrie2025",
+   "on_page": "https://igi.mai.gov.ro/situatia-platilor/",
+   "path": [
+    {
+     "click": "Buget",
+     "to": "https://igi.mai.gov.ro/category/buget/"
+    },
+    {
+     "click": "Situația plăților",
+     "to": "https://igi.mai.gov.ro/situatia-platilor/"
+    },
+    {
+     "click": "Noiembrie2025",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/12/TOTAL-plati-IGI-luna-noiembrie-2025.xlsx"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/01/plati-luna-dec-2024.xlsx",
+   "text": "Decembrie2024",
+   "on_page": "https://igi.mai.gov.ro/situatia-platilor/",
+   "path": [
+    {
+     "click": "Buget",
+     "to": "https://igi.mai.gov.ro/category/buget/"
+    },
+    {
+     "click": "Situația plăților",
+     "to": "https://igi.mai.gov.ro/situatia-platilor/"
+    },
+    {
+     "click": "Decembrie2024",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/01/plati-luna-dec-2024.xlsx"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/05/Buget-2026.pdf",
+   "text": "Buget 2026",
+   "on_page": "https://igi.mai.gov.ro/buget-pe-surse-financiare/",
+   "path": [
+    {
+     "click": "Buget",
+     "to": "https://igi.mai.gov.ro/category/buget/"
+    },
+    {
+     "click": "Buget pe surse financiare",
+     "to": "https://igi.mai.gov.ro/buget-pe-surse-financiare/"
+    },
+    {
+     "click": "Buget 2026",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/05/Buget-2026.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/03/Buget-2025.pdf",
+   "text": "Buget 2025",
+   "on_page": "https://igi.mai.gov.ro/buget-pe-surse-financiare/",
+   "path": [
+    {
+     "click": "Buget",
+     "to": "https://igi.mai.gov.ro/category/buget/"
+    },
+    {
+     "click": "Buget pe surse financiare",
+     "to": "https://igi.mai.gov.ro/buget-pe-surse-financiare/"
+    },
+    {
+     "click": "Buget 2025",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/03/Buget-2025.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/10/PAAP-2026-dupa-aprobarea-bugetului-de-stat.pdf",
+   "text": "Programul anual al achizițiilor publice pe anul 2026",
+   "on_page": "https://igi.mai.gov.ro/program-anual-al-achizitiilor-publice-al-igi/",
+   "path": [
+    {
+     "click": "Achiziții publice",
+     "to": "https://igi.mai.gov.ro/achizitii-publice/"
+    },
+    {
+     "click": "Program Anual al Achizițiilor Publice al IGI",
+     "to": "https://igi.mai.gov.ro/program-anual-al-achizitiilor-publice-al-igi/"
+    },
+    {
+     "click": "Programul anual al achizițiilor publice pe anul 2026",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/10/PAAP-2026-dupa-aprobarea-bugetului-de-stat.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/01/PAAP-2025.pdf",
+   "text": "Programul anual al achizițiilor publice pe anul 2025",
+   "on_page": "https://igi.mai.gov.ro/program-anual-al-achizitiilor-publice-al-igi/",
+   "path": [
+    {
+     "click": "Achiziții publice",
+     "to": "https://igi.mai.gov.ro/achizitii-publice/"
+    },
+    {
+     "click": "Program Anual al Achizițiilor Publice al IGI",
+     "to": "https://igi.mai.gov.ro/program-anual-al-achizitiilor-publice-al-igi/"
+    },
+    {
+     "click": "Programul anual al achizițiilor publice pe anul 2025",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/01/PAAP-2025.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/01/PAAP-2024.pdf",
+   "text": "Programul anual al achizițiilor publice pe anul 2024",
+   "on_page": "https://igi.mai.gov.ro/program-anual-al-achizitiilor-publice-al-igi/",
+   "path": [
+    {
+     "click": "Achiziții publice",
+     "to": "https://igi.mai.gov.ro/achizitii-publice/"
+    },
+    {
+     "click": "Program Anual al Achizițiilor Publice al IGI",
+     "to": "https://igi.mai.gov.ro/program-anual-al-achizitiilor-publice-al-igi/"
+    },
+    {
+     "click": "Programul anual al achizițiilor publice pe anul 2024",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/01/PAAP-2024.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/01/PAAP-2023.pdf",
+   "text": "Programul anual al achizițiilor publice pe anul 2023",
+   "on_page": "https://igi.mai.gov.ro/program-anual-al-achizitiilor-publice-al-igi/",
+   "path": [
+    {
+     "click": "Achiziții publice",
+     "to": "https://igi.mai.gov.ro/achizitii-publice/"
+    },
+    {
+     "click": "Program Anual al Achizițiilor Publice al IGI",
+     "to": "https://igi.mai.gov.ro/program-anual-al-achizitiilor-publice-al-igi/"
+    },
+    {
+     "click": "Programul anual al achizițiilor publice pe anul 2023",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/01/PAAP-2023.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/01/PAAP-2022.pdf",
+   "text": "Programul anual al achizițiilor publice pe anul 2022",
+   "on_page": "https://igi.mai.gov.ro/program-anual-al-achizitiilor-publice-al-igi/",
+   "path": [
+    {
+     "click": "Achiziții publice",
+     "to": "https://igi.mai.gov.ro/achizitii-publice/"
+    },
+    {
+     "click": "Program Anual al Achizițiilor Publice al IGI",
+     "to": "https://igi.mai.gov.ro/program-anual-al-achizitiilor-publice-al-igi/"
+    },
+    {
+     "click": "Programul anual al achizițiilor publice pe anul 2022",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/01/PAAP-2022.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/09/EES.pdf",
+   "text": "OPERAȚIONALIZAREA SISTEMULUI DE INTRARE/IEȘIRE (EES)",
+   "on_page": "https://igi.mai.gov.ro/pliante-si-afise-privind-ees-destinate-publicului/",
+   "path": [
+    {
+     "click": "Utile",
+     "to": "https://igi.mai.gov.ro/category/bunuri-transmise-fara-plata-sponsorizari/oferta-sponsorizare-organizatia-mondiala-a-sanatatii/"
+    },
+    {
+     "click": "Pliante și afișe privind EES, destinate publicului",
+     "to": "https://igi.mai.gov.ro/pliante-si-afise-privind-ees-destinate-publicului/"
+    },
+    {
+     "click": "OPERAȚIONALIZAREA SISTEMULUI DE INTRARE/IEȘIRE (EES)",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/09/EES.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/09/Ce-este-sistemul-de-intrare-iesire-EES.pdf",
+   "text": "Ce este sistemul de intrare – ieșire (EES)",
+   "on_page": "https://igi.mai.gov.ro/pliante-si-afise-privind-ees-destinate-publicului/",
+   "path": [
+    {
+     "click": "Utile",
+     "to": "https://igi.mai.gov.ro/category/bunuri-transmise-fara-plata-sponsorizari/oferta-sponsorizare-organizatia-mondiala-a-sanatatii/"
+    },
+    {
+     "click": "Pliante și afișe privind EES, destinate publicului",
+     "to": "https://igi.mai.gov.ro/pliante-si-afise-privind-ees-destinate-publicului/"
+    },
+    {
+     "click": "Ce este sistemul de intrare – ieșire (EES)",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/09/Ce-este-sistemul-de-intrare-iesire-EES.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/09/Pachet-informativ-pentru-operatorii-de-transport.pdf",
+   "text": "Pachet informativ pentru operatorii de transport",
+   "on_page": "https://igi.mai.gov.ro/pliante-si-afise-privind-ees-destinate-publicului/",
+   "path": [
+    {
+     "click": "Utile",
+     "to": "https://igi.mai.gov.ro/category/bunuri-transmise-fara-plata-sponsorizari/oferta-sponsorizare-organizatia-mondiala-a-sanatatii/"
+    },
+    {
+     "click": "Pliante și afișe privind EES, destinate publicului",
+     "to": "https://igi.mai.gov.ro/pliante-si-afise-privind-ees-destinate-publicului/"
+    },
+    {
+     "click": "Pachet informativ pentru operatorii de transport",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/09/Pachet-informativ-pentru-operatorii-de-transport.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/09/Sistem-automatizat-de-self-service.pdf",
+   "text": "Sistem automatizat de self-service",
+   "on_page": "https://igi.mai.gov.ro/pliante-si-afise-privind-ees-destinate-publicului/",
+   "path": [
+    {
+     "click": "Utile",
+     "to": "https://igi.mai.gov.ro/category/bunuri-transmise-fara-plata-sponsorizari/oferta-sponsorizare-organizatia-mondiala-a-sanatatii/"
+    },
+    {
+     "click": "Pliante și afișe privind EES, destinate publicului",
+     "to": "https://igi.mai.gov.ro/pliante-si-afise-privind-ees-destinate-publicului/"
+    },
+    {
+     "click": "Sistem automatizat de self-service",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/09/Sistem-automatizat-de-self-service.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/09/Procesul-de-control-la-frontiera.pdf",
+   "text": "Procesul de control la frontieră",
+   "on_page": "https://igi.mai.gov.ro/pliante-si-afise-privind-ees-destinate-publicului/",
+   "path": [
+    {
+     "click": "Utile",
+     "to": "https://igi.mai.gov.ro/category/bunuri-transmise-fara-plata-sponsorizari/oferta-sponsorizare-organizatia-mondiala-a-sanatatii/"
+    },
+    {
+     "click": "Pliante și afișe privind EES, destinate publicului",
+     "to": "https://igi.mai.gov.ro/pliante-si-afise-privind-ees-destinate-publicului/"
+    },
+    {
+     "click": "Procesul de control la frontieră",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/09/Procesul-de-control-la-frontiera.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/02/Raport-sponsorizare-CNRR.pdf",
+   "text": "Ofertă sponsorizare Consiliul Național Român pentru Refugiați",
+   "on_page": "https://igi.mai.gov.ro/bunuri-transmise-fara-plata/",
+   "path": [
+    {
+     "click": "Utile",
+     "to": "https://igi.mai.gov.ro/category/bunuri-transmise-fara-plata-sponsorizari/oferta-sponsorizare-organizatia-mondiala-a-sanatatii/"
+    },
+    {
+     "click": "Bunuri transmise fără plată/Sponsorizari",
+     "to": "https://igi.mai.gov.ro/bunuri-transmise-fara-plata/"
+    },
+    {
+     "click": "Ofertă sponsorizare Consiliul Național Român pentru Refugiați",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/02/Raport-sponsorizare-CNRR.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/12/Oferata-de-sponsorizare-OIM.pdf",
+   "text": "Ofertă sponsorizare Organizația Internațională pentru Migrație",
+   "on_page": "https://igi.mai.gov.ro/bunuri-transmise-fara-plata/",
+   "path": [
+    {
+     "click": "Utile",
+     "to": "https://igi.mai.gov.ro/category/bunuri-transmise-fara-plata-sponsorizari/oferta-sponsorizare-organizatia-mondiala-a-sanatatii/"
+    },
+    {
+     "click": "Bunuri transmise fără plată/Sponsorizari",
+     "to": "https://igi.mai.gov.ro/bunuri-transmise-fara-plata/"
+    },
+    {
+     "click": "Ofertă sponsorizare Organizația Internațională pentru Migrație",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/12/Oferata-de-sponsorizare-OIM.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/08/Oferta-sposorizare-Inaltul-Comisariat-ONU-pentru-Refugiati-UNHCR.pdf",
+   "text": "Ofertă sponsorizare Înaltul Comisariat ONU pentru Refugiați (UNHCR)",
+   "on_page": "https://igi.mai.gov.ro/bunuri-transmise-fara-plata/",
+   "path": [
+    {
+     "click": "Utile",
+     "to": "https://igi.mai.gov.ro/category/bunuri-transmise-fara-plata-sponsorizari/oferta-sponsorizare-organizatia-mondiala-a-sanatatii/"
+    },
+    {
+     "click": "Bunuri transmise fără plată/Sponsorizari",
+     "to": "https://igi.mai.gov.ro/bunuri-transmise-fara-plata/"
+    },
+    {
+     "click": "Ofertă sponsorizare Înaltul Comisariat ONU pentru Refugiați (UNHCR)",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/08/Oferta-sposorizare-Inaltul-Comisariat-ONU-pentru-Refugiati-UNHCR.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/04/Oferta-de-comodat-EUROINVEST-INTERMED-S.R.L.pdf",
+   "text": "Ofertă de comodat EUROINVEST INTERMED S.R.L.",
+   "on_page": "https://igi.mai.gov.ro/bunuri-transmise-fara-plata/",
+   "path": [
+    {
+     "click": "Utile",
+     "to": "https://igi.mai.gov.ro/category/bunuri-transmise-fara-plata-sponsorizari/oferta-sponsorizare-organizatia-mondiala-a-sanatatii/"
+    },
+    {
+     "click": "Bunuri transmise fără plată/Sponsorizari",
+     "to": "https://igi.mai.gov.ro/bunuri-transmise-fara-plata/"
+    },
+    {
+     "click": "Ofertă de comodat EUROINVEST INTERMED S.R.L.",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/04/Oferta-de-comodat-EUROINVEST-INTERMED-S.R.L.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/03/Raport-privind-oferta-de-donatie-1-2.pdf",
+   "text": "Ofertă sponsorizare Organizația Mondială a Sănătății",
+   "on_page": "https://igi.mai.gov.ro/bunuri-transmise-fara-plata/",
+   "path": [
+    {
+     "click": "Utile",
+     "to": "https://igi.mai.gov.ro/category/bunuri-transmise-fara-plata-sponsorizari/oferta-sponsorizare-organizatia-mondiala-a-sanatatii/"
+    },
+    {
+     "click": "Bunuri transmise fără plată/Sponsorizari",
+     "to": "https://igi.mai.gov.ro/bunuri-transmise-fara-plata/"
+    },
+    {
+     "click": "Ofertă sponsorizare Organizația Mondială a Sănătății",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/03/Raport-privind-oferta-de-donatie-1-2.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/08/MECANISMUL-DE-RAPORTARE-A-INCALCARILOR-LAEGII-361-DIN-2002-1.docx",
+   "text": "MECANISMUL DE RAPORTARE A ÎNCĂLCĂRILOR LEGII 361 DIN 2002",
+   "on_page": "https://igi.mai.gov.ro/avertizorul-in-interes-public/",
+   "path": [
+    {
+     "click": "Integritate Institutională",
+     "to": "https://igi.mai.gov.ro/integritate-institutionala/"
+    },
+    {
+     "click": "AVERTIZORUL ÎN INTERES PUBLIC",
+     "to": "https://igi.mai.gov.ro/avertizorul-in-interes-public/"
+    },
+    {
+     "click": "MECANISMUL DE RAPORTARE A ÎNCĂLCĂRILOR LEGII 361 DIN 2002",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/08/MECANISMUL-DE-RAPORTARE-A-INCALCARILOR-LAEGII-361-DIN-2002-1.docx"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Sinteza-clarificari-AM41D.docx",
+   "text": "Sinteza clarificari AM41D",
+   "on_page": "https://igi.mai.gov.ro/apeluri-deschise/",
+   "path": [
+    {
+     "click": "Fondul pentru Azil Migrație și Integrare 2021-2027",
+     "to": "https://igi.mai.gov.ro/category/fami-2021-2027/"
+    },
+    {
+     "click": "Apeluri deschise",
+     "to": "https://igi.mai.gov.ro/apeluri-deschise/"
+    },
+    {
+     "click": "Sinteza clarificari AM41D",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Sinteza-clarificari-AM41D.docx"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Decizia-OI_aprobare-ghid-specific-AM41D-semnat.pdf",
+   "text": "Decizia OI_aprobare ghid specific AM41D semnat",
+   "on_page": "https://igi.mai.gov.ro/apeluri-deschise/",
+   "path": [
+    {
+     "click": "Fondul pentru Azil Migrație și Integrare 2021-2027",
+     "to": "https://igi.mai.gov.ro/category/fami-2021-2027/"
+    },
+    {
+     "click": "Apeluri deschise",
+     "to": "https://igi.mai.gov.ro/apeluri-deschise/"
+    },
+    {
+     "click": "Decizia OI_aprobare ghid specific AM41D semnat",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Decizia-OI_aprobare-ghid-specific-AM41D-semnat.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Ghid-specific-apel-AM41D-semnat.pdf",
+   "text": "Ghid-specific-apel-AM41D semnat",
+   "on_page": "https://igi.mai.gov.ro/apeluri-deschise/",
+   "path": [
+    {
+     "click": "Fondul pentru Azil Migrație și Integrare 2021-2027",
+     "to": "https://igi.mai.gov.ro/category/fami-2021-2027/"
+    },
+    {
+     "click": "Apeluri deschise",
+     "to": "https://igi.mai.gov.ro/apeluri-deschise/"
+    },
+    {
+     "click": "Ghid-specific-apel-AM41D semnat",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Ghid-specific-apel-AM41D-semnat.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Cerere-de-finantare.docx",
+   "text": "Cerere-de-finantare",
+   "on_page": "https://igi.mai.gov.ro/apeluri-deschise/",
+   "path": [
+    {
+     "click": "Fondul pentru Azil Migrație și Integrare 2021-2027",
+     "to": "https://igi.mai.gov.ro/category/fami-2021-2027/"
+    },
+    {
+     "click": "Apeluri deschise",
+     "to": "https://igi.mai.gov.ro/apeluri-deschise/"
+    },
+    {
+     "click": "Cerere-de-finantare",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Cerere-de-finantare.docx"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Anexa_2_Grila_evaluare_admisibilitate_calitate_ponderi_apel-1-1.xlsx",
+   "text": "Anexa_2_Grila_evaluare_admisibilitate_calitate_ponderi_apel-1-1",
+   "on_page": "https://igi.mai.gov.ro/apeluri-deschise/",
+   "path": [
+    {
+     "click": "Fondul pentru Azil Migrație și Integrare 2021-2027",
+     "to": "https://igi.mai.gov.ro/category/fami-2021-2027/"
+    },
+    {
+     "click": "Apeluri deschise",
+     "to": "https://igi.mai.gov.ro/apeluri-deschise/"
+    },
+    {
+     "click": "Anexa_2_Grila_evaluare_admisibilitate_calitate_ponderi_apel-1-1",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Anexa_2_Grila_evaluare_admisibilitate_calitate_ponderi_apel-1-1.xlsx"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Decizia-OI_aprobare-ghid-specific-AM22M-semnat.pdf",
+   "text": "Decizia OI_aprobare ghid specific AM22M semnat",
+   "on_page": "https://igi.mai.gov.ro/apeluri-deschise/",
+   "path": [
+    {
+     "click": "Fondul pentru Azil Migrație și Integrare 2021-2027",
+     "to": "https://igi.mai.gov.ro/category/fami-2021-2027/"
+    },
+    {
+     "click": "Apeluri deschise",
+     "to": "https://igi.mai.gov.ro/apeluri-deschise/"
+    },
+    {
+     "click": "Decizia OI_aprobare ghid specific AM22M semnat",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Decizia-OI_aprobare-ghid-specific-AM22M-semnat.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Ghid-specific-AM22M_Reg5-semnat.pdf",
+   "text": "Ghid-specific-AM22M_Reg5 semnat",
+   "on_page": "https://igi.mai.gov.ro/apeluri-deschise/",
+   "path": [
+    {
+     "click": "Fondul pentru Azil Migrație și Integrare 2021-2027",
+     "to": "https://igi.mai.gov.ro/category/fami-2021-2027/"
+    },
+    {
+     "click": "Apeluri deschise",
+     "to": "https://igi.mai.gov.ro/apeluri-deschise/"
+    },
+    {
+     "click": "Ghid-specific-AM22M_Reg5 semnat",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Ghid-specific-AM22M_Reg5-semnat.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Decizia-OI_aprobare-ghid-specific-AM22L-semnat.pdf",
+   "text": "Decizia OI_aprobare ghid specific AM22L semnat",
+   "on_page": "https://igi.mai.gov.ro/apeluri-deschise/",
+   "path": [
+    {
+     "click": "Fondul pentru Azil Migrație și Integrare 2021-2027",
+     "to": "https://igi.mai.gov.ro/category/fami-2021-2027/"
+    },
+    {
+     "click": "Apeluri deschise",
+     "to": "https://igi.mai.gov.ro/apeluri-deschise/"
+    },
+    {
+     "click": "Decizia OI_aprobare ghid specific AM22L semnat",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Decizia-OI_aprobare-ghid-specific-AM22L-semnat.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Ghid-specific-AM22L_Reg3-semnat.pdf",
+   "text": "Ghid-specific-AM22L_Reg3 semnat",
+   "on_page": "https://igi.mai.gov.ro/apeluri-deschise/",
+   "path": [
+    {
+     "click": "Fondul pentru Azil Migrație și Integrare 2021-2027",
+     "to": "https://igi.mai.gov.ro/category/fami-2021-2027/"
+    },
+    {
+     "click": "Apeluri deschise",
+     "to": "https://igi.mai.gov.ro/apeluri-deschise/"
+    },
+    {
+     "click": "Ghid-specific-AM22L_Reg3 semnat",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Ghid-specific-AM22L_Reg3-semnat.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/TABEL-clarificari-AM22N-Marius-Compervr-semnat.pdf",
+   "text": "TABEL clarificari AM22N – Marius Comper+vr semnat",
+   "on_page": "https://igi.mai.gov.ro/apeluri-deschise/",
+   "path": [
+    {
+     "click": "Fondul pentru Azil Migrație și Integrare 2021-2027",
+     "to": "https://igi.mai.gov.ro/category/fami-2021-2027/"
+    },
+    {
+     "click": "Apeluri deschise",
+     "to": "https://igi.mai.gov.ro/apeluri-deschise/"
+    },
+    {
+     "click": "TABEL clarificari AM22N – Marius Comper+vr semnat",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/TABEL-clarificari-AM22N-Marius-Compervr-semnat.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/TABEL-clarificari-AM22N-OIMvr-semnat.pdf",
+   "text": "TABEL clarificari AM22N – OIM+vr semnat",
+   "on_page": "https://igi.mai.gov.ro/apeluri-deschise/",
+   "path": [
+    {
+     "click": "Fondul pentru Azil Migrație și Integrare 2021-2027",
+     "to": "https://igi.mai.gov.ro/category/fami-2021-2027/"
+    },
+    {
+     "click": "Apeluri deschise",
+     "to": "https://igi.mai.gov.ro/apeluri-deschise/"
+    },
+    {
+     "click": "TABEL clarificari AM22N – OIM+vr semnat",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/TABEL-clarificari-AM22N-OIMvr-semnat.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Decizia-OI_aprobare-ghid-specific-AM22N-semnaturi.pdf",
+   "text": "Decizia OI_aprobare ghid specific AM22N semnaturi",
+   "on_page": "https://igi.mai.gov.ro/apeluri-deschise/",
+   "path": [
+    {
+     "click": "Fondul pentru Azil Migrație și Integrare 2021-2027",
+     "to": "https://igi.mai.gov.ro/category/fami-2021-2027/"
+    },
+    {
+     "click": "Apeluri deschise",
+     "to": "https://igi.mai.gov.ro/apeluri-deschise/"
+    },
+    {
+     "click": "Decizia OI_aprobare ghid specific AM22N semnaturi",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Decizia-OI_aprobare-ghid-specific-AM22N-semnaturi.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Ghid-specific-AM22N-semnat.pdf",
+   "text": "Ghid-specific-AM22N semnat",
+   "on_page": "https://igi.mai.gov.ro/apeluri-deschise/",
+   "path": [
+    {
+     "click": "Fondul pentru Azil Migrație și Integrare 2021-2027",
+     "to": "https://igi.mai.gov.ro/category/fami-2021-2027/"
+    },
+    {
+     "click": "Apeluri deschise",
+     "to": "https://igi.mai.gov.ro/apeluri-deschise/"
+    },
+    {
+     "click": "Ghid-specific-AM22N semnat",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Ghid-specific-AM22N-semnat.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Sinteza-clarificari-am11Ivr-semnat.pdf",
+   "text": "Sinteza clarificari am11I+vr semnat",
+   "on_page": "https://igi.mai.gov.ro/apeluri-deschise/",
+   "path": [
+    {
+     "click": "Fondul pentru Azil Migrație și Integrare 2021-2027",
+     "to": "https://igi.mai.gov.ro/category/fami-2021-2027/"
+    },
+    {
+     "click": "Apeluri deschise",
+     "to": "https://igi.mai.gov.ro/apeluri-deschise/"
+    },
+    {
+     "click": "Sinteza clarificari am11I+vr semnat",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Sinteza-clarificari-am11Ivr-semnat.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Decizia-OI_ghid-AM11I-semnat.pdf",
+   "text": "Decizia OI_ghid AM11I semnat",
+   "on_page": "https://igi.mai.gov.ro/apeluri-deschise/",
+   "path": [
+    {
+     "click": "Fondul pentru Azil Migrație și Integrare 2021-2027",
+     "to": "https://igi.mai.gov.ro/category/fami-2021-2027/"
+    },
+    {
+     "click": "Apeluri deschise",
+     "to": "https://igi.mai.gov.ro/apeluri-deschise/"
+    },
+    {
+     "click": "Decizia OI_ghid AM11I semnat",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Decizia-OI_ghid-AM11I-semnat.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Ghid-specific-AM11I-semnat.pdf",
+   "text": "Ghid specific AM11I semnat",
+   "on_page": "https://igi.mai.gov.ro/apeluri-deschise/",
+   "path": [
+    {
+     "click": "Fondul pentru Azil Migrație și Integrare 2021-2027",
+     "to": "https://igi.mai.gov.ro/category/fami-2021-2027/"
+    },
+    {
+     "click": "Apeluri deschise",
+     "to": "https://igi.mai.gov.ro/apeluri-deschise/"
+    },
+    {
+     "click": "Ghid specific AM11I semnat",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Ghid-specific-AM11I-semnat.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/33.Ghid-AM11H.sIG_.pdf",
+   "text": "Ghid specific-AM11H – revizuit",
+   "on_page": "https://igi.mai.gov.ro/apeluri-deschise/",
+   "path": [
+    {
+     "click": "Fondul pentru Azil Migrație și Integrare 2021-2027",
+     "to": "https://igi.mai.gov.ro/category/fami-2021-2027/"
+    },
+    {
+     "click": "Apeluri deschise",
+     "to": "https://igi.mai.gov.ro/apeluri-deschise/"
+    },
+    {
+     "click": "Ghid specific-AM11H – revizuit",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/33.Ghid-AM11H.sIG_.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/tabel-sinteza-clarificariAM11H-16.09.2026vr-semnat.pdf",
+   "text": "tabel sinteza clarificariAM11H 16.09.2026+vr semnat",
+   "on_page": "https://igi.mai.gov.ro/apeluri-deschise/",
+   "path": [
+    {
+     "click": "Fondul pentru Azil Migrație și Integrare 2021-2027",
+     "to": "https://igi.mai.gov.ro/category/fami-2021-2027/"
+    },
+    {
+     "click": "Apeluri deschise",
+     "to": "https://igi.mai.gov.ro/apeluri-deschise/"
+    },
+    {
+     "click": "tabel sinteza clarificariAM11H 16.09.2026+vr semnat",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/tabel-sinteza-clarificariAM11H-16.09.2026vr-semnat.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Decizia-OI_aprobare-ghid-specific-AM11H-semnat.pdf",
+   "text": "Decizia OI_aprobare ghid specific AM11H semnat",
+   "on_page": "https://igi.mai.gov.ro/apeluri-deschise/",
+   "path": [
+    {
+     "click": "Fondul pentru Azil Migrație și Integrare 2021-2027",
+     "to": "https://igi.mai.gov.ro/category/fami-2021-2027/"
+    },
+    {
+     "click": "Apeluri deschise",
+     "to": "https://igi.mai.gov.ro/apeluri-deschise/"
+    },
+    {
+     "click": "Decizia OI_aprobare ghid specific AM11H semnat",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Decizia-OI_aprobare-ghid-specific-AM11H-semnat.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Ghid-specific-AM11H-semnat.pdf",
+   "text": "Ghid specific-AM11H semnat",
+   "on_page": "https://igi.mai.gov.ro/apeluri-deschise/",
+   "path": [
+    {
+     "click": "Fondul pentru Azil Migrație și Integrare 2021-2027",
+     "to": "https://igi.mai.gov.ro/category/fami-2021-2027/"
+    },
+    {
+     "click": "Apeluri deschise",
+     "to": "https://igi.mai.gov.ro/apeluri-deschise/"
+    },
+    {
+     "click": "Ghid specific-AM11H semnat",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Ghid-specific-AM11H-semnat.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Sinteza-clarificari-AM2A1Gvr-semnat.pdf",
+   "text": "Sinteza clarificari AM2A1G+vr semnat",
+   "on_page": "https://igi.mai.gov.ro/apeluri-deschise/",
+   "path": [
+    {
+     "click": "Fondul pentru Azil Migrație și Integrare 2021-2027",
+     "to": "https://igi.mai.gov.ro/category/fami-2021-2027/"
+    },
+    {
+     "click": "Apeluri deschise",
+     "to": "https://igi.mai.gov.ro/apeluri-deschise/"
+    },
+    {
+     "click": "Sinteza clarificari AM2A1G+vr semnat",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Sinteza-clarificari-AM2A1Gvr-semnat.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Decizia-OI_aprobare-ghid-specific-AM2A1G-semnat.pdf",
+   "text": "Decizia OI_aprobare ghid specific AM2A1G semnat",
+   "on_page": "https://igi.mai.gov.ro/apeluri-deschise/",
+   "path": [
+    {
+     "click": "Fondul pentru Azil Migrație și Integrare 2021-2027",
+     "to": "https://igi.mai.gov.ro/category/fami-2021-2027/"
+    },
+    {
+     "click": "Apeluri deschise",
+     "to": "https://igi.mai.gov.ro/apeluri-deschise/"
+    },
+    {
+     "click": "Decizia OI_aprobare ghid specific AM2A1G semnat",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Decizia-OI_aprobare-ghid-specific-AM2A1G-semnat.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Ghid-specific-AM2A1G-semnat.pdf",
+   "text": "Ghid specific AM2A1G semnat",
+   "on_page": "https://igi.mai.gov.ro/apeluri-deschise/",
+   "path": [
+    {
+     "click": "Fondul pentru Azil Migrație și Integrare 2021-2027",
+     "to": "https://igi.mai.gov.ro/category/fami-2021-2027/"
+    },
+    {
+     "click": "Apeluri deschise",
+     "to": "https://igi.mai.gov.ro/apeluri-deschise/"
+    },
+    {
+     "click": "Ghid specific AM2A1G semnat",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2026/09/Ghid-specific-AM2A1G-semnat.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2024/02/Ghid-specific-apel-AM2A1E-Regiunea2_rev.1_08.04.2026-semnat.pdf",
+   "text": "Ghid-specific-apel-AM2A1E-Regiunea2_rev.1_08.04.2026 semnat",
+   "on_page": "https://igi.mai.gov.ro/apeluri-proiecte/",
+   "path": [
+    {
+     "click": "Fondul pentru Azil Migrație și Integrare 2021-2027",
+     "to": "https://igi.mai.gov.ro/category/fami-2021-2027/"
+    },
+    {
+     "click": "Apeluri încheiate",
+     "to": "https://igi.mai.gov.ro/apeluri-proiecte/"
+    },
+    {
+     "click": "Ghid-specific-apel-AM2A1E-Regiunea2_rev.1_08.04.2026 semnat",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2024/02/Ghid-specific-apel-AM2A1E-Regiunea2_rev.1_08.04.2026-semnat.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/12/semnatura-Decizia-OI_rectificare-ghid-specific-locuinte-signed-BD-semnat.pdf",
+   "text": "Decizia OI_revizie ghid specific AM22K",
+   "on_page": "https://igi.mai.gov.ro/apeluri-proiecte/",
+   "path": [
+    {
+     "click": "Fondul pentru Azil Migrație și Integrare 2021-2027",
+     "to": "https://igi.mai.gov.ro/category/fami-2021-2027/"
+    },
+    {
+     "click": "Apeluri încheiate",
+     "to": "https://igi.mai.gov.ro/apeluri-proiecte/"
+    },
+    {
+     "click": "Decizia OI_revizie ghid specific AM22K",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/12/semnatura-Decizia-OI_rectificare-ghid-specific-locuinte-signed-BD-semnat.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/12/AM22K-Ghid-specific-locuinte-rectificare-signed.pdf",
+   "text": "Ghid specific AM22K_revizuit",
+   "on_page": "https://igi.mai.gov.ro/apeluri-proiecte/",
+   "path": [
+    {
+     "click": "Fondul pentru Azil Migrație și Integrare 2021-2027",
+     "to": "https://igi.mai.gov.ro/category/fami-2021-2027/"
+    },
+    {
+     "click": "Apeluri încheiate",
+     "to": "https://igi.mai.gov.ro/apeluri-proiecte/"
+    },
+    {
+     "click": "Ghid specific AM22K_revizuit",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/12/AM22K-Ghid-specific-locuinte-rectificare-signed.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/12/Decizia-OI_aprobare-ghid-specific-locuinte-16.12-signed-BDVR-semnat.pdf",
+   "text": "Decizia OI_aprobare ghid specific AM22K",
+   "on_page": "https://igi.mai.gov.ro/apeluri-proiecte/",
+   "path": [
+    {
+     "click": "Fondul pentru Azil Migrație și Integrare 2021-2027",
+     "to": "https://igi.mai.gov.ro/category/fami-2021-2027/"
+    },
+    {
+     "click": "Apeluri încheiate",
+     "to": "https://igi.mai.gov.ro/apeluri-proiecte/"
+    },
+    {
+     "click": "Decizia OI_aprobare ghid specific AM22K",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/12/Decizia-OI_aprobare-ghid-specific-locuinte-16.12-signed-BDVR-semnat.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/09/Ghid-specific-AM31H.pdf",
+   "text": "Ghid specific AM22K",
+   "on_page": "https://igi.mai.gov.ro/apeluri-proiecte/",
+   "path": [
+    {
+     "click": "Fondul pentru Azil Migrație și Integrare 2021-2027",
+     "to": "https://igi.mai.gov.ro/category/fami-2021-2027/"
+    },
+    {
+     "click": "Apeluri încheiate",
+     "to": "https://igi.mai.gov.ro/apeluri-proiecte/"
+    },
+    {
+     "click": "Ghid specific AM22K",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/09/Ghid-specific-AM31H.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/12/Anexa-1-Cerere-de-finantare-MODEL-CADRU-v3.0-instructiuni-22K-signed.pdf",
+   "text": "Anexa-1-Cerere-de-finantare-MODEL-CADRU-v3.0-instructiuni-1-1",
+   "on_page": "https://igi.mai.gov.ro/apeluri-proiecte/",
+   "path": [
+    {
+     "click": "Fondul pentru Azil Migrație și Integrare 2021-2027",
+     "to": "https://igi.mai.gov.ro/category/fami-2021-2027/"
+    },
+    {
+     "click": "Apeluri încheiate",
+     "to": "https://igi.mai.gov.ro/apeluri-proiecte/"
+    },
+    {
+     "click": "Anexa-1-Cerere-de-finantare-MODEL-CADRU-v3.0-instructiuni-1-1",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/12/Anexa-1-Cerere-de-finantare-MODEL-CADRU-v3.0-instructiuni-22K-signed.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/12/Anexa_2_Grila_evaluare_admisibilitate_calitate_ponderi_apel-AM22K-signed.pdf",
+   "text": "Anexa_2_Grila_evaluare_admisibilitate_calitate_ponderi_apel-AM22K",
+   "on_page": "https://igi.mai.gov.ro/apeluri-proiecte/",
+   "path": [
+    {
+     "click": "Fondul pentru Azil Migrație și Integrare 2021-2027",
+     "to": "https://igi.mai.gov.ro/category/fami-2021-2027/"
+    },
+    {
+     "click": "Apeluri încheiate",
+     "to": "https://igi.mai.gov.ro/apeluri-proiecte/"
+    },
+    {
+     "click": "Anexa_2_Grila_evaluare_admisibilitate_calitate_ponderi_apel-AM22K",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/12/Anexa_2_Grila_evaluare_admisibilitate_calitate_ponderi_apel-AM22K-signed.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/12/tabel-sinteza-clarificari-16.12-AM22K-signed-BD-vr.pdf",
+   "text": "Tabel sinteza clarificari – faza de consultare publica 16.12 AM22K",
+   "on_page": "https://igi.mai.gov.ro/apeluri-proiecte/",
+   "path": [
+    {
+     "click": "Fondul pentru Azil Migrație și Integrare 2021-2027",
+     "to": "https://igi.mai.gov.ro/category/fami-2021-2027/"
+    },
+    {
+     "click": "Apeluri încheiate",
+     "to": "https://igi.mai.gov.ro/apeluri-proiecte/"
+    },
+    {
+     "click": "Tabel sinteza clarificari – faza de consultare publica 16.12 AM22K",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/12/tabel-sinteza-clarificari-16.12-AM22K-signed-BD-vr.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/10/Decizia-rectificare-eroare-materiala-AM31H-1.pdf",
+   "text": "Decizia rectificare eroare materiala AM31H",
+   "on_page": "https://igi.mai.gov.ro/apeluri-proiecte/",
+   "path": [
+    {
+     "click": "Fondul pentru Azil Migrație și Integrare 2021-2027",
+     "to": "https://igi.mai.gov.ro/category/fami-2021-2027/"
+    },
+    {
+     "click": "Apeluri încheiate",
+     "to": "https://igi.mai.gov.ro/apeluri-proiecte/"
+    },
+    {
+     "click": "Decizia rectificare eroare materiala AM31H",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/10/Decizia-rectificare-eroare-materiala-AM31H-1.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/09/Anexa-1-Cerere-de-finantare-MODEL-CADRU-v3.0-instructiuni-1-1.pdf",
+   "text": "Anexa-1-Cerere-de-finantare-MODEL-CADRU-v3.0-instructiuni-1-1",
+   "on_page": "https://igi.mai.gov.ro/apeluri-proiecte/",
+   "path": [
+    {
+     "click": "Fondul pentru Azil Migrație și Integrare 2021-2027",
+     "to": "https://igi.mai.gov.ro/category/fami-2021-2027/"
+    },
+    {
+     "click": "Apeluri încheiate",
+     "to": "https://igi.mai.gov.ro/apeluri-proiecte/"
+    },
+    {
+     "click": "Anexa-1-Cerere-de-finantare-MODEL-CADRU-v3.0-instructiuni-1-1",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/09/Anexa-1-Cerere-de-finantare-MODEL-CADRU-v3.0-instructiuni-1-1.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/06/FREQUENTLY-ASKED-QUESTIONS-ABOUT-THE-EUROPEAN-UNION.pdf",
+   "text": "Întrebărilor frecvente despre sistemul de intrare/ieșire al Uniunii Europene",
+   "on_page": "https://igi.mai.gov.ro/intrarea-in-romania/",
+   "path": [
+    {
+     "click": "BREXIT",
+     "to": "https://igi.mai.gov.ro/brexit/"
+    },
+    {
+     "click": "Intrarea în România",
+     "to": "https://igi.mai.gov.ro/intrarea-in-romania/"
+    },
+    {
+     "click": "Întrebărilor frecvente despre sistemul de intrare/ieșire al Uniunii Europene",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/06/FREQUENTLY-ASKED-QUESTIONS-ABOUT-THE-EUROPEAN-UNION.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/08/Modificare-taxe-cartii-de-rezidenta-permanenta.pdf",
+   "text": "taxe",
+   "on_page": "https://igi.mai.gov.ro/acordarea-rezidentei-permanente/",
+   "path": [
+    {
+     "click": "LIBERA CIRCULAȚIE",
+     "to": "https://igi.mai.gov.ro/category/diverse/libera-circulatie/"
+    },
+    {
+     "click": "Acordarea rezidenței permanente",
+     "to": "https://igi.mai.gov.ro/acordarea-rezidentei-permanente/"
+    },
+    {
+     "click": "taxe",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/08/Modificare-taxe-cartii-de-rezidenta-permanenta.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/08/Taxe-termen-lung.pdf",
+   "text": "taxe",
+   "on_page": "https://igi.mai.gov.ro/sederea-pe-termen-lung-in-romania/",
+   "path": [
+    {
+     "click": "MIGRAȚIE",
+     "to": "https://igi.mai.gov.ro/category/diverse/migratie/"
+    },
+    {
+     "click": "Șederea pe termen lung în România",
+     "to": "https://igi.mai.gov.ro/sederea-pe-termen-lung-in-romania/"
+    },
+    {
+     "click": "taxe",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/08/Taxe-termen-lung.pdf"
+    }
+   ]
+  },
+  {
+   "clicks": 3,
+   "url": "https://igi.mai.gov.ro/wp-content/uploads/2025/08/Taxe-termen-lung-prelungire.pdf",
+   "text": "taxe",
+   "on_page": "https://igi.mai.gov.ro/sederea-pe-termen-lung-in-romania/",
+   "path": [
+    {
+     "click": "MIGRAȚIE",
+     "to": "https://igi.mai.gov.ro/category/diverse/migratie/"
+    },
+    {
+     "click": "Șederea pe termen lung în România",
+     "to": "https://igi.mai.gov.ro/sederea-pe-termen-lung-in-romania/"
+    },
+    {
+     "click": "taxe",
+     "to": "https://igi.mai.gov.ro/wp-content/uploads/2025/08/Taxe-termen-lung-prelungire.pdf"
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://igi.mai.gov.ro/",
+   "depth": 0,
+   "status": 200,
+   "rendered": false,
+   "links": 144,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/en",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 98,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/informatii-generale/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 81,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/legislatie/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 97,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/category/conducere/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 85,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/agenda-conducerii/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 81,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/organizare/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 81,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/contact/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 81,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/category/cariera/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 103,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/cooperare/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 83,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/programe-si-strategii/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 83,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/category/rapoarte-si-studii/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 114,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/solicitare-informatii-legislatie/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 104,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/buletin-informativ/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 94,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/category/buget/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 244,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/bilanturi-contabile/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 95,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/achizitii-publice/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 84,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/declaratii-de-avere-si-interese/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/category/bunuri-transmise-fara-plata-sponsorizari/oferta-sponsorizare-organizatia-mondiala-a-sanatatii/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 96,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/integritate-institutionala/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 83,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/protectia-datelor/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 101,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/category/stiri2/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 103,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/category/comunicate-de-presa/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 103,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/acreditare/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 84,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/buletin-informativ-migratia-si-azilul/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 111,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/purtator-de-cuvant/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/programul-operational-incluziune-si-demnitate-sociala/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 81,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/programul-de-cooperare-elvetiano-roman/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 89,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/category/instrumentul-pentru-managementul-frontierei-vize/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 83,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/category/fami/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 121,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/category/fami-2021-2027/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 112,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/mecanismul-financiar-norvegian/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 81,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/category/pg-solid/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 89,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/fondul-pentru-securitate-interna/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 85,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/category/programul-operational-regional/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 84,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/pocidif-2021-2027/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 81,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/category/formulare/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 88,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/brexit/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 93,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/acordului-colectiv-privind-raporturile-de-serviciu-ale-functionarilor-publici-cu-statut-special-politisti-din-ministerul-afacerilor-interne/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/workinromania-2/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 83,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/sgg-gov-ro-secretariatul-general-al-guvernului-centrul-de-resurse-bibliografice-in-domeniul-guvernarii-deschise/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 83,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/https-e-consultare-gov-ro/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 83,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/ucraina/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 102,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/16809-2/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 83,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/category/diverse/libera-circulatie/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 90,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/category/diverse/migratie/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 103,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/category/diverse/proceduri-azil/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 90,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/category/diverse/asistenta-si-integrare/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 92,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/category/intrebari-frecvente",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 182,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/category/stiri",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 102,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/anunt-important-programul-de-inregistrare-pentru-beneficiarii-de-protectie-temporara-si-emiterea-permisului-de-sedere-in-perioada-30-noiembrie-1-decembrie-2026/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/anunt-important-mutarea-sediului-serviciului-pentru-imigrari-al-judetului-dolj/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/fisa-suport-pentru-implementarea-planului-de-actiune-pentru-promovarea-negocierilor-colective-prevazut-de-hotararea-nr-827-2025/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/casatorie-de-convenienta-stabilita-de-politistii-de-imigrari-din-galati-validata-in-instanta/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 83,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/actiuni-ale-politistilor-de-imigrari-din-bucuresti-si-ilfov-pentru-prevenirea-si-combaterea-migratiei-ilegale/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/peste-253-000-de-cetateni-din-state-terte-au-drept-de-sedere-valabil-in-romania/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 83,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/category/evenimente/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 98,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/termeni-si-conditii/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/politica-de-confidentialitate/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/barbat-de-42-de-ani-din-egipt-depistat-pe-aeroportul-henri-coanda-si-escortat-la-frontiera-dupa-revocarea-vizei-de-intrare/",
+   "depth": 1,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/formular-audiente/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/18315-2/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 84,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/precizari-tabel-rezultate-finale-in-urma-desfasurarii-probei-interviu-in-vederea-promovarii-intr-o-treapta-profesionala-superioara-a-personaluluicontractual-incadrat-in-functia-de-referen/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 85,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/precizari-rezultate-obtinute-in-urma-desfasurarii-probei-pentru-promovarea-intr-o-treapta-profesionala-superioara-a-personalului-contractual-referent-de-specialitate/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 85,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/precizari-rezultate-proba-practica-a-candidatilor-inscrisi-la-examenul-in-vederea-promovarii-in-treapta-profesionala-imediat-superioara-a-personalului-contractual-din-cadrul-inspectoratului/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 85,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/precizari-rezultate-finale-proba-practica-a-candidatilor-inscrisi-la-examenul-in-vederea-promovarii-in-treapta-profesionala-imediat-superioara-a-personalului-contractual-din-cadrul-inspector-2/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 85,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/precizari-rezultate-finale-proba-practica-a-candidatilor-inscrisi-la-examenul-in-vederea-promovarii-in-treapta-profesionala-imediat-superioara-a-personalului-contractual-din-cadrul-inspector/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 85,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/precizari-rezultate-proba-practica-a-candidatilor-inscrisi-la-examenul-in-vederea-promovarii-in-treapta-profesionala-imediat-superioara-a-personalului-contractual-din-cadrul-inspectoratului-general-3/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 85,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/precizari-rezultate-proba-practica-a-candidatilor-inscrisi-la-examenul-in-vederea-promovarii-in-treapta-profesionala-imediat-superioara-a-personalului-contractual-din-cadrul-inspectoratului-general-2/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 85,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/precizari-rezultate-proba-practica-a-candidatilor-inscrisi-la-examenul-in-vederea-promovarii-in-treapta-profesionala-imediat-superioara-a-personalului-contractual-din-cadrul-inspectoratului-general/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 85,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/tabel-cu-rezultatul-final-al-selectiei-dosarului-de-candidat-la-concursul-organizat-de-inspectoratul-general-pentru-imigrari-in-vederea-promovariiin-treapta-profesionala-imediat-superioara-celei-detin/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 85,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/category/cariera/page/2/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 104,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/rapoarte/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 110,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/evaluari/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 99,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/statistici/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 86,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/publicatii/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 83,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/situatia-drepturilor-salariale/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 241,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/situatia-platilor/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 339,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/buget-pe-surse-financiare/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 99,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/program-anual-al-achizitiilor-publice-al-igi/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 98,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/category/licitatii/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 93,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/centralizator-achizitii/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 98,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/protocoale-igi/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 89,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/pliante-si-afise-privind-ees-destinate-publicului/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 89,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/informatii-eurodac/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 83,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/sistemul-european-de-informatii-si-de-autorizare-privind-calatoriile-etias/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 84,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/anunt-public-privind-depunerea-solicitarii-emiterii-acordului-de-mediu/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 84,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/campanii-de-informare/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 86,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/bunuri-transmise-fara-plata/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 97,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/avertizorul-in-interes-public/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 83,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/consilierul-de-integritate/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 81,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/category/bunuri-transmise-fara-plata-sponsorizari/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 96,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/cerere-exercitare-drept-acces/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/cerere-exercitare-drept-opozitie/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/actiune-pentru-prevenirea-si-combaterea-migratiei-ilegale-in-capitala/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/verificari-la-societati-comerciale-din-botosani/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/doi-cetateni-straini-in-sedere-ilegala-indepartati-sub-escorta-de-politistii-de-imigrari-din-bucuresti-si-ilfov/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/rezultate-obtinute-de-politistii-de-imigrari-in-ultimele-72-de-ore-12/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/actiuni-pentru-combaterea-sederii-si-muncii-ilegale-a-strainilor-in-bucuresti/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/cetatean-strain-depistat-cu-sedere-ilegala-in-dambovita/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/sanctiuni-de-30-000-de-lei-aplicate-in-urma-unor-verificari-privind-sederea-si-munca-ilegala-a-strainilor/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/rezultate-obtinute-de-politistii-de-imigrari-in-ultimele-48-de-ore-7/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/doi-cetateni-indieni-depistati-in-situatii-ilegale-in-municipiul-bucuresti/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/category/stiri2/page/2/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 104,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/activitati-ale-inspectoratului-general-pentru-imigrari-pentru-sezonul-rece-si-perioada-sarbatorilor-de-iarna/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/platforma-workinromania-este-functionala/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/rezultatele-activitatilor-desfasurate-de-politistii-biroului-pentru-imigrari-al-judetului-ialomita-in-cele-10-luni-ale-acestui-an/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/actiuni-ale-politistilor-de-imigrari-in-capitala/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 83,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/bilantul-campaniei-nationale-de-informare-dedicata-angajarii-cetatenilor-straini-in-romania/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/rezultatele-activitatii-desfasurate-de-politistii-biroului-pentru-imigrari-al-judetului-calarasi-in-primele-9-luni-ale-acestui-an/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/1-369-de-cereri-de-azil-depuse-in-primele-9-luni-ale-acestui-an/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 83,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/category/comunicate-de-presa/page/2/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 104,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/formular-acreditare-presa/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 83,
+   "key_hits": []
+  },
+  {
+   "url": "http://igi.mai.gov.ro/ro/content/programul-de-cooperare-elve%C8%9Biano-rom%C3%A2n#",
+   "depth": 2,
+   "status": 404,
+   "rendered": true,
+   "links": 98,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/comunicat-lansare-proiect-adaptetias-adaptarea-sistemului-informatic-al-igi-la-sistemul-etias/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/cadrul-legal-fami/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 117,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/selectii-proiecte-fami/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 178,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/proiecte-fami/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 227,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/cfm-2021-2027/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/comunicari-informatii/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 106,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/apeluri-deschise/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 148,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/apeluri-proiecte/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 610,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/calendar-apeluri/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 92,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/cadru-legislativ-documente-relevante/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 99,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/documente-relevante/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 99,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/rezultate-obtinute-in-cadrul-pg-solid/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 83,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/fondul-european-de-returnare/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 102,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/fondul-european-de-integrare/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 102,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/fondul-european-pentru-refugiati/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 107,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/cresterea-eficientie-energetice-reabilitarea-si-modernizarea-instalatiilor-aferente-crcpsa-bucuresti/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 84,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/formular-petitii/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/formular-solicitare-informatii-publice/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 83,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/formular-reclamatie-raspuns-negativ/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 83,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/formular-reclamatie-neprimire-raspuns/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 83,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/intrarea-in-romania/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/sederea-in-romania/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 87,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/sederea-permanenta-in-romania/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 87,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/limitari-si-restrangeri/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 81,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/obligatii-si-sanctiuni/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 81,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/intrebari-frecvente-brexit/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 83,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/lansarea-campaniei-nationale-de-prevenire-a-coruptiei/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 85,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/admisie/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 87,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/inregistrarea-rezidentei/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 86,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/acordarea-rezidentei-permanente/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 91,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/limite/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 88,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/venirea-calatoria-in-romania/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 98,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/sederea-pe-termen-lung-in-romania/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 98,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/returnare-voluntara-umanitar-asistata/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 85,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/limitari-restrangeri/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 86,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/tolerarea/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 83,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/informatii-din-tara-de-origine/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 83,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/materiale-de-informare-dezvoltate-de-agentia-uniunii-europene-pentru-azil-euaa/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 84,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/descriere-generala/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 83,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/depunere-cerere-de-azil/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 84,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/drepturi-si-obligatii/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 83,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/proceduri-de-azil/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 89,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/procedura-dublin/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 83,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/ghid-masuri-prevenire-covid-19/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 87,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/asistenta-solicitantilor-de-azil/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 84,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/programul-de-integrare/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 87,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/persoanele-vulnerabile/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 84,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/acces-pe-piata-fortei-de-munca/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 83,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/acces-la-educatie/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 83,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/acces-la-servicii-medicale/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 83,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/acces-la-beneficii-sociale/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 83,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/documente-de-identitate-si-calatorie/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 88,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/formulare/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 87,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/munca/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 83,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/reintregirea-familiei/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 85,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/anunt/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 83,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/informare-inregistrare-cereri-de-prelungire-a-dreptului-de-sedere-temporara-in-scop-de-munca-in-contextul-schimbarii-angajatorului/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/informare-publica-privind-solicitarile-de-angajare-adresate-institutiei/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/%f0%9f%93%a2-informare-noi-prevederi-privind-valabilitatea-documentelor-de-identitate-ale-cetatenilor-uniunii-europene/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/informare-privind-actualziarea-programului-de-lucru-cu-publicul-la-nivelul-serviciului-pentru-imigrari-al-jud-arges/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/inregistrare-cereri-de-obtinere-a-avizelor-de-angajare-in-procedura-schimbarii-angajatorului-functiei/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/informare-privind-programul-cu-publicul-la-serviciul-pentru-imigrari-al-judetului-galati/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 82,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/category/stiri/page/2/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 103,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/category/comunicate-de-presa/comunicate-de-presa-comunicate-de-presa/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 92,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/platforma-nationala-de-pregatire-pentru-situatii-de-urgenta/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 83,
+   "key_hits": []
+  },
+  {
+   "url": "https://igi.mai.gov.ro/sis/",
+   "depth": 2,
+   "status": 200,
+   "rendered": false,
+   "links": 85,
+   "key_hits": []
+  }
+ ]
+}

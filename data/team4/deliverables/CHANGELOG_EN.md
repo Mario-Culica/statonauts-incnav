@@ -2,6 +2,20 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 47.2, after the source check of 3 December, the human check of 6 December and the full human adjudication of 8–9 December 2026.*
 
+## 2026-12-09 · Findability test: can a person find the 2025 figures? (no score changed)
+- New `validare/gasire/`:
+  - `crawl_gasire.py` opens every page up to 2 clicks from the home page of each asylum authority (RO IGI, BG SAR, PL UdSC; 1,498 pages) and lists every file they link to that names 2025 or 2026;
+  - `analiza_gasire.py` reads those files (376), finds candidate hits for the 2025 applications and decisions, and combines them with any people's results and with D7;
+  - every candidate hit was read in context (`rezultate/verificari_manuale.json`); false hits are listed.
+- Result:
+  - **Romania:** statistics page not reachable within 3 clicks; 2025 applications only in the annual analysis PDF (3 clicks); decisions not published.
+  - **Bulgaria:** statistics page 1 click; both figures 2 clicks, but the Eurostat-comparable decisions total (4,662) is not printed and the printed total (7,090) adds discontinued procedures.
+  - **Poland:** statistics page 1 click; both figures 3 clicks (decisions to be added up from four columns).
+- D7 sensitivity with a depth element: RO 44.9, BG 56.1, PL 74.7 (reported only; no official score changed).
+- People part ready: `validare/utilizatori.html?set=tari` (6 tasks, saved as `gasire_<code>.json`, separate from the Romanian benchmark) and `PROTOCOL_FINDABILITY_TEST_EN.md`. There are no participants yet.
+- The web-search variant was dropped after the search engine flagged automated queries.
+- Added to `3_FULL_ANALYSIS_EN.md` §9.7 and §3 (D7 note), the jury handout, `JURY_DEFENCE.md` question 57, `FINAL_SCORING_MATRIX.md` 1.1, `JURY_GUIDE_SCORING_MAP.md` and the Methodology page (`#gasire`).
+
 ## 2026-12-09 · Romania two years earlier: does the score detect change? (no current score changed)
 - New: `analysis/v2/trecut/build_past_sheet.py` builds Romania's coding sheet for 24 Nov 2024 (window Nov 2022–Oct 2024) from dated public sources: the data.gov.ro catalogue (`weekly_calendar.py`), IGI website post and PDF dates, and Eurostat. It scores the sheet with the unchanged scorer and writes `comparatie_2024_2026.json`. The month-release rule reproduces today's codes exactly before it is applied to the past.
 - Result: 46.5 in Nov 2024 against 47.2 today. D1 +16.7 (S4 published from 2026), D3 +15.1 (S4 +12.5, S2 lag unknown today +3.6), D6 −41.7 (decisions and the TP total no longer published); D2, D4, D5, D7 unchanged. Variants: 47.1 with the S2 lag unknown, 48.4 if the 2022 permit count is compared with the stock.

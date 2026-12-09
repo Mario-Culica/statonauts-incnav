@@ -1,0 +1,115 @@
+{
+ "note": "Every automatic hit (a number within 2% of the key next to a word about the task) was read in its context on 9 Dec 2026. Only hits marked true count. AI-assisted reading; the contexts are in figura_<country>.json.",
+ "RO": [
+  {
+   "clicks": 3,
+   "file": "ANALIZA-IGI-PENTRU-ANUL-2025-SITE.pdf",
+   "value": 1199,
+   "verdict": true,
+   "why": "'In 2025 ... a total of 1199 asylum applications' (IGI annual analysis, Evaluari page)"
+  },
+  {
+   "clicks": 3,
+   "file": "Sinteza-clarificari-am11Ivr-semnat.pdf",
+   "value": 1199,
+   "verdict": true,
+   "why": "quotes IGI statistics: 1199 applications 01.01-31.12.2025 (funding call clarifications)"
+  },
+  {
+   "clicks": 3,
+   "file": "Ghid-specific-AM11I-semnat.pdf, 33.Ghid-AM11H.sIG_.pdf, Ghid-specific-AM11H-semnat.pdf",
+   "value": 1199,
+   "verdict": true,
+   "why": "funding guides quoting 1199 applications in 2025"
+  },
+  {
+   "clicks": 3,
+   "file": "2025/04/Evaluare.pdf",
+   "value": 1222,
+   "verdict": false,
+   "why": "1,222 escorted returns in 2023, not asylum applications"
+  },
+  {
+   "task": "T2",
+   "verdict": "not published",
+   "why": "no 2025 first-instance decision total in any page or file reached (adjudicated sheet: S2 2025 not published)"
+  }
+ ],
+ "BG": [
+  {
+   "clicks": 2,
+   "file": "Applications-Decisions-1993-2026 - bulg_10.xlsx",
+   "value": 3895,
+   "verdict": true,
+   "why": "row 2025: 3895 persons who sought protection"
+  },
+  {
+   "clicks": 3,
+   "file": "SAR annual report 2025 (PDF)",
+   "value": 3895,
+   "verdict": true,
+   "why": "'in 2025 their number is 70% lower - 3 895'"
+  },
+  {
+   "clicks": 3,
+   "file": "report on unaccompanied minors 2024 (PDF)",
+   "value": 3843,
+   "verdict": false,
+   "why": "unaccompanied minors in 2023"
+  },
+  {
+   "clicks": 3,
+   "file": "two legal-analysis PDFs of 26.01.2026",
+   "value": 3826,
+   "verdict": false,
+   "why": "digits inside an OECD web address"
+  },
+  {
+   "clicks": 2,
+   "file": "Applications-Decisions-1993-2026 - bulg_10.xlsx",
+   "task": "T2",
+   "value": 4662,
+   "verdict": "computed",
+   "why": "row 2025: refugee 62 + humanitarian 897 + refusal 3703 = 4662 (Eurostat definition); the file's own 'total decisions' is 7090 because it adds 2428 discontinued procedures. The Eurostat-comparable total is not printed: a reader must add three columns."
+  }
+ ],
+ "PL": [
+  {
+   "clicks": 3,
+   "file": "Zestawienie roczne - 2025 r. (xlsx, via the site map, then 'Zestawienia roczne')",
+   "value": 13232,
+   "verdict": true,
+   "why": "Table 1, persons who applied for international protection in 2025: Razem 13232"
+  },
+  {
+   "clicks": 3,
+   "file": "reports on Belarusian and Ukrainian citizens (8 xlsx)",
+   "value": 13232,
+   "verdict": true,
+   "why": "applications by year: SUMA 2025 13 232"
+  },
+  {
+   "clicks": 3,
+   "file": "monthly 'Informacja o działalności UdSC' (several)",
+   "value": "13230, 13040, 13138, 13399, 13416, 13146, 13137, 13109",
+   "verdict": false,
+   "why": "residence permits, totals of other procedures, a country row (Belarus 13 + 146), or 2024 applications (13 109)"
+  },
+  {
+   "clicks": 3,
+   "file": "monthly reports and citizen reports",
+   "task": "T2",
+   "value": "7708, 7711, 7673, 7685, 7579, 7506, 7675, 7577",
+   "verdict": false,
+   "why": "visas, temporary or permanent residence, purposes of stay; none is asylum decisions"
+  },
+  {
+   "clicks": 3,
+   "file": "Zestawienie roczne - 2025 r., sheet DECYZJE-OCHR",
+   "task": "T2",
+   "value": 7587,
+   "verdict": "computed",
+   "why": "SUMA row: Geneva 311 + subsidiary 3357 + tolerated 0 + negative 3919 = 7587 (Eurostat definition); discontinued 2896 shown separately; no overall total printed: a reader must add four columns"
+  }
+ ]
+}

@@ -37,7 +37,8 @@
   <section class="card" id="task" hidden>
     <div class="row" style="justify-content:space-between"><span class="muted" id="prog"></span><span class="timer" id="clock">0:00</span></div>
     <h2 id="q"></h2>
-    <p class="muted">Search wherever you like. If the information does not exist, choose or write “the information is not available”: it may be the correct answer. Maximum time: 10 minutes.</p>
+    <p class="muted" id="start" hidden></p>
+    <p class="muted" id="howto">Search wherever you like. If the information does not exist, choose or write “the information is not available”: it may be the correct answer. Maximum time: 10 minutes.</p>
     <div id="opts"></div>
     <label for="ans">Your answer</label><input type="text" id="ans" autocomplete="off">
     <label for="src">Where you found it (link or document name)</label><input type="text" id="src" autocomplete="off">
@@ -81,20 +82,25 @@
     'stoc': 'stock', 'flux': 'flow', 'cumulat': 'cumulative', 'da': 'yes', 'nu': 'no', 'nu, diferă cu aproape 10%': 'no, they differ by almost 10%', 'nu se pot compara': 'they cannot be compared',
     'informația nu este disponibilă': 'the information is not available' };
   const ven = v => VEN[v] || v;
+  /* ?set=tari: the cross-country findability test (same two tasks in RO, BG, PL, starting from the authority's home page,
+     saved as gasire_<code>.json so that it never mixes with the Romanian benchmark) */
+  const SET = new URLSearchParams(location.search).get('set') === 'tari' ? 'tari' : 'ro';
+  const PREFIX = SET === 'tari' ? 'gasire_' : 'utilizator_';
   const code = 'p' + Math.random().toString(36).slice(2, 8);
   let tasks = [], order = [], i = 0, t0 = 0, tick = null, conf = 0, choices = [];
-  const S = { cod: code, profil: '', consimtamant: false, test: false, inceput: new Date().toISOString(), raspunsuri: [] };
+  const S = { set: SET, cod: code, profil: '', consimtamant: false, test: false, inceput: new Date().toISOString(), raspunsuri: [] };
   $('#codeTxt').textContent = 'your code: ' + code;
   $('#ok').addEventListener('change', e => { $('#go').disabled = !e.target.checked; });
   function seeded(seed) { let h = 0; for (const c of seed) h = (h * 31 + c.charCodeAt(0)) >>> 0; return () => ((h = (h * 1103515245 + 12345) >>> 0) / 4294967296); }
   async function save() {
     try { localStorage.setItem('ut-' + code, JSON.stringify(S)); } catch (e) {}
-    try { const r = await fetch('/api/save', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ adnotator: 'utilizator_' + code, date: S }) });
+    try { const r = await fetch('/api/save', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ adnotator: PREFIX + code, date: S }) });
       $('#saveState').textContent = r.ok ? 'saved on the server' : 'saved in the browser'; } catch (e) { $('#saveState').textContent = 'saved in the browser'; }
   }
   function show() {
     if (i >= order.length) { clearInterval(tick); $('#task').hidden = true; $('#done').hidden = false; $('#codeEnd').textContent = code; save(); return; }
     const t = tasks[order[i]]; $('#prog').textContent = 'Task ' + (i + 1) + ' of ' + order.length; $('#q').textContent = QEN[t.id] || t.q;
+    $('#start').hidden = !t.start; if (t.start) $('#start').innerHTML = 'Start on the home page of the ' + esc(t.autoritate) + ': <a href="' + esc(t.start) + '" target="_blank" rel="noopener">' + esc(t.start) + '</a>. Move around the site (its menus and its own search box) and any page it links to; do not use a web search engine.';
     choices = (t.variante || []).concat(t.tip === 'categorie' && !(t.variante || []).includes('informația nu este disponibilă') ? ['informația nu este disponibilă'] : []);
     $('#opts').innerHTML = choices.map(v => '<label class="opt"><input type="radio" name="o" value="' + esc(v) + '"> ' + esc(ven(v)) + '</label>').join('');
     document.querySelectorAll('[name=o]').forEach(r => r.addEventListener('change', e => { $('#ans').value = ven(e.target.value); }));
@@ -113,10 +119,11 @@
   }
   $('#submit').addEventListener('click', () => { if (!$('#ans').value.trim()) { alert('Write an answer or press “Give up”.'); return; } record(false); });
   $('#abandon').addEventListener('click', () => record(true, 'abandon'));
-  $('#export').addEventListener('click', () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(S, null, 1)], { type: 'application/json' })); a.download = 'utilizator_' + code + '.json'; a.click(); });
+  $('#export').addEventListener('click', () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(S, null, 1)], { type: 'application/json' })); a.download = PREFIX + code + '.json'; a.click(); });
   $('#go').addEventListener('click', async () => {
     S.consimtamant = true; S.profil = $('#profil').value; S.test = $('#isTest').checked;
-    tasks = await (await fetch('date/sarcini_utilizatori.json', { cache: 'no-store' })).json();
+    if (SET === 'tari') $('#howto').textContent = 'Each task names the website to start from. If the figure is not published there, write “the information is not available”: it may be the correct answer. You may use an online translator. Maximum time: 10 minutes.';
+    tasks = await (await fetch(SET === 'tari' ? 'date/sarcini_gasire_tari.json' : 'date/sarcini_utilizatori.json', { cache: 'no-store' })).json();
     const rnd = seeded(code); order = tasks.map((_, k) => k).sort(() => rnd() - .5);  // random order per participant (learning effect)
     $('#consent').hidden = true; $('#task').hidden = false; show();
   });
