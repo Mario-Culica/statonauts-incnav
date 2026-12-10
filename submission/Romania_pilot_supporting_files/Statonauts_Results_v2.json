@@ -1,0 +1,698 @@
+{
+ "versiune": "v2.2 · 01.12.2026 (acoperirea publicării; praguri pe periodicitate)",
+ "baseline": "v1 (team4-engine.js): media celor 7 componente, D3 plafonat la D1",
+ "tari": {
+  "RO": {
+   "componente": {
+    "D1": 75.0,
+    "D2": 18.8,
+    "D3": 33.7,
+    "D4": 15.0,
+    "D5": 66.7,
+    "D6": 33.3,
+    "D7": 80.0
+   },
+   "indicatori": {
+    "I1": 77.5,
+    "I2": 39.6,
+    "I3": 24.4
+   },
+   "scor": 47.2,
+   "limite_necunoscute": {
+    "necunoscut = 0": 42.1,
+    "necunoscut = 1": 55.4
+   },
+   "varianta_conditionata_pe_publicate": 49.2,
+   "baseline_v1": 49.8,
+   "necunoscute": [
+    "S1 lic",
+    "S2 t",
+    "S6 lic",
+    "S6 t",
+    "S1 acoperire",
+    "S2 acoperire"
+   ],
+   "d4_matrice": {
+    "S1": 30.0,
+    "S2": 0.0,
+    "S4": 0.0,
+    "S5": 30.0,
+    "S6": 75.0
+   },
+   "d6_nucleu": [
+    {
+     "statistica": "S1",
+     "an": 2024,
+     "national": 2467,
+     "eurostat": 2400,
+     "puncte": 0.5,
+     "nota": "C03"
+    },
+    {
+     "statistica": "S1",
+     "an": 2025,
+     "national": 1200,
+     "eurostat": 1185,
+     "puncte": 1,
+     "nota": "C04"
+    },
+    {
+     "statistica": "S2",
+     "an": 2024,
+     "national": 724,
+     "eurostat": 745,
+     "puncte": 0.5,
+     "nota": "Evaluarea IGI 2024: 724 soluționate pozitiv vs Eurostat 745"
+    },
+    {
+     "statistica": "S5",
+     "an": 2024,
+     "national": 162147,
+     "eurostat": 179735,
+     "puncte": 0,
+     "nota": "C09"
+    }
+   ],
+   "d6_exclus_in_auditul_extins": [
+    "S2 2025: nepublicat național (0 în D6, ca la celelalte componente)",
+    "S5 2025: cumulat vs stoc, concept diferit (C10; 0 în D6)",
+    "S6: recensământ vs UNHCR și vs INS→Eurostat, concepte diferite (C12, C13)"
+   ],
+   "status_coduri": "coduri pe statistică extrase cu asistență AI din fișierele arhivate, apoi verificate orb de doi membri ai echipei (sarcinile E și V); cele 12 + 48 de dezacorduri adjudecate pe 08.12.2026, iar regula ferestrei aplicată pe 09.12.2026 la 3 itemi; foaia folosită: coding_sheet_v2_RO_BG_PL_human_adjudicated.csv",
+   "monte_carlo_90": [
+    31.3,
+    67.6
+   ],
+   "P_peste_50": 0.38
+  },
+  "BG": {
+   "componente": {
+    "D1": 75.0,
+    "D2": 20.8,
+    "D3": 45.1,
+    "D4": 36.3,
+    "D5": 58.3,
+    "D6": 91.7,
+    "D7": 60.0
+   },
+   "indicatori": {
+    "I1": 67.5,
+    "I2": 56.9,
+    "I3": 40.7
+   },
+   "scor": 55.0,
+   "limite_necunoscute": {
+    "necunoscut = 0": 39.2,
+    "necunoscut = 1": 72.4
+   },
+   "varianta_conditionata_pe_publicate": 58.2,
+   "baseline_v1": 53.4,
+   "necunoscute": [
+    "S2 t",
+    "S3 lic",
+    "S3 t",
+    "S5 lic",
+    "S5 t",
+    "S6 t",
+    "S2 acoperire",
+    "S1 sex",
+    "S1 age",
+    "S3 sex",
+    "S3 age",
+    "S3 cit",
+    "S3 loc",
+    "S3 dis",
+    "S5 sex",
+    "S5 age",
+    "S5 loc",
+    "S5 dis",
+    "find portal",
+    "find stable_portal",
+    "D6 S5 2024"
+   ],
+   "d4_matrice": {
+    "S1": 30.0,
+    "S2": 50.0,
+    "S3": 50.0,
+    "S5": 50.0,
+    "S6": 62.5
+   },
+   "d6_nucleu": [
+    {
+     "statistica": "S1",
+     "an": 2024,
+     "national": 12250,
+     "eurostat": 12260,
+     "puncte": 1,
+     "nota": ""
+    },
+    {
+     "statistica": "S1",
+     "an": 2025,
+     "national": 3895,
+     "eurostat": 3895,
+     "puncte": 1,
+     "nota": ""
+    },
+    {
+     "statistica": "S2",
+     "an": 2024,
+     "national": 8091,
+     "eurostat": 8220,
+     "puncte": 1,
+     "nota": ""
+    },
+    {
+     "statistica": "S2",
+     "an": 2025,
+     "national": 4662,
+     "eurostat": 4655,
+     "puncte": 1,
+     "nota": ""
+    },
+    {
+     "statistica": "S5",
+     "an": 2025,
+     "national": 20418,
+     "eurostat": 20385,
+     "puncte": 1,
+     "nota": "înregistrări, același concept ca migr_asytpfm"
+    }
+   ],
+   "d6_exclus_in_auditul_extins": [
+    "S6: recensământ vs UNHCR, concepte diferite",
+    "S5 2024: neverificat de noi (necunoscut, cu limite)"
+   ],
+   "status_coduri": "asistat de AI, apoi verificat orb de doi membri ai echipei (sarcinile P și V); dezacordurile adjudecate pe 08.12.2026",
+   "monte_carlo_90": [
+    44.0,
+    65.2
+   ],
+   "P_peste_50": 0.78
+  },
+  "PL": {
+   "componente": {
+    "D1": 100.0,
+    "D2": 79.2,
+    "D3": 53.5,
+    "D4": 41.7,
+    "D5": 83.3,
+    "D6": 91.7,
+    "D7": 80.0
+   },
+   "indicatori": {
+    "I1": 90.0,
+    "I2": 84.7,
+    "I3": 47.6
+   },
+   "scor": 74.1,
+   "limite_necunoscute": {
+    "necunoscut = 0": 65.1,
+    "necunoscut = 1": 83.1
+   },
+   "varianta_conditionata_pe_publicate": 74.1,
+   "baseline_v1": 76.5,
+   "necunoscute": [
+    "S3 lic",
+    "S3 t",
+    "S4 t",
+    "S5 t",
+    "S1 age",
+    "S3 sex",
+    "S3 age",
+    "S3 cit",
+    "S3 loc",
+    "S3 dis",
+    "S4 sex",
+    "S4 age",
+    "S4 loc",
+    "S4 dis",
+    "S6 age",
+    "S6 dis",
+    "D6 S5 2024"
+   ],
+   "d4_matrice": {
+    "S1": 40.0,
+    "S2": 10.0,
+    "S3": 50.0,
+    "S4": 50.0,
+    "S5": 50.0,
+    "S6": 50.0
+   },
+   "d6_nucleu": [
+    {
+     "statistica": "S1",
+     "an": 2024,
+     "national": 17053,
+     "eurostat": 16910,
+     "puncte": 1,
+     "nota": ""
+    },
+    {
+     "statistica": "S1",
+     "an": 2025,
+     "national": 13232,
+     "eurostat": 13230,
+     "puncte": 1,
+     "nota": ""
+    },
+    {
+     "statistica": "S2",
+     "an": 2024,
+     "national": 8553,
+     "eurostat": 8580,
+     "puncte": 1,
+     "nota": ""
+    },
+    {
+     "statistica": "S2",
+     "an": 2025,
+     "national": 7587,
+     "eurostat": 7590,
+     "puncte": 1,
+     "nota": ""
+    },
+    {
+     "statistica": "S5",
+     "an": 2025,
+     "national": 969248,
+     "eurostat": 969250,
+     "puncte": 1,
+     "nota": "stoc la 01.01.2026"
+    }
+   ],
+   "d6_exclus_in_auditul_extins": [
+    "S1 2025 pe harta migracje.gov.pl: cereri vs persoane, nedocumentat (notat în D5)",
+    "S6: recensământ vs UNHCR, concepte diferite",
+    "S5 2024: neverificat de noi (necunoscut, cu limite)"
+   ],
+   "status_coduri": "asistat de AI, apoi verificat orb de doi membri ai echipei (sarcinile P și V); dezacordurile adjudecate pe 08.12.2026",
+   "monte_carlo_90": [
+    56.6,
+    87.6
+   ],
+   "P_peste_50": 0.99
+  }
+ },
+ "test_monotonie": {
+  "descriere": "o statistică nouă publicată doar în PDF, fără licență, defalcări sau actualitate",
+  "tari": {
+   "RO": {
+    "statistica_adaugata_minim": "S3",
+    "v2_numitor_6": [
+     47.2,
+     50.0
+    ],
+    "conditionat": [
+     49.2,
+     50.0
+    ]
+   },
+   "BG": {
+    "statistica_adaugata_minim": "S4",
+    "v2_numitor_6": [
+     55.0,
+     57.8
+    ],
+    "conditionat": [
+     58.2,
+     57.8
+    ]
+   }
+  }
+ },
+ "interventii_RO_v2": {
+  "scor_dupa_fiecare_cumulat": [
+   49.0,
+   52.8,
+   55.3,
+   62.8,
+   71.9,
+   71.9,
+   75.2,
+   77.1,
+   79.6,
+   81.4,
+   81.4,
+   84.6,
+   92.0,
+   92.9,
+   96.5,
+   98.1,
+   98.1,
+   100.0
+  ],
+  "nota": "aceeași ordine ca în v1 pentru 1–14; 15–18 (adăugate pe 01.12.2026) acoperă golurile rămase (în mare parte date deja trimise la Eurostat; S4 pe sex și vârstă ar fi o tabulare nouă). 3, 4, 9, 12, 13, 15–17 se aplică pe codurile v2 pe statistică. Statisticile publicate prin intervenții primesc licență deschisă, actualitate și format structurat, dar doar defalcările pe care le numește propunerea."
+ },
+ "diagnostice_v2": {
+  "tari": {
+   "RO": {
+    "stare": {
+     "S1": "publicat",
+     "S2": "publicat",
+     "S3": "produs_nepublicat",
+     "S4": "publicat",
+     "S5": "publicat",
+     "S6": "publicat"
+    },
+    "dovada_productie": "Eurostat are S3 (migr_asypenctzm) și S4 (migr_resvalid) pentru România (fișa de codare, nivel 3)",
+    "D1_disponibilitate": 83.3,
+    "D1_conditionat_de_productie": 83.3,
+    "statistici_produse_nepublicate": [
+     "S3"
+    ],
+    "acoperire_structurata_completa": 33.3,
+    "D2_pe_elemente": {
+     "citibil_de_masina": "3 din 6 statistici (S1, S5, S6)",
+     "licenta_deschisa": "2 din 3 verificate (S1, S5; S6 neverificat)",
+     "descarcare_integrala": "1 din 3 (doar recensământul; seria IGI cere 156 de descărcări separate)",
+     "parsare_fara_interventie": "0 din 3 (tabele alăturate în aceeași foaie; titlu și rânduri goale peste antet)",
+     "format_declarat_consecvent": "nu (XLSX, .XLSX, XLSX. în catalog)"
+    }
+   },
+   "BG": {
+    "stare": {
+     "S1": "publicat",
+     "S2": "publicat",
+     "S3": "publicat",
+     "S4": "nepublicat_productie_neverificata",
+     "S5": "publicat",
+     "S6": "publicat"
+    },
+    "dovada_productie": "Eurostat are S3 (migr_asypenctzm: 905 în sept. 2026); pentru S4 (stoc) nu am verificat",
+    "D1_disponibilitate": 83.3,
+    "D1_conditionat_de_productie": 100.0,
+    "statistici_produse_nepublicate": [],
+    "acoperire_structurata_completa": 33.3
+   },
+   "PL": {
+    "stare": {
+     "S1": "publicat",
+     "S2": "publicat",
+     "S3": "publicat",
+     "S4": "publicat",
+     "S5": "publicat",
+     "S6": "publicat"
+    },
+    "dovada_productie": "Eurostat are S3 (migr_asypenctzm: 10.640 în aug. 2026)",
+    "D1_disponibilitate": 100.0,
+    "D1_conditionat_de_productie": 100.0,
+    "statistici_produse_nepublicate": [],
+    "acoperire_structurata_completa": 83.3
+   }
+  },
+  "citire": "Diagnosticele nu intră în scor, ca să nu numărăm de două ori același defect. Ele separă: publicat vs produs-dar-nepublicat (D1 condiționat de producție), acoperirea completă a publicării structurate (unde contează foaia doar cu ucraineni) și elementele tehnice ale lui D2."
+ },
+ "sensibilitate_globala": {
+  "metoda": "Sobol (Saltelli 2010 pentru S1, Jansen 1999 pentru ST), N = 4096 pe matrice, 7 factori (ponderile ca grup de 3, Dirichlet(1)), sămânța 2026",
+  "tari": {
+   "RO": {
+    "N": 4096,
+    "varianta": 145.25,
+    "S1_prim_ordin": {
+     "ponderi": 0.9,
+     "prag_intarziere": 0.0,
+     "toleranta_D6": 0.0,
+     "cod_partial": 0.012,
+     "necunoscute": 0.104,
+     "selectia_statisticilor": 0.077,
+     "selectia_verificarilor_D6": 0.004
+    },
+    "ST_total": {
+     "ponderi": 0.809,
+     "prag_intarziere": 0.0,
+     "toleranta_D6": 0.0,
+     "cod_partial": 0.003,
+     "necunoscute": 0.12,
+     "selectia_statisticilor": 0.063,
+     "selectia_verificarilor_D6": 0.006
+    },
+    "interactiuni": -0.097
+   },
+   "BG": {
+    "N": 4096,
+    "varianta": 140.8,
+    "S1_prim_ordin": {
+     "ponderi": 0.25,
+     "prag_intarziere": 0.0,
+     "toleranta_D6": -0.002,
+     "cod_partial": 0.014,
+     "necunoscute": 0.656,
+     "selectia_statisticilor": 0.009,
+     "selectia_verificarilor_D6": -0.003
+    },
+    "ST_total": {
+     "ponderi": 0.263,
+     "prag_intarziere": 0.0,
+     "toleranta_D6": 0.001,
+     "cod_partial": 0.002,
+     "necunoscute": 0.737,
+     "selectia_statisticilor": 0.063,
+     "selectia_verificarilor_D6": 0.002
+    },
+    "interactiuni": 0.076
+   },
+   "PL": {
+    "N": 4096,
+    "varianta": 132.32,
+    "S1_prim_ordin": {
+     "ponderi": 0.783,
+     "prag_intarziere": 0.0,
+     "toleranta_D6": 0.0,
+     "cod_partial": 0.081,
+     "necunoscute": 0.197,
+     "selectia_statisticilor": 0.0,
+     "selectia_verificarilor_D6": -0.004
+    },
+    "ST_total": {
+     "ponderi": 0.746,
+     "prag_intarziere": 0.0,
+     "toleranta_D6": 0.0,
+     "cod_partial": 0.031,
+     "necunoscute": 0.278,
+     "selectia_statisticilor": 0.018,
+     "selectia_verificarilor_D6": 0.002
+    },
+    "interactiuni": -0.057
+   }
+  },
+  "agregari_cu_compensare_limitata": {
+   "RO": {
+    "medie_3 (principal)": 47.2,
+    "geometrica_3": 42.1,
+    "Mazziotta_Pareto": 36.6,
+    "minimul": 24.4,
+    "profil": {
+     "I1": 77.5,
+     "I2": 39.6,
+     "I3": 24.4
+    }
+   },
+   "BG": {
+    "medie_3 (principal)": 55.0,
+    "geometrica_3": 53.9,
+    "Mazziotta_Pareto": 52.8,
+    "minimul": 40.7,
+    "profil": {
+     "I1": 67.5,
+     "I2": 56.9,
+     "I3": 40.7
+    }
+   },
+   "PL": {
+    "medie_3 (principal)": 74.1,
+    "geometrica_3": 71.3,
+    "Mazziotta_Pareto": 69.3,
+    "minimul": 47.6,
+    "profil": {
+     "I1": 90.0,
+     "I2": 84.7,
+     "I3": 47.6
+    }
+   }
+  },
+  "ordinea": {
+   "medie_3 (principal)": [
+    "PL",
+    "BG",
+    "RO"
+   ],
+   "geometrica_3": [
+    "PL",
+    "BG",
+    "RO"
+   ],
+   "Mazziotta_Pareto": [
+    "PL",
+    "BG",
+    "RO"
+   ],
+   "minimul": [
+    "PL",
+    "BG",
+    "RO"
+   ]
+  },
+  "citire": "ST arată cât din variația scorului vine din fiecare sursă, inclusiv interacțiunile. Diferența dintre suma S1 și 1 măsoară interacțiunile."
+ },
+ "D6_descompus": {
+  "tari": {
+   "RO": {
+    "locuri": 6,
+    "publicate_national": 5,
+    "comparabile_semantic": 4,
+    "verificate_de_noi": 4,
+    "coerenta_numerica_pe_cele_verificate": 50.0,
+    "necunoscute_neverificate": 0,
+    "D6": 33.3
+   },
+   "BG": {
+    "locuri": 6,
+    "publicate_national": 6,
+    "comparabile_semantic": 6,
+    "verificate_de_noi": 5,
+    "coerenta_numerica_pe_cele_verificate": 100.0,
+    "necunoscute_neverificate": 1,
+    "D6": 91.7
+   },
+   "PL": {
+    "locuri": 6,
+    "publicate_national": 6,
+    "comparabile_semantic": 6,
+    "verificate_de_noi": 5,
+    "coerenta_numerica_pe_cele_verificate": 100.0,
+    "necunoscute_neverificate": 1,
+    "D6": 91.7
+   }
+  },
+  "citire": "D6 = Σ puncte / 6. Un loc nepublicat național primește 0 din aceeași regulă ierarhică ca D1–D4 (proprietatea nu există fără publicare), nu dintr-o a doua penalizare a aceluiași defect. Un loc necomparabil semantic (ex. cumul în loc de stoc) înseamnă că statistica cerută, cu acel concept, nu e publicată pentru acel an: tot regula ierarhică. Eticheta greșită a conceptului e alt defect și e notată o singură dată, în D5."
+ },
+ "diferente_intre_tari": {
+  "metoda": "20.000 de scenarii metodologice comune (ponderi Dirichlet, praguri, cod parțial), aplicate simultan tuturor țărilor; necunoscutele sunt trase separat pe țară",
+  "tari": {
+   "RO−BG": {
+    "medie": -7.5,
+    "interval_90": [
+     -17.6,
+     5.4
+    ],
+    "P_diferenta_pozitiva": 0.161
+   },
+   "PL−RO": {
+    "medie": 26.5,
+    "interval_90": [
+     15.2,
+     39.3
+    ],
+    "P_diferenta_pozitiva": 1.0
+   },
+   "PL−BG": {
+    "medie": 19.1,
+    "interval_90": [
+     8.8,
+     27.6
+    ],
+    "P_diferenta_pozitiva": 0.998
+   }
+  },
+  "nota": "Bulgaria și Polonia au coduri asistate de AI, verificate orb de doi oameni și adjudecate; diferențele nu includ incertitudinea de codare (validarea umană)."
+ },
+ "ponderi_in_jurul_egalitatii": {
+  "metoda": "aceleași scenarii ca Monte Carlo principal (praguri ±5, cod parțial 0,25–0,75, necunoscute 0–1), 20.000 pe țară, ponderi Dirichlet(α, α, α); α = 1 e analiza principală, α mai mare ține ponderile mai aproape de treimi egale; sămânța 20261209",
+  "alfa": {
+   "1": {
+    "RO": {
+     "interval_90": [
+      31.2,
+      67.7
+     ],
+     "P_sub_50": 0.61
+    },
+    "BG": {
+     "interval_90": [
+      44.3,
+      65.1
+     ],
+     "P_sub_50": 0.21
+    },
+    "PL": {
+     "interval_90": [
+      56.5,
+      87.4
+     ],
+     "P_sub_50": 0.01
+    }
+   },
+   "2": {
+    "RO": {
+     "interval_90": [
+      34.7,
+      62.4
+     ],
+     "P_sub_50": 0.63
+    },
+    "BG": {
+     "interval_90": [
+      46.3,
+      63.3
+     ],
+     "P_sub_50": 0.16
+    },
+    "PL": {
+     "interval_90": [
+      60.7,
+      85.2
+     ],
+     "P_sub_50": 0.0
+    }
+   },
+   "5": {
+    "RO": {
+     "interval_90": [
+      38.3,
+      57.2
+     ],
+     "P_sub_50": 0.68
+    },
+    "BG": {
+     "interval_90": [
+      48.5,
+      61.5
+     ],
+     "P_sub_50": 0.1
+    },
+    "PL": {
+     "interval_90": [
+      65.1,
+      82.3
+     ],
+     "P_sub_50": 0.0
+    }
+   },
+   "10": {
+    "RO": {
+     "interval_90": [
+      40.6,
+      54.7
+     ],
+     "P_sub_50": 0.72
+    },
+    "BG": {
+     "interval_90": [
+      49.3,
+      60.6
+     ],
+     "P_sub_50": 0.07
+    },
+    "PL": {
+     "interval_90": [
+      67.2,
+      80.7
+     ],
+     "P_sub_50": 0.0
+    }
+   }
+  },
+  "citire": "Analiza principală rămâne α = 1 (orice împărțire a ponderilor e la fel de probabilă). Variantele cu α mai mare arată cât de sigură e categoria pentru cine acceptă că cele trei întrebări contează cam la fel; sunt raportate alături, nu în loc."
+ }
+}

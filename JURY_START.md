@@ -10,11 +10,13 @@ Statonauts (Team 4) · UNHCR Datathon 2026 “Counted in” · IncNav dimension:
 |---|---|---|---|
 | 1 | Dimension card (1 page) | [PDF](data/team4/deliverables/1_DIMENSION_CARD.pdf) | [Markdown](data/team4/deliverables/1_DIMENSION_CARD.md) |
 | 2 | Methodological rationale (1 page) | [PDF](data/team4/deliverables/2_METHODOLOGICAL_RATIONALE.pdf) | [Markdown](data/team4/deliverables/2_METHODOLOGICAL_RATIONALE.md) |
-| 3 | Romania pilot: availability, feasibility, limitations | [PDF](data/team4/deliverables/3_FULL_ANALYSIS_EN.pdf) | [Markdown](data/team4/deliverables/3_FULL_ANALYSIS_EN.md) |
+| 3 | Results from the Romania pilot (3 pages) | [PDF](data/team4/deliverables/3_PILOT_RESULTS.pdf) | [Markdown](data/team4/deliverables/3_PILOT_RESULTS.md) |
 | 4 | Replication documentation | [PDF](data/team4/deliverables/4_REPLICATION.pdf) | [Markdown](data/team4/deliverables/4_REPLICATION.md) |
 | 5 | Pitch | [`deck/pitch-10min/`](deck/pitch-10min/index.html) (open through the local server below) | [script](deck/pitch-10min/SPEECH_EN.md) |
 
 Bonus (other dimensions): [`5_BONUS_EXTENSION.md`](data/team4/deliverables/5_BONUS_EXTENSION.md).
+
+The full pilot analysis (24 pages) is a supporting document: [PDF](data/team4/deliverables/3_FULL_ANALYSIS_EN.pdf) · [Markdown](data/team4/deliverables/3_FULL_ANALYSIS_EN.md). The same files, named Statonauts_DeliverableName as the organisers asked, are in [`submission/`](submission/README.md).
 
 ## Check it in two minutes
 
