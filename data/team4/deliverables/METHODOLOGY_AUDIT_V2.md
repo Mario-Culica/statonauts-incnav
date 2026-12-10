@@ -222,7 +222,7 @@ Test countries are constructed and labelled; they are not data.
 | bounds for unknowns | 42.1–55.4 | 39.2–72.4 | 65.1–83.1 |
 | v2.1 · v1 | 43.7 · 49.8 | 55.0 · 53.4 | 74.1 · 76.5 |
 
-\* AI-assisted codes, checked blind by two people and adjudicated. Romania's per-statistic codes are also AI-assisted extractions from archived files. **None has yet been checked by two people.**
+\* AI-assisted codes, checked blind by two people and adjudicated. Romania's per-statistic codes started as AI-assisted extractions from archived files; all of them were then coded blind by two team members, and their disagreements were adjudicated at source by two University of Bucharest professors (8–9 December 2026).
 
 **Why Romania fell from 43.7 to 35.5** (before the source check of 3 December 2026, which raised it to 42.5, then to 45.8 after the human check of 6 December, and to 47.2 after the full human adjudication of 8–9 December)**.**
 - v2.1 credited the CA and PT sheets as if they covered all of S1 and S5. They do not: 38.5% and 0% respectively (§2).

@@ -25,7 +25,7 @@ Phases 1–2 fix what is assessed and save the evidence; phase 3 turns the evide
 
 - **The repository**, with the code, the outputs and the documents produced by the team.
 - **The raw inputs**, if you want to reproduce the full Romania analysis. They are too large for the repository (549 files, about 970 MB) and are published separately: the open-data package (207 files, 63.7 MB) is a GitHub Release of the repository ([download](https://github.com/razvanalecse/statonauts-incnav/releases/download/date-brute-2026-11-24/statonauts_date_brute_2026-11-24.zip); public mirror: [download](https://github.com/Mario-Culica/statonauts-incnav/releases/download/date-brute-2026-11-24/statonauts_date_brute_2026-11-24.zip)), and the public PDFs are downloaded from their sources; `data/team4/DATE_BRUTE.md` explains where each group of files comes from, and `DATE_BRUTE_manifest.csv` lists every file with its size, SHA-256 and public URL. To score a new country you do not need them.
-- **Python ≥ 3.9.** We tested the full pipeline with Python 3.12.10 on Windows 11 (`analysis/requirements-lock-py312-windows.txt`). The scoring script needs only numpy, and the coding-sheet scorer needs only the Python standard library.
+- **Python 3.9–3.12 for the full pipeline.** The pinned packages (`analysis/requirements.txt`, e.g. scipy 1.13.1) have no ready-made builds for Python 3.13, so `run_all.sh` stops with a message on 3.13 or newer; point it to an older Python with `PYBOOT=python3.12 bash run_all.sh`. We tested the full pipeline with Python 3.12.10 on Windows 11 (`analysis/requirements-lock-py312-windows.txt`) and on Linux with Python 3.12. The scoring script needs only numpy, and the coding-sheet scorer needs only the Python standard library, so both also run on newer Python.
 - **A second person** for the blind check of the codes, if the result is to be reported.
 
 ## A. Reproduce the Romania pilot
@@ -243,7 +243,7 @@ Without an external reference, our internal checks give false alarms (pilot §7)
 
 Eurostat revises its data, so values may differ from ours after 24.11.2026. Some national websites block automated access (403/502); log each failure with a timestamp and retry from a browser. Partial codes and the correctness of metadata need judgement, so use two coders and report κ.
 
-The full pipeline with raw data was tested on Windows 11 with Python 3.12. Everything that needs no raw data runs in CI on Linux (Python 3.9 and 3.12, Node, Chromium) and was also run on macOS (Python 3.9); see `REPRODUCIBILITY_REPORT.md`. The pipeline has not yet been reproduced by a person outside the team.
+The full pipeline with raw data was tested on Windows 11 with Python 3.12, and on 10 December 2026 it was rerun on Linux (Python 3.12) from a fresh clone with only the public data package (the institutions' PDFs were not downloaded; the pipeline reused their saved counts, as it says when it runs): `results.json`, the EDA and the ML outputs came out numerically identical to the committed ones. That rerun was AI-assisted (Claude), not done by a person outside the team. Everything that needs no raw data runs in CI on Linux (Python 3.9 and 3.12, Node, Chromium) and was also run on macOS (Python 3.9); see `REPRODUCIBILITY_REPORT.md`.
 
 ## F. Glossary
 

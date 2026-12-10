@@ -202,7 +202,7 @@ Apoi lași videoul să ruleze: subtitrările spun tot. Poți adăuga un cuvânt-
 
 **Spui:**
 
-> Beyond our dimension, we built one more card, Data Use, and tested it on Romania: in four policy documents, only four of twenty-four statistical statements say where the figure comes from. And we mapped the other four dimensions, with their evidence.
+> Beyond our dimension, we built one more card, Data Use, and tested it on Romania: in four policy documents, of the twenty-four statistical statements our rule could find, only four say where the figure comes from. And we mapped the other four dimensions, with their evidence.
 
 **Cum:** Slide-ul arată cele șase dimensiuni IncNav: portocaliu, a noastră (47.2); verde plin, Data Use (construită și testată); punctat, cele patru cartografiate, fiecare cu o dovadă. Arată cardul Data Use la „four of twenty-four” și rândul de jos la „mapped the other four”. Dacă juriul întreabă: sunt piloți. Codarea pentru Data Use a fost asistată de AI și încă trebuie verificată de un om; cifra TEMPO caută doar în numele tabelelor.
 
