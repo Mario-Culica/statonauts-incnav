@@ -2,6 +2,10 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 47.2, after the source check of 3 December, the human check of 6 December and the full human adjudication of 8–9 December 2026.*
 
+## 2026-12-10 · The pitch as one file that opens without a server; README brought up to date (no figure changed)
+- `submission/Statonauts_Pitch_interactive.html` (18.5 MB) is the 10-minute pitch as a single file: every script, stylesheet, image and the demo video are inside it, so it opens with a double-click on any laptop, with the animations, and can be sent as an attachment. Built by `scripts/build_pitch_offline.py` from `deck/pitch-10min/`. Checked from disk (file://) in Edge: 22 slides, animations, the 3D background and the video load; the three GSAP warnings are the same as in the served version. Only the web fonts and the live-app windows (key D, which now open the published site) need the internet.
+- README: the raw data are now described as published (GitHub Release `date-brute-2026-11-24`), the provenance note says 66 of the 93 files differ from the archive (it said 13), the Bulgaria–Poland line names who adjudicated, and the one-file pitch is listed. `JURY_START.md` and `submission/README.md` point to the one-file pitch; `JURY_START.md` has a row for who checked the coding by hand.
+
 ## 2026-12-10 · Disaggregation floor for “very high”; D6 and disability boundaries stated (no score changed)
 - The mean of the three indicators is compensatory: open, timely, documented totals with no breakdowns scored 83.3, “very high”. EGRISS treats breakdowns as essential, so “very high” now also needs D4 ≥ 25; below that the band is “high”. The floor changes the band only, never the score, and changes no band of Romania (47.2, low), Bulgaria (55.0, high) or Poland (74.1, high).
 - Implemented in `score_coding_sheet_v2.py` and `assets/js/team4-sheet-scorer.js` (the browser scorer), with a new test in `tests/test_score_coding_sheet_v2.py`; `profiluri_ancora.py` rerun (the 83.3 profile is now “high”).
