@@ -746,20 +746,20 @@
   {
    "source_path": "_evidenta/build_inventar.py",
    "site_path": "data/team4/_evidenta/build_inventar.py",
-   "sha256": "3d87451d6258b9eb244cba5458a0d25740dfc8fe719e483eb59cfa6a43865e8c",
+   "sha256": "c9dc2ee47ef68f536f852a16cfff0880102756a92b48e589e1fe7ff6619bf15e",
    "archive_match": false,
    "sha256_anterior": "e64c93f71cb21e2c7d55882cdf2c2c23355da1af91d2b2bfa664c4a14802199b",
-   "redaction": "edited 01.12.2026 (code review, second part): see CHANGELOG_EN.md; no result changed · updated 03.12.2026 after the source check (S4 and S6 for Romania corrected; Romania 35.5 → 42.5); see CHANGELOG · updated 06.12.2026 after the human check of task E (D7 link corrected: Romania 42.5 -> 45.8)",
+   "redaction": "edited 01.12.2026 (code review, second part): see CHANGELOG_EN.md; no result changed · updated 03.12.2026 after the source check (S4 and S6 for Romania corrected; Romania 35.5 → 42.5); see CHANGELOG · updated 06.12.2026 after the human check of task E (D7 link corrected: Romania 42.5 -> 45.8) · edited 10.12.2026: direct AIDA PDF links and exact API queries; no figure changed",
    "sha256_before_source_check": "1f8a02c39f85a36e8cacff33013688ee7df2befd5acf93c7110bcb444a9b1de8",
    "sha256_before_human_check_2026_12_06": "9439b8e1d86662d75a77b984a20b65eb513a22e14e05556f20a12823e5aca0ef"
   },
   {
    "source_path": "_evidenta/inventar_dovezi.csv",
    "site_path": "data/team4/_evidenta/inventar_dovezi.csv",
-   "sha256": "c53545bfb31c4e2656ab55e7b7fed04c829dacba12206cedc28a7d46c42134ef",
+   "sha256": "b9db9c214ab8043c578d2264c734ab58ccf52c392bed64b76485ab69a8e243bf",
    "archive_match": false,
    "sha256_inainte_de_audit": "24009fcfa6b073dd0a11fde551f921e9728fd8fcf141ee061ad7bec19973f690",
-   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · updated 06.12.2026 after the human check of task E (D7 link corrected: Romania 42.5 -> 45.8)",
+   "redaction": "regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · updated 06.12.2026 after the human check of task E (D7 link corrected: Romania 42.5 -> 45.8) · edited 10.12.2026: direct AIDA PDF links and exact API queries; no figure changed",
    "sha256_before_human_check_2026_12_06": "0d0a223564557bd5aba61020a191ef66e1e06c73af2fe7881e2d86491e2d5f9f"
   },
   {

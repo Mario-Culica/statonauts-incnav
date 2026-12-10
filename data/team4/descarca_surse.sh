@@ -17,7 +17,10 @@ tail -n +2 DATE_BRUTE_manifest.csv | while IFS= read -r line; do
   note=$(printf '%s' "$line" | awk -F'","' '{gsub(/"$/,"",$7); print $7}')
   case "$path" in *.pdf|*.html|*.htm|*.docx) ;; *) continue ;; esac
   [ "$inrepo" = "no" ] || continue
-  if [ -z "$url" ] && [ -n "$note" ]; then echo "\"$path\",nu_e_sursa,\"$note\"" >> descarcare_raport.csv; continue; fi
+  if [ -z "$url" ] && [ -n "$note" ]; then
+    case "$note" in *"not a source"*) st=nu_e_sursa ;; *) st=fara_url ;; esac
+    echo "\"$path\",$st,\"$note\"" >> descarcare_raport.csv; continue
+  fi
   if [ -z "$url" ]; then echo "\"$path\",fara_url," >> descarcare_raport.csv; continue; fi
   if [ -e "$path" ]; then echo "\"$path\",exista," >> descarcare_raport.csv; continue; fi
   mkdir -p "$(dirname "$path")"

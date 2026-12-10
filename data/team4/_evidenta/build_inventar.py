@@ -230,9 +230,16 @@ for f in sorted(glob.glob("UNHCR/rapoarte_primite_de_la_echipa/*.pdf")):
         product_type="report", url=U, local_file=f, file_creation_date=pdf_created(f), original_format="PDF",
         http_status="N/A (primit de la echipă)", machine_readable_data="NO", statistical_content_relevant="TO_VERIFY",
         evidence_status="RECEIVED_FROM_TEAM")
+_P = "https://api.unhcr.org/population/v1/"
+RDF_URL = {  # the exact API queries behind each file (each one returns the same number of rows as the file)
+    "cereri_azil_ROU_pe_origine_accesat_2026-11-24.csv": _P + "asylum-applications/?coa=ROM&coo_all=true&yearFrom=2016&yearTo=2026&limit=1000",
+    "decizii_azil_ROU_pe_origine_accesat_2026-11-24.csv": _P + "asylum-decisions/?coa=ROM&coo_all=true&yearFrom=2016&yearTo=2026&limit=1000",
+    "populatie_tara_azil_ROU_pe_origine_accesat_2026-11-24.csv": _P + "population/?coa=ROM&coo_all=true&yearFrom=2016&yearTo=2026&limit=1000",
+    "populatie_tara_azil_ROU_total_accesat_2026-11-24.csv": _P + "population/?coa=ROM&yearFrom=2016&yearTo=2026",
+}
 for f in sorted(glob.glob("UNHCR/Refugee_Data_Finder/*.csv")):
     add(dimension="DISSEMINATION", source_org="UNHCR", product_title="Refugee Data Finder – " + os.path.basename(f)[:-4],
-        product_type="dataset", url="https://api.unhcr.org/population/v1/ (coa=ROM)", local_file=f,
+        product_type="dataset", url=RDF_URL[os.path.basename(f)], local_file=f,
         original_format="JSON API → CSV", http_status="200", machine_readable_data="YES",
         statistical_content_relevant="YES", evidence_status="VERIFIED_FILE",
         notes="Anii 2016–2026; valorile pentru 2026 sunt probabil intermediare (mid-year).")
@@ -277,6 +284,9 @@ for f, org, title, yr in [
         "AIDA": "https://asylumineurope.org/reports/country/romania/",
     }
     url = next((v for k, v in url.items() if k in f), U)
+    if os.path.basename(os.path.dirname(f)) == "AIDA":  # direct link to the PDF, from the country page saved on 24.11.2026
+        _up = {"2022": "2023/05", "2023": "2024/07", "2024": "2025/08", "2025": "2026/06"}[yr]
+        url = f"https://asylumineurope.org/wp-content/uploads/{_up}/{os.path.basename(f)}"
     add(dimension="DATA_USE", source_org=org, product_title=title, product_type="policy / report", url=url,
         local_file=f, issue_year=yr, issue_year_source="titlul documentului", file_creation_date=pdf_created(f),
         original_format="PDF" if "accesat" not in f else "HTML (legislatie.just.ro)",
@@ -403,7 +413,7 @@ for f, org, t, url, ptype, note in [
     ("INS_TEMPO/recensamant_2021/Tabel-1.18_populatie_dupa_cetatenie.xls", "INS – Recensământ 2021", "Tabel 1.18: Populația rezidentă după cetățenie (inclusiv Apatrid)", "https://www.recensamantromania.ro/wp-content/uploads/2023/05/Tabel-1.18.xls", "census table", "61 apatrizi; 387 celule suprimate (*)"),
     ("UNHCR/Refugee_Data_Finder/demografie_ROU_accesat_2026-11-24.json", "UNHCR", "Refugee Data Finder – demografie (sex × vârstă) RO", "https://api.unhcr.org/population/v1/demographics/?coa=ROM", "dataset", "Clase de vârstă 0–4/5–11/12–17/18–59/60+"),
     ("comparatie_tari/data_europa_eu_rezultate_brute_accesat_2026-11-24.json", "data.europa.eu", "Recoltare portal european – 4.166 înregistrări, 31 de țări", "https://data.europa.eu/api/hub/search/search", "catalogue harvest", "Include scorul MQA pe set"),
-    ("comparatie_tari/worldbank_SPI_31_tari_accesat_2026-11-24.csv", "World Bank", "SPI 2019–2024 pentru 31 de țări (test de validitate)", "https://api.worldbank.org/v2/", "dataset", ""),
+    ("comparatie_tari/worldbank_SPI_31_tari_accesat_2026-11-24.csv", "World Bank", "SPI 2019–2024 pentru 31 de țări (test de validitate)", "https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHE;CYP;CZE;DEU;DNK;ESP;EST;FIN;FRA;GRC;HRV;HUN;IRL;ISL;ITA;LIE;LTU;LUX;LVA;MLT;NLD;NOR;POL;PRT;ROU;SVK;SVN;SWE/indicator/IQ.SPI.OVRL;IQ.SPI.PIL1;IQ.SPI.PIL2;IQ.SPI.PIL3;IQ.SPI.PIL4;IQ.SPI.PIL5?source=2&format=json&date=2019:2025&per_page=2000", "dataset", ""),
 ] + [(f, "MAI – Fonduri externe (AMIF)", os.path.basename(f)[:-4], "https://fed.mai.gov.ro/fed-2021-2027/comitet-de-monitorizare/", "policy / report",
       "Recuperat la reîncercare; folosit în extensia Data Use / Participation") for f in sorted(glob.glob("DATA_USE/Programul_National_AMIF/*.pdf"))]:
     add(dimension="DISSEMINATION" if "eurostat" in f or "INS_" in f or "UNHCR" in f else ("METHOD" if "comparatie" in f else "DATA_USE"),
