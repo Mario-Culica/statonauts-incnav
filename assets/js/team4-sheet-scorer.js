@@ -33,7 +33,8 @@
 
   var rh = function (x) { return Math.floor(x * 10 + 0.5 + 1e-9) / 10; };
   var num = function (v) { v = v == null ? '' : String(v).trim(); return v === '' || v === 'unknown' ? null : +v; };
-  var category = function (x) { return x >= 75 ? 'very high' : x >= 50 ? 'high' : x >= 25 ? 'low' : 'very low'; };
+  /* d4 given: a score >= 75 with D4 below 25 is capped at 'high' (disaggregation floor; the band only, never the score) */
+  var category = function (x, d4) { if (x >= 75 && d4 != null && d4 < 25) return 'high'; return x >= 75 ? 'very high' : x >= 50 ? 'high' : x >= 25 ? 'low' : 'very low'; };
 
   /* rows: the sheet rows of one country; u: the value given to unknowns (0.5, or 0 / 1 for the bounds) */
   function score(rows, u) {
@@ -73,7 +74,7 @@
     Object.keys(D).forEach(function (k) { D[k] = rh(D[k]); });
     var I = { I1: rh((D.D1 + D.D7) / 2), I2: rh((D.D2 + D.D5 + D.D6) / 3), I3: rh((D.D3 + D.D4) / 2) };
     var s = rh((I.I1 + I.I2 + I.I3) / 3);
-    return { components: D, indicators: I, score: s, category: category(s) };
+    return { components: D, indicators: I, score: s, category: category(s, D.D4) };
   }
 
   function scoreWithBounds(rows) {

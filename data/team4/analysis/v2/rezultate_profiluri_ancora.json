@@ -1,5 +1,5 @@
 {
- "metoda": "synthetic coding sheets scored with score_coding_sheet_v2.py; bands: very low < 25 ≤ low < 50 ≤ high < 75 ≤ very high",
+ "metoda": "synthetic coding sheets scored with score_coding_sheet_v2.py; bands: very low < 25 ≤ low < 50 ≤ high < 75 ≤ very high; \"very high\" also needs D4 ≥ 25 (disaggregation floor)",
  "profiluri": [
   {
    "profil": "nothing published nationally (data sent to Eurostat only)",
@@ -120,7 +120,7 @@
     "coherent": 1
    },
    "scor": 83.3,
-   "categorie": "very high",
+   "categorie": "high",
    "indicatori": {
     "I1": 100.0,
     "I2": 100.0,

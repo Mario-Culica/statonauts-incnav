@@ -184,7 +184,7 @@ A difference of at most 2% earns 1 point, at most 5% earns 0.5, and anything lar
 python analysis/v2/score_coding_sheet_v2.py <your_sheet>.csv
 ```
 
-The script prints D1–D7, I1–I3, the score, the category, and the bounds you get by setting every unknown to 0 or to 1. It also writes `<your_sheet>_scores.json`. The categories are the IncNav bands, used as conventions: very high ≥ 75, high 50–74.9, low 25–49.9, very low < 25. Components are rounded to one decimal (half up) before the indicators are computed. From unrounded components Romania's I3 would be 24.3 and the score 47.1 (I1 and I2 stay 77.5 and 39.6).
+The script prints D1–D7, I1–I3, the score, the category, and the bounds you get by setting every unknown to 0 or to 1. It also writes `<your_sheet>_scores.json`. The categories are the IncNav bands, used as conventions: very high ≥ 75 and D4 ≥ 25 (a score of 75 or more with D4 below 25 is capped at high: the disaggregation floor), high 50–74.9, low 25–49.9, very low < 25. Components are rounded to one decimal (half up) before the indicators are computed. From unrounded components Romania's I3 would be 24.3 and the score 47.1 (I1 and I2 stay 77.5 and 39.6).
 
 **The coding sheet is the authority for the codes.** `metodologie_v2.py` reads `coding_sheet_v2_RO_BG_PL_ai_assisted.csv`, and where a code there differs from the value embedded in the script (for example after the human check), it uses the sheet and prints the change. To correct a code, edit the sheet and run the script again. To show the country in `pages/pilot.html`, add its block to `analysis/pilot/pilot_tari.json` and to the page's list.
 
