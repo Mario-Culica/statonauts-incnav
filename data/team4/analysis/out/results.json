@@ -1700,5 +1700,5 @@
   "p_high_or_above": 0.503,
   "dimension_without_cap": 54.6
  },
- "data_use_note": "3 Dec 2026: corrected by hand from the fixed rule (analysis/data_use_rules.py) and the counting in pipeline.py; the AMIF Programme statement \"Conform EUROSTAT, ...\" now counts as attributed. Other results in this file are unchanged."
+ "data_use_note": "Data Use counts (U+, U2, U3) come from analysis/data_use_rules.py and the counting in pipeline.py. On 3 Dec 2026 they were first corrected by hand (the AMIF Programme statement \"Conform EUROSTAT, ...\" now counts as attributed); since 10 Dec 2026 pipeline.py reproduces the same counts from the PDFs (checked: identical)."
 }

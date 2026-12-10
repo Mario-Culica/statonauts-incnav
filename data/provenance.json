@@ -10,9 +10,9 @@
   {
    "source_path": "analysis/out/results.json",
    "site_path": "data/team4/analysis/out/results.json",
-   "sha256": "a9f968be7a12383cf344542ea7519fb25953f5182cb091907c884a81950fec6d",
+   "sha256": "dceae9637774172dbaba1556254207679cdb045d85c17b0826443336c2ba1bfe",
    "archive_match": false,
-   "redaction": "edited 2026-11-26: D3 in indicators capped at D1 (ODIN rule, 100 -> 66.7); added block sensitivity_capped_odin (JS port values); original uncapped sensitivity block kept unchanged · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · updated 03.12.2026: Data Use U+, U2, U3 corrected; see CHANGELOG",
+   "redaction": "edited 2026-11-26: D3 in indicators capped at D1 (ODIN rule, 100 -> 66.7); added block sensitivity_capped_odin (JS port values); original uncapped sensitivity block kept unchanged · regenerat la auditul din 28.11.2026 (run_all.sh, Python 3.12, același instantaneu din 24.11.2026); versiunea anterioară în data/team4/_legacy/2026-11-27_inainte_de_audit/ · updated 03.12.2026: Data Use U+, U2, U3 corrected; see CHANGELOG · edited 10.12.2026: pipeline.py keeps sensitivity_capped_odin and data_use_note; no figure changed",
    "sha256_inainte_de_audit": "b52fe1ef36c420aa3f56ea225e359fc3c1e5c4399da363063f6417cf87cdf0e5",
    "sha256_before_data_use_fix": "50211085a17e3409d2a58f5ea96097db12648620b8ff3a2415e8bd5bbceb4389"
   },
@@ -656,9 +656,9 @@
   {
    "source_path": "analysis/pipeline.py",
    "site_path": "data/team4/analysis/pipeline.py",
-   "sha256": "e0b29c5158e11559860d0eb9ad6d0eff774d386235ad325ac0b3d334d929b60e",
+   "sha256": "9cdcef417cc99e3e0dbb1a699accccf8592dcde24374ddce3836268310b50c8e",
    "archive_match": false,
-   "redaction": "edited 2026-11-26: D3 <= D1 cap added to the indicator and to every Monte Carlo draw; d3_cap_odin block added to the output · edited 01.12.2026 (code review, second part): see CHANGELOG_EN.md; no result changed · updated 03.12.2026: Data Use U+, U2, U3 corrected; see CHANGELOG · edited 10.12.2026: data-only mode for run_all.sh and manifest notes; no figure changed",
+   "redaction": "edited 2026-11-26: D3 <= D1 cap added to the indicator and to every Monte Carlo draw; d3_cap_odin block added to the output · edited 01.12.2026 (code review, second part): see CHANGELOG_EN.md; no result changed · updated 03.12.2026: Data Use U+, U2, U3 corrected; see CHANGELOG · edited 10.12.2026: data-only mode for run_all.sh and manifest notes; no figure changed · edited 10.12.2026: pipeline.py keeps sensitivity_capped_odin and data_use_note; no figure changed",
    "sha256_anterior": "34c55789cd9f5adc4e433e5794b42f786bd0a324e4d1f9e534b152218606315e",
    "sha256_before_data_use_fix": "ed38cc16d06fada00c982a500e7a51bda4664857f11053e5a0ac203265d1c83b"
   },

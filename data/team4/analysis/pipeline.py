@@ -454,6 +454,15 @@ R["age_bands"] = {"igi": age_bands_igi, "eurostat": age_bands_es}
 R["inventory"] = Counter(r["evidence_status"] for r in csv.DictReader(open("_evidenta/inventar_dovezi.csv", encoding="utf-8-sig")))
 R["igi_opendata"] = {"datasets_2022_plus": len(releases), "monthly": len(monthly), "weekly": len(weekly),
                      "license_open_share": round(lic, 3)}
+# Not computed here: the sensitivity of the ODIN cap comes from scripts/sensibilitate_plafon_odin.js, so it is carried
+# over from the previous results.json; without this, every run would drop it.
+if os.path.exists(f"{OUT}/results.json"):
+    with open(f"{OUT}/results.json", encoding="utf-8") as fh:
+        _prev = json.load(fh)
+    if "sensitivity_capped_odin" in _prev:
+        R["sensitivity_capped_odin"] = _prev["sensitivity_capped_odin"]
+R["data_use_note"] = ("Data Use counts (U+, U2, U3) come from analysis/data_use_rules.py and the counting in pipeline.py. On 3 Dec 2026 they were first "
+                      "corrected by hand (the AMIF Programme statement \"Conform EUROSTAT, ...\" now counts as attributed); since 10 Dec 2026 pipeline.py reproduces the same counts from the PDFs (checked: identical).")
 with open(f"{OUT}/results.json", "w", encoding="utf-8") as fh:
     json.dump(R, fh, ensure_ascii=False, indent=1, default=str)
 
