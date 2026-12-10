@@ -1,4 +1,4 @@
-"""Task A, checked by a professor (annotator C): which sentences are statistical statements,
+"""Task A, checked by two professors from the University of Bucharest, Marian Necula and Viorel Mihăilă (annotator C): which sentences are statistical statements,
 and how well the Data Use rule (data_use_rules.is_stat) finds them.
 
 Run from the repository root:  python validare/calculeaza_A_profesor.py
@@ -65,9 +65,9 @@ def confusion(sub):
 ans = collections.Counter(i["raspuns"] for i in items)
 dec = ans["Da"] + ans["Nu"]
 out = {
-    "note": ("Annotator C (the professor) coded lab task A blind (the rule's and model's answers are shown only after locking), "
-             "7 Dec 2026, 'essential' volume; answers corrected by the professor on 9 Dec 2026. Training items excluded. "
-             "One human coder: no inter-coder agreement for task A."),
+    "note": ("Annotator C (two professors from the University of Bucharest, Marian Necula and Viorel Mihăilă) coded lab task A blind (the rule's and model's answers are shown only after locking), "
+             "7 Dec 2026, 'essential' volume; answers corrected on 9 Dec 2026. Training items excluded. "
+             "One annotator file: no agreement between two independent coders for task A."),
     "coded": len(items),
     "by_set": dict(collections.Counter(i["set"] for i in items)),
     "answers": dict(ans),

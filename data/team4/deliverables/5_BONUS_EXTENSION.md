@@ -51,12 +51,12 @@ The corrected rule (`analysis/data_use_rules.py`) matches the hand coding on tha
 
 **Validation:** the second coding was an AI-assisted pass (Claude), not a second human (`analysis/statistica/H6_esantion_dubla_codare.csv`, `analysis/statistica/kappa_validare.json`). The corrected rule was tuned on the same 50 sentences, so a fresh, human-coded sample was needed before U2 could be reported as a measurement. This is also why we keep Data Use as an extension.
 
-**Fresh human check (lab task A, 7 Dec 2026; answers corrected by the professor on 9 Dec 2026).** A professor (annotator C) coded 66 sentences blind: 6 calibration and 60 final. The sentences come from 8 groups of documents (AIDA reports, IGI bulletins, surveys, UNHCR, EU and national strategies), in Romanian and English. The professor did not see the rule's answers, which the lab shows only after an answer is locked.
-- The professor judged 18 of the 61 decided sentences to be statistical statements (30%; 95% CI 20–42%); 5 were marked unsure.
+**Fresh human check (lab task A, 7 Dec 2026; answers corrected on 9 Dec 2026).** Two professors from the University of Bucharest, Marian Necula and Viorel Mihăilă (annotator C; see `OUTSTANDING_VALIDATION.md` for their profiles), coded 66 sentences blind: 6 calibration and 60 final. The sentences come from 8 groups of documents (AIDA reports, IGI bulletins, surveys, UNHCR, EU and national strategies), in Romanian and English. They did not see the rule's answers, which the lab shows only after an answer is locked.
+- The professors judged 18 of the 61 decided sentences to be statistical statements (30%; 95% CI 20–42%); 5 were marked unsure.
 - **Precision is perfect.** The rule calls 2 sentences statistical, and both are. It rejects all 43 non-statistical ones, including the page numbers, legal references and policy targets that broke the first rule.
 - **Recall is low: 2 of 18 (11%; 95% CI 3–33%).** The rule is written for Romanian, so it finds none of the 10 English statements. In Romanian it finds 2 of 8 (25%). Of the 6 Romanian misses, 4 are percentages from the FRA survey of people who fled Ukraine, worded without a population noun the rule looks for ("21 % față de 31 %"). The other 2 are counts of foreigners in general (for example 661 foreigners returned under escort), which the rule leaves out by design.
 - **What this means:** U1 and U (§6.1) are lower bounds, and U2 is measured on the statements the rule finds, which are not all of them. Widening the rule to survey percentages and to English is the next step.
-- Task A had one human coder, so it gives no agreement between coders. Results: `validare/rezultate/A_profesor_vs_regula.json`.
+- Task A has one annotator file (C), so it gives no agreement between two independent coders. Results: `validare/rezultate/A_profesor_vs_regula.json`.
 
 **Data sources mapped:**
 - National Immigration Strategies 2021–2024 and 2026–2030;
@@ -153,7 +153,7 @@ Background paper factor: “proportion of relevant national policy and planning 
 - **Strict variant U+:** the same rule, but the statement must also name its source.
 - **Coding examples:** “In 2025, 1,200 asylum applications were lodged (IGI)” = substantive, with source. “Romania hosts refugees from Ukraine” = not substantive. An action-plan row with a target and no figure = not substantive.
 
-**Romania application (4 documents, corrected rule):** 3 of 4 documents contain at least one statistical statement, so U = 75%. The 2026–2030 Strategy and the AMIF Programme name a source for at least one, so U+ = 50%. **Caveat:** the corrected rule was tuned on the same 50 sentences it was checked on, and the second coding was AI-assisted. The fresh human sample (lab task A, coded by a professor) shows that the rule makes no false detections but misses most statements (recall 11%), so U = 75% and U+ = 50% are lower bounds (§1).
+**Romania application (4 documents, corrected rule):** 3 of 4 documents contain at least one statistical statement, so U = 75%. The 2026–2030 Strategy and the AMIF Programme name a source for at least one, so U+ = 50%. **Caveat:** the corrected rule was tuned on the same 50 sentences it was checked on, and the second coding was AI-assisted. The fresh human sample (lab task A, coded by two professors from the University of Bucharest (Marian Necula and Viorel Mihăilă)) shows that the rule makes no false detections but misses most statements (recall 11%), so U = 75% and U+ = 50% are lower bounds (§1).
 
 ### 6.2 Data Production: share of sources that allow identification
 

@@ -31,6 +31,6 @@
 
 - Four documents only; no composite score is given.
 - U4 covers the AMIF Programme only: the 2021–2024 action plan has no target or data-source field, and the 2026–2030 plan (Annex 2) is not yet collected. The U4 coding is AI-assisted and needs a human check.
-- The extraction rule was corrected after a hand check showed the first rule counted responsibility fields (κ = 0); the corrected rule was tuned on the same 50 sentences, and the second coding was AI-assisted. A fresh human-coded sample (lab task A, 66 sentences coded blind by a professor, 7 Dec 2026) found no false detections (2 of 2 correct) but low recall: 2 of 18 statistical statements (11%; Romanian 2 of 8, English 0 of 10; answers corrected by the professor on 9 Dec 2026). The counts are therefore lower bounds.
+- The extraction rule was corrected after a hand check showed the first rule counted responsibility fields (κ = 0); the corrected rule was tuned on the same 50 sentences, and the second coding was AI-assisted. A fresh human-coded sample (lab task A, 66 sentences coded blind by two professors from the University of Bucharest (Marian Necula and Viorel Mihăilă), 7 Dec 2026) found no false detections (2 of 2 correct) but low recall: 2 of 18 statistical statements (11%; Romanian 2 of 8, English 0 of 10; answers corrected on 9 Dec 2026). The counts are therefore lower bounds.
 
 **Details:** `5_BONUS_EXTENSION.md` §1 and §6.1; rules in `analysis/data_use_rules.py`.

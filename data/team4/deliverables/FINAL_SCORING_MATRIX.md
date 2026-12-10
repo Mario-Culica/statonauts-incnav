@@ -48,7 +48,7 @@ Status: ✅ met with direct evidence · ◐ met with stated limitations · ☐ o
 |---|---|---|---|
 | which dimension(s) and why | `5_BONUS_EXTENSION.md`: Data Use (piloted), Meaningful Participation, Data Production, plus short Governance and Financing readouts | — | ✅ |
 | data sources, incl. alternative/open | sources mapped per dimension; UNHCR SEIS, RLO factsheet, PSNA, AMIF documents | — | ✅ |
-| how the methodology applies or adapts | same basket and coding logic per dimension | Data Use human validation pending | ◐ 👤 |
+| how the methodology applies or adapts | same basket and coding logic per dimension | Data Use checked by two professors on a fresh sample (task A): no false detections, low recall, so lower bounds | ◐ 👤 |
 | why appropriate; assumptions, limitations | limits stated per dimension (citizenship ≠ status; consultation ≠ influence) | — | ✅ |
 
 ## Changes after the review of 29.11.2026
