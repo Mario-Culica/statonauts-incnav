@@ -2,6 +2,12 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 47.2, after the source check of 3 December, the human check of 6 December and the full human adjudication of 8–9 December 2026.*
 
+## 2026-12-10 · Lab task A: the professor's corrected answers (no score changed)
+- The professor (annotator C) sent a corrected file for lab task A on 9 Dec 2026; it replaces `validare/adnotari/C.json`. Of the 66 counted sentences, 7 changed from statistical to not statistical (for example a footnote number, a legal reference, a transit capacity of 104 places, a questionnaire scale), 1 changed to unsure, several values were corrected (for example 24% → 21%, 59% → 16%), and several reasons were made more precise (irrelevant population, calendar date, sum of money).
+- New result: 18 of 61 decided sentences are statistical (30%; 95% CI 20–42%), 5 unsure. The Data Use rule keeps precision 2 of 2 and all 43 non-statistical sentences rejected; recall is 2 of 18 (11%; 95% CI 3–33%): English 0 of 10, Romanian 2 of 8. The conclusion does not change: the Data Use counts are lower bounds.
+- The results are now computed by a saved script, `validare/calculeaza_A_profesor.py` (checked: with the previous file it reproduces the previous results exactly). The validation report was regenerated with A, B and C; the agreement between A and B is unchanged.
+- Updated: 5_BONUS_EXTENSION §1 and §6.1, Data Use card (md, html) and metadata, OUTSTANDING_VALIDATION, full analysis §12, handout, defence q58, analysis and methodology pages; PDFs and book rebuilt.
+
 ## 2026-12-10 · Direct links for AIDA and the API extracts (no figure changed)
 - The 8 AIDA reports pointed to the AIDA country page, not to the PDFs. The manifest, the evidence inventory and `build_inventar.py` now give the direct PDF links, taken from the country page saved on 24.11.2026; each one downloads a file with the same SHA-256 as the manifest.
 - The UNHCR Refugee Data Finder extracts (4 files) and the World Bank SPI extract gave only the base address of the API (one of them was not a valid URL, the other returned 404). They now give the exact query, which returns the same number of rows as the file (570, 590, 562, 11 and 1302).
@@ -26,7 +32,7 @@
 - Checked and consistent: scores, indicators and D1–D7 for the three countries; back-test and findability figures; links between files.
 ## 2026-12-09 · Statistics checked by a professor: lab task A (no score changed)
 - Annotator C (a professor) coded lab task A blind on 7 Dec 2026: "does this sentence contain a statistical statement?", 66 sentences (6 calibration, 60 final; 4 training items not counted). The file is `validare/adnotari/C.json`.
-- Result: 25 of 62 decided sentences are statistical (40%), 4 unsure. The Data Use rule (`analysis/data_use_rules.py`) has precision 2 of 2 and recall 2 of 25 (8%): English 0 of 14, Romanian 2 of 11. The misses are survey percentages and counts of foreigners in general. The NLP extractor extracted none of the task A sentences, so it is not scored on them. Details in `validare/rezultate/A_profesor_vs_regula.json`.
+- Result (after the professor's corrections of 9 Dec 2026, see the entry above): 18 of 61 decided sentences are statistical (30%), 5 unsure. The Data Use rule (`analysis/data_use_rules.py`) has precision 2 of 2 and recall 2 of 18 (11%): English 0 of 10, Romanian 2 of 8. The misses are survey percentages and counts of foreigners in general. The NLP extractor extracted none of the task A sentences, so it is not scored on them. Details in `validare/rezultate/A_profesor_vs_regula.json`.
 - Consequence: the Data Use counts (U1, U, U+) are lower bounds. This is written into `5_BONUS_EXTENSION.md` §1 and §6.1, `DATA_USE_CARD.md` and its HTML version, `DATA_USE_METADATA.md`, `OUTSTANDING_VALIDATION.md`, `3_FULL_ANALYSIS_EN.md` §12, the jury handout, and `JURY_DEFENCE.md` question 58.
 - `calculeaza_validare.py` crashed when a coding-sheet coverage was empty (a comparison with `None`); fixed. The validation report was regenerated with annotators A, B and C. Agreement between A and B is unchanged. The per-coder rescoring of task V is now computed on the current scoring engine (it had last run before the adjudication).
 

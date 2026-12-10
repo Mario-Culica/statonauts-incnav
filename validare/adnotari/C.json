@@ -47,16 +47,8 @@
    "sarcina": "A",
    "set": "antrenament",
    "v": {
-    "raspuns": "Da",
-    "valoare": "0",
-    "an": "2022",
-    "perioada": "full year",
-    "populatie": "solicitanți de azil",
-    "geografie": "romania",
-    "unitate": "altă unitate",
-    "concept": "flux (într-o perioadă)",
-    "sursa": "IGI-DAI",
-    "claritate": "clară"
+    "raspuns": "Nu",
+    "motiv_nu": "responsabilitate administrativă"
    },
    "nesigur": false,
    "ghid_neclar": false,
@@ -100,16 +92,8 @@
    "sarcina": "A",
    "set": "calibrare",
    "v": {
-    "raspuns": "Da",
-    "valoare": "165",
-    "an": "2024",
-    "perioada": "01.05.2024 – 31.12.2024",
-    "populatie": "migranți / străini în general",
-    "geografie": "Romania",
-    "unitate": "persoane",
-    "concept": "flux (într-o perioadă)",
-    "sursa": "IGI",
-    "claritate": "clară"
+    "raspuns": "Nu",
+    "motiv_nu": "responsabilitate administrativă"
    },
    "nesigur": false,
    "ghid_neclar": false,
@@ -161,7 +145,7 @@
    "set": "calibrare",
    "v": {
     "raspuns": "Da",
-    "valoare": "85",
+    "valoare": "25",
     "an": "2025",
     "populatie": "neclar",
     "geografie": "Romania",
@@ -172,7 +156,7 @@
    },
    "nesigur": false,
    "ghid_neclar": false,
-   "note": "",
+   "note": "Acord verbal de cazare.",
    "blocat": true,
    "t_trimis": "2026-12-07T20:27:58.884Z",
    "secunde_pe_item": 99,
@@ -187,7 +171,7 @@
    },
    "nesigur": false,
    "ghid_neclar": false,
-   "note": "The numbers refer to page numbers and section numbering in the table of contents, not statistical data about a relevant population.",
+   "note": "",
    "blocat": true,
    "t_trimis": "2026-12-07T20:28:26.620Z",
    "secunde_pe_item": 28,
@@ -217,7 +201,7 @@
    },
    "nesigur": false,
    "ghid_neclar": false,
-   "note": "The numbers refer to pages and sections in the table of contents, not observed statistical data about a relevant population.",
+   "note": "",
    "blocat": true,
    "t_trimis": "2026-12-07T20:29:15.852Z",
    "secunde_pe_item": 30,
@@ -232,7 +216,7 @@
    },
    "nesigur": false,
    "ghid_neclar": false,
-   "note": "The numbers represent page and section numbers in the table of contents, not actual statistical figures.",
+   "note": "",
    "blocat": true,
    "t_trimis": "2026-12-07T20:29:42.716Z",
    "secunde_pe_item": 27,
@@ -247,7 +231,7 @@
    },
    "nesigur": false,
    "ghid_neclar": false,
-   "note": "The text describes a border management exercise. The numbers refer to dates, a page number and a legal regulation, not observed statistical figures about migrants.",
+   "note": "",
    "blocat": true,
    "t_trimis": "2026-12-07T20:30:14.372Z",
    "secunde_pe_item": 32,
@@ -262,7 +246,7 @@
    },
    "nesigur": false,
    "ghid_neclar": false,
-   "note": "The numbers refer to bibliographic references and publication dates, not observed statistical data about a relevant population.",
+   "note": "",
    "blocat": true,
    "t_trimis": "2026-12-07T20:30:43.716Z",
    "secunde_pe_item": 29,
@@ -279,11 +263,12 @@
     "unitate": "procent",
     "concept": "rată / procent",
     "sursa": "FRA – Fleeing Ukraine Survey, 2023",
-    "claritate": "clară"
+    "claritate": "clară",
+    "an": "2022"
    },
    "nesigur": false,
    "ghid_neclar": false,
-   "note": "The text reports an observed proportion of respondents experiencing difficulties covering everyday expenses.",
+   "note": "",
    "blocat": true,
    "t_trimis": "2026-12-07T20:32:05.285Z",
    "secunde_pe_item": 82,
@@ -294,11 +279,11 @@
    "set": "final",
    "v": {
     "raspuns": "Nu",
-    "motiv_nu": "alt număr (pagină, cod, telefon)"
+    "motiv_nu": "populație nerelevantă"
    },
    "nesigur": false,
    "ghid_neclar": false,
-   "note": "Although the text contains actual statistical figures, they concern teachers and teaching qualifications, not a relevant population or a comparison with migrants or refugees.",
+   "note": "",
    "blocat": true,
    "t_trimis": "2026-12-07T20:32:42.612Z",
    "secunde_pe_item": 37,
@@ -309,11 +294,11 @@
    "set": "final",
    "v": {
     "raspuns": "Nu",
-    "motiv_nu": "referință legală"
+    "motiv_nu": "responsabilitate administrativă"
    },
    "nesigur": false,
    "ghid_neclar": false,
-   "note": "The text describes legal provisions and accommodation rights for vulnerable beneficiaries. The numbers refer to legal articles, footnotes and dates, not observed statistical figures.",
+   "note": "",
    "blocat": true,
    "t_trimis": "2026-12-07T20:33:08.972Z",
    "secunde_pe_item": 26,
@@ -340,9 +325,9 @@
    "v": {
     "raspuns": "Nesigur"
    },
-   "nesigur": false,
+   "nesigur": true,
    "ghid_neclar": false,
-   "note": "",
+   "note": "Text ilizibil.",
    "blocat": true,
    "t_trimis": "2026-12-07T20:34:58.712Z",
    "secunde_pe_item": 90,
@@ -368,11 +353,11 @@
    "set": "final",
    "v": {
     "raspuns": "Nu",
-    "motiv_nu": "responsabilitate administrativă"
+    "motiv_nu": "alt număr (pagină, cod, telefon)"
    },
    "nesigur": false,
    "ghid_neclar": false,
-   "note": "",
+   "note": "Capacitate de cazare.",
    "blocat": true,
    "t_trimis": "2026-12-07T20:35:37.204Z",
    "secunde_pe_item": 20,
@@ -382,20 +367,12 @@
    "sarcina": "A",
    "set": "final",
    "v": {
-    "raspuns": "Da",
-    "valoare": "1",
-    "an": "2018",
-    "perioada": "Full year",
-    "populatie": "solicitanți de azil",
-    "geografie": "Romania",
-    "unitate": "cereri",
-    "concept": "flux (într-o perioadă)",
-    "sursa": "IGI-DAI, 5 March 2019",
-    "claritate": "clară"
+    "raspuns": "Nu",
+    "motiv_nu": "referință legală"
    },
    "nesigur": false,
    "ghid_neclar": false,
-   "note": "The text reports an observed number of asylum applications dismissed on the basis of the safe third country concept in 2018.",
+   "note": "",
    "blocat": true,
    "t_trimis": "2026-12-07T20:36:52.061Z",
    "secunde_pe_item": 75,
@@ -443,11 +420,11 @@
    "set": "final",
    "v": {
     "raspuns": "Nu",
-    "motiv_nu": "alt număr (pagină, cod, telefon)"
+    "motiv_nu": "populație nerelevantă"
    },
    "nesigur": false,
    "ghid_neclar": false,
-   "note": "The text provides actual statistics about the general student population in Romania, but does not use them as a point of comparison with refugees, migrants or other relevant populations.",
+   "note": "",
    "blocat": true,
    "t_trimis": "2026-12-07T20:38:48.236Z",
    "secunde_pe_item": 41,
@@ -457,20 +434,12 @@
    "sarcina": "A",
    "set": "final",
    "v": {
-    "raspuns": "Da",
-    "valoare": "237",
-    "an": "2025",
-    "perioada": "Full year",
-    "populatie": "solicitanți de azil",
-    "geografie": "Romania",
-    "unitate": "cereri",
-    "concept": "flux (într-o perioadă)",
-    "sursa": "Romanian Border Police",
-    "claritate": "clară"
+    "raspuns": "Nu",
+    "motiv_nu": "alt număr (pagină, cod, telefon)"
    },
    "nesigur": false,
    "ghid_neclar": false,
-   "note": "",
+   "note": "104 locuri, capacitate de tranzit.",
    "blocat": true,
    "t_trimis": "2026-12-07T20:39:47.437Z",
    "secunde_pe_item": 59,
@@ -495,15 +464,8 @@
    "sarcina": "A",
    "set": "final",
    "v": {
-    "raspuns": "Da",
-    "valoare": "30",
-    "an": "2022",
-    "populatie": "altă populație",
-    "geografie": "Germany",
-    "unitate": "procent",
-    "concept": "rată / procent",
-    "sursa": "FRA – Fleeing Ukraine Survey",
-    "claritate": "clară"
+    "raspuns": "Nu",
+    "motiv_nu": "referință legală"
    },
    "nesigur": false,
    "ghid_neclar": false,
@@ -518,11 +480,11 @@
    "set": "final",
    "v": {
     "raspuns": "Nu",
-    "motiv_nu": "alt număr (pagină, cod, telefon)"
+    "motiv_nu": "populație nerelevantă"
    },
    "nesigur": false,
    "ghid_neclar": false,
-   "note": "",
+   "note": "Proiecte de mobilitate.",
    "blocat": true,
    "t_trimis": "2026-12-07T20:41:23.956Z",
    "secunde_pe_item": 17,
@@ -548,7 +510,7 @@
    "set": "final",
    "v": {
     "raspuns": "Da",
-    "valoare": "24",
+    "valoare": "21",
     "an": "2022",
     "populatie": "altă populație",
     "geografie": "EU-10",
@@ -559,7 +521,7 @@
    },
    "nesigur": false,
    "ghid_neclar": false,
-   "note": "",
+   "note": "Femei 21%, bărbați 31%.",
    "blocat": true,
    "t_trimis": "2026-12-07T20:45:15.453Z",
    "secunde_pe_item": 212,
@@ -569,20 +531,12 @@
    "sarcina": "A",
    "set": "final",
    "v": {
-    "raspuns": "Da",
-    "valoare": "26",
-    "an": "2024",
-    "perioada": "27 September 2024",
-    "populatie": "altă populație",
-    "geografie": "Bucharest, Romania",
-    "unitate": "persoane",
-    "concept": "flux (într-o perioadă)",
-    "sursa": "AIDA – Temporary Protection 2024",
-    "claritate": "clară"
+    "raspuns": "Nu",
+    "motiv_nu": "alt număr (pagină, cod, telefon)"
    },
    "nesigur": false,
    "ghid_neclar": false,
-   "note": "",
+   "note": "88 este nota de subsol.",
    "blocat": true,
    "t_trimis": "2026-12-07T20:46:14.669Z",
    "secunde_pe_item": 59,
@@ -593,19 +547,19 @@
    "set": "final",
    "v": {
     "raspuns": "Da",
-    "valoare": "174",
+    "valoare": "163",
     "an": "2024",
     "perioada": "Full year",
     "populatie": "solicitanți de azil",
     "geografie": "Romania - Bulgaria",
-    "unitate": "altă unitate",
+    "unitate": "cereri",
     "concept": "flux (într-o perioadă)",
     "sursa": "IGI",
     "claritate": "clară"
    },
    "nesigur": false,
    "ghid_neclar": false,
-   "note": "",
+   "note": "163 de reprimire, 11 de preluare.",
    "blocat": true,
    "t_trimis": "2026-12-07T20:47:22.333Z",
    "secunde_pe_item": 68,
@@ -631,7 +585,7 @@
    "set": "final",
    "v": {
     "raspuns": "Da",
-    "valoare": "30",
+    "valoare": "25",
     "an": "2023",
     "populatie": "altă populație",
     "geografie": "Romania",
@@ -642,7 +596,7 @@
    },
    "nesigur": false,
    "ghid_neclar": false,
-   "note": "",
+   "note": "Telegram pentru feedback.",
    "blocat": true,
    "t_trimis": "2026-12-07T20:48:52.229Z",
    "secunde_pe_item": 69,
@@ -657,7 +611,7 @@
    },
    "nesigur": false,
    "ghid_neclar": false,
-   "note": "The text describes refugee support needs and future coordination plans. The numbers refer to the reporting year and page number, not observed statistical data.",
+   "note": "",
    "blocat": true,
    "t_trimis": "2026-12-07T20:49:35.245Z",
    "secunde_pe_item": 43,
@@ -735,7 +689,7 @@
    "set": "final",
    "v": {
     "raspuns": "Nu",
-    "motiv_nu": "alt număr (pagină, cod, telefon)"
+    "motiv_nu": "sumă de bani"
    },
    "nesigur": false,
    "ghid_neclar": false,
@@ -788,9 +742,8 @@
    "set": "final",
    "v": {
     "raspuns": "Da",
-    "valoare": "40",
+    "valoare": "61",
     "an": "2023",
-    "perioada": "School year 2022/2023",
     "populatie": "altă populație",
     "geografie": "Romania",
     "unitate": "procent",
@@ -800,7 +753,7 @@
    },
    "nesigur": false,
    "ghid_neclar": false,
-   "note": "",
+   "note": "Urmează cursuri online ucrainene.",
    "blocat": true,
    "t_trimis": "2026-12-07T20:54:07.725Z",
    "secunde_pe_item": 58,
@@ -925,9 +878,9 @@
    "v": {
     "raspuns": "Nesigur"
    },
-   "nesigur": false,
+   "nesigur": true,
    "ghid_neclar": false,
-   "note": "",
+   "note": "Text ilizibil.",
    "blocat": true,
    "t_trimis": "2026-12-07T20:57:13.813Z",
    "secunde_pe_item": 11,
@@ -938,7 +891,7 @@
    "set": "final",
    "v": {
     "raspuns": "Nu",
-    "motiv_nu": "alt număr (pagină, cod, telefon)"
+    "motiv_nu": "populație nerelevantă"
    },
    "nesigur": false,
    "ghid_neclar": false,
@@ -953,7 +906,7 @@
    "set": "final",
    "v": {
     "raspuns": "Nu",
-    "motiv_nu": "alt număr (pagină, cod, telefon)"
+    "motiv_nu": "dată calendaristică"
    },
    "nesigur": false,
    "ghid_neclar": false,
@@ -968,14 +921,15 @@
    "set": "final",
    "v": {
     "raspuns": "Da",
-    "valoare": "Approximately 60",
+    "valoare": "<20",
     "an": "2022",
     "perioada": "At the time of the survey",
     "populatie": "altă populație",
     "geografie": "EU-10",
     "unitate": "procent",
     "concept": "rată / procent",
-    "claritate": "clară"
+    "claritate": "clară",
+    "sursa": "FRA, Fleeing Ukraine Survey"
    },
    "nesigur": false,
    "ghid_neclar": false,
@@ -1004,12 +958,11 @@
    "sarcina": "A",
    "set": "final",
    "v": {
-    "raspuns": "Nu",
-    "motiv_nu": "alt număr (pagină, cod, telefon)"
+    "raspuns": "Nesigur"
    },
-   "nesigur": false,
+   "nesigur": true,
    "ghid_neclar": false,
-   "note": "",
+   "note": "Nu e clar cine intră în grupul numărat.",
    "blocat": true,
    "t_trimis": "2026-12-07T20:58:55.821Z",
    "secunde_pe_item": 15,
@@ -1036,9 +989,9 @@
    "v": {
     "raspuns": "Nesigur"
    },
-   "nesigur": false,
+   "nesigur": true,
    "ghid_neclar": false,
-   "note": "",
+   "note": "Text ilizibil.",
    "blocat": true,
    "t_trimis": "2026-12-07T20:59:14.364Z",
    "secunde_pe_item": 3,
@@ -1072,7 +1025,7 @@
    "set": "final",
    "v": {
     "raspuns": "Nu",
-    "motiv_nu": "alt număr (pagină, cod, telefon)"
+    "motiv_nu": "dată calendaristică"
    },
    "nesigur": false,
    "ghid_neclar": false,
@@ -1091,7 +1044,7 @@
    },
    "nesigur": false,
    "ghid_neclar": false,
-   "note": "The text describes an individual law enforcement case involving a Turkish citizen. The numbers refer to his age, the date of the operation and the page number, rather than statistical findings about a relevant population.",
+   "note": "",
    "blocat": true,
    "t_trimis": "2026-12-07T21:00:20.197Z",
    "secunde_pe_item": 20,
@@ -1102,11 +1055,11 @@
    "set": "final",
    "v": {
     "raspuns": "Da",
-    "valoare": "28",
+    "valoare": "41",
     "an": "2022",
     "perioada": "At the time of the survey",
     "populatie": "altă populație",
-    "geografie": "EU-10",
+    "geografie": "Slovacia",
     "unitate": "procent",
     "concept": "rată / procent",
     "sursa": "FRA – Ukraine Survey 2022",
@@ -1114,7 +1067,7 @@
    },
    "nesigur": false,
    "ghid_neclar": false,
-   "note": "",
+   "note": "Polonia 39%, Estonia 38%, Ungaria 35%.",
    "blocat": true,
    "t_trimis": "2026-12-07T21:01:01.333Z",
    "secunde_pe_item": 41,
@@ -1140,7 +1093,7 @@
    "set": "final",
    "v": {
     "raspuns": "Da",
-    "valoare": "66",
+    "valoare": "33",
     "an": "2022",
     "perioada": "At the time of the survey",
     "populatie": "altă populație",
@@ -1152,7 +1105,7 @@
    },
    "nesigur": false,
    "ghid_neclar": false,
-   "note": "The text reports an observed percentage of adult respondents living with their own or their partner's children, regardless of age.",
+   "note": "Locuiau cu partenerul sau soțul.",
    "blocat": true,
    "t_trimis": "2026-12-07T21:01:56.261Z",
    "secunde_pe_item": 41,
@@ -1164,9 +1117,9 @@
    "v": {
     "raspuns": "Nesigur"
    },
-   "nesigur": false,
+   "nesigur": true,
    "ghid_neclar": false,
-   "note": "",
+   "note": "Text ilizibil.",
    "blocat": true,
    "t_trimis": "2026-12-07T21:02:00.157Z",
    "secunde_pe_item": 4,
@@ -1176,20 +1129,12 @@
    "sarcina": "A",
    "set": "final",
    "v": {
-    "raspuns": "Da",
-    "valoare": "43",
-    "an": "2022",
-    "perioada": "At the time of the survey",
-    "populatie": "altă populație",
-    "geografie": "EU-10",
-    "unitate": "procent",
-    "concept": "rată / procent",
-    "sursa": "FRA – Ukraine Survey 2022",
-    "claritate": "clară"
+    "raspuns": "Nu",
+    "motiv_nu": "alt număr (pagină, cod, telefon)"
    },
    "nesigur": false,
    "ghid_neclar": false,
-   "note": "",
+   "note": "Scara chestionarului.",
    "blocat": true,
    "t_trimis": "2026-12-07T21:02:37.069Z",
    "secunde_pe_item": 37,
@@ -1199,19 +1144,12 @@
    "sarcina": "A",
    "set": "final",
    "v": {
-    "raspuns": "Da",
-    "valoare": "66.4",
-    "an": "2017",
-    "perioada": "Full year",
-    "populatie": "solicitanți de azil",
-    "geografie": "Romania",
-    "unitate": "procent",
-    "concept": "rată / procent",
-    "claritate": "clară"
+    "raspuns": "Nu",
+    "motiv_nu": "alt număr (pagină, cod, telefon)"
    },
    "nesigur": false,
    "ghid_neclar": false,
-   "note": "",
+   "note": "Procentul de 66,4% apare în fraza următoare.",
    "blocat": true,
    "t_trimis": "2026-12-07T21:03:17.189Z",
    "secunde_pe_item": 40,
@@ -1222,7 +1160,7 @@
    "set": "final",
    "v": {
     "raspuns": "Da",
-    "valoare": "59",
+    "valoare": "16",
     "an": "2022",
     "perioada": "After fleeing Ukraine, up to the survey",
     "populatie": "altă populație",
@@ -1234,7 +1172,7 @@
    },
    "nesigur": false,
    "ghid_neclar": false,
-   "note": "",
+   "note": "16% prea multe ore, 10% plată mică sau deloc.",
    "blocat": true,
    "t_trimis": "2026-12-07T21:03:56.149Z",
    "secunde_pe_item": 39,
@@ -1245,7 +1183,7 @@
    "set": "final",
    "v": {
     "raspuns": "Nu",
-    "motiv_nu": "alt număr (pagină, cod, telefon)"
+    "motiv_nu": "populație nerelevantă"
    },
    "nesigur": false,
    "ghid_neclar": false,

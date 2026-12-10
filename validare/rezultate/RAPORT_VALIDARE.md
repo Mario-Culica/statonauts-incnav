@@ -15,7 +15,7 @@ Adnotatori: A, B, C.
  "nesigure": {
   "A": 0,
   "B": 0,
-  "C": 0
+  "C": 5
  },
  "ghid_neclar": {
   "A": 0,
@@ -37,8 +37,8 @@ Adnotatori: A, B, C.
    "neponderat": {
     "VP": 0,
     "FP": 0,
-    "FN": 25.0,
-    "VN": 37.0,
+    "FN": 18.0,
+    "VN": 43.0,
     "precizie": null,
     "recall": 0.0,
     "F1": null,
@@ -47,8 +47,8 @@ Adnotatori: A, B, C.
    "ponderat_cu_1_pe_p_includere": {
     "VP": 0,
     "FP": 0,
-    "FN": 2728.7,
-    "VN": 3333.45,
+    "FN": 1964.85,
+    "VN": 3941.7,
     "precizie": null,
     "recall": 0.0,
     "F1": null,

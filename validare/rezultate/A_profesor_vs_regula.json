@@ -1,77 +1,80 @@
 {
- "note": "Annotator C (the professor) coded lab task A blind (the rule's and model's answers are shown only after locking), 7 Dec 2026, 'essential' volume. Training items excluded. One human coder: no inter-coder agreement for task A.",
+ "note": "Annotator C (the professor) coded lab task A blind (the rule's and model's answers are shown only after locking), 7 Dec 2026, 'essential' volume; answers corrected by the professor on 9 Dec 2026. Training items excluded. One human coder: no inter-coder agreement for task A.",
  "coded": 66,
  "by_set": {
   "calibrare": 6,
   "final": 60
  },
  "answers": {
-  "Nu": 37,
-  "Da": 25,
-  "Nesigur": 4
+  "Nu": 43,
+  "Da": 18,
+  "Nesigur": 5
  },
- "share_statistical": 0.403,
+ "share_statistical": 0.295,
  "share_statistical_95ci": [
-  0.29,
-  0.527
+  0.196,
+  0.419
  ],
  "reasons_not_statistical": {
-  "alt număr (pagină, cod, telefon)": 29,
-  "referință legală": 4,
+  "alt număr (pagină, cod, telefon)": 25,
+  "populație nerelevantă": 5,
+  "referință legală": 5,
   "țintă de politică fără date observate": 3,
-  "responsabilitate administrativă": 1
+  "responsabilitate administrativă": 2,
+  "dată calendaristică": 2,
+  "sumă de bani": 1
  },
  "population_of_statistical": {
-  "migranți / străini în general": 3,
+  "altă populație": 13,
   "neclar": 2,
-  "altă populație": 16,
-  "solicitanți de azil": 4
+  "migranți / străini în general": 2,
+  "solicitanți de azil": 1
  },
  "data_use_rule_all": {
-  "n": 62,
-  "statistical_per_professor": 25,
+  "n": 61,
+  "statistical_per_professor": 18,
   "TP": 2,
   "FP": 0,
-  "FN": 23,
-  "TN": 37,
+  "FN": 16,
+  "TN": 43,
   "precision": 1.0,
-  "recall": 0.08,
+  "recall": 0.111,
   "recall_95ci": [
-   0.022,
-   0.25
+   0.031,
+   0.328
   ]
  },
  "data_use_rule_romanian": {
   "n": 32,
-  "statistical_per_professor": 11,
+  "statistical_per_professor": 8,
   "TP": 2,
   "FP": 0,
-  "FN": 9,
-  "TN": 21,
+  "FN": 6,
+  "TN": 24,
   "precision": 1.0,
-  "recall": 0.182,
+  "recall": 0.25,
   "recall_95ci": [
-   0.051,
-   0.477
+   0.071,
+   0.591
   ]
  },
  "data_use_rule_english": {
-  "n": 30,
-  "statistical_per_professor": 14,
+  "n": 29,
+  "statistical_per_professor": 10,
   "TP": 0,
   "FP": 0,
-  "FN": 14,
-  "TN": 16,
+  "FN": 10,
+  "TN": 19,
   "precision": null,
   "recall": 0.0,
   "recall_95ci": [
    0.0,
-   0.215
+   0.278
   ]
  },
  "rule_misses_romanian_by_population": {
-  "migranți / străini în general": 3,
-  "altă populație": 6
+  "altă populație": 4,
+  "migranți / străini în general": 2
  },
  "nlp_extractor": {
   "extracted": 0,
@@ -96,9 +99,9 @@
    "limba": "ro",
    "strat": "",
    "document": "SNI_2026-2030_Anexa_1.pdf",
-   "raspuns": "Da",
-   "populatie": "migranți / străini în general",
-   "motiv_nu": null,
+   "raspuns": "Nu",
+   "populatie": null,
+   "motiv_nu": "responsabilitate administrativă",
    "regula": false,
    "model_nlp": false
   },
@@ -230,7 +233,7 @@
    "document": "ME_Raport_Starea_invatamantului_preuniversitar_2024-2025.pdf",
    "raspuns": "Nu",
    "populatie": null,
-   "motiv_nu": "alt număr (pagină, cod, telefon)",
+   "motiv_nu": "populație nerelevantă",
    "regula": false,
    "model_nlp": false
   },
@@ -242,7 +245,7 @@
    "document": "AIDA-RO_2024-Update.pdf",
    "raspuns": "Nu",
    "populatie": null,
-   "motiv_nu": "referință legală",
+   "motiv_nu": "responsabilitate administrativă",
    "regula": false,
    "model_nlp": false
   },
@@ -290,7 +293,7 @@
    "document": "AIDA-RO_2022-Update.pdf",
    "raspuns": "Nu",
    "populatie": null,
-   "motiv_nu": "responsabilitate administrativă",
+   "motiv_nu": "alt număr (pagină, cod, telefon)",
    "regula": false,
    "model_nlp": false
   },
@@ -300,9 +303,9 @@
    "limba": "en",
    "strat": "en|relevant",
    "document": "AIDA-RO_2022-Update.pdf",
-   "raspuns": "Da",
-   "populatie": "solicitanți de azil",
-   "motiv_nu": null,
+   "raspuns": "Nu",
+   "populatie": null,
+   "motiv_nu": "referință legală",
    "regula": false,
    "model_nlp": false
   },
@@ -338,7 +341,7 @@
    "document": "ME_Raport_Starea_invatamantului_preuniversitar_2024-2025.pdf",
    "raspuns": "Nu",
    "populatie": null,
-   "motiv_nu": "alt număr (pagină, cod, telefon)",
+   "motiv_nu": "populație nerelevantă",
    "regula": false,
    "model_nlp": false
   },
@@ -348,9 +351,9 @@
    "limba": "en",
    "strat": "en|nerelevant",
    "document": "AIDA-RO_2025-Update.pdf",
-   "raspuns": "Da",
-   "populatie": "solicitanți de azil",
-   "motiv_nu": null,
+   "raspuns": "Nu",
+   "populatie": null,
+   "motiv_nu": "alt număr (pagină, cod, telefon)",
    "regula": false,
    "model_nlp": false
   },
@@ -372,9 +375,9 @@
    "limba": "ro",
    "strat": "ro|relevant",
    "document": "FRA_2023_Fleeing_Ukraine_survey_ro.pdf",
-   "raspuns": "Da",
-   "populatie": "altă populație",
-   "motiv_nu": null,
+   "raspuns": "Nu",
+   "populatie": null,
+   "motiv_nu": "referință legală",
    "regula": false,
    "model_nlp": false
   },
@@ -386,7 +389,7 @@
    "document": "ME_Raport_Starea_invatamantului_preuniversitar_2024-2025.pdf",
    "raspuns": "Nu",
    "populatie": null,
-   "motiv_nu": "alt număr (pagină, cod, telefon)",
+   "motiv_nu": "populație nerelevantă",
    "regula": false,
    "model_nlp": false
   },
@@ -420,9 +423,9 @@
    "limba": "en",
    "strat": "en|relevant",
    "document": "AIDA-RO_Temporary-Protection_2024.pdf",
-   "raspuns": "Da",
-   "populatie": "altă populație",
-   "motiv_nu": null,
+   "raspuns": "Nu",
+   "populatie": null,
+   "motiv_nu": "alt număr (pagină, cod, telefon)",
    "regula": false,
    "model_nlp": false
   },
@@ -530,7 +533,7 @@
    "document": "ME_Raport_Starea_invatamantului_preuniversitar_2024-2025.pdf",
    "raspuns": "Nu",
    "populatie": null,
-   "motiv_nu": "alt număr (pagină, cod, telefon)",
+   "motiv_nu": "sumă de bani",
    "regula": false,
    "model_nlp": false
   },
@@ -662,7 +665,7 @@
    "document": "ME_Raport_Starea_invatamantului_preuniversitar_2024-2025.pdf",
    "raspuns": "Nu",
    "populatie": null,
-   "motiv_nu": "alt număr (pagină, cod, telefon)",
+   "motiv_nu": "populație nerelevantă",
    "regula": false,
    "model_nlp": false
   },
@@ -674,7 +677,7 @@
    "document": "MA74final.pdf",
    "raspuns": "Nu",
    "populatie": null,
-   "motiv_nu": "alt număr (pagină, cod, telefon)",
+   "motiv_nu": "dată calendaristică",
    "regula": false,
    "model_nlp": false
   },
@@ -708,9 +711,9 @@
    "limba": "en",
    "strat": "en|relevant",
    "document": "AIDA-RO_2025-Update.pdf",
-   "raspuns": "Nu",
+   "raspuns": "Nesigur",
    "populatie": null,
-   "motiv_nu": "alt număr (pagină, cod, telefon)",
+   "motiv_nu": null,
    "regula": false,
    "model_nlp": false
   },
@@ -758,7 +761,7 @@
    "document": "EUAA_2026_Asylum_Report_EN.pdf",
    "raspuns": "Nu",
    "populatie": null,
-   "motiv_nu": "alt număr (pagină, cod, telefon)",
+   "motiv_nu": "dată calendaristică",
    "regula": false,
    "model_nlp": false
   },
@@ -828,9 +831,9 @@
    "limba": "ro",
    "strat": "ro|nerelevant",
    "document": "FRA_2023_Fleeing_Ukraine_survey_ro.pdf",
-   "raspuns": "Da",
-   "populatie": "altă populație",
-   "motiv_nu": null,
+   "raspuns": "Nu",
+   "populatie": null,
+   "motiv_nu": "alt număr (pagină, cod, telefon)",
    "regula": false,
    "model_nlp": false
   },
@@ -840,9 +843,9 @@
    "limba": "en",
    "strat": "en|relevant",
    "document": "AIDA-RO_2022-Update.pdf",
-   "raspuns": "Da",
-   "populatie": "solicitanți de azil",
-   "motiv_nu": null,
+   "raspuns": "Nu",
+   "populatie": null,
+   "motiv_nu": "alt număr (pagină, cod, telefon)",
    "regula": false,
    "model_nlp": false
   },
@@ -866,7 +869,7 @@
    "document": "ME_Raport_Starea_invatamantului_preuniversitar_2024-2025.pdf",
    "raspuns": "Nu",
    "populatie": null,
-   "motiv_nu": "alt număr (pagină, cod, telefon)",
+   "motiv_nu": "populație nerelevantă",
    "regula": false,
    "model_nlp": false
   }
