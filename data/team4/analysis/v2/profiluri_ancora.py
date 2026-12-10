@@ -71,13 +71,13 @@ PROFILES = [
 
 
 def main():
-    out = {"metoda": "synthetic coding sheets scored with score_coding_sheet_v2.py; bands: very low < 25 ≤ low < 50 ≤ high < 75 ≤ very high",
+    out = {"metoda": "synthetic coding sheets scored with score_coding_sheet_v2.py; bands: very low < 25 ≤ low < 50 ≤ high < 75 ≤ very high; \"very high\" also needs D4 ≥ 25 (disaggregation floor)",
            "profiluri": []}
     for name, p in PROFILES:
         res = sc.score_country(sheet(**p))
-        out["profiluri"].append({"profil": name, "parametri": p, "scor": res["score"], "categorie": sc.category(res["score"]),
+        out["profiluri"].append({"profil": name, "parametri": p, "scor": res["score"], "categorie": sc.category(res["score"], res["components"]["D4"]),
                                  "indicatori": res["indicators"]})
-        print(f"{res['score']:5.1f}  {sc.category(res['score']):9s}  {name}")
+        print(f"{res['score']:5.1f}  {sc.category(res['score'], res['components']['D4']):9s}  {name}")
     json.dump(out, open(os.path.join(HERE, "rezultate_profiluri_ancora.json"), "w", encoding="utf-8", newline="\n"), ensure_ascii=False, indent=1)
 
 

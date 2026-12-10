@@ -222,7 +222,7 @@ Test countries are constructed and labelled; they are not data.
 | bounds for unknowns | 42.1–55.4 | 39.2–72.4 | 65.1–83.1 |
 | v2.1 · v1 | 43.7 · 49.8 | 55.0 · 53.4 | 74.1 · 76.5 |
 
-\* AI-assisted codes, checked blind by two people and adjudicated. Romania's per-statistic codes are also AI-assisted extractions from archived files. **None has yet been checked by two people.**
+\* AI-assisted codes, checked blind by two people and adjudicated. Romania's per-statistic codes started as AI-assisted extractions from archived files; all of them were then coded blind by two team members, and their disagreements were adjudicated at source by two University of Bucharest professors (8–9 December 2026).
 
 **Why Romania fell from 43.7 to 35.5** (before the source check of 3 December 2026, which raised it to 42.5, then to 45.8 after the human check of 6 December, and to 47.2 after the full human adjudication of 8–9 December)**.**
 - v2.1 credited the CA and PT sheets as if they covered all of S1 and S5. They do not: 38.5% and 0% respectively (§2).
@@ -401,7 +401,7 @@ For a reader who accepts that the three questions matter about equally, Romania 
 
 ### 9.2 What the bands mean: anchor profiles (added 9 Dec 2026)
 
-The bands (very low < 25 ≤ low < 50 ≤ high < 75 ≤ very high) are IncNav conventions, not calibrated thresholds. To show what they separate, `analysis/v2/profiluri_ancora.py` writes synthetic coding sheets for typical publishing practices and scores them with the published scorer (output `rezultate_profiluri_ancora.json`). The profiles come from the rules alone, not from Romania.
+The bands (very low < 25 ≤ low < 50 ≤ high < 75 ≤ very high) are IncNav conventions, not calibrated thresholds. Since 10 December 2026 “very high” also needs D4 ≥ 25 (the disaggregation floor): a score of 75 or more with D4 below 25 is reported as “high”. The floor changes no score and no band of Romania, Bulgaria or Poland. To show what they separate, `analysis/v2/profiluri_ancora.py` writes synthetic coding sheets for typical publishing practices and scores them with the published scorer (output `rezultate_profiluri_ancora.json`). The profiles come from the rules alone, not from Romania.
 
 | Profile (6 core statistics) | Score | Band |
 |---|---|---|
@@ -410,10 +410,10 @@ The bands (very low < 25 ≤ low < 50 ≤ high < 75 ≤ very high) are IncNav co
 | all six, but only as PDF reports, late and irregular, no breakdowns | 37.5 | low |
 | all six as open structured files, late (within 2× the deadline), totals only | 64.6 | high |
 | all six as PDF reports, on time and regular, totals only, documented | 72.2 | high |
-| all six as open structured files, on time, totals only, documented | 83.3 | very high |
+| all six as open structured files, on time, totals only, documented | 83.3 | high (disaggregation floor; very high without it) |
 | all six as open structured files, on time, with every breakdown, documented | 100.0 | very high |
 
-Read this way: **very low** means almost nothing reaches the public at home; **low** means the statistics exist nationally but mostly as late, irregular reports; **high** means all of them are published either on time or as open data; **very high** means open, structured, timely and documented. Romania (47.2) sits between the "late PDF reports" and the "timely PDF reports" profiles, which matches its mix: one open timely file, the rest in reports or unknown. The profiles also show a limit stated in §5: the arithmetic mean is compensatory, so a country with timely open totals and no breakdowns at all still reaches "very high" (83.3); the user measure U and the breakdown component D4 are reported beside the score for that reason.
+Read this way: **very low** means almost nothing reaches the public at home; **low** means the statistics exist nationally but mostly as late, irregular reports; **high** means all of them are published either on time or as open data; **very high** means open, structured, timely and documented. Romania (47.2) sits between the "late PDF reports" and the "timely PDF reports" profiles, which matches its mix: one open timely file, the rest in reports or unknown. The profiles also showed a limit stated in §5: the arithmetic mean is compensatory, so a country with timely open totals and no breakdowns at all reached "very high" (83.3). For EGRISS, breakdowns are essential, so the band now has a floor: "very high" needs D4 ≥ 25, and this profile is "high". The score is unchanged, and the user measure U and D4 are still reported beside it.
 
 ## 10. Residual risks
 

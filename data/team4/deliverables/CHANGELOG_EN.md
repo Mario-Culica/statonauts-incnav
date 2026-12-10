@@ -2,6 +2,20 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 47.2, after the source check of 3 December, the human check of 6 December and the full human adjudication of 8–9 December 2026.*
 
+## 2026-12-10 · Disaggregation floor for “very high”; D6 and disability boundaries stated (no score changed)
+- The mean of the three indicators is compensatory: open, timely, documented totals with no breakdowns scored 83.3, “very high”. EGRISS treats breakdowns as essential, so “very high” now also needs D4 ≥ 25; below that the band is “high”. The floor changes the band only, never the score, and changes no band of Romania (47.2, low), Bulgaria (55.0, high) or Poland (74.1, high).
+- Implemented in `score_coding_sheet_v2.py` and `assets/js/team4-sheet-scorer.js` (the browser scorer), with a new test in `tests/test_score_coding_sheet_v2.py`; `profiluri_ancora.py` rerun (the 83.3 profile is now “high”).
+- Methodological rationale: D6 is a dissemination check (the figure released at home against the figure the same producer sends to Eurostat), not a production one; disability stays in D4 because IRRS and IROSS recommend it, and the limit is stated.
+- Dimension card, replication guide, methodology audit §9.2, documentation page and speaking guide updated; card and rationale PDFs rebuilt (one page each).
+
+## 2026-12-10 · Fixes after the jury review (no score changed)
+- Pilot report (3 pages): Bulgaria's band corrected to “high” (55.0 ≥ 50); added that Romania and Bulgaria fall in different bands but cannot be told apart statistically (Romania above Bulgaria in 16% of scenarios); explained why S1's coverage is coded “unknown” although we measured 38.5% (score 48.4 with our estimates); the adjudication by two University of Bucharest professors is now named; the 2.5–4 hours are a first coding, followed by a blind second coding.
+- Dimension card: the mean is compensatory, so open, timely totals with no breakdowns still reach “very high” (83.3); a band is always reported with D4.
+- Replication: `run_all.sh` now stops with a clear message on Python 3.13 or newer (the pinned packages, e.g. scipy 1.13.1, have no builds for it) and accepts `PYBOOT=python3.12`; the guide says Python 3.9–3.12 for the full pipeline and records the AI-assisted rerun on Linux of 10 December 2026 (results identical).
+- Pitch: the Data Use figure now says “of the twenty-four statistical statements our rule could find” and “a lower bound” (the rule finds 2 of 18 in the professors' sample).
+- `METHODOLOGY_AUDIT_V2.md` §4: an old sentence (“None has yet been checked by two people”) replaced by the current state.
+- `submission/`: the pitch exported as `Statonauts_Pitch.pdf`; card, pilot and replication PDFs rebuilt (`scripts/book/build_book.py` renderer).
+
 ## 2026-12-10 · The validators are named; limitations rewritten (no score changed)
 - The human validation (adjudication of the 82 disagreements in tasks E, V and P, and the coding of lab task A) was done by two professors from the Faculty of Administration and Business, University of Bucharest: Marian Necula, who worked at the National Institute of Statistics (INS) and publishes on official statistics, and Viorel Mihăilă, who teaches research methods in the social sciences and works on migration and behavioural economics. Earlier entries call them "a professor (annotator C)".
 - Their profiles and where each fits best are in `OUTSTANDING_VALIDATION.md`. Named in the bonus §1 and §6.1, the Data Use card and metadata, the full analysis, the handout, defence question 58, the README, the IncNav-X update note, the coding-sheet instructions and the Analysis, Methodology and Lab pages.

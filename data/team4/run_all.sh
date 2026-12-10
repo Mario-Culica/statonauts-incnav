@@ -6,13 +6,19 @@
 # (on Windows, Python otherwise writes cp1252 and the scripts fail on Romanian diacritics); runs nbconvert
 # through `python -m` (some Windows policies block the jupyter-*.exe launchers); adds the audit steps.
 # Tested on Windows 11 with Python 3.12.10 and analysis/requirements.txt (exact versions in
-# analysis/requirements-lock-py312-windows.txt). Python 3.9 compatibility has NOT been tested.
+# analysis/requirements-lock-py312-windows.txt), and on Linux with Python 3.12 (10.12.2026). Python 3.13+ is refused (no wheels for the pins).
 set -euo pipefail
 cd "$(dirname "$0")"
 export PYTHONUTF8=1 PYTHONIOENCODING=utf-8 MPLBACKEND=Agg
 VENV="${VENV:-analysis/.venv}"
 if [ ! -d "$VENV" ]; then
-  PYBOOT="$(command -v python3 || command -v python)"
+  PYBOOT="${PYBOOT:-$(command -v python3 || command -v python)}"
+  # The pinned packages (e.g. scipy 1.13.1) have no ready-made builds for Python 3.13+; stop early with a clear message.
+  if ! "$PYBOOT" -c 'import sys; sys.exit(0 if (3, 9) <= sys.version_info[:2] <= (3, 12) else 1)'; then
+    echo "run_all.sh needs Python 3.9–3.12 for analysis/requirements.txt; found $("$PYBOOT" --version 2>&1)." >&2
+    echo "Point it to an older Python, e.g.:  PYBOOT=python3.12 bash run_all.sh" >&2
+    exit 1
+  fi
   "$PYBOOT" -m venv "$VENV"
   if [ -x "$VENV/bin/python" ]; then VP="$VENV/bin/python"; else VP="$VENV/Scripts/python.exe"; fi
   "$VP" -m pip install -q -r analysis/requirements.txt

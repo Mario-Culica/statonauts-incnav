@@ -14,7 +14,7 @@
 
 **AI use:** an AI assistant proposed the first codes, each with its evidence. Two team members re-coded them blind in the Validation Lab (agreement κ 0.65 on D1–D7, 0.50 on the per-statistic codes, 0.49 on the Bulgaria–Poland codes), and every disagreement was settled at the source on 8 Dec 2026. The score uses only the adjudicated codes. Process chart: `4_REPLICATION`, Figure 1.
 
-**Scoring:** 0–100. Categories are the IncNav non-ranking bands, used as conventions, not calibrated thresholds: very high ≥ 75, high 50–74.9, low 25–49.9, very low < 25. One defect counts in one component only; the denominator is always 6, so publishing more never lowers the score; releases are credited by population coverage; unknown = 0.5, with bounds. What each band means, with anchor profiles: `METHODOLOGY_AUDIT_V2` §9.2.
+**Scoring:** 0–100. Categories are the IncNav non-ranking bands, used as conventions, not calibrated thresholds: very high ≥ 75 and D4 ≥ 25, high 50–74.9, low 25–49.9, very low < 25. One defect counts in one component only; the denominator is always 6, so publishing more never lowers the score; releases are credited by population coverage; unknown = 0.5, with bounds. What each band means, with anchor profiles: `METHODOLOGY_AUDIT_V2` §9.2. **Disaggregation floor:** the mean is compensatory, so a score of 75 or more with D4 < 25 is capped at “high” (open, timely totals with no breakdowns: 83.3, high); the score itself is unchanged.
 
 | Indicator · component | Numerator / denominator | Romania |
 |---|---|---|

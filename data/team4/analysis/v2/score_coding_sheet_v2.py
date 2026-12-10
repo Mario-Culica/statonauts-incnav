@@ -116,7 +116,15 @@ def score_country(rows, unknown=.5, core6=False):
     return {"components": D, "indicators": I, "score": rh(sum(I.values()) / 3)}
 
 
-def category(x):
+D4_FLOOR = 25  # disaggregation floor: "very high" needs D4 >= 25 (EGRISS treats breakdowns as essential)
+
+
+def category(x, d4=None):
+    """IncNav band of a score. With D4 given, a score of 75 or more with D4 below the floor is capped at "high":
+    the mean is compensatory, so open, timely totals with no breakdowns would otherwise reach "very high".
+    The cap changes the band only, never the score."""
+    if x >= 75 and d4 is not None and d4 < D4_FLOOR:
+        return "high"
     return "very high" if x >= 75 else "high" if x >= 50 else "low" if x >= 25 else "very low"
 
 
@@ -133,7 +141,7 @@ def main():
         res["bounds_for_unknowns"] = [score_country(rc, 0)["score"], score_country(rc, 1)["score"]]
         if any(r["record_type"] == "statistic" and r["item"] == "S7" for r in rc):
             res["score_core6"] = score_country(rc, core6=True)["score"]
-        res["category"] = category(res["score"])
+        res["category"] = category(res["score"], res["components"]["D4"])
         out[c] = res
         line = f"{c}: score {res['score']} ({res['category']}), unknowns {res['bounds_for_unknowns']} · {res['indicators']} · {res['components']}"
         if c in ref:

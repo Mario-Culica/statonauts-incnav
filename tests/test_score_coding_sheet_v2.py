@@ -11,7 +11,7 @@ V2 = os.path.join(ROOT, "data", "team4", "analysis", "v2")
 sys.path.insert(0, V2)
 if os.name == "nt":  # Windows: paths over 260 characters need the \\?\ form
     V2 = "\\\\?\\" + os.path.abspath(V2)
-from score_coding_sheet_v2 import CORE, FIND5, META6, score_country  # noqa: E402
+from score_coding_sheet_v2 import CORE, FIND5, META6, category, score_country  # noqa: E402
 
 # the sheet the scores use since 09.12.2026: AI-assisted codes replaced by the two coders' adjudicated codes
 rows = list(csv.DictReader(open(os.path.join(V2, "coding_sheet_v2_RO_BG_PL_human_adjudicated.csv"), encoding="utf-8-sig")))
@@ -69,4 +69,14 @@ for name, perfect, expected in (("perfect country", True, 100.0), ("empty countr
     got = score_country(synthetic(perfect))["score"]
     print(("PASS" if got == expected else "FAIL"), name, got)
     fails += got != expected
+# disaggregation floor: open, timely, documented totals with no breakdowns score >= 75 but stay "high"
+totals = synthetic(True)
+for r in totals:
+    if r["record_type"] == "statistic":
+        r.update(sex="no", age="no", citizenship="no", location="no", disability="no")
+res = score_country(totals)
+band = category(res["score"], res["components"]["D4"])
+ok = res["score"] >= 75 and res["components"]["D4"] < 25 and band == "high" and category(res["score"]) == "very high"
+print(("PASS" if ok else "FAIL"), "disaggregation floor", res["score"], band)
+fails += not ok
 sys.exit(1 if fails else 0)

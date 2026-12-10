@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-12-10 · Prag de defalcare pentru „very high”; granițele D6 și dizabilității explicate (niciun scor schimbat)
+- Media celor trei indicatori e compensatorie: totaluri deschise, la timp și documentate, fără defalcări, dădeau 83,3, „very high”. Pentru EGRISS defalcările sunt esențiale, deci „very high” cere acum și D4 ≥ 25; altfel banda e „high”. Pragul schimbă doar banda, niciodată scorul, și nu schimbă banda României (47,2, low), Bulgariei (55,0, high) sau Poloniei (74,1, high).
+- Implementat în `score_coding_sheet_v2.py` și `assets/js/team4-sheet-scorer.js`, cu test nou; `profiluri_ancora.py` rerulat (profilul de 83,3 e acum „high”).
+- Justificarea metodologică: D6 e o verificare de diseminare (cifra publicată acasă față de cea trimisă de același producător la Eurostat), nu de producție; dizabilitatea rămâne în D4 pentru că IRRS și IROSS o recomandă, iar limita e declarată.
+- Fișa, ghidul de replicare, auditul metodologic §9.2, pagina de documentație și ghidul de vorbire actualizate; PDF-urile fișei și justificării regenerate (câte o pagină).
+
+## 2026-12-10 · Corecturi după evaluarea de juriu (niciun scor schimbat)
+- Raportul pilot (3 pagini): banda Bulgariei corectată la „high” (55,0 ≥ 50), cu precizarea că România și Bulgaria sunt în benzi diferite, dar nu se pot separa statistic (16% din scenarii); explicat de ce acoperirea S1 e „unknown” deși am măsurat 38,5% (48,4 cu estimările noastre); adjudecarea de către doi profesori UB numită; cele 2,5–4 ore sunt o primă codare, urmată de codarea oarbă a celei de-a doua persoane.
+- Fișa: media e compensatorie, deci totaluri deschise și la timp, fără defalcări, ajung la „very high” (83,3); banda se raportează mereu cu D4.
+- Replicare: `run_all.sh` se oprește cu mesaj clar pe Python 3.13+ și acceptă `PYBOOT=python3.12`; ghidul cere Python 3.9–3.12 pentru pipeline-ul complet și notează rularea asistată de AI pe Linux din 10.12.2026 (rezultate identice).
+- Pitch: cifra Data Use spune „din cele 24 de afirmații găsite de regulă” și „limită inferioară”.
+- `METHODOLOGY_AUDIT_V2.md` §4: fraza veche „None has yet been checked by two people” înlocuită.
+- `submission/`: pitch-ul exportat ca `Statonauts_Pitch.pdf`; PDF-urile fișei, pilotului și replicării regenerate.
+
 ## 2026-12-09 · Pitch-ul de 10 minute e pitch-ul final
 - `deck/pitch-10min/` e singurul pitch. Eliminate: deck-ul de 15 minute (`deck/pitch-scurt-final/`), deck-urile anterioare (`deck/en/`, `deck/ro/`, `deck/wow/`), notele lor de repetiție și de anexă IncNav-X și scripturile care le construiau (`build_deck.sh`, `deck_pdf.py`, `build_fig_h1.py`). README, pagina pentru juriu, ghidurile echipei, matricea de conformitate, documentele IncNav-X, generatorul de date, verificarea paginilor și testele de pe GitHub trimit acum la pitch-ul de 10 minute. Rămân în istoricul git.
 

@@ -25,7 +25,7 @@ Phases 1–2 fix what is assessed and save the evidence; phase 3 turns the evide
 
 - **The repository**, with the code, the outputs and the documents produced by the team.
 - **The raw inputs**, if you want to reproduce the full Romania analysis. They are too large for the repository (549 files, about 970 MB) and are published separately: the open-data package (207 files, 63.7 MB) is a GitHub Release of the repository ([download](https://github.com/razvanalecse/statonauts-incnav/releases/download/date-brute-2026-11-24/statonauts_date_brute_2026-11-24.zip); public mirror: [download](https://github.com/Mario-Culica/statonauts-incnav/releases/download/date-brute-2026-11-24/statonauts_date_brute_2026-11-24.zip)), and the public PDFs are downloaded from their sources; `data/team4/DATE_BRUTE.md` explains where each group of files comes from, and `DATE_BRUTE_manifest.csv` lists every file with its size, SHA-256 and public URL. To score a new country you do not need them.
-- **Python ≥ 3.9.** We tested the full pipeline with Python 3.12.10 on Windows 11 (`analysis/requirements-lock-py312-windows.txt`). The scoring script needs only numpy, and the coding-sheet scorer needs only the Python standard library.
+- **Python 3.9–3.12 for the full pipeline.** The pinned packages (`analysis/requirements.txt`, e.g. scipy 1.13.1) have no ready-made builds for Python 3.13, so `run_all.sh` stops with a message on 3.13 or newer; point it to an older Python with `PYBOOT=python3.12 bash run_all.sh`. We tested the full pipeline with Python 3.12.10 on Windows 11 (`analysis/requirements-lock-py312-windows.txt`) and on Linux with Python 3.12. The scoring script needs only numpy, and the coding-sheet scorer needs only the Python standard library, so both also run on newer Python.
 - **A second person** for the blind check of the codes, if the result is to be reported.
 
 ## A. Reproduce the Romania pilot
@@ -184,7 +184,7 @@ A difference of at most 2% earns 1 point, at most 5% earns 0.5, and anything lar
 python analysis/v2/score_coding_sheet_v2.py <your_sheet>.csv
 ```
 
-The script prints D1–D7, I1–I3, the score, the category, and the bounds you get by setting every unknown to 0 or to 1. It also writes `<your_sheet>_scores.json`. The categories are the IncNav bands, used as conventions: very high ≥ 75, high 50–74.9, low 25–49.9, very low < 25. Components are rounded to one decimal (half up) before the indicators are computed. From unrounded components Romania's I3 would be 24.3 and the score 47.1 (I1 and I2 stay 77.5 and 39.6).
+The script prints D1–D7, I1–I3, the score, the category, and the bounds you get by setting every unknown to 0 or to 1. It also writes `<your_sheet>_scores.json`. The categories are the IncNav bands, used as conventions: very high ≥ 75 and D4 ≥ 25 (a score of 75 or more with D4 below 25 is capped at high: the disaggregation floor), high 50–74.9, low 25–49.9, very low < 25. Components are rounded to one decimal (half up) before the indicators are computed. From unrounded components Romania's I3 would be 24.3 and the score 47.1 (I1 and I2 stay 77.5 and 39.6).
 
 **The coding sheet is the authority for the codes.** `metodologie_v2.py` reads `coding_sheet_v2_RO_BG_PL_ai_assisted.csv`, and where a code there differs from the value embedded in the script (for example after the human check), it uses the sheet and prints the change. To correct a code, edit the sheet and run the script again. To show the country in `pages/pilot.html`, add its block to `analysis/pilot/pilot_tari.json` and to the page's list.
 
@@ -243,7 +243,7 @@ Without an external reference, our internal checks give false alarms (pilot §7)
 
 Eurostat revises its data, so values may differ from ours after 24.11.2026. Some national websites block automated access (403/502); log each failure with a timestamp and retry from a browser. Partial codes and the correctness of metadata need judgement, so use two coders and report κ.
 
-The full pipeline with raw data was tested on Windows 11 with Python 3.12. Everything that needs no raw data runs in CI on Linux (Python 3.9 and 3.12, Node, Chromium) and was also run on macOS (Python 3.9); see `REPRODUCIBILITY_REPORT.md`. The pipeline has not yet been reproduced by a person outside the team.
+The full pipeline with raw data was tested on Windows 11 with Python 3.12, and on 10 December 2026 it was rerun on Linux (Python 3.12) from a fresh clone with only the public data package (the institutions' PDFs were not downloaded; the pipeline reused their saved counts, as it says when it runs): `results.json`, the EDA and the ML outputs came out numerically identical to the committed ones. That rerun was AI-assisted (Claude), not done by a person outside the team. Everything that needs no raw data runs in CI on Linux (Python 3.9 and 3.12, Node, Chromium) and was also run on macOS (Python 3.9); see `REPRODUCIBILITY_REPORT.md`.
 
 ## F. Glossary
 
