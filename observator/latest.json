@@ -20,12 +20,12 @@
    ],
    "http": 200,
    "latest_periods": [
-    "2026-08",
     "2026-09",
-    "2026-10"
+    "2026-10",
+    "2026-11"
    ],
-   "updated": "2026-11-25T23:00:00+0100",
-   "changed": "2026-12-01T17:34:58+00:00"
+   "updated": "2026-12-11T11:00:00+0100",
+   "changed": "2026-12-11T21:58:55+00:00"
   },
   "eurostat-tp-RO": {
    "id": "eurostat-tp-RO",
@@ -119,6 +119,18 @@
   }
  },
  "events": [
+  {
+   "id": "eurostat-asy-RO",
+   "what": "asylum applications, Romania, total and Ukrainian citizens (monthly)",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_asyappctzm?geo=RO&citizen=TOTAL&citizen=UA&sex=T&age=TOTAL&applicant=FRST&unit=PER&sinceTimePeriod=2025-01",
+   "statistics": [
+    "S1"
+   ],
+   "checked": "2026-12-11T21:58:55+00:00",
+   "changes": [
+    "new period: 2026-11"
+   ]
+  },
   {
    "id": "ckan-igi",
    "what": "IGI datasets on data.gov.ro (catalogue)",
@@ -236,5 +248,5 @@
    ]
   }
  ],
- "last_change": "2026-12-05T14:22:11+00:00"
+ "last_change": "2026-12-11T21:58:55+00:00"
 }
