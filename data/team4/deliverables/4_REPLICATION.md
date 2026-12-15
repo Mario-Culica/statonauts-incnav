@@ -1,7 +1,7 @@
 # Replication documentation: reproducing the Romania pilot and applying the indicators to another country
 **UNHCR Datathon 2026 · Statonauts (Team 4) · IncNav – Data Dissemination**
 
-**Summary.** This guide is for an analyst who wants to do one of two things: reproduce every number of the Romania pilot, or apply the same indicators to another country. Part A explains how to rebuild the Romania results from the public inputs and how to check that the reproduction worked. Part B walks through a new country step by step, from finding the national sources to computing the score and its uncertainty, with the Romania codes as a worked example at every step. Parts C and D describe how to refresh the data later and which statistical tests the Romania analysis used, and Part E lists the known limits. Every input we used is public, and a new country takes one coder about 2.5–4 hours.
+**Summary.** This guide is for an analyst who wants to do one of two things: reproduce every number of the Romania pilot, or apply the same indicators to another country. Part A explains how to rebuild the Romania results from the public inputs and how to check that the reproduction worked. Part B walks through a new country step by step, from finding the national sources to computing the score and its uncertainty, with the Romania codes as a worked example at every step. Parts C and D describe how to refresh the data later and which statistical tests the Romania analysis used, and Part E lists the known limits. Every input we used is public. A first coding of a new country takes one coder about 2.5–4 hours; the blind second coding and the adjudication come on top.
 
 ## How the indicators fit together
 
@@ -166,9 +166,9 @@ The **do-no-harm flag** stays outside the score: raise it if any published non-z
 
 ### Step 8: metadata and findability (D5, D7)
 
-Fill six `metadata` rows: population covered, concept (flow or stock), reference period, producer, release date and method. Each is `yes` only if it is present **and correct**, `partial`, or `no` if it is missing or wrong. Checking correctness needs a reference: Romania's population element is "no" because the open file silently covers Ukrainians only, and its concept is "partial" because a cumulative count is presented as the number of beneficiaries. **D5** = 100 × mean of the 6 codes. Romania: 58.3.
+Fill six `metadata` rows: population covered, concept (flow or stock), reference period, producer, release date and method. Each is `yes` only if it is present **and correct**, `partial`, or `no` if it is missing or wrong. Checking correctness needs a reference: in Romania both the population element and the concept are "partial" after the human adjudication: the open file silently covers Ukrainians only, and a cumulative count is presented as the number of beneficiaries. **D5** = 100 × mean of the 6 codes. Romania: 66.7.
 
-Then fill five `findability` rows: the producer's statistics page links to the datasets; the datasets are listed on the national portal; a release calendar is announced; the producer's site is reachable on repeated checks; and the portal is reachable on repeated checks. Log the HTTP status and a timestamp for every failed access. **D7** = 100 × mean of the 5 codes. Romania: 70.0, because the IGI page links to its datasets and they are listed on the portal, but there is no calendar and the IGI site answered only on retry.
+Then fill five `findability` rows: the producer's statistics page links to the datasets; the datasets are listed on the national portal; a release calendar is announced; the producer's site is reachable on repeated checks; and the portal is reachable on repeated checks. Log the HTTP status and a timestamp for every failed access. **D7** = 100 × mean of the 5 codes. Romania: 80.0, because the IGI page links to its datasets, they are listed on the portal and both sites answered on repeated checks (the IGI site after a retry), but there is no release calendar.
 
 Steps 7 and 8 together take about 20 minutes.
 
@@ -192,7 +192,7 @@ The script prints D1–D7, I1–I3, the score, the category, and the bounds you 
 
 A single score hides how much it depends on our choices. For the uncertainty analysis, add the country's block to `analysis/v2/metodologie_v2.py` (`TARI`) and its rows to the sheet, then run it. It draws 20,000 Monte Carlo scenarios (Dirichlet weights, lag thresholds, D6 tolerance, partial codes 0.25–0.75, unknowns 0–1) and computes Sobol indices, which say which choice drives the uncertainty. Whenever P(score ≥ 50) is between 0.2 and 0.8, report it instead of a single category, because the category is then not settled.
 
-Before the result is reported, a second person should code the same cells blind (`recodare/`, Human Validation Lab task E), and you should report Cohen's κ, the agreement between the two coders beyond chance. Codes where the two disagree are discussed and the decision is noted. For Romania this was done for the D1–D7 codes on 6 Dec 2026 with one person against the AI-assisted codes: 42 items, 71% agreement, κ 0.63, 12 disagreements adjudicated at source (`validare/rezultate/E_A_vs_model.json`). Also run `python validare/verificare_automata_D7.py`: it reads the producer's statistics page (rendered, if it builds its lists with scripts) and proposes the D7 link code; any disagreement with the sheet goes to a person.
+Before the result is reported, a second person should code the same cells blind (`recodare/`, Human Validation Lab task E), and you should report Cohen's κ, the agreement between the two coders beyond chance. Codes where the two disagree are discussed and the decision is noted. For Romania this was first done for the D1–D7 codes on 6 Dec 2026 with one person against the AI-assisted codes: 42 items, 71% agreement, κ 0.63, 12 disagreements adjudicated at source (`validare/rezultate/E_A_vs_model.json`). A second team member then coded the same tasks blind, and two University of Bucharest professors adjudicated every disagreement on 8–9 Dec 2026. Also run `python validare/verificare_automata_D7.py`: it reads the producer's statistics page (rendered, if it builds its lists with scripts) and proposes the D7 link code; any disagreement with the sheet goes to a person.
 
 ### The diagnostic (outside the score)
 
@@ -238,10 +238,12 @@ The method has been piloted only inside the EU (Romania, Bulgaria, Poland); outs
 | D6 reference | Eurostat | UNHCR Refugee Data Finder (annual, end-year stocks and yearly flows) | monthly checks; slots without a UNHCR figure are coded `not_checked` (unknown, with bounds) |
 | Diagnostic C1–C4 | Eurostat and UNHCR | UNHCR only | the second international channel |
 
-Without an external reference, our internal checks give false alarms (pilot §7), so for D6 use UNHCR's own country figures, not the national series checked against itself. A full non-EU pilot is the next step; until then, these rows are design choices, not tested results.
+Without an external reference, our internal checks give false alarms (full analysis §7), so for D6 use UNHCR's own country figures, not the national series checked against itself. A full non-EU pilot is the next step; until then, these rows are design choices, not tested results.
 
 
-Eurostat revises its data, so values may differ from ours after 24.11.2026. Some national websites block automated access (403/502); log each failure with a timestamp and retry from a browser. Partial codes and the correctness of metadata need judgement, so use two coders and report κ.
+Eurostat revises its data, so values may differ from ours after 24.11.2026. Some national websites block automated access (403/502); log each failure with a timestamp and retry from a browser. Partial codes and the correctness of metadata need judgement, so use two coders and report κ; ideally one of them is a UNHCR or national-statistics specialist.
+
+**Reproducible, but restrictive.** The score is reproducible because the rules are deterministic and the evidence is archived: the same coding sheet always gives the same score. That holds for one snapshot coded by hand. If you automate the coding for many countries or frequent refreshes (scraping, an AI model), the codes become probabilistic: measure the error rate on a human-coded sample and report it with the score.
 
 The full pipeline with raw data was tested on Windows 11 with Python 3.12, and on 10 December 2026 it was rerun on Linux (Python 3.12) from a fresh clone with only the public data package (the institutions' PDFs were not downloaded; the pipeline reused their saved counts, as it says when it runs): `results.json`, the EDA and the ML outputs came out numerically identical to the committed ones. That rerun was AI-assisted (Claude), not done by a person outside the team. Everything that needs no raw data runs in CI on Linux (Python 3.9 and 3.12, Node, Chromium) and was also run on macOS (Python 3.9); see `REPRODUCIBILITY_REPORT.md`.
 

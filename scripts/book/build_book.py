@@ -80,11 +80,12 @@ PARTS = [
     ("8", "IncNav-X: research extension", "From published statistics to effective statistical inclusion: knowledge graph, invisibility index, adversarial audit, user-centric retrieval, digital twin, continuous observatory.",
      [("IncNav-X: documentation", D + "INCNAVX_EN.md"),
       ("IncNav-X: literature, originality, hypotheses", D + "INCNAVX_RESEARCH_EN.md")]),
-    ("9", "Review and open work", "Where each question of the Task Outline is answered, the answers to hard questions, and the validation still to do.",
+    ("9", "Review and open work", "Where each question of the Task Outline is answered, the answers to hard questions, the validation still to do, and the bibliography.",
      [("Guide for the jury: where each criterion is answered", D + "JURY_GUIDE_SCORING_MAP.md"),
       ("Scoring compliance matrix", D + "FINAL_SCORING_MATRIX.md"),
       ("Jury defence", D + "JURY_DEFENCE.md"),
-      ("Outstanding validation", D + "OUTSTANDING_VALIDATION.md")]),
+      ("Outstanding validation", D + "OUTSTANDING_VALIDATION.md"),
+      ("Bibliography", D + "6_BIBLIOGRAPHY.md")]),
 ]
 ONE_PAGE = {"1_DIMENSION_CARD.md", "2_METHODOLOGICAL_RATIONALE.md"}
 CHART_LIST = [("H1_subpopulatie.png", "H1 · The IGI open-data asylum sheet follows Ukrainian applications, not the total"),

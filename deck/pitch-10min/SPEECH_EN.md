@@ -27,7 +27,7 @@ Could a country game this? Six rules say no. Publishing more never lowers the sc
 Then we tried to prove ourselves wrong, with twenty thousand different weightings. Romania stays below fifty in sixty-two percent of them. Mostly the weights move the score, then the six codes we could not check, and every choice is written down.
 
 ## 9 · Limitations
-What we cannot claim: the exact decimal. The codes were gathered with AI help; two of us coded them again, blind, and settled every disagreement at the source. The six statistics are our choice, Bulgaria has many codes nobody could settle, and this is a test of the method, not a verdict on Romania.
+What we cannot claim: the exact decimal. The codes were gathered with AI help, coded again blind by two of us and settled by two professors; ideally, UNHCR specialists would annotate them. Two producer sites failed while we collected. And the score is reproducible because it is coded by hand; automating it for many countries would make it probabilistic. A test of the method, not a verdict on Romania.
 
 ## 10 · Two doors
 Where do the numbers go? We took thirteen statistics and asked four questions twice: once at home, once at Eurostat in Luxembourg. Published at all? Reusable? On time? Broken down? On every question, Eurostat gets more of Romania's data than Romanians do. The data are not missing. They leave the country before they reach home.

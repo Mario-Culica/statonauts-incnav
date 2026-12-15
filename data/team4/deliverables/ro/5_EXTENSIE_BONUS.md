@@ -127,7 +127,7 @@ P1 = 2 din 5 = 40%; P2 = 1 din 5 = 20%. Lista trebuie completată cu anchetele I
 
 **Cum se transferă metoda:** coșul devine o listă de verificare: pentru fiecare statistică, există o linie finanțată (în programul statistic sau într-un program cu finanțare UE) și citează documentul finanțat o sursă statistică pentru propriile cifre?
 
-**Dovezi colectate pentru România:** Programul Național AMIF 2021–2027 conține 8 afirmații statistice, niciuna cu sursă (testul Data Use de mai sus). Finanțarea statisticilor de migrație și azil nu e vizibilă la nivelul produselor individuale.
+**Dovezi colectate pentru România:** Programul Național AMIF 2021–2027 conține 8 afirmații statistice, și doar una își numește sursa, Eurostat (testul Data Use de mai sus). Finanțarea statisticilor de migrație și azil nu e vizibilă la nivelul produselor individuale.
 
 **Limită:** bugetele sunt rar publicate pe statistică, deci această lectură e o verificare de fezabilitate, nu un scor.
 
@@ -202,7 +202,7 @@ Factorul din Background paper: „proportion of relevant national statistical pr
 ## De ce abordarea se transferă
 
 - **Aceeași unitate de dovadă peste tot:** un rând de sursă cu URL, dată și stare.
-- **Aceeași scală de codare peste tot:** 0–3 cu criterii scrise, gândită pentru doi codori independenți și κ (a doua codare umană e încă în așteptare).
+- **Aceeași scală de codare peste tot:** 0–3 cu criterii scrise, gândită pentru doi codori independenți și κ (făcută pentru codurile de diseminare; pentru Data Use, sarcina A are deocamdată un singur fișier de adnotator).
 - **Același set de instrumente statistice:** teste exacte și intervale potrivite pentru n mic, corecția Holm și un Monte Carlo pentru ponderi și praguri.
 - **Acces independent de țară:** portalurile CKAN, API-urile SDMX și API-ul UNHCR există în multe țări. Se schimbă doar lista canalelor naționale.
 

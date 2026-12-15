@@ -10,7 +10,8 @@ The deliverables, named as the organisers asked (TeamName_DeliverableName). Each
 | `Statonauts_ReplicationDocumentation.pdf` | Replication documentation | `data/team4/deliverables/4_REPLICATION.md` |
 | `Statonauts_Bonus/` | Bonus extension to the other IncNav dimensions | `data/team4/deliverables/5_BONUS_EXTENSION.md` |
 | `Statonauts_Pitch_interactive.html` | The pitch itself, as one file: opens with a double-click in any browser, no server needed, with the animations and the demo video (18.5 MB; the web fonts and the live-app windows need the internet) | `deck/pitch-10min/`, built by `python scripts/build_pitch_offline.py` |
-| `Statonauts_Pitch.pdf` | Pitch (10 minutes, 22 slides), one page per slide in its final state | `deck/pitch-10min/` (the live version, with speaker notes; open it through the local server described in the main README) |
+| `Statonauts_Pitch.pdf` | The same pitch (10 minutes, 22 slides) as a PDF, one page per slide in its final state, for when the HTML file cannot be opened | `deck/pitch-10min/` |
+| `Statonauts_Bibliography.pdf` | Bibliography: every standard, index, method, legal act and data source cited in the documents (4 pages) | `data/team4/deliverables/6_BIBLIOGRAPHY.md` |
 | `Romania_pilot_supporting_files/` | The full pilot analysis (24 pages), the coding sheet for Romania, Bulgaria and Poland, and the results file | see below |
 
 

@@ -23,6 +23,7 @@ WHO = {  # fill, border, label colour, label
 }
 W, LEFT, RIGHT, GAP = 900, 170, 856, 30
 FONT = "Archivo, 'Segoe UI', system-ui, sans-serif"
+FONT_DOC = "'Times New Roman', Times, 'Liberation Serif', serif"  # the tall figure sits in the documents: same face as their text
 
 # (phase, title, [(who, text), ...]); the boxes of a row are read left to right
 ROWS = [
@@ -112,7 +113,7 @@ def build():
                    f'<text x="{lx0 + 20}" y="82" font-size="12.5" font-weight="700" letter-spacing=".8" fill="{lab}">{label}</text>')
         lx0 += 34 + len(label) * 8.6
     total_h = yb + 74 + 6
-    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 0 {W + 26} {total_h:.0f}" font-family="{FONT}" role="img" '
+    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 0 {W + 26} {total_h:.0f}" font-family="{FONT_DOC}" role="img" '
            f'aria-labelledby="t d"><title id="t">How a country is scored, start to finish</title>'
            f'<desc id="d">Six phases: scope, collect, code, score, test, report. Each step is marked by who does it: a person, '
            f'the AI assistant (always checked by two people) or a script.</desc>'

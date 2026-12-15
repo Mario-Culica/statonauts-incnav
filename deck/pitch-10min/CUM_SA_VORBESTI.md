@@ -104,7 +104,7 @@ Un singur număr: câți copii cu protecție temporară trăiesc în județul Ti
 
 **Spui:**
 
-> What we cannot claim: the exact decimal. The codes were gathered with AI help; two of us coded them again, blind, and settled every disagreement at the source. The six statistics are our choice, Bulgaria has many codes nobody could settle, and this is a test of the method, not a verdict on Romania.
+> What we cannot claim: the exact decimal. The codes were gathered with AI help, coded again blind by two of us and settled by two professors; ideally, UNHCR specialists would annotate them. Two producer sites failed while we collected. And the score is reproducible because it is coded by hand; automating it for many countries would make it probabilistic. A test of the method, not a verdict on Romania.
 
 **Cum:** Fără ton de scuză. Ultima frază rar, apoi predai vorbitorului 2.
 

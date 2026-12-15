@@ -16,6 +16,8 @@ Statonauts (Team 4) · UNHCR Datathon 2026 “Counted in” · IncNav dimension:
 
 Bonus (other dimensions): [`5_BONUS_EXTENSION.md`](data/team4/deliverables/5_BONUS_EXTENSION.md).
 
+Bibliography (every source cited in the documents): [PDF](data/team4/deliverables/6_BIBLIOGRAPHY.pdf) · [Markdown](data/team4/deliverables/6_BIBLIOGRAPHY.md) · [Romanian](data/team4/deliverables/ro/6_BIBLIOGRAFIE.md).
+
 The full pilot analysis (24 pages) is a supporting document: [PDF](data/team4/deliverables/3_FULL_ANALYSIS_EN.pdf) · [Markdown](data/team4/deliverables/3_FULL_ANALYSIS_EN.md). The same files, named Statonauts_DeliverableName as the organisers asked, are in [`submission/`](submission/README.md).
 
 ## Check it in two minutes

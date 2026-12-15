@@ -134,7 +134,7 @@ P1 = 2 of 5 = 40%; P2 = 1 of 5 = 20% (superseded; see §6.2). The list must stil
 
 **How the method transfers:** the core statistics become a checklist: for each statistic, is there a funded line (in the statistical programme or in an EU-funded programme) and does the funded document cite a statistical source for its own figures?
 
-**Romania evidence already collected:** the National AMIF Programme 2021–2027 contains 8 statistical claims, none with a source (Data Use test above). Funding for migration and asylum statistics is not visible at the level of individual outputs.
+**Romania evidence already collected:** the National AMIF Programme 2021–2027 contains 8 statistical claims, and only one names its source, Eurostat (Data Use test above). Funding for migration and asylum statistics is not visible at the level of individual outputs.
 
 **Limit:** budgets are rarely published per statistic, so this readout is a feasibility check, not a score.
 
@@ -153,7 +153,7 @@ Background paper factor: “proportion of relevant national policy and planning 
 - **Strict variant U+:** the same rule, but the statement must also name its source.
 - **Coding examples:** “In 2025, 1,200 asylum applications were lodged (IGI)” = substantive, with source. “Romania hosts refugees from Ukraine” = not substantive. An action-plan row with a target and no figure = not substantive.
 
-**Romania application (4 documents, corrected rule):** 3 of 4 documents contain at least one statistical statement, so U = 75%. The 2026–2030 Strategy and the AMIF Programme name a source for at least one, so U+ = 50%. **Caveat:** the corrected rule was tuned on the same 50 sentences it was checked on, and the second coding was AI-assisted. The fresh human sample (lab task A, coded by two professors from the University of Bucharest (Marian Necula and Viorel Mihăilă)) shows that the rule makes no false detections but misses most statements (recall 11%), so U = 75% and U+ = 50% are lower bounds (§1).
+**Romania application (4 documents, corrected rule):** 3 of 4 documents contain at least one statistical statement, so U = 75%. The 2026–2030 Strategy and the AMIF Programme name a source for at least one, so U+ = 50%. **Caveat:** the corrected rule was tuned on the same 50 sentences it was checked on, and the second coding was AI-assisted. The fresh human sample (lab task A, coded by Marian Necula and Viorel Mihăilă, two professors from the University of Bucharest) shows that the rule makes no false detections but misses most statements (recall 11%), so U = 75% and U+ = 50% are lower bounds (§1).
 
 ### 6.2 Data Production: share of sources that allow identification
 
@@ -209,7 +209,7 @@ Background paper factor: “proportion of relevant national statistical processe
 ## Why the approach transfers
 
 - **Same unit of evidence everywhere:** a source row with URL, date and status.
-- **Same coding logic everywhere:** yes, partial or no with written criteria and the evidence attached, unknown = 0.5 with bounds, designed for two independent coders and κ (the second human coding is still pending).
+- **Same coding logic everywhere:** yes, partial or no with written criteria and the evidence attached, unknown = 0.5 with bounds, designed for two independent coders and κ (done for the dissemination codes; for Data Use, lab task A has one annotator file so far).
 - **Same statistical toolkit:** exact tests and intervals suited to small n, Holm correction, and a Monte Carlo with Sobol indices for weights and thresholds.
 - **Country-agnostic access:** CKAN portals, SDMX APIs and the UNHCR API exist in many countries. Only the list of national channels changes.
 

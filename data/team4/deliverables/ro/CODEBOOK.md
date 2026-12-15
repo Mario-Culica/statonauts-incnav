@@ -1,46 +1,46 @@
 # Codebook-ul indicatorilor · IncNav Data Dissemination · Statonauts
 
-Versiunea din 28.11.2026, actualizată pe 1.12.2026. E scris astfel încât doi analiști să poată coda o țară independent.
-- **Fișa de codare goală:** `recodare/fisa_recodare_D1-D7.csv` (v1) și `analysis/v2/coding_sheet_v2_blank.csv` (v2.2).
+Versiunea din 28.11.2026, adusă la zi pe 10.12.2026 (metoda v2.2). E scris astfel încât doi analiști să poată coda o țară independent.
+- **Fișa de codare goală:** `analysis/v2/coding_sheet_v2_blank.csv`.
 - **Interfața de codare oarbă:** `validare/` (Human Validation Lab, sarcinile E și V).
-- **Valorile României** vin din `data/team4/analysis/out/results.json` și `assets/js/team4-engine.js` (v1), respectiv din `analysis/v2/coduri_v2.json` (v2.2). Sunt identice, verificat de `pages/audit.html` și `pages/reproducere.html`.
+- **Valorile României** vin din `analysis/v2/rezultate_v2.json`, scris de `analysis/v2/metodologie_v2.py`; `assets/js/team4-engine-v2.js` dă rezultate identice.
 
-## 0. Metodologia v2.2 (principală din 1 dec. 2026; v2 din 30 nov. și v2.1 păstrate în changelog)
+## 0. Regulile de scorare
 
-Secțiunile 1–6 specifică v1, baseline-ul. v2 schimbă doar ce auditul final (`AUDIT_METODOLOGIC_V2.md`) a găsit greșit conceptual sau redundant.
+Versiunile anterioare (v1, v2, v2.1) sunt descrise în `CHANGELOG.md`; mai jos e doar metoda curentă, v2.2.
 - **Regula:** **un defect, o componentă.**
 - **Numitorul pentru D1–D4:** cele 6 statistici aplicabile.
 - **O statistică nepublicată** ia 0 pe fiecare proprietate, ca în ODIN; asta păstrează scorul monoton.
 - **Necunoscut ≠ 0:** ia valoarea 0,5, mijlocul intervalului, cu limitele (0 și 1) raportate. Mijlocul, nu media elementelor măsurate, păstrează scorul monoton (testele de proprietăți, `tests/test_v2_proprietati.py`).
 
-**Regula de acoperire din v2.2.**
+**Regula de acoperire.**
 - Fiecare statistică poate avea `cov`, partea din populația ei pe care o acoperă publicarea structurată, și o publicare separată pentru toată populația, `full` (de exemplu un comunicat PDF).
 - Creditul pe proprietatea k e max(cov × q_k(structurat), q_k(completă)).
 - D1 = Σ max(cov, 1 dacă există o publicare completă) / 6.
 - România: S1 cov necunoscut (foaia CA nu spune pe cine acoperă; am măsurat 1.122 din 2.915 cereri, 38,5%); S5 cov = 0 (foaia PT numără permise, nu stocul).
 
-**Regula de codare pentru acoperire, licență și data publicării (adjudecarea din 8 dec. 2026).** Un cod înregistrează ce stabilește publicarea însăși, pagina ei de metadate sau intrarea din catalog. O pondere pe care o estimăm noi, comparând un fișier cu Eurostat, e o constatare, nu un cod: fișierul român de azil conține 1.122 din 2.915 cereri (38,5%, nov. 2024–oct. 2026; 37 din 1.185, adică 3,1%, în 2025), doar ucraineni, dar nu spune pe cine acoperă, deci acoperirea lui e codată necunoscută (0,5, limite 0–1). La fel licența S1 (catalogul și pagina fișierului nu concordă) și data publicării și regularitatea S2 (data creării PDF-ului nu e o dată de publicare). Cu estimările noastre în loc (acoperirea S1 0,385 și licență deschisă; S2 acoperire completă, circa 105 zile, 1 din 8 trimestre), România are 48,4; fiecare schimbare singură dă 46,8–49,2. Categoria nu se schimbă.
+**Regula de codare pentru acoperire, licență și data publicării (adjudecarea din 8–9 dec. 2026).** Un cod înregistrează ce stabilește publicarea însăși, pagina ei de metadate sau intrarea din catalog. O pondere pe care o estimăm noi, comparând un fișier cu Eurostat, e o constatare, nu un cod: fișierul român de azil conține 1.122 din 2.915 cereri (38,5%, nov. 2024–oct. 2026; 37 din 1.185, adică 3,1%, în 2025), doar ucraineni, dar nu spune pe cine acoperă, deci acoperirea lui e codată necunoscută (0,5, limite 0–1). La fel licența S1 (catalogul și pagina fișierului nu concordă) și data publicării și regularitatea S2 (data creării PDF-ului nu e o dată de publicare). Cu estimările noastre în loc (acoperirea S1 0,385 și licență deschisă; S2 acoperire completă, circa 105 zile, 1 din 8 trimestre), România are 48,4; fiecare schimbare singură dă 46,8–49,2. Categoria nu se schimbă.
 
-**Pragurile de actualitate din v2.2.**
+**Pragurile de actualitate.**
 - Pragurile de întârziere sunt 1, 2 și 3 întârzieri de bază D, unde D = 30 de zile pentru statisticile lunare, 45 pentru cele trimestriale și 90 pentru cele anuale.
 - În afara UE, periodicitatea cerută vine din programul statistic național; dacă acesta nu fixează una, e anuală.
 
-**IDP în v2.2.** S7 (stocul IDP, anual) se adaugă unde țara are persoane strămutate intern; numitorul devine 7, iar scorul pe nucleul de 6 se raportează pentru comparabilitate.
+**IDP.** S7 (stocul IDP, anual) se adaugă unde țara are persoane strămutate intern; numitorul devine 7, iar scorul pe nucleul de 6 se raportează pentru comparabilitate.
 
-| Componentă | Definiția v2 | Scala de codare | Schimbarea față de v1 |
-|---|---|---|---|
-| D1 | Σ acoperirea publicării naționale (o publicare pentru toată populația contează 1; necunoscut 0,5) / 6 | acoperire 0–1 pe statistică | regula scrisă explicit: capacitatea de producție (datele trimise la Eurostat) nu se numără |
-| D2 | Σ (format + licență) / 2 / 6 | format: 1 structurat (CSV, XLSX, API), 0 PDF sau text web; licență: 1 licență deschisă declarată, 0 niciuna („Copyright” = 0) | completitudinea eliminată; licența adăugată (din D5) |
-| D3 | Σ (0,5 × întârziere + 0,5 × regularitate) / 6 | întârziere: ≤ D zile 1, ≤ 2D ⅔, ≤ 3D ⅓, altfel 0 (D = 30 lunar, 45 trimestrial, 90 anual); regularitatea: ponderea perioadelor cerute (UE: S1, S3, S5 lunar; S2 trimestrial; S4, S6 anual) cu o publicare națională, nov. 2024–oct. 2026; nicio publicare în fereastră = 0 | pe statistică, nu pe o singură serie; plafonul D3 ≤ D1 eliminat (nu mai e necesar) |
-| D4 | Σ (defalcări aplicabile publicate / defalcări aplicabile) / 6 | da 1, parțial 0,5 (clase de vârstă nestandard), nu 0, nu se aplică (cetățenia la apatrizi și la protecția temporară doar pentru Ucraina) | pe statistică, nu un cod pe țară; orice format |
-| D5 | 6 elemente / 6 | 1 prezent și corect, 0,5 parțial, 0 lipsă sau greșit | licența mutată la D2; corectitudinea adăugată (un titlu care ascunde o subpopulație = 0) |
-| D6 | Σ puncte / 6 locuri fixe (S1, S2, S5 × 2024, 2025) | ≤ 2% = 1, ≤ 5% = 0,5, altfel 0; cifra națională nepublicată sau concept necomparabil = 0; loc neverificat de noi = necunoscut (0,5, cu limite); duplicatele se numără o dată | numitor fix, ca o țară cu puține verificări să nu fie avantajată; auditul cu 13 verificări rămâne un audit extins, fără scor |
-| D7 | 5 elemente / 5 | da 1, parțial 0,5, nu 0 | „publică institutul de statistică” eliminat (neutru instituțional) |
-| Scor | media lui I1 (D1, D7), I2 (D2, D5, D6), I3 (D3, D4) | — | era media celor 7 componente |
+| Componentă | Definiția | Scala de codare |
+|---|---|---|
+| D1 | Σ acoperirea publicării naționale (o publicare pentru toată populația contează 1; necunoscut 0,5) / 6 | acoperire 0–1 pe statistică |
+| D2 | Σ (format + licență) / 2 / 6 | format: 1 structurat (CSV, XLSX, API), 0 PDF sau text web; licență: 1 licență deschisă declarată, 0 niciuna („Copyright” = 0) |
+| D3 | Σ (0,5 × întârziere + 0,5 × regularitate) / 6 | întârziere: ≤ D zile 1, ≤ 2D ⅔, ≤ 3D ⅓, altfel 0 (D = 30 lunar, 45 trimestrial, 90 anual); regularitatea: ponderea perioadelor cerute (UE: S1, S3, S5 lunar; S2 trimestrial; S4, S6 anual) cu o publicare națională, nov. 2024–oct. 2026; nicio publicare în fereastră = 0 |
+| D4 | Σ (defalcări aplicabile publicate / defalcări aplicabile) / 6 | da 1, parțial 0,5 (clase de vârstă nestandard), nu 0, nu se aplică (cetățenia la apatrizi; la protecția temporară, cetățenia a fost adjudecată ca aplicabilă) |
+| D5 | 6 elemente / 6 | 1 prezent și corect, 0,5 parțial, 0 lipsă sau greșit |
+| D6 | Σ puncte / 6 locuri fixe (S1, S2, S5 × 2024, 2025) | ≤ 2% = 1, ≤ 5% = 0,5, altfel 0; cifra națională nepublicată sau concept necomparabil = 0; loc neverificat de noi = necunoscut (0,5, cu limite); duplicatele se numără o dată |
+| D7 | 5 elemente / 5 | da 1, parțial 0,5, nu 0 |
+| Scor | media lui I1 (D1, D7), I2 (D2, D5, D6), I3 (D3, D4) | — |
 
-Coduri: `analysis/v2/coduri_v2.json`. Scripturi: `analysis/v2/metodologie_v2.py` și `assets/js/team4-engine-v2.js`, cu rezultate identice. Verificarea umană: sarcina V din laborator (108 itemi, inclusiv acoperirea).
+Coduri: `analysis/v2/coduri_v2.json`. Scripturi: `analysis/v2/metodologie_v2.py` și `assets/js/team4-engine-v2.js`, cu rezultate identice. Verificarea umană: sarcina V din laborator (108 itemi).
 
-## 1. Unitatea, populația și domeniul (v1, valabil și în v2.2)
+## 1. Unitatea, populația și domeniul
 
 **Unitatea de evaluare:** sistemul statistic național al unei țări, la o dată de extragere (România: 24–26.11.2026).
 
@@ -62,29 +62,7 @@ Coduri: `analysis/v2/coduri_v2.json`. Scripturi: `analysis/v2/metodologie_v2.py`
 
 **Modul extins opțional (fără scor):** educația, ocuparea, sănătatea, locuirea și rezultatele ODD pentru aceste populații. Sunt documentate ca context (MEC 2024–2025; ANOFM; raportul de integrare al Guvernului; UNHCR SEIS 2025), dar ținute în afara setului obligatoriu, ca o țară să poată fi codată într-o zi.
 
-## 2. Specificația de măsurare pe componentă (baseline v1)
-
-**Această secțiune e specificația v1, păstrată ca baseline (România 49,8).** Metoda curentă e v2.2 (§0); exemplul lucrat pe România e în §2b.
-
-Toate componentele sunt proporții pe 0–100. Codurile parțiale sunt 0,5. „Necunoscut” și „temporar inaccesibil” se înregistrează separat în fișa de codare; în scorarea v1 erau tratate ca 0 după o reîncercare (vezi §6, limita L1). În v2, necunoscutul ia 0,5, cu limite.
-
-| | Definiția | Numărător | Numitor | Aplicabilitate | Perioada de referință | Regula de codare | Formula | România (exemplu lucrat) |
-|---|---|---|---|---|---|---|---|---|
-| **D1** Disponibilitate | ponderea statisticilor de bază aplicabile publicate de un canal național în orice format | statistici cu cel mai bun nivel național ≥ 1 | statisticile de bază aplicabile (6) | S7 nu se aplică | ultima publicare din fereastra de referință (serii lunare: ultimele 24 de luni; anuale: ultimii 2 ani; recensământ: ultimul recensământ) | nivelul pe statistică × canal: 0 nepublicat; 1 PDF sau text web; 2 structurat, dar parțial; 3 structurat și complet; se păstrează cel mai bun nivel național (regula R2: numărat o dată) | 100 × #(cel mai bun ≥ 1) / n | 4 / 6 → **66,7** |
-| **D2** Format deschis | citibil de mașină și complet | Σ ponderi (cel mai bun nivel 3 → 1; 2 → 0,5; 0–1 → 0) | 6 | ca D1 | ca D1 | un fișier structurat care acoperă doar o subpopulație e 2 (parțial) | 100 × Σ / n | (1 + 0,5 + 0,5) = 1,5 / 6 → **25** |
-| **D3** Actualitate și regularitate | cât de repede și cât de regulat apar seriile naționale structurate | 0,5 × scorul întârzierii + 0,5 × regularitate | — | calculat doar dacă există cel puțin o serie structurată | ultimele 12 luni (întârziere), ultimele 24 de luni (regularitate) | scorul întârzierii: ≤ 30 de zile 1; ≤ 60 ⅔; ≤ 90 ⅓; > 90 0 (întârzierea mediană); regularitatea = perioade publicate / așteptate | 100 × (…) apoi **plafonat la D1** | mediana 14 zile → 1; 24/24 → 1; 100 → plafonat **66,7** |
-| **D4** Dezagregare | defalcările disponibile în datele naționale structurate | sex, vârstă (clase standard), cetățenie, localizare subnațională, dizabilitate: da 1, parțial 0,5, nu 0 | 5 | defalcarea se aplică populației | ca D1 | plus un semnal de protecție separat dacă celulele nenule sub 5 sunt publicate neprotejate | 100 × Σ / 5 | 1 + 0,5 + 0 + 0 + 0 → **30** (+ semnal) |
-| **D5** Metadate | poate un utilizator să citească cifra corect | populația acoperită; conceptul (flux/stoc) și unitatea; perioada de referință; producătorul; data publicării; licența; metoda/contactul | 7 | — | ca D1 | parțial dacă e declarat, dar incomplet sau ambiguu; o definiție declarată, dar greșită, e „nu” | 100 × Σ / 7 | 0 + 0,5 + 1 + 1 + 1 + 1 + 0 = 4,5 → **64,3** |
-| **D6** Coerență | pot cifrele naționale să fie reconciliate cu referința folosind informații publicate | puncte pe verificare: sub 2% 1; 2–5% 0,5; definiție nedocumentată 0,25; conflict de concept sau > 5% neexplicat 0 | verificări încrucișate (13) | conceptele aliniate întâi; perechile necomparabile nu sunt notate ca erori | anul fiecărei cifre | rotunjirea la 5 a valorilor întregi poate explica cel mult ±24 pe an (limită deterministă) | 100 × Σ / 13 | 6 / 13 → **46,2** |
-| **D7** Găsibilitate și acces | poate un utilizator să găsească și să deschidă datele pe rutele oficiale | pagina producătorului trimite la seturi; listare pe portal; publică institutul de statistică; calendar de publicare; acces stabil la site; acces stabil la portal | 6 | — | verificări repetate în timpul colectării | erori 502 intermitente → parțial; o singură încercare eșuată nu e niciodată codată 0 | 100 × Σ / 6 | 0 + 1 + 0,5 + 0 + 0,5 + 1 = 3 → **50** |
-
-**Indicatorii (stratul de lectură, v1):** I1 = media(D1, D7) = 58,4 · I2 = media(D2, D5, D6) = 45,2 · I3 = media(D3, D4) = 48,4.
-
-**Scorul v1:** media cu ponderi egale a celor 7 componente = **49,8** (regula fixată înainte de grupare; media celor 3 indicatori ar fi fost 50,7).
-
-**Categoriile (IncNav):** foarte scăzut < 25 · scăzut 25–49,9 · ridicat 50–74,9 · foarte ridicat ≥ 75.
-
-## 2b. Exemplul lucrat pe România în v2.2 (metoda curentă)
+## 2. Exemplul lucrat pe România
 
 Codurile vin din `analysis/v2/coduri_v2.json`, rezultatele din `analysis/v2/rezultate_v2.json` (ambele scrise de `metodologie_v2.py`). Codurile pe statistică sunt **extrase cu asistență AI** din fișierele arhivate, apoi codate orb de doi oameni (sarcina V din laborator) și adjudecate la sursă pe 8–9 decembrie 2026.
 
@@ -112,7 +90,7 @@ Codurile vin din `analysis/v2/coduri_v2.json`, rezultatele din `analysis/v2/rezu
 | **D7** | link 1 („Date deschise”, corectat după verificarea umană din 6 dec. 2026) · portal 1 · calendar 0 · site stabil 1 (adjudecat) · portal stabil 1 → 4 / 5 | **80,0** |
 
 **Indicatorii:** I1 = (75,0 + 80,0) / 2 = **77,5** · I2 = (18,8 + 66,7 + 33,3) / 3 = **39,6** · I3 = (33,7 + 15,0) / 2 = **24,4**.
-**Scorul v2.2:** (77,5 + 39,6 + 24,4) / 3 = **47,2**, „scăzut”. Rotunjirea e la o zecimală, jumătatea în sus, ca în `assets/js/team4-engine-v2.js`.
+**Scorul v2.2:** (77,5 + 39,6 + 24,4) / 3 = **47,2**, „scăzut”. Rotunjirea e la o zecimală, jumătatea în sus, ca în `assets/js/team4-engine-v2.js`. Fiecare componentă se rotunjește întâi, iar indicatorii se calculează din componentele rotunjite, așa că orice tabel poate fi refăcut de mână din valorile afișate. Din componentele nerotunjite, I3 ar fi 24,3 și scorul 47,1 (I1 și I2 rămân 77,5 și 39,6).
 **Incertitudinea:** interval Monte Carlo 90% 31,3–67,6; P(≥ 50) = 0,38. Limitele pentru cele șase necunoscute (licența la S1 și S6, întârzierea la S2 și S6, acoperirea la S1 și S2): 42,1 (necunoscut = 0) până la 55,4 (necunoscut = 1).
 
 ## 3. De ce a fost făcută fiecare alegere
@@ -129,16 +107,15 @@ Niciun prag de mai jos nu e calibrat empiric.
 | Alegere | Valoare | Clasă | Sursă sau motiv | Ce se întâmplă dacă se schimbă |
 |---|---|---|---|---|
 | scala | 0–100 | C | ODIN și SPI raportează pe 0–100 | nimic (rescalare liniară) |
-| categoriile | 25 / 50 / 75 | O | IncNav propune patru niveluri; pragurile egal distanțate sunt o convenție, nu un standard validat | v1: România stă pe 50: P(scor ≥ 47,5) = 0,67, P(≥ 52,5) = 0,38 (`audit_v2_rezultate.json` A5); v2.2: P(≥ 50) = 0,38 |
-| ponderi egale | 1/7 (v1); 1/3 pe indicator (v2) | C | nu există dovezi publicate pentru ponderi inegale; agregatele ODIN și SPI sunt medii neponderate | sensibilitate Dirichlet: v1 39,7–58,8; v2.2 31,3–67,6 |
-| cod parțial | 0,5 | O | mijlocul dintre absent și prezent; folosit doar cu dovezi de acoperire parțială | codarea ±0,25 explică circa 3% din varianța scorului (A5); în v2.2, 0,01 (Sobol) |
-| plafonul de acoperire (v1) | D3 ≤ D1 | S (adaptat) | ODIN, metadatele ODD 17.18.1, p. 2 și p. 4: elementele 2–5 „cannot score higher … than coverage element 1 … to prevent inflated coverage scores based on the publication of just a few indicators”; l-am aplicat actualității | fără plafon 54,6 (ridicat); în v2 plafonul nu mai e necesar, pentru că D3 e pe statistică |
-| pragurile de întârziere | v1: 30 / 60 / 90 de zile; v2.2: D, 2D, 3D | O | o, două, trei perioade de raportare; nu e un standard publicat | ±5 zile: 0% din varianță (Sobol v2.2) |
+| categoriile | 25 / 50 / 75 | O | IncNav propune patru niveluri; pragurile egal distanțate sunt o convenție, nu un standard validat | România: P(≥ 50) = 0,38 |
+| ponderi egale | 1/3 pe indicator | C | nu există dovezi publicate pentru ponderi inegale; agregatele ODIN și SPI sunt medii neponderate | sensibilitate Dirichlet: 31,3–67,6 |
+| cod parțial | 0,5 | O | mijlocul dintre absent și prezent; folosit doar cu dovezi de acoperire parțială | efect total Sobol 0,01 |
+| pragurile de întârziere | D, 2D, 3D (D = 30 lunar, 45 trimestrial, 90 anual) | O | o, două, trei perioade de raportare; nu e un standard publicat | ±5 zile: 0% din varianță (Sobol) |
 | fereastra | 24 de luni (regularitate), 12 luni (întârziere) | O | două cicluri anuale complete; comportamentul recent | scorul întârzierii pe publicare 97,2 în loc de 100 (variantele D3 din audit) |
 | toleranța de coerență | 2% / 5% | J | mai largă decât eroarea de rotunjire pentru totalurile anuale (≤ ±24 la ≥ 1.000) | azilul 2024 (+2,8%) trece între 0,5 și 0 |
-| trierea celulelor mici | celule nenule < 5 | C | o regulă de triere obișnuită în controlul dezvăluirii; nu e un prag universal | e un semnal, nu face parte din scor; în v2.2 e un risc contextual cu 4 factori |
+| trierea celulelor mici | celule nenule < 5 | C | o regulă de triere obișnuită în controlul dezvăluirii; nu e un prag universal | e un semnal, nu face parte din scor |
 | concentrarea Dirichlet | α = 1 | C | uniformă pe vectorii de ponderi; se raportează și α = 0,5, 2, 5, 20 | abaterea standard a scorului de la 7,6 (α = 0,5) la 1,4 (α = 20); media neschimbată |
-| încrederea în categorie | niciuna | — | proiectul nu folosește **niciun** prag de încredere: raportează direct P(scor ≥ 50) și numește categoria „la limită” când e cazul | un prag fix, de exemplu 0,8, ar schimba doar eticheta; nu e folosit |
+| încrederea în categorie | niciuna | — | proiectul nu folosește **niciun** prag de încredere: raportează direct P(scor ≥ 50) (România: 0,38, „scăzut”) | un prag fix, de exemplu 0,8, ar schimba doar eticheta; nu e folosit |
 
 ## 4. Corespondența conceptuală (surse primare, arhivate)
 
@@ -154,7 +131,7 @@ Background paper (p. 2) definește dimensiunea ca „timely, accessible, documen
 |---|---|---|---|---|---|---|---|---|
 | D1 | „Can users find statistics … ?” | indicatorul 1: „publicly available online through national statistical portals or official publications” | IROSS §338 (p. 108): publicarea online a statisticilor la intervale regulate | elementul de acoperire 1 | pilonul 2 (servicii de date) | 7.2–7.3 | — | acoperirea numărată pe populațiile EGRISS, nu pe numărul de seturi |
 | D2 | „accessible and open format” | indicatorul 2: „machine-readable formats with appropriate metadata” | IROSS §338 | elementele de deschidere | pilonul 2 | 7.2 | — | un fișier care acoperă o subpopulație nu e creditat ca complet |
-| D3 | „How often are the statistics updated?” | publicarea „timely” (p. 2) | IROSS §338 „at regular intervals” | elementele de acoperire 2–3 (timp); regula plafonului | pilonul 2 | 7.3 | — | v1: plafonat la disponibilitate, ca o serie rapidă să nu umfle scorul |
+| D3 | „How often are the statistics updated?” | publicarea „timely” (p. 2) | IROSS §338 „at regular intervals” | elementele de acoperire 2–3 (timp) | pilonul 2 | 7.3 | — | cu numitorul fixat la 6, D3 nu poate depăși D1, deci o serie rapidă nu poate umfla scorul |
 | D4 | „To what degree the data can be disaggregated (population type, age, sex, disability, geography)” | „appropriately disaggregated” | IRRS: dezagregare pe sex și vârstă (p. 16) | elementele de acoperire 4–5 (geografie) | pilonul 3 | 7.2 | semnalul de protecție („confidentiality-protected release”, Background p. 2) | dizabilitatea și tipul de populație obligatorii |
 | D5 | (implicit: interpretarea corectă) | indicatorul 2: „appropriate metadata” | IROSS §338 „detailed accompanying metadata” | deschidere: metadate | pilonul 2 | 7.2, 7.5 | rotunjirea și suprimarea trebuie documentate | definiția populației e verificată față de cifră (subpopulație nedocumentată) |
 | D6 | — (original) | — | conceptele IRRS/IROSS (stoc vs flux) | — | — | (calitate, nu un subproces GSBPM 7) | limita de rotunjire | detectează conflictele „stoc” vs „cumulat” și domeniul nedocumentat; **contribuție originală** |
@@ -165,13 +142,16 @@ PARIS21 e relevant pentru lectura despre finanțare (ODD 17.18.3) din documentul
 ## 5. Granițele cu celelalte dimensiuni IncNav (arbore de decizie)
 
 ```
+Statistica identifică o populație EGRISS după statut (nu după cetățenie sau țara nașterii)?
+├─ nu ──────────────────────────────────────────► în afara domeniului; dacă statisticile generale pot identifica statutul ține de Data Production
+└─ da
 Există dovezi că statistica e colectată sau compilată?
 ├─ nu / necunoscut ─────────────────────────────► Data Production (D1 nu se penalizează de două ori; se notează „neprodus” sau „necunoscut”)
 └─ da
    E publicată de un canal național?
    ├─ nu ────────────────────────────────────► D1 = 0 pentru această statistică (Dissemination)      ex. S3, cererile în curs: trimise la Eurostat, nepublicate național
    └─ da
-      E citibilă de mașină și completă?          nu → D2 parțial/0 (v2.2: × acoperire)             ex. deciziile doar în PDF-ul Evaluării IGI 2024
+      E citibilă de mașină și completă?          nu → D2 parțial/0 (× acoperire)                   ex. deciziile doar în PDF-ul Evaluării IGI 2024
       Poate fi găsită pe rutele oficiale?        nu → D7                                           ex. niciun calendar pentru fișierele IGI de pe data.gov.ro   
       Sunt declarate populația și conceptul?     nu → D5                                           ex. foaia de azil nu spune „doar cetățeni ucraineni”
       Se reconciliază cu referința?              nu → D6 (după verificarea comparabilității)       ex. totalul de azil 2024 +67 față de Eurostat
@@ -179,23 +159,17 @@ Există dovezi că statistica e colectată sau compilată?
       Au fost implicate persoanele strămutate?   → Meaningful Participation                        ex. parteneriate cu RLO (consultare, nu influență)
 ```
 
-**Dubla numărare (raționamentul v1, înlocuit în v2).** În v1, un singur eșec putea afecta două componente când strica două sarcini diferite ale utilizatorului. Exemplu: subpopulația nedocumentată din foaia de azil scădea D2 (fișierul e parțial, deci nu poate fi folosit ca total) și D5 (definiția lipsește, deci utilizatorul nu știe că e parțial).
-
-**În v2 și v2.2 regula e „un defect, o componentă”:**
+**Dubla numărare.** Regula e „un defect, o componentă”:
 - partea de populație lipsă intră ca acoperire, adică disponibilitate (D1–D4, cu structura ierarhică);
 - eticheta lipsă intră doar în D5;
 - tabelul de corespondență defect → componentă e în `AUDIT_METODOLOGIC_V2.md` §2.1.
 
 ## 6. Limitele codebook-ului
 
-- **L1 Dovezi lipsă:**
-  - în v1, „necunoscut” și „temporar inaccesibil” se înregistrau și se notau după reîncercări;
-  - **limitele sunt acum calculate** (`pages/audit.html`, blocul `Limite_L1`): fiecare element codat parțial doar pentru că accesul a eșuat ia „nu” (limita de jos) și „da” (limita de sus);
-  - limitele v1: România (site-ul IGI, erori 502 intermitente) **48,7 – 49,8 – 51,0**; pilotul Bulgariei (portal 403) 52,2 – 53,4 – 54,6;
-  - în v2.2, necunoscutele iau 0,5, cu limitele 0 și 1: România 42,1–55,4.
+- **L1 Dovezi lipsă:** „necunoscut” și „temporar inaccesibil” se înregistrează și se notează după reîncercări. Necunoscutele iau 0,5, cu limitele 0 și 1 raportate: România 42,1–55,4.
 - **L2 Suprimarea justificată:**
   - există acum un cod separat, **„protected”**: o defalcare publicată cu celule suprimate după o regulă documentată se numără „da”, deci protecția nu e penalizată niciodată;
   - în codarea României, nicio defalcare nu e parțială din cauza suprimării (vârsta e parțială pentru că clasele nu sunt standard), deci scorul nu se schimbă;
   - un test din `pages/audit.html` și unul din `tests/test_v2_proprietati.py` verifică regula.
-- **L3 Judecata:** codurile parțiale și toleranțele D6 implică judecată; fiabilitatea între doi codori umani orbi: sarcina E 71,4% (κ 0,65), sarcina V 55,6% (κ 0,50), sarcina P 56,0% (κ 0,49); dezacordurile sunt în adjudecare.
-- **L4 O singură țară:** codebook-ul a fost aplicat complet doar României; analiza pe 31 de țări e o triere automată pe portal, iar Bulgaria și Polonia sunt piloți, cu coduri verificate orb de doi oameni și adjudecate.
+- **L3 Judecata:** codurile parțiale și toleranțele D6 implică judecată; fiabilitatea între doi codori umani orbi: sarcina E 71,4% (κ 0,65), sarcina V 55,6% (κ 0,50), sarcina P 56,0% (κ 0,49); toate dezacordurile au fost adjudecate la sursă pe 8–9 dec. 2026 de doi profesori ai Universității din București.
+- **L4 Trei țări din UE:** codebook-ul a fost aplicat complet României, Bulgariei și Poloniei, toate din UE; în afara UE s-au făcut doar căutări pe portaluri, iar analiza pe 31 de țări e o triere automată pe portal.

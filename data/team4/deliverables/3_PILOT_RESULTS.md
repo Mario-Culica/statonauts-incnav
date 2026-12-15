@@ -17,7 +17,7 @@ We tested all three together rather than one, because a design is only useful if
 
 ## 2. Data sources and evidence
 
-**Period.** Evidence collected 24–30 November 2026, sources checked again on 3 December 2026, codes coded blind by two team members and their disagreements adjudicated at source on 8–9 December 2026 by two professors from the University of Bucharest (Marian Necula, formerly at INS, and Viorel Mihăilă). The result describes the system at that extraction date.
+**Period.** Evidence collected 24–30 November 2026, sources checked again on 3 December 2026, the codes re-coded blind by two team members, and their disagreements adjudicated at source on 8–9 December 2026 by two professors from the University of Bucharest (Marian Necula, formerly at INS, and Viorel Mihăilă). The result describes the system at that extraction date.
 
 **Coverage.** Only the national channels earn points:
 
@@ -46,7 +46,7 @@ Eurostat and UNHCR are used only as references, to check national figures and fo
 | **I3** | **24.4** | mean of D3 and D4 |
 | **Score** | **47.2** | (77.5 + 39.6 + 24.4) / 3 |
 
-The three indicators weigh the same. An unpublished statistic scores 0 on every element, so the denominator is always 6 and publishing more can never lower the score. A release gets credit only for the share of the population it covers.
+An unpublished statistic scores 0 on every element, so the denominator is always 6 and publishing more can never lower the score. A release gets credit only for the share of the population it covers.
 
 **Why the score is low.** Five of six statistics exist nationally in some form, so availability is good. Almost everything after that is weak. The open asylum file counts Ukrainian applicants only (1,122 of 2,915, or 38.5%) and does not say so. The 38.5% is our own finding: the code for S1's coverage stays “unknown” because the release itself does not state what it covers. With our estimates instead of “unknown”, the score is 48.4, in the same band. The temporary-protection file counts permits issued, not the people currently protected. Decisions appear only in a yearly PDF. On paper these files look good, but they earn little because they cover only part of the population.
 
@@ -67,14 +67,16 @@ The three indicators weigh the same. An unpublished statistic scores 0 on every 
 
 **Easy to find:** the monthly IGI files, which are listed on data.gov.ro and linked from the IGI statistics page. **Hard to find:** decisions and the temporary-protection stock, which sit inside a PDF report, and the IGI statistics page, which is more than 3 clicks from the IGI home page. **Gaps:** pending cases are not published nationally at all, and there is no release calendar.
 
-The method itself was feasible: everything is public and needs no login, and one coder needed about 2.5–4 hours for a first coding of each country in the Bulgaria and Poland pilots; a second person then codes it blind and the differences are settled at source, which takes longer.
+The method itself was feasible: everything is public and needs no login, and one coder needed about 2.5–4 hours for a first coding of each country in the Bulgaria and Poland pilots. A second person then coded it blind and the differences were settled at source, which took longer.
 
 ## 5. Limitations and confidence
 
-- **Weights.** About 80% of the variation in Romania's score comes from how the three indicators are weighted (Sobol total index 0.81). This is a normative choice, not a question of evidence.
-- **Unknown codes.** Six codes could not be settled from the evidence (licence of S1 and S6, release lag of S2 and S6, coverage of S1 and S2). They count as 0.5; at 0 or 1 the score would move between 42.1 and 55.4. INS could settle two of them by confirming the release date and licence of TEMPO matrix POP105B.
-- **Coding.** The per-statistic codes were extracted with AI assistance, then coded blind by two team members; their disagreements were adjudicated at source by two University of Bucharest professors from outside the team. Codes on which the two coders agreed were not re-checked from outside. Agreement between the two people was moderate (κ 0.50), so the exact value should be read with caution.
-- **Data.** Eurostat figures are rounded and may be revised, so the result holds at the extraction date.
-- **Selection.** The six core statistics are our selection, informed by IRRS and IROSS; EGRISS publishes no official list. An EGRISS or UNHCR statistician should review it.
+- **Access to sources.** When the sources were first downloaded (23–24 November 2026), the IGI website returned HTTP 502 for about 15 minutes (files retrieved on retry), and the official INS TEMPO address did not respond, so its values were read by hand at port 8077. Eight context sources refused automated access; none feeds the score. A failed access is never coded 0.
+- **Unknown codes.** Six codes stay unknown: licence of S1 and S6, release lag of S2 and S6, coverage of S1 and S2. The two for S6 follow from the TEMPO problem; the other four, from releases that do not state them. At 0.5 they give 47.2; at 0 or 1, 42.1 or 55.4.
+- **Weights.** Romania's indicators are far apart (77.5, 39.6, 24.4), so the weights explain about 80% of the spread in the simulations (Sobol total index 0.81). We weight them equally, so that no question counts more because it has more components.
+- **Coding.** Codes were extracted with AI assistance, coded blind by two team members (κ 0.50, moderate) and their disagreements adjudicated at source by two University of Bucharest professors; codes on which the coders agreed were not re-checked from outside. Ideally the coding would be done or reviewed by UNHCR or EGRISS specialists.
+- **A snapshot.** The codes describe the sources on 24–30 November 2026, and the sources change without notice: the IGI asylum sheet followed the full total only in July–August 2026. Eurostat rounds its figures to 5 and revises them.
+- **Reproducible, but restrictive.** The rules are deterministic, so the same coding sheet always gives the same score, but only for a snapshot coded by hand. Automating the coding for many countries would make the codes probabilistic, to be reported with error rates.
+- **Selection.** The six statistics are our selection, informed by IRRS and IROSS and made in close consultation with the same two professors; EGRISS publishes no official list, so an EGRISS or UNHCR statistician should still review it.
 
-**Our confidence.** Across 20,000 simulations that vary these choices, the score falls in 31.3–67.6 in 90% of runs and stays below 50 in about 62% of them (P(score ≥ 50) = 0.38). Two stricter ways of averaging also keep Romania “low” (42.1 and 36.6). We are fairly confident that Romania is in the low band, but not certain. This is an exploratory test of the method, not an official IncNav assessment of Romania.
+**Our confidence.** Across 20,000 simulations that vary these choices, the score falls in 31.3–67.6 in 90% of runs and stays below 50 in about 62% of them (P(score ≥ 50) = 0.38). We are fairly confident that Romania is in the low band, but not certain. This is an exploratory test of the method, not an official IncNav assessment of Romania.

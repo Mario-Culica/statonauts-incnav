@@ -1,6 +1,6 @@
 # Indicator codebook · IncNav Data Dissemination · Statonauts
 
-Version 28.11.2026. Written so that two analysts can code a country independently. The blank coding sheet is `recodare/fisa_recodare_D1-D7.csv`; the blind coding interface is `validare/` (Human Validation Lab, task E). Romania values come from `data/team4/analysis/out/results.json` and `assets/js/team4-engine.js` (identical, checked by `pages/audit.html`).
+Version 28.11.2026, brought up to date on 10.12.2026 (method v2.2). Written so that two analysts can code a country independently. The blank coding sheet is `analysis/v2/coding_sheet_v2_blank.csv`; the blind coding interface is `validare/` (Human Validation Lab, tasks E and V). Romania values come from `analysis/v2/rezultate_v2.json`, written by `analysis/v2/metodologie_v2.py`; `assets/js/team4-engine-v2.js` gives identical results.
 
 ## 0. Scoring rules
 
@@ -8,7 +8,7 @@ Rule: **one defect, one component.** Denominator for D1–D4: the 6 applicable s
 
 **Coverage rule.** Each statistic may carry `cov`, the share of its population that the structured release covers, and a separate full-population release `full` (for example a PDF press release). The credit on property k is max(cov × q_k(structured), q_k(full)). D1 = Σ max(cov, 1 if a full release exists) / 6. Romania: S1 cov unknown (the CA sheet does not state whom it covers; we measured 1,122 of 2,915 applications, 38.5%); S5 cov = 0 (the PT sheet counts permits, not the stock).
 
-**Coding rule for coverage, licence and release date (adjudication of 8 Dec 2026).** A code records what the release itself, its metadata page or its catalogue entry establishes. A share we estimate ourselves, by comparing a file with Eurostat, is a finding, not a code: the Romanian asylum file holds 1,122 of 2,915 applications (38.5%, Nov 2024–Oct 2026; 37 of 1,185, 3.1%, in 2025), Ukrainians only, but it does not say whom it covers, so its coverage is coded unknown (0.5, bounds 0–1). The same holds for the S1 licence (the catalogue and the file page disagree) and for the S2 release date and regularity (the PDF's creation date is not a publication date). With our own estimates instead (S1 coverage 0.385 and an open licence; S2 full coverage, about 105 days, 1 of 8 quarters) Romania scores 48.4; each change alone gives 46.8–49.2. The category does not change.
+**Coding rule for coverage, licence and release date (adjudication of 8–9 Dec 2026).** A code records what the release itself, its metadata page or its catalogue entry establishes. A share we estimate ourselves, by comparing a file with Eurostat, is a finding, not a code: the Romanian asylum file holds 1,122 of 2,915 applications (38.5%, Nov 2024–Oct 2026; 37 of 1,185, 3.1%, in 2025), Ukrainians only, but it does not say whom it covers, so its coverage is coded unknown (0.5, bounds 0–1). The same holds for the S1 licence (the catalogue and the file page disagree) and for the S2 release date and regularity (the PDF's creation date is not a publication date). With our own estimates instead (S1 coverage 0.385 and an open licence; S2 full coverage, about 105 days, 1 of 8 quarters) Romania scores 48.4; each change alone gives 46.8–49.2. The category does not change.
 
 **Timeliness thresholds.** Lag thresholds are 1, 2 and 3 base delays D, where D = 30 days for monthly, 45 for quarterly and 90 for annual statistics. Outside the EU the required periodicity comes from the national statistical programme; if it sets none, it is annual.
 
@@ -19,13 +19,13 @@ Rule: **one defect, one component.** Denominator for D1–D4: the 6 applicable s
 | D1 | Σ coverage of the national release (a full-population release counts 1; unknown 0.5) / 6 | coverage 0–1 per statistic |
 | D2 | Σ (format + licence) / 2 / 6 | format: 1 structured (CSV, XLSX, API), 0 PDF or web text; licence: 1 open licence declared, 0 none (“Copyright” = 0) |
 | D3 | Σ (0.5 × lag + 0.5 × regularity) / 6 | lag: ≤D days 1, ≤2D ⅔, ≤3D ⅓, else 0 (D = 30 monthly, 45 quarterly, 90 annual); regularity: share of required periods (Eurostat: S1, S3, S5 monthly; S2 quarterly; S4, S6 annual) with a national release, Nov 2024–Oct 2026; no release in the window = 0 |
-| D4 | Σ (applicable breakdowns published / applicable breakdowns) / 6 | yes 1, partial 0.5 (non-standard age classes), no 0, not applicable (citizenship for stateless persons and Ukraine-only temporary protection) |
+| D4 | Σ (applicable breakdowns published / applicable breakdowns) / 6 | yes 1, partial 0.5 (non-standard age classes), no 0, not applicable (citizenship for stateless persons; for temporary protection, citizenship was adjudicated as applicable) |
 | D5 | 6 elements / 6 | 1 present and correct, 0.5 partial, 0 missing or wrong |
 | D6 | Σ points / 6 fixed core slots (S1, S2, S5 × 2024, 2025) | ≤2% = 1, ≤5% = 0.5, else 0; national figure not published or concept not comparable = 0; slot not checked by us = unknown (0.5, with bounds); duplicates counted once |
 | D7 | 5 elements / 5 | yes 1, partial 0.5, no 0 |
 | Score | mean of I1 (D1, D7), I2 (D2, D5, D6), I3 (D3, D4) | — |
 
-Codes: `analysis/v2/coduri_v2.json`. Scripts: `analysis/v2/metodologie_v2.py` and `assets/js/team4-engine-v2.js`, with identical results. Human verification: lab task V (96 items).
+Codes: `analysis/v2/coduri_v2.json`. Scripts: `analysis/v2/metodologie_v2.py` and `assets/js/team4-engine-v2.js`, with identical results. Human verification: lab task V (108 items).
 
 ## 1. Unit, population and scope
 
@@ -101,7 +101,7 @@ The Background paper (p. 2) defines the dimension as “timely, accessible, docu
 |---|---|---|---|---|---|---|---|---|
 | D1 | “Can users find statistics … ?” | indicator 1: “publicly available online through national statistical portals or official publications” | IROSS §338 (p. 108): publish statistics online at regular intervals | coverage element 1 | pillar 2 (data services) | 7.2–7.3 | — | coverage counted on EGRISS populations, not on dataset counts |
 | D2 | “accessible and open format” | indicator 2: “machine-readable formats with appropriate metadata” | IROSS §338 | openness elements | pillar 2 | 7.2 | — | a file covering a subpopulation is not credited as complete |
-| D3 | “How often are the statistics updated?” | “timely” release (p. 2) | IROSS §338 “at regular intervals” | coverage elements 2–3 (time); cap rule | pillar 2 | 7.3 | — | capped at availability so that one fast series does not inflate the score |
+| D3 | “How often are the statistics updated?” | “timely” release (p. 2) | IROSS §338 “at regular intervals” | coverage elements 2–3 (time) | pillar 2 | 7.3 | — | with the denominator fixed at 6, D3 cannot exceed D1, so one fast series cannot inflate the score |
 | D4 | “To what degree the data can be disaggregated (population type, age, sex, disability, geography)” | “appropriately disaggregated” | IRRS: disaggregation by sex and age (p. 16) | coverage elements 4–5 (geography) | pillar 3 | 7.2 | do-no-harm flag (“confidentiality-protected release”, Background p. 2) | disability and population type required |
 | D5 | (implicit: correct interpretation) | indicator 2: “appropriate metadata” | IROSS §338 “detailed accompanying metadata” | openness: metadata | pillar 2 | 7.2, 7.5 | rounding and suppression must be documented | the population definition is checked against the number (undocumented subpopulation) |
 | D6 | — (original) | — | IRRS/IROSS concepts (stock vs flow) | — | — | (quality, not a GSBPM 7 sub-process) | rounding bound | detects “stock” vs “cumulative” conflicts and undocumented scope; **original contribution** |
@@ -129,11 +129,14 @@ Is there evidence that the statistic is collected or compiled?
       Were displaced persons involved?          → Meaningful Participation                          e.g. RLO partnerships (consultation, not influence)
 ```
 
-**Double counting:** one underlying failure can affect two components only when it damages two distinct user tasks. Example: the undocumented subpopulation in the asylum sheet lowers D2 (the file is partial, so a user cannot use it as a total) and D5 (the definition is missing, so a user cannot know it is partial). Fixing the definition (D5) does not make the file complete (D2), so the two are not redundant. D1 is not lowered by the same failure (the statistic is available).
+**Double counting.** The rule is “one defect, one component”:
+- the missing part of the population enters as coverage, that is availability (D1–D4, through the credit rule);
+- the missing label enters only D5;
+- the defect → component table is in `METHODOLOGY_AUDIT_V2.md` §2.1.
 
 ## 6. Limitations of the codebook
 
 - **L1 Missing evidence:** “unknown” and “temporarily inaccessible” are recorded and scored after retries. Unknowns take 0.5, with the bounds 0 and 1 reported: Romania 42.1–55.4.
 - **L2 Justified suppression:** a separate code **“protected”** now exists (`assets/js/team4-engine.js`): a breakdown published with cells suppressed under a documented rule counts as “yes”, so protection is never penalised. In the Romania coding no breakdown is partial because of suppression (age is partial because the classes are not standard), so the score does not change; a test in `pages/audit.html` checks the rule.
-- **L3 Judgement:** partial codes and D6 tolerances involve judgement; inter-rater reliability for D1–D7 (task E, 6 Dec 2026, one person vs the AI-assisted codes): 71% agreement, κ 0.63; between two blind human coders: task E 71.4% (κ 0.65), task V 55.6% (κ 0.50), task P 56.0% (κ 0.49); disagreements under adjudication.
-- **L4 One country:** the codebook has been applied fully to Romania only; the 31-country analysis is an automated portal screening.
+- **L3 Judgement:** partial codes and D6 tolerances involve judgement; inter-rater reliability for D1–D7 (task E, 6 Dec 2026, one person vs the AI-assisted codes): 71% agreement, κ 0.63; between two blind human coders: task E 71.4% (κ 0.65), task V 55.6% (κ 0.50), task P 56.0% (κ 0.49); every disagreement was adjudicated at source on 8–9 Dec 2026 by two University of Bucharest professors.
+- **L4 Three EU countries:** the codebook has been applied fully to Romania, Bulgaria and Poland, all in the EU; outside the EU only portal searches were run, and the 31-country analysis is an automated portal screening.

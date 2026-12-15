@@ -42,6 +42,14 @@ body.report{font:11pt/1.48 'Times New Roman',Times,serif;max-width:none;page:rep
 .report th,.report td{padding-top:1.8pt;padding-bottom:1.8pt}
 .report pre{margin:6pt 0 12pt}
 .report pre code{font-size:7.8pt}
+/* the dimension card and the rationale must each fit on one A4 page */
+body.onepage{font-size:8.7pt;line-height:1.27}
+body.onepage h1{font-size:12pt;margin:0 0 5pt}
+body.onepage h2{font-size:10pt;margin:6pt 0 2pt}
+body.onepage p{margin:0 0 3.5pt}
+body.onepage li{margin:0 0 1pt}
+body.onepage table{font-size:7.9pt;margin:3pt 0 6pt}
+body.onepage code{font-size:7.6pt}
 #err{color:#B4361B}
 </style></head><body>
 <main id="doc">Loading…</main>
@@ -50,7 +58,7 @@ body.report{font:11pt/1.48 'Times New Roman',Times,serif;max-width:none;page:rep
   var p=new URLSearchParams(location.search).get('doc')||'1_DIMENSION_CARD.md';
   if(!/^(ro\/)?[\w.-]+\.md$/.test(p)){document.getElementById('doc').innerHTML='<p id="err">Invalid document name.</p>';return;}
   fetch(p).then(function(r){if(!r.ok)throw new Error(r.status);return r.text();}).then(function(t){
-    if(!/^(ro\/)?([12]_|DATA_USE_CARD)/.test(p))document.body.className='report';document.getElementById('doc').innerHTML=marked.parse(t);document.title=p.replace(/^ro\//,'').replace('.md','')+' · Statonauts';document.body.setAttribute('data-ready','1');
+    if(!/^(ro\/)?([12]_|DATA_USE_CARD)/.test(p))document.body.className='report';if(/^(ro\/)?[12]_/.test(p))document.body.className='onepage';document.getElementById('doc').innerHTML=marked.parse(t);document.title=p.replace(/^ro\//,'').replace('.md','')+' · Statonauts';document.body.setAttribute('data-ready','1');
   }).catch(function(e){document.getElementById('doc').innerHTML='<p id="err">Could not load '+p+' ('+e.message+').</p>';});
 })();
 </script>

@@ -154,9 +154,9 @@ Pentru fiecare statistică publicată, codați cele cinci dezagregări: `yes` sa
 
 ### Pasul 8: metadatele și găsirea (D5, D7)
 
-Completați șase rânduri `metadata`: populația acoperită, conceptul (flux sau stoc), perioada de referință, producătorul, data publicării și metoda. Fiecare e `yes` doar dacă e prezent **și corect**, `partial`, sau `no` dacă lipsește sau e greșit. Verificarea corectitudinii cere o referință: elementul despre populație e „no” în România pentru că fișierul deschis acoperă tăcut doar ucrainenii, iar conceptul e „partial” pentru că o numărătoare cumulativă e prezentată ca număr de beneficiari. **D5** = 100 × media celor 6 coduri. România: 58,3.
+Completați șase rânduri `metadata`: populația acoperită, conceptul (flux sau stoc), perioada de referință, producătorul, data publicării și metoda. Fiecare e `yes` doar dacă e prezent **și corect**, `partial`, sau `no` dacă lipsește sau e greșit. Verificarea corectitudinii cere o referință: în România, după adjudecarea umană, atât populația, cât și conceptul sunt „partial”: fișierul deschis acoperă tăcut doar ucrainenii, iar o numărătoare cumulativă e prezentată ca număr de beneficiari. **D5** = 100 × media celor 6 coduri. România: 66,7.
 
-Apoi completați cinci rânduri `findability`: pagina de statistici a producătorului trimite la seturile de date; seturile sunt listate pe portalul național; e anunțat un calendar de publicare; site-ul producătorului răspunde la verificări repetate; portalul răspunde la verificări repetate. Notați starea HTTP și ora exactă pentru fiecare acces eșuat. **D7** = 100 × media celor 5 coduri. România: 70,0, pentru că pagina IGI trimite la seturile sale și acestea sunt listate pe portal, dar nu există calendar, iar site-ul IGI a răspuns doar la reîncercare.
+Apoi completați cinci rânduri `findability`: pagina de statistici a producătorului trimite la seturile de date; seturile sunt listate pe portalul național; e anunțat un calendar de publicare; site-ul producătorului răspunde la verificări repetate; portalul răspunde la verificări repetate. Notați starea HTTP și ora exactă pentru fiecare acces eșuat. **D7** = 100 × media celor 5 coduri. România: 80,0, pentru că pagina IGI trimite la seturile sale, acestea sunt listate pe portal și ambele site-uri au răspuns la verificări repetate (site-ul IGI după o reîncercare), dar nu există calendar de publicare.
 
 Pașii 7 și 8 durează împreună circa 20 de minute.
 
@@ -215,6 +215,8 @@ Pentru că s-au rulat opt teste, corecția Holm se aplică întregii familii (H1
 ## E. Limite cunoscute pentru replicare
 
 Eurostat își revizuiește datele, deci valorile pot diferi de ale noastre după 24.11.2026. Unele site-uri naționale blochează accesul automat (403/502); notați fiecare eșec cu ora exactă și reîncercați din browser. Codurile parțiale și corectitudinea metadatelor cer judecată, deci folosiți doi codori și raportați κ.
+
+**Reproductibil, dar restrictiv.** Aceeași foaie de codare dă mereu același scor, pentru că regulile sunt deterministe și dovezile arhivate, dar doar pentru un instantaneu codat manual. Dacă automatizați codarea pentru multe țări sau actualizări dese (scraping, un model AI), codurile devin probabiliste: măsurați rata de eroare pe un eșantion codat de oameni și raportați-o cu scorul. Ideal, unul dintre coderi e specialist UNHCR sau de statistică oficială.
 
 Fluxul complet cu date brute a fost testat pe Windows 11 cu Python 3.12. Tot ce nu are nevoie de date brute rulează în CI pe Linux (Python 3.9 și 3.12, Node, Chromium) și a fost rulat și pe macOS (Python 3.9); vezi `RAPORT_REPRODUCTIBILITATE.md`. Fluxul nu a fost încă reprodus de o persoană din afara echipei.
 

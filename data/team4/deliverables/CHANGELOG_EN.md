@@ -2,9 +2,34 @@
 
 *English translation of `CHANGELOG.md`. Each entry describes the state at its date: scores in older entries (for example v1 49.8, v2 45.7, v2.1 43.7) are historical. The current method is v2.2: Romania 47.2, after the source check of 3 December, the human check of 6 December and the full human adjudication of 8–9 December 2026.*
 
+## 2026-12-10 · Pitch PDF restored
+- `submission/Statonauts_Pitch.pdf` is back (22 slides, with the new limitations slide), next to the one-file HTML pitch.
+
+## 2026-12-10 · One pitch only
+- `submission/Statonauts_Pitch.pdf` removed: the pitch is the 10-minute deck (`deck/pitch-10min/`), sent as one file, `submission/Statonauts_Pitch_interactive.html`.
+
+## 2026-12-10 · Bibliography; codebook brought up to v2.2 (no score changed)
+- New `6_BIBLIOGRAPHY.md` (Romanian: `ro/6_BIBLIOGRAFIE.md`), printed as `submission/Statonauts_Bibliography.pdf`: organiser materials, EGRISS standards, comparative indices, legal acts, statistical methods, and the data sources for Romania, the reference channels and Bulgaria and Poland. Only works cited in the documents are listed.
+- The Romanian codebook described method v1; it now matches the English one (v2.2, Romania 47.2). The English codebook's file paths, double-counting rule and task V size (108 items) corrected.
+
+## 2026-12-10 · Final review: inconsistencies fixed, one font in every PDF (no score changed)
+- Each submitted document was read against the adjudicated codes and the results file. Fixed: the replication guide's worked examples (D5 66.7, D7 80.0, not 58.3 and 70.0), the full analysis's D5 population code (partial) and IGI site stability (stable after retry), the Sobol shares by country (0.81 Romania, 0.75 Poland; for Bulgaria the unknown codes, 0.74) and the rank of the choice of statistics (third, about 6%), the bonus count of AMIF claims with a source (1 of 8), and the dates (adjudication 8–9 Dec; access errors at the first download, 23–24 Nov). Romanian versions fixed the same way.
+- Every PDF is printed through `print.html` in one face (Times New Roman; Consolas for code); the card and the rationale stay on one page; the process figure uses the document face; the complete project book is rebuilt. `data/provenance.json` updated for the five edited documents.
+
 ## 2026-12-10 · The pitch as one file that opens without a server; README brought up to date (no figure changed)
 - `submission/Statonauts_Pitch_interactive.html` (18.5 MB) is the 10-minute pitch as a single file: every script, stylesheet, image and the demo video are inside it, so it opens with a double-click on any laptop, with the animations, and can be sent as an attachment. Built by `scripts/build_pitch_offline.py` from `deck/pitch-10min/`. Checked from disk (file://) in Edge: 22 slides, animations, the 3D background and the video load; the three GSAP warnings are the same as in the served version. Only the web fonts and the live-app windows (key D, which now open the published site) need the internet.
 - README: the raw data are now described as published (GitHub Release `date-brute-2026-11-24`), the provenance note says 66 of the 93 files differ from the archive (it said 13), the Bulgaria–Poland line names who adjudicated, and the one-file pitch is listed. `JURY_START.md` and `submission/README.md` point to the one-file pitch; `JURY_START.md` has a row for who checked the coding by hand.
+
+## 2026-12-10 · Limitations made concrete: access to sources, reproducibility, who should annotate (no score changed)
+- Every limitations list now carries the same three real limits: (1) access to sources: during collection the IGI website returned HTTP 502, the official INS TEMPO address did not respond (values read by hand at port 8077, hence two unknown S6 codes) and eight context sources refused automated access; a failed access is never coded 0; (2) reproducible, but restrictive: the rules are deterministic, so the same coding sheet always gives the same score, but only for an archived snapshot coded by hand; automating the coding for many countries would make the codes probabilistic, to be reported with error rates; (3) annotation: ideally done or reviewed by UNHCR or EGRISS specialists.
+- Updated: dimension card (shortened elsewhere to stay one page at the same size), methodological rationale, 3-page pilot report (still 3 pages), full analysis §12, replication guide §E, README, the Analysis page, the Romanian card, full analysis and replication guide, and the pitch limitations slide (new tiles “502” and “1 sheet”; the speech and speaking guide follow). PDFs and the pitch PDF rebuilt.
+
+## 2026-12-10 · Limitations rewritten with what actually happened during collection (no score changed)
+- 3-page pilot report §5 and full analysis §12: new “Access to sources” limitation. During collection the IGI website returned HTTP 502 for about 15 minutes (files retrieved on retry); the official INS TEMPO address did not respond (the database answered only on port 8077, values read by hand), which is why S6's licence and release lag are unknown; eight context sources refused automated access (403, 502, 503 or no answer) and feed no score.
+- The other limitations are now tied to Romania's figures: which unknowns come from which source, why the weights matter (indicators 77.5, 39.6, 24.4), who adjudicated the codes and what was not re-checked, and that sources change without notice (the IGI asylum sheet followed the full total only in July–August 2026). The pilot report stays at 3 pages.
+
+## 2026-12-10 · Consultation on the choice of statistics stated (no score changed)
+- The six core statistics and the indicators were chosen in close consultation with the two University of Bucharest professors who also adjudicated the codes (Marian Necula, formerly at INS, and Viorel Mihăilă). Stated in the dimension card, the methodological rationale, the 3-page pilot report and the full analysis; the recommendation that an EGRISS or UNHCR statistician review the selection stays. PDFs rebuilt.
 
 ## 2026-12-10 · Disaggregation floor for “very high”; D6 and disability boundaries stated (no score changed)
 - The mean of the three indicators is compensatory: open, timely, documented totals with no breakdowns scored 83.3, “very high”. EGRISS treats breakdowns as essential, so “very high” now also needs D4 ≥ 25; below that the band is “high”. The floor changes the band only, never the score, and changes no band of Romania (47.2, low), Bulgaria (55.0, high) or Poland (74.1, high).
