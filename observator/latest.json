@@ -8,8 +8,15 @@
     "S1",
     "S5"
    ],
-   "http": 0,
-   "changed": "2026-12-11T21:58:01+00:00"
+   "http": 200,
+   "datasets": 145,
+   "licences": [
+    "CC-BY-4.0",
+    "uk-ogl"
+   ],
+   "last_modified": "2026-12-10T07:48:57.172769",
+   "titles_hash": "eb07a448a7b2702e",
+   "changed": "2026-12-24T12:29:30+00:00"
   },
   "eurostat-asy-RO": {
    "id": "eurostat-asy-RO",
@@ -119,6 +126,22 @@
   }
  },
  "events": [
+  {
+   "id": "ckan-igi",
+   "what": "IGI datasets on data.gov.ro (catalogue)",
+   "url": "https://data.gov.ro/api/3/action/package_search?fq=organization:inspectoratul-general-pentru-imigrari&rows=200&sort=metadata_modified%20desc",
+   "statistics": [
+    "S1",
+    "S5"
+   ],
+   "checked": "2026-12-24T12:29:30+00:00",
+   "changes": [
+    "HTTP status 0 → 200",
+    "number of datasets changed",
+    "licences changed",
+    "dataset titles changed"
+   ]
+  },
   {
    "id": "eurostat-tp-RO",
    "what": "temporary protection stock, Romania (monthly)",
@@ -313,5 +336,5 @@
    ]
   }
  ],
- "last_change": "2026-12-22T12:43:31+00:00"
+ "last_change": "2026-12-24T12:29:30+00:00"
 }
